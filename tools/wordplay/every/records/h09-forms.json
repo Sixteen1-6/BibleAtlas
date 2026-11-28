@@ -1,0 +1,22 @@
+{
+ "_comment": [
+  "Forms the catalogue proposes for hand-off 9 that are not yet in config/figure-forms.json; for checking only (figcheck.py --forms). Layers adds them from work/new-forms.json."
+ ],
+ "forms": [
+  {
+   "id": "contraries",
+   "kind": "figure",
+   "label": "Said by its opposite",
+   "term": "Enantiosis",
+   "about": "A thing is said by denying its opposite, or said both ways at once, to make it plain and strong.",
+   "defined": {
+    "source": "bullinger-fos",
+    "quote": "Affirmation or Negation by Contraries",
+    "at": "Enantiosis; or, contraries, p. 719",
+    "url": "https://archive.org/details/figuresofspeechu00bull/page/719/mode/1up",
+    "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+    "retrieved": "2026-11-14"
+   }
+  }
+ ]
+}

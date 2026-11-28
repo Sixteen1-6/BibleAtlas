@@ -42,7 +42,7 @@ Be strict about "lost": a wrong "lost" removes a note for good, while a wrong "k
 phase('Triage')
 const files = args.files
 const results = await parallel(files.map((f, i) => () => agent(
-  `${RULE}\n\nThe candidates file (hand-off ${args.nn}, chunk ${i + 1} of ${files.length}): ${f}\nIt is a JSON list; each item has n, ref, form, bsb (the BSB text of the place), lead (Bullinger's heading), words (his words on the place, quoting the King James) and others (other writers' words, if any).`,
+  `${RULE}${args.note ? '\n\n' + args.note : ''}\n\nThe candidates file (hand-off ${args.nn}, chunk ${i + 1} of ${files.length}): ${f}\nIt is a JSON list; each item has n, ref, form, bsb (the BSB text of the place), lead (Bullinger's heading), words (his words on the place, quoting the King James) and others (other writers' words, if any).`,
   { label: `triage:${args.nn}:${i}`, phase: 'Triage', schema: SCHEMA, effort: 'medium' })))
 const out = []
 results.forEach((r, i) => {
