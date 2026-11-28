@@ -30,7 +30,7 @@ git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
 #   3f59a55 (#107, the writers' leave-outs made final), 80998d5 (#104, the Catena clean-up) and d637f82 (#80, 13 more structures at Deep)
 gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   expect none, or the docs PR that rewrites this section until it merges,
-#   or the Layers session's next "seen in the words" PR (words-13, 15 and on, one file each, each
+#   or the Layers session's next "seen in the words" PR (words-18, 15, 16 and on, one file each, each
 #   branched from the one before), or its PRs for the figure catalogue's cited hand-offs
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 #   expect the id #126's Pages run prints (a local build of layers-seen-13 on main at d73ab45 gave
