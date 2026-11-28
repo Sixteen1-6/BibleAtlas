@@ -1,6 +1,6 @@
 export const meta = {
   name: 'layers-seen-span',
-  description: 'Re-read kept places: parallel lines marking three or more lines, figures of speech, the said-twice label, refrains, or lines that begin alike, each kept, cut, moved to the form that fits, or dropped',
+  description: 'Re-read kept places: parallel lines marking three or more lines, figures of speech, the said-twice label, refrains, lines that begin alike, or sayings in common use, each kept, cut, moved to the form that fits, or dropped',
   phases: [
     { title: 'Read', detail: 'two readers per batch' },
     { title: 'Judge', detail: 'a third reader settles any place they differ on' },
@@ -65,7 +65,14 @@ For each place answer one of:
 - "trim": two or more entries in this place's verses plainly begin alike, but some marked entries do not; give in words only the entries that do, each an exact piece of the BSB verse copied from the tool output, whole words only, each one of the BSB's lines or the start of one, two or more. Its tags are dropped with the cut.
 - "drop": fewer than two entries in this place's verses begin alike, or the shared beginning is only a joining or common word. When in doubt, drop.`
 
-const RULE = MODE === 'beginnings' ? BEGIN_RULE : MODE === 'figure' ? FIGURE_RULE : MODE === 'form' ? FORM_RULE : MODE === 'refrain' ? REFRAIN_RULE : LINES_RULE
+const PROVERB_RULE = `Each place below marks words as "proverb": a saying in common use, quoted to make a point (Bullinger's Paroemia, "a wayside saying in common use"). A reader sees the marked words lit under that label with no commentary, so it must be plain from the verse or the verses beside it that the words are a saying people use, not only a wise saying. Keep it only where the text shows that: the words are named a proverb or a saying ("this proverb", "the saying", "as the proverb of the ancients says"), quoted as what people say ("you say", "they say", "do you not say"), or cited as something known ("Jesus Himself had testified that", "the saying is true"). A wise saying of the books of Proverbs or Ecclesiastes, or any teacher's own maxim, is that book's or speaker's own teaching, not a quoted common saying, however proverbial it sounds: the heading "proverbs of Solomon" or "sayings of the wise" marks the book's form, not a figure in the verse, so drop it unless the verse itself shows it quoted. The marked words must be the saying itself and no more.
+
+For each place answer one of:
+- "all": the text plainly shows the marked words as a saying in common use, and they are the saying itself; keep it as it is (set strip_original if its tags are wrong).
+- "trim": the text plainly shows a saying in common use but the marked words are wider or narrower than the saying; give in words the saying itself, each an exact piece of the BSB verse copied from the tool output, whole words only. Its tags are dropped with the cut.
+- "drop": nothing in the verse or beside it shows the words quoted as a saying people use. When in doubt, drop.`
+
+const RULE = MODE === 'proverb' ? PROVERB_RULE : MODE === 'beginnings' ? BEGIN_RULE : MODE === 'figure' ? FIGURE_RULE : MODE === 'form' ? FORM_RULE : MODE === 'refrain' ? REFRAIN_RULE : LINES_RULE
 
 const SPAN = {
   type: 'object',
