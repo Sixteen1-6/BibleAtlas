@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The span re-read of kept parallel-lines places that mark three or more lines.
 
-Usage: python3 -I sspan.py make NN EVIDENCE.json CONFIGDIR OUT.jsonl [lines|figure|form|refrain|beginnings]
-       python3 -I sspan.py apply NN RESULT.json SPAN.jsonl EVIDENCE.json REPO LOGDIR [lines|figure|form|refrain|beginnings]
+Usage: python3 -I sspan.py make NN EVIDENCE.json CONFIGDIR OUT.jsonl [lines|figure|form|refrain|beginnings|proverb]
+       python3 -I sspan.py apply NN RESULT.json SPAN.jsonl EVIDENCE.json REPO LOGDIR [lines|figure|form|refrain|beginnings|proverb]
 
 make lists the places of words-NN that the evidence record kept, as they now
 stand in CONFIGDIR: in "lines" mode (the default) those whose form is same,
@@ -11,7 +11,8 @@ mode every place of a figure or contrast form (the words that carry it), in
 "form" mode every place marked "same" (said twice), whose label is checked
 against its lines, in "refrain" mode every refrain, whose words are looked up
 where they come back in the book, in "beginnings" mode every place of lines that
-begin alike, whose entries must each begin with the same words. apply takes the layers-seen-span result: "all" keeps a
+begin alike, whose entries must each begin with the same words, in "proverb" mode every
+place marked as a saying in common use, which the text must show quoted as one. apply takes the layers-seen-span result: "all" keeps a
 place, "trim" keeps only the lines given (checked as the build checks them,
 and without the place's Strong's tags, which were chosen for the lines as they stood),
 "form" moves it to the form given (its id follows the form; checked as the build
@@ -65,7 +66,7 @@ def make(nn, evp, cdir, out, mode='lines'):
             kind = A_FORMS[x['form']]['kind']
             if (mode == 'lines' and x['form'] in LINES and len(x['words']) >= 3) or (mode == 'figure' and kind in ('figure', 'contrast')) \
                     or (mode == 'form' and x['form'] == 'same') or (mode == 'refrain' and x['form'] == 'refrain') \
-                    or (mode == 'beginnings' and x['form'] == 'beginnings'):
+                    or (mode == 'beginnings' and x['form'] == 'beginnings') or (mode == 'proverb' and x['form'] == 'proverb'):
                 f.write(json.dumps(x, ensure_ascii=False) + '\n')
                 n += 1
     print(n, 'places to re-read')
@@ -75,7 +76,7 @@ A_FORMS = A.W.forms
 
 
 def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
-    tag = {'lines': 'span', 'figure': 'words', 'form': 'label', 'refrain': 'refrain', 'beginnings': 'beginnings'}[mode]
+    tag = {'lines': 'span', 'figure': 'words', 'form': 'label', 'refrain': 'refrain', 'beginnings': 'beginnings', 'proverb': 'saying'}[mode]
     cdir = f'{repo}/config/figures-seen'
     forms = {f['id']: f for f in json.load(open(f'{repo}/config/figure-forms.json', encoding='utf-8'))['forms']}
     res = json.load(open(resp, encoding='utf-8'))
@@ -165,7 +166,8 @@ def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
             'figure': 'Then kept figures of speech were read again by two readers, a third settling any difference ("words re-read" counts them: those a sample showed at risk, such as wide spans, or those found only in the Hebrew or Greek that carry no tags): each kept as it was, cut to the words that carry the figure, or dropped ("words").',
             'form': 'Then every kept place marked as said twice was read again by two readers, a third settling any difference: each kept, moved to the form its lines plainly show (a judge\'s form only where a reader proposed it), or dropped ("label").',
             'beginnings': 'Then every kept place marked as lines that begin alike was read again by two readers, a third settling any difference: each kept, cut to the entries that begin with the same words (two or more, in its own verses), or dropped where only one of its lines begins with them or the shared beginning is only a joining word ("beginnings").',
-            'refrain': 'Then every kept refrain was read again by two readers, a third settling any difference, each looking up the other verses of the book where its words come back: each kept, cut to the words of the verse that come back, or dropped ("refrain").'}[mode]
+            'refrain': 'Then every kept refrain was read again by two readers, a third settling any difference, each looking up the other verses of the book where its words come back: each kept, cut to the words of the verse that come back, or dropped ("refrain").',
+            'proverb': 'Then every kept place marked as a saying in common use (proverb) was read again by two readers, a third settling any difference: each kept only where the verse or the verses beside it show the words as a saying people use (named a proverb or a saying, quoted with "you say" or "they say", or cited as known), cut to the saying itself, or dropped where it is only the book\'s own wise saying ("saying").'}[mode]
     if note not in ev['_comment']:
         # in the order the re-reads were done, before the last check's sample
         last = next((k for k, c in enumerate(ev['_comment']) if c.startswith('Last, a sample')), len(ev['_comment']))
