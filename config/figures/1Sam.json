@@ -76,6 +76,42 @@
       ]
     },
     {
+      "id": "1-samuel-1-15-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Samuel 1:15",
+      "strength": "commonly held",
+      "short": "“My soul” stands for Hannah’s longings and griefs",
+      "about": "Eli thinks Hannah is drunk, and she answers that she has poured out her soul before the LORD. Her soul stands for what filled it: her desires and longings, and her griefs, all told out to the LORD in prayer.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "1 Samuel 1:15",
+        "words": "my soul",
+        "means": "her desires and longings, and the griefs of her heart, told out to the LORD"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Subject in Figures of Speech: the soul is put for her desires and longings. Matthew Poole explains the words as breathing forth the griefs, perplexities and desires of her soul.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 1:15",
+          "at": "Metonymy of the Subject, p. 567",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/567/mode/1up",
+          "quote": "“I … have poured out my soul before the Lord”: i.e. , my desires and longings.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 1:15",
+          "quote": "Have poured out my soul; have been breathing forth the griefs, and perplexities, and desires of my soul.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/1.htm",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-2-1-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -412,6 +448,138 @@
           "quote": "In an agony of mental excitement, he took hold of the prophet's dress to detain him; the rending of the mantle ... was adroitly pointed to as a significant and mystical representation of his severance from the throne.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-15-29-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Samuel 15:29",
+      "strength": "widely agreed",
+      "short": "“The Glory of Israel”: God named by what is His",
+      "about": "Samuel names God by a quality instead of by His name: the Glory of Israel. The quality stands for God Himself, who has it, and many read the Hebrew word as constancy that lasts. The title fits what Samuel says: God does not lie or change His mind, for He is not a man.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the attribute for its owner",
+        "ref": "1 Samuel 15:29",
+        "words": "the Glory of Israel",
+        "means": "God Himself, called by a quality that is His, which many read as His lasting changelessness"
+      },
+      "original": {
+        "note": "In Hebrew the word is netsach, which speaks of constancy and endurance. One writer adds that it then speaks of trust, since a man can trust what is constant.",
+        "strong": [
+          "H5331"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists it under Metonymy of the Adjunct: the attribute, eternity, is put for God, the eternal One. C. F. Keil (Keil and Delitzsch) says the word, constancy, is a name for God, the unchangeable One. H. D. M. Spence (Ellicott's Commentary) calls it a title of God, the Changeless One. Joseph Benson says Samuel gives God this title to show why He cannot lie.",
+      "limit": "The writers differ on which quality the Hebrew word names here: eternity, constancy and trust, or strength. One holds that glory does not fit this verse, where the context speaks of not changing.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 15:29",
+          "at": "Metonymy of the Adjunct, p. 587",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/587/mode/1up",
+          "quote": "“And also the eternity of Israel will not lie nor repent.” Here, the A.V. ... renders it “Strength,” but the attribute “Eternity” is put for Him to whom it is attributed: i.e. , the eternal One: i.e. , God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 15:26-29",
+          "quote": "נצח signifies constancy, endurance, then confidence, trust, because a man can trust in what is constant. This meaning is to be retained here, where the word is used as a name for God, and not the meaning gloria, which ... would be altogether unsuitable here, where the context suggests the idea of unchangeableness. ... consequently He is ישׂראל נצח, the unchangeable One, in whom Israel can trust",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 15:29",
+          "quote": "This title of the Eternal, here rendered “the Strength of Israel,” would be better rendered the Changeless One of Israel. ... Still, God is ever the “Changeless One of Israel.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 15:28-29",
+          "quote": "Also the Strength of Israel Who is perfectly able to bring to pass all his purposes, and to make good all his declarations; will not lie He gives God his title, to show the reason why he neither can nor will lie.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-22-19-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Samuel 22:19",
+      "strength": "some interpreters",
+      "short": "“Nob” stands for the people who lived there",
+      "about": "After the priests are killed, Nob, the city of the priests, is put to the sword. The city is named in place of the people who lived in it, and the verse goes on to name them: men and women, children and infants.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "1 Samuel 22:19",
+        "words": "Nob, the city of the priests",
+        "means": "the people of Nob, the city named in place of those who lived in it"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Subject in Figures of Speech, where a city is put for its inhabitants, and explains Nob here as its inhabitants.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 22:19",
+          "at": "Metonymy of the Subject: city for its inhabitants, p. 579",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/579/mode/1up",
+          "quote": "“And Nob, the city of the priests, smote he”: i.e., its inhabitants.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-24-3-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "1 Samuel 24:3",
+      "strength": "commonly held",
+      "short": "Saul's need in the cave is told modestly",
+      "about": "Saul goes into the cave to relieve himself. The Hebrew says this modestly: literally, to cover his feet, probably because a man's long garments fell over his feet as he stooped. The same phrase is used of Eglon in Judges 3:24.",
+      "refs": [
+        "Judges 3:24"
+      ],
+      "figure": {
+        "name": "Euphemism",
+        "ref": "1 Samuel 24:3",
+        "words": "relieve himself",
+        "means": "easing nature, said modestly; the Hebrew is literally to cover his feet"
+      },
+      "original": {
+        "note": "In Hebrew the phrase is literally to cover (sakak) his feet (regel).",
+        "strong": [
+          "H5526",
+          "H7272"
+        ]
+      },
+      "evidence": "Bullinger says covering the feet is put for a duty of nature, because the garments fell over the feet as a man stooped, and calls it Euphemy, naming this verse with Judges 3:24. Keil (Keil and Delitzsch) calls the phrase here a euphemism for performing the necessities of nature, as in Judges 3:24, and says it does not mean to sleep.",
+      "limit": "Some read the phrase here instead as lying down to sleep, which might seem to fit David creeping up unseen to cut off a corner of Saul's robe (verse 4). The BSB takes it as relieving himself.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 24:3",
+          "at": "Metonymy of the Adjunct, p. 607",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/607/mode/1up",
+          "quote": "To cover the feet is put for performing a duty of nature, because when stooping the garments fell over the feet. This is a beautiful example of Euphemy ... Jdg 3:24 . 1Sa 24:3",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 24:3",
+          "quote": "\"To cover his feet\" is a euphemism according to most of the ancient versions, as in Jdg 3:24 , for performing the necessities of nature, as it is a custom in the East to cover the feet. It does not mean \"to sleep,\" ... for although what follows may seem to favour this, there is apparently no reason why any such euphemistic expression should have been chosen for sleep.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
