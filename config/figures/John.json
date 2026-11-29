@@ -466,6 +466,49 @@
       ]
     },
     {
+      "id": "john-3-31-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "John 3:31",
+      "strength": "commonly held",
+      "short": "The One from above is above all, said twice",
+      "about": "The verse opens and closes with one claim in other words: the One who comes from above, the One who comes from heaven, is above all. Between them stands the one from the earth, who speaks as one from the earth, and against him the first claim is said again with stress.",
+      "lines": [
+        {
+          "ref": "John 3:31",
+          "words": "The One who comes from above is above all."
+        },
+        {
+          "ref": "John 3:31",
+          "words": "The One who comes from heaven is above all."
+        }
+      ],
+      "pairs": [
+        [
+          "from above",
+          "from heaven"
+        ]
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the contrast was felt so strongly that the last clause just repeats the first. H. W. Watkins (Ellicott's Commentary) says the first clause is expressed in another form in the last, an emphatic repeat after the one who is of the earth.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "John 3:31",
+          "quote": "The servants, on the contrary, springing of earth, are of the earth, and their testimony, even though divine in authority, partakes necessarily of their own earthiness. (So strongly did the Baptist feel this contrast that the last clause just repeats the first).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 3:31",
+          "quote": "He that cometh from above. — Comp. Note on Joh 3:13 , and Joh 8:23 . It is expressed in another form in the last clause of the verse. ... Then the contrast carries him away from this thought of self, in all its weakness, to dwell on the fulness of the teaching of the perfect Teacher, and he emphatically repeats, with the change of words suggested by “of the earth,” what he has before said of it",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "john-4-10-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -777,6 +820,55 @@
       ]
     },
     {
+      "id": "john-6-54-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "John 6:54-55",
+      "strength": "commonly held",
+      "short": "Eternal life, for His flesh is real food",
+      "about": "The second verse says the first again in other words and explains it. Whoever eats Christ's flesh and drinks His blood has eternal life, because His flesh is real food and His blood real drink: as the body lives by food, so the soul lives by Him.",
+      "lines": [
+        {
+          "ref": "John 6:54",
+          "words": "Whoever eats My flesh and drinks My blood has eternal life,",
+          "key": "eternal life"
+        },
+        {
+          "ref": "John 6:55",
+          "words": "For My flesh is real food, and My blood is real drink.",
+          "key": "real food"
+        }
+      ],
+      "pairs": [
+        [
+          "eats",
+          "food"
+        ],
+        [
+          "drinks",
+          "drink"
+        ]
+      ],
+      "evidence": "Calvin says verse 55 confirms the same statement in other words: as the body without food wastes away, so the soul not fed with this heavenly bread perishes. H. W. Watkins (Ellicott's Commentary) says this verse further explains that whoever eats the flesh and drinks the blood has eternal life, for he has the true elements of life.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 6:55",
+          "quote": "For my flesh is truly food. He confirms the same statement by other words, “As the body is weakened and consumed by the want of food, so the soul, if it be not fed with heavenly bread, will soon perish with hunger.” For when he declares that his flesh is truly food, he means that souls are famished, if they want that food.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 6:55",
+          "quote": "For my flesh is meat indeed. — Better, for My flesh is true food, and My blood is true drink. This verse further explains that he who eateth the flesh and drinketh the blood hath eternal life, for he has the true elements of life.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "john-6-62-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -870,6 +962,55 @@
           "quote": "Here is the parable or similitude proposed ... The church of God in the world is a sheepfold ... Jesus spoke this parable to them, this figurative, but wise, elegant, and instructive discourse ... in the explication of the parable, he makes himself to be both the door by which the shepherd enters and the shepherd that enters in by the door.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "john-12-48-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "John 12:48",
+      "strength": "commonly held",
+      "short": "Not receiving His words is rejecting Him",
+      "about": "The second line explains the first. To reject Christ is to refuse His words: whoever does not receive what He said has rejected Him, however readily he may claim to welcome Him. That word will be his judge on the last day.",
+      "lines": [
+        {
+          "ref": "John 12:48",
+          "words": "the one who rejects Me",
+          "key": "rejects"
+        },
+        {
+          "ref": "John 12:48",
+          "words": "and does not receive My words",
+          "key": "receive"
+        }
+      ],
+      "pairs": [
+        [
+          "rejects",
+          "does not receive"
+        ],
+        [
+          "Me",
+          "My words"
+        ]
+      ],
+      "evidence": "Calvin says the latter clause explains the former: since people easily boast that they are ready to receive Christ, Christ is rejected when His pure teaching is not embraced. Matthew Henry says not receiving Christ's word is taken in this verse as a rejecting of Christ, a rejection with scorn and contempt.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 12:48",
+          "quote": "And receiveth not my words. This latter clause is an explanation of the former; for since hypocrisy is natural to men, nothing is easier for them than to boast in words that they are ready to receive Christ ... We must therefore attend to this definition, that Christ is rejected when we do not embrace the pure doctrine of the Gospel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 12:44-50",
+          "quote": "2. What is the constructive malignity of their unbelief: not receiving Christ's word; it is interpreted ... a rejecting of Christ, ho atheton eme. It denotes a rejection with scorn and contempt.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

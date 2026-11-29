@@ -1,6 +1,78 @@
 {
   "notes": [
     {
+      "id": "leviticus-14-51-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Leviticus 14:51-52",
+      "strength": "some interpreters",
+      "short": "Wood, bird, blood, house, then back again",
+      "about": "The rite for cleansing a house names its parts and then names them again in reverse: the cedar wood, hyssop and scarlet yarn, the live bird, the blood and fresh water, the house; then the house, the blood and water, the live bird, and the cedar wood, hyssop and scarlet yarn.",
+      "lines": [
+        {
+          "ref": "Leviticus 14:51",
+          "words": "the cedar wood, the hyssop, the scarlet yarn,",
+          "mark": "A",
+          "key": "hyssop"
+        },
+        {
+          "ref": "Leviticus 14:51",
+          "words": "and the live bird,",
+          "mark": "B",
+          "key": "live bird"
+        },
+        {
+          "ref": "Leviticus 14:51",
+          "words": "dip them in the blood of the slaughtered bird and the fresh water,",
+          "mark": "C",
+          "key": "blood"
+        },
+        {
+          "ref": "Leviticus 14:51",
+          "words": "and sprinkle the house seven times.",
+          "mark": "D",
+          "key": "house"
+        },
+        {
+          "ref": "Leviticus 14:52",
+          "words": "And he shall cleanse the house",
+          "mark": "D'",
+          "key": "house"
+        },
+        {
+          "ref": "Leviticus 14:52",
+          "words": "with the bird’s blood, the fresh water,",
+          "mark": "C'",
+          "key": "blood"
+        },
+        {
+          "ref": "Leviticus 14:52",
+          "words": "the live bird,",
+          "mark": "B'",
+          "key": "live bird"
+        },
+        {
+          "ref": "Leviticus 14:52",
+          "words": "the cedar wood, the hyssop, and the scarlet yarn.",
+          "mark": "A'",
+          "key": "hyssop"
+        }
+      ],
+      "evidence": "Bullinger sets out verses 51 and 52 as an introverted correspondence in eight members: the cedar wood, hyssop and scarlet at the ends, then the living bird, then the blood and running water, with the sprinkling and cleansing of the house at the centre.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 14:51-52",
+          "at": "Introverted Correspondence, p. 375",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/375/mode/1up",
+          "quote": "And he shall take the cedar wood , and the hyssop , and the scarlet , B and the living bird , C and dip them in the blood of the slain bird , and in the running water , D and sprinkle the house seven times: D And he shall cleanse the house C with the blood of the bird , and with the running water , B and with the living bird , A and with the cedar wood , and with the hyssop , and with the scarlet.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-18-25-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
