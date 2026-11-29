@@ -1,6 +1,6 @@
 export const meta = {
   name: 'layers-seen-span',
-  description: 'Re-read kept places: parallel lines marking three or more lines, figures of speech, the said-twice label, refrains, lines that begin alike, or sayings in common use, each kept, cut, moved to the form that fits, or dropped',
+  description: 'Re-read kept places: parallel lines marking three or more lines, figures of speech, the said-twice label, refrains, lines that begin alike, sayings in common use, or human parts said of God, each kept, cut, moved to the form that fits, or dropped',
   phases: [
     { title: 'Read', detail: 'two readers per batch' },
     { title: 'Judge', detail: 'a third reader settles any place they differ on' },
@@ -72,7 +72,20 @@ For each place answer one of:
 - "trim": the text plainly shows a saying in common use but the marked words are wider or narrower than the saying; give in words the saying itself, each an exact piece of the BSB verse copied from the tool output, whole words only. Its tags are dropped with the cut.
 - "drop": nothing in the verse or beside it shows the words quoted as a saying people use. When in doubt, drop.`
 
-const RULE = MODE === 'proverb' ? PROVERB_RULE : MODE === 'beginnings' ? BEGIN_RULE : MODE === 'figure' ? FIGURE_RULE : MODE === 'form' ? FORM_RULE : MODE === 'refrain' ? REFRAIN_RULE : LINES_RULE
+const ANTHRO_RULE = `Each place below marks words as "anthropopatheia": human parts or feelings said of God. A reader sees the marked words lit under that label with no commentary, so the BSB's own words at the marked place must plainly give God Himself a human part (a hand, an arm, eyes, ears, a face, a mouth, feet), a human sense (seeing, hearing, smelling), a human feeling (anger, grief, delight) or a bodily act (rising up, coming down, walking, riding, waking, shouting). These places were chosen for a second read because their marked words name no human part or feeling, or name a thing beside God rather than a part of Him; a last check of a sample found such places that a reader would not see as the figure. Keep a place only where the figure is plain. Drop it where:
+- the human part is only in the Hebrew or Greek and the BSB gives a plain word with no trace of it ("as the LORD commanded" or "the LORD's command" for "the mouth of the LORD", "before" for "the face of"): a reader of the BSB sees no figure, and the organ put for what it does is as much "one thing named for another". Where the BSB keeps the sense of the part ("in the sight of the LORD" for "in the eyes of", "in the hearing of" for "in the ears of"), keep it only where the place's tags point at those Hebrew words;
+- the words name an offering's "pleasing aroma" and the verse does not itself say that God smells it;
+- the thing named is God's gift or power in a man or in the world (the breath or spirit God gives a man, "the power of God"), not a human part or act of God Himself;
+- God is given a weapon, tool, garment, seat or carriage (a bow, arrows, a sword, a whip, a staff, a throne, a chariot, the clouds or a cherub He rides on): that pictures Him in a human role, which is a likeness, not a human part or feeling said of Him; where the marked words also hold a plain human part or bodily act of God, trim to those words;
+- the words hold a likeness with "like" or "as" (that is a simile, not this form);
+- the words say a plain fact of God in its ordinary sense (God commands, God has power, God is pleased with someone, God's favor) with no human part, sense or bodily act borrowed.
+
+For each place answer one of:
+- "all": the BSB plainly gives God a human part, sense, feeling or bodily act at the marked words, and they are the words that carry it; keep it as it is (set strip_original if its tags are wrong).
+- "trim": the figure is plain but the marked words are too wide or hold a thing beside the part; give in words the words that carry it, each an exact piece of the BSB verse copied from the tool output, whole words only. Its tags are dropped with the cut.
+- "drop": any of the cases above, or a reader would need a commentary to see the figure. When in doubt, drop.`
+
+const RULE = MODE === 'anthro' ? ANTHRO_RULE : MODE === 'proverb' ? PROVERB_RULE : MODE === 'beginnings' ? BEGIN_RULE : MODE === 'figure' ? FIGURE_RULE : MODE === 'form' ? FORM_RULE : MODE === 'refrain' ? REFRAIN_RULE : LINES_RULE
 
 const SPAN = {
   type: 'object',

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The span re-read of kept parallel-lines places that mark three or more lines.
 
-Usage: python3 -I sspan.py make NN EVIDENCE.json CONFIGDIR OUT.jsonl [lines|figure|form|refrain|beginnings|proverb]
-       python3 -I sspan.py apply NN RESULT.json SPAN.jsonl EVIDENCE.json REPO LOGDIR [lines|figure|form|refrain|beginnings|proverb]
+Usage: python3 -I sspan.py make NN EVIDENCE.json CONFIGDIR OUT.jsonl [lines|figure|form|refrain|beginnings|proverb|anthro]
+       python3 -I sspan.py apply NN RESULT.json SPAN.jsonl EVIDENCE.json REPO LOGDIR [lines|figure|form|refrain|beginnings|proverb|anthro]
 
 make lists the places of words-NN that the evidence record kept, as they now
 stand in CONFIGDIR: in "lines" mode (the default) those whose form is same,
@@ -12,7 +12,9 @@ mode every place of a figure or contrast form (the words that carry it), in
 against its lines, in "refrain" mode every refrain, whose words are looked up
 where they come back in the book, in "beginnings" mode every place of lines that
 begin alike, whose entries must each begin with the same words, in "proverb" mode every
-place marked as a saying in common use, which the text must show quoted as one. apply takes the layers-seen-span result: "all" keeps a
+place marked as a saying in common use, which the text must show quoted as one, in "anthro" mode every
+place of human parts or feelings said of God whose marked words name no human part or feeling, or name
+a thing (a weapon, a seat, an aroma, breath), which the BSB must plainly show said of God. apply takes the layers-seen-span result: "all" keeps a
 place, "trim" keeps only the lines given (checked as the build checks them,
 and without the place's Strong's tags, which were chosen for the lines as they stood),
 "form" moves it to the form given (its id follows the form; checked as the build
@@ -20,13 +22,24 @@ checks it, and dropped if the build would refuse it or the verse already has tha
 form), "drop" takes it out of config/figures-seen/; the evidence record and the drop
 log say what happened. A place with no answer stops the run.
 """
-import glob, importlib.util, json, os, sys
+import glob, importlib.util, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('sapply', f'{HERE}/sapply.py')
 A = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(A)
 LINES = ('same', 'opposite', 'building', 'climbing')
+# "anthro" mode: places of anthropopatheia whose marked words hold neither a human part nor a feeling, or that name a thing
+BODY = re.compile(r"\b(hands?|arms?|fingers?|eyes?|eyelids|ears?|face|mouth|lips|tongue|nostrils|nose|heart|feet|foot|back|bosom|head|shoulders?)\b", re.I)
+FEEL = re.compile(r"\b(anger|angry|angered|wrath|wrathful|fury|furious|jealous|jealousy|grieved?|grief|indignation|indignant|hated?|hates|hatred|delights?|delighted"
+                  r"|pleased|displeased|displeasure|compassion|pity|rage|regret(ted)?|relent(ed|s)?|repent(ed|s)?|laughs?|laughed|scorns?|scoffs?|zeal|abhors?|abhorred"
+                  r"|loathes?|loathed|vengeance|furor)\b", re.I)
+THING = re.compile(r"\b(bow|arrows?|sword|spear|shield|buckler|whip|staff|rod|chariots?|throne|enthroned|garments?|robe|cloak|aroma|breath|spirit|wings?|cherub|clouds?)\b", re.I)
+
+
+def anthro_risk(x):
+    w = ' '.join(x['words'])
+    return x['form'] == 'anthropopatheia' and ((not BODY.search(w) and not FEEL.search(w)) or bool(THING.search(w)))
 
 
 def notes_in(cdir):
@@ -66,7 +79,8 @@ def make(nn, evp, cdir, out, mode='lines'):
             kind = A_FORMS[x['form']]['kind']
             if (mode == 'lines' and x['form'] in LINES and len(x['words']) >= 3) or (mode == 'figure' and kind in ('figure', 'contrast')) \
                     or (mode == 'form' and x['form'] == 'same') or (mode == 'refrain' and x['form'] == 'refrain') \
-                    or (mode == 'beginnings' and x['form'] == 'beginnings') or (mode == 'proverb' and x['form'] == 'proverb'):
+                    or (mode == 'beginnings' and x['form'] == 'beginnings') or (mode == 'proverb' and x['form'] == 'proverb') \
+                    or (mode == 'anthro' and anthro_risk(x)):
                 f.write(json.dumps(x, ensure_ascii=False) + '\n')
                 n += 1
     print(n, 'places to re-read')
@@ -76,7 +90,7 @@ A_FORMS = A.W.forms
 
 
 def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
-    tag = {'lines': 'span', 'figure': 'words', 'form': 'label', 'refrain': 'refrain', 'beginnings': 'beginnings', 'proverb': 'saying'}[mode]
+    tag = {'lines': 'span', 'figure': 'words', 'form': 'label', 'refrain': 'refrain', 'beginnings': 'beginnings', 'proverb': 'saying', 'anthro': 'human'}[mode]
     cdir = f'{repo}/config/figures-seen'
     forms = {f['id']: f for f in json.load(open(f'{repo}/config/figure-forms.json', encoding='utf-8'))['forms']}
     res = json.load(open(resp, encoding='utf-8'))
@@ -167,7 +181,8 @@ def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
             'form': 'Then every kept place marked as said twice was read again by two readers, a third settling any difference: each kept, moved to the form its lines plainly show (a judge\'s form only where a reader proposed it), or dropped ("label").',
             'beginnings': 'Then every kept place marked as lines that begin alike was read again by two readers, a third settling any difference: each kept, cut to the entries that begin with the same words (two or more, in its own verses), or dropped where only one of its lines begins with them or the shared beginning is only a joining word ("beginnings").',
             'refrain': 'Then every kept refrain was read again by two readers, a third settling any difference, each looking up the other verses of the book where its words come back: each kept, cut to the words of the verse that come back, or dropped ("refrain").',
-            'proverb': 'Then every kept place marked as a saying in common use (proverb) was read again by two readers, a third settling any difference: each kept only where the verse or the verses beside it show the words as a saying people use (named a proverb or a saying, quoted with "you say" or "they say", or cited as known), cut to the saying itself, or dropped where it is only the book\'s own wise saying ("saying").'}[mode]
+            'proverb': 'Then every kept place marked as a saying in common use (proverb) was read again by two readers, a third settling any difference: each kept only where the verse or the verses beside it show the words as a saying people use (named a proverb or a saying, quoted with "you say" or "they say", or cited as known), cut to the saying itself, or dropped where it is only the book\'s own wise saying ("saying").',
+            'anthro': 'Then the kept places of human parts or feelings said of God whose marked words name no human part or feeling, or name a thing (a weapon, a seat, an aroma, breath), were read again by two readers, a third settling any difference: each kept only where the BSB plainly gives God a human part, sense, feeling or bodily act at the marked words, cut to those words, or dropped where the part is only in a Hebrew or Greek phrase the BSB gives plainly, where the aroma or breath is the offering\'s or man\'s, or where the thing pictures God in a human role, which is a likeness ("human").'}[mode]
     if note not in ev['_comment']:
         # in the order the re-reads were done, before the last check's sample
         last = next((k for k, c in enumerate(ev['_comment']) if c.startswith('Last, a sample')), len(ev['_comment']))
