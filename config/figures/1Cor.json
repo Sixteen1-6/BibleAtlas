@@ -1,6 +1,55 @@
 {
   "notes": [
     {
+      "id": "1-corinthians-1-24-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "1 Corinthians 1:24-25",
+      "strength": "some interpreters",
+      "short": "Power, wisdom, then wisdom, power",
+      "about": "Verse 24 calls Christ the power of God, then the wisdom of God. Verse 25 comes back the other way: first wisdom, since God's foolishness is wiser than man's wisdom, then power, since God's weakness is stronger than man's strength.",
+      "lines": [
+        {
+          "ref": "1 Corinthians 1:24",
+          "words": "Christ the power of God",
+          "mark": "A",
+          "key": "power"
+        },
+        {
+          "ref": "1 Corinthians 1:24",
+          "words": "and the wisdom of God.",
+          "mark": "B",
+          "key": "wisdom"
+        },
+        {
+          "ref": "1 Corinthians 1:25",
+          "words": "For the foolishness of God is wiser than man’s wisdom,",
+          "mark": "B'",
+          "key": "wiser"
+        },
+        {
+          "ref": "1 Corinthians 1:25",
+          "words": "and the weakness of God is stronger than man’s strength.",
+          "mark": "A'",
+          "key": "stronger"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the two verses as an introverted parallel: power, then wisdom in verse 24; then wisdom, in the foolishness of God that is wiser than men, and power, in the weakness of God that is stronger than men, in verse 25.",
+      "limit": "The foolishness and weakness of God are what people count as such; the lines claim no folly or weakness in God.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 1:24-25",
+          "at": "Introverted Parallelisms, p. 362",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/362/mode/1up",
+          "quote": "a Power. “Christ the power of God.” b Wisdom. “And the wisdom of God.” b Wisdom. “Because the foolishness of God is wiser than men.” a Power. “And the weakness of God is stronger than men.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-3-1-metaphor",
       "kind": "figure",
       "form": "metaphor",
@@ -462,6 +511,63 @@
           "quote": "For even Christ our passover Who was represented by the paschal lamb",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-9-13-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "1 Corinthians 9:13",
+      "strength": "commonly held",
+      "short": "Temple workers eat; altar servers share",
+      "about": "The second line says the first again in other words: those who work in the temple eat of its food, and those who serve at the altar share in what is offered on it. The second can be read as the more particular case. In the next verse Paul draws the same rule for those who preach the gospel.",
+      "lines": [
+        {
+          "ref": "1 Corinthians 9:13",
+          "words": "those who work in the temple eat of its food,",
+          "key": "temple"
+        },
+        {
+          "ref": "1 Corinthians 9:13",
+          "words": "and those who serve at the altar partake of its offerings?",
+          "key": "altar"
+        }
+      ],
+      "pairs": [
+        [
+          "work",
+          "serve"
+        ],
+        [
+          "eat",
+          "partake"
+        ],
+        [
+          "food",
+          "offerings"
+        ]
+      ],
+      "refs": [
+        "1 Corinthians 9:14"
+      ],
+      "evidence": "John Calvin holds that Paul here expresses one thing in different terms, as he often does, rather than making two comparisons. T. Teignmouth Shore (Ellicott's Commentary) takes both lines of the temple's priests: the first gives the general rule that they lived from the offerings, the second more definitely the share they had in each sacrifice.",
+      "limit": "Some read two groups here, the Levites who served about the temple and the priests who offered at the altar.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 9:13",
+          "quote": "There are some that think that there are two comparisons in this passage, and they refer the former to the Lord’s priests, and the latter to those that acted as priests to the heathen gods. I am, however, rather of opinion that Paul expresses, as he is accustomed, the same thing by different terms.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 9:13",
+          "quote": "The first part of this passage refers to the general principle that the priests who were engaged in the Temple services were supported from the various offerings which were brought there, and the second clause more definitely alludes to the particular fact that when a sacrifice was offered on the altar, the sacrificing priests, as well as the altar, had a share of the animal.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

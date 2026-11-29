@@ -1,6 +1,55 @@
 {
   "notes": [
     {
+      "id": "luke-1-46-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Luke 1:46-47",
+      "strength": "some interpreters",
+      "short": "My soul, my spirit: Mary's praise said twice",
+      "about": "Mary's song opens with two lines that say one thing in other words: soul and spirit, magnifies and rejoices, the Lord and God my Savior.",
+      "lines": [
+        {
+          "ref": "Luke 1:46",
+          "words": "My soul magnifies the Lord,",
+          "key": "soul"
+        },
+        {
+          "ref": "Luke 1:47",
+          "words": "and my spirit rejoices in God my Savior!",
+          "key": "spirit"
+        }
+      ],
+      "pairs": [
+        [
+          "soul",
+          "spirit"
+        ],
+        [
+          "magnifies",
+          "rejoices"
+        ],
+        [
+          "the Lord",
+          "God my Savior"
+        ]
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) gives the opening lines of Mary's song as an example of synonymous parallelism, where the lines are parallel in thought and use words of like meaning.",
+      "limit": "This note does not claim that soul and spirit always mean the same thing; it shows only that here the two lines answer each other.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 1:46-47",
+          "at": "Synonymous or Gradational, p. 350",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/350/mode/1up",
+          "quote": "“My soul doth magnify the Lord , And my spirit hath rejoiced in God my Saviour. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "luke-10-41-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -325,6 +374,50 @@
           "quote": "The most general reading is, that the words, among men good-will, should stand as a third clause. ... but the other appears to be preferable. The two clauses, Glory to God in the highest, and peace on earth, do unquestionably agree with each other; but if you do not place men and God in marked opposition, the contrast will not fully appear.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "luke-2-14-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Luke 2:14",
+      "strength": "some interpreters",
+      "short": "Glory, then peace, then God's favor on men",
+      "about": "The angels' song has two full lines that answer each other: glory to God in the highest, and peace on earth. A third line, with no joining word, then fills out the second: “on whom His favor rests”.",
+      "lines": [
+        {
+          "ref": "Luke 2:14",
+          "words": "Glory to God in the highest,",
+          "key": "Glory"
+        },
+        {
+          "ref": "Luke 2:14",
+          "words": "and on earth peace to men",
+          "key": "peace"
+        },
+        {
+          "ref": "Luke 2:14",
+          "words": "on whom His favor rests!",
+          "key": "favor"
+        }
+      ],
+      "pairs": [
+        [
+          "Glory",
+          "peace"
+        ]
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls the song a Hebrew parallelism of two complete clauses, glory to God answered in the second by peace on earth, and a third clause that only amplifies the second and so is not joined to it by and.",
+      "limit": "Old copies differ in the last words, and scholars differ on whether they make a third clause, God's good will toward men, or belong to the second. Either way they fill out the peace on earth.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 2:14",
+          "quote": "in the form of a Hebrew parallelism of two complete clauses, and a third one only amplifying the second, and so without a connecting \"and.\" The \"glory to God,\" which the new-born \"Saviour\" was to bring, is the first note of this sublime hymn: to this answers, in the second clause, the \"peace on earth,\" of which He was to be \"the Prince\" ( Isa 9:6 )",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

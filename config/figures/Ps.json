@@ -857,6 +857,59 @@
       ]
     },
     {
+      "id": "psalm-2-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 2:1-6",
+      "strength": "commonly held",
+      "short": "Men rage and speak; God laughs and speaks",
+      "about": "The two stanzas match, part for part. In the first the nations rage, then speak: “Let us break Their chains.” In the second the One enthroned in heaven laughs, then speaks: “I have installed My King.” What the rebels do and say is answered, in the same order, by what God does and says.",
+      "lines": [
+        {
+          "ref": "Psalm 2:1",
+          "words": "Why do the nations rage and the peoples plot in vain?",
+          "mark": "A",
+          "key": "rage"
+        },
+        {
+          "ref": "Psalm 2:3",
+          "words": "Let us break Their chains and cast away Their cords.",
+          "mark": "B",
+          "key": "chains"
+        },
+        {
+          "ref": "Psalm 2:4",
+          "words": "The One enthroned in heaven laughs;",
+          "mark": "A'",
+          "key": "laughs"
+        },
+        {
+          "ref": "Psalm 2:6",
+          "words": "I have installed My King on Zion, upon My holy mountain.",
+          "mark": "B'",
+          "key": "My King"
+        }
+      ],
+      "evidence": "Albert Barnes says verses 4 to 6 match verses 1 to 3 in structure and order: each tells what is done, then what is said, the nations raging and then speaking, God sitting calmly in heaven and then declaring His King. Delitzsch (Keil and Delitzsch) sees the LORD above the tumult of the first stanza; as it closes with the rebels’ words, he says, the second closes with the LORD’s own.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 2:4",
+          "quote": "this strophe Psa 2:4-6 corresponds with the first Psa 2:1-3 in its structure. ... for in each case the psalmist describes what is done, and then what is said: the nations rage tumultuously Psa 2:1-2 , and then say Psa 2:3 ... God sits calmly in the heavens, smiling on their vain attempts Psa 2:4 , and then solemnly declares Psa 2:5-6",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 2:4",
+          "quote": "Above the scene of this wild tumult of battle and imperious arrogance the psalmist in this six line strophe beholds Jahve, and in spirit hears His voice of thunder against the rebels. ... And as the first strophe closed with the words of the rebels, so this second closes with Jahve's own words.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-2-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -2370,6 +2423,66 @@
       ]
     },
     {
+      "id": "psalm-8-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 8:1-9",
+      "strength": "widely agreed",
+      "short": "The psalm begins and ends with the same praise",
+      "about": "The psalm opens and closes with the same cry: “O LORD, our Lord, how majestic is Your name in all the earth!” Between them stand the heavens and the honor God gives to man, which show why. At the close the opening praise comes back, now shown to be true.",
+      "lines": [
+        {
+          "ref": "Psalm 8:1",
+          "words": "O LORD, our Lord, how majestic is Your name in all the earth!",
+          "key": "majestic"
+        },
+        {
+          "ref": "Psalm 8:9",
+          "words": "O LORD, our Lord, how majestic is Your name in all the earth!",
+          "key": "majestic"
+        }
+      ],
+      "evidence": "Henry and Clarke say the psalmist concludes as he began. Albert Barnes says verse 9 repeats the opening sentiment, now fully illustrated. Delitzsch (Keil and Delitzsch) says he repeats at the close the thought he began with, weaving the psalm into a wreath. Fausset (Jamieson, Fausset and Brown) says it closes with the words of admiration it opened with.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 8:3-9",
+          "quote": "With good reason therefore does the psalmist conclude as he began, Lord, how excellent is thy name in all the earth",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 8:9",
+          "quote": "Repeating the sentiment with which the psalm opens, as now fully illustrated, or as its propriety is now seen. The intermediate thoughts are simply an illustration of this",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 8:9",
+          "quote": "O Lord our Lord - The psalmist concludes as he began. Jehovah, our prop and support! his name is excellent in all the earth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 8:9",
+          "quote": "He has now demonstrated what he expressed in Psa 8:2 , that the name of Jahve whose glory is reflected by the heavens, is also glorious on earth. Thus, then, he can as a conclusion repeat the thought with which he began, in a wider and more comprehensive meaning, and weave his Psalm together, as it were, into a wreath.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 8:9",
+          "quote": "Appropriately, the writer closes this brief but pregnant and sublime song of praise with the terms of admiration with which it was opened.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-8-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -2759,6 +2872,61 @@
           "quote": "In the first verse, the Psalmist repeats one thing twice, according to his usual manner. ... The repetition which he makes in the second clause is merely an explanation of the first. David shows how it is that the heavens proclaim to us the glory of God, namely, by openly bearing testimony that they have not been put together by chance, but were wonderfully created by the supreme Architect.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-19-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 19:1-11",
+      "strength": "some interpreters",
+      "short": "The heavens and the sun; the Law and the servant",
+      "about": "Four parts take turns. The heavens that declare God’s glory (verses 1 to 4) answer to the Law of the LORD (verses 7 to 10). The sun, given its tent in the heavens (verses 4 to 6), answers to Your servant, warned by God’s words (from verse 11).",
+      "lines": [
+        {
+          "ref": "Psalm 19:1",
+          "words": "The heavens declare the glory of God;",
+          "mark": "A",
+          "key": "heavens"
+        },
+        {
+          "ref": "Psalm 19:4",
+          "words": "In the heavens He has pitched a tent for the sun.",
+          "mark": "B",
+          "key": "sun"
+        },
+        {
+          "ref": "Psalm 19:7",
+          "words": "The Law of the LORD is perfect, reviving the soul;",
+          "mark": "A'",
+          "key": "Law"
+        },
+        {
+          "ref": "Psalm 19:11",
+          "words": "By them indeed Your servant is warned;",
+          "mark": "B'",
+          "key": "servant"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the same word, bahem, “in them”, closes verse 4, where the sun’s tent is set in the heavens, and comes again in verse 11, where Your servant is warned by God’s words.",
+        "strong": [
+          "H9038"
+        ]
+      },
+      "evidence": "Bullinger sets out the psalm under simple alternation: the heavens (verses 1 to 4) answer to the Scriptures (7 to 10), and the sun in them (4 to 6) answers to Thy servant in them (11 to 14). He gives the Hebrew bahem, in them, for both.",
+      "limit": "This is one reading of how the four parts answer each other; it pairs the sun with the servant by the Hebrew word the two parts share.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 19:1-14",
+          "at": "Simple Alternation, p. 366",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/366/mode/1up",
+          "quote": "A 1-4-. The heavens. B -4-6. The sun in them ( בָּהֶם , bahem , in them ). A 7-10. The Scriptures. B 11-14. Thy servant in them ( בָּהֶם , bahem , in them ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -3317,6 +3485,54 @@
       ]
     },
     {
+      "id": "psalm-23-1-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Psalm 23:1-6",
+      "strength": "some interpreters",
+      "short": "Of the LORD, then to Him, then of Him again",
+      "about": "The psalm is shaped by how the LORD is spoken of. Verses 1 to 3 and verse 6 speak of Him in the third person: the LORD, He. Verses 4 and 5, in the middle, speak to Him: You. So the first and last parts answer each other, and the two middle parts answer each other.",
+      "lines": [
+        {
+          "ref": "Psalm 23:1",
+          "words": "The LORD is my shepherd;",
+          "mark": "A",
+          "key": "LORD"
+        },
+        {
+          "ref": "Psalm 23:4",
+          "words": "for You are with me;",
+          "mark": "B",
+          "key": "You"
+        },
+        {
+          "ref": "Psalm 23:5",
+          "words": "You prepare a table before me",
+          "mark": "B'",
+          "key": "You"
+        },
+        {
+          "ref": "Psalm 23:6",
+          "words": "and I will dwell in the house of the LORD forever.",
+          "mark": "A'",
+          "key": "house of the LORD"
+        }
+      ],
+      "evidence": "Bullinger calls the psalm a simple introversion marked by the use of the persons: verses 1 to 3 and verse 6 in the first and third persons, I and He or His; verses 4 and 5 in the first and second, I and Thou (the BSB’s You).",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 23:1-6",
+          "at": "Introverted Correspondence, p. 376",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/376/mode/1up",
+          "quote": "is a simple introversion, which is marked by the use of the persons. A 1-3. First and third persons: “I” and “He.” B 4. First and second: “I” and “Thou.” B 5. First and second: “I” and “Thou.” A 6. First and third: “I” and His.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-23-5-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -3403,6 +3619,88 @@
           "quote": "fulness--everything. world--the habitable globe, with they that dwell--forming a parallel expression to the first clause.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-24-7-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 24:7-10",
+      "strength": "widely agreed",
+      "short": "The call, the question, the answer, then all again",
+      "about": "Six lines take turns. Verses 9 and 10 go back over verses 7 and 8 in the same order: the call to the gates to lift up their heads, the question who this King of Glory is, and the answer naming the LORD. The second time the question is pressed, and the answer names Him the LORD of Hosts.",
+      "lines": [
+        {
+          "ref": "Psalm 24:7",
+          "words": "Lift up your heads, O gates! Be lifted up, O ancient doors, that the King of Glory may enter!",
+          "mark": "A",
+          "key": "gates"
+        },
+        {
+          "ref": "Psalm 24:8",
+          "words": "Who is this King of Glory?",
+          "mark": "B",
+          "key": "Who"
+        },
+        {
+          "ref": "Psalm 24:8",
+          "words": "The LORD strong and mighty, the LORD mighty in battle.",
+          "mark": "C",
+          "key": "mighty in battle"
+        },
+        {
+          "ref": "Psalm 24:9",
+          "words": "Lift up your heads, O gates! Be lifted up, O ancient doors, that the King of Glory may enter!",
+          "mark": "A'",
+          "key": "gates"
+        },
+        {
+          "ref": "Psalm 24:10",
+          "words": "Who is He, this King of Glory?",
+          "mark": "B'",
+          "key": "Who"
+        },
+        {
+          "ref": "Psalm 24:10",
+          "words": "The LORD of Hosts— He is the King of Glory.",
+          "mark": "C'",
+          "key": "LORD of Hosts"
+        }
+      ],
+      "evidence": "Matthew Henry says entrance is demanded, enquiry made and satisfaction given once and again. Adam Clarke traces the summons, question and answer, then the summons again with a more particular question and its answer. Delitzsch (Keil and Delitzsch) traces the question and answer, the call again as recurring verses move on, and the gates asking once more. Bullinger gives three steps in three rounds.",
+      "limit": "The note shows the two rounds in verses 7 to 10. That verses 1 to 6 are a first round of the same three steps is one writer's reading.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 24:7-10",
+          "quote": "What is spoken once is spoken a second time in these verses; ... Here is, 1. Entrance once and again demanded for the King of glory; ... 2. Enquiry once and again made concerning this mighty prince, in whose name entrance is demanded: Who is this King of glory? ... 3. Satisfaction once and again given concerning the royal person that makes the demand",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 24:8",
+          "quote": "Who is this King of glory? - This is the answer of those who are within. ... those within hesitate to obey the first summons: and then it is repeated, Psa 24:9. ... To which a more particular question is proposed: - Who is He, This King of glory? To which an answer is given that admitted of no reply. ... the demands from without, the questions from those within, and the answers to those questions",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 24:7-10",
+          "quote": "Then the question echoes back to the festal procession from Zion's gates ... who, then ... is this King of Glory; and they describe Him more minutely ... Thus then shall the gates raise their heads and the ancient doors lift themselves ... according to the well-known order in which recurring verses and refrain-like repetitions move gently onwards. The gates of Zion ask once more",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 24:1-10",
+          "at": "Repeated Alternation, p. 373",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/373/mode/1up",
+          "quote": "Here, we have an alternation of three members repeated in three series: A 1 1, 2. Right to the earth. B 1 3. Questions. C 1 4-6. Answer. A 2 7. Right to heaven. B 2 8-. Question. C 2 -8. Answer. A 3 9. Right to heaven. B 3 10-. Question. C 3 -10. Answer.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -3530,6 +3828,57 @@
           "quote": "a quatrain (ver. 20, 21, 22) arranged as an introverted parallelism of four members. ... Here a and a are simple petitions, while b and b are bi-membral lines, consisting each of a petition and its plea.",
           "read": "the 1854 printing, in the scan at archive.org/details/symmetricalstruc00forbiala",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "psalm-26-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 26:1-3",
+      "strength": "some interpreters",
+      "short": "He prays, then tells how he has lived, twice over",
+      "about": "Prayer and the psalmist's account of his own life take turns. He asks the LORD to vindicate him, then says how he has walked; he asks to be tested, then speaks again of his walk in God's truth. The same turns come twice more, in verses 9 to 12.",
+      "refs": [
+        "Psalm 26:9-12"
+      ],
+      "lines": [
+        {
+          "ref": "Psalm 26:1",
+          "words": "Vindicate me, O LORD!",
+          "mark": "A",
+          "key": "Vindicate"
+        },
+        {
+          "ref": "Psalm 26:1",
+          "words": "For I have walked with integrity; I have trusted in the LORD without wavering.",
+          "mark": "B",
+          "key": "integrity"
+        },
+        {
+          "ref": "Psalm 26:2",
+          "words": "Test me, O LORD, and try me; examine my heart and mind.",
+          "mark": "A'",
+          "key": "Test"
+        },
+        {
+          "ref": "Psalm 26:3",
+          "words": "For Your loving devotion is before my eyes, and I have walked in Your truth.",
+          "mark": "B'",
+          "key": "truth"
+        }
+      ],
+      "evidence": "Bullinger sets out the whole psalm in eight parts in which prayer and profession take turns four times: prayer at the start of verse 1 and profession in the rest of it, prayer in verse 2 and profession in verses 3 to 8, and the same again in verses 9 to 12.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 26:1-12",
+          "at": "Repeated Alternation, p. 372",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/372/mode/1up",
+          "quote": "A 1 1-. Prayer. B 1 -1. Profession. A 2 2. Prayer. B 2 3-8. Profession. A 3 9, 10. Prayer. B 3 11-. Profession. A 4 -11. Prayer. B 4 12. Profession.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -4128,6 +4477,60 @@
       ]
     },
     {
+      "id": "psalm-49-5-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 49:5-20",
+      "strength": "some interpreters",
+      "short": "Two parts, each ending with the beasts that perish",
+      "about": "The psalm's two parts answer each other in turn. Verse 5 asks, “Why should I fear in times of trouble,” and verse 16, in the second part, can be read as its answer: do not fear when a man grows rich. Each part then closes with man likened to the beasts that perish.",
+      "lines": [
+        {
+          "ref": "Psalm 49:5",
+          "words": "Why should I fear in times of trouble,",
+          "mark": "A",
+          "key": "fear"
+        },
+        {
+          "ref": "Psalm 49:12",
+          "words": "But a man, despite his wealth, cannot endure; he is like the beasts that perish.",
+          "mark": "B",
+          "key": "beasts"
+        },
+        {
+          "ref": "Psalm 49:16",
+          "words": "Do not be amazed when a man grows rich,",
+          "mark": "A'",
+          "key": "amazed"
+        },
+        {
+          "ref": "Psalm 49:20",
+          "words": "A man who has riches without understanding is like the beasts that perish.",
+          "mark": "B'",
+          "key": "beasts"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew verses 5 and 16 use the same verb for fear; in verse 16 the BSB gives it as “be amazed.”",
+        "strong": [
+          "H3372"
+        ]
+      },
+      "evidence": "Bullinger sets out the psalm in two parts, each closed by man compared to beasts in verses 12 and 20, with the question why fear in verse 5 answered by fear not in verse 16.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 49:1-20",
+          "at": "Complex Correspondence, p. 382",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/382/mode/1up",
+          "quote": "A a 5. Why fear? (couplet). ... B 12. Man compared to beasts (couplet). A d 13. Worldly wisdom (couplet). ... a 16-19. Fear not (quatrain, alternate). B 20. Man compared to beasts (couplet). Here note that, as in other cases, the corresponding members ... may be read on, the one being explanatory of the other: the question in “a” (“Why fear?”) being answered in a (“Fear not, etc.”)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-51-5-building",
       "kind": "parallelism",
       "form": "building",
@@ -4404,6 +4807,84 @@
       ]
     },
     {
+      "id": "psalm-66-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 66:1-16",
+      "strength": "some interpreters",
+      "short": "Praise, address, promise, invitation, twice over",
+      "about": "Eight parts take turns in two rounds of four: a call to praise, words to God about His deeds, a promise of worship, and an invitation. The first round looks to His works in the world; the second to His testing of His people and the psalmist's own vows, and “Come and see” becomes “Come and listen.”",
+      "lines": [
+        {
+          "ref": "Psalm 66:1",
+          "words": "Make a joyful noise to God, all the earth!",
+          "mark": "A",
+          "key": "joyful noise"
+        },
+        {
+          "ref": "Psalm 66:3",
+          "words": "How awesome are Your deeds!",
+          "mark": "B",
+          "key": "deeds"
+        },
+        {
+          "ref": "Psalm 66:4",
+          "words": "All the earth bows down to You;",
+          "mark": "C",
+          "key": "bows down"
+        },
+        {
+          "ref": "Psalm 66:5",
+          "words": "Come and see the works of God;",
+          "mark": "D",
+          "key": "see"
+        },
+        {
+          "ref": "Psalm 66:8",
+          "words": "Bless our God, O peoples;",
+          "mark": "A'",
+          "key": "Bless"
+        },
+        {
+          "ref": "Psalm 66:10",
+          "words": "For You, O God, have tested us;",
+          "mark": "B'",
+          "key": "tested"
+        },
+        {
+          "ref": "Psalm 66:13",
+          "words": "I will enter Your house with burnt offerings;",
+          "mark": "C'",
+          "key": "burnt offerings"
+        },
+        {
+          "ref": "Psalm 66:16",
+          "words": "Come and listen, all you who fear God,",
+          "mark": "D'",
+          "key": "listen"
+        }
+      ],
+      "pairs": [
+        [
+          "see",
+          "listen"
+        ]
+      ],
+      "evidence": "Bullinger sets out the psalm in two series of four that answer in order: exhortation to praise; an address on God's works in the world, then on His dealings with His people; a promise for the world, then for himself; and the invitation come and see, then come and hear.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 66:1-20",
+          "at": "Extended Alternation, p. 368",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/368/mode/1up",
+          "quote": "A 1, 2. Exhortation to praise. B 3. Address. God’s works in the world. C 4. Address. Promise for the world. D 5-7. Invitation: “Come and see.” A 8, 9. Exhortation to praise. B 10-12. Address. God’s dealings with His People. C 13-15. Address. Promise for himself. D 16-20. Invitation: “Come and hear.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-68-20-same",
       "kind": "parallelism",
       "form": "same",
@@ -4630,6 +5111,66 @@
       ]
     },
     {
+      "id": "psalm-72-4-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 72:4-17",
+      "strength": "some interpreters",
+      "short": "The poor, the reign, the nations, twice over",
+      "about": "Six parts take turns in two rounds of three: the king's care for the afflicted and needy, more of what his reign will be, and the homage of kings and nations. Words come back in the second round: “afflicted,” “as long as the sun shines,” and “all nations.”",
+      "lines": [
+        {
+          "ref": "Psalm 72:4",
+          "words": "May he vindicate the afflicted among the people;",
+          "mark": "A",
+          "key": "afflicted"
+        },
+        {
+          "ref": "Psalm 72:5",
+          "words": "May they fear him as long as the sun shines,",
+          "mark": "B",
+          "key": "sun"
+        },
+        {
+          "ref": "Psalm 72:11",
+          "words": "May all kings bow down to him and all nations serve him.",
+          "mark": "C",
+          "key": "kings"
+        },
+        {
+          "ref": "Psalm 72:12",
+          "words": "For he will deliver the needy who cry out and the afflicted who have no helper.",
+          "mark": "A'",
+          "key": "afflicted"
+        },
+        {
+          "ref": "Psalm 72:17",
+          "words": "may his name continue as long as the sun shines.",
+          "mark": "B'",
+          "key": "sun"
+        },
+        {
+          "ref": "Psalm 72:17",
+          "words": "In him may all nations be blessed; may they call him blessed.",
+          "mark": "C'",
+          "key": "all nations"
+        }
+      ],
+      "evidence": "Bullinger sets out the psalm in two series of three that answer in order: Messiah's goodness to the poor in verses 2 to 4 and 12 to 14, His other attributes in verses 5 to 10 and 15 to the first half of 17, and general adoration in verse 11 and the end of verse 17.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 72:1-20",
+          "at": "Extended Alternation, p. 369",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/369/mode/1up",
+          "quote": "A 2-4. Messiah’s goodness to the poor. B 5-10. Other attributes. C 11. General adoration. A 12-14. Messiah’s goodness to the poor. B 15-17-. Other attributes. C -17. General adoration.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-76-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -4832,6 +5373,57 @@
       ]
     },
     {
+      "id": "psalm-80-3-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 80:3-8",
+      "strength": "some interpreters",
+      "short": "Prayer, then the people's plight, then prayer again",
+      "about": "Prayer and the telling of the people's plight take turns. The prayer of verse 3 comes back in verse 7; between them are the tears and scorn of verses 4 to 6, and after it the vine brought out of Egypt and laid waste, in verses 8 to 13. The turns go on to the end: prayer, the burned vine, prayer.",
+      "refs": [
+        "Psalm 80:14-19"
+      ],
+      "lines": [
+        {
+          "ref": "Psalm 80:3",
+          "words": "Restore us, O God, and cause Your face to shine upon us, that we may be saved.",
+          "mark": "A",
+          "key": "Restore"
+        },
+        {
+          "ref": "Psalm 80:4",
+          "words": "O LORD God of Hosts, how long will Your anger smolder against the prayers of Your people?",
+          "mark": "B",
+          "key": "how long"
+        },
+        {
+          "ref": "Psalm 80:7",
+          "words": "Restore us, O God of Hosts, and cause Your face to shine upon us, that we may be saved.",
+          "mark": "A'",
+          "key": "Restore"
+        },
+        {
+          "ref": "Psalm 80:8",
+          "words": "You uprooted a vine from Egypt;",
+          "mark": "B'",
+          "key": "vine"
+        }
+      ],
+      "evidence": "Bullinger sets out the psalm in seven parts in which prayer and representation take turns: prayer in verses 1 to 3, 7, 14 and 15, and 17 to 19; between them the people's state in verses 4 to 6, the vine in verses 8 to 13, and the vine and the people in verse 16.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 80:1-19",
+          "at": "Repeated Alternation, p. 373",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/373/mode/1up",
+          "quote": "A 1 1-3. Prayer (People). B 1 4-6. Representation (People). A 2 7. Prayer (People). B 2 8-13. Representation (Vine). A 3 14, 15. Prayer (Vine and Vineyard). B 3 16. Representation (Vine and People). A 4 17-19. Prayer (People)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-80-8-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -4973,6 +5565,55 @@
           "quote": "The opening words are in the form of an exclamation, which is an indication of ardent affection; and this state of feeling is expressed still more fully in the second verse.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "psalm-84-4-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 84:4-12",
+      "strength": "some interpreters",
+      "short": "Those who dwell, those who come, then both again",
+      "about": "Two blessings take turns. Verse 4 blesses those who dwell in God's house and verse 5 those whose strength is in Him; verse 10 returns to the house, and verse 12 to the man who trusts in Him. Two prayers stand between, in verses 8 and 9.",
+      "lines": [
+        {
+          "ref": "Psalm 84:4",
+          "words": "How blessed are those who dwell in Your house!",
+          "mark": "A",
+          "key": "dwell"
+        },
+        {
+          "ref": "Psalm 84:5",
+          "words": "Blessed are those whose strength is in You,",
+          "mark": "B",
+          "key": "strength"
+        },
+        {
+          "ref": "Psalm 84:10",
+          "words": "I would rather be a doorkeeper in the house of my God than dwell in the tents of the wicked.",
+          "mark": "A'",
+          "key": "doorkeeper"
+        },
+        {
+          "ref": "Psalm 84:12",
+          "words": "O LORD of Hosts, how blessed is the man who trusts in You!",
+          "mark": "B'",
+          "key": "trusts"
+        }
+      ],
+      "evidence": "Bullinger sets out the psalm with the blessedness of the dwellers in verses 1 to 4 and of the approachers in verses 5 to 7, two prayers in verses 8 and 9, then the dwellers again in verse 10 and the approachers in verses 11 and 12, the whole a simple introversion of four members.",
+      "limit": "The psalm as a whole can also be read as a mirror, with the two prayers at its centre; the note shows only the blessings on either side, which take turns.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 84:1-12",
+          "at": "Complex Correspondence, p. 380",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/380/mode/1up",
+          "quote": "A a 1-4. Blessedness of the dwellers. b 5-7. Blessedness of the approachers. B 8. Prayer. B 9. Prayer. A a 10. Blessedness of the dwellers. (“For.”) b 11, 12. Blessedness of the approachers. (“For.”) This Psalm is a simple introversion of four members",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -5162,6 +5803,139 @@
       ]
     },
     {
+      "id": "psalm-103-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 103:1-22",
+      "strength": "widely agreed",
+      "short": "Opens and closes: “Bless the LORD, O my soul”",
+      "about": "The psalm opens and closes with the same call to the psalmist's own soul, “Bless the LORD, O my soul”. Before the last call, the angels, the hosts and all His works are called to bless Him, and then he joins them, so the psalm comes back to where it began.",
+      "lines": [
+        {
+          "ref": "Psalm 103:1",
+          "words": "Bless the LORD, O my soul;"
+        },
+        {
+          "ref": "Psalm 103:22",
+          "words": "Bless the LORD, O my soul!"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the call to his own soul, barakhi naphshi, comes three times (verses 1, 2 and 22), answering the call barakhu, bless, made three times to the angels, the hosts and all His works (verses 20 to 22).",
+        "strong": [
+          "H1288",
+          "H5315"
+        ]
+      },
+      "evidence": "Matthew Henry says David concludes with the call to his soul with which he began. Albert Barnes says verse 22 ends the psalm as it began. Franz Delitzsch (Keil and Delitzsch) says the poet comes back to his own soul, the threefold call to it answering the threefold call to all creatures, so the psalm turns back into itself. Matthew Poole says he ends the psalm with the words he began it with.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 103:19-22",
+          "quote": "Yet all this shall not excuse David from praising God, but rather excite him to do it the more cheerfully, that he may bear a part in this concert; for he concludes, Bless the Lord, O my soul! as he began ... Blessing God and giving him glory must be the alpha and the omega of all our services.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 103:22",
+          "quote": "Bless the Lord, O my soul - Ending the psalm as it began, and with the additional reason derived from the fact that the \"universe\" is called on to do it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 103:19-22",
+          "quote": "and from this point he comes back to his own soul, which he modestly includes among the creatures mentioned in the third passage. A threefold בּרכי נפשׁי now corresponds to the threefold בּרכוּ; and inasmuch as the poet thus comes back to his own soul, his Psalm also turns back into itself and assumes the form of a converging circle.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "poole",
+          "on": "Psalm 103:22",
+          "quote": "Bless the Lord, O my soul; which thou hast special and abundant reason to do. Thus he ends the Psalm with the same words wherewith he began it.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/103.htm",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-103-1-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Psalm 103:1-22",
+      "strength": "some interpreters",
+      "short": "Psalm 103's parts answer in reverse order",
+      "about": "The psalm's ten parts answer from both ends inward. Calls to bless the LORD open and close it. His kingdom of grace, shown to Moses, answers His kingdom of glory over all. His mercy (verses 8 and 17 to 18) and His sparing us (9 and 14 to 16) are each told twice, and at the centre so is His pardon.",
+      "lines": [
+        {
+          "ref": "Psalm 103:1",
+          "words": "Bless the LORD, O my soul;",
+          "mark": "A"
+        },
+        {
+          "ref": "Psalm 103:7",
+          "words": "He made known His ways to Moses,",
+          "mark": "B"
+        },
+        {
+          "ref": "Psalm 103:8",
+          "words": "The LORD is compassionate and gracious,",
+          "mark": "C"
+        },
+        {
+          "ref": "Psalm 103:9",
+          "words": "He will not always accuse us,",
+          "mark": "D"
+        },
+        {
+          "ref": "Psalm 103:10",
+          "words": "He has not dealt with us according to our sins",
+          "mark": "E"
+        },
+        {
+          "ref": "Psalm 103:12",
+          "words": "so far has He removed our transgressions from us.",
+          "mark": "E'"
+        },
+        {
+          "ref": "Psalm 103:14",
+          "words": "For He knows our frame;",
+          "mark": "D'"
+        },
+        {
+          "ref": "Psalm 103:17",
+          "words": "the loving devotion of the LORD",
+          "mark": "C'"
+        },
+        {
+          "ref": "Psalm 103:19",
+          "words": "and His kingdom rules over all.",
+          "mark": "B'"
+        },
+        {
+          "ref": "Psalm 103:22",
+          "words": "Bless the LORD, O my soul!",
+          "mark": "A'"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the whole psalm as an introversion of ten members: exhortation to bless (verses 1 to 5 and 20 to 22), goodness in the kingdom of grace and in the kingdom of glory (6 and 7, and 19), merciful goodness (8, and 17 and 18), sparing goodness (9, and 14 to 16), and pardoning goodness at the centre (10, and 11 to 13).",
+      "limit": "Each pair is of whole sections of the psalm, not single lines; the line shown stands for its section.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 103:1-22",
+          "at": "Introverted Correspondence, p. 376",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/376/mode/1up",
+          "quote": "is a beautiful example of a large introversion of ten members:- A 1-5. Exhortation to bless. B 6, 7. Gracious goodness. (Kingdom of Grace). C 8. Merciful goodness. D 9. Sparing goodness. E 10. Pardoning goodness. E 11-13. Pardoning goodness D 14-16. Sparing goodness. C 17, 18. Merciful goodness. B 19. Glorious goodness. (Kingdom of Glory). A 20-22. Exhortation to bless.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-103-3-same",
       "kind": "parallelism",
       "form": "same",
@@ -5300,6 +6074,111 @@
       ]
     },
     {
+      "id": "psalm-104-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 104:1-35",
+      "strength": "commonly held",
+      "short": "Begins and ends “Bless the LORD, O my soul”",
+      "about": "Like Psalm 103, the psalm opens and closes with the same call to the psalmist's own soul, “Bless the LORD, O my soul”. The second call comes after the whole survey of God's works in creation, so he ends with the same purpose of praise with which he began.",
+      "lines": [
+        {
+          "ref": "Psalm 104:1",
+          "words": "Bless the LORD, O my soul!"
+        },
+        {
+          "ref": "Psalm 104:35",
+          "words": "Bless the LORD, O my soul."
+        }
+      ],
+      "refs": [
+        "Psalm 103:22"
+      ],
+      "evidence": "Albert Barnes says the psalm closes as it began, as Psalm 103 does, with the same purpose to bless God, now confirmed by a survey of His works. Franz Delitzsch (Keil and Delitzsch) says that with these words the psalm returns to its introduction.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 104:35",
+          "quote": "Bless thou the Lord, O my soul - The psalm closes (as Ps. 103 does) as it began. The psalmist commenced with the expression of a purpose to bless God; it closes with the same purpose, confirmed by a survey of the wonderful works of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 104:31-35",
+          "quote": "With the words Bless, O my soul, Jahve, the Psalm recurs to its introduction, and to this call upon himself is appended the Hallelujah which summons all creatures to the praise of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-105-13-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 105:13-26",
+      "strength": "some interpreters",
+      "short": "The fathers' story and Israel's, step for step",
+      "about": "Two stretches of the history answer each other part for part. The wanderings of the fathers answer Israel's going down to Egypt; God's protection of them answers His making His people fruitful; the famine answers Egypt's hatred; and the sending of Joseph to deliver answers that of Moses.",
+      "lines": [
+        {
+          "ref": "Psalm 105:13",
+          "words": "they wandered from nation to nation,",
+          "mark": "A"
+        },
+        {
+          "ref": "Psalm 105:14",
+          "words": "He let no man oppress them;",
+          "mark": "B"
+        },
+        {
+          "ref": "Psalm 105:16",
+          "words": "He called down famine on the land",
+          "mark": "C"
+        },
+        {
+          "ref": "Psalm 105:17",
+          "words": "He sent a man before them",
+          "mark": "D"
+        },
+        {
+          "ref": "Psalm 105:23",
+          "words": "Then Israel entered Egypt;",
+          "mark": "A'"
+        },
+        {
+          "ref": "Psalm 105:24",
+          "words": "And the LORD made His people very fruitful,",
+          "mark": "B'"
+        },
+        {
+          "ref": "Psalm 105:25",
+          "words": "whose hearts He turned to hate His people,",
+          "mark": "C'"
+        },
+        {
+          "ref": "Psalm 105:26",
+          "words": "He sent Moses His servant,",
+          "mark": "D'"
+        }
+      ],
+      "evidence": "E. W. Bullinger, giving the key of the psalm, sets its two central members side by side in the same four steps: journeyings, favour and protection, affliction, and a mission to deliver, first of the patriarchs with Joseph (verses 13 to 22) and then of the people with Moses (verses 23 to 41).",
+      "limit": "Each part may run over several verses (the sending of Joseph to verse 22, of Moses to verse 41); only its opening line is shown.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 105:1-45",
+          "at": "Complex Correspondence, p. 382",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/382/mode/1up",
+          "quote": "C a 13. The journeyings of the Patriarchs. b 14, 15. Their favour and protection. c 16. Their affliction. d 17-22. Mission of Joseph to deliver. C a 23. The journeyings of the People. b 24. Their favour and protection. c 25. Their affliction. d 26-41. Mission of Moses to deliver.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-105-34-same",
       "kind": "parallelism",
       "form": "same",
@@ -5342,6 +6221,43 @@
           "quote": "The seventh plague is followed by the eighth in Psa 105:34 , Psa 105:35 , viz., the locust (Ex 10:1-20), to which ילק (the grasshopper) is the parallel word here, just as חסיל (the cricket) is in Psa 78:46 . The expression of innumerableness is the same as in Psa 104:25 .",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-106-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 106:1-48",
+      "strength": "commonly held",
+      "short": "A confession of sin framed by “Hallelujah!”",
+      "about": "The psalm opens and closes with “Hallelujah!” Between the two it confesses Israel's sins from Egypt onward, so even a confession of sin is framed by praise to the LORD.",
+      "lines": [
+        {
+          "ref": "Psalm 106:1",
+          "words": "Hallelujah!"
+        },
+        {
+          "ref": "Psalm 106:48",
+          "words": "Hallelujah!"
+        }
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the call to praise begins and ends the psalm, showing that praise is owed however we sin and suffer. Joseph Benson, introducing the psalm, says it begins and ends with Hallelujah.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 106:1",
+          "quote": "Praise, &c.--(See on Psa 104:35 ), begins and ends the Psalm, intimating the obligations of praise, however we sin and suffer",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 106",
+          "quote": "The Psalm begins and ends with Hallelujah.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -5583,6 +6499,36 @@
       ]
     },
     {
+      "id": "psalm-113-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 113:1-9",
+      "strength": "some interpreters",
+      "short": "Hallelujah at the start and at the end",
+      "about": "The psalm opens and closes with “Hallelujah!” Between the two stand the call to praise the name of the LORD and the reasons for it: He is high above all nations, yet He lifts up the poor and gives the barren woman a home and children.",
+      "lines": [
+        {
+          "ref": "Psalm 113:1",
+          "words": "Hallelujah!"
+        },
+        {
+          "ref": "Psalm 113:9",
+          "words": "Hallelujah!"
+        }
+      ],
+      "evidence": "Albert Barnes, at verse 9, speaks of the words with which the psalm begins and ends, Hallelujah and Hallelujah, and says they are especially fitting in a home such as verse 9 describes.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 113:9",
+          "quote": "In such a family, the words with which this psalm begins and ends, \"Hallelujah,\" \"Hallelujah,\" are especially appropriate",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-114-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -5630,6 +6576,116 @@
           "quote": "The first species is the synonymous parallelism, when the same sentiment is repeated in different, but equivalent terms. This is the most frequent of all ... on this account I shall select such as are most remarkable in other respects. When Israel went out from Egypt; The house of Jacob from a strange people: Judah was as his sacred heritage; Israel his dominion.",
           "read": "the 1816 printing, in the scan at archive.org/details/lecturesonsacred02lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "psalm-116-4-refrain",
+      "kind": "parallelism",
+      "form": "refrain",
+      "ref": "Psalm 116:4-17",
+      "strength": "some interpreters",
+      "short": "Three times: “call on the name of the LORD”",
+      "about": "The same words come three times. At verse 4 they look back: in his danger he called on the name of the LORD. At verses 13 and 17 they become a vow of thanks, each fuller than the last: he will call on that name with the cup of salvation, and with a sacrifice of thanksgiving.",
+      "lines": [
+        {
+          "ref": "Psalm 116:4",
+          "words": "Then I called on the name of the LORD:",
+          "key": "called"
+        },
+        {
+          "ref": "Psalm 116:13",
+          "words": "and call on the name of the LORD.",
+          "key": "call"
+        },
+        {
+          "ref": "Psalm 116:17",
+          "words": "and call on the name of the LORD.",
+          "key": "call"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew all three are the same three words, u-veshem YHWH eqra; the setting shows that the first looks back and the other two look ahead.",
+        "strong": [
+          "H8034",
+          "H7121"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) gives the Hebrew words and says they come three times: the first time looking back, and then swelling into a fuller and fuller vow of thanksgiving.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 116",
+          "quote": "The words אקרא וּבשׁם ה are repeated three times. In the first instance they are retrospective, but then swell into an always more full-toned vow of thanksgiving.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-118-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 118:1-29",
+      "strength": "widely agreed",
+      "short": "It begins and ends: “Give thanks to the LORD”",
+      "about": "The psalm begins and ends with the same call: give thanks to the LORD, for He is good, and His loving devotion endures forever. At the start it is a general call; at the end it rests on the goodness the whole psalm has shown, and all voices join in it.",
+      "lines": [
+        {
+          "ref": "Psalm 118:1",
+          "words": "Give thanks to the LORD, for He is good; His loving devotion endures forever.",
+          "key": "Give thanks"
+        },
+        {
+          "ref": "Psalm 118:29",
+          "words": "Give thanks to the LORD, for He is good; His loving devotion endures forever.",
+          "key": "Give thanks"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the psalm's first word and the first word of its last verse are the same, hodu, give thanks.",
+        "strong": [
+          "H3034"
+        ]
+      },
+      "evidence": "Matthew Henry says the psalmist ends the psalm as he began it. Franz Delitzsch (Keil and Delitzsch) says it closes, answering its beginning, with a call to give thanks in which all voices join. Albert Barnes says it closes as it began, now resting on the goodness shown. Adam Clarke says all end as they began. A. R. Fausset (Jamieson, Fausset and Brown) says its last praise uses its first terms.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 118:19-29",
+          "quote": "He concludes this psalm as he began it ... for God's glory must be the Alpha and Omega, the beginning and the end, of all our addresses to him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 118:19-29",
+          "quote": "the festal procession replies in accordance with the character of the feast, and then the Psalm closes, in correspondence with its beginning, with a Hodu in which all voices join.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 118:29",
+          "quote": "The psalm closes, as it began, with an exhortation to praise God. In the beginning of the psalm, it was a general exhortation; here it is an exhortation founded on the course of thought in the psalm, or as a proper conclusion from what had been referred to in the psalm. Evidence had been given that the Lord was good",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 118:29",
+          "quote": "This is the general doxology or chorus. All join in thanksgiving, and they end as they began: \"His mercy endureth for ever.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 118:27",
+          "quote": "With the sacrificial victim brought bound to the altar is united the more spiritual offering of praise ... expressed in the terms with which the Psalm opened.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -5937,6 +6993,146 @@
       ]
     },
     {
+      "id": "psalm-132-2-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 132:2-17",
+      "strength": "some interpreters",
+      "short": "David's oath and prayers, then the LORD's answers",
+      "about": "The two halves take turns point by point. David swore to the LORD, and the LORD swore to David; David vowed a place for the LORD, and the LORD promised David a throne; the ark was found, and Zion chosen. Then the prayers for rest, priests, saints and the anointed are each answered in order.",
+      "lines": [
+        {
+          "ref": "Psalm 132:2",
+          "words": "how he swore an oath to the LORD,",
+          "mark": "A",
+          "key": "swore"
+        },
+        {
+          "ref": "Psalm 132:5",
+          "words": "until I find a place for the LORD,",
+          "mark": "B",
+          "key": "place"
+        },
+        {
+          "ref": "Psalm 132:6",
+          "words": "We heard that the ark was in Ephrathah;",
+          "mark": "C",
+          "key": "Ephrathah"
+        },
+        {
+          "ref": "Psalm 132:8",
+          "words": "Arise, O LORD, to Your resting place,",
+          "mark": "D",
+          "key": "resting place"
+        },
+        {
+          "ref": "Psalm 132:9",
+          "words": "May Your priests be clothed with righteousness,",
+          "mark": "E",
+          "key": "priests"
+        },
+        {
+          "ref": "Psalm 132:9",
+          "words": "and Your saints shout for joy.",
+          "mark": "F",
+          "key": "saints"
+        },
+        {
+          "ref": "Psalm 132:10",
+          "words": "do not reject Your anointed one.",
+          "mark": "G",
+          "key": "anointed"
+        },
+        {
+          "ref": "Psalm 132:11",
+          "words": "The LORD swore an oath to David,",
+          "mark": "A'",
+          "key": "swore"
+        },
+        {
+          "ref": "Psalm 132:11",
+          "words": "One of your descendants I will place on your throne.",
+          "mark": "B'",
+          "key": "throne"
+        },
+        {
+          "ref": "Psalm 132:13",
+          "words": "For the LORD has chosen Zion;",
+          "mark": "C'",
+          "key": "Zion"
+        },
+        {
+          "ref": "Psalm 132:14",
+          "words": "This is My resting place forever and ever;",
+          "mark": "D'",
+          "key": "resting place"
+        },
+        {
+          "ref": "Psalm 132:16",
+          "words": "I will clothe her priests with salvation,",
+          "mark": "E'",
+          "key": "priests"
+        },
+        {
+          "ref": "Psalm 132:16",
+          "words": "and her saints will sing out in joy.",
+          "mark": "F'",
+          "key": "saints"
+        },
+        {
+          "ref": "Psalm 132:17",
+          "words": "I have prepared a lamp for My anointed one.",
+          "mark": "G'",
+          "key": "anointed"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the psalm as an extended alternation of seven subjects: David swears to the LORD, what he swore, the search for the dwelling place, and prayers for rest, priests, saints and Messiah; then the LORD swears to David, what He swore, the choice of the dwelling place, and an answer to each prayer in turn.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 132:1-18",
+          "at": "Extended Alternation, p. 369",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/369/mode/1up",
+          "quote": "extended Alternation ... A 1, 2. David swears to Jehovah. B 3-5. What David sware. ... D 8. Prayer to enter into rest. E 9-. Prayer for priests. F -9. Prayer for saints. G 10. Prayer for Messiah. A 11-. Jehovah swears to David. B -11, 12. What Jehovah sware. ... D 14, 15. Answer to prayer in D. E 16-. Answer to prayer in E. F -16. Answer to prayer in F. G 17, 18. Answer to prayer in G.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-135-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 135:1-21",
+      "strength": "some interpreters",
+      "short": "The psalm ends where it began, with “Hallelujah!”",
+      "about": "The psalm opens with a call to praise the LORD, and at its close it comes back to that call: the houses of Israel, Aaron and Levi, and all who fear the LORD, are bidden to bless Him, and the last word is Hallelujah, as the first was.",
+      "lines": [
+        {
+          "ref": "Psalm 135:1",
+          "words": "Hallelujah!",
+          "key": "Hallelujah"
+        },
+        {
+          "ref": "Psalm 135:21",
+          "words": "Hallelujah!",
+          "key": "Hallelujah"
+        }
+      ],
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the closing call to praise the LORD, addressed to all Israel, rounds off the psalm by coming back to its beginning, and that the threefold call of earlier psalms is made fourfold here by adding the house of Levi.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 135:19-21",
+          "quote": "A call to the praise of Jahve, who is exalted above the gods of the nations, addressed to Israel as a whole, rounds off the Psalm by recurring to its beginning. The threefold call in Psa 115:9-11 ; Psa 118:2-4 , is rendered fourfold here by the introduction of the house of the Levites",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-135-6-building",
       "kind": "parallelism",
       "form": "building",
@@ -6068,6 +7264,62 @@
       ]
     },
     {
+      "id": "psalm-140-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 140:1-4",
+      "strength": "some interpreters",
+      "short": "Two prayers against men of violence, in turn",
+      "about": "The second stanza runs exactly parallel with the first, so the lines take turns. Verses 1 and 4 both pray to be guarded from the wicked and kept from men of violence; verse 2 and the end of verse 4 both tell what those men have plotted against him.",
+      "lines": [
+        {
+          "ref": "Psalm 140:1",
+          "words": "Rescue me, O LORD, from evil men. Protect me from men of violence,",
+          "mark": "A",
+          "key": "Rescue"
+        },
+        {
+          "ref": "Psalm 140:2",
+          "words": "who devise evil in their hearts",
+          "mark": "B",
+          "key": "devise"
+        },
+        {
+          "ref": "Psalm 140:4",
+          "words": "Guard me, O LORD, from the hands of the wicked. Keep me safe from men of violence",
+          "mark": "A'",
+          "key": "Guard"
+        },
+        {
+          "ref": "Psalm 140:4",
+          "words": "who scheme to make me stumble.",
+          "mark": "B'",
+          "key": "scheme"
+        }
+      ],
+      "pairs": [
+        [
+          "Protect",
+          "Keep me safe"
+        ],
+        [
+          "devise",
+          "scheme"
+        ]
+      ],
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the course of the second stanza, from verse 4, is exactly parallel with the first, and that its verbs tell what the enemies have done so far.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 140:4-5",
+          "quote": "The course of this second strophe is exactly parallel with the first. The perfects describe their conduct hitherto",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-141-3-same",
       "kind": "parallelism",
       "form": "same",
@@ -6180,6 +7432,69 @@
       ]
     },
     {
+      "id": "psalm-144-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 144:1-11",
+      "strength": "widely agreed",
+      "short": "Thanks, then prayer; thanks again, prayer again",
+      "about": "The psalm moves twice from praise to prayer. Thanks to the LORD, my Rock (verses 1 to 4), gives way to a cry for rescue from foreigners (5 to 8). A new song of thanks (9 and 10) then gives way to the same cry again (11), repeating the words of verses 7 and 8.",
+      "lines": [
+        {
+          "ref": "Psalm 144:1",
+          "words": "Blessed be the LORD, my Rock,",
+          "mark": "A",
+          "key": "Blessed"
+        },
+        {
+          "ref": "Psalm 144:7",
+          "words": "set me free and rescue me from the deep waters, from the grasp of foreigners,",
+          "mark": "B",
+          "key": "rescue"
+        },
+        {
+          "ref": "Psalm 144:9",
+          "words": "I will sing to You a new song, O God;",
+          "mark": "A'",
+          "key": "sing"
+        },
+        {
+          "ref": "Psalm 144:11",
+          "words": "Set me free and rescue me from the grasp of foreigners,",
+          "mark": "B'",
+          "key": "rescue"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out thanksgiving (1 to 4), prayer (5 to 7), the foreigners (8), then thanksgiving (9 and 10), prayer (11), the foreigners again. Joseph Benson says David blesses God (1 to 4), beseeches Him (5 to 8), breaks into praise (9 and 10) and returns to prayer (11 to 15). Matthew Henry says the latter part keeps the former's method, glory then a plea, and repeats the prayer of 7 and 8.",
+      "limit": "Verses 12 to 15 are read by some as the foreigners' own vain words and by others as a prayer for God's people; the turns of verses 1 to 11 stand on either reading.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 144:1-15",
+          "at": "Introverted Parallelisms, p. 364",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/364/mode/1up",
+          "quote": "A 1-4. Thanksgiving. B 5-7. Prayer (“Bow thy heavens,” etc.). C 8. Description of the strange children and their vain words: “Whose mouth,” etc. A 9, 10. Thanksgiving. B 11-. Prayer (“Rid me”). C -11-15. Description of the strange children.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 144",
+          "quote": "While, therefore, he blesses God for his mercies ... Psa 144:1-4 ; he beseeches God to perfect his work ... Psa 144:5-8 . He breaks forth into a strain of praise and thanksgiving, Psa 144:9 ; Psa 144:10 . And again returns to his prayers for the complete redemption and prosperity of Israel, Psa 144:11-15 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 144:9-15",
+          "quote": "The method is the same in this latter part of the psalm as in the former; David first gives glory to God and then begs mercy from him. I. He praises God for the experiences he had had of his goodness to him ... II. He prays for the continuance of God's favour. 1. That he might be delivered from the public enemies, ... Here he repeats his prayer and plea,",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-145-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -6229,6 +7544,220 @@
           "quote": "This is an alphabetical Psalm; and therefore no great connection of one verse with another is to be expected in it.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "psalm-145-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 145:1-8",
+      "strength": "some interpreters",
+      "short": "Praise promised, then praise given, by turns",
+      "about": "Promises of praise and praise itself take turns: “I will exalt You” (verses 1 and 2), then “Great is the LORD” (3); one generation will commend Your works (4 to 7), then “The LORD is gracious” (8 and 9). The turns go on: praise promised in 10 to 12, given in 13 to 20, promised again in 21.",
+      "lines": [
+        {
+          "ref": "Psalm 145:1",
+          "words": "I will exalt You, my God and King;",
+          "mark": "A",
+          "key": "exalt"
+        },
+        {
+          "ref": "Psalm 145:3",
+          "words": "Great is the LORD and greatly to be praised;",
+          "mark": "B",
+          "key": "Great"
+        },
+        {
+          "ref": "Psalm 145:4",
+          "words": "One generation will commend Your works to the next,",
+          "mark": "A'",
+          "key": "commend"
+        },
+        {
+          "ref": "Psalm 145:8",
+          "words": "The LORD is gracious and compassionate,",
+          "mark": "B'",
+          "key": "gracious"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the psalm in seven parts that take turns between praise promised and praise offered: verses 1 and 2, 4 to 7, 10 to 12 and 21 promise praise; verses 3, 8 and 9, and 13 to 20 offer it.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 145:1-21",
+          "at": "Repeated Alternation, p. 373",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/373/mode/1up",
+          "quote": "A 1 1, 2. Praise promised; from me (to Jehovah). B 1 3. Praise offered. A 2 4-7. Praise promised; from others and me (to Jehovah for His works). B 2 8, 9. Praise offered. A 3 10-12. Praise promised; from others and works (to Jehovah for His kingdom). B 3 13-20. Praise offered. A 4 21. Praise promised; from me and others.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-145-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 145:1-21",
+      "strength": "commonly held",
+      "short": "Opening and closing with praise forever and ever",
+      "about": "The psalm begins with the psalmist's promise to bless the LORD's name forever and ever, and ends with the same promise, now joined by a call for every creature to bless His holy name forever and ever. All the praise of the psalm stands between the two.",
+      "lines": [
+        {
+          "ref": "Psalm 145:1",
+          "words": "I will exalt You, my God and King; I will bless Your name forever and ever.",
+          "key": "forever and ever"
+        },
+        {
+          "ref": "Psalm 145:21",
+          "words": "My mouth will declare the praise of the LORD; let every creature bless His holy name forever and ever.",
+          "key": "forever and ever"
+        }
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the psalm ends as it began, with ascriptions of praise. Matthew Henry says the psalmist began his thanksgiving with this purpose in verse 1 and concludes it with the same purpose in verse 21, joined by a call to all flesh to bless His holy name for ever.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 145:21",
+          "quote": "The Psalm ends, as it began, with ascriptions of praise, in which the pious will ever delight to join.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 145:10-21",
+          "quote": "Lastly, The psalmist concludes, 1. With a resolution to give glory to God himself ... we must not only begin our thanksgivings with this purpose, as he did ... but conclude them with it, as he does here ... 2. With a call to others to do so too: Let all flesh, all mankind, bless his holy name for ever and ever.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-146-3-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 146:3-10",
+      "strength": "commonly held",
+      "short": "Man who cannot save, God who reigns forever",
+      "about": "Three lines on man are answered by three on God: trust in princes by the blessing of the one whose help is the God of Jacob, mortal man who cannot save by the Maker of heaven and earth, and man who returns to the ground by the LORD who reigns forever.",
+      "lines": [
+        {
+          "ref": "Psalm 146:3",
+          "words": "Put not your trust in princes,",
+          "mark": "A",
+          "key": "trust"
+        },
+        {
+          "ref": "Psalm 146:3",
+          "words": "in mortal man, who cannot save.",
+          "mark": "B",
+          "key": "save"
+        },
+        {
+          "ref": "Psalm 146:4",
+          "words": "When his spirit departs, he returns to the ground; on that very day his plans perish.",
+          "mark": "C",
+          "key": "ground"
+        },
+        {
+          "ref": "Psalm 146:5",
+          "words": "Blessed is he whose help is the God of Jacob,",
+          "mark": "A'",
+          "key": "help"
+        },
+        {
+          "ref": "Psalm 146:6",
+          "words": "the Maker of heaven and earth,",
+          "mark": "B'",
+          "key": "Maker"
+        },
+        {
+          "ref": "Psalm 146:10",
+          "words": "The LORD reigns forever,",
+          "mark": "C'",
+          "key": "forever"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out verses 3 to 10 as an alternation inside the psalm's frame of praise: wrong trust in man, man powerless, man perishable; then right trust in God, God all-powerful, God eternal. Adam Clarke sets the two against each other point by point: no help in man but all power in God the Maker of heaven and earth, man returning to his earth but God living for ever.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 146:1-10",
+          "at": "Complex Correspondence, p. 383",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/383/mode/1up",
+          "quote": "As a whole the Psalm is an Introversion; while the inner members consist of an extended alternation : - A 1, 2. Praise. Hallelujah. B a 3-. Wrong trust, in man. b -3. Man powerless. c 4. Man perishable. B a 5. Right trust, in God. b 6-9. God all-powerful, c 10-. God eternal.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 146:5",
+          "quote": "While he that trusts in man is miserable, he that trusts in God is happy. In the son of man, בן אדם ben Adam, there is no help ... This son of Adam returns to his earth ... But he that has the God for his help who helped Jacob in his distress ... can never be destitute; for this God changes not; he lives for ever, and his projects cannot perish. ... He has all power; he made heaven and earth",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-147-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 147:1-11",
+      "strength": "some interpreters",
+      "short": "Praise, God's works in nature, then a contrast",
+      "about": "The psalm goes round the same three steps: a call to praise (1 to 3, then 7), the LORD's works in nature (4 and 5, then 8 and 9), and a contrast, the humble upheld and the wicked cast down (6), then the horse's strength set against those who fear Him (10 and 11). A third round follows in 12 to 20.",
+      "lines": [
+        {
+          "ref": "Psalm 147:1",
+          "words": "How good it is to sing praises to our God,",
+          "mark": "A",
+          "key": "sing"
+        },
+        {
+          "ref": "Psalm 147:4",
+          "words": "He determines the number of the stars;",
+          "mark": "B",
+          "key": "stars"
+        },
+        {
+          "ref": "Psalm 147:6",
+          "words": "The LORD sustains the humble, but casts the wicked to the ground.",
+          "mark": "C",
+          "key": "humble"
+        },
+        {
+          "ref": "Psalm 147:7",
+          "words": "Sing to the LORD with thanksgiving;",
+          "mark": "A'",
+          "key": "Sing"
+        },
+        {
+          "ref": "Psalm 147:8",
+          "words": "who covers the sky with clouds,",
+          "mark": "B'",
+          "key": "clouds"
+        },
+        {
+          "ref": "Psalm 147:11",
+          "words": "The LORD is pleased with those who fear Him,",
+          "mark": "C'",
+          "key": "pleased"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the psalm in rounds that take turns, each of praise, the LORD's general operations in the kingdom of nature, and a contrast: verses 1 to 6, 7 to 11 and 12 to 20, with praise again at the close.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 147:1-20",
+          "at": "Repeated Alternation, p. 374",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/374/mode/1up",
+          "quote": "A 1 1-3. Praise, and reason. (Kindness to Israel). B 1 4, 5. General operations. (Kingdom of nature). C 1 6. Contrast. (What the Lord does). A 2 7. Praise. B 2 8, 9. General operations. (Kingdom of nature). C 2 10, 11. Contrast. (What the Lord delights in). A 3 12-14. Praise, and reason. (Kindness to Israel).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -6323,6 +7852,84 @@
           "quote": "In general, to the heavens, to the heights. The heavens are the heights, and therefore we must lift up our souls above the world unto God in the heavens",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-148-1-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Psalm 148:1-13",
+      "strength": "some interpreters",
+      "short": "The heavens' call and the earth's, built alike",
+      "about": "The call to the heavens and the call to the earth are built alike. Each calls for praise from its own place, names those who are to praise, then says “Let them praise the name of the LORD”, and gives a reason beginning with “for”: He created them, and His name alone is exalted.",
+      "lines": [
+        {
+          "ref": "Psalm 148:1",
+          "words": "Praise the LORD from the heavens;",
+          "mark": "A",
+          "key": "heavens"
+        },
+        {
+          "ref": "Psalm 148:2",
+          "words": "Praise Him, all His angels;",
+          "mark": "B",
+          "key": "angels"
+        },
+        {
+          "ref": "Psalm 148:5",
+          "words": "Let them praise the name of the LORD,",
+          "mark": "C",
+          "key": "Let"
+        },
+        {
+          "ref": "Psalm 148:5",
+          "words": "for He gave the command and they were created.",
+          "mark": "D",
+          "key": "for"
+        },
+        {
+          "ref": "Psalm 148:7",
+          "words": "Praise the LORD from the earth,",
+          "mark": "A'",
+          "key": "earth"
+        },
+        {
+          "ref": "Psalm 148:7",
+          "words": "all great sea creatures and ocean depths,",
+          "mark": "B'",
+          "key": "creatures"
+        },
+        {
+          "ref": "Psalm 148:13",
+          "words": "Let them praise the name of the LORD,",
+          "mark": "C'",
+          "key": "Let"
+        },
+        {
+          "ref": "Psalm 148:13",
+          "words": "for His name alone is exalted;",
+          "mark": "D'",
+          "key": "for"
+        }
+      ],
+      "pairs": [
+        [
+          "heavens",
+          "earth"
+        ]
+      ],
+      "evidence": "E. W. Bullinger sets out the psalm with Hallelujah at each end and, between, two parts that take turns: praise from the heavens, the heavenly things named, the call that they praise, and the reason given with for; then the same four for the earth.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 148:1-14",
+          "at": "Complex Correspondence, p. 384",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/384/mode/1up",
+          "quote": "B a -1. Praise from the heavens (second person). b 2-4. Enumeration of heavenly things. c 5-. Injunction to praise (third person). d -5, 6. Inducements: (“for”). B a 7-. Praise from the earth (second person). b -7-12. Enumeration of earthly things. c 13-. Injunction to praise (third person). d -13, 14-. Inducements: (“for”).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

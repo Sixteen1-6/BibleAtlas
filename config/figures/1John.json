@@ -1,0 +1,124 @@
+{
+  "notes": [
+    {
+      "id": "1-john-2-12-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "1 John 2:12-14",
+      "strength": "commonly held",
+      "short": "Three groups, then the same three again in order",
+      "about": "John writes to three groups in turn: little children, fathers and young men. Then he writes to all three again in the same order, now with “I have written.” Each group in the second round answers its own in the first, and the fathers are given the same reason both times.",
+      "lines": [
+        {
+          "ref": "1 John 2:12",
+          "words": "I am writing to you, little children, because your sins have been forgiven through His name.",
+          "mark": "A",
+          "key": "little children"
+        },
+        {
+          "ref": "1 John 2:13",
+          "words": "I am writing to you, fathers, because you know Him who is from the beginning.",
+          "mark": "B",
+          "key": "fathers"
+        },
+        {
+          "ref": "1 John 2:13",
+          "words": "I am writing to you, young men, because you have overcome the evil one.",
+          "mark": "C",
+          "key": "young men"
+        },
+        {
+          "ref": "1 John 2:13",
+          "words": "I have written to you, children, because you know the Father.",
+          "mark": "A'",
+          "key": "children"
+        },
+        {
+          "ref": "1 John 2:14",
+          "words": "I have written to you, fathers, because you know Him who is from the beginning.",
+          "mark": "B'",
+          "key": "fathers"
+        },
+        {
+          "ref": "1 John 2:14",
+          "words": "I have written to you, young men, because you are strong, and the word of God abides in you, and you have overcome the evil one.",
+          "mark": "C'",
+          "key": "young men"
+        }
+      ],
+      "original": {
+        "note": "In Greek the first round uses the present tense of the verb to write and the second its past tense, so the verb itself sets the two rounds apart.",
+        "strong": [
+          "G1125"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says all three classes are addressed first in the present tense and then in the past, the fathers and young men in the same words each time, and that the clause on the children answers, as its parallel, that on the little children of verse 12. Albert Barnes (Barnes' Notes) says John writes to children, fathers and young men, then to all three again.",
+      "limit": "The writers differ on whether the little children of verse 12 are all of John's readers or children in years.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:13",
+          "quote": "All three classes are first addressed in the present. \"I write\"; then in the past (aorist) tense, \"I wrote\" ... Two classes, \"fathers\" and \"young men,\" are addressed with the same words each time ... The first thing that the little children realize is that God is their Father; answering in the parallel clause to \"little sons . . . your sins are forgiven you for His name's sake,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 2:13",
+          "quote": "In Jo1 2:12-13 , the apostle uses the word γράφω graphō - I write - in relation to children, fathers, and young men; in the passage before us, and in the next verse, he again addresses children, fathers, and young men, and in relation to the two latter, he says ἔγραψα egrapsa - \"I have written.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-15-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "1 John 2:15-16",
+      "strength": "some interpreters",
+      "short": "The world, the Father, the world, the Father",
+      "about": "The lines take turns between the world and the Father. The first speaks of loving the world and the second of the love of the Father; the third names all that is in the world and the fourth says it is not from the Father. Verse 16 then ends on the world once more: “but from the world.”",
+      "lines": [
+        {
+          "ref": "1 John 2:15",
+          "words": "If anyone loves the world,",
+          "mark": "A",
+          "key": "world"
+        },
+        {
+          "ref": "1 John 2:15",
+          "words": "the love of the Father is not in him.",
+          "mark": "B",
+          "key": "Father"
+        },
+        {
+          "ref": "1 John 2:16",
+          "words": "For all that is in the world",
+          "mark": "A'",
+          "key": "world"
+        },
+        {
+          "ref": "1 John 2:16",
+          "words": "is not from the Father",
+          "mark": "B'",
+          "key": "Father"
+        }
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) gives these verses as a repeated alternation and sets out the lines as a, b, a, b, a: the world, the Father, the world, the Father, and the world again at the close.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:15-16",
+          "at": "Complex Parallelism, Repeated Alternation, p. 355",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/355/mode/1up",
+          "quote": "a 1 “If any man love the world , b 1 the love of the Father is not in him, a 2 For all that is in the world . b 2 is not of the Father , a 3 but is of the world. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    }
+  ]
+}

@@ -96,6 +96,54 @@
       ]
     },
     {
+      "id": "proverbs-1-8-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Proverbs 1:8-16",
+      "strength": "some interpreters",
+      "short": "A call and its reason, then a warning and its reason",
+      "about": "A call to heed a father's instruction and a mother's teaching (verse 8) is followed by its reason, beginning with “For” (9). A warning not to yield when sinners entice (10 to 15) is followed in the same way by its reason, again beginning with “For” (16 to 19).",
+      "lines": [
+        {
+          "ref": "Proverbs 1:8",
+          "words": "Listen, my son, to your father’s instruction, and do not forsake the teaching of your mother.",
+          "mark": "A",
+          "key": "son"
+        },
+        {
+          "ref": "Proverbs 1:9",
+          "words": "For they are a garland of grace on your head and a pendant around your neck.",
+          "mark": "B",
+          "key": "For"
+        },
+        {
+          "ref": "Proverbs 1:10",
+          "words": "My son, if sinners entice you, do not yield to them.",
+          "mark": "A'",
+          "key": "son"
+        },
+        {
+          "ref": "Proverbs 1:16",
+          "words": "For their feet run to evil,",
+          "mark": "B'",
+          "key": "For"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out verses 8 to 19 as a simple alternation: a two-fold exhortation to the son (8) and its reason (9), then a second two-fold exhortation (10 to 15) and its reason (16 to 19).",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 1:8-19",
+          "at": "Simple Alternation, p. 366",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/366/mode/1up",
+          "quote": "A 8. Two-fold exhortation. “My son, hear … forsake not.” B 9. Reason. “For they shall be,” etc. A 10-15. Two-fold exhortation. “My son, if … my son walk not.” B 16-19. Reason. “For their feet,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-1-12-same",
       "kind": "parallelism",
       "form": "same",
@@ -2624,6 +2672,52 @@
       ]
     },
     {
+      "id": "proverbs-17-6-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Proverbs 17:6",
+      "strength": "some interpreters",
+      "short": "Honor that runs both ways in a family",
+      "about": "The second line turns the first around, so the honor runs both ways. Grandchildren are the crown of the aged, and a father is the glory of his son: the old are honored in those who come after them, and the young in those who went before them.",
+      "lines": [
+        {
+          "ref": "Proverbs 17:6",
+          "words": "Grandchildren are the crown of the aged,",
+          "key": "crown"
+        },
+        {
+          "ref": "Proverbs 17:6",
+          "words": "and the glory of a son is his father.",
+          "key": "glory"
+        }
+      ],
+      "pairs": [
+        [
+          "crown",
+          "glory"
+        ],
+        [
+          "aged",
+          "son"
+        ],
+        [
+          "Grandchildren",
+          "father"
+        ]
+      ],
+      "evidence": "E. H. Plumptre (Barnes' Notes) calls the verse the reciprocity of good in family life: a long line of children's children is the glory of old age, and a long line of ancestors the glory of their descendants.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Proverbs 17:6",
+          "quote": "The reciprocity of good in sustained family relationships. A long line of children's children is the glory of old age, a long line of ancestors the glory of their descendants.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-17-11-building",
       "kind": "parallelism",
       "form": "building",
@@ -3036,6 +3130,57 @@
           "quote": "so אישׁ אמוּנים is a man who remains true to himself, and maintains fidelity toward others. Such an one it is not easy to find; but patrons who make promises and awaken expectations, finally to leave in the lurch him who depends on them - of such there are many ... love is plentiful; fidelity, rare",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-21-2-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Proverbs 21:2-8",
+      "strength": "some interpreters",
+      "short": "Seven sayings open and close with a man’s way",
+      "about": "The group of sayings in verses 2 to 8 closes as it began, with the way of a man and with what is right. Verse 2 says a man’s ways seem right to him; verse 8 says the way of the guilty man is crooked, and the conduct of the innocent is upright.",
+      "lines": [
+        {
+          "ref": "Proverbs 21:2",
+          "words": "All a man’s ways seem right to him,",
+          "key": "ways"
+        },
+        {
+          "ref": "Proverbs 21:8",
+          "words": "The way of a guilty man is crooked, but the conduct of the innocent is upright.",
+          "key": "way"
+        }
+      ],
+      "pairs": [
+        [
+          "ways",
+          "way"
+        ],
+        [
+          "right",
+          "upright"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew both verses speak of derekh ish, the way of a man, and both use yashar, right or upright.",
+        "strong": [
+          "H1870",
+          "H0376",
+          "H3477"
+        ]
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) says the group of proverbs running from verse 2 to verse 8 closes as it began. He renders verse 2 as every way of a man being right in his own eyes, and verse 8 as the winding way of a man laden with guilt, set against the pure, whose conduct is right.",
+      "limit": "That these seven sayings make one group is a reading of how the proverbs are arranged; each saying also stands on its own.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 21:2",
+          "quote": "The next group extends from Pro 21:2 to Pro 21:8 , where it closes as it began. 2 Every way of a man is right in his own eyes; But a weigher of hearts is Jahve.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
