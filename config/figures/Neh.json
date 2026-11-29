@@ -1,6 +1,35 @@
 {
   "notes": [
     {
+      "id": "nehemiah-5-9-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Nehemiah 5:9",
+      "strength": "some interpreters",
+      "short": "“The reproach” stands for the enemies' scornful acts",
+      "about": "Nehemiah tells the nobles that what they are doing is not right, and that they should walk in the fear of God to avoid the reproach of their foreign enemies. Here reproach can be read as standing for those enemies' reproachful deeds: the quality is named in place of the acts that show it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Nehemiah 5:9",
+        "words": "the reproach",
+        "means": "the reproachful deeds of the foreign nations, the people's enemies"
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Metonymy of the Adjunct, where the abstract is put for the concrete, and explains the reproach of the heathen enemies as their reproachful deeds.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Nehemiah 5:9",
+          "at": "Metonymy of the Adjunct: the abstract put for the concrete, p. 588",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/588/mode/1up",
+          "quote": "“Because of the reproach (i.e., the reproachful deeds) of the heathen our enemies.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "nehemiah-5-13-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -41,6 +70,36 @@
           "quote": "Thus he represented, by an external sign, as the manner of the prophets often was, how God would cast them out of their possessions, and of the fruit of their labours, who did not observe this oath.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "nehemiah-12-27-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Nehemiah 12:27",
+      "strength": "some interpreters",
+      "short": "“The wall” may stand for the city it encloses",
+      "about": "The ceremony is called the dedication of the wall of Jerusalem, but the wall can be read as standing for the city it encloses. On this reading the city within was dedicated to God along with its wall.",
+      "refs": [
+        "Nehemiah 12:30-31"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "ref": "Nehemiah 12:27",
+        "words": "the wall of Jerusalem",
+        "means": "the city the wall encloses, dedicated to God along with its wall"
+      },
+      "evidence": "Matthew Henry takes the dedication of the wall to include the dedication of the city too, naming it the thing containing put for the thing contained.",
+      "limit": "The wall itself was purified and walked on in the ceremony (Nehemiah 12:30-31). The note claims only that the city within shared in the dedication, not that the wall was left out.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Nehemiah 12:27",
+          "quote": "we will suppose it to include the dedication of the city too (continens pro contento—the thing containing for the thing contained), and therefore it was not done till the city was pretty well replenished",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
         }
       ]
     }

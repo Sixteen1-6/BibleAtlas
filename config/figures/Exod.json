@@ -1,6 +1,120 @@
 {
   "notes": [
     {
+      "id": "exodus-2-1-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 2:1",
+      "strength": "some interpreters",
+      "short": "“The house of Levi” means Levi's family line",
+      "about": "A man “of the house of Levi” married a daughter of Levi. The word house is put for those who belong to a house, and here for a whole line of descent: he came of Levi's lineage.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: house put for household",
+        "ref": "Exodus 2:1",
+        "words": "the house of Levi",
+        "means": "Levi's lineage: the line descended from Levi, not a building"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Subject, where house is put for household, and explains the house of Levi here as Levi's lineage.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 2:1",
+          "at": "Metonymy of the Subject, p. 573",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/573/mode/1up",
+          "quote": "“And there went a man of the house (i.e., lineage) of Levi.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-2-25-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 2:25",
+      "strength": "commonly held",
+      "short": "God “took notice”: He regarded Israel with care",
+      "about": "In Hebrew, God saw the Israelites and knew. The knowing is put for what it brings: His notice was not bare awareness but a caring regard, full of love and pity, by which He accepted His suffering people.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause: an act put for what it brings",
+        "ref": "Exodus 2:25",
+        "words": "took notice",
+        "means": "a caring regard for His people in their bondage: a notice full of love and pity, by which He accepted them"
+      },
+      "original": {
+        "note": "In Hebrew the verb is yada, to know: God knew.",
+        "strong": [
+          "H3045"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Cause, an act put for what it brings: God knew them, that is, had respect unto them. C. F. Keil (Keil and Delitzsch) says God's notice of Israel has all the energy of love and pity, and agrees with Luther that it means God accepted them.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 2:25",
+          "at": "Metonymy of the Cause, p. 553",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/553/mode/1up",
+          "quote": "“And God knew them”: i.e., as in A.V. ... had respect unto them.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 2:24-25",
+          "quote": "\"and God saw the children of Israel, and God noticed them.\" ... God's notice has all the energy of love and pity. ... Luther has paraphrased it correctly: \"He accepted them.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-5-3-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 5:3",
+      "strength": "widely agreed",
+      "short": "“The sword” stands for slaughter",
+      "about": "Moses and Aaron warn Pharaoh that if Israel does not go to sacrifice, the LORD may strike them “with plagues or with the sword.” The sword, the weapon, is put for what it does: slaughter, a violent death at an enemy's hands.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause: the sword put for slaughter",
+        "ref": "Exodus 5:3",
+        "words": "with the sword",
+        "means": "slaughter: a violent death at the hands of an enemy"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Cause, where the sword is put for war or slaughter, and reads it here as slaughter. Adam Clarke explains the sword as extermination by the hands of an enemy. C. F. Keil (Keil and Delitzsch) says pestilence and sword are named as expressive of a violent death.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 5:3",
+          "at": "Metonymy of the Cause, p. 548",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/548/mode/1up",
+          "quote": "“Lest he fall upon us with pestilence, or with sword”: i.e., with slaughter.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Exodus 5:3",
+          "quote": "if they did not they might expect him to send the pestilence - some plague or death proceeding immediately from himself, or the sword - extermination by the hands of an enemy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 5:3",
+          "quote": "\"Pestilence or sword:\" these are mentioned as expressive of a violent death",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-6-6-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -40,6 +154,101 @@
           "quote": "for God raises, stretches out His arm, when He proceeds in judgment to smite the rebellious. These expressions repeat with greater emphasis the \"strong hand\" of Exo 6:1, and are frequently connected with it in the rhetorical language of Deuteronomy",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "exodus-10-17-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 10:17",
+      "strength": "widely agreed",
+      "short": "“This death”: the locusts that were bringing death",
+      "about": "Pharaoh begs Moses and Aaron to pray that the LORD will “remove this death from me.” He means the plague of locusts. The plague is named for what it was bringing: with the harvest destroyed, the land faced ruin and many faced death.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect: death put for the plague causing it",
+        "ref": "Exodus 10:17",
+        "words": "this death",
+        "means": "the plague of locusts, named for the death and ruin it was bringing on Egypt"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Effect: this death is the plague which was causing death. C. F. Keil (Keil and Delitzsch) says Pharaoh called the locusts death because they brought death and destruction and ruined the country. George Rawlinson (Ellicott's Commentary) explains the words by the death that the loss of the whole harvest threatened to many of the poor.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 10:17",
+          "at": "Metonymy of the Effect, p. 564",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/564/mode/1up",
+          "quote": "“Intreat the Lord your God, that he may take away from me this death only”: i.e., this plague which is causing death.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 10:16",
+          "quote": "the forgiveness of his sin and the removal of \"this death.\" He called the locusts death, as bringing death and destruction, and ruining the country.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 10:17",
+          "quote": "This death. ... The entire destruction of the harvest threatened death to large numbers of the poorer class of persons.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-12-21-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 12:21",
+      "strength": "widely agreed",
+      "short": "The feast's name, Passover, given to its lamb",
+      "about": "In Hebrew Moses says only to slaughter the Passover; the BSB adds “lamb” to make the sense plain. The lamb killed at the feast is called by the feast's own name. Paul speaks the same way: “For Christ, our Passover lamb, has been sacrificed” (1 Corinthians 5:7).",
+      "refs": [
+        "1 Corinthians 5:7"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the feast put for its lamb",
+        "ref": "Exodus 12:21",
+        "words": "the Passover lamb",
+        "means": "the lamb killed at the feast, which the Hebrew calls simply the Passover, giving it the feast's own name"
+      },
+      "original": {
+        "note": "In Hebrew the word is pesach, “Passover”, with no word for lamb beside it.",
+        "strong": [
+          "H6453"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Adjunct, where Passover is put for the lamb slain at the Passover. Adam Clarke says the animal sacrificed got the name of the institution itself, and that Paul copies the expression in 1 Corinthians 5:7. F. C. Cook (Barnes' Notes) says the word is here applied to the lamb, marking it as the sign and pledge of Israel's exemption.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 12:21",
+          "at": "Metonymy of the Adjunct, p. 596",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/596/mode/1up",
+          "quote": "Passover is put for the Lamb slain at the Passover ... “Kill the Passover”: i.e., the lamb.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Exodus 12:21",
+          "quote": "Kill the passover - That is, the lamb, which was called the paschal or passover lamb. The animal that was to be sacrificed on this occasion got the name of the institution itself ... St. Paul copies the expression, Co1 5:7 : Christ our passover (that is, our paschal lamb) is sacrificed for us.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 12:21",
+          "quote": "The passover - The word is here applied to the lamb; an important fact, marking the lamb as the sign and pledge of the exemption of the Israelites.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -760,6 +969,197 @@
           "quote": "The place was called Massah … because of their tempting the Lord … and Meribah … because of their chiding … Thus, in order to discover the sense of the passage, it is necessary to observe the correspondence of a. and a., and also that of b. and b. Thus an attention to the arrangement of a passage will often help us to discover its sense or purport.",
           "read": "the 1825 printing, in the scan at archive.org/details/akeytobookpsalm00boysgoog",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "exodus-18-10-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 18:10",
+      "strength": "some interpreters",
+      "short": "“The hand of the Egyptians” means their power",
+      "about": "Jethro blesses the LORD for delivering Israel from the hand of the Egyptians and of Pharaoh. The hand, by which power is shown, is put for the power itself. In Hebrew the word comes three times in the verse, stressing how great that power was and how wonderful the rescue from it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the sign put for the thing signified",
+        "ref": "Exodus 18:10",
+        "words": "delivered you from the hand of the Egyptians",
+        "means": "the power of Egypt and of Pharaoh, named by the hand, which is the sign of power"
+      },
+      "original": {
+        "note": "In Hebrew the word is yad, “hand”, and it comes three times in the verse; the BSB gives it twice.",
+        "strong": [
+          "H3027"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Adjunct, where the sign is put for the thing signified: the hand is put for power, of which it is the sign, and it is repeated three times to stress the greatness of that power and the wonderful deliverance from it.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 18:10",
+          "at": "Metonymy of the Adjunct, p. 603",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/603/mode/1up",
+          "quote": "Here, the “hand” is put for power, of which it is the sign; and it is repeated three times in order to emphasize the greatness of the power and the wonderful deliverance from it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-7-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Exodus 20:7",
+      "strength": "commonly held",
+      "short": "“Not leave anyone unpunished” means sure punishment",
+      "about": "The LORD warns that He will not leave unpunished anyone who takes His name in vain. The words say less than they mean: far from letting such a person go, the LORD will hold him guilty and punish him, whatever he may think of himself.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Exodus 20:7",
+        "words": "will not leave anyone unpunished",
+        "means": "the LORD will surely hold such a person guilty and punish him"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis, stated negatively: the LORD will hold him guilty. Matthew Henry says the threat is worded against the sinner who holds himself guiltless, but more is implied: God will Himself avenge those who take His name in vain.",
+      "limit": "One reading adds that such a person is held guilty of breaking the whole law.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 20:7",
+          "at": "Tapeinosis, or Demeaning, p. 160",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/160/mode/1up",
+          "quote": "“The Lord will not hold him guiltless:” i.e., He will hold him guilty of breaking the whole law.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 20:1-11",
+          "quote": "The sinner may perhaps hold himself guiltless, and think there is no harm in it, and that God will never call him to an account for it. To obviate this suggestion, the threatening is thus expressed, God will not hold him guiltless, as he hopes he will; but more is implied, namely, that God will himself be the avenger of those that take his name in vain",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-23-8-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 23:8",
+      "strength": "some interpreters",
+      "short": "A bribe “blinds”: it is the occasion of blindness",
+      "about": "A bribe is said to blind those who see and to twist the words of the righteous. It is spoken of as doing these things because it is the occasion through which they come about.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect",
+        "ref": "Exodus 23:8",
+        "words": "a bribe blinds",
+        "means": "a bribe is the occasion through which the clear-sighted are blinded and the words of the righteous are twisted"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Effect: the gift is said to blind the wise and pervert the words of the righteous because it is the occasion by which these effects are produced.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 23:8",
+          "at": "Metonymy of the Effect, p. 562",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/562/mode/1up",
+          "quote": "“The gift blindeth the wise, and perverteth the words of the righteous”: i.e., is an occasion by which these effects are produced.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-23-18-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 23:18",
+      "strength": "some interpreters",
+      "short": "“My feast” stands for the sacrifice offered at it",
+      "about": "God forbids the fat of His feast to remain until morning. The feast day is named in place of the sacrifice offered on it, so what must not be kept until morning is the fat of that sacrifice.",
+      "refs": [
+        "Exodus 34:25"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the time put for what is done in it",
+        "ref": "Exodus 23:18",
+        "words": "My feast",
+        "means": "the sacrifice offered to God on the feast day"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Adjunct, where a feast day is put for the sacrifices offered at it, and says the feast here is put for the sacrifice offered on the day.",
+      "limit": "Other writers hold that the word feast is not used for its sacrifice. They take the fat of the feast as its best part, the Passover lamb itself, since Exodus 34:25 has “the sacrifice from the Passover Feast”; then the figure lies in the word fat.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 23:18",
+          "at": "Metonymy of the Adjunct: time put for the things done in it, p. 596",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/596/mode/1up",
+          "quote": "“Neither shall the fat of my feast remain until the morning.” Here, feast is put by Metonymy for the sacrifice offered on the day. See margin.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-32-1-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Exodus 32:1",
+      "strength": "widely agreed",
+      "short": "“Gods” names the image they wanted to worship",
+      "about": "The people ask Aaron to make them gods to go before them. Gods is put for the image they want made and worshiped. Many read it as a visible sign they imagined would bring God near and lead them, as the pillar of cloud and fire had done.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: a god put for his worship",
+        "ref": "Exodus 32:1",
+        "words": "make us gods",
+        "means": "an image made for them to worship, a visible thing they imagined would bring God near"
+      },
+      "original": {
+        "note": "In Hebrew the word is elohim, the usual name of God, plural in form, so it can be read as gods or as a god.",
+        "strong": [
+          "H0430"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Subject, where a god is put for his worship, one they may worship and honour. Calvin says they call outward images gods by metonymy, imagining God is near them. George Rawlinson (Ellicott's Commentary) reads it as a call for something visible on which the Divine Presence may rest, and Jamieson (Jamieson, Fausset and Brown) as its symbol.",
+      "limit": "The writers word it a little differently: a god put for the worship given it, or for an image standing for God's presence. The note does not settle whether the people meant the image for the LORD or for other gods.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 32:1",
+          "at": "Metonymy of the Subject: a god put for his worship, p. 584",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/584/mode/1up",
+          "quote": "“Make us a god which shall go before us”: i.e., whom we-may worship and honour.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 32:1",
+          "quote": "Still, it is not probable that they were so absurd as to desire a new god to be created for them; but they call “gods” by metonymy those outward images, by looking at which the superstitious imagine that God is near them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 32:1",
+          "quote": "Up, make us gods. — Rather, make us a god. ... The cry was raised, “make us a god” — make us something to take the place of the pillar of the cloud, something visible, tangible, on which we can believe the Divine Presence to rest, and which may “go before us” and conduct us.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 32:1",
+          "quote": "The Hebrew word rendered \"gods\" is simply the name of God in its plural form. The image made was single ... they wished for some visible material object as the symbol of the divine presence, which should go before them as the pillar of fire had done.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
