@@ -1,0 +1,18 @@
+{
+  "kind": "figure-quotes",
+  "_comment": [
+    "Where each definition of a form added for the places seen in the words (config/figures-seen/) was found. Records as in figures-2026-10-21.json; each form's \"defined\" in config/figure-forms.json was read on its \"retrieved\" date.",
+    "found_in is the public-domain copy the words were read in, pinned to a commit: Bullinger's Figures of Speech as a UniqueBible module (the local copy read is that commit's blob fa7da80c). context is the copy's text around the quotation, lowercased with punctuation dropped, as the comparison was made.",
+    "The page in each definition's \"at\" and \"url\" is the page Bullinger's table of contents gives for the section, where the quote stands near the section's start. For Synathroesmos (436), Prosopographia (446), Apophasis (486) and Metalepsis (609) the table's scan is hard to read; each of those pages agrees with the section's place in the text between the printed pages of the sections before and after it."
+  ],
+  "checked": [
+    {
+      "form": "indicating",
+      "field": "defined",
+      "source": "bullinger-fos",
+      "quote": "The Calling Attention to by making a Star or Mark",
+      "found_in": "https://raw.githubusercontent.com/darrelwright/UniqueBible_Books/4017a67481e0de6027216bbdf3fc5d42c9c289d5/Bullinger%20-%20Figures%20of%20Speach.book.zip",
+      "context": "asterismos or indicating the calling attention to by making a star or mark asterismos greek ἀστερισμός a calling of attention to a thing by making an asterisk from ἀστήρ asteer a star"
+    }
+  ]
+}

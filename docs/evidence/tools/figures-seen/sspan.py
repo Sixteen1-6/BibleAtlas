@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The span re-read of kept parallel-lines places that mark three or more lines.
 
-Usage: python3 -I sspan.py make NN EVIDENCE.json CONFIGDIR OUT.jsonl [lines|figure|form|refrain|beginnings|proverb|anthro]
-       python3 -I sspan.py apply NN RESULT.json SPAN.jsonl EVIDENCE.json REPO LOGDIR [lines|figure|form|refrain|beginnings|proverb|anthro]
+Usage: python3 -I sspan.py make NN EVIDENCE.json CONFIGDIR OUT.jsonl [lines|figure|form|refrain|beginnings|proverb|anthro|contrast|figure-other|cform]
+       python3 -I sspan.py apply NN RESULT.json SPAN.jsonl EVIDENCE.json REPO LOGDIR [lines|figure|form|refrain|beginnings|proverb|anthro|contrast|figure-other|cform]
 
 make lists the places of words-NN that the evidence record kept, as they now
 stand in CONFIGDIR: in "lines" mode (the default) those whose form is same,
@@ -80,7 +80,8 @@ def make(nn, evp, cdir, out, mode='lines'):
             if (mode == 'lines' and x['form'] in LINES and len(x['words']) >= 3) or (mode == 'figure' and kind in ('figure', 'contrast')) \
                     or (mode == 'form' and x['form'] == 'same') or (mode == 'refrain' and x['form'] == 'refrain') \
                     or (mode == 'beginnings' and x['form'] == 'beginnings') or (mode == 'proverb' and x['form'] == 'proverb') \
-                    or (mode == 'anthro' and anthro_risk(x)):
+                    or (mode == 'anthro' and anthro_risk(x)) or (mode in ('contrast', 'cform') and x['form'] in ('antithesis', 'contraries')) \
+                    or (mode == 'figure-other' and kind == 'figure' and x['form'] not in ('antithesis', 'contraries')):
                 f.write(json.dumps(x, ensure_ascii=False) + '\n')
                 n += 1
     print(n, 'places to re-read')
@@ -90,7 +91,7 @@ A_FORMS = A.W.forms
 
 
 def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
-    tag = {'lines': 'span', 'figure': 'words', 'form': 'label', 'refrain': 'refrain', 'beginnings': 'beginnings', 'proverb': 'saying', 'anthro': 'human'}[mode]
+    tag = {'lines': 'span', 'figure': 'words', 'form': 'label', 'refrain': 'refrain', 'beginnings': 'beginnings', 'proverb': 'saying', 'anthro': 'human', 'contrast': 'sides', 'figure-other': 'words', 'cform': 'contrast form'}[mode]
     cdir = f'{repo}/config/figures-seen'
     forms = {f['id']: f for f in json.load(open(f'{repo}/config/figure-forms.json', encoding='utf-8'))['forms']}
     res = json.load(open(resp, encoding='utf-8'))
@@ -144,8 +145,13 @@ def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
         elif v['verdict'] == 'form':
             f = v.get('form') or ''
             new_id = A.id_for(n['ref'], f)
-            t = dict(n, form=f, id=new_id)
-            why = A.check(t, forms) if f in LINES + ('turns', 'mirror') else f'form {f} is not a parallel form'
+            # in "cform" mode a place may move between the two contrast forms or to opposite lines, with the words the readers gave
+            words = (v.get('words') or n['words']) if mode == 'cform' else n['words']
+            t = dict(n, form=f, id=new_id, words=words)
+            if words != n['words']:
+                t.pop('original', None)
+            allowed = LINES + ('turns', 'mirror') + (('antithesis', 'contraries') if mode == 'cform' else ())
+            why = A.check(t, forms) if f in allowed and f != n['form'] else f'form {f} is not a form this re-read may move to'
             if why is None and new_id in notes and new_id != r['id']:
                 why = f'the verse already has {new_id}'
             if why is None:
@@ -153,7 +159,7 @@ def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
                 books[osis][new_id] = t
                 notes[new_id] = (osis, t)
                 p['kept'] = new_id
-                p['changed'] = sorted(set(p.get('changed', [])) | {'form'})
+                p['changed'] = sorted(set(p.get('changed', [])) | {'form'} | ({'words'} if words != n['words'] else set()) | ({'original'} if n.get('original') and 'original' not in t else set()))
                 p[f'{tag}_why'] = v.get('reason', '')
                 rec[new_id] = p
                 counts['form'] += 1
@@ -182,6 +188,9 @@ def apply(nn, resp, spanp, evp, repo, logdir, mode='lines'):
             'beginnings': 'Then every kept place marked as lines that begin alike was read again by two readers, a third settling any difference: each kept, cut to the entries that begin with the same words (two or more, in its own verses), or dropped where only one of its lines begins with them or the shared beginning is only a joining word ("beginnings").',
             'refrain': 'Then every kept refrain was read again by two readers, a third settling any difference, each looking up the other verses of the book where its words come back: each kept, cut to the words of the verse that come back, or dropped ("refrain").',
             'proverb': 'Then every kept place marked as a saying in common use (proverb) was read again by two readers, a third settling any difference: each kept only where the verse or the verses beside it show the words as a saying people use (named a proverb or a saying, quoted with "you say" or "they say", or cited as known), cut to the saying itself, or dropped where it is only the book\'s own wise saying ("saying").',
+            'contrast': 'Then every kept place of opposites side by side (antithesis) or "not this, but that" (contraries) was read again by two readers, a third settling any difference: each kept as it was, its words changed to the two opposed sides whole and no more, or dropped where the two sides are not plainly opposites set against each other under its form ("sides").',
+            'cform': 'Then every kept place of opposites side by side (antithesis) or "not this, but that" (contraries) was read again for its form by two readers, a third settling any difference, after a sample found such places better shown otherwise: each kept, moved to the form its words plainly show (opposite lines where the BSB sets two of its own lines against each other as wholes, contraries where the contrast is made with a yes and a no, antithesis otherwise; a judge\'s form only where a reader proposed it), or dropped ("contrast form").',
+            'figure-other': 'Then kept figures of speech were read again by two readers, a third settling any difference ("words re-read" counts them: those a sample showed at risk, such as wide spans, or those found only in the Hebrew or Greek that carry no tags): each kept as it was, cut to the words that carry the figure, or dropped ("words").',
             'anthro': 'Then the kept places of human parts or feelings said of God whose marked words name no human part or feeling, or name a thing (a weapon, a seat, an aroma, breath), were read again by two readers, a third settling any difference: each kept only where the BSB plainly gives God a human part, sense, feeling or bodily act at the marked words, cut to those words, or dropped where the part is only in a Hebrew or Greek phrase the BSB gives plainly, where the aroma or breath is the offering\'s or man\'s, or where the thing pictures God in a human role, which is a likeness ("human").'}[mode]
     if note not in ev['_comment']:
         # in the order the re-reads were done, before the last check's sample
