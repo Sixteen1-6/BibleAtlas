@@ -268,6 +268,90 @@
       ]
     },
     {
+      "id": "romans-2-17-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Romans 2:17-20",
+      "strength": "some interpreters",
+      "short": "What the Jew holds for himself, then toward others",
+      "about": "One reading sets the claims in two rows of five, each answering the one in the same place in the other row: relying on the law and guiding the blind, boasting in God and being a light, and so on. The first row is what the Jew holds for himself; the second, how he uses it toward others.",
+      "lines": [
+        {
+          "ref": "Romans 2:17",
+          "words": "if you rely on the law",
+          "mark": "A",
+          "key": "rely"
+        },
+        {
+          "ref": "Romans 2:17",
+          "words": "and boast in God;",
+          "mark": "B",
+          "key": "boast"
+        },
+        {
+          "ref": "Romans 2:18",
+          "words": "if you know His will",
+          "mark": "C",
+          "key": "will"
+        },
+        {
+          "ref": "Romans 2:18",
+          "words": "and approve of what is superior",
+          "mark": "D",
+          "key": "approve"
+        },
+        {
+          "ref": "Romans 2:18",
+          "words": "because you are instructed by the law;",
+          "mark": "E",
+          "key": "instructed"
+        },
+        {
+          "ref": "Romans 2:19",
+          "words": "if you are convinced that you are a guide for the blind,",
+          "mark": "A'",
+          "key": "guide"
+        },
+        {
+          "ref": "Romans 2:19",
+          "words": "a light for those in darkness,",
+          "mark": "B'",
+          "key": "light"
+        },
+        {
+          "ref": "Romans 2:20",
+          "words": "an instructor of the foolish,",
+          "mark": "C'",
+          "key": "instructor"
+        },
+        {
+          "ref": "Romans 2:20",
+          "words": "a teacher of infants,",
+          "mark": "D'",
+          "key": "teacher"
+        },
+        {
+          "ref": "Romans 2:20",
+          "words": "because you have in the law the embodiment of knowledge and truth—",
+          "mark": "E'",
+          "key": "embodiment"
+        }
+      ],
+      "evidence": "Bullinger sets out these verses as an extended alternation, two rows of five clauses lettered A to E, so that each clause answers the one with the same letter in the other row. He says the first row gives what the Jew considers as to himself, and the second how he uses it in relation to others. He quotes the older wording (rest in the law, a teacher of babes).",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 2:17-20",
+          "at": "Extended Alternation, p. 370",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/370/mode/1up",
+          "quote": "A “Restest in the law, B and makest thy boast of God, C and knowest His will, D and approvest ... E being instructed out of the law; A ... a guide of the blind, B a light of them which are in darkness, C an instructor of the foolish, D a teacher of babes, E which hast ... In the first series, we have what the Jew considers as to himself. In the second series, how he uses it in relation to others.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "romans-8-31-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -882,6 +966,49 @@
           "quote": "This grand and comprehensive view of the divine purposes makes so deep an impression upon the Apostle that he breaks out into an impassioned ascription of praise, with which the first (doctrinal) portion of the Epistle is brought to a close.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "romans-11-33-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Romans 11:33",
+      "strength": "some interpreters",
+      "short": "Unsearchable judgments, untraceable ways",
+      "about": "The second line says the first again in other words. God's judgments cannot be searched out, and His ways cannot be traced. Both speak of how God orders and rules, and both lie beyond human finding.",
+      "lines": [
+        {
+          "ref": "Romans 11:33",
+          "words": "How unsearchable are His judgments,",
+          "key": "judgments"
+        },
+        {
+          "ref": "Romans 11:33",
+          "words": "and untraceable His ways!",
+          "key": "ways"
+        }
+      ],
+      "pairs": [
+        [
+          "unsearchable",
+          "untraceable"
+        ],
+        [
+          "judgments",
+          "ways"
+        ]
+      ],
+      "evidence": "John Calvin says Paul here expresses the same thing in different words, after a practice common in Hebrew: he speaks of judgments and then adds ways, by which he means God's appointments, His mode of acting or His manner of ruling.",
+      "limit": "This does not claim that the two words mean exactly the same; it says the two lines make one point.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 11:33",
+          "quote": "By different words, according to a practice common in Hebrew, he expresses the same thing. For he speaks of judgments, then he subjoins ways, which mean appointments or the mode of acting, or the manner of ruling.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

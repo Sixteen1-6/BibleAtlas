@@ -2843,6 +2843,46 @@
       ]
     },
     {
+      "id": "isaiah-23-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Isaiah 23:1-14",
+      "strength": "commonly held",
+      "short": "Begins and ends with “Wail, O ships of Tarshish”",
+      "about": "The oracle on the overthrow of Tyre opens and closes with the same call, “Wail, O ships of Tarshish”. All the city's trade, wealth and honor depended on its ships, so their lament fitly frames the account of its fall.",
+      "lines": [
+        {
+          "ref": "Isaiah 23:1",
+          "words": "Wail, O ships of Tarshish",
+          "key": "Wail"
+        },
+        {
+          "ref": "Isaiah 23:14",
+          "words": "Wail, O ships of Tarshish",
+          "key": "Wail"
+        }
+      ],
+      "evidence": "Matthew Henry says the prophecy of Tyre's overthrow fitly begins and ends with the call to the ships of Tarshish, since all its business, wealth and honor hung on its shipping. Franz Delitzsch (Keil and Delitzsch) says the prophecy returns in verse 14 to its opening words in verse 1, and so closes by completing the circle.",
+      "limit": "Verses 15 to 18 go on to Tyre after seventy years; the frame closes the part on its overthrow.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Isaiah 23:1-14",
+          "quote": "Tyre being a sea-port town, this prophecy of its overthrow fitly begins and ends with, Howl, you ships of Tarshish; for all its business, wealth, and honour, depended upon its shipping; if that be ruined, they will be all undone.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 23:14",
+          "quote": "With the appeal to the ships of Tarshish to pour out their lamentation, the prophecy returns in Isa 23:14 to the opening words in Isa 23:1 . ... the prophecy thus closes itself by completing the circle",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-24-15-same",
       "kind": "parallelism",
       "form": "same",
@@ -5434,6 +5474,48 @@
       ]
     },
     {
+      "id": "isaiah-54-3-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 54:3",
+      "strength": "some interpreters",
+      "short": "Spreading out is the growth of her descendants",
+      "about": "The two lines answer each other. Her spreading out to the right and left is her bursting forth as her offspring grow, and the next line names them: her descendants.",
+      "lines": [
+        {
+          "ref": "Isaiah 54:3",
+          "words": "For you will spread out to the right and left;"
+        },
+        {
+          "ref": "Isaiah 54:3",
+          "words": "your descendants will dispossess the nations"
+        }
+      ],
+      "pairs": [
+        [
+          "spread out",
+          "descendants"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the verb for spread out means to burst forth, here with increase in number.",
+        "strong": [
+          "H6555"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the verb is better read as burst forth with increase, meaning her offspring will grow, and that this answers to your descendants in the parallel line.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 54:3",
+          "quote": "break forth--rather, \"burst forth\" with increase; thy offspring shall grow, answering to \"thy seed\" in the parallel clause. thy seed--Israel and her children, as distinguished from \"the Gentiles.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-54-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -5644,6 +5726,57 @@
       ]
     },
     {
+      "id": "isaiah-54-15-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Isaiah 54:15",
+      "strength": "some interpreters",
+      "short": "Two attacks, each with its answer",
+      "about": "The verse sets two halves of the same shape side by side. Each begins with an attack and ends with its answer: first, that the attack is not from God; then, that the attacker will fall before the one he assails.",
+      "lines": [
+        {
+          "ref": "Isaiah 54:15",
+          "words": "If anyone attacks you,",
+          "mark": "A",
+          "key": "attacks"
+        },
+        {
+          "ref": "Isaiah 54:15",
+          "words": "it is not from Me;",
+          "mark": "B"
+        },
+        {
+          "ref": "Isaiah 54:15",
+          "words": "whoever assails you",
+          "mark": "A'",
+          "key": "assails"
+        },
+        {
+          "ref": "Isaiah 54:15",
+          "words": "will fall before you.",
+          "mark": "B'"
+        }
+      ],
+      "pairs": [
+        [
+          "attacks",
+          "assails"
+        ]
+      ],
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) takes the opening word as making the first clause a condition, says the parallel clause is a second condition of the same kind, and gives each its answer: first that the attack is without and against God's will, then that the attacker will fall against Jerusalem.",
+      "limit": "In Hebrew the second condition is put as a question; it is still a condition like the first, and it stands parallel to it.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 54:15",
+          "quote": "הן ( Isa 54:15 ), when pointing to any transaction as possible ... acquires almost the significance of a conditional particle ... The equally hypothetical parallel clause is clothed in the form of an interrogative. ... The first apodosis is this: \"but it takes place entirely away from me,\" i.e., without and against my will; ... The second apodosis is, \"he will fall upon (or against) thee,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-55-3-same",
       "kind": "parallelism",
       "form": "same",
@@ -5679,6 +5812,44 @@
           "quote": "Incline your ear, and come unto me; Hearken, and your soul shall live. Isaiah, lv. 3. In the foregoing examples may be observed the different degrees of Synonymous Parallelism. The Parallel Lines sometimes consist of three or more Synonymous terms; sometimes of two",
           "read": "the 1795 printing, in the scan at archive.org/details/isaiahnewtransla01lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-55-4-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 55:4",
+      "strength": "some interpreters",
+      "short": "A witness, then a leader and commander",
+      "about": "The two lines describe one office. Set beside leader and commander, the witness to the nations is one who testifies for God and is therefore given to guide and teach the peoples.",
+      "lines": [
+        {
+          "ref": "Isaiah 55:4",
+          "words": "Behold, I have made him a witness to the nations,",
+          "key": "witness"
+        },
+        {
+          "ref": "Isaiah 55:4",
+          "words": "a leader and commander of the peoples.",
+          "key": "leader"
+        }
+      ],
+      "pairs": [
+        [
+          "witness",
+          "leader"
+        ]
+      ],
+      "evidence": "Albert Barnes (Barnes' Notes) says the Hebrew word for witness is used also of a chief or commander, and that the parallel line requires it to be read that way here: one who bore solemn testimony for God, and was therefore appointed instructor, guide and teacher of the peoples.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 55:4",
+          "quote": "The Hebrew word (עד ‛ēd) means properly \"a witness\" ... then a prince, chief, lawgiver, commander. ... The parallelism requires us to understand it in this sense here - as one who stood forth to bear solemn testimony in regard to God to his law, and claims, and plans; and one who, therefore, was designated to be the instructor, guide, and teacher of people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -5746,6 +5917,51 @@
       ]
     },
     {
+      "id": "isaiah-56-1-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 56:1",
+      "strength": "commonly held",
+      "short": "Salvation coming, righteousness revealed",
+      "about": "The second line says the first again in other words: the salvation God brings near is His righteousness revealed, a righteousness that brings salvation.",
+      "lines": [
+        {
+          "ref": "Isaiah 56:1",
+          "words": "for My salvation is coming soon,",
+          "key": "salvation"
+        },
+        {
+          "ref": "Isaiah 56:1",
+          "words": "and My righteousness will be revealed.",
+          "key": "righteousness"
+        }
+      ],
+      "pairs": [
+        [
+          "salvation",
+          "righteousness"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says righteousness answers to salvation in the parallel line, and so means the righteousness that brings salvation. Matthew Poole says the righteousness is the same thing he has called salvation, named so because it plainly shows God's righteousness in keeping His promises.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 56:1",
+          "quote": "righteousness--answering to \"salvation\" in the parallel clause; therefore it means righteousness which bringeth salvation ( Isa 46:13 ; Rom 3:25-26 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "poole",
+          "on": "Isaiah 56:1",
+          "quote": "My righteousness: the same thing which he now called salvation, and here calleth his righteousness, because it is an evident demonstration of God’s righteousness, as in the fulfilling of his promises, so in the punishment of sin",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/isaiah/56.htm",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-56-3-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -5791,6 +6007,174 @@
           "quote": "Here we have the sons of the stranger, in a. and a.; the eunuchs in b. and b. … Two kinds of persons are set before us in a. and b.; the son of the stranger in a., the eunuch in b. Reading on, we find a promise first given to the latter",
           "read": "the 1825 printing, in the scan at archive.org/details/akeytobookpsalm00boysgoog",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-56-9-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 56:9",
+      "strength": "some interpreters",
+      "short": "Beasts of the field, beasts of the forest",
+      "about": "The second line calls the same beasts again in other words, beasts of the field and beasts of the forest, and it moves the call a step on, from coming near to eating greedily.",
+      "lines": [
+        {
+          "ref": "Isaiah 56:9",
+          "words": "Come, all you beasts of the field;",
+          "key": "field"
+        },
+        {
+          "ref": "Isaiah 56:9",
+          "words": "eat greedily, all you beasts of the forest.",
+          "key": "forest"
+        }
+      ],
+      "pairs": [
+        [
+          "field",
+          "forest"
+        ],
+        [
+          "Come",
+          "eat greedily"
+        ]
+      ],
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) rejects the reading in which the beasts of the field devour those of the forest, takes the beasts of the forest as a second call answering to the beasts of the field, and says the parallel in this verse is both synonymous and progressive.",
+      "limit": "The Hebrew accents as printed have the beasts of the field devour those of the forest; the note follows the reading in which both lines call the beasts to come.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 56:9",
+          "quote": "According to the accentuation before us ... the beasts of the field are summoned to devour the beasts in the forest. This accentuation, however, is false ... But there remains another view, according to which ביער כל־חיתו is a second vocative answering to שׂדי כל־חיתו. ... The parallel in Isa 56:9 is both synonymous and progressive.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-57-5-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 57:5",
+      "strength": "some interpreters",
+      "short": "Among the oaks, under every luxuriant tree",
+      "about": "The second line takes up the first in other words. The oaks among which the people burned with lust are named again as every luxuriant tree, so the charge widens from the oaks to every tree, each one the haunt of some false god.",
+      "lines": [
+        {
+          "ref": "Isaiah 57:5",
+          "words": "who burn with lust among the oaks,",
+          "key": "oaks"
+        },
+        {
+          "ref": "Isaiah 57:5",
+          "words": "under every luxuriant tree,",
+          "key": "tree"
+        }
+      ],
+      "pairs": [
+        [
+          "oaks",
+          "tree"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the word for the oaks, elim, can also mean gods, but in Isaiah it always names a tree, the terebinth.",
+        "strong": [
+          "H0352"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) takes the word as terebinths, the sense in which Isaiah always uses it, and says the next words, under every green tree, simply restate the words with the terebinths: with the terebinths, yea, under every green tree, one tree the abode of one deity and another of another.",
+      "limit": "In Hebrew the word rendered oaks can also mean gods; the two lines answer each other in this way only if it names trees.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 57:5",
+          "quote": "'Elı̄m signifies either gods or terebinths. ... Isaiah always uses the word as the name of a tree ... The following expression, \"under every green tree,\" is simply a permutative of the words \"with the terebinths\" in the sense of \"with the terebinths, yea, under every green tree\" ... one tree being regarded as the abode and favourite of this deity, and another of that",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-57-16-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 57:16",
+      "strength": "some interpreters",
+      "short": "The spirit of man, the breath of those I made",
+      "about": "The second clause says the first again. The spirit that would grow weak before God is the spirit that came from Him, and so it answers to the breath of those He has made. God will not accuse His people forever, for that would crush the life He gave; He means to chasten them, not destroy them.",
+      "lines": [
+        {
+          "ref": "Isaiah 57:16",
+          "words": "for then the spirit of man would grow weak before Me,",
+          "key": "spirit"
+        },
+        {
+          "ref": "Isaiah 57:16",
+          "words": "with the breath of those I have made.",
+          "key": "breath"
+        }
+      ],
+      "pairs": [
+        [
+          "spirit",
+          "breath"
+        ],
+        [
+          "before Me",
+          "I have made"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says God will not contend forever, since the human spirit would be crushed and His aim is to chasten, not destroy, and that the spirit before Me means the human spirit that went forth from God, answering to which I have made in the parallel clause.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 57:16",
+          "quote": "God \"will not contend for ever\" with His people, for their human spirit would thereby be utterly crushed, whereas God's object is to chasten, not to destroy them ... spirit . . . before me--that is, the human spirit which went forth from Me ( Num 16:22 ), answering to \"which I have made\" in the parallel clause.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-58-14-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 58:14",
+      "strength": "some interpreters",
+      "short": "The heights of the land, the heritage of Jacob",
+      "about": "The second line explains the first. The heights of the land can be read as the hill country of Judea, so that to ride on them is to be brought back to their own land, and the heritage of Jacob in the next line says the same: both lines promise God's people the land given to Jacob.",
+      "lines": [
+        {
+          "ref": "Isaiah 58:14",
+          "words": "and I will make you ride on the heights of the land",
+          "key": "heights"
+        },
+        {
+          "ref": "Isaiah 58:14",
+          "words": "and feed you with the heritage of your father Jacob.",
+          "key": "heritage"
+        }
+      ],
+      "pairs": [
+        [
+          "land",
+          "heritage"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) gives the reading that, since Judea was a land of hills, the words mean God will restore them to their own land, and says the parallel words, heritage of Jacob, confirm it.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 58:14",
+          "quote": "ride upon . . . high places-- ... Judea was a land of hills; the idea thus is, \"I will restore thee to thine own land\" [CALVIN]. The parallel words, \"heritage of Jacob,\" confirm this",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -5886,6 +6270,101 @@
       ]
     },
     {
+      "id": "isaiah-59-9-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Isaiah 59:9-11",
+      "strength": "some interpreters",
+      "short": "Justice far from us, at the start and the end",
+      "about": "The lament opens with justice far from us and righteousness out of reach, and it closes on the same thought: they hope for justice and find none, and salvation is far from us. The words that begin the passage come back at its end and frame the groping in between.",
+      "lines": [
+        {
+          "ref": "Isaiah 59:9",
+          "words": "Therefore justice is far from us, and righteousness does not reach us.",
+          "key": "justice"
+        },
+        {
+          "ref": "Isaiah 59:11",
+          "words": "We hope for justice, but find none, for salvation, but it is far from us.",
+          "key": "justice"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew verse 9 sets the word for far before justice, and verse 11 names justice first and ends with far, so the thought comes back in reverse order.",
+        "strong": [
+          "H7368",
+          "H4941"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch), giving verses 9 to 11 as one group, says that at its end the thought with which it sets out, right far from us and righteousness not overtaking us, is repeated palindromically: we hope for right and it comes not, salvation remains far off.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 59:9-11",
+          "quote": "\"Therefore right remains far from us, and righteousness does not overtake us; ... we hope for right, and it cometh not; for salvation - it remaineth far off from us.\" At the end of this group of verses, again, the thought with which it sets out is palindromically repeated.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-59-10-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 59:10",
+      "strength": "commonly held",
+      "short": "At midday as in twilight, among the vigorous as dead",
+      "about": "The last line answers the one before it in the same way. Each sets an opposite inside itself, midday against twilight and the vigorous against the dead, so both say one thing: in full daylight and among the healthy, the people stumble as in the dark and are like the dead.",
+      "lines": [
+        {
+          "ref": "Isaiah 59:10",
+          "words": "We stumble at midday as in the twilight;",
+          "key": "midday"
+        },
+        {
+          "ref": "Isaiah 59:10",
+          "words": "among the vigorous we are like the dead.",
+          "key": "vigorous"
+        }
+      ],
+      "pairs": [
+        [
+          "midday",
+          "vigorous"
+        ],
+        [
+          "twilight",
+          "dead"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the word for the vigorous, ashmannim, comes from a root meaning to be fat: the well fed, full of health.",
+        "strong": [
+          "H0820"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) infers from the parallelism with stumbling at noon as in darkness that the word for the vigorous must be the opposite of the dead, and reads it as the fat ones who live merrily. E. H. Plumptre (Ellicott's Commentary) prefers among those full of life, as giving an antithesis like that of the other clauses.",
+      "limit": "The Hebrew word rendered among the vigorous is read in more than one way, and some render it in desolate places; the lines answer each other this way only when it names something full of life.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 59:9-11",
+          "quote": "In the lamentation which follows, \"we stumble in the light of noon-day ... as if it were darkness, and בּאשׁמנּים, as if we were dead men,\" we may infer from the parallelism that since בּאשׁמנּים must express some antithesis to כּמּתים, ... The true meaning therefore is, \"we stumble (reel about) among fat ones, or those who lead a merry life,\" as if we were dead.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 59:10",
+          "quote": "We are in desolate places... — Many critics render, (1) among those full of life, or (2) in luxuriant fields, of which (1) is preferable, as giving an antithesis like that of the other clauses.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-60-1-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -5959,6 +6438,297 @@
       ]
     },
     {
+      "id": "isaiah-61-4-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Isaiah 61:4",
+      "strength": "some interpreters",
+      "short": "Ruins and desolation, then ruins and desolation",
+      "about": "Four lines take turns, the first answering the third and the second the fourth. The first and third name ruins to be rebuilt: the ancient ruins, then the ruined cities. The second and fourth name long desolation: places long devastated, then the desolations of many generations.",
+      "lines": [
+        {
+          "ref": "Isaiah 61:4",
+          "words": "They will rebuild the ancient ruins;",
+          "mark": "A",
+          "key": "ruins"
+        },
+        {
+          "ref": "Isaiah 61:4",
+          "words": "they will restore the places long devastated;",
+          "mark": "B",
+          "key": "devastated"
+        },
+        {
+          "ref": "Isaiah 61:4",
+          "words": "they will renew the ruined cities,",
+          "mark": "A'",
+          "key": "ruined"
+        },
+        {
+          "ref": "Isaiah 61:4",
+          "words": "the desolations of many generations.",
+          "mark": "B'",
+          "key": "desolations"
+        }
+      ],
+      "evidence": "E. W. Bullinger gives this verse under Parallelism, Complex, Alternate, and letters its four lines a, b, a, b: the a lines tell of building the old wastes and repairing the waste cities, the b lines of the desolations.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 61:4",
+          "at": "Complex Parallelism, Alternate, p. 355",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/355/mode/1up",
+          "quote": "a “And they shall build the old wastes, b They shall raise up the former desolations, a and they shall repair the waste cities, b The desolations of many generations.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-61-10-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 61:10",
+      "strength": "some interpreters",
+      "short": "Rejoice in the LORD, exult in my God",
+      "about": "The second line says the first again in other words. To exult in my God is to rejoice greatly in the LORD: the wording changes, but the joy is the same.",
+      "lines": [
+        {
+          "ref": "Isaiah 61:10",
+          "words": "I will rejoice greatly in the LORD,"
+        },
+        {
+          "ref": "Isaiah 61:10",
+          "words": "my soul will exult in my God;"
+        }
+      ],
+      "pairs": [
+        [
+          "rejoice",
+          "exult"
+        ],
+        [
+          "LORD",
+          "God"
+        ]
+      ],
+      "evidence": "Joseph Benson, on this verse, says the wording of the second clause is varied but its sense is the same as that of the first. He hears the church speaking, thankful for the promises before it.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Isaiah 61:10",
+          "quote": "I will greatly rejoice in the Lord This is spoken in the person of the church, wherein she thankfully acknowledges God's kindness to her in the fore-mentioned promises. My soul shall be joyful in my God The expression here is varied, but the sense is the same with that in the former clause.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-62-1-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 62:1",
+      "strength": "some interpreters",
+      "short": "Her righteousness, her salvation, shining out",
+      "about": "The second line says the first again in other words: her salvation answers to her righteousness, each shining out like a light. Her righteousness can be read as not her own but reckoned to her, restoring her to God's favor, and that is why salvation can answer to it.",
+      "lines": [
+        {
+          "ref": "Isaiah 62:1",
+          "words": "until her righteousness shines like a bright light,",
+          "key": "righteousness"
+        },
+        {
+          "ref": "Isaiah 62:1",
+          "words": "her salvation like a blazing torch.",
+          "key": "salvation"
+        }
+      ],
+      "pairs": [
+        [
+          "a bright light",
+          "a blazing torch"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown), on this verse, takes her righteousness as not her own but reckoned to her, for her restoration to God's favor, and says that is why salvation answers to it in the parallel line.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 62:1",
+          "quote": "righteousness thereof--not its own inherently, but imputed to it, for its restoration to God's favor: hence \"salvation\" answers to it in the parallelism.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-62-12-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 62:12",
+      "strength": "some interpreters",
+      "short": "“Sought Out,” “A City Not Forsaken”",
+      "about": "The second name says the first again in other words. Sought Out can be read as sought after and prized by the LORD, and so not forsaken: no longer abandoned but loved, as a wife is. Verse 4 gives the same picture: No longer will you be called Forsaken.",
+      "lines": [
+        {
+          "ref": "Isaiah 62:12",
+          "words": "and you will be called Sought Out,"
+        },
+        {
+          "ref": "Isaiah 62:12",
+          "words": "A City Not Forsaken."
+        }
+      ],
+      "pairs": [
+        [
+          "Sought Out",
+          "Not Forsaken"
+        ]
+      ],
+      "refs": [
+        "Isaiah 62:4"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown), on this verse, takes Sought Out as sought after and highly prized by the LORD, answering to Not Forsaken in the parallel clause: no longer abandoned but loved, an image from a wife, as in verse 4.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 62:12",
+          "quote": "Sought out--Sought after and highly prized by Jehovah; answering to \"not forsaken\" in the parallel clause; no longer abandoned, but loved; image from a wife ( Isa 62:4 ; Jer 30:14 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-64-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Isaiah 64:1-3",
+      "strength": "widely agreed",
+      "short": "Verses 1 to 3 open and close on quaking mountains",
+      "about": "Verses 1 to 3 begin and end with the same words: God coming down, and the mountains quaking at His presence. The close takes up the opening words again, rounding off the whole and giving it weight.",
+      "lines": [
+        {
+          "ref": "Isaiah 64:1",
+          "words": "and come down",
+          "key": "come down"
+        },
+        {
+          "ref": "Isaiah 64:1",
+          "words": "so that mountains would quake at Your presence",
+          "key": "quake"
+        },
+        {
+          "ref": "Isaiah 64:3",
+          "words": "You came down, and the mountains trembled at Your presence",
+          "key": "trembled"
+        }
+      ],
+      "pairs": [
+        [
+          "come down",
+          "came down"
+        ],
+        [
+          "quake",
+          "trembled"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the closing words of verse 3 are the same four words that end verse 1: You came down, at Your presence, mountains quaked. The English varies them, but the Hebrew repeats them exactly.",
+        "strong": [
+          "H3381",
+          "H6440",
+          "H2022",
+          "H2151"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) sees the clause about the mountains shaking at God's presence taken up again from verse 1, so that verses 1 to 3 form one period rounded off on itself. A. R. Fausset (Jamieson, Fausset and Brown) says the words are repeated from verse 1. E. H. Plumptre (Ellicott's Commentary) judges the repetition intended, to emphasise what was said before.",
+      "limit": "Writers differ on whether the closing words still carry the wish or look back on what God once did, as at Sinai.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 64:1-3",
+          "quote": "And now nothing remains but to recognise the resumption of Isa 63:19 ( Isa 64:1 ) in the clause \"The mountains shake at Thy presence,\" in which case Isaiah 63:19b-64:2 ( Isa 64:1-3 ) forms a grand period rounded off palindromically after Isaiah's peculiar style.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 64:3",
+          "quote": "mountains flowed--Repeated from Isa 64:1 ; they pray God to do the very same things for Israel now as in former ages.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 64:3",
+          "quote": "The latter clause, “thou camest down ... ” is supposed by some critics to be an accidental repetition from Isa 64:1 . By others it is taken as an intentional repetition, emphasising the previous assertion, after the manner of Hebrew poetry. The latter view seems to have most in its favour.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-64-10-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Isaiah 64:10",
+      "strength": "commonly held",
+      "short": "Holy cities a wilderness, and even Zion",
+      "about": "The second line carries the first further. Not only have the holy cities become a wilderness; Zion and Jerusalem, the chief city itself, have met the same fate.",
+      "lines": [
+        {
+          "ref": "Isaiah 64:10",
+          "words": "Your holy cities have become a wilderness",
+          "key": "holy cities"
+        },
+        {
+          "ref": "Isaiah 64:10",
+          "words": "Zion has become a wasteland and Jerusalem a desolation",
+          "key": "Zion"
+        }
+      ],
+      "pairs": [
+        [
+          "holy cities",
+          "Zion"
+        ],
+        [
+          "wilderness",
+          "wasteland"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the same word stands in both lines, rendered wilderness and then wasteland, so Zion is said to share the very fate of the other cities.",
+        "strong": [
+          "H4057"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says Jerusalem is named as the most prominent of the holy cities, and the word for wilderness is repeated to show that the same fate had fallen on Zion and Jerusalem as on the rest. Matthew Henry says it was not only the smaller cities that were left a wilderness, but even Zion, the city of David itself.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 64:10",
+          "quote": "Jerusalem by itself could not possibly be called \"cities\" ... It is merely mentioned by name as the most prominent of the many cities which were all \"holy cities,\" ... The word midbâr ... is repeated, for the purpose of showing that the same fate had fallen upon Zion-Jerusalem as upon the rest of the cities of the land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 64:6-12",
+          "quote": "Nor was it only the smaller cities that were thus left as a wilderness unfrequented, but even \"Zion is a wilderness; the city of David itself lies in ruins; Jerusalem, that was beautiful for situation and the joy of the whole earth, is now deformed, and has become the scorn and scandal of the whole earth; that noble city is a desolation, a heap of rubbish.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-65-13-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -6004,6 +6774,319 @@
           "quote": "The blessedness of those that serve God, and the woeful condition of those that rebel against him, are here set the one over—against the other, that they may serve as a foil to each other",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-65-21-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Isaiah 65:21-22",
+      "strength": "some interpreters",
+      "short": "Houses and vineyards, then houses and vineyards",
+      "about": "Four lines take turns. The first and third speak of houses: they will build and dwell in them, and no longer build for others to inhabit. The second and fourth speak of vineyards: they will plant and eat, and no longer plant for others to eat. The first pair is positive, the second negative.",
+      "lines": [
+        {
+          "ref": "Isaiah 65:21",
+          "words": "They will build houses and dwell in them",
+          "mark": "A",
+          "key": "houses"
+        },
+        {
+          "ref": "Isaiah 65:21",
+          "words": "they will plant vineyards and eat their fruit",
+          "mark": "B",
+          "key": "vineyards"
+        },
+        {
+          "ref": "Isaiah 65:22",
+          "words": "No longer will they build houses for others to inhabit",
+          "mark": "A'",
+          "key": "houses"
+        },
+        {
+          "ref": "Isaiah 65:22",
+          "words": "nor plant for others to eat",
+          "mark": "B'",
+          "key": "plant"
+        }
+      ],
+      "evidence": "E. W. Bullinger, under Repeated Alternation, says these verses may be arranged in four longer alternate lines: houses and vineyards said positively, then houses and vineyards said negatively.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 65:21-22",
+          "at": "Complex Parallelism, Repeated Alternation, p. 355",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/355/mode/1up",
+          "quote": "Or, these may be arranged in four longer alternate lines, thus:- Positive. a Houses (they shall build ), b Vineyards (they shall plant ). Negative. a Houses (they shall not build ), b Vineyards (they shall not plant ). Where the first two lines are positive and the last negative.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-65-23-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Isaiah 65:23",
+      "strength": "some interpreters",
+      "short": "Their labor and their children, both blessed",
+      "about": "Four lines take turns. The first two promise that their labor will not be in vain and their children not doomed to disaster. The last two give the reason in the same order: the LORD's blessing rests on their labor, and their descendants stay with them, not lost to an early death.",
+      "lines": [
+        {
+          "ref": "Isaiah 65:23",
+          "words": "They will not labor in vain",
+          "mark": "A",
+          "key": "labor"
+        },
+        {
+          "ref": "Isaiah 65:23",
+          "words": "or bear children doomed to disaster",
+          "mark": "B",
+          "key": "children"
+        },
+        {
+          "ref": "Isaiah 65:23",
+          "words": "for they will be a people blessed by the LORD",
+          "mark": "A'",
+          "key": "blessed"
+        },
+        {
+          "ref": "Isaiah 65:23",
+          "words": "they and their descendants with them",
+          "mark": "B'",
+          "key": "descendants"
+        }
+      ],
+      "pairs": [
+        [
+          "children",
+          "descendants"
+        ]
+      ],
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the two clauses of the reason stand in a reciprocal relation to the two clauses of the promise: they are a family blessed of God, on whose labour His blessing rests, and their offspring stay with them, not lost to them by early death.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 65:21-23",
+          "quote": "The two clauses of the explanation which follows stand in a reciprocal relation to the two clauses of the previous promise. They are a family of the blessed of God, upon whose labour the blessing of God rests, and their offspring are with them, without being lost to them by premature death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-66-3-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 66:3",
+      "strength": "some interpreters",
+      "short": "Four acts of worship, each like an abomination",
+      "about": "Four lines are built alike and each pictures the same truth: slaughtering an ox is like slaying a man, a lamb like a dog, grain like pig's blood, incense like blessing an idol. The repetition presses home that a hypocrite's worship is, act by act, as hateful to God as idolatry.",
+      "lines": [
+        {
+          "ref": "Isaiah 66:3",
+          "words": "Whoever slaughters an ox is like one who slays a man",
+          "key": "ox"
+        },
+        {
+          "ref": "Isaiah 66:3",
+          "words": "whoever sacrifices a lamb is like one who breaks a dog’s neck",
+          "key": "lamb"
+        },
+        {
+          "ref": "Isaiah 66:3",
+          "words": "whoever presents a grain offering is like one who offers pig’s blood",
+          "key": "grain offering"
+        },
+        {
+          "ref": "Isaiah 66:3",
+          "words": "whoever offers frankincense is like one who blesses an idol",
+          "key": "frankincense"
+        }
+      ],
+      "evidence": "E. H. Plumptre (Ellicott's Commentary) says the truth of the verse before is pressed home by repetition, each clause giving a distinct picture of it, and that each act of the hypocrite's worship is as an idolatrous abomination.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Isaiah 66:3",
+          "quote": "The truth of the previous verse is emphasised by iteration, each clause presenting a distinct illustration of it. ... Each act of the hypocrite’s worship is as an idolatrous abomination.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-66-3-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Isaiah 66:3-4",
+      "strength": "some interpreters",
+      "short": "Delight and choose, then choose and delight",
+      "about": "Words go out and come back in reverse order. They delighted in their abominations, so God will choose; He called and spoke with no answer; they chose what did not delight Him. Delighting answers delighting and choosing answers choosing, with the reason for each at the centre.",
+      "lines": [
+        {
+          "ref": "Isaiah 66:3",
+          "words": "and delighted in their abominations",
+          "mark": "A",
+          "key": "delighted"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "words": "So I will choose their punishment and I will bring terror upon them",
+          "mark": "B",
+          "key": "choose"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "words": "because I called and no one answered",
+          "mark": "C",
+          "key": "called"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "words": "I spoke and no one listened",
+          "mark": "C'",
+          "key": "spoke"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "words": "and chose that",
+          "mark": "B'",
+          "key": "chose"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "words": "in which I did not delight",
+          "mark": "A'",
+          "key": "delight"
+        }
+      ],
+      "pairs": [
+        [
+          "delighted",
+          "delight"
+        ],
+        [
+          "choose",
+          "chose"
+        ]
+      ],
+      "evidence": "E. W. Bullinger says the structure of the passage exhibits Epanodos or Chiasmos, and sets it out with delighting in the first and last lines, choosing in the second and fifth, and in the two lines between them the reason given for each.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 66:3-4",
+          "at": "Ploce, or Word-Folding, pp. 288-289",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/288/mode/1up",
+          "quote": "Here, the words of Jehovah are emphasized and solemnised by the structure of the passage which exhibits Epanodos or Chiasmos ... Here, in “a” and “ a ,” we have delighting: in “b” and “ b ,” the choosing: while, in “c” and “ c ,” we have the reason given for each.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-66-4-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 66:4",
+      "strength": "commonly held",
+      "short": "Their punishment, and the terror they dreaded",
+      "about": "The second line says the first again in other words: the punishment God will choose for them is the terror He will bring upon them, the very thing they dreaded.",
+      "lines": [
+        {
+          "ref": "Isaiah 66:4",
+          "words": "So I will choose their punishment",
+          "key": "punishment"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "words": "and I will bring terror upon them",
+          "key": "terror"
+        }
+      ],
+      "pairs": [
+        [
+          "punishment",
+          "terror"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the word rendered punishment can mean vexations or calamities; set beside the word for terror in the next line, it is read as calamity, the thing they dreaded.",
+        "strong": [
+          "H8586",
+          "H4035"
+        ]
+      },
+      "evidence": "Albert Barnes says the word means calamity or punishment here, since the parallel line requires something answering to fear, the thing dreaded. A. R. Fausset (Jamieson, Fausset and Brown) says the Hebrew means vexations or calamities, as the parallel with fears requires.",
+      "limit": "Some versions render the first word delusions; read beside terror, it is taken as calamity.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 66:4",
+          "quote": "It is not used in the sense of delusions, or devices; and evidently here means the same as calamity or punishment. ... The parallelism requires us to understand it of calamity, or something answering to 'fear,' or that which was dreaded; and the sense undoubtedly is, that God would choose out for them the kind of punishment which would be expressive of his sense of the evil of their conduct.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 66:4",
+          "quote": "However, the Hebrew means rather \"vexations,\" \"calamities,\" which also the parallelism to \"fears\" requires; \"choose their calamities\" means, \"choose the calamities which they thought to escape by their own ways.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-66-8-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Isaiah 66:8",
+      "strength": "commonly held",
+      "short": "A country born in a day, a nation in an instant",
+      "about": "The second question asks the first again in other words: a country born in a day is a nation delivered in an instant, since the country stands for the people in it. Both describe the children Zion bears all at once.",
+      "lines": [
+        {
+          "ref": "Isaiah 66:8",
+          "words": "Can a country be born in a day"
+        },
+        {
+          "ref": "Isaiah 66:8",
+          "words": "or a nation be delivered in an instant?"
+        }
+      ],
+      "pairs": [
+        [
+          "country",
+          "nation"
+        ],
+        [
+          "day",
+          "instant"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) prefers, to suit the parallelism, to read the first question as a country, put for the people in it, brought forth in one day. Franz Delitzsch (Keil and Delitzsch) takes the land as the people of a whole land, and says the child Zion bears is a whole land full of men, an entire nation.",
+      "limit": "Some read the first question of the earth, which brings forth its produce slowly and never in one day, not of a country born.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 66:8",
+          "quote": "earth--rather, to suit the parallelism, \"is a country (put for the people in it) brought forth in one day?\" [LOWTH]. In English Version it means, The earth brings forth its productions gradually, not in one day ( Mar 4:28 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 66:7-9",
+          "quote": "This boy, of whom she is delivered with such marvellous rapidity, is a whole land full of men, an entire nation. ... is a land brought to the birth ... i.e., the population of a whole land (as in Jdg 18:30 ), and that in one day, or a nation born all at once",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     }

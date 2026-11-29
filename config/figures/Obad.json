@@ -48,6 +48,315 @@
           "retrieved": "2026-11-07"
         }
       ]
+    },
+    {
+      "id": "obadiah-1-7-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Obadiah 1:7",
+      "strength": "some interpreters",
+      "short": "Allies, then friends, then those who eat your bread",
+      "about": "Three lines climb. Each names Edom's allies more closely than the last: men allied with it, then men at peace with it, then those who eat its bread. So the betrayal grows more bitter as it comes from closer friends.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:7",
+          "words": "All the men allied with you will drive you to the border;",
+          "key": "allied"
+        },
+        {
+          "ref": "Obadiah 1:7",
+          "words": "the men at peace with you will deceive and overpower you.",
+          "key": "at peace"
+        },
+        {
+          "ref": "Obadiah 1:7",
+          "words": "Those who eat your bread will set a trap for you",
+          "key": "eat your bread"
+        }
+      ],
+      "pairs": [
+        [
+          "allied",
+          "at peace"
+        ],
+        [
+          "at peace",
+          "eat your bread"
+        ]
+      ],
+      "evidence": "E. B. Pusey (Barnes' Notes) says the three lines describe one class, Edom's allies, but the description heightens as it goes: confederates, then friends, then familiar friends who had eaten their bread; and he notes that destruction is more bitter when friends aid in it.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Obadiah 1:7",
+          "quote": "Destruction is more bitter, when friends aid in it. ... Obadiah's description relates to one and the same class, the allies of Edom; but it heightens as it goes on; not confederates only, but those confederates, friends; not friends only, but friends indebted to them, familiar friends; those joined to them through that tie, so respected in the East, in that they had eaten of their bread.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-12-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Obadiah 1:12",
+      "strength": "commonly held",
+      "short": "Gloat, rejoice, boast: each warning a step further",
+      "about": "Three warnings climb step by step. Edom is not to gloat over its brother's misfortune, nor rejoice over Judah, nor boast proudly against them: from looking on with pleasure, to open joy, to mocking words. Each line is built alike, ending with the day of Judah's trouble.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:12",
+          "words": "But you should not gloat in that day, your brother’s day of misfortune,",
+          "key": "gloat"
+        },
+        {
+          "ref": "Obadiah 1:12",
+          "words": "nor rejoice over the people of Judah in the day of their destruction,",
+          "key": "rejoice"
+        },
+        {
+          "ref": "Obadiah 1:12",
+          "words": "nor boast proudly in the day of their distress.",
+          "key": "boast proudly"
+        }
+      ],
+      "pairs": [
+        [
+          "gloat",
+          "rejoice"
+        ],
+        [
+          "rejoice",
+          "boast proudly"
+        ]
+      ],
+      "refs": [
+        "Obadiah 1:13-14"
+      ],
+      "original": {
+        "note": "In Hebrew the three verbs are to look on, to rejoice, and to make the mouth great; the BSB gives them as gloat, rejoice and boast proudly.",
+        "strong": [
+          "H7200",
+          "H8055",
+          "H1431"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the three clauses warn against malicious joy in a graduated form: looking on with pleasure says less than rejoicing, and making the mouth large, like boasting, a gesture of contempt and derision, is stronger still. E. B. Pusey (Barnes' Notes) traces the warnings from look to word to act, in the order the sins would be committed.",
+      "limit": "The climb goes on in the next two verses, from words to deeds; this note marks only its first three steps.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:12",
+          "quote": "The three clauses of Oba 1:12 contain a warning in a graduated form against malicious pleasure. ראה with ב, to look at anything with pleasure, to take delight in it, affirms less than שׂמח ב, to rejoice, to proclaim one's joy without reserve. הגדּיל פּה, to make the mouth large, is stronger still, like הגדּיל בּפה, to boast ... a gesture indicating contempt and derision.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Obadiah 1:12-14",
+          "quote": "He dehorts them from malicious rejoicing at their brother's fall, first in look, then in word, then in act, in covetous participation of the spoil, and lastly in murder. ... The prophet beholds the whole course of sin and persecution, and warns them against it, in the order, in which, if committed, they would commit it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-17-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Obadiah 1:17-21",
+      "strength": "some interpreters",
+      "short": "Zion and holiness, then Zion and the LORD's reign",
+      "about": "The promise of deliverance begins and ends on Mount Zion, and its lines answer in turn. Deliverance on Mount Zion is answered by deliverers going up Mount Zion; Zion made holy is answered by the kingdom belonging to the LORD. The prophecy ends where its promise began.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:17",
+          "words": "But on Mount Zion there will be deliverance,",
+          "mark": "A",
+          "key": "deliverance"
+        },
+        {
+          "ref": "Obadiah 1:17",
+          "words": "and it will be holy,",
+          "mark": "B",
+          "key": "holy"
+        },
+        {
+          "ref": "Obadiah 1:21",
+          "words": "The deliverers will ascend Mount Zion",
+          "mark": "A'",
+          "key": "deliverers"
+        },
+        {
+          "ref": "Obadiah 1:21",
+          "words": "And the kingdom will belong to the LORD.",
+          "mark": "B'",
+          "key": "kingdom"
+        }
+      ],
+      "pairs": [
+        [
+          "deliverance",
+          "deliverers"
+        ],
+        [
+          "holy",
+          "kingdom"
+        ]
+      ],
+      "evidence": "E. B. Pusey (Barnes' Notes) says the prophet ends as he began, with Mount Zion: he began with an escaped remnant on Mount Zion and ends with saviours going up on it; he began with holiness and closes with the kingdom being the Lord's.",
+      "limit": "The lines stand four verses apart. The note shows how the close answers the opening, not a pattern in the verses between.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Obadiah 1:21",
+          "quote": "He ends, as he began, with Mount Zion, the \"holy hill,\" where God was pleased to dwell Psa 2:6 ; Psa 68:16 , to reveal Himself. ... He began his prophecy of the deliverance of God's people, \"In Mount Zion shall be an escaped remnant;\" he ends, \"saviors shall ascend on Mount Zion:\" he began, \"it shall be\" holiness;\" he closes, \"and the kingdom shall be the Lord's.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-19-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Obadiah 1:19",
+      "strength": "widely agreed",
+      "short": "Four lines, four lands: borders spread on all sides",
+      "about": "The four lines are built alike: in each, one part of the people takes one land. Those from the Negev take the mountains of Esau, those from the foothills the Philistines' land; then come the fields of Ephraim and Samaria, and Benjamin takes Gilead. Line by line the borders spread out on every side.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:19",
+          "words": "Those from the Negev will possess the mountains of Esau;",
+          "key": "Negev"
+        },
+        {
+          "ref": "Obadiah 1:19",
+          "words": "those from the foothills will possess the land of the Philistines.",
+          "key": "foothills"
+        },
+        {
+          "ref": "Obadiah 1:19",
+          "words": "They will occupy the fields of Ephraim and Samaria,",
+          "key": "Ephraim"
+        },
+        {
+          "ref": "Obadiah 1:19",
+          "words": "and Benjamin will possess Gilead.",
+          "key": "Benjamin"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the clauses run parallel, each part of Judah assigned its own district, so the nation spreads to all four quarters. Adam Clarke places the four lands south, west, north and east, and says those who returned would spread everywhere. E. B. Pusey (Barnes' Notes) has Judah take in Edom and Philistia, then follows the lines West, North and beyond the Jordan.",
+      "limit": "Some see this fulfilled after the return from Babylon, others in the growth of God's kingdom under the Messiah. The note claims only how the lines are built.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:19-20",
+          "quote": "the house of Jacob, i.e., the kingdom of Judah, is divided into the Negeb, the Shephelah, and Benjamin, to each of which a special district is assigned, of which it will take possession ... the parallelism of the clauses, according to which one particular portion of territory is assigned to each part ... will extend their territory to all the four quarters of the globe",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Obadiah 1:19",
+          "quote": "In this and the following verse the prophet shows the different districts which should be occupied by the Israelites after their return from Babylon. ... Benjamin shall possess Gilead - Edom lay to the south; the Philistines to the west, Ephraim to the north; and Gilead to the east. Those who returned from Babylon were to extend themselves everywhere.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Obadiah 1:19",
+          "quote": "Obadiah describes Judah, as expanded to its former bounds including Edom and Philistia, and occupying the territory of the ten tribes. ... And \"the plain,\" they on the West, in the great maritime plain, the \"shephelah,\" should spread over the country of the Philistines ... and on the North, over the country of the ten tribes ... to it is assigned the country on the other side Jordan",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-19-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Obadiah 1:19-20",
+      "strength": "some interpreters",
+      "short": "The list of lands begins and ends with the Negev",
+      "about": "The lands God's people will take are listed from those from the Negev to the cities of the Negev. The description comes back to the place where it started, and so is rounded off.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:19",
+          "words": "Those from the Negev",
+          "key": "Negev"
+        },
+        {
+          "ref": "Obadiah 1:20",
+          "words": "will possess the cities of the Negev.",
+          "key": "Negev"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the description is rounded off by its closing mention of the south country, so that it returns to the point from which it started.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:19-20",
+          "quote": "The cities of the south country stand in antithesis to the Canaanites as far as Zarephath in the north ... The description is rounded off by the closing reference to the south country, in which it returns to the point whence it started.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-20-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Obadiah 1:20",
+      "strength": "commonly held",
+      "short": "Two halves built alike: exiles, then their lands",
+      "about": "The verse falls into two matching halves. In each, a body of exiles will possess a region: the first reaches Zarephath in the north, the second the cities of the Negev in the south. Set side by side, the two places can stand for all the lands round about.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:20",
+          "words": "And the exiles of this host of the Israelites will possess the land of the Canaanites as far as Zarephath;",
+          "key": "Zarephath"
+        },
+        {
+          "ref": "Obadiah 1:20",
+          "words": "and the exiles from Jerusalem who are in Sepharad will possess the cities of the Negev.",
+          "key": "Negev"
+        }
+      ],
+      "pairs": [
+        [
+          "Israelites",
+          "Jerusalem"
+        ],
+        [
+          "Zarephath",
+          "Negev"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the corresponding clauses balance, each body of exiles being assigned the region next to it: Israel the Canaanite west, Judah the south. C. F. Keil (Keil and Delitzsch) sets the cities of the south over against the Canaanites as far as Zarephath in the north, the two regions standing for all the countries round Canaan.",
+      "limit": "The two writers differ on who the exiles of this host of the Israelites are: the ten northern tribes, or the people of Judah taken captive in war.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Obadiah 1:20",
+          "quote": "But the corresponding clauses of the parallelism are better balanced in English Version, \"the ten tribes of Israel shall possess the territory of the Canaanites,\" ... \"And the captives of Jerusalem (and Judah) shall possess the southern cities,\" namely, Edom, &c. Each has the region respectively adjoining assigned to it; Israel has the western Canaanite region; Judah, the southern.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:19-20",
+          "quote": "In connection with the gâluth (captivity) of the sons of Israel, the gâluth of Jerusalem is also mentioned ... The cities of the south country stand in antithesis to the Canaanites as far as Zarephath in the north; and these two regions are mentioned synecdochically for all the countries round about Canaan",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
     }
   ]
 }

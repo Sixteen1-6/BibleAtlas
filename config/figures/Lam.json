@@ -50,6 +50,92 @@
       ]
     },
     {
+      "id": "lamentations-1-4-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 1:4",
+      "strength": "some interpreters",
+      "short": "Her priests groan, her maidens grieve",
+      "about": "Two short lines say one grief twice. The priests and the maidens are named together because the lament is over the feasts that have ceased, and both now mourn. Set beside the groaning of the priests, the maidens' word is read as sorrow too.",
+      "lines": [
+        {
+          "ref": "Lamentations 1:4",
+          "words": "her priests groan"
+        },
+        {
+          "ref": "Lamentations 1:4",
+          "words": "her maidens grieve"
+        }
+      ],
+      "pairs": [
+        [
+          "priests",
+          "maidens"
+        ],
+        [
+          "groan",
+          "grieve"
+        ]
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the priests and the maidens are joined here because the lament is over the end of the feasts, and that the maidens' word is one of sorrow over it: reading it as carried captive, after the Septuagint, would not fit the parallel clauses.",
+      "limit": "The old Greek translation reads the maidens as led away; set beside the groaning priests, the word is read here as grief.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:4",
+          "quote": "The reason why the priests and the virgins are here conjoined ... is, that lamentation is made over the cessation of the religious feasts. ... נגות (Niphal of יגה) is used here, as in Zep 2:13 , of sorrow over the cessation of the festivals. Following the arbitrary rendering, ἀγόμενοι, of the lxx, ... \"carried captive.\" ... this rendering does not harmonize with the parallelism of the clauses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-10-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Lamentations 1:10",
+      "strength": "commonly held",
+      "short": "Treasures seized, then the sanctuary entered",
+      "about": "Each line adds to the shame. The enemy has seized her treasures; worse, the nations have entered her sanctuary; and worse still, they are the very people God had forbidden to enter His assembly.",
+      "lines": [
+        {
+          "ref": "Lamentations 1:10",
+          "words": "The adversary has seized all her treasures.",
+          "key": "treasures"
+        },
+        {
+          "ref": "Lamentations 1:10",
+          "words": "For she has seen the nations enter her sanctuary",
+          "key": "sanctuary"
+        },
+        {
+          "ref": "Lamentations 1:10",
+          "words": "those You had forbidden to enter Your assembly.",
+          "key": "forbidden"
+        }
+      ],
+      "evidence": "John Calvin says the indignity grows: the enemy reached for the sacred things, it increased when she saw the heathen enter her sanctuary, and still more because God had forbidden them. C. F. Keil (Keil and Delitzsch) calls the entry the last step in a climax, a sacrilege as nations were not to enter the Lord's assembly, and says the hand over her precious things is not the temple's plundering.",
+      "limit": "Writers differ on whether the treasures are the temple's holy things or all the precious things of the city.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 1:10",
+          "quote": "he says that enemies had stretched forth their hand against all desirable things. ... The enemy, then, had extended his hand against the altar ... against all the sacred vessels. Then this indignity was increased, because Jerusalem saw the heathens entering into her sanctuary ... He still increases the indignity, because God had forbidden the heathens to enter the sanctuary",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:10",
+          "quote": "the enemy's forcing his way into the sanctuary ... as an unheard of act of sacrilege, because גּוים were not to enter even into the קהל of Jahveh. ... the last step in a climax ... spreading his hand over all her precious things, - he hath even forced his way into the sanctuary of the Lord. ... the spreading out of the hands ... cannot be understood of the plundering of the temple.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -82,6 +168,52 @@
           "quote": "it is not only poetical, but alphabetical, all except the 5th chapter, as some of David's psalms are; each verse begins with a several letter in the order of the Hebrew alphabet, the first aleph, the second beth, &c. … which was a help to memory (it being designed that these mournful ditties should be got by heart)",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-6-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 2:6",
+      "strength": "some interpreters",
+      "short": "His tabernacle laid waste, His meeting place gone",
+      "about": "The second line says the first again. The tabernacle laid waste and the place of meeting destroyed are one sanctuary: the first line shows it as the place sacred to God, the second as the place where He showed His gracious presence to His people.",
+      "lines": [
+        {
+          "ref": "Lamentations 2:6",
+          "words": "He has laid waste His tabernacle like a garden booth"
+        },
+        {
+          "ref": "Lamentations 2:6",
+          "words": "He has destroyed His place of meeting"
+        }
+      ],
+      "pairs": [
+        [
+          "laid waste",
+          "destroyed"
+        ],
+        [
+          "tabernacle",
+          "place of meeting"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the place of meeting is mo'ed: the word itself brings out another side of the temple's holiness.",
+        "strong": [
+          "H4150"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the second clause states the same thing and brings out another side of the temple's holiness: in the first member it is a place sacred to God, in the second the place where He shows His gracious presence in Israel.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:6",
+          "quote": "The second clause states the same thing, and merely brings into prominence another aspect of the sanctity of the temple by the employment of the word מועדו. ... In the first member of the verse, the temple is viewed as a place sacred to God; in the second, as the place where He specially manifests His gracious presence in Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -143,6 +275,114 @@
       ]
     },
     {
+      "id": "lamentations-3-58-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 3:58",
+      "strength": "commonly held",
+      "short": "He defends my cause, He redeems my life",
+      "about": "The second line explains the first. The cause the Lord takes up is not a mere lawsuit but the writer's very life, and He defends it by redeeming that life: the One who pleads the cause is also the One who rescues.",
+      "lines": [
+        {
+          "ref": "Lamentations 3:58",
+          "words": "You defend my cause, O Lord"
+        },
+        {
+          "ref": "Lamentations 3:58",
+          "words": "You redeem my life"
+        }
+      ],
+      "pairs": [
+        [
+          "defend",
+          "redeem"
+        ],
+        [
+          "cause",
+          "life"
+        ]
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the causes are not merely lawsuits, as the parallel member, You redeem my life, shows. John Calvin says redeeming the life is the way God pleads: He is such a pleader of our cause that He is also a deliverer.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:56-66",
+          "quote": "\"Thou dost conduct the causes (Ger. Streitsachen) of my soul\" (ריבי נפשׁי), i.e., not merely \"my lawsuits,\" ... This is shown by the parallel member, \"Thou redeemest my life,\" sc. from the destruction which threatens it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:58",
+          "quote": "He adds, Thou hast redeemed my life. It is the way of God’s pleading when he delivers us as it were from death. ... But God is such a pleader of our cause, that he is also a deliverer, for our safety is in his hand.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-61-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 3:61-62",
+      "strength": "widely agreed",
+      "short": "Their insults, then the slander of their lips",
+      "about": "The second verse names again what the Lord has heard, and both hang on the words You have heard. The slander of the assailants answers their insults, and their murmuring may answer their plots.",
+      "lines": [
+        {
+          "ref": "Lamentations 3:61",
+          "words": "O LORD, You have heard their insults, all their plots against me"
+        },
+        {
+          "ref": "Lamentations 3:62",
+          "words": "the slander and murmuring of my assailants against me all day long."
+        }
+      ],
+      "pairs": [
+        [
+          "insults",
+          "slander"
+        ],
+        [
+          "plots",
+          "murmuring"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the slander is literally the lips of the assailants: the lips stand for the words they speak.",
+        "strong": [
+          "H8193"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the lips of the assailants answer their insults and their murmuring answers their plots, the whole verse still hanging on You have heard. E. H. Plumptre (Ellicott's Commentary) says the lips stand for the words they spoke and so are parallel with the insults. John Calvin says that instead of thoughts the verse now names lips: words, not hidden meditations.",
+      "limit": "One reading pairs the slander with the plots instead, as the hidden plans now spoken aloud.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:56-66",
+          "quote": "שׂפתי, \"lips,\" for utterances of the lips; ... שׂפתי קמי corresponds to חרפּתם, and חגיונם to מחשׁבתם, Lam 3:61 ; and the whole of Lam 3:62 still depends on \"Thou hearest,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 3:62",
+          "quote": "The organs of speech are used boldly for the words which they uttered, and so stand parallel with “reproaches” in Lam 3:61 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:62",
+          "quote": "Instead of thoughts, he now mentions lips, or words. The verb הגה, ege means to meditate, when no voice is uttered; but as the noun is connected here with lips, there is no doubt but that the Prophet refers to words, rather than to hidden meditations.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-4-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -182,6 +422,251 @@
           "quote": "Here Jeremiah, following the order of the alphabet the fourth time, deplores the ruin of the city, and the destruction of the priesthood and of the kingdom.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-4-17-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 4:17",
+      "strength": "commonly held",
+      "short": "Looking in vain to a nation that could not save",
+      "about": "The second line says the first again and explains it. The vain help their failing eyes looked for is named: a nation that could not save them.",
+      "lines": [
+        {
+          "ref": "Lamentations 4:17",
+          "words": "All the while our eyes were failing as we looked in vain for help."
+        },
+        {
+          "ref": "Lamentations 4:17",
+          "words": "We watched from our towers for a nation that could not save us."
+        }
+      ],
+      "pairs": [
+        [
+          "looked",
+          "watched"
+        ],
+        [
+          "help",
+          "nation"
+        ]
+      ],
+      "evidence": "John Calvin says the second clause repeats the same thing in other words and is added as an explanation, showing how their eyes failed for a vain help: they looked to the Egyptians and not to God. C. F. Keil (Keil and Delitzsch) says the vain help is more distinctly specified in the second member as a looking out for a nation that will not help.",
+      "limit": "Writers differ on the time: while the city still stood, or after its fall, when help was still looked for. Many take the nation as Egypt.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 4:17",
+          "quote": "He afterwards adds, In our looking out, we looked out to a nation which could not save us. He. repeats the same thing in other words. ... The other clause which follows has the same meaning ... and this clause is added as an explanation; for the Prophet explains how their eyes failed for a vain hope, or for a vain help, even because the people did not look to God, but only to the Egyptians",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 4:17-20",
+          "quote": "\"for our help, a help of vanity,\" i.e., for a vain help; ... The vain help is more distinctly specified in the second member of the verse, as a looking out for a nation that will not help.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-5-2-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 5:2",
+      "strength": "commonly held",
+      "short": "Our inheritance to strangers, our houses too",
+      "about": "The second line says the first again in fewer words. The inheritance, the whole land, has passed to strangers, and so have the homes in its towns and villages. The loss of the houses can be read as the heavier blow.",
+      "lines": [
+        {
+          "ref": "Lamentations 5:2",
+          "words": "Our inheritance has been turned over to strangers"
+        },
+        {
+          "ref": "Lamentations 5:2",
+          "words": "our houses to foreigners."
+        }
+      ],
+      "pairs": [
+        [
+          "inheritance",
+          "houses"
+        ],
+        [
+          "strangers",
+          "foreigners"
+        ]
+      ],
+      "evidence": "John Calvin says the second clause repeats the same thing but shows a heavier loss: not only their fields but their houses were taken. C. F. Keil (Keil and Delitzsch) says the parallel with our inheritance rules out limiting the houses to Jerusalem: as the inheritance is the whole country, so the houses are its homes in towns and villages.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 5:2",
+          "quote": "In the second clause he repeats the same thing; but he shews that the Jews had not only been robbed of their fields, but had been cast out of their houses, a more grievous and disgraceful thing.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 5:1-2",
+          "quote": "Many expositors would refer בּתּינוּ to the houses in Jerusalem which the Chaldeans had not destroyed ... There is no foundation, however, for this restriction; moreover, it is opposed by the parallel נחלתנוּ. Just as by נחלה we are to understand, not merely the possession of Jerusalem, but of the whole country, so also בּתּינוּ are the dwelling-houses of the country in towns and villages",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-5-13-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 5:13",
+      "strength": "widely agreed",
+      "short": "Young men at the millstones, boys under wood",
+      "about": "The two lines say one thing of two ages: young men toil at the millstones, and boys stagger under loads of wood. Both tell of the heavy work of slaves forced on the young.",
+      "lines": [
+        {
+          "ref": "Lamentations 5:13",
+          "words": "Young men toil at millstones"
+        },
+        {
+          "ref": "Lamentations 5:13",
+          "words": "boys stagger under loads of wood"
+        }
+      ],
+      "pairs": [
+        [
+          "Young men",
+          "boys"
+        ],
+        [
+          "millstones",
+          "loads of wood"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the young men bear (nasa) the mill (techon): the verb is the one for carrying, as the boys carry the wood.",
+        "strong": [
+          "H5375",
+          "H2911"
+        ]
+      },
+      "evidence": "Keil (Keil and Delitzsch) says youths and boys are forced into heavy servile work, and that another reading of the first line does not fit the parallel, where boys stagger under the wood laid on them. Calvin says that as the young men were put to grinding, so the boys sank under the wood. E. H. Plumptre (Ellicott's Commentary) says the next clause in like manner tells of boys carrying wood.",
+      "limit": "The writers differ on whether the young men only ground at the mill or were also made to carry it.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 5:13",
+          "quote": "Youths and boys are forced to engage in heavy servile work. ... such a view of the words does not accord with the parallelism. ... \"To bear (carry) the mill\" signifies to work at and with the mill. ... \"Boys stagger (fall down) on the wood laid on them to be carried,\" i.e., under the burden of it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 5:13",
+          "quote": "He then says, that young men were compelled to grind, and that boys stumbled under the wood. ... As, then, he said previously, that the young men were employed in grinding, so now he says that boys succumbed under the wood, because they carried burdens on their shoulders too heavy for them, which they were not able to bear.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 5:13",
+          "quote": "Better, Young men bear the mill: i.e., were not only set to grind the handmill, which was itself the work of a menial slave, commonly of women, but were made to carry the mill itself ... So in like manner the next clause describes the sufferings of the striplings, who were made to carry the wood which was used as fuel or other purposes, and who literally “fell” (or staggered ) under their burdens.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-5-14-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 5:14",
+      "strength": "commonly held",
+      "short": "Elders leave the gate, young men their music",
+      "about": "The two lines answer each other: the elders have left the city gate, and the young men have stopped their music. Set beside the music, the gate where the elders met reads as a place of gathering and enjoyment too, and both lines tell how the city's shared life has stopped.",
+      "lines": [
+        {
+          "ref": "Lamentations 5:14",
+          "words": "The elders have left the city gate"
+        },
+        {
+          "ref": "Lamentations 5:14",
+          "words": "the young men have stopped their music"
+        }
+      ],
+      "pairs": [
+        [
+          "The elders",
+          "the young men"
+        ],
+        [
+          "the city gate",
+          "their music"
+        ]
+      ],
+      "evidence": "Keil (Keil and Delitzsch) says all public meetings and amusements have ceased, and that the parallel line, the young men ceasing from their music, shows the gate is here a place of entertainment and pleasure. E. H. Plumptre (Ellicott's Commentary) says the gate was where the elders met for counsel and judgment and for social talk, and the music points to a like break in the joys of the young.",
+      "limit": "The gate was also where the elders gave counsel and judgment, so the first line may tell of justice ended as well.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 5:14",
+          "quote": "Under the pressure of such circumstances, all public meetings and amusements have ceased. ... That the gate is here to be regarded as a place of entertainment and amusement, is shown by the parallel member, \"young men cease from their instrumental music;\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 5:14",
+          "quote": "The gate in an Eastern city was the natural place of meeting for the elder citizens as for counsel and judgment ( Rth 4:1 ; Jos 20:4 ), and also for social converse ( Job 29:7 ; Pro 31:23 ). The “music” of this verse and the “dancing” of the next point to a like interruption of the social joys of the young.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-5-17-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Lamentations 5:17",
+      "strength": "some interpreters",
+      "short": "Hearts faint, eyes grown dim",
+      "about": "The second line says the first again in other words. The faint heart is the sorrow within, and the dim eyes are that same sorrow showing itself in tears. Both look back on the misery the people have just told.",
+      "lines": [
+        {
+          "ref": "Lamentations 5:17",
+          "words": "Because of this, our hearts are faint"
+        },
+        {
+          "ref": "Lamentations 5:17",
+          "words": "because of these, our eyes grow dim"
+        }
+      ],
+      "pairs": [
+        [
+          "our hearts",
+          "our eyes"
+        ],
+        [
+          "faint",
+          "dim"
+        ]
+      ],
+      "evidence": "Keil (Keil and Delitzsch) says the two halves of the verse are plainly parallel: the sickening of the heart is much the same as the dimming of the eyes, the first the sorrow of the soul and the second that sorrow shown in tears. He takes this and these as pointing mainly back to what comes before.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 5:17",
+          "quote": "\"Because of this\" and \"because of these [things]\" refer mainly to what precedes ... The two halves of the verse are unmistakeably parallel; the sickening of the heart is essentially similar to the dimness coming on the eyes, the former indicating the sorrow of the soul, while the latter is the expression of this sorrow in tears.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     }

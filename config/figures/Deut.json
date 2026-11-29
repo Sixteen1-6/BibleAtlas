@@ -233,6 +233,53 @@
       ]
     },
     {
+      "id": "deuteronomy-28-3-opposite",
+      "kind": "parallelism",
+      "form": "opposite",
+      "ref": "Deuteronomy 28:3-16",
+      "strength": "widely agreed",
+      "short": "Each blessing answered by a curse in like words",
+      "about": "The curses of verses 16 to 19 answer the blessings of verses 3 to 6 one by one, in nearly the same words, with “cursed” in place of “blessed.” The order differs a little: the basket and kneading bowl come before the fruit of the womb. The curse is set out as the counterpart of the blessing.",
+      "refs": [
+        "Deuteronomy 28:17-19"
+      ],
+      "lines": [
+        {
+          "ref": "Deuteronomy 28:3",
+          "words": "You will be blessed in the city and blessed in the country."
+        },
+        {
+          "ref": "Deuteronomy 28:16",
+          "words": "You will be cursed in the city and cursed in the country."
+        }
+      ],
+      "evidence": "Keil (Keil and Delitzsch) says verses 16 to 19 correspond precisely to verses 3 to 6, setting the curse forth as the counterpart of the blessing, except that the basket and kneading-trough come before the fruit of the body. T. E. Espin (Barnes' Notes) says the curses correspond in form and number to the blessings. C. H. Waller (Ellicott's Commentary) calls verses 16 to 19 their counterpart.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 28:16-19",
+          "quote": "Deu 28:16-19 correspond precisely to Deu 28:3-6 , so as to set forth the curse as the counterpart of the blessing, except that the basket and kneading-trough are mentioned before the fruit of the body.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 28:15",
+          "quote": "The curses correspond in form and number Deu 28:15-19 to the blessings Deu 28:3-6 , and the special modes in which these threats should be executed are described in five groups of denunciations Deut. 28:20-68.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Deuteronomy 28:16-19",
+          "quote": "(16-19) Cursed.... — Here we have the counterpart of Deu 28:3-6 , inclusive. The only difference is in the position of “the basket and the store” which come one place earlier in the curses than in the blessings.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-32-8-same",
       "kind": "parallelism",
       "form": "same",
@@ -371,6 +418,55 @@
           "quote": "a “They provoked Him to jealousy b with strange gods: b with abominations a provoked they Him to anger.” This shows that when “abominations” are spoken of, idols are meant.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-32-20-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Deuteronomy 32:20-26",
+      "strength": "some interpreters",
+      "short": "God's thoughts on Israel around jealousy and wrath",
+      "about": "In the middle of the song four parts answer in reverse order. The outer two are God's thoughts on Israel while they are not His people: He will hide His face from them, and He would have cut them to pieces. Between them He will make them jealous by others, and the fire of His anger is kindled.",
+      "lines": [
+        {
+          "ref": "Deuteronomy 32:20",
+          "words": "I will hide My face from them;",
+          "mark": "A",
+          "key": "hide My face"
+        },
+        {
+          "ref": "Deuteronomy 32:21",
+          "words": "So I will make them jealous by those who are not a people;",
+          "mark": "B",
+          "key": "jealous"
+        },
+        {
+          "ref": "Deuteronomy 32:22",
+          "words": "For a fire has been kindled by My anger,",
+          "mark": "B'",
+          "key": "anger"
+        },
+        {
+          "ref": "Deuteronomy 32:26",
+          "words": "I would have said that I would cut them to pieces",
+          "mark": "A'",
+          "key": "cut them to pieces"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the Song of Moses, verses 1 to 43, as an introverted correspondence. In it he pairs verse 20 with verses 26 to 33, both God's reflections on Israel while they are not His people (His hiding from them, their scattering), and verse 21, His provoking Israel, with verses 22 to 25, His threatened judgment.",
+      "limit": "The note shows only the centre of a larger pattern in the song.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 32:1-43",
+          "at": "Introverted Correspondence, p. 375",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/375/mode/1up",
+          "quote": "Deu 32:1-43 (the Song of Moses).- ... D 20. Divine reflections on the period while Israel is “  Lo-ammi .” * [Note: Hebrew: not my people.] God’s hiding from them (Hosea). E 21. Jehovah’s provocation of Israel. ... E 22-25. Jehovah’s threatening of judgment. ... D 26-33. Divine reflections on the period while Israel is ... Their scattering from God (Hosea).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

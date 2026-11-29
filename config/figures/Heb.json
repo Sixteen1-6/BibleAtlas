@@ -1,6 +1,58 @@
 {
   "notes": [
     {
+      "id": "hebrews-1-7-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Hebrews 1:7",
+      "strength": "some interpreters",
+      "short": "His angels as winds, His servants as fire",
+      "about": "The second line says the first again in other words: His angels answer to His servants, and winds to flames of fire. Both lines show God sending His angels out as He pleases, clothed like the wind or the fire, to serve Him.",
+      "lines": [
+        {
+          "ref": "Hebrews 1:7",
+          "words": "He makes His angels winds,",
+          "key": "angels"
+        },
+        {
+          "ref": "Hebrews 1:7",
+          "words": "His servants flames of fire.",
+          "key": "servants"
+        }
+      ],
+      "pairs": [
+        [
+          "angels",
+          "servants"
+        ],
+        [
+          "winds",
+          "flames of fire"
+        ]
+      ],
+      "refs": [
+        "Psalm 104:4"
+      ],
+      "original": {
+        "note": "In Greek, the word for “winds” is pneumata, a word that is also rendered “spirits”.",
+        "strong": [
+          "G4151"
+        ]
+      },
+      "evidence": "W. F. Moulton (Ellicott's Commentary) calls the parallelism of the two lines complete, angels answering to ministers and winds to a flame of fire. He reads them as God sending His messengers out as He pleases, clothed like the resistless wind or the devouring fire, and he prefers winds to spirits as the rendering.",
+      "limit": "In Psalm 104:4, which this verse quotes, the BSB reads the other way round, with the winds as His messengers.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Hebrews 1:7",
+          "quote": "Better, winds. ... The parallelism in these two lines of Hebrew poetry is complete, “angels” answering to “ministers,” “winds” to “a flame of fire.” The meaning appears to be that God, employing His messengers for His varied purposes, sends them forth in what manner He may please, clothing them with the appearance of the resistless wind or the devouring fire.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "hebrews-3-3-simile",
       "kind": "figure",
       "form": "simile",
@@ -579,6 +631,52 @@
           "quote": "The image is from a \"race,\" ... The \"witnesses\" answer to the spectators pressing round ... As corporeal unwieldiness was, through a disciplinary diet, laid aside by candidates for the prize in racing; so carnal and worldly lusts, and all, whether from without or within, that would impede the heavenly runner, are the spiritual weight to be laid aside.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-12-6-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Hebrews 12:6",
+      "strength": "some interpreters",
+      "short": "God's discipline of His sons, said twice",
+      "about": "The second line says the first again in other words. The one the Lord loves is every son He receives, and His discipline is His chastising. Both lines show that God's correction is the mark of a Father's care for His children.",
+      "lines": [
+        {
+          "ref": "Hebrews 12:6",
+          "words": "For the Lord disciplines the one He loves,",
+          "key": "disciplines"
+        },
+        {
+          "ref": "Hebrews 12:6",
+          "words": "and He chastises every son He receives.",
+          "key": "chastises"
+        }
+      ],
+      "pairs": [
+        [
+          "disciplines",
+          "chastises"
+        ],
+        [
+          "the one He loves",
+          "every son He receives"
+        ]
+      ],
+      "refs": [
+        "Proverbs 3:12"
+      ],
+      "evidence": "Albert Barnes explains the second line as whom God receives or acknowledges as His child, and says its meaning is the same as the first part of the verse: every child of God is treated with the watchful care of a father.",
+      "limit": "The verse quotes Proverbs 3:12 as the old Greek translation has it; in the BSB of Proverbs the second line likens the Lord to a father with the son in whom he delights.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hebrews 12:6",
+          "quote": "And scourgeth every son whom he receiveth - Whom he receives or acknowledges as his child. ... The meaning is the same as in the former part of the verse, that every one who becomes a child of God is treated by him with that watchful care which shows that he sustains toward him the paternal relation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

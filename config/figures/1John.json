@@ -1,0 +1,52 @@
+{
+  "notes": [
+    {
+      "id": "1-john-2-15-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "1 John 2:15-16",
+      "strength": "some interpreters",
+      "short": "The world, the Father, the world, the Father",
+      "about": "The lines take turns between the world and the Father. The first speaks of loving the world and the second of the love of the Father; the third names all that is in the world and the fourth says it is not from the Father. Verse 16 then ends on the world once more: “but from the world.”",
+      "lines": [
+        {
+          "ref": "1 John 2:15",
+          "words": "If anyone loves the world,",
+          "mark": "A",
+          "key": "world"
+        },
+        {
+          "ref": "1 John 2:15",
+          "words": "the love of the Father is not in him.",
+          "mark": "B",
+          "key": "Father"
+        },
+        {
+          "ref": "1 John 2:16",
+          "words": "For all that is in the world",
+          "mark": "A'",
+          "key": "world"
+        },
+        {
+          "ref": "1 John 2:16",
+          "words": "is not from the Father",
+          "mark": "B'",
+          "key": "Father"
+        }
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) gives these verses as a repeated alternation and sets out the lines as a, b, a, b, a: the world, the Father, the world, the Father, and the world again at the close.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:15-16",
+          "at": "Complex Parallelism, Repeated Alternation, p. 355",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/355/mode/1up",
+          "quote": "a 1 “If any man love the world , b 1 the love of the Father is not in him, a 2 For all that is in the world . b 2 is not of the Father , a 3 but is of the world. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    }
+  ]
+}

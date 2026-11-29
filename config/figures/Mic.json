@@ -1,6 +1,125 @@
 {
   "notes": [
     {
+      "id": "micah-1-4-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Micah 1:4",
+      "strength": "commonly held",
+      "short": "Mountains and valleys, then wax and water, in turn",
+      "about": "The lines take turns. The third answers the first: the mountains melt like wax before the fire. The fourth answers the second: the valleys split apart like water rushing down a slope, which cannot hold its place. Before the LORD as He comes, neither mountain nor valley stands firm.",
+      "lines": [
+        {
+          "ref": "Micah 1:4",
+          "words": "The mountains will melt beneath Him,",
+          "mark": "A",
+          "key": "mountains"
+        },
+        {
+          "ref": "Micah 1:4",
+          "words": "and the valleys will split apart,",
+          "mark": "B",
+          "key": "valleys"
+        },
+        {
+          "ref": "Micah 1:4",
+          "words": "like wax before the fire,",
+          "mark": "A'",
+          "key": "wax"
+        },
+        {
+          "ref": "Micah 1:4",
+          "words": "like water rushing down a slope.",
+          "mark": "B'",
+          "key": "water"
+        }
+      ],
+      "pairs": [
+        [
+          "mountains",
+          "wax"
+        ],
+        [
+          "valleys",
+          "water"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the third clause answers to the first and the fourth to the second: as wax melts by fire, so the mountains; as poured water cannot stand, so the valleys. Matthew Henry likewise ties the molten mountains to wax before the fire, and the cleft valleys to ground washed away by waters poured down a steep place.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Micah 1:4",
+          "quote": "The third clause, \"as wax,\" &c.; answers to the first in the parallelism, \"the mountains shall be molten\"; the fourth, \"as the waters,\" &c.; to the second, \"the valleys shall be cleft.\" As wax melts by fire, so the mountains before God, at His approach; and as waters poured down a steep cannot stand but are diffused abroad, so the valleys shall be cleft before Jehovah.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Micah 1:1-7",
+          "quote": "Do men trust to the height and strength of the mountains and rocks ... They shall be molten under him, melted down as wax before the fire ... Do they trust to the fruitfulness of the valleys, and their products? They shall be cleft, or rent ... They shall be ploughed and washed away as the ground is by the waters that are poured down a steep place.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-1-5-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 1:5",
+      "strength": "widely agreed",
+      "short": "Jacob's transgression, Israel's sins: one nation",
+      "about": "The second line says the first again in other words: the transgression of Jacob is the sins of the house of Israel. Both names here stand for the whole nation, the northern tribes and Judah alike, so the judgment just described comes for the sins of all the people.",
+      "lines": [
+        {
+          "ref": "Micah 1:5",
+          "words": "All this is for the transgression of Jacob",
+          "key": "Jacob"
+        },
+        {
+          "ref": "Micah 1:5",
+          "words": "and the sins of the house of Israel.",
+          "key": "Israel"
+        }
+      ],
+      "pairs": [
+        [
+          "transgression",
+          "sins"
+        ],
+        [
+          "Jacob",
+          "house of Israel"
+        ]
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls Jacob and Israel in these lines synonymous, both meaning the whole covenant nation. E. B. Pusey (Barnes' Notes) says both names here take in alike the ten tribes and the two. A. R. Fausset (Jamieson, Fausset and Brown) speaks of the sins of Jacob or Israel, that is, the whole people.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 1:5-7",
+          "quote": "\"All this\" refers to the coming of Jehovah to judgment announced in Mic 1:3 , Mic 1:4 . This takes place on account of the apostasy and the sins of Israel. ... Jacob and Israel in Mic 1:5 are synonymous, signifying the whole of the covenant nation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 1:5",
+          "quote": "Jacob and Israel, in this place, comprise alike the ten tribes and the two.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Micah 1:5",
+          "quote": "For the transgression of Jacob is all this--All these terrors attending Jehovah's coming are caused by the sins of Jacob or Israel, that is, the whole people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "micah-1-8-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -47,6 +166,110 @@
           "quote": "I will go stripped and naked That is, without an upper garment; or with garments rent and torn. This would fitly denote the naked condition to which the ten tribes were to be reduced by their enemies.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "micah-1-10-opposite",
+      "kind": "parallelism",
+      "form": "opposite",
+      "ref": "Micah 1:10",
+      "strength": "commonly held",
+      "short": "Hide grief in Gath; roll in the dust at home",
+      "about": "The two lines set one place against another. In Gath, a Philistine city, the people are not to tell of their ruin or weep, so that the enemy will not gloat. In Beth-leaphrah, a town of their own, they are to roll in the dust and mourn deeply.",
+      "lines": [
+        {
+          "ref": "Micah 1:10",
+          "words": "Do not tell it in Gath; do not weep at all.",
+          "key": "Gath"
+        },
+        {
+          "ref": "Micah 1:10",
+          "words": "Roll in the dust in Beth-leaphrah.",
+          "key": "dust"
+        }
+      ],
+      "pairs": [
+        [
+          "Gath",
+          "Beth-leaphrah"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the people were not to show their sorrow where the enemy could see it and exult, but were to bewail it in their own cities, such as Aphrah. Matthew Henry says they were to mourn without letting the Philistines hear: not a noisy sorrow but a silent one, rolling in the dust.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Micah 1:10",
+          "quote": "Gratify not those who exult over the falls of the Israel of God. weep ye not at all--Do not betray your inward sorrow by outward weeping, within the cognizance of the enemy, lest they should exult at it. ... While the Hebrews were not to expose their misery to foreigners, they ought to bewail it in their own cities, for example, Aphrah or Ophrah",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Micah 1:8-16",
+          "quote": "Several places are here brought in mourning, and are called upon to mourn; but with this proviso, that they should not let the Philistines hear them ... But, though it may be prudent not to give way to a noisy sorrow, yet it is duty to admit a silent one when the church of God is in distress. \"Roll thyself in the dust\" (as great mourners used to do)",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-2-2-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 2:2",
+      "strength": "some interpreters",
+      "short": "Fields and houses, then home and inheritance",
+      "about": "The lines answer each other. Seizing fields answers taking away houses, and the last two lines say it again: home answers houses, and inheritance, which is a man's own land, answers fields.",
+      "lines": [
+        {
+          "ref": "Micah 2:2",
+          "words": "They covet fields and seize them;"
+        },
+        {
+          "ref": "Micah 2:2",
+          "words": "they take away houses."
+        },
+        {
+          "ref": "Micah 2:2",
+          "words": "They deprive a man of his home,"
+        },
+        {
+          "ref": "Micah 2:2",
+          "words": "a fellow man of his inheritance."
+        }
+      ],
+      "pairs": [
+        [
+          "seize",
+          "take"
+        ],
+        [
+          "houses",
+          "home"
+        ],
+        [
+          "fields",
+          "inheritance"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew home and houses are one word, singular and plural, and inheritance here is one's own land.",
+        "strong": [
+          "H1004",
+          "H5159"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the verse parallel: seizing answers to taking away, and fields and houses answer to house and heritage, the heritage being one's land.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Micah 2:2",
+          "quote": "Parallelism, \"Take by violence,\" answers to \"take away\"; \"fields\" and \"houses,\" to \"house\" and \"heritage\" (that is, one's land).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -101,6 +324,159 @@
           "quote": "Your wickedness and your punishment shall be subjects of common conversation; and a funeral dirge shall be composed and sung for you as for the dead. The lamentation is that which immediately follows: We be utterly spoiled",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "micah-2-12-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 2:12",
+      "strength": "commonly held",
+      "short": "Gather all Jacob, collect Israel's remnant",
+      "about": "The second line says the first again in other words. Jacob and Israel name the one people, and the whole of Jacob that God will gather is the same company as the remnant of Israel, those who are left.",
+      "lines": [
+        {
+          "ref": "Micah 2:12",
+          "words": "I will surely gather all of you, O Jacob;"
+        },
+        {
+          "ref": "Micah 2:12",
+          "words": "I will collect the remnant of Israel."
+        }
+      ],
+      "pairs": [
+        [
+          "gather",
+          "collect"
+        ],
+        [
+          "all",
+          "remnant"
+        ],
+        [
+          "Jacob",
+          "Israel"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew both verbs are doubled for emphasis, as if to say gather, I will gather; collect, I will collect.",
+        "strong": [
+          "H0622",
+          "H6908"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls Jacob and Israel identical names for the whole nation and the two clauses synonymous, all Jacob coinciding with the remnant of Israel, and notes that both verbs are strengthened for emphasis. E. B. Pusey (Barnes' Notes) says all Jacob is the same as the remnant of Israel, the true Israel that remains.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 2:12-13",
+          "quote": "The emphasis lies upon the assembling, and hence אאסף and אקבּץ are strengthened by infinitive absolutes. ... Jacob and Israel are identical epithets applied to the whole nation, as in Mic 1:5 , and the two clauses of the verse are synonymous, so that יעקב כּלּך coincides in actual fact with שׁאתית ישׂראל.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 2:12",
+          "quote": "So he speaks of them emphatically, as a great throng, \"assembling I will assemble, O Jacob, all of thee; gathering I will gather the remnant of Israel.\" ... \"All Jacob\" is the same as \"the remnant of Israel,\" the true Israel which remains when the false severed itself off;",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-2-13-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 2:13",
+      "strength": "commonly held",
+      "short": "Their King before them, the LORD at their head",
+      "about": "The last two lines say the same thing twice. The King who passes through before His people is the LORD Himself, going at their head as He went before Israel when He brought them out of Egypt.",
+      "lines": [
+        {
+          "ref": "Micah 2:13",
+          "words": "Their King will pass through before them,"
+        },
+        {
+          "ref": "Micah 2:13",
+          "words": "the LORD as their leader."
+        }
+      ],
+      "pairs": [
+        [
+          "King",
+          "LORD"
+        ]
+      ],
+      "refs": [
+        "Exodus 13:21"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the last two clauses of the verse synonymous: their King, Jehovah, goes before them at their head, as He went before Israel in the pillar of cloud and fire at the exodus. Matthew Henry reads the King who heads them in the way as Jehovah Himself, as He headed Israel through the wilderness.",
+      "limit": "Writers differ on who the one who breaks open the way is; the note claims only that the King and the LORD in the last two lines are one.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 2:12-13",
+          "quote": "Their King Jehovah goes before them at their head (the last two clauses of the verse are synonymous). Just as Jehovah went before Israel as the angel of the Lord in the pillar of cloud and fire at the exodus from Egypt ( Exo 13:21 ), so at the future redemption of the people of God will Jehovah go before them as King, and lead the procession (see Isa 52:12 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Micah 2:12-13",
+          "quote": "Their King shall pass before them, to head them in the way, even Jehovah (he was their king) on the head of them, as he was on the head of the armies of Israel when they followed the pillar of cloud and fire through the wilderness",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-3-1-refrain",
+      "kind": "parallelism",
+      "form": "refrain",
+      "ref": "Micah 3:1-9",
+      "strength": "widely agreed",
+      "short": "The call to Jacob's leaders comes back in verse 9",
+      "about": "The call that opens the chapter comes back in verse 9, in nearly the same words, to the same leaders of Jacob and rulers of Israel. In between come the sins of the leaders and the prophets; when the call returns, their sins are summed up once more and their sentence follows.",
+      "lines": [
+        {
+          "ref": "Micah 3:1",
+          "words": "Hear now, O leaders of Jacob, you rulers of the house of Israel."
+        },
+        {
+          "ref": "Micah 3:9",
+          "words": "Now hear this, O leaders of the house of Jacob and rulers of the house of Israel,"
+        }
+      ],
+      "refs": [
+        "Micah 3:12"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that with these words the address returns to its starting point in verse 1, to announce the punishment verses 2 to 7 prepared for, after summing up the leaders' conduct once more. A. R. Fausset (Jamieson, Fausset and Brown) says the call to hear is resumed from verse 1, and Adam Clarke calls it an appeal like that of verse 1.",
+      "limit": "The call comes back once, to open a new part of the chapter; it is not repeated all through the passage.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 3:9-11",
+          "quote": "With the words \"Hear this, I pray,\" the address returns to its starting-point in Mic 3:1 , but only to announce to the leaders of the people the threat of punishment for which the way has been prepared by Mic 3:2-7 . To this end their God-forgetting conduct is briefly summed up once more in Mic 3:10 , Mic 3:11 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Micah 3:9",
+          "quote": "Hear--resumed from Mic 3:1 . Here begins the leading subject of the prophecy",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Micah 3:9",
+          "quote": "Hear this - An appeal similar to that in Mic 3:1 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -263,6 +639,91 @@
       ]
     },
     {
+      "id": "micah-6-11-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 6:11",
+      "strength": "some interpreters",
+      "short": "Dishonest scales, bags of false weights",
+      "about": "The second line says the first again, more exactly. Dishonest scales are matched by bags of false weights, the stones carried in a bag to weigh with, and the wrong of the first line is named more exactly as deceit.",
+      "lines": [
+        {
+          "ref": "Micah 6:11",
+          "words": "Can I excuse dishonest scales"
+        },
+        {
+          "ref": "Micah 6:11",
+          "words": "or bags of false weights?"
+        }
+      ],
+      "pairs": [
+        [
+          "dishonest",
+          "false"
+        ],
+        [
+          "scales",
+          "weights"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the first line's word is wickedness, and the second line has the more definite word deceit.",
+        "strong": [
+          "H7562",
+          "H4820"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) points out that the parallel clause puts the more definite word deceit in place of wickedness, and that scales and a bag of stone weights belong together.",
+      "limit": "Who asks the question, God or the prophet, is hard to decide; the note claims only that the two lines say one thing.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 6:10-12",
+          "quote": "Instead of רשׁע we have the more definite mirmh in the parallel clause. Scales and a bag with stones belong together; 'ăbhanı̄m are the stone weights (cf. Lev 19:36 ; Deu 25:13 ) which were carried in a bag ( Pro 16:11 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-6-14-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 6:14",
+      "strength": "some interpreters",
+      "short": "Eating without being filled, hunger that stays",
+      "about": "The second line says the first again in other words: eating that does not satisfy is told again as hunger that stays with them. Both lines tell of food that fails to fill.",
+      "lines": [
+        {
+          "ref": "Micah 6:14",
+          "words": "You will eat but not be satisfied,"
+        },
+        {
+          "ref": "Micah 6:14",
+          "words": "and your hunger will remain with you."
+        }
+      ],
+      "pairs": [
+        [
+          "satisfied",
+          "hunger"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says that the rendering emptiness of the belly, which he gives from other translators, suits the parallel with the first clause, and that the rendering casting down keeps the parallel too, the failure of food answering to eating without being satisfied.",
+      "limit": "The Hebrew word in the second line is also read as casting down; read that way, the line still answers the first, since the casting down includes the failure of food.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Micah 6:14",
+          "quote": "MAURER translates as from an Arabic root, \"there shall be emptiness in thy belly.\" ... This suits the parallelism to the first clause. But English Version maintains the parallelism sufficiently. The casting down in the midst of the land, including the failure of food, through the invasion thus answering to, \"Thou shalt eat, and not be satisfied.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "micah-6-15-building",
       "kind": "parallelism",
       "form": "building",
@@ -296,6 +757,50 @@
           "quote": "Of the Constructive kind is most commonly the Parallelism of Stanzas of Three lines; ... The following are Constructively Parallel: ... Micah, vi. 15",
           "read": "the 1795 printing, in the scan at archive.org/details/isaiahnewtransla01lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "micah-6-16-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Micah 6:16",
+      "strength": "some interpreters",
+      "short": "Desolation, answered by an object of contempt",
+      "about": "The two lines answer each other: I will make you a desolation, and your inhabitants an object of contempt. Read beside the second line, desolation here means not land laid waste but a horror, a thing people look on with horror.",
+      "lines": [
+        {
+          "ref": "Micah 6:16",
+          "words": "Therefore I will make you a desolation,"
+        },
+        {
+          "ref": "Micah 6:16",
+          "words": "and your inhabitants an object of contempt;"
+        }
+      ],
+      "pairs": [
+        [
+          "desolation",
+          "object of contempt"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew desolation is shammah and object of contempt is shereqah, a hissing. Set beside the hissing, shammah here means a horror, an object of horror.",
+        "strong": [
+          "H8047",
+          "H8322"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that, set in parallel with the hissing of the next clause, the word for desolation here means not devastation but a horror, an object of horror. He takes the first clause as said to the whole nation and the second to the people of the capital, the chief sinners.",
+      "limit": "The two lines need not name the same people: one reading takes the first as said to the whole nation and the second to the people of the capital, the chief sinners.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 6:16",
+          "quote": "In אתך the whole nation is addressed: in the second clause, the inhabitants of the capital as the principal sinners; and in the third, the nation again in its individual members. שׁמּה does not mean devastation here; but in parallelism with שׁרקה, horror, or the object of horror",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -340,6 +845,48 @@
           "quote": "The nation or the church resembles the fruit-gathering and gleaning of the vineyard, namely, in this fact, that the fruit-gathering yields not more early figs, and the gleaning of the vintage yields no more grapes to eat ... The second simile is a still simpler one, and is very easily explained. ... The figure is explained in Mic 7:2 ff.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "micah-7-12-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Micah 7:12",
+      "strength": "commonly held",
+      "short": "From Assyria and Egypt out to every land",
+      "about": "Each line adds to the one before. They come from Assyria and the cities of Egypt; then from Egypt to the Euphrates, taking in all the lands between; then from sea to sea and mountain to mountain, from every land on earth.",
+      "lines": [
+        {
+          "ref": "Micah 7:12",
+          "words": "from Assyria and the cities of Egypt,"
+        },
+        {
+          "ref": "Micah 7:12",
+          "words": "even from Egypt to the Euphrates,"
+        },
+        {
+          "ref": "Micah 7:12",
+          "words": "from sea to sea and mountain to mountain."
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the further definitions spell out the whole: Assyria and Egypt, the two mightiest empires; Egypt to the Euphrates, the lands between; seas and mountains, all the lands of the earth. E. B. Pusey (Barnes' Notes) reads the lines as the length and breadth the people come from, widening from the bounds of the promised land to the whole earth and all its parts.",
+      "limit": "Writers differ on who comes: one reads Israel's scattered people coming home from Assyria and Egypt, with the nations in the last line; another reads the nations throughout.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 7:11-13",
+          "quote": "Heathen will come \"from Asshur and the cities of Egypt,\" i.e., from the two mightiest empires in the time of the prophet. ... The further definitions individualize the idea of the totality of the lands and provinces, ... From Egypt to the river (Euphrates) includes the lands lying between these two terminal points; ... that is to say, from all the lands and provinces of the earth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 7:11-12",
+          "quote": "the length and breadth from which the people shall come to her ... (Euphrates); the ancient, widest, boundary of the promised land; ... These last are too large to be the real boundaries of the land. ... To this, Micah adds a new description, \"from mountain to mountain\", including, probably, all subdivisions in our habitable earth, as the words, \"sea to sea\", had embraced it as a whole.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     }

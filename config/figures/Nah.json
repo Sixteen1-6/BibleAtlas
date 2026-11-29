@@ -1,6 +1,95 @@
 {
   "notes": [
     {
+      "id": "nahum-1-8-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Nahum 1:8",
+      "strength": "commonly held",
+      "short": "The city ended, its people driven into darkness",
+      "about": "The second line carries the first further. With an overwhelming flood God will make an end of Nineveh, so that the city vanishes; then He will pursue His enemies, its people, into darkness, a ruin with no hope of rising again.",
+      "lines": [
+        {
+          "ref": "Nahum 1:8",
+          "words": "But with an overwhelming flood He will make an end of Nineveh"
+        },
+        {
+          "ref": "Nahum 1:8",
+          "words": "and pursue His enemies into darkness."
+        }
+      ],
+      "pairs": [
+        [
+          "Nineveh",
+          "His enemies"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the first line makes an end of her place, the city's site, and darkness in the second can be read as a place too, the place her people are driven into.",
+        "strong": [
+          "H4725",
+          "H2822"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes darkness as the place the enemies are pursued into, which he says answers better to the parallel clauses: as the city vanishes without a trace, so its people perish in darkness. John Calvin calls the verse one connected sentence of ruin on the Assyrians: the first clause tells of sudden destruction, the second that the ruin would last, leaving no hope.",
+      "limit": "In Hebrew darkness may instead be the means, pursuing them with darkness rather than into it; the reading here takes it as a place.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 1:7-8",
+          "quote": "make her place a vanishing one. ... but to pursue with darkness, chōshekh being an accusative either of place or of more precise definition, used in an instrumental sense. The former is the simpler view, and answers better to the parallelism of the clauses. As the city is to vanish and leave no trace behind, so shall its inhabitants perish in darkness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Nahum 1:8",
+          "quote": "But the Prophet, I doubt not, in one connected sentence, denounces ultimate ruin on the Assyrians. ... By this second clause he intimates that the ruin of that kingdom would be perpetual. ... As then he had said that its destruction would be sudden, as God would, as it were, in a moment destroy the whole land; so now he cuts off from them every hope",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "nahum-2-1-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Nahum 2:1",
+      "strength": "some interpreters",
+      "short": "Nineveh told twice to gather its strength",
+      "about": "The last two calls to Nineveh say one thing twice. To brace yourselves is to arm yourself with strength, and the call to summon all your strength says the same again, added only to make it stronger.",
+      "lines": [
+        {
+          "ref": "Nahum 2:1",
+          "words": "Brace yourselves!"
+        },
+        {
+          "ref": "Nahum 2:1",
+          "words": "Summon all your strength!"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the first call is to make the loins strong, the loins being the seat of strength.",
+        "strong": [
+          "H2388",
+          "H4975"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) explains the call to make the loins strong as to equip oneself with strength, the loins being the seat of strength, and says the last clause states the same thought, added only to strengthen the meaning.",
+      "limit": "These calls may be no taunt but a poetic way of saying Nineveh would not be able to drive this enemy back.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 2:1",
+          "quote": "Against this enemy Nineveh is to bring all possible power of resistance. ... This is not irony, but simply a poetical turn given to the thought, that Nineveh will not be able to repulse this enemy any more. ... make the loins strong, i.e., equip thyself with strength, the loins being the seat of strength. The last clause expresses the same thought, and is merely added to strengthen the meaning.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "nahum-2-11-allegory",
       "kind": "figure",
       "form": "allegory",
