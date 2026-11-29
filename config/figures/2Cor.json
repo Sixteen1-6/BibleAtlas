@@ -1,6 +1,55 @@
 {
   "notes": [
     {
+      "id": "2-corinthians-1-3-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "2 Corinthians 1:3",
+      "strength": "some interpreters",
+      "short": "God, Father, then Father, God",
+      "about": "The blessing names God first, then the Father of our Lord Jesus Christ. It comes back the other way: the Father of compassion, then the God of all comfort. The Father is named in the two middle lines, God in the first and the last.",
+      "lines": [
+        {
+          "ref": "2 Corinthians 1:3",
+          "words": "Blessed be the God",
+          "mark": "A",
+          "key": "God"
+        },
+        {
+          "ref": "2 Corinthians 1:3",
+          "words": "and Father of our Lord Jesus Christ,",
+          "mark": "B",
+          "key": "Father"
+        },
+        {
+          "ref": "2 Corinthians 1:3",
+          "words": "the Father of compassion",
+          "mark": "B'",
+          "key": "Father"
+        },
+        {
+          "ref": "2 Corinthians 1:3",
+          "words": "and the God of all comfort,",
+          "mark": "A'",
+          "key": "God"
+        }
+      ],
+      "evidence": "E. W. Bullinger sets out the verse as an introverted parallel: God, which he marks as deity, in the first and last lines, and the Father, which he marks as paternity, in the two between.",
+      "limit": "The BSB joins the first two lines as one title, the God and Father of our Lord Jesus Christ; the names still come back in reverse order.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Corinthians 1:3",
+          "at": "Introverted Parallelisms, p. 362",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/362/mode/1up",
+          "quote": "a Deity. “Blessed be God. ” b Paternity. “Even the Father. ” b Paternity. “The Father of mercies.” a Deity. “And the God of all comfort.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-3-2-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -107,6 +156,51 @@
           "quote": "By this he means, that that dulness of vision was not for a single hour merely, but prefigured what the condition of the nation would be in time to come. “That veil with which Moses covered his face, when publishing the law, was the emblem of a stupidity, that would come upon that people ... God has shown long ago under the type of the veil, that it would be so.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-4-13-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "2 Corinthians 4:13",
+      "strength": "some interpreters",
+      "short": "I believed and spoke; we believe and speak",
+      "about": "Paul quotes the psalm's line and answers it with his own in nearly the same words. As the psalmist believed and therefore spoke, so Paul and those with him also believe and therefore speak, even amid afflictions.",
+      "lines": [
+        {
+          "ref": "2 Corinthians 4:13",
+          "words": "I believed, therefore I have spoken,",
+          "key": "spoken"
+        },
+        {
+          "ref": "2 Corinthians 4:13",
+          "words": "we who have the same spirit of faith also believe and therefore speak,",
+          "key": "speak"
+        }
+      ],
+      "pairs": [
+        [
+          "believed",
+          "believe"
+        ],
+        [
+          "spoken",
+          "speak"
+        ]
+      ],
+      "refs": [
+        "Psalm 116:10"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the balance of the sentence makes these the two parallel clauses: the psalm's I believed and so have spoken, and Paul's we also believe and so speak, spoken without fear amid afflictions and deaths.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Corinthians 4:13",
+          "quote": "The balance of the sentence requires the parallelism to be this, \"According to that which is written, I believed, and therefore have I spoken; we also believe, and therefore speak,\" namely, without fear, amidst \"afflictions\" and \"deaths\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -369,6 +463,87 @@
           "quote": "Better, be broken up, as more in harmony with the image of the tent. ... A new train of imagery begins to rise in his mind ... The modification introduced by the idea of the “tent” emphasises the transitory character of the habitation. “What if the tent be broken up?” He, the true inward man, who dwells in the tent will find a more permanent, an eternal, home in heaven",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-5-2-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "2 Corinthians 5:2-4",
+      "strength": "some interpreters",
+      "short": "We groan in this tent, said twice",
+      "about": "Verse 4 takes up verse 2 again. In this tent we groan, longing to be clothed with our heavenly dwelling; while we are in this tent, we groan under our burdens, wishing not to be unclothed but clothed.",
+      "lines": [
+        {
+          "ref": "2 Corinthians 5:2",
+          "words": "For in this tent we groan, longing to be clothed with our heavenly dwelling,",
+          "key": "longing"
+        },
+        {
+          "ref": "2 Corinthians 5:4",
+          "words": "So while we are in this tent, we groan under our burdens, because we do not wish to be unclothed but clothed,",
+          "key": "burdens"
+        }
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says verse 4 seems parallel to verse 2 and resumes it, and that the parallel is exact enough even if verse 2 means groaning over what was just said.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Corinthians 5:2-4",
+          "quote": "Co2 5:4 , which seems parallel, favors this. But the parallelism is sufficiently exact by making \"in this we groan\" refer generally to what was just said ( Co2 5:1 ) ... For--resuming Co2 5:2 . being burdened: not for that--rather, \"in that we desire not to have ourselves unclothed (of our present body), but clothed upon (with our heavenly body).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-8-13-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "2 Corinthians 8:13-14",
+      "strength": "some interpreters",
+      "short": "Equality first and last, the giving between",
+      "about": "Equality comes first and last. Between them two lines answer each other: now your surplus meets their need, and in turn their surplus will meet your need. The giving back and forth is framed by equality.",
+      "lines": [
+        {
+          "ref": "2 Corinthians 8:13",
+          "words": "but that there may be equality.",
+          "mark": "A",
+          "key": "equality"
+        },
+        {
+          "ref": "2 Corinthians 8:14",
+          "words": "At the present time, your surplus will meet their need,",
+          "mark": "B",
+          "key": "your surplus"
+        },
+        {
+          "ref": "2 Corinthians 8:14",
+          "words": "so that in turn their surplus will meet your need.",
+          "mark": "B'",
+          "key": "their surplus"
+        },
+        {
+          "ref": "2 Corinthians 8:14",
+          "words": "Then there will be equality.",
+          "mark": "A'",
+          "key": "equality"
+        }
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) sets out the verse as an introverted parallel: equality in the first and last parts, and liberality in the two between, your abundance supplying their want and theirs supplying yours.",
+      "limit": "Verse divisions differ here: some Bibles begin verse 14 with the first equality, but the BSB ends verse 13 with it.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Corinthians 8:14",
+          "at": "Introverted Parallelisms, p. 362",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/362/mode/1up",
+          "quote": "a Equality. “By an equality.” b Liberality. “That now … at this time your abundance may be a supply for their want.” b Liberality. “That their abundance also may be a supply for your want. a Equality. “That there may be … equality.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

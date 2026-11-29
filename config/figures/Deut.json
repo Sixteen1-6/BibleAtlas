@@ -354,6 +354,44 @@
       ]
     },
     {
+      "id": "deuteronomy-28-1-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Deuteronomy 28:1-13",
+      "strength": "some interpreters",
+      "short": "The blessings open and close on obeying and rising",
+      "about": "The blessings open with the condition, obey the voice of the LORD, and the promise that He will set Israel high above all the nations. Verse 13 comes back to both: Israel will only move upward, if it hears and follows His commandments.",
+      "lines": [
+        {
+          "ref": "Deuteronomy 28:1",
+          "words": "Now if you faithfully obey the voice of the LORD your God and are careful to follow all His commandments I am giving you today,"
+        },
+        {
+          "ref": "Deuteronomy 28:1",
+          "words": "the LORD your God will set you high above all the nations of the earth."
+        },
+        {
+          "ref": "Deuteronomy 28:13",
+          "words": "you will only move upward and never downward,"
+        },
+        {
+          "ref": "Deuteronomy 28:13",
+          "words": "if you hear and carefully follow the commandments of the LORD your God, which I am giving you today."
+        }
+      ],
+      "evidence": "Keil (Keil and Delitzsch) says that with verse 13, Israel above only and not beneath, rising more and more, the discourse returns to its commencement, and the promise of blessing closes with another emphatic repetition of the condition on which it depended.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 28:13-14",
+          "quote": "By such blessings He would \"make Israel the head, and not the tail,\" ... \"thou wilt be above only, and not beneath,\" i.e., thou wilt rise more and more, and increase in wealth, power, and dignity. With this the discourse returns to its commencement; and the promise of blessing closes with another emphatic repetition of the condition on which the fulfilment depended",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-28-3-opposite",
       "kind": "parallelism",
       "form": "opposite",
@@ -396,6 +434,39 @@
           "on": "Deuteronomy 28:16-19",
           "quote": "(16-19) Cursed.... — Here we have the counterpart of Deu 28:3-6 , inclusive. The only difference is in the position of “the basket and the store” which come one place earlier in the curses than in the blessings.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-28-15-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Deuteronomy 28:15-46",
+      "strength": "some interpreters",
+      "short": "The curses come back to their opening threat",
+      "about": "The curses open with the warning that, if Israel does not obey the LORD, “all these curses will come upon you and overtake you.” Verse 46 comes back to that threat: “These curses will be a sign and a wonder upon you and your descendants forever.”",
+      "lines": [
+        {
+          "ref": "Deuteronomy 28:15",
+          "words": "all these curses will come upon you and overtake you:",
+          "key": "curses"
+        },
+        {
+          "ref": "Deuteronomy 28:46",
+          "words": "These curses will be a sign and a wonder upon you and your descendants forever.",
+          "key": "curses"
+        }
+      ],
+      "evidence": "Keil (Keil and Delitzsch) says that in verse 46 the address returns to its commencement in verse 15, with the threat that these curses shall be upon Israel for a sign and a wonder, so making a pause, if not bringing the whole to a close.",
+      "limit": "The curses go on after verse 46 to the end of the chapter, so this return to the opening threat makes at least a pause in them, if not a close.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 28:44-46",
+          "quote": "In Deu 28:46 the address returns to its commencement in Deu 28:15 , with the terrible threat, \"These curses shall be upon thee for a sign and for a wonder, and upon thy seed for ever,\" for the purpose of making a pause, if not of bringing the whole to a close.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
         }
       ]

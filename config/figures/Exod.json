@@ -158,6 +158,104 @@
       ]
     },
     {
+      "id": "exodus-6-6-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Exodus 6:6",
+      "strength": "commonly held",
+      "short": "Out, delivered, redeemed: one rescue said three ways",
+      "about": "Three clauses promise one deliverance: the LORD will bring Israel out from under Egypt's yoke, deliver them from bondage, and redeem them with an outstretched arm. The promise is said over again because rescue looked so unlikely, giving a doubting people assurance upon assurance.",
+      "lines": [
+        {
+          "ref": "Exodus 6:6",
+          "words": "I will bring you out from under the yoke of the Egyptians",
+          "key": "bring you out"
+        },
+        {
+          "ref": "Exodus 6:6",
+          "words": "and deliver you from their bondage.",
+          "key": "deliver"
+        },
+        {
+          "ref": "Exodus 6:6",
+          "words": "I will redeem you with an outstretched arm and with mighty acts of judgment.",
+          "key": "redeem"
+        }
+      ],
+      "pairs": [
+        [
+          "yoke",
+          "bondage"
+        ]
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the deliverance, so unlike all outward appearances, is told in three parallel clauses: bringing them out, saving them from bondage, and redeeming them. Matthew Henry calls verses 6 to 8 line upon line: I will bring you out, I will rid you, I will redeem you, repeated assurances for a people slow to believe.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 6:6",
+          "quote": "This assurance ... contained three distinct elements: (a) the deliverance of Israel from the bondage of Egypt, which, because so utterly different from all outward appearances, is described in three parallel clauses: bringing them out from under the burdens of the Egyptians; saving them from their bondage; and redeeming them with a stretched-out arm and with great judgments",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-14"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 6:6-8",
+          "quote": "Here is line upon line, to assure them that they should be brought triumphantly out of Egypt ... I will bring you out. I will rid you. I will redeem you. ... Let man take the shame of his unbelief, which needs such repetitions; and let God have the glory of his condescending grace, which gives us such repeated assurances for our satisfaction.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "exodus-9-31-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Exodus 9:31",
+      "strength": "some interpreters",
+      "short": "Flax, barley, then barley, flax",
+      "about": "The verse names the flax, then the barley, and then turns back: the barley, then the flax. The first half tells that both crops were struck down; the second tells how far each had grown, the barley ripe and the flax in bloom.",
+      "lines": [
+        {
+          "ref": "Exodus 9:31",
+          "words": "Now the flax",
+          "mark": "A",
+          "key": "flax"
+        },
+        {
+          "ref": "Exodus 9:31",
+          "words": "and barley were destroyed,",
+          "mark": "B",
+          "key": "barley"
+        },
+        {
+          "ref": "Exodus 9:31",
+          "words": "since the barley was ripe",
+          "mark": "B'",
+          "key": "barley"
+        },
+        {
+          "ref": "Exodus 9:31",
+          "words": "and the flax was in bloom;",
+          "mark": "A'",
+          "key": "flax"
+        }
+      ],
+      "evidence": "E. W. Bullinger lists the verse under introverted parallelism and sets it out in four parts: the flax, the barley smitten, the barley in the ear, the flax in bloom, the first part answering the fourth and the second the third.",
+      "checked": "2026-11-14",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 9:31",
+          "at": "Introverted Parallelisms, p. 357",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/357/mode/1up",
+          "quote": "a “And the flax b and the barley was smitten: b For the barley was in the ear, a and the flax was bolled.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
       "id": "exodus-10-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -988,6 +1086,156 @@
           "on": "Exodus 20:1-11",
           "quote": "The sinner may perhaps hold himself guiltless, and think there is no harm in it, and that God will never call him to an account for it. To obviate this suggestion, the threatening is thus expressed, God will not hold him guiltless, as he hopes he will; but more is implied, namely, that God will himself be the avenger of those that take his name in vain",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-8-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Exodus 20:8-11",
+      "strength": "some interpreters",
+      "short": "Kept holy by man, made holy by the LORD",
+      "about": "The fourth commandment begins and ends with the Sabbath day made holy. It opens with Israel's part, to remember the day and keep it holy, and closes with the LORD's own act: He blessed the Sabbath day and set it apart as holy. The six days and the seventh stand between.",
+      "lines": [
+        {
+          "ref": "Exodus 20:8",
+          "words": "Remember the Sabbath day by keeping it holy.",
+          "key": "Sabbath day"
+        },
+        {
+          "ref": "Exodus 20:11",
+          "words": "Therefore the LORD blessed the Sabbath day and set it apart as holy.",
+          "key": "Sabbath day"
+        }
+      ],
+      "evidence": "Bullinger sets out verses 8 to 11 with the Sabbath day to be kept in remembrance by man as the first member and the Sabbath day blessed and hallowed by the LORD as the last, the first half being man's side and duty and the latter God's side.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 20:8-11",
+          "at": "Complex Correspondence, p. 380",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/380/mode/1up",
+          "quote": "Take the fourth as a specimen (Exo 20:8-11 ):- A 8. The Sabbath-day to be kept in remembrance by man. ... A -11. The Sabbath-day blessed and hallowed by Jehovah.“ Here, it will be noted that the first half (A and B) is concerning man’s side and duty, and the latter half ( A and B ) is concerning God’s side.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-9-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Exodus 20:9-11",
+      "strength": "commonly held",
+      "short": "Six days and the seventh, for man and for God",
+      "about": "The lines take turns. Israel's six days of work answer the six days in which the LORD made the heavens and the earth, and Israel's seventh day, a Sabbath, answers the seventh day on which He rested. The first two lines give man's side of the command, the last two God's side.",
+      "lines": [
+        {
+          "ref": "Exodus 20:9",
+          "words": "Six days you shall labor and do all your work,",
+          "mark": "A",
+          "key": "Six days"
+        },
+        {
+          "ref": "Exodus 20:10",
+          "words": "but the seventh day is a Sabbath to the LORD your God,",
+          "mark": "B",
+          "key": "seventh day"
+        },
+        {
+          "ref": "Exodus 20:11",
+          "words": "For in six days the LORD made the heavens and the earth and the sea and all that is in them,",
+          "mark": "A'",
+          "key": "six days"
+        },
+        {
+          "ref": "Exodus 20:11",
+          "words": "but on the seventh day He rested.",
+          "mark": "B'",
+          "key": "seventh day"
+        }
+      ],
+      "evidence": "Bullinger sets out the six days for man's work, the seventh for man's rest, then the six days for the LORD's work and the seventh for His rest, the first half man's side and the latter God's. Keil (Keil and Delitzsch) says a parallel is drawn between God's six days of making and His rest on the seventh and man's six days of labour and his rest on the seventh.",
+      "limit": "This likeness may not itself be the reason for the command: the reason may lie in what verse 11 goes on to say, that the LORD blessed the Sabbath day and set it apart as holy.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 20:8-11",
+          "at": "Complex Correspondence, p. 380",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/380/mode/1up",
+          "quote": "B a 9. The six days for man’s work. b 10. The Seventh day for man’s rest. B a 11-. The six days for Jehovah’s work. b -11-. The seventh day for Jehovah’s rest. A -11. The Sabbath-day blessed and hallowed by Jehovah.“ Here, it will be noted that the first half (A and B) is concerning man’s side and duty, and the latter half ( A and B ) is concerning God’s side.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 20:8-11",
+          "quote": "For although a parallel is drawn, between the creation of the world by God in six days and His resting upon the seventh day on the one hand, and the labour of man for six days and his resting upon the seventh on the other; the reason for the keeping of the Sabbath is not to be found in this parallel, but in the fact that God blessed the seventh day and hallowed it, because He rested upon it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-22-28-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Exodus 22:28",
+      "strength": "commonly held",
+      "short": "Some read one command said twice: honor rulers",
+      "about": "Some read the second half as explaining the first. On this reading the word rendered God here means the judges and rulers who act in His name, and the ruler of your people names the same men again. Paul cites this law before the high priest in Acts 23:5.",
+      "refs": [
+        "Acts 23:5",
+        "Psalm 82:6"
+      ],
+      "lines": [
+        {
+          "ref": "Exodus 22:28",
+          "words": "You must not blaspheme God",
+          "key": "God"
+        },
+        {
+          "ref": "Exodus 22:28",
+          "words": "or curse the ruler of your people.",
+          "key": "ruler"
+        }
+      ],
+      "pairs": [
+        [
+          "blaspheme",
+          "curse"
+        ],
+        [
+          "God",
+          "the ruler"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the word rendered God is elohim, which Psalm 82:6 also uses of men who judge in God's place.",
+        "strong": [
+          "H0430"
+        ]
+      },
+      "evidence": "John Calvin says that in the usual Hebrew idiom the verse says the same thing twice, so the same persons are called gods and rulers of the people: God's name is given to magistrates as the ministers of His authority. Matthew Poole takes the gods as magistrates and governors, civil or church, since the words that follow explain the former.",
+      "limit": "The BSB renders the word as God and gives no other rendering, so in its own words the first half names God Himself.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 22:28",
+          "quote": "nor is it to be questioned, that, in the ordinary idiom of the Hebrew language, He repeats the same thing twice over; and consequently that the same persons are called “gods,” and “rulers of the people.” The name of God is, figuratively indeed, but most reasonably, applied to magistrates, upon whom, as the ministers of His authority, He has inscribed a mark of His glory.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-14"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 22:28",
+          "quote": "Gods; not gods falsely so called, as some would have it ... but magistrates and governors, whether civil or ecclesiastical, as it is evident both from Acts 23:3-5 and from the following words, which explain the former, according to the common use of Scripture",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/22.htm",
           "retrieved": "2026-11-22"
         }
       ]

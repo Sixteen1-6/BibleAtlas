@@ -340,6 +340,55 @@
       ]
     },
     {
+      "id": "joshua-10-41-building",
+      "kind": "parallelism",
+      "form": "building",
+      "ref": "Joshua 10:41",
+      "strength": "commonly held",
+      "short": "Kadesh-barnea to Gaza, and Goshen to Gibeon",
+      "about": "The two clauses are built alike, each naming a stretch of land from one place to another. The first marks the bounds of the conquest on the west, from Kadesh-barnea to Gaza; the second marks them on the east, the region of Goshen as far as Gibeon. Read together, they take in both sides of the land.",
+      "lines": [
+        {
+          "ref": "Joshua 10:41",
+          "words": "from Kadesh-barnea to Gaza,",
+          "key": "Gaza"
+        },
+        {
+          "ref": "Joshua 10:41",
+          "words": "and the whole region of Goshen as far as Gibeon.",
+          "key": "Gibeon"
+        }
+      ],
+      "pairs": [
+        [
+          "Kadesh-barnea",
+          "Goshen"
+        ],
+        [
+          "Gaza",
+          "Gibeon"
+        ]
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that as the line from Kadesh-barnea to Gaza gives the extent of the conquered land from south to north on the western side, so the parallel clause, Goshen to Gibeon, gives it on the eastern side. T. E. Espin (Barnes' Notes) says the same: the first limits Joshua's conquests on the west, as the other line does on the east.",
+      "checked": "2026-11-29",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 10:41",
+          "quote": "As the line \"from Kadesh-barnea to Gaza\" defines the extent of the conquered country from south to north on the western side, so the parallel clause, \"all the country of Goshen, even unto Gibeon,\" defines the extent from south to north on the eastern side.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-14"
+        },
+        {
+          "source": "barnes",
+          "on": "Joshua 10:41",
+          "quote": "From Kadesh-barnea unto Gaza - Num 13:26 This limits Joshua's conquests on the west, as the other line, \"all the country of Goshen unto Gibeon,\" does on the east.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
       "id": "joshua-13-33-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -421,6 +470,43 @@
           "quote": "she begged (as her marriage portion consisted of a field which, having a southern exposure, was comparatively an arid and barren waste) he would add the adjoining one, which abounded in excellent springs.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "joshua-22-5-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "Joshua 22:5",
+      "strength": "some interpreters",
+      "short": "Love Him, and serve Him with all your heart",
+      "about": "The charge names the sum of the law, love for the LORD and holding fast to Him, and then says the same again in other words: serving Him with all the heart and all the soul. Those last words mark the love asked for as sincere, more than outward worship.",
+      "lines": [
+        {
+          "ref": "Joshua 22:5",
+          "words": "to love the LORD your God,",
+          "key": "love"
+        },
+        {
+          "ref": "Joshua 22:5",
+          "words": "to hold fast to Him,",
+          "key": "hold fast"
+        },
+        {
+          "ref": "Joshua 22:5",
+          "words": "and to serve Him with all your heart and with all your soul.",
+          "key": "serve"
+        }
+      ],
+      "evidence": "John Calvin says Joshua touches on the end and sum of the law, love to God and adherence to Him, and then confirms the same thing in other words that mark sincerity: serving the Lord with the whole heart and soul.",
+      "checked": "2026-11-14",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joshua 22:5",
+          "quote": "He touches also on the end and sum of the Law, love to God, and adherence to him, because outward worship would otherwise be of little value. He confirms the same thing by other words, by which sincerity is denoted, namely, serving the Lord with their whole heart and soul.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-14"
         }
       ]
     },
