@@ -1,77 +1,6 @@
 {
   "notes": [
     {
-      "id": "genesis-1-3-turns",
-      "kind": "parallelism",
-      "form": "turns",
-      "ref": "Genesis 1:3-24",
-      "strength": "commonly held",
-      "short": "Days one to three, answered by days four to six",
-      "about": "The six days of making fall into two threes that take turns. The light of the first day is answered on the fourth by the lights in the sky; the waters and sky of the second, on the fifth by the fish and birds that fill them; the dry land of the third, on the sixth by the creatures of the land.",
-      "lines": [
-        {
-          "ref": "Genesis 1:3",
-          "words": "Let there be light,",
-          "mark": "A",
-          "key": "light"
-        },
-        {
-          "ref": "Genesis 1:6",
-          "words": "Let there be an expanse between the waters, to separate the waters from the waters.",
-          "mark": "B",
-          "key": "expanse"
-        },
-        {
-          "ref": "Genesis 1:9",
-          "words": "Let the waters under the sky be gathered into one place, so that the dry land may appear.",
-          "mark": "C",
-          "key": "dry land"
-        },
-        {
-          "ref": "Genesis 1:14",
-          "words": "Let there be lights in the expanse of the sky to distinguish between the day and the night,",
-          "mark": "A'",
-          "key": "lights"
-        },
-        {
-          "ref": "Genesis 1:20",
-          "words": "Let the waters teem with living creatures, and let birds fly above the earth in the open expanse of the sky.",
-          "mark": "B'",
-          "key": "birds"
-        },
-        {
-          "ref": "Genesis 1:24",
-          "words": "Let the earth bring forth living creatures according to their kinds:",
-          "mark": "C'",
-          "key": "living creatures"
-        }
-      ],
-      "pairs": [
-        [
-          "light",
-          "lights"
-        ]
-      ],
-      "evidence": "James G. Murphy (Barnes' Notes) says the six days fall into two threes that correspond in the course of events: the first and fourth days, the second and fifth, and the third and sixth. R. Payne Smith (Ellicott's Commentary) says the days of the second triad correspond to those of the first, and pairs them in the same way.",
-      "checked": "2026-11-22",
-      "cites": [
-        {
-          "source": "barnes",
-          "on": "Genesis 1:31",
-          "quote": "The six days fall into two threes, corresponding to each other in the course of events. The first and fourth days refer principally to the darkness on the face of the deep; the second and fifth to the disorder and emptiness of the aerial and aqueous elements; and the third and sixth to the similar condition of the land.",
-          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
-          "retrieved": "2026-11-22"
-        },
-        {
-          "source": "ellicott",
-          "on": "Genesis 1:20",
-          "quote": "The days of the second creative triad correspond to those of the first. Light was created on the first day, and on the fourth it was gathered into light-bearers; on the second day air and water were called into being, and on the fifth day they were peopled with life; lastly, on the third day the dry land appeared, and on the sixth day it became the home of animals and man.",
-          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
-          "retrieved": "2026-11-22"
-        }
-      ]
-    },
-    {
       "id": "genesis-1-27-building",
       "kind": "parallelism",
       "form": "building",
@@ -1293,54 +1222,6 @@
           "quote": "\"God (Ha-Elohim, the personal God, not Jehovah, the covenant God) give thee from the dew of heaven, and the fat fields of the earth, and plenty of corn and wine,\" i.e., a land blessed with the dew of heaven and a fruitful soil. ... In משׁמנּי, notwithstanding the absence of the Dagesh from the שׁ, the מ is the prep. מן, as the parallel מטּל proves",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
-        }
-      ]
-    },
-    {
-      "id": "genesis-43-3-mirror",
-      "kind": "parallelism",
-      "form": "mirror",
-      "ref": "Genesis 43:3-5",
-      "strength": "some interpreters",
-      "short": "The man's warning twice, around Jacob's choice",
-      "about": "Judah's answer begins and ends with the warning of the man in Egypt, in the same words. Between them stand the two choices left to Jacob: if he sends Benjamin, the brothers will go down and buy food; if he will not send him, they will not go.",
-      "lines": [
-        {
-          "ref": "Genesis 43:3",
-          "words": "The man solemnly warned us, ‘You will not see my face again unless your brother is with you.’",
-          "mark": "A",
-          "key": "warned"
-        },
-        {
-          "ref": "Genesis 43:4",
-          "words": "If you will send our brother with us, we will go down and buy food for you.",
-          "mark": "B",
-          "key": "send"
-        },
-        {
-          "ref": "Genesis 43:5",
-          "words": "But if you will not send him, we will not go;",
-          "mark": "B'",
-          "key": "send"
-        },
-        {
-          "ref": "Genesis 43:5",
-          "words": "for the man told us, ‘You will not see my face again unless your brother is with you.’",
-          "mark": "A'",
-          "key": "told"
-        }
-      ],
-      "evidence": "Bullinger sets out verses 3 to 5 as an introverted correspondence: the words of the man, Joseph, at the ends, and Jacob's act, to send Benjamin or not to send him, in the middle.",
-      "checked": "2026-11-22",
-      "cites": [
-        {
-          "source": "bullinger-fos",
-          "on": "Genesis 43:3-5",
-          "at": "Introverted Correspondence, p. 374",
-          "url": "https://archive.org/details/figuresofspeechu00bull/page/374/mode/1up",
-          "quote": "A Judah’s words: “The man did solemnly protest unto us, etc.” B Jacob’s act: “If thou wilt send.” B Jacob’s act: “But if thou wilt not send him.” A Joseph’s words: “For the man said unto us, etc.” In A and A , we have Joseph’s words; and in B and B , Jacob’s action.",
-          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
-          "retrieved": "2026-11-22"
         }
       ]
     },
