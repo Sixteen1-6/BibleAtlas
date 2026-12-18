@@ -185,7 +185,7 @@ const PCHK = `python3 -I ${F}/poetrycheck.py <file>`
 
 const res = await pipeline(
   BATCHES,
-  (k) => agent(`${ABOUT}
+  (k) => (args.have || []).includes(k) ? { notes: [{ id: 'saved' }], dropped: [], fromFile: true } : agent(`${ABOUT}
 
 You turn one batch of candidates into notes. Your batch's reading is already gathered in ${H}/work/${keyOf(k)}/pack.md (made by prep.py with the tools below: each candidate's line in the hand-off, vw.py, poetrycheck.py --lines, figname.py, cq.py all for the quotable local works, and the full remark each candidate quotes). Read it first, with the Read tool in parts, and run the tools only for what it lacks: other verses, bm.py, cat.py, resolve.py, a Bible Hub page.
 Each candidate gives: form (the form its note takes), figure and label (what the search took it for), ref (its verses), tier, quotes (sentences where a quotable writer names it, with the writer the cite list gives for that book and the verse he heads the remark with), bullinger (Bullinger's own words on it, if any), others (Gill, Wesley or Geneva sentences: leads for a second writer, never quoted), why (the search's own note on it), live (live figure notes whose verses meet it) and layers (live Layers notes on those verses). Leave out a candidate when a live figure note already has the same form on the same place.
@@ -207,7 +207,7 @@ Save your notes to ${H}/work/${keyOf(k)}/draft.json as {"notes": [...]}, run ${F
     return agent(`${ABOUT}
 
 You are the skeptic for one batch of draft notes, before they go live. Find what is wrong and fix it, or drop the note. The drafts:
-${strip(draft.notes)}
+${draft.fromFile ? `they are saved in ${H}/work/${keyOf(k)}/draft.json, an object {"notes": [...]} a writer made earlier. Read the whole file with the Read tool (in parts if it is long) before you check anything; it is the only copy of the drafts.` : strip(draft.notes)}
 
 ${FORMAT}
 
@@ -256,7 +256,7 @@ Look hardest for: about or short saying more than the quotes; a quote that does 
 
 return res.filter(Boolean).map((r) => ({
   k: r.k,
-  drafted: (r.draft && r.draft.notes || []).length,
+  drafted: r.draft && r.draft.fromFile ? 'saved' : (r.draft && r.draft.notes || []).length,
   dropped_by_writer: (r.draft && r.draft.dropped || []).map((d) => ({ n: d.n, ref: d.ref, reason: d.reason })),
   checked: r.judged ? (r.judged.notes || []).length : 0,
   final: r.final ? (r.final.notes || []).length : 0,

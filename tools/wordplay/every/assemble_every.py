@@ -70,12 +70,17 @@ for f in sorted(glob.glob(f'{repo}/config/figures/*.json')):
 batches = jload(f'{H}/batches.json')
 JROOT = '/root/.claude/projects/-home-claude/8f2fa849-c61c-5244-bf9c-beef3d451f62/subagents/workflows'
 RES = figpost.journal_results([f'{JROOT}/{r}/journal.jsonl' for r in jload(f'{H}/runs.json')])
+# batches whose checked.json came from a skeptic that returned, in a run whose journal is gone (the container was lost)
+FILES_OK = set(jload(f'{H}/files-ok.json')) if os.path.exists(f'{H}/files-ok.json') else set()
 new, recs_all, seen_ids = [], [], set(live)
 for b in batches:
     k = b['key']
     d = f'{H}/work/{k}'
     # the last stage that returned, as the workflow journal records it (a file alone may be from a stage cut off)
     stage = next((st for st in ('confirm', 'check') if (RES.get(f'{st}:{k}') or {}).get('notes') is not None), None)
+    if not stage and k in FILES_OK and os.path.exists(f'{d}/checked.json'):
+        stage = 'check-file'
+        RES[f'{stage}:{k}'] = jload(f'{d}/checked.json')
     if not stage:
         report['unfinished'].append(k)
         continue
