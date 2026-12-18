@@ -38,7 +38,12 @@ export default defineConfig(({ mode }) => {
     plugins: [preact(), esvProxy(env.ESV_API_KEY)],
     define: { __ASK_KEY__: JSON.stringify(askKey()) },
     worker: { format: 'es' },
-    build: { target: 'es2022', assetsInlineLimit: 0 },
+    build: {
+      target: 'es2022',
+      assetsInlineLimit: 0,
+      // The sky page (/sky/) is a page of its own beside the map.
+      rollupOptions: { input: { main: fileURLToPath(new URL('./index.html', import.meta.url)), sky: fileURLToPath(new URL('./sky/index.html', import.meta.url)) } },
+    },
     server: { port: 5173 },
   };
 });

@@ -1,0 +1,375 @@
+/* The sky page. The sky is night in both page themes, as the main map is;
+   the theme only changes the cards laid over it. */
+
+:root {
+  --sk-ink: #f3eee2;
+  --sk-muted: #a3aacb;
+  --sk-card: rgba(10, 14, 32, 0.86);
+  --sk-line: rgba(255, 255, 255, 0.12);
+  --sk-gold: #ffd27a;
+  --sk-button: rgba(255, 255, 255, 0.07);
+  --sk-sky: radial-gradient(ellipse 70% 55% at 50% 50%, rgba(42, 35, 80, 0.55), rgba(42, 35, 80, 0) 70%),
+    linear-gradient(180deg, #04060e 0%, #060914 45%, #0b1028 100%);
+}
+:root[data-theme='light'] {
+  --sk-ink: #2a2418;
+  --sk-muted: #6d6656;
+  --sk-card: rgba(251, 247, 238, 0.94);
+  --sk-line: rgba(42, 36, 24, 0.14);
+  --sk-gold: #9a6a12;
+  --sk-button: rgba(42, 36, 24, 0.06);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --sk-ink: #2a2418;
+    --sk-muted: #6d6656;
+    --sk-card: rgba(251, 247, 238, 0.94);
+    --sk-line: rgba(42, 36, 24, 0.14);
+    --sk-gold: #9a6a12;
+    --sk-button: rgba(42, 36, 24, 0.06);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body.sk-body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--sk-sky);
+  background-color: #04060e;
+  font-family: 'Instrument Sans', system-ui, sans-serif;
+  color: var(--sk-ink);
+  -webkit-text-size-adjust: 100%;
+}
+#sky {
+  position: fixed;
+  inset: 0;
+}
+.sk-loading {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: #a3aacb;
+  font-size: 15px;
+}
+.sk-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+.sk-canvas:active {
+  cursor: grabbing;
+}
+
+.sk-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  transition: opacity 0.3s;
+}
+.sk-labels span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: #e9e3d3;
+  text-shadow: 0 0 6px #04060e, 0 0 2px #04060e;
+  white-space: nowrap;
+}
+.sk-labels-dim {
+  opacity: 0.18;
+}
+
+/* Cards and controls over the sky. */
+.sk-head,
+.sk-card,
+.sk-groups,
+.sk-zoom,
+.sk-tip {
+  position: absolute;
+  background: var(--sk-card);
+  border: 1px solid var(--sk-line);
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.sk-head {
+  top: 16px;
+  left: 16px;
+  width: min(380px, calc(100vw - 32px));
+  padding: 14px 16px;
+}
+.sk-back {
+  font-size: 13px;
+  color: var(--sk-muted);
+  text-decoration: none;
+}
+.sk-back:hover {
+  color: var(--sk-ink);
+}
+.sk-head h1 {
+  margin: 6px 0 4px;
+  font-family: 'Literata', Georgia, serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+.sk-sub {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--sk-muted);
+}
+.sk-search {
+  display: flex;
+  gap: 6px;
+}
+.sk-search input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 16px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  border: 1px solid var(--sk-line);
+  background: var(--sk-button);
+  color: var(--sk-ink);
+}
+.sk-search input::placeholder {
+  color: var(--sk-muted);
+}
+button {
+  font: inherit;
+  color: var(--sk-ink);
+  background: var(--sk-button);
+  border: 1px solid var(--sk-line);
+  border-radius: 9px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+button:hover {
+  border-color: var(--sk-gold);
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--sk-gold);
+  outline-offset: 2px;
+}
+.sk-miss {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--sk-muted);
+}
+
+.sk-groups {
+  top: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+}
+.sk-groups button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: none;
+  padding: 4px 8px;
+  font-size: 13px;
+  text-align: left;
+  color: var(--sk-muted);
+}
+.sk-groups button:hover,
+.sk-groups button.on {
+  color: var(--sk-ink);
+  background: var(--sk-button);
+}
+.sk-groups i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.sk-zoom {
+  right: 16px;
+  bottom: 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+}
+.sk-zoom button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  font-size: 18px;
+}
+
+.sk-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 44px;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: #a3aacb;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.sk-card {
+  left: 16px;
+  bottom: 44px;
+  width: min(420px, calc(100vw - 32px));
+  max-height: 46vh;
+  overflow: auto;
+  padding: 14px 16px;
+}
+.sk-card h2 {
+  margin: 0 28px 6px 0;
+  font-family: 'Literata', Georgia, serif;
+  font-weight: 400;
+  font-size: 20px;
+}
+.sk-x {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+.sk-verse {
+  margin: 0 0 10px;
+  font-family: 'Literata', Georgia, serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.sk-blurb {
+  font-size: 15px;
+}
+.sk-meta {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--sk-muted);
+  line-height: 1.45;
+}
+.sk-links {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sk-links button {
+  font-size: 13px;
+  padding: 4px 10px;
+}
+.sk-open {
+  font-size: 14px;
+  color: var(--sk-gold);
+}
+
+.sk-tip {
+  padding: 4px 9px;
+  font-size: 13px;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.sk-foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  text-align: center;
+  font-size: 11px;
+  color: #8189a8;
+  pointer-events: none;
+}
+.sk-foot a {
+  color: #a3aacb;
+  pointer-events: auto;
+}
+
+.sk-error {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 8px;
+  text-align: center;
+  color: #f3eee2;
+}
+.sk-error a {
+  color: #ffd27a;
+}
+
+/* Phones: the title shrinks, the book groups become a scrolling row, and the
+   chosen verse's card sits above the bottom edge. */
+@media (max-width: 640px) {
+  .sk-head {
+    top: 8px;
+    left: 8px;
+    width: calc(100vw - 16px);
+    padding: 10px 12px;
+  }
+  .sk-head h1 {
+    font-size: 19px;
+    margin: 2px 0;
+  }
+  .sk-sub {
+    display: none;
+  }
+  .sk-groups {
+    top: auto;
+    right: 8px;
+    left: 8px;
+    bottom: 34px;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 4px;
+    scrollbar-width: none;
+  }
+  .sk-groups button {
+    white-space: nowrap;
+  }
+  .sk-zoom {
+    right: 8px;
+    bottom: auto;
+    top: 128px;
+  }
+  .sk-hint {
+    bottom: 84px;
+    white-space: normal;
+    width: 90vw;
+    text-align: center;
+  }
+  .sk-under-card,
+  .sk-group-card {
+    display: none;
+  }
+  .sk-card {
+    left: 8px;
+    bottom: 34px;
+    width: calc(100vw - 16px);
+    max-height: 48vh;
+    z-index: 2;
+  }
+}
