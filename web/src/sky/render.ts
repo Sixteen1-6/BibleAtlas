@@ -2,7 +2,15 @@
 // lit links as lines. Light is added up (additive blending), as on the main
 // map, so crowded places glow rather than turning into a flat blob.
 
-import type { Stars } from './layout';
+/** Everything drawn as a point: verses first, then names. */
+export interface Points {
+  n: number;
+  pos: Float32Array;
+  color: Float32Array;
+  size: Float32Array;
+  /** 1 for a name (drawn with a ring), 0 for a verse. */
+  ring: Float32Array;
+}
 
 export interface Camera {
   /** Point the camera turns around. */
@@ -20,12 +28,23 @@ in vec3 a_pos;
 in vec3 a_color;
 in float a_size;
 in float a_lit;
+in float a_vis;
+in float a_ring;
 uniform mat4 u_mvp;
 uniform float u_scale;
 uniform float u_focus;
 out vec3 v_color;
 out float v_alpha;
+out float v_ring;
 void main() {
+  v_ring = a_ring;
+  if (a_vis < 0.5) {
+    gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+    gl_PointSize = 0.0;
+    v_color = vec3(0.0);
+    v_alpha = 0.0;
+    return;
+  }
   vec4 p = u_mvp * vec4(a_pos, 1.0);
   gl_Position = p;
   float near = clamp(1.6 / max(p.w, 0.05), 0.25, 3.5);
@@ -39,6 +58,7 @@ const STAR_FS = `#version 300 es
 precision mediump float;
 in vec3 v_color;
 in float v_alpha;
+in float v_ring;
 out vec4 o;
 void main() {
   vec2 d = gl_PointCoord * 2.0 - 1.0;
@@ -46,7 +66,10 @@ void main() {
   if (r2 > 1.0) discard;
   float core = exp(-r2 * 9.0);
   float halo = exp(-r2 * 3.0) * 0.3 * (1.0 - r2);
-  vec3 c = v_color * (core + halo) * v_alpha;
+  // A name (person, place, theme) wears a thin ring, so it never reads as a verse.
+  float r = sqrt(r2);
+  float ring = v_ring * exp(-pow((r - 0.78) * 9.0, 2.0)) * 0.9;
+  vec3 c = v_color * (core + halo + ring) * v_alpha;
   // Premultiplied light over the page's own sky: no dark disc around a dim star.
   o = vec4(c, max(c.r, max(c.g, c.b)));
 }`;
@@ -88,7 +111,9 @@ function compile(gl: WebGL2RenderingContext, vs: string, fs: string): WebGLProgr
 }
 
 /** Column-major view-projection matrix for a camera. */
-export function viewProjection(c: Camera, aspect: number): Float32Array {
+/** shiftX, shiftY: where the target sits, in clip units from the centre, so a
+ *  card over part of the screen never hides the thing it is about. */
+export function viewProjection(c: Camera, aspect: number, shiftX = 0, shiftY = 0): Float32Array {
   const cp = Math.cos(c.pitch);
   const eye = [
     c.target[0] + c.dist * cp * Math.sin(c.yaw),
@@ -127,7 +152,7 @@ export function viewProjection(c: Camera, aspect: number): Float32Array {
   const f = 1 / Math.tan(fov / 2);
   const near = 0.005;
   const far = 20;
-  const proj = [f / aspect, 0, 0, 0, 0, f, 0, 0, 0, 0, (far + near) / (near - far), -1, 0, 0, (2 * far * near) / (near - far), 0];
+  const proj = [f / aspect, 0, 0, 0, 0, f, 0, 0, -shiftX, -shiftY, (far + near) / (near - far), -1, 0, 0, (2 * far * near) / (near - far), 0];
   const out = new Float32Array(16);
   for (let col = 0; col < 4; col++)
     for (let row = 0; row < 4; row++) {
@@ -159,9 +184,14 @@ export class SkyRenderer {
   private n: number;
   focus = false;
 
+  private visBuf: WebGLBuffer;
+  private sparkVao: WebGLVertexArrayObject;
+  private sparkPos: WebGLBuffer;
+  private sparkCount = 0;
+
   constructor(
     readonly canvas: HTMLCanvasElement,
-    stars: Stars,
+    stars: Points,
   ) {
     const gl = canvas.getContext('webgl2', { antialias: true, premultipliedAlpha: true });
     if (!gl) throw new Error('This browser cannot draw the sky (no WebGL2).');
@@ -184,7 +214,20 @@ export class SkyRenderer {
     attr(this.star, 'a_pos', stars.pos, 3);
     attr(this.star, 'a_color', stars.color, 3);
     attr(this.star, 'a_size', stars.size, 1);
+    attr(this.star, 'a_ring', stars.ring, 1);
     this.litBuf = attr(this.star, 'a_lit', new Float32Array(stars.n), 1, gl.DYNAMIC_DRAW);
+    this.visBuf = attr(this.star, 'a_vis', new Float32Array(stars.n).fill(1), 1, gl.DYNAMIC_DRAW);
+
+    // Sparks: a few bright points that run along a chain of links.
+    this.sparkVao = gl.createVertexArray()!;
+    gl.bindVertexArray(this.sparkVao);
+    const SPARKS = 12;
+    this.sparkPos = attr(this.star, 'a_pos', new Float32Array(SPARKS * 3), 3, gl.DYNAMIC_DRAW);
+    attr(this.star, 'a_color', new Float32Array(SPARKS * 3).fill(1).map((_, i) => (i % 3 === 2 ? 0.75 : 1)), 3);
+    attr(this.star, 'a_size', Float32Array.from({ length: SPARKS }, (_, i) => 9 * Math.pow(0.8, i)), 1);
+    attr(this.star, 'a_ring', new Float32Array(SPARKS), 1);
+    attr(this.star, 'a_lit', new Float32Array(SPARKS).fill(1), 1);
+    attr(this.star, 'a_vis', new Float32Array(SPARKS).fill(1), 1);
 
     this.lineVao = gl.createVertexArray()!;
     gl.bindVertexArray(this.lineVao);
@@ -205,6 +248,22 @@ export class SkyRenderer {
     this.focus = lit !== null;
     gl.bindBuffer(gl.ARRAY_BUFFER, this.litBuf);
     gl.bufferData(gl.ARRAY_BUFFER, lit ?? new Float32Array(this.n), gl.DYNAMIC_DRAW);
+  }
+
+  /** Which points are shown at all (1) and which hidden (0). */
+  setVisible(vis: Float32Array): void {
+    const gl = this.gl;
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.visBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, vis, gl.DYNAMIC_DRAW);
+  }
+
+  /** Up to 12 spark positions, head first; an empty array hides them. */
+  setSparks(pos: Float32Array): void {
+    const gl = this.gl;
+    this.sparkCount = Math.min(12, pos.length / 3);
+    if (!this.sparkCount) return;
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.sparkPos);
+    gl.bufferSubData(gl.ARRAY_BUFFER, 0, pos.subarray(0, this.sparkCount * 3));
   }
 
   /** Lines as x0 y0 z0 r g b a x1 y1 z1 r g b a per line. */
@@ -234,6 +293,11 @@ export class SkyRenderer {
     gl.uniform1f(gl.getUniformLocation(this.star, 'u_focus'), this.focus ? 1 : 0);
     gl.bindVertexArray(this.starVao);
     gl.drawArrays(gl.POINTS, 0, this.n);
+    if (this.sparkCount) {
+      gl.uniform1f(gl.getUniformLocation(this.star, 'u_focus'), 1);
+      gl.bindVertexArray(this.sparkVao);
+      gl.drawArrays(gl.POINTS, 0, this.sparkCount);
+    }
     gl.bindVertexArray(null);
   }
 }
