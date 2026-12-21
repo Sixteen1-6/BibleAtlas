@@ -69,7 +69,11 @@ for f in sorted(glob.glob(f'{repo}/config/figures/*.json')):
 
 batches = jload(f'{H}/batches.json')
 JROOT = '/root/.claude/projects/-home-claude/8f2fa849-c61c-5244-bf9c-beef3d451f62/subagents/workflows'
-RES = figpost.journal_results([f'{JROOT}/{r}/journal.jsonl' for r in jload(f'{H}/runs.json')])
+JPATHS = [f'{JROOT}/{r}/journal.jsonl' for r in jload(f'{H}/runs.json')]
+for p in JPATHS:
+    if not os.path.exists(p):
+        print('journal gone (container reset), using files-ok.json for its batches:', p)
+RES = figpost.journal_results([p for p in JPATHS if os.path.exists(p)])
 # batches whose checked.json came from a skeptic that returned, in a run whose journal is gone (the container was lost)
 FILES_OK = set(jload(f'{H}/files-ok.json')) if os.path.exists(f'{H}/files-ok.json') else set()
 new, recs_all, seen_ids = [], [], set(live)

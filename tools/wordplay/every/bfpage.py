@@ -63,6 +63,8 @@ def find(q):
 
 
 def add(q, search_page):
+    if int(search_page) < 1:
+        sys.exit('search page must be 1 or more: an empty search is not a page')
     r = {'words': q, 'search_page': int(search_page), 'printed': int(search_page) - 54, 'by': os.environ.get('BF_BY', 'an agent')}
     with open(DB, 'a') as o:
         fcntl.flock(o, fcntl.LOCK_EX)
