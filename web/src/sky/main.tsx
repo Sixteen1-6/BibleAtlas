@@ -1,9 +1,9 @@
 // The sky page (/sky/): every verse of the Bible as a star, placed by its
-// cross-references, with the people, places and themes shining among the
+// cross-references, with the people, places, themes and events shining among the
 // verses that use them, and everything connected. A page of its own beside
 // the main map. It reads the same build output as the map (data/atlas.bin,
-// the BSB text shards, the themes, and the People and Places extras' files)
-// and stores nothing of its own.
+// the BSB text shards, the themes, the tours, and the People, Places,
+// Quotations and Prophecies extras' files) and stores nothing of its own.
 
 import '@fontsource/instrument-sans/400.css';
 import '@fontsource/instrument-sans/600.css';
@@ -15,8 +15,9 @@ import { getVerse } from '../data/text';
 import { THREAD_VOTES, themeLinksOf } from '../data/thread';
 import { GENRE, rgb } from '../ui/colors';
 import { type Stars, buildStars } from './layout';
-import { KIND_COLOR, KIND_LABEL, KIND_PLURAL, type Kind, type Noun, type Nouns, type Step, findPath, loadNouns, placeNouns, sharedVerses, tiesOf } from './nouns';
+import { KINDS, KIND_COLOR, KIND_LABEL, KIND_PLURAL, type Kind, type Noun, type Nouns, type Step, findPath, loadNouns, placeNouns, sharedVerses, tiesOf } from './nouns';
 import { type Camera, type Points, SkyRenderer, project, viewProjection } from './render';
+import { type Stories, THREADS, type ThreadId, type Tour, loadStories } from './stories';
 import './sky.css';
 
 // A node is a verse (0 .. n-1) or a name (n + its index in nouns.list).
@@ -25,6 +26,7 @@ interface World {
   a: Atlas;
   st: Stars;
   nouns: Nouns;
+  stories: Stories;
   pts: Points;
   /** Lower-cased name or label -> node, the name used most often winning. */
   byName: Map<string, number>;
@@ -36,10 +38,12 @@ type Focus =
   | { kind: 'none' }
   | { kind: 'node'; node: number }
   | { kind: 'path'; from: number; to: number }
-  | { kind: 'group'; genre: string };
+  | { kind: 'group'; genre: string }
+  | { kind: 'tour'; id: string; at: number }
+  | { kind: 'thread'; id: ThreadId };
 
 type Show = Record<'verse' | Kind, boolean>;
-const SHOW_ALL: Show = { verse: true, person: true, place: true, theme: true };
+const SHOW_ALL: Show = { verse: true, person: true, place: true, theme: true, event: true };
 
 // ------------------------------------------------------------ helpers
 
@@ -145,6 +149,10 @@ function focusFromHash(w: World): Focus {
   const from = fromToken(w, h.get('from'));
   const to = fromToken(w, h.get('to'));
   if (from !== null && to !== null) return { kind: 'path', from, to };
+  const tour = w.stories.tours.find((x) => x.id === h.get('tour'));
+  if (tour) return { kind: 'tour', id: tour.id, at: Math.max(0, Math.min(tour.steps.length, Number(h.get('at')) || 1) - 1) };
+  const thread = h.get('thread');
+  if (thread && Object.hasOwn(THREADS, thread)) return { kind: 'thread', id: thread as ThreadId };
   const t = h.get('t');
   const node = fromToken(w, h.get('v') ?? (t ? `theme:${t}` : null));
   if (node !== null) return { kind: 'node', node };
@@ -154,6 +162,8 @@ function focusFromHash(w: World): Focus {
 function focusToHash(w: World, f: Focus): string {
   if (f.kind === 'node') return `#v=${tokenOf(w, f.node)}`;
   if (f.kind === 'path') return `#from=${tokenOf(w, f.from)}&to=${tokenOf(w, f.to)}`;
+  if (f.kind === 'tour') return `#tour=${f.id}&at=${f.at + 1}`;
+  if (f.kind === 'thread') return `#thread=${f.id}`;
   return '';
 }
 
@@ -195,7 +205,8 @@ function lineData(pts: Points, lines: Line[]): Float32Array {
 }
 
 const GOLD = rgb('#ffd27a');
-const KIND_RGB: Record<Kind, [number, number, number]> = { person: rgb(KIND_COLOR.person), place: rgb(KIND_COLOR.place), theme: rgb(KIND_COLOR.theme) };
+const KIND_RGB: Record<Kind, [number, number, number]> = { person: rgb(KIND_COLOR.person), place: rgb(KIND_COLOR.place), theme: rgb(KIND_COLOR.theme), event: rgb(KIND_COLOR.event) };
+const THREAD_RGB: Record<ThreadId, [number, number, number]> = { quotes: rgb(THREADS.quotes.color), fulfilled: rgb(THREADS.fulfilled.color) };
 
 // ------------------------------------------------------------ the page
 
@@ -224,6 +235,9 @@ function Sky({ w }: { w: World }) {
   const goal = useRef<Camera | null>(null);
   const dirty = useRef(true);
   const zoomRef = useRef<(k: number) => void>(() => {});
+  const closeRef = useRef<() => void>(() => {});
+  /** Moves along the tour being followed, or null off a tour. */
+  const stepRef = useRef<((by: number) => void) | null>(null);
   const visibleRef = useRef<Uint8Array>(new Uint8Array(pts.n).fill(1));
   // Where the chosen thing sits on screen: beside the card, not under it.
   const shift = useRef<[number, number]>([0, 0]);
@@ -238,6 +252,9 @@ function Sky({ w }: { w: World }) {
   const [error, setError] = useState<string | null>(null);
 
   const path = useMemo(() => (focus.kind === 'path' ? findPath(a, nouns, focus.from, focus.to) : null), [a, nouns, focus]);
+
+  const tour = focus.kind === 'tour' ? w.stories.tours.find((t) => t.id === focus.id)! : null;
+  const at = focus.kind === 'tour' ? focus.at : 0;
 
   // What is lit, which lines are drawn and which names are written.
   const view = useMemo(() => {
@@ -256,6 +273,24 @@ function Sky({ w }: { w: World }) {
     if (focus.kind === 'group') {
       for (let v = 0; v < a.n; v++) if (a.books[a.verseBook[v]].genre === focus.genre) lit.push(v);
       return { lit, lines, labels, books: true };
+    }
+    if (focus.kind === 'thread') {
+      for (const [ot, nt, echo] of w.stories.threads[focus.id]) {
+        lit.push(ot, nt);
+        lines.push([ot, nt, echo ? 0.25 : 0.6, THREAD_RGB[focus.id]]);
+      }
+      return { lit, lines, labels, books: true };
+    }
+    if (focus.kind === 'tour') {
+      const steps = tour!.steps;
+      if (tour!.noun !== undefined) lit.push(a.n + tour!.noun);
+      steps.forEach((v, k) => {
+        lit.push(v);
+        // The way come is bright, the way ahead faint.
+        if (k > 0) lines.push([steps[k - 1], v, k <= at ? 1 : 0.22, GOLD]);
+        add(v, k === at ? 2e9 : 1e6 - Math.abs(k - at));
+      });
+      return { lit, lines, labels, books: false };
     }
     if (focus.kind === 'path') {
       lit.push(focus.from, focus.to);
@@ -284,6 +319,11 @@ function Sky({ w }: { w: World }) {
         lines.push([node, a.n + j, 0.8, KIND_RGB[nouns.list[j].kind]]);
         add(a.n + j, 1e6);
       }
+      for (const id of ['quotes', 'fulfilled'] as const)
+        for (const [u] of threadEnds(w, id, node)) {
+          lit.push(u);
+          lines.push([node, u, 1, THREAD_RGB[id]]);
+        }
       return { lit, lines, labels, books: false };
     }
     const i = node - a.n;
@@ -306,11 +346,11 @@ function Sky({ w }: { w: World }) {
       if (t) for (const e of themeLinksOf(a, t, THREAD_VOTES)) lines.push([a.xSrc[e], a.xDst[e], 0.12, GOLD]);
     }
     return { lit, lines, labels, books: false };
-  }, [w, a, nouns, focus, path]);
+  }, [w, a, nouns, focus, path, tour, at]);
 
-  // The chain a spark runs along: the path's nodes, or none.
+  // The chain a spark runs along: the path's nodes, a tour's last leg, or none.
   const chainRef = useRef<number[] | null>(null);
-  chainRef.current = focus.kind === 'path' && path ? [focus.from, ...path.map((s) => s.to)] : null;
+  chainRef.current = focus.kind === 'path' && path ? [focus.from, ...path.map((s) => s.to)] : tour && at > 0 ? [tour.steps[at - 1], tour.steps[at]] : null;
 
   const labelItemsRef = useRef<LabelItem[]>([]);
   labelItemsRef.current = view.labels;
@@ -330,15 +370,22 @@ function Sky({ w }: { w: World }) {
 
   // Fly toward what was chosen.
   useEffect(() => {
-    const carded = focus.kind === 'node' || focus.kind === 'path';
+    const carded = focus.kind !== 'none' && focus.kind !== 'group';
     const phone = innerWidth < 640;
     // The card is at the bottom on a phone and on the left elsewhere.
     shiftGoal.current = !carded ? [0, 0] : phone ? [0, 0.5] : [Math.min(0.22, 320 / innerWidth), 0];
     dirty.current = true;
     const c = cam.current;
-    if (focus.kind === 'node') {
-      const v = focus.node;
+    if (focus.kind === 'node' || tour) {
+      const v = tour ? tour.steps[at] : (focus as { node: number }).node;
       goal.current = { ...c, target: [pts.pos[v * 3], pts.pos[v * 3 + 1], pts.pos[v * 3 + 2]], dist: Math.min(c.dist, v < a.n ? 0.9 : 1.4) };
+      if (tour) {
+        // Near enough to tell this step from the ones beside it.
+        let leg = 0;
+        for (const u of [tour.steps[at - 1], tour.steps[at + 1]])
+          if (u !== undefined) leg = Math.max(leg, Math.hypot(pts.pos[u * 3] - pts.pos[v * 3], pts.pos[u * 3 + 1] - pts.pos[v * 3 + 1], pts.pos[u * 3 + 2] - pts.pos[v * 3 + 2]));
+        goal.current.dist = Math.max(0.3, Math.min(0.9, leg * 3));
+      }
     } else if (focus.kind === 'path' && path) {
       const nodes = [focus.from, ...path.map((s) => s.to)];
       const t: [number, number, number] = [0, 0, 0];
@@ -346,9 +393,10 @@ function Sky({ w }: { w: World }) {
       let r = 0;
       for (const v of nodes) r = Math.max(r, Math.hypot(pts.pos[v * 3] - t[0], pts.pos[v * 3 + 1] - t[1], pts.pos[v * 3 + 2] - t[2]));
       goal.current = { ...c, target: t, dist: Math.max(0.6, Math.min(homeDist() * 1.2, r * (innerWidth < 640 ? 4.5 : 3.4))) };
-    } else return;
-    dirty.current = true;
-  }, [focus, pts, path, a]);
+    } else if (focus.kind === 'thread') {
+      goal.current = { ...c, target: [0, 0, 0], dist: homeDist() };
+    }
+  }, [focus, pts, path, a, tour, at]);
 
   // Set up WebGL once.
   useEffect(() => {
@@ -438,9 +486,15 @@ function Sky({ w }: { w: World }) {
       if (g) {
         const k = still.matches ? 1 : 1 - Math.exp(-dt * 4);
         for (let i = 0; i < 3; i++) c.target[i] += (g.target[i] - c.target[i]) * k;
-        c.dist += (g.dist - c.dist) * k;
-        if (Math.hypot(g.target[0] - c.target[0], g.target[1] - c.target[1], g.target[2] - c.target[2]) < 1e-4 && Math.abs(g.dist - c.dist) < 1e-4) goal.current = null;
+        // A long flight draws back to see the way, then comes down on the star.
+        const left = Math.hypot(g.target[0] - c.target[0], g.target[1] - c.target[1], g.target[2] - c.target[2]);
+        c.dist += (Math.max(g.dist, Math.min(homeDist(), g.dist + left * 0.7)) - c.dist) * k;
+        if (left < 1e-4 && Math.abs(g.dist - c.dist) < 1e-4) goal.current = null;
         dirty.current = true;
+      }
+      if (keys.size) {
+        fly(dt);
+        idle = 0;
       }
       // A slow turn while nobody touches the sky.
       idle += dt;
@@ -479,6 +533,56 @@ function Sky({ w }: { w: World }) {
       placeLabels(m);
     };
     raf = requestAnimationFrame(frame);
+
+    // Flying with the keyboard: the arrows or W A S D move over the sky, Q and E
+    // turn, R and F tilt, + and - come closer and step back.
+    const keys = new Set<string>();
+    const FLY = /^(Arrow(Up|Down|Left|Right)|Key[WASDQERF]|Equal|Minus|NumpadAdd|NumpadSubtract)$/;
+    const held = (...codes: string[]) => (codes.some((k) => keys.has(k)) ? 1 : 0);
+    const fly = (dt: number) => {
+      const c = cam.current;
+      const ahead = held('ArrowUp', 'KeyW') - held('ArrowDown', 'KeyS');
+      const side = held('ArrowRight', 'KeyD') - held('ArrowLeft', 'KeyA');
+      if (ahead || side) goal.current = null;
+      const step = dt * Math.max(0.08, c.dist) * 0.8;
+      c.target[0] += (-Math.sin(c.yaw) * ahead + Math.cos(c.yaw) * side) * step;
+      c.target[2] += (-Math.cos(c.yaw) * ahead - Math.sin(c.yaw) * side) * step;
+      // Never so far out that the sky is lost.
+      const out = Math.hypot(c.target[0], c.target[2]);
+      if (out > 1.6) {
+        c.target[0] *= 1.6 / out;
+        c.target[2] *= 1.6 / out;
+      }
+      c.yaw += (held('KeyE') - held('KeyQ')) * dt * 1.2;
+      c.pitch = Math.max(-1.45, Math.min(1.45, c.pitch + (held('KeyR') - held('KeyF')) * dt));
+      const near = held('Equal', 'NumpadAdd') - held('Minus', 'NumpadSubtract');
+      if (near) zoom(Math.exp(-near * dt * 1.6));
+      dirty.current = true;
+    };
+    const keydown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+      const t = e.target as HTMLElement;
+      // Typing stays typing, and the arrows still scroll a card.
+      if (t instanceof HTMLInputElement && t.type !== 'checkbox') return;
+      if (e.key === 'Escape') {
+        closeRef.current();
+        return;
+      }
+      const turn = stepRef.current;
+      if (turn && (e.code === 'ArrowLeft' || e.code === 'ArrowRight')) {
+        e.preventDefault();
+        if (!e.repeat) turn(e.code === 'ArrowRight' ? 1 : -1);
+        return;
+      }
+      if (!FLY.test(e.code) || (e.code.startsWith('Arrow') && t.closest?.('.sk-card'))) return;
+      e.preventDefault();
+      keys.add(e.code);
+    };
+    const keyup = (e: KeyboardEvent) => keys.delete(e.code);
+    const letGo = () => keys.clear();
+    addEventListener('keydown', keydown);
+    addEventListener('keyup', keyup);
+    addEventListener('blur', letGo);
 
     // Turning, coming closer, choosing.
     let moved = 0;
@@ -587,6 +691,9 @@ function Sky({ w }: { w: World }) {
     return () => {
       cancelAnimationFrame(raf);
       ro.disconnect();
+      removeEventListener('keydown', keydown);
+      removeEventListener('keyup', keyup);
+      removeEventListener('blur', letGo);
       canvas.removeEventListener('pointerdown', down);
       canvas.removeEventListener('pointermove', move);
       canvas.removeEventListener('pointerup', up);
@@ -641,6 +748,12 @@ function Sky({ w }: { w: World }) {
     goal.current = { target: [0, 0, 0], yaw: cam.current.yaw, pitch: cam.current.pitch, dist: homeDist() };
   };
 
+  const goTo = (to: number) => {
+    if (tour && to >= 0 && to < tour.steps.length) setFocus({ kind: 'tour', id: tour.id, at: to });
+  };
+  closeRef.current = () => focus.kind !== 'none' && reset();
+  stepRef.current = tour ? (by) => goTo(at + by) : null;
+
   const startConnect = (node: number) => {
     setConnecting(true);
     setQuery(nodeName(w, node));
@@ -660,7 +773,7 @@ function Sky({ w }: { w: World }) {
 
   return (
     <>
-      <canvas ref={canvasRef} class="sk-canvas" aria-label="Every verse of the Bible as a star, with its people, places and themes. Drag to turn, scroll to come closer, tap a light to open it." />
+      <canvas ref={canvasRef} class="sk-canvas" aria-label="Every verse of the Bible as a star, with its people, places, themes and events. Drag to turn, scroll to come closer, tap a light to open it. The arrow keys fly." />
       <div ref={labelsRef} class="sk-labels" aria-hidden="true">
         {a.books.map((b) => (
           <span key={b.osis} class="sk-book">
@@ -680,14 +793,14 @@ function Sky({ w }: { w: World }) {
         </a>
         <h1>Every verse a star</h1>
         <p class="sk-sub">
-          {a.n.toLocaleString()} verses, each drawn toward the verses it is linked to, with {nouns.list.length.toLocaleString()} people, places and themes shining among the verses that name them. Everything here is connected.
+          {a.n.toLocaleString()} verses, each drawn toward the verses it is linked to, with {nouns.list.length.toLocaleString()} people, places, themes and events shining among them. Everything here is connected.
         </p>
         <form class="sk-search" onSubmit={search} role="search">
           <input
             value={query}
             list="sk-names"
-            placeholder={connecting ? 'From (Abraham, Isaiah 53:5)' : 'A verse, person, place or theme'}
-            aria-label={connecting ? 'From' : 'Find a verse, person, place or theme'}
+            placeholder={connecting ? 'From (Abraham, Isaiah 53:5)' : 'A verse, name, theme or event'}
+            aria-label={connecting ? 'From' : 'Find a verse, person, place, theme or event'}
             onInput={(e) => {
               setQuery((e.target as HTMLInputElement).value);
               setMiss(false);
@@ -735,8 +848,26 @@ function Sky({ w }: { w: World }) {
       </header>
 
       <nav class={`sk-groups${focus.kind === 'none' || focus.kind === 'group' ? '' : ' sk-under-card'}`} aria-label="What the sky shows">
+        <p class="sk-gh">Fly through a story</p>
+        {w.stories.tours.map((t) => (
+          <button key={t.id} class={tour === t ? 'on' : ''} onClick={() => setFocus({ kind: 'tour', id: t.id, at: 0 })}>
+            <i style={{ background: '#ffd27a' }} />
+            {t.title}
+          </button>
+        ))}
+        <p class="sk-gh">Light a thread</p>
+        {(Object.keys(THREADS) as ThreadId[]).map((id) => {
+          if (!w.stories.threads[id].length) return null;
+          const on = focus.kind === 'thread' && focus.id === id;
+          return (
+            <button key={id} class={on ? 'on' : ''} aria-pressed={on} onClick={() => (on ? reset() : setFocus({ kind: 'thread', id }))}>
+              <i style={{ background: THREADS[id].color }} />
+              {THREADS[id].title}
+            </button>
+          );
+        })}
         <p class="sk-gh">Show</p>
-        {(['verse', 'person', 'place', 'theme'] as const).map((k) => (
+        {(['verse', ...KINDS] as const).map((k) => (
           <label key={k} class="sk-show">
             <input type="checkbox" checked={show[k]} onChange={() => setShow({ ...show, [k]: !show[k] })} />
             <i class={k === 'verse' ? 'sk-dot' : 'sk-dot sk-ring'} style={{ color: k === 'verse' ? '#e9e3d3' : KIND_COLOR[k] }} />
@@ -767,11 +898,13 @@ function Sky({ w }: { w: World }) {
         </button>
       </div>
 
-      {focus.kind === 'none' && <p class="sk-hint">Drag to turn. Scroll or pinch to come closer. Tap a light to open it.</p>}
+      {focus.kind === 'none' && <p class="sk-hint">Drag to turn. Scroll or pinch to come closer. Tap a light to open it.<span class="sk-keys"> The arrow keys fly.</span></p>}
 
       {focus.kind === 'node' && focus.node < a.n && <VerseCard w={w} v={focus.node} onPick={choose} onConnect={startConnect} onClose={reset} />}
-      {focus.kind === 'node' && focus.node >= a.n && <NounCard w={w} node={focus.node} onPick={choose} onConnect={startConnect} onClose={reset} />}
+      {focus.kind === 'node' && focus.node >= a.n && <NounCard w={w} node={focus.node} onPick={choose} onFollow={(t) => setFocus({ kind: 'tour', id: t.id, at: 0 })} onConnect={startConnect} onClose={reset} />}
       {focus.kind === 'path' && <PathCard w={w} from={focus.from} to={focus.to} steps={path} onPick={choose} onClose={reset} />}
+      {tour && <TourCard w={w} tour={tour} at={at} onGo={goTo} onPick={choose} onClose={reset} />}
+      {focus.kind === 'thread' && <ThreadCard w={w} id={focus.id} onPick={choose} onClose={reset} />}
       {focus.kind === 'group' && (
         <div class="sk-card sk-group-card">
           <button class="sk-x" aria-label="Close" onClick={reset}>
@@ -795,7 +928,7 @@ function Sky({ w }: { w: World }) {
       )}
 
       <footer class="sk-foot">
-        Bible text: Berean Standard Bible. People: Theographic Bible Metadata (CC BY-SA 4.0). Places: OpenBible.info (CC BY 4.0).{' '}
+        Bible text: Berean Standard Bible. People and events: Theographic Bible Metadata (CC BY-SA 4.0). Places: OpenBible.info (CC BY 4.0).{' '}
         <a href={`${import.meta.env.BASE_URL}#tab=sources`}>All sources</a>
       </footer>
     </>
@@ -830,6 +963,151 @@ function Chip({ w, node, note, onPick }: { w: World; node: number; note?: string
   );
 }
 
+/** The verses a thread joins this one to: [verse, 1 for an echo, whether that
+ *  verse is the older one]. */
+function threadEnds(w: World, id: ThreadId, v: number): [number, number, boolean][] {
+  const out: [number, number, boolean][] = [];
+  for (const [ot, nt, echo] of w.stories.threads[id]) {
+    if (nt === v) out.push([ot, echo, true]);
+    else if (ot === v) out.push([nt, echo, false]);
+  }
+  return out;
+}
+
+const THREAD_WORDS: Record<ThreadId, [older: string, newer: string]> = {
+  quotes: ['Quotes', 'Quoted in'],
+  fulfilled: ['Says this was written before', 'The New Testament points back to it'],
+};
+
+function ThreadChips({ w, id, v, onPick }: { w: World; id: ThreadId; v: number; onPick: (n: number) => void }) {
+  const ends = threadEnds(w, id, v);
+  return (
+    <>
+      {[true, false].map((older) => {
+        const list = ends.filter((e) => e[2] === older);
+        if (!list.length) return null;
+        return (
+          <div key={String(older)}>
+            <p class="sk-meta">
+              <i class="sk-dot" style={{ color: THREADS[id].color }} />
+              {THREAD_WORDS[id][older ? 0 : 1]}
+            </p>
+            <ul class="sk-links">
+              {list.map(([u, echo]) => (
+                <Chip key={u} w={w} node={u} note={echo ? 'echo' : undefined} onPick={onPick} />
+              ))}
+            </ul>
+          </div>
+        );
+      })}
+    </>
+  );
+}
+
+/** A thread across the whole Bible: what its lines are, and ways into it. */
+function ThreadCard({ w, id, onPick, onClose }: { w: World; id: ThreadId; onPick: (n: number) => void; onClose: () => void }) {
+  const pairs = w.stories.threads[id];
+  const most = useMemo(() => {
+    const by = new Map<number, number>();
+    for (const [ot, , echo] of pairs) if (!echo) by.set(ot, (by.get(ot) ?? 0) + 1);
+    return [...by].sort((p, q) => q[1] - p[1] || p[0] - q[0]).slice(0, 12);
+  }, [pairs]);
+  const echoes = pairs.filter((p) => p[2]).length;
+  return (
+    <div class="sk-card" aria-live="polite">
+      <button class="sk-x" aria-label="Close" onClick={onClose}>
+        ×
+      </button>
+      <h2>{THREADS[id].title}</h2>
+      <p class="sk-meta">
+        {THREADS[id].about}
+        {echoes > 0 ? ` ${(pairs.length - echoes).toLocaleString()} quotations, and ${echoes.toLocaleString()} echoes drawn fainter.` : ` ${pairs.length} of them.`}
+      </p>
+      {id === 'quotes' ? (
+        <>
+          <p class="sk-meta">Quoted most often</p>
+          <ul class="sk-links">
+            {most.map(([v, n]) => (
+              <Chip key={v} w={w} node={v} note={`${n} times`} onPick={onPick} />
+            ))}
+          </ul>
+        </>
+      ) : (
+        <ul class="sk-pairs">
+          {pairs.map(([ot, nt]) => (
+            <li key={`${ot}-${nt}`}>
+              <button class="sk-link" onClick={() => onPick(ot)}>
+                {label(w.a, ot)}
+              </button>
+              <span aria-hidden="true"> → </span>
+              <button class="sk-link" onClick={() => onPick(nt)}>
+                {label(w.a, nt)}
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+/** One step of a tour: its verse, and the way on. Playing moves on by itself
+ *  once there has been time to read. */
+function TourCard({ w, tour, at, onGo, onPick, onClose }: { w: World; tour: Tour; at: number; onGo: (at: number) => void; onPick: (n: number) => void; onClose: () => void }) {
+  const v = tour.steps[at];
+  const text = useVerseText(w.a, v);
+  const last = at === tour.steps.length - 1;
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => setPlaying(false), [tour]);
+  const go = useRef(onGo);
+  go.current = onGo;
+  useEffect(() => {
+    if (!playing || text === null) return;
+    if (last) {
+      setPlaying(false);
+      return;
+    }
+    const t = setTimeout(() => go.current(at + 1), 3000 + text.length * 55);
+    return () => clearTimeout(t);
+  }, [playing, at, text, last]);
+  // The next verse is fetched ahead, so it is there when the flight lands.
+  useEffect(() => {
+    if (!last) getVerse(w.a, tour.steps[at + 1]).catch(() => {});
+  }, [w, tour, at, last]);
+  return (
+    <div class="sk-card sk-tour" aria-live="polite">
+      <button class="sk-x" aria-label="Close" onClick={onClose}>
+        ×
+      </button>
+      <p class="sk-kind">
+        {tour.title} · {at + 1} of {tour.steps.length}
+      </p>
+      <h2>{tour.names ? tour.names[at] : label(w.a, v)}</h2>
+      {tour.names && <p class="sk-meta">Told from {label(w.a, v)}</p>}
+      <p class="sk-verse">{text ?? '…'}</p>
+      <div class="sk-bar" aria-hidden="true">
+        <i style={{ width: `${((at + 1) / tour.steps.length) * 100}%` }} />
+      </div>
+      <p class="sk-actions sk-steps">
+        <button disabled={at === 0} onClick={() => onGo(at - 1)}>
+          Back
+        </button>
+        <button class="sk-next" onClick={() => onGo(last ? 0 : at + 1)}>
+          {last ? 'Start again' : 'Next'}
+        </button>
+        {!last && (
+          <button aria-pressed={playing} onClick={() => setPlaying(!playing)}>
+            {playing ? 'Pause' : 'Play'}
+          </button>
+        )}
+        <button class="sk-link" onClick={() => onPick(v)}>
+          What it is linked to
+        </button>
+      </p>
+    </div>
+  );
+}
+
 function VerseCard({ w, v, onPick, onConnect, onClose }: { w: World; v: number; onPick: (n: number) => void; onConnect: (n: number) => void; onClose: () => void }) {
   const { a, nouns } = w;
   const text = useVerseText(a, v);
@@ -854,6 +1132,8 @@ function VerseCard({ w, v, onPick, onConnect, onClose }: { w: World; v: number; 
           </ul>
         </>
       )}
+      <ThreadChips w={w} id="fulfilled" v={v} onPick={onPick} />
+      <ThreadChips w={w} id="quotes" v={v} onPick={onPick} />
       {links.length > 0 && (
         <>
           <p class="sk-meta">
@@ -890,7 +1170,7 @@ const FAMILY_ORDER: [keyof Family, string][] = [
   ['children', 'Children'],
 ];
 
-function NounCard({ w, node, onPick, onConnect, onClose }: { w: World; node: number; onPick: (n: number) => void; onConnect: (n: number) => void; onClose: () => void }) {
+function NounCard({ w, node, onPick, onFollow, onConnect, onClose }: { w: World; node: number; onFollow: (t: Tour) => void; onPick: (n: number) => void; onConnect: (n: number) => void; onClose: () => void }) {
   const { a, nouns } = w;
   const i = node - a.n;
   const x = nouns.list[i];
@@ -898,6 +1178,7 @@ function NounCard({ w, node, onPick, onConnect, onClose }: { w: World; node: num
   const theme = x.kind === 'theme' ? a.themes.find((t) => t.id === x.id) : undefined;
   const [open, setOpen] = useState<number | null>(null);
   useEffect(() => setOpen(null), [node]);
+  const walk = w.stories.tours.find((t) => t.noun === i);
   const byKind = (k: Kind) => ties.filter((t) => nouns.list[t.noun].kind === k && t.shared > 0).slice(0, 10);
   const href = mapHref(w, node);
   const verses = theme?.keyVerses?.length ? theme.keyVerses : Array.from(x.verses.slice(0, 6));
@@ -911,8 +1192,15 @@ function NounCard({ w, node, onPick, onConnect, onClose }: { w: World; node: num
       </p>
       <h2>{x.label}</h2>
       {theme?.blurb && <p class="sk-verse sk-blurb">{theme.blurb}</p>}
+      {x.kind === 'event' && <StepText w={w} node={x.verses[0]} />}
+      {walk && (
+        <button class="sk-follow" onClick={() => onFollow(walk)}>
+          Follow {walk.title} <span class="sk-note">{walk.steps.length} events</span>
+        </button>
+      )}
       <p class="sk-meta">
-        {x.kind === 'theme' ? `${x.verses.length.toLocaleString()} verses use its words.` : `Named in ${x.verses.length.toLocaleString()} ${x.verses.length === 1 ? 'verse' : 'verses'}.`} Faint lines run to those verses, gold lines to what it shares them with.
+        {x.kind === 'event' ? `Told from ${label(a, x.verses[0])}. ` : ''}
+        {x.kind === 'event' ? '' : x.kind === 'theme' ? `${x.verses.length.toLocaleString()} verses use its words.` : `Named in ${x.verses.length.toLocaleString()} ${x.verses.length === 1 ? 'verse' : 'verses'}.`}{x.kind === 'event' ? 'Gold lines run to what that verse names.' : ' Faint lines run to those verses, gold lines to what it shares them with.'}
       </p>
       {x.family &&
         FAMILY_ORDER.map(([key, title]) =>
@@ -927,12 +1215,12 @@ function NounCard({ w, node, onPick, onConnect, onClose }: { w: World; node: num
             </div>
           ) : null,
         )}
-      {(['person', 'place', 'theme'] as const).map((k) => {
+      {KINDS.map((k) => {
         const list = byKind(k);
         if (!list.length) return null;
         return (
           <div key={k}>
-            <p class="sk-meta">{KIND_PLURAL[k]} in the same verses</p>
+            <p class="sk-meta">{KIND_PLURAL[k]} in the same {x.verses.length === 1 ? 'verse' : 'verses'}</p>
             <ul class="sk-links">
               {list.map((t) => (
                 <li key={t.noun}>
@@ -948,7 +1236,7 @@ function NounCard({ w, node, onPick, onConnect, onClose }: { w: World; node: num
           </div>
         );
       })}
-      <p class="sk-meta">{theme?.keyVerses?.length ? 'Key verses' : 'First verses'}</p>
+      <p class="sk-meta">{theme?.keyVerses?.length ? 'Key verses' : x.kind === 'event' ? 'Its verse' : 'First verses'}</p>
       <ul class="sk-links">
         {verses.map((v) => (
           <Chip key={v} w={w} node={v} onPick={onPick} />
@@ -996,6 +1284,8 @@ function StepText({ w, node }: { w: World; node: number }) {
 
 function PathCard({ w, from, to, steps, onPick, onClose }: { w: World; from: number; to: number; steps: Step[] | null; onPick: (n: number) => void; onClose: () => void }) {
   const how = (s: Step): string => {
+    if (s.how === 'named' && nodeKind(w, s.from) === 'event') return 'is told from';
+    if (s.how === 'names' && nodeKind(w, s.to) === 'event') return 'begins the telling of';
     if (s.how === 'named') return nodeKind(w, s.from) === 'theme' ? 'its words are in' : 'is named in';
     if (s.how === 'names') return nodeKind(w, s.to) === 'theme' ? 'uses the words of' : 'names';
     if (s.how === 'linked') return 'is linked to';
@@ -1046,7 +1336,7 @@ function PathCard({ w, from, to, steps, onPick, onClose }: { w: World; from: num
 
 // ------------------------------------------------------------ start
 
-function makeWorld(a: Atlas, nouns: Nouns): World {
+function makeWorld(a: Atlas, nouns: Nouns, stories: Stories): World {
   const st = buildStars(a);
   const np = placeNouns(st, nouns);
   const total = a.n + nouns.list.length;
@@ -1069,7 +1359,7 @@ function makeWorld(a: Atlas, nouns: Nouns): World {
     }
   });
   const names = [...new Set(nouns.list.map((x) => x.label))].sort((p, q) => p.localeCompare(q));
-  return { a, st, nouns, pts: { n: total, pos, color, size, ring }, byName, names };
+  return { a, st, nouns, stories, pts: { n: total, pos, color, size, ring }, byName, names };
 }
 
 const root = document.getElementById('sky')!;
@@ -1078,12 +1368,13 @@ loadAtlas((msg) => {
   if (note) note.textContent = `${msg}…`;
 })
   .then(async (a) => {
-    if (note) note.textContent = 'Gathering the people, places and themes…';
+    if (note) note.textContent = 'Gathering the people, places, themes and events…';
     const nouns = await loadNouns(a);
+    const stories = await loadStories(a, nouns);
     if (note) note.textContent = 'Placing every star…';
     // Let the note paint before the layout's few hundred milliseconds of work.
     await new Promise((r) => setTimeout(r, 30));
-    const w = makeWorld(a, nouns);
+    const w = makeWorld(a, nouns, stories);
     note?.remove();
     render(<Sky w={w} />, root);
   })

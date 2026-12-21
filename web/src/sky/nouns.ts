@@ -7,18 +7,21 @@
 // in verses whose BSB words use one of their names (extras/people.json).
 // Places: OpenBible.info Bible Geocoding Data (CC BY 4.0), as the Places
 // extra's index (extras/real-map.json). Themes: the map's own themes.
+// Events: Theographic too, each at the verse where its telling starts
+// (extras/real-map/events.json); its years are disputed and are not shown.
 
 import { type Atlas, DATA_BASE, label } from '../data/atlas';
 import { fetchRetry } from '../data/fetch';
 import { themeVerses } from '../data/thread';
 import type { Stars } from './layout';
 
-export type Kind = 'person' | 'place' | 'theme';
+export type Kind = 'person' | 'place' | 'theme' | 'event';
+export const KINDS: readonly Kind[] = ['person', 'place', 'theme', 'event'];
 
-export const KIND_LABEL: Record<Kind, string> = { person: 'Person', place: 'Place', theme: 'Theme' };
-export const KIND_PLURAL: Record<Kind, string> = { person: 'People', place: 'Places', theme: 'Themes' };
+export const KIND_LABEL: Record<Kind, string> = { person: 'Person', place: 'Place', theme: 'Theme', event: 'Event' };
+export const KIND_PLURAL: Record<Kind, string> = { person: 'People', place: 'Places', theme: 'Themes', event: 'Events' };
 /** Each kind's colour on the sky and in the lists. */
-export const KIND_COLOR: Record<Kind, string> = { person: '#ffb08a', place: '#7fd4ff', theme: '#ffd27a' };
+export const KIND_COLOR: Record<Kind, string> = { person: '#ffb08a', place: '#7fd4ff', theme: '#ffd27a', event: '#c3a6ff' };
 
 export interface Noun {
   kind: Kind;
@@ -40,7 +43,7 @@ export interface Nouns {
   nounAt: Uint32Array;
 }
 
-async function getJson<T>(a: Atlas, file: string): Promise<T> {
+export async function getJson<T>(a: Atlas, file: string): Promise<T> {
   const r = await fetchRetry(`${DATA_BASE}${file}?${a.version}`);
   if (!r.ok) throw new Error(`${file}: HTTP ${r.status}`);
   return r.json() as Promise<T>;
@@ -55,8 +58,21 @@ interface PlacesFile {
   at: number[];
 }
 
+interface EventsFile {
+  /** [title, year, verse] */
+  events: [string, number, number][];
+}
+
+/** "Mission to Corinth, 1&2 Thess Written": the letters' dates are a view, not the event. */
+const LETTERS = /[,/]\s*[1-3&]+ \w+ Written$/;
+
 export async function loadNouns(a: Atlas): Promise<Nouns> {
-  const [pf, rf] = await Promise.all([getJson<PeopleFile>(a, 'extras/people.json'), getJson<PlacesFile>(a, 'extras/real-map.json')]);
+  const [pf, rf, ef] = await Promise.all([
+    getJson<PeopleFile>(a, 'extras/people.json'),
+    getJson<PlacesFile>(a, 'extras/real-map.json'),
+    // The sky still opens without its events.
+    getJson<EventsFile>(a, 'extras/real-map/events.json').catch((): EventsFile => ({ events: [] })),
+  ]);
   const list: Noun[] = [];
 
   // People: verses are written as gaps.
@@ -119,6 +135,14 @@ export async function loadNouns(a: Atlas): Promise<Nouns> {
     if (vs.length) list.push({ kind: 'theme', name: t.name, label: t.name, verses: vs, id: t.id });
   }
 
+  // Events. The source puts the death of Moses at Genesis 34 (it is told in
+  // Deuteronomy 34), so that one is left out.
+  for (const [title, , v] of ef.events) {
+    if (v < 0 || v >= a.n || title === 'Death of Moses') continue;
+    const name = title.replace(LETTERS, '');
+    list.push({ kind: 'event', name, label: name, verses: Uint32Array.of(v) });
+  }
+
   // Names that are alike: the one named most keeps the plain name, the others
   // read "Abdon (Judges 12:13)", by their first verse. A person and a place
   // of one name are told apart by their kind.
@@ -155,7 +179,7 @@ export function placeNouns(st: Stars, nouns: Nouns): { pos: Float32Array; size: 
   const pos = new Float32Array(m * 3);
   const size = new Float32Array(m);
   const color = new Float32Array(m * 3);
-  const lift: Record<Kind, number> = { person: 0.16, place: -0.16, theme: 0.32 };
+  const lift: Record<Kind, number> = { person: 0.16, place: -0.16, theme: 0.32, event: 0.24 };
   nouns.list.forEach((x, i) => {
     let sx = 0;
     let sy = 0;
