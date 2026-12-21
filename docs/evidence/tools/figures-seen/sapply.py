@@ -251,11 +251,12 @@ def main():
     res = res.get('result', res)
     assert res['nn'] == nn, (res['nn'], nn)
     forms = {f['id']: f for f in json.load(open(f'{repo}/config/figure-forms.json', encoding='utf-8'))['forms']}
-    clean, judged, disputed = set(), {}, {}
+    clean, judged, disputed, agreed = set(), {}, {}, set()
     for b in res['results']:
         clean.update(b['clean'])
         for d in b['disputed']:
             disputed[d['i']] = d
+        agreed.update(b.get('agreed') or [])
         for j in b.get('judged') or []:
             judged[j['i']] = j
     seen_dir = f'{repo}/config/figures-seen'
@@ -298,6 +299,11 @@ def main():
                     original = []
                     counts['tags dropped'] += 1
                 counts['judge kept'] += 1
+        elif i in agreed:
+            how = 'both readers dropped it'
+            why = 'dropped on reading'
+            reasons.append(disputed[i]['a'].get('reason', ''))
+            counts['both dropped'] += 1
         elif i in disputed:
             why = 'held: no judgement'
         else:
@@ -376,7 +382,8 @@ def main():
     doc = {'_comment': [f'How each place of the catalogue\'s words-{nn}.jsonl was settled before it went in config/figures-seen/: '
                         'two readers read every place against its BSB verse, one asking whether the figure is plainly there '
                         'and one whether the marked words, form and tags are right; a place both passed is kept as handed over, '
-                        'and any place either questioned was read a third time and kept, changed or dropped. '
+                        'and any place either questioned was read a third time and kept, changed or dropped'
+                        + (', but for those both would drop and neither would move to another form, which are dropped. ' if agreed else '. ') +
                         'A new form stands only where a reader proposed it. Places not read are held, not listed. '
                         'Stray punctuation before marked words is trimmed, and Strong\'s tags that light the article (G3588) '
                         'or the object marker (H0853), or number eight, the search\'s limit, are taken off as a stretch of words.'],
