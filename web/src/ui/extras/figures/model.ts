@@ -202,8 +202,15 @@ export function notesAt(d: Data, verse: VerseRef): Note[] | null {
     return [];
   }
   return got.notes
-    .filter((n) => n.v <= verse && verse <= n.end && usable(d, n))
+    .filter((n) => n.v <= verse && verse <= n.end && sitsOn(n, verse) && usable(d, n))
     .sort((x, y) => KIND_ORDER[x.kind] - KIND_ORDER[y.kind]);
+}
+
+/** Parallel lines show only on the verses their lines are in, so bookends and
+ * refrains do not repeat on every verse between; the rest show on their whole
+ * range. The index's `has` is built by the same rule (extra_figures.rs). */
+function sitsOn(n: Note, verse: VerseRef): boolean {
+  return n.kind !== 'parallelism' || !!n.lines?.some((l) => l.v === verse);
 }
 
 /** Nothing opens empty: a note shows only with a form, a writer's words, and

@@ -44,6 +44,80 @@
       ]
     },
     {
+      "id": "2-peter-1-5-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "2 Peter 1:5-7",
+      "strength": "widely agreed",
+      "short": "From faith up to love, one step at a time",
+      "about": "Each clause takes up the grace that ended the one before and adds another: seven steps, from faith up to love. The list can be pictured as a ladder, and each grace is read as leading on to the next, which in turn completes it.",
+      "lines": [
+        {
+          "ref": "2 Peter 1:5",
+          "words": "add to your faith virtue;",
+          "key": "virtue"
+        },
+        {
+          "ref": "2 Peter 1:5",
+          "words": "and to virtue, knowledge;",
+          "key": "knowledge"
+        },
+        {
+          "ref": "2 Peter 1:6",
+          "words": "and to knowledge, self-control;",
+          "key": "self-control"
+        },
+        {
+          "ref": "2 Peter 1:6",
+          "words": "and to self-control, perseverance;",
+          "key": "perseverance"
+        },
+        {
+          "ref": "2 Peter 1:6",
+          "words": "and to perseverance, godliness;",
+          "key": "godliness"
+        },
+        {
+          "ref": "2 Peter 1:7",
+          "words": "and to godliness, brotherly kindness;",
+          "key": "brotherly kindness"
+        },
+        {
+          "ref": "2 Peter 1:7",
+          "words": "and to brotherly kindness, love.",
+          "key": "love"
+        }
+      ],
+      "evidence": "E. W. Bullinger lists the verses under Climax and counts it sevenfold. A. R. Fausset (Jamieson, Fausset and Brown), following an earlier commentator, calls each grace the stepping stone to the next, which completes it. Alexander Maclaren, in his exposition of verse 3, calls the list a ladder by which Peter pictures us climbing up to God.",
+      "limit": "The verses may also be read as asking for all these graces together, not one after another in this order.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 1:5-7",
+          "at": "Climax, or Gradation, p. 259",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/259/mode/1up",
+          "quote": "We have already considered this verse under the figure of Polysyndeton, which is almost inseparable from the figure of Climax. ... We need not further explain the passage here, but merely exhibit it to show the sevenfold Climax.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 1:5",
+          "quote": "Each grace being assumed, becomes the stepping stone to the succeeding grace: and the latter in turn qualifies and completes the former. Faith leads the band; love brings up the rear",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "maclaren",
+          "on": "2 Peter 1:5-7",
+          "quote": "add to your faith virtue, and to your virtue knowledge ... all the round of the ladder by which the Apostle represents us as climbing up to God.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/2_peter/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-peter-1-5-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -290,6 +364,94 @@
       ]
     },
     {
+      "id": "2-peter-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Peter 2:3",
+      "strength": "some interpreters",
+      "short": "A word may be left unsaid: threatened long ago",
+      "about": "Peter says the “longstanding verdict” against the false teachers is still in force. His Greek has only the judgment and a word for long ago, side by side. On one reading a word is left out there, and the sense is a judgment threatened long ago, which does not linger.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "2 Peter 2:3",
+        "words": "longstanding",
+        "means": "a word may be left out and understood here: the judgment threatened of old"
+      },
+      "refs": [
+        "Jude 1:4"
+      ],
+      "original": {
+        "note": "In Greek the word for judgment, krima, is followed at once by the word for long ago, ekpalai, with no word for threatened.",
+        "strong": [
+          "G2917",
+          "G1597"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech under the heading for a verb that is wanting, supplies the word threatened in brackets, so that the judgment threatened of old does not linger, and points to Jude 1:4.",
+      "limit": "This is one way to fill out the words. They can also be read with nothing added, as the BSB does: a judgment that has stood from long ago.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 2:3",
+          "at": "When the Verb Finite is wanting, pp. 31-32",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/31/mode/1up",
+          "quote": "Whose judgment [ threatened ] of old, lingereth not. See Jud 1:4.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-2-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Peter 2:4",
+      "strength": "commonly held",
+      "short": "An “if” whose answer is left unsaid here",
+      "about": "“If God did not spare the angels” opens a sentence, but this verse never gives the second half that “if” leads us to expect. It can be filled in from what follows: God will not spare these false teachers, and will punish the ungodly and save His people now as He did then.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a whole clause",
+        "ref": "2 Peter 2:4",
+        "words": "if God did not spare the angels",
+        "means": "the second half of the sentence is not given in this verse: neither will God spare the false teachers, but will punish the ungodly now as He did then"
+      },
+      "refs": [
+        "2 Peter 2:1",
+        "2 Peter 2:9",
+        "2 Peter 2:12"
+      ],
+      "original": {
+        "note": "In Peter's Greek the sentence opens with ei, the word for if, and no answering half follows in this verse.",
+        "strong": [
+          "G1487"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech under a whole clause omitted, says the second half is wanting here: neither will God spare the false prophets and teachers. He finds it held back until verse 12. A. R. Fausset (Jamieson, Fausset and Brown) says it is not expressed, but virtually contained in verse 9: as God punished the ungodly and saved His people in the past, so He will in our days.",
+      "limit": "In verse 9 the BSB adds “if all this is so, then” and gives an answer there. Where Peter's own answer comes is read in two ways: in substance in verse 9, or held back until verse 12.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 2:4",
+          "at": "When a Whole Clause is omitted in a Connected Passage, pp. 54-55",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/54/mode/1up",
+          "quote": "The apodosis is wanting here, but it is difficult to supply it without breaking the argument; which is, “If God spared not the angels that sinned,” neither will he spare the false prophets and teachers, mentioned in verse 1. It is deferred till verse 12",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 2:4",
+          "quote": "if--The apodosis or consequent member of the sentence is not expressed, but is virtually contained in Pe2 2:9. If God in past time has punished the ungodly and saved His people, He will be sure to do so also in our days",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-peter-2-19-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -441,6 +603,42 @@
           "quote": "This is called a true proverb: for it is a fact that a dog will eat up his own vomit; and the swine, howsoever carefully washed, will again wallow in the mire. ... But he is here represented as taking up again what he had before rejected, and defiling himself in that from which he had been cleansed. Here is a sad proof of the possibility of falling from grace",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-3-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Peter 3:1",
+      "strength": "some interpreters",
+      "short": "“Both of them”: “letters” is left to be understood",
+      "about": "Peter calls this his second letter, then says “Both of them are reminders.” His Greek goes on with “in which”, said of more than one, and does not write the word letters there. It can be filled in: in both letters he is stirring up his readers.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the noun",
+        "ref": "2 Peter 3:1",
+        "words": "Both of them",
+        "means": "the word letters is not written here and can be understood: both of Peter's letters"
+      },
+      "original": {
+        "note": "In Greek Peter names one letter, epistolē, and goes on “in which”, using the form for more than one, without writing the word letters.",
+        "strong": [
+          "G1992",
+          "G3739"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech under the omission of nouns and pronouns, supplies the word epistles in brackets after the words in both which.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 3:1",
+          "at": "The Omission of Nouns and Pronouns, pp. 7-8",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/7/mode/1up",
+          "quote": "“This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance,” i.e., “In both which [ epistles ] I stir up,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

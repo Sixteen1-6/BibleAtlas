@@ -1,6 +1,104 @@
 {
   "notes": [
     {
+      "id": "john-1-1-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "John 1:1",
+      "strength": "commonly held",
+      "short": "Three steps that rise to “the Word was God”",
+      "about": "Each line says more about the Word than the one before. He was there in the beginning; He was with God; He was God. The lines rise in measured steps, and the last and highest says that He is truly God.",
+      "lines": [
+        {
+          "ref": "John 1:1",
+          "words": "In the beginning was the Word,",
+          "key": "beginning"
+        },
+        {
+          "ref": "John 1:1",
+          "words": "and the Word was with God,",
+          "key": "with God"
+        },
+        {
+          "ref": "John 1:1",
+          "words": "and the Word was God.",
+          "key": "God"
+        }
+      ],
+      "original": {
+        "note": "In John's Greek the last line names “God” before “the Word”, so it takes up the word that closed the line before. That order may be what gives the lines their solemn rise, and may be meant to stress that the Word was God.",
+        "strong": [
+          "G2316",
+          "G3056"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the verse under Climax: the order of the Greek words makes the sense rise in a measured way and stresses that the Word was God. H. W. Watkins (Ellicott's Commentary) calls the last line the completion of the graduated statement, which keeps the Word distinct in person and yet one in essence with God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:1-2",
+          "at": "Climax, or Gradation, p. 257",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/257/mode/1up",
+          "quote": "The order of the words as thus placed in the Greek exhibits, by the figure of Climax, a great solemnity in the measured rising of the sense, and emphasizes the fact that “the word was God,”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 1:1",
+          "quote": "Was God. — This is the completion of the graduated statement. It maintains the distinction of person, but at the same time asserts the oneness of essence.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-1-4-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "John 1:4-5",
+      "strength": "some interpreters",
+      "short": "Life, light, darkness: each line takes up the last",
+      "about": "Each line takes up a word from the line before: “life”, then “light”, then “darkness”. The chain leads from what is in Christ to what comes of it. The life in Him is the light of men, and that light shines on in a darkness that has not overcome it.",
+      "lines": [
+        {
+          "ref": "John 1:4",
+          "words": "In Him was life,",
+          "key": "life"
+        },
+        {
+          "ref": "John 1:4",
+          "words": "and that life was the light of men.",
+          "key": "light"
+        },
+        {
+          "ref": "John 1:5",
+          "words": "The Light shines in the darkness,",
+          "key": "darkness"
+        },
+        {
+          "ref": "John 1:5",
+          "words": "and the darkness has not overcome it.",
+          "key": "darkness"
+        }
+      ],
+      "evidence": "E. W. Bullinger gives these verses under Climax, the figure in which the last word of one sentence becomes the first of the next, and says they mark the attributes of the Word and their effect in the same way as the opening verses of the chapter.",
+      "limit": "The end of the chain can also be read to say that the darkness has not understood the light. The linking of the lines is the same either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:4-5",
+          "at": "Climax, or Gradation, pp. 257-258",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/257/mode/1up",
+          "quote": "where the last word of one sentence is repeated as the first word of the next ... by the figure of Climax ... His attributes and their effect are similarly marked in verses 4 and 5 ... In Him was life; and the life was the light of men. And the light shineth in darkness; and the darkness comprehended it not.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-8-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -173,6 +271,63 @@
           "on": "John 1:10",
           "quote": "the enigmatic form in which it is couched, startling the reader and setting his ingenuity a-working to solve the stupendous enigma of Christ ignored in His own world. \"The world,\" in the first two clauses, plainly means the created world ... \"The world that knew Him not\" ( Jo1 3:1 ) is of course the intelligent world of mankind.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-1-11-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "John 1:11",
+      "strength": "widely agreed",
+      "short": "“His own” twice: first His things, then His people",
+      "about": "The words “His own” come twice, but they do not mean the same thing. First they are His own things, the land and home that belonged to Him. Then they are His own people. He came to what was His, and the people who were His did not receive Him.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of adjectives",
+        "ref": "John 1:11",
+        "words": "His own, and His own",
+        "means": "the first is what belonged to Him, such as His land and home; the second is His own people"
+      },
+      "original": {
+        "note": "In John's Greek the one word takes two forms: ta idia, neuter, His own things, and hoi idioi, masculine, His own people.",
+        "strong": [
+          "G2398"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton: His own possessions, neuter, then His own people, masculine. Barnes says the original words differ in a way the translation loses: His land, then His people. Brown (Jamieson, Fausset and Brown) marks the neuter for what He owns and the masculine for the Jews. Watkins (Ellicott) reads His own home, then those who live in it.",
+      "limit": "The two forms can be told apart only in the Greek. The writers word the first a little differently: His land, His home, or all that was His.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:11",
+          "at": "Polyptoton: adjectives, pp. 284-285",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "“He came unto His own, ( τὰ ἴδια , ta idea; i.e., his own possessions, neuter ) and His own ( οἱ ἴδιοι , hoi idioi , i.e., His own people, masculine ), received Him not.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 1:11",
+          "quote": "There is a distinction here in the original words which is not preserved in the translation. It may be thus expressed: \"He came to his own land, and his own people received him not.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 1:11",
+          "quote": "\"His own\" (property or possession), for the word is in the neuter gender. It means His own land, city, temple, Messianic rights and possessions. and his own--\"His own (people)\"; for now the word is masculine. It means the Jews, as the \"peculiar people.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 1:11",
+          "quote": "His own is neuter, and the same word which is used in Joh 19:27 , where it is rendered “his own home.” ... His own in the second clause is masculine — the dwellers in His own home, who were His own people, the special objects of His love and care.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -415,6 +570,43 @@
           "quote": "those two words may be supposed to refer to the same thing, by a well-known figure of speech, (hypallage;) ... grace, in which the truth of the Law consists, was at length exhibited in Christ ... it is of no importance whether you view them as united or as distinguished ... in the Law there was nothing more than a shadowy image of spiritual blessings, but that they are actually found in Christ",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-1-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 1:18",
+      "strength": "some interpreters",
+      "short": "“Him” is not in the Greek of “made Him known”",
+      "about": "John says no one has ever seen God, but the Son has made Him known. The Greek ends with the word for made known and does not say whom; the BSB puts in “Him”, that is, God. On one reading the gap is filled out more fully: the Son has seen God, and has made the Father known.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of connected words from the clause before",
+        "ref": "John 1:18",
+        "words": "made Him known",
+        "means": "made God known: the Greek has no word for “Him” here, and leaves it to be understood"
+      },
+      "original": {
+        "note": "In John's Greek the last words are ekeinos exēgēsato, He made known, with no word after them for Him.",
+        "strong": [
+          "G1565",
+          "G1834"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where connected words are to be supplied by repeating them out of a preceding clause, says the sense is to be completed from the words before: the Son has seen God, and declared the Father.",
+      "limit": "The fuller filling is one reading. John's Greek itself says only that the Son made known, and does not say whom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:18",
+          "at": "Ellipsis: where connected words are to be supplied by repeating them out of a preceding clause, p. 101",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/101/mode/1up",
+          "quote": "Here the sense is to be completed by repeating the words from the preceding clause, thus: “No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath [seen God, and] declared [the Father].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -972,6 +1164,42 @@
       ]
     },
     {
+      "id": "john-2-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 2:18",
+      "strength": "some interpreters",
+      "short": "What the sign is to prove is left unsaid",
+      "about": "The Jews ask Jesus what sign He can show them. John’s own wording does not say what the sign is to prove. The BSB fills this in: His authority to do these things, that is, to clear the temple. On another reading, the sign is to show that He is the Messiah.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of connected words",
+        "ref": "John 2:18",
+        "words": "to prove Your authority",
+        "means": "what the sign is to prove is left unsaid: the BSB puts in His authority; on another reading, it is that He is the Messiah"
+      },
+      "original": {
+        "note": "In John’s Greek only a small word, one that can mean “seeing that”, joins the sign they ask to see to the things He is doing. No words for proving or for authority stand there.",
+        "strong": [
+          "G4592",
+          "G4160"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when certain connected words are omitted in the same member of a passage, and supplies in brackets what the sign is to show: that Jesus is the Messiah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 2:18",
+          "at": "Ellipsis, When Certain Connected Words are omitted in the same Member of a Passage, pp. 49-50",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/49/mode/1up",
+          "quote": "“What sign showest thou unto us [that thou art the Messiah], seeing that thou doest these things?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-2-19-hypocatastasis",
       "kind": "figure",
       "form": "hypocatastasis",
@@ -1115,6 +1343,67 @@
           "quote": "“He knew what was in man.” This is a solemn condemnation of man; and shows something of his true nature and character.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-3-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 3:2",
+      "strength": "widely agreed",
+      "short": "Nicodemus stops before saying why he came",
+      "about": "Nicodemus says Jesus is a teacher come from God, and points to His signs as the proof. There his words stop: what he has come for is left unsaid. It can be filled out as a wish to be taught by Him, and Jesus answers that unspoken wish in the next verse.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a whole clause",
+        "ref": "John 3:2",
+        "words": "if God were not with him",
+        "means": "what he has come for is left unsaid, and can be filled out as a wish to be taught by Jesus"
+      },
+      "refs": [
+        "John 3:3"
+      ],
+      "original": {
+        "note": "In John’s Greek his words end with God being with the one who does such signs. No question or request comes after them.",
+        "strong": [
+          "G2316",
+          "G3326"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies a whole clause: he has come so that Jesus may teach him the way of salvation. H. W. Watkins (Ellicott’s Commentary) calls his words only a preface to questions, and says Jesus answers the unexpressed thought. Joseph Benson says they implied a desire to hear of Jesus’ doctrine and the kingdom. Albert Barnes says he delicately asks to be instructed.",
+      "limit": "John records no request. On one reading Nicodemus wished to learn the way of salvation; on another, to hear what Jesus taught and about the kingdom of God. He may also have asked aloud, though John does not say so.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 3:2",
+          "at": "Ellipsis, When a Whole Clause is omitted in a Connected Passage, p. 54",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/54/mode/1up",
+          "quote": "for no man can do these miracles which thou doest, except God be with him: [therefore am I come to thee, that thou mayest teach me the way of salvation].",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 3:3",
+          "quote": "The words of Nicodemus are clearly only a preface to further questions. Jesus at once answers these questions; the answer being, as it frequently is, to the unexpressed thought",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 3:2",
+          "quote": "Nicodemus's acknowledgment, that Jesus was a teacher come from God, and his applying to him under that character, implied that he came with a desire to receive from Christ's own mouth a particular account, both of the doctrine which he taught, and of the kingdom ... Our Lord's answer intimates, that he either expressly made, or secretly intended, such an inquiry",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 3:2",
+          "quote": "This implies his readiness to hear him, and his desire to be instructed. He acknowledges the divine mission of Jesus, and delicately asks him to instruct him in the truth of religion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1279,6 +1568,72 @@
           "quote": "That which is born of the Spirit is spiritual. The birth here spoken of takes place not according to our substance, but according to honour and grace.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-3-13-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "John 3:13",
+      "strength": "some interpreters",
+      "short": "“Into heaven”, “from heaven”: one word, two forms",
+      "about": "The word “heaven” comes twice: no one has ascended into it, and the Son of Man descended from it. The repeated word can draw attention to a great fact: no one has ever gone up to heaven by his own act. The Son of Man came down from there.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of a noun in different cases",
+        "ref": "John 3:13",
+        "words": "into heaven except the One who descended from heaven",
+        "means": "the place no one has ever gone up to by his own act; the repeated word can draw attention to that fact"
+      },
+      "original": {
+        "note": "In John's Greek the word ouranos, heaven, changes its ending: ouranon after “into”, ouranou after “from”.",
+        "strong": [
+          "G3772"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, nouns repeated in different cases. He counts three forms of the word, one of them in a last clause he calls doubtful, and says they call attention to the fact that no one has gone up to heaven by his own act. He adds that Enoch and Elijah were taken up by God, which is a different thing.",
+      "limit": "Some manuscripts end the verse with “in heaven”, a third form of the word. Scholars differ on whether it belongs, and the BSB leaves it out. The first two forms stand either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 3:13",
+          "at": "Polyptoton: nouns repeated in different cases, p. 281",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/281/mode/1up",
+          "quote": "It is to be remembered that the last clause is doubtful. ... But, taking it as it stands, we have the three inflections of the word “heaven,” calling our attention to a great fact that no one has ever gone up to heaven that is by his own act ... It does not deny that men like Enoch and Elijah had been taken up by God, which is a very different thing.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-3-13-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "John 3:13",
+      "strength": "some interpreters",
+      "short": "The only one to go up is the One who came down",
+      "about": "Jesus says no one has gone up to heaven except the One who came down from it. The words sound puzzling, and may be meant to make Nicodemus wonder who Jesus is. They may mean that no one goes up to gain perfect knowledge of God; the Son, whose home is heaven, came down as a man to make Him known.",
+      "refs": [
+        "John 1:18"
+      ],
+      "figure": {
+        "name": "Paradox",
+        "ref": "John 3:13",
+        "words": "No one has ascended into heaven except the One who descended from heaven",
+        "means": "no one goes up to heaven to gain perfect knowledge of God; He whose home is heaven came down as a man to make the Father known"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) finds something paradoxical in the language, that only He who came down has gone up, and thinks it makes the hearer see that there must be mystery in Christ's person. The sense he gives: perfect knowledge of God is not gained by any man's going up, but He whose home is heaven took human flesh and came down to make the Father known.",
+      "limit": "The writer cited reads the verse with words that some old copies have at its end, that the Son of Man is in heaven, which sharpen the puzzle. Scholars differ on whether they belong, and the BSB leaves them out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "John 3:13",
+          "quote": "There is something paradoxical in this language--\"No one has gone up but He that came down, even He who is at once both up and down.\" ... constrain His auditor to think that there must be mysterious elements in His Person ... perfect knowledge of God is not obtained by any man's going up ... He whose proper habitation ... is heaven, hath, by taking human flesh, descended ... to disclose the Father",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2067,6 +2422,67 @@
       ]
     },
     {
+      "id": "john-5-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 5:7",
+      "strength": "widely agreed",
+      "short": "“I have no one”: his yes is left unsaid",
+      "about": "Jesus has just asked the man whether he wants to get well. The man does not say yes. He says that he has no one to help him into the pool, and that someone else goes in before him. The yes is left to be understood: he is willing, but has no friend to help him.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a whole clause",
+        "ref": "John 5:7",
+        "words": "I have no one",
+        "means": "a yes is left unsaid and must be understood: he does want to be made well, but has no one to help him"
+      },
+      "refs": [
+        "John 5:6"
+      ],
+      "original": {
+        "note": "In John’s Greek the reply goes straight from “Sir” to his having no man to put him into the pool. No words for being willing stand between them.",
+        "strong": [
+          "G2962",
+          "G0444"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies the clause left out: he is indeed willing. Matthew Henry has the man say it is not for want of a good will, but of a good friend. Albert Barnes says the answer implied that he did wish it. David Brown (Jamieson, Fausset and Brown) says that instead of saying he wished to be cured, he tells how fruitless his efforts had been.",
+      "limit": "The BSB leaves the yes unsaid too. That the man is willing is gathered from the rest of his answer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 5:7",
+          "at": "Ellipsis, When a Whole Clause is omitted in a Connected Passage, p. 52",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/52/mode/1up",
+          "quote": "“The impotent man answered him, Sir, [I am indeed willing, but], I have no man, when the water is troubled, to put me into the pool,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 5:1-16",
+          "quote": "\"No, Master,\" saith the poor man, \"It is not for want of a good will, but of a good friend, that I am unhealed. I have done what I could to help myself, but in vain, for no one else will help me.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 5:7",
+          "quote": "The answer of the man implied that he did wish it, but, in addition to all his other trials, he had no \"friend\" to aid him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 5:7",
+          "quote": "Instead of saying he wished to be cured, he just tells with piteous simplicity how fruitless had been all his efforts to obtain it, and how helpless and all but hopeless he was.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-5-8-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -2194,6 +2610,49 @@
       ]
     },
     {
+      "id": "john-5-21-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 5:21",
+      "strength": "commonly held",
+      "short": "Raising the dead is understood of the Son too",
+      "about": "Jesus says the Father raises the dead and gives life, and the Son gives life to whom He wishes. Each half can be filled out from the other: the Son also raises the dead, and the Father also gives life to whom He wishes. The Son does the same work as the Father.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Complex, with both clauses involved",
+        "ref": "John 5:21",
+        "words": "the Son gives life",
+        "means": "“raises the dead” is not said again but can be understood: the Son raises the dead and gives them life"
+      },
+      "original": {
+        "note": "In John’s Greek the word for raising stands only in the half about the Father, and the words for whom He wishes only in the half about the Son.",
+        "strong": [
+          "G1453",
+          "G2309"
+        ]
+      },
+      "evidence": "E. W. Bullinger calls the omission complex: raising the dead is latent in the second clause, and whom He will in the first, and he writes both in. David Brown (Jamieson, Fausset and Brown) explains that the Son raises up and quickens, the same divine act, as the result of His own will, even as the Father does it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 5:21",
+          "at": "Ellipsis, Complex: Where both Clauses are Involved, p. 112",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/112/mode/1up",
+          "quote": "But the words “raiseth up the dead” in the former clause are latent in the latter, while the words “whom he will” in the latter clause are latent in the former, thus:- “For as the Father raiseth up the dead, and quickeneth [whom he will]; even so the Son [raiseth up the dead, and] quickeneth whom he will",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 5:21",
+          "quote": "so the Son quickeneth them--that is, raiseth up and quickeneth. whom he will--not only doing the same divine act, but doing it as the result of His own will, even as the Father does it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-5-28-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -2301,6 +2760,46 @@
       ]
     },
     {
+      "id": "john-6-28-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "John 6:28",
+      "strength": "some interpreters",
+      "short": "“Perform the works”: a verb with its own noun",
+      "about": "The crowd asks what they must do “to perform the works of God”. Behind “perform” and “works” stand a verb and its own noun: to work the works. They ask how they might really do what God wills them to do.",
+      "refs": [
+        "John 6:29"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of a verb with its own noun",
+        "ref": "John 6:28",
+        "words": "perform the works",
+        "means": "really doing what God wills them to do"
+      },
+      "original": {
+        "note": "In John's Greek the verb and the noun share one root: ergazomai, to work, and erga, works. Word for word it is “work the works”.",
+        "strong": [
+          "G2038",
+          "G2041"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs joined to a noun of the same root. He explains the crowd's words as really doing what God wills us to do.",
+      "limit": "This is about the crowd's question only. Jesus answers it in the next verse: “The work of God is this: to believe in the One He has sent.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 6:28",
+          "at": "Polyptoton: verbs with cognate noun, pp. 278-279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/278/mode/1up",
+          "quote": "“What shall we do that we might work the works of God?” i.e., might really do what God wills us to do.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-6-32-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -2379,6 +2878,56 @@
           "quote": "neither was the manna bread from heaven, though it be so called by the psalmist, on account of the thing which it typified … he now giveth you the true spiritual, heavenly bread, of which the manna was only a symbolical representation",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "john-6-32-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 6:32",
+      "strength": "widely agreed",
+      "short": "“True” can be understood in the first half too",
+      "about": "Jesus says it was not Moses who gave them the bread from heaven, but His Father who gives the true bread. The word “true” stands only in the second half, and can be understood in the first: Moses did not give them the true bread. The manna fed the body, not the soul.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word supplied by the next clause",
+        "ref": "John 6:32",
+        "words": "the bread from heaven",
+        "means": "the word “true” is left out here and can be understood: Moses did not give them the true bread from heaven"
+      },
+      "original": {
+        "note": "In John’s Greek the word for true, alēthinos, comes only once, as the last word of the verse.",
+        "strong": [
+          "G0228"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies “true” in the first clause from the clause that follows. Albert Barnes says Jesus meant to state that Moses did not give them the true bread that was adapted to the wants of the soul. John Calvin says the manna was for the nourishment of the body, and that the bread with which Moses fed them was not true bread.",
+      "limit": "The verse also says who gives: not Moses, but the Father. This reading does not set that aside.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 6:32",
+          "at": "Ellipsis, Where the omitted word is to be supplied out of a Succeeding Clause, pp. 105-106",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/105/mode/1up",
+          "quote": "“Moses gave you not that bread from heaven,” i.e., “that [true] bread,” from the succeeding clause: “But my Father giveth you the true bread from heaven.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 6:32",
+          "quote": "It does not appear that Jesus intended to call in question the fact that their fathers were fed by the instrumentality of Moses, but to state that he did not give them the true bread that was adapted to the wants of the soul.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 6:32",
+          "quote": "it is for the nourishment of the body; but the bread which ought truly and properly to be reckoned heavenly, is that which gives spiritual nourishment to the soul. ... he does not inquire what it was that was prefigured by the manna, but maintains that the bread with which Moses fed their bellies was not true bread.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2494,6 +3043,49 @@
           "quote": "by the word bread, he means in general all that nourishes us ... For the Hebrews, by the figure of speech called synecdoche, use the word bread for dinner or supper; and when we ask from God our daily bread, ... we include drink and all the other parts of life. ... Whoever shall betake himself to Christ, to have life from him, will want nothing",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-6-35-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 6:35",
+      "strength": "commonly held",
+      "short": "“At any time” is said once and meant twice",
+      "about": "Jesus promises that whoever comes to Him will never hunger, and whoever believes in Him will never thirst. In John's Greek, “at any time” stands only once, at the very end, with thirst. It is to be understood with hunger as well, so that both promises say “never,” as in the BSB.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "John 6:35",
+        "words": "never hunger",
+        "means": "“at any time” is left out here, and is to be understood from the end of the verse: will not hunger at any time"
+      },
+      "original": {
+        "note": "In John's Greek the word pōpote, “at any time,” comes once, as the last word of the verse. The word for hunger has a strong “not” before it, but no word of its own for “at any time.”",
+        "strong": [
+          "G4455",
+          "G3983"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse where the omitted word is to be supplied out of a succeeding clause, and says that, to be literal, we must repeat the word for “at any time” from the end of the verse. J. A. Bengel says of “shall not hunger” that the word for “ever” is to be understood from the end of the verse.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 6:35",
+          "at": "Simple Ellipsis: where the omitted word is to be supplied out of a succeeding clause, pp. 105-106",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/105/mode/1up",
+          "quote": "If we are to be literal, we must supply the Ellipsis by repeating the word πώποτε ( pōpote ), at any time , from the end of the verse. ... “He that cometh to me shall in no wise hunger [ at any time ]; and he that believeth on me shall in no wise thirst at any time,”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "John 6:35",
+          "quote": "Understand πώποτε, ever, from the end of the verse.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/john/6.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2861,6 +3453,45 @@
       ]
     },
     {
+      "id": "john-7-24-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "John 7:24",
+      "strength": "some interpreters",
+      "short": "“Judging justly”: a verb with its own noun",
+      "about": "Jesus tells the crowd to stop judging by outward appearances and to start “judging justly”. Behind these two words stand a verb and its own noun: to judge the righteous judgment. It is a Hebrew way of speaking, found also in Zechariah 7:9.",
+      "refs": [
+        "Zechariah 7:9"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of a verb with its own noun",
+        "ref": "John 7:24",
+        "words": "judging justly",
+        "means": "judging with a righteous judgment"
+      },
+      "original": {
+        "note": "In John's Greek the verb krino, to judge, is joined to its own noun krisis, judgment. Word for word it is “judge righteous judgment”. Zechariah 7:9 joins a like pair in Hebrew.",
+        "strong": [
+          "G2919",
+          "G2920"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs joined to a noun of the same root. He sets it beside Zechariah 7:9, where he finds the same figure and calls it a Hebrew idiom that appears in the New Testament's Greek.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 7:24",
+          "at": "Polyptoton: verbs with cognate noun, pp. 278-279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/278/mode/1up",
+          "quote": "Thus elegantly is the figure expressed: “ Judge judgment of truth.” See Joh 7:24 . This Hebrew idiom appears in the New Testament, showing that though the words are Greek the thoughts and idioms are Hebrew. ... “ Judge righteous judgment ” ( τὴν δικαίαν κρίσιν κρίνατε , teen dikaian krisin krinate ). See Zec 7:9 .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-7-26-irony",
       "kind": "figure",
       "form": "irony",
@@ -2928,6 +3559,57 @@
       ]
     },
     {
+      "id": "john-7-37-metaphor",
+      "kind": "figure",
+      "form": "metaphor",
+      "ref": "John 7:37",
+      "strength": "widely agreed",
+      "short": "“Thirsty” pictures the soul's need and longing",
+      "about": "Jesus calls anyone who is thirsty to come to Him and drink. The thirst is not of the body: it pictures the deep need and longing of the soul, and drinking pictures having that longing satisfied by Him. God gives a like call in Isaiah 55:1: “Come, all you who are thirsty”.",
+      "refs": [
+        "Isaiah 55:1"
+      ],
+      "figure": {
+        "name": "Metaphor",
+        "ref": "John 7:37",
+        "words": "thirsty",
+        "means": "the deep need and longing of the soul"
+      },
+      "evidence": "John Calvin calls it a metaphor, carried on in the words water and drink: the thirsty are those who burn with desire for the riches of the Spirit. David Brown (Jamieson, Fausset and Brown): thirst is the figure for the deepest cravings of the human spirit, drinking for satisfying them. Albert Barnes: it is spiritual, a felt need of salvation. Joseph Benson: a longing for true happiness.",
+      "limit": "The writers name the longing differently: as a desire for the riches of the Spirit, as the need of salvation, or as a desire for true happiness and the blessings of the Messiah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 7:37",
+          "quote": "none are called to obtain the riches of the Spirit but those who burn with the desire of them. ... And yet he invites the thirsty rather than the hungry, in order to pursue the metaphor which he afterwards employs in the word water and the word drink, that all the parts of the discourse may agree with each other.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 7:37",
+          "quote": "The deepest cravings of the human spirit are here, as in the Old Testament, expressed by the figure of \"thirst,\" and the eternal satisfaction of them by \"drinking.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 7:37",
+          "quote": "If any man thirst - Spiritually. If any man feels his need of salvation. ... let him come to me, the Messiah, and he shall find an ever-abundant supply for all the wants of his soul.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 7:37",
+          "quote": "If any man thirst That is, sincerely and earnestly desire true happiness, and long for the blessings promised under the administration of the Messiah ... and drink That is, he shall drink; he shall receive the blessings for which he thirsts",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-7-38-metaphor",
       "kind": "figure",
       "form": "metaphor",
@@ -2980,6 +3662,46 @@
       ]
     },
     {
+      "id": "john-7-38-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 7:38",
+      "strength": "some interpreters",
+      "short": "“As the Scripture has said” can be filled out",
+      "about": "Jesus says that streams of living water will flow from within whoever believes in Him, “as the Scripture has said.” On one reading, something is left unsaid: as the Scripture has said about Jerusalem, so it shall be. As living water will flow out from Jerusalem, so it flows from the believer.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When certain connected words are omitted",
+        "ref": "John 7:38",
+        "words": "as the Scripture has said",
+        "means": "on one reading, words are left unsaid here: what the Scripture has said about Jerusalem, so it shall be"
+      },
+      "refs": [
+        "Zechariah 14:8"
+      ],
+      "original": {
+        "note": "In John's Greek the sentence runs from “as the Scripture has said” (kathōs, “just as”) straight into the rivers of living water, with no word for “so” or “shall be” and no mention of Jerusalem.",
+        "strong": [
+          "G2531",
+          "G1124"
+        ]
+      },
+      "evidence": "E. W. Bullinger says there is an Ellipsis here which must be supplied, and fills it out in brackets: concerning Jerusalem, so shall it be. He points to what Zechariah 14:8 says of Jerusalem, and compares the rivers that will flow from the city with the Holy Spirit flowing forth from the believer.",
+      "limit": "The words can also be read straight on, as the BSB has them, with the streams of living water as what the Scripture says.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 7:38",
+          "at": "When certain connected words are omitted in the same member of a passage, pp. 49-50",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/49/mode/1up",
+          "quote": "there is an Ellipsis which must be supplied. ... “He that believeth on me (as the Scripture hath said [ concerning Jerusalem: so shall it be ]) out of his heart rivers of living water shall flow.” What the Scripture had said concerning Jerusalem in Zec 14:8 was this ... Even as those rivers will flow forth from Jerusalem in that day, so now the Holy Spirit, ... flows forth from the inward parts",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-7-39-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3023,6 +3745,57 @@
           "quote": "We know that the Spirit is eternal; but the Evangelist declares that ... that grace of the Spirit, which was poured out on men after the resurrection of Christ, had not been openly manifested. ... here the question relates strictly to the power of the Spirit, by which we are born again in Christ, and become new creatures",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-7-39-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 7:39",
+      "strength": "widely agreed",
+      "short": "“Given” is understood: the Spirit was not yet given",
+      "about": "John says that those who believed in Jesus were later to receive the Spirit. In the original wording, his next words say only that the Spirit was “not yet.” The word “given” is left to be understood, to complete the sense: the Spirit had not yet been given, because Jesus had not yet been glorified.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied from analogous, or related words",
+        "ref": "John 7:39",
+        "words": "given",
+        "means": "the word “given” is left out and must be understood: the Spirit was not yet given"
+      },
+      "original": {
+        "note": "In John's Greek the sentence has only “was” (ēn) and “not yet” (oupō), with no word for “given.” Some old copies and versions add it.",
+        "strong": [
+          "G1510",
+          "G3768"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under words supplied from analogous or related words, says the verb “given” is rightly supplied here. David Brown (Jamieson, Fausset and Brown) says “given,” or some similar word, is beyond all doubt the right supplement. Adam Clarke says the word is added by the Codex Vaticanus and several versions and Fathers, and seems necessary to complete the sense.",
+      "limit": "The BSB fills in “given”. The words do not mean that the Spirit did not yet exist, only that He had not yet been given.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 7:39",
+          "at": "Where the omitted word is to be supplied from analogous, or related words, pp. 61-62",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/61/mode/1up",
+          "quote": "the verb given is rightly supplied in the A.V. ... “For the Holy Spirit was not yet given .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 7:39",
+          "quote": "for the Holy Ghost was not yet given--Beyond all doubt the word \"given,\" or some similar word, is the right supplement. ... Now as Christ was not yet gone, so the Holy Ghost was not yet given.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "John 7:39",
+          "quote": "Was not yet given - Δεδομενον, given is added by the Codex Vaticanus, (B.) the Syriac, all the Persic, later Syriac with an asterisk, three copies of the Slavonic, Vulgate, and all the Itala but three; and several of the primitive fathers. The word seems necessary to the completion of the sense.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3130,6 +3903,43 @@
       ]
     },
     {
+      "id": "john-8-28-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 8:28",
+      "strength": "some interpreters",
+      "short": "“Do” and “speak” can each fill out the other",
+      "about": "Jesus says He does nothing on His own, but speaks what the Father has taught Him. The first half names only doing, and the second only speaking. On one reading each is understood with the other: on His own He does nothing and says nothing, and what the Father taught Him He both speaks and does.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Complex: where both clauses are involved",
+        "ref": "John 8:28",
+        "words": "do nothing on My own, but speak",
+        "means": "“nor speak” can be understood with the first half, and “and do” with the second"
+      },
+      "original": {
+        "note": "In John's Greek the first half has only “I do” (poiō) and the second only “I speak” (lalō).",
+        "strong": [
+          "G4160",
+          "G2980"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Complex Ellipsis, where both clauses are involved, writes the verse out with speaking added in brackets to the first half and doing added in brackets to the second.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 8:28",
+          "at": "Complex Ellipsis: where both clauses are involved, where sentences are involved, p. 112",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/112/mode/1up",
+          "quote": "“I do nothing of myself; but as my Father hath taught me, I speak these things;” i.e. , “Of myself I do nothing [ nor speak ]; but I speak these things as the Father hath taught me, [ and I do them ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This fuller wording is one reading. The BSB leaves the sentence as it stands."
+    },
+    {
       "id": "john-8-47-antimetabole",
       "kind": "figure",
       "form": "antimetabole",
@@ -3194,6 +4004,89 @@
           "quote": "As if to say, Thou a person of no account, a carpenter’s son of Galilee, to take glory to Thyself!",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-9-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 9:2",
+      "strength": "some interpreters",
+      "short": "“This man”: his blindness can be understood here",
+      "about": "The disciples ask whose sin lies behind the blindness, the man's or his parents'. The blindness is named only once, at the end of the question. On one reading it is to be understood after “this man” as well: who sinned, this man, that he is blind, or his parents, that he was born blind?",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "John 9:2",
+        "words": "this man",
+        "means": "his being blind is left unsaid after these words, and can be supplied from the end of the question"
+      },
+      "original": {
+        "note": "In John's Greek the word for blind (tuphlos) comes only once, after “his parents”; nothing is said of blindness after “this man.”",
+        "strong": [
+          "G5185"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse where the omitted word is to be supplied out of a succeeding clause, and adds in brackets after “this man” the words that he is blind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 9:2",
+          "at": "Simple Ellipsis: where the omitted word is to be supplied out of a succeeding clause, p. 107",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/107/mode/1up",
+          "quote": "“And his disciples asked him, saying, Master, who did sin, this man [ that he is blind ], or his parents, that he was born blind?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This fuller wording is one reading. The BSB leaves the question as it stands."
+    },
+    {
+      "id": "john-9-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 9:3",
+      "strength": "commonly held",
+      "short": "“Sinned,” that is, so that he was born blind",
+      "about": "The disciples had asked who sinned, “that he was born blind.” Jesus' answer does not repeat those last words. They are to be understood from the question: neither the man nor his parents sinned so that he should be born blind. No special sin of theirs was the cause of it.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied by repeating words of the preceding clause",
+        "ref": "John 9:3",
+        "words": "sinned",
+        "means": "sinned so that he should be born blind; the last words of the question are left out and must be understood"
+      },
+      "refs": [
+        "John 9:2"
+      ],
+      "original": {
+        "note": "In John's Greek the answer goes straight from “nor his parents” to “but” (alla), without saying again that he was born blind.",
+        "strong": [
+          "G1118",
+          "G0235"
+        ]
+      },
+      "evidence": "E. W. Bullinger says the Ellipsis is to be supplied from verse 2, and adds in brackets that he should be born blind. H. W. Watkins (Ellicott's Commentary) says the answer is to be understood with the limitation of the question, and that neither the man's special sin nor his parents' was the cause of the blindness.",
+      "limit": "The BSB does not fill these words in. The answer does not say that the man and his parents had never sinned at all, only that no special sin of theirs was the cause of his blindness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 9:3",
+          "at": "Simple Ellipsis: where the omission is to be supplied by repeating a word or words out of the preceding clause, p. 101",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/101/mode/1up",
+          "quote": "Here the Ellipsis is to be supplied from verse 2. “Neither hath this man sinned, nor his parents [ that he should be born blind ]: but that the works of God should be made manifest in him.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 9:3",
+          "quote": "The answer is, of course, to be understood with the limitation of the question, “that he was born blind.” Neither his special sin nor theirs was the cause of the blindness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3506,6 +4399,62 @@
       ]
     },
     {
+      "id": "john-10-29-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "John 10:29",
+      "strength": "widely agreed",
+      "short": "The Father's “hand”: His power and protection",
+      "about": "Jesus says that no one can snatch His sheep out of His Father's hand. A hand is spoken of God in human terms, and it stands for His power and protection. The sheep are safe in it, for the Father is greater than all. In verse 28 Jesus has just said the same of His own hand.",
+      "refs": [
+        "John 10:28"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "John 10:29",
+        "words": "My Father’s hand",
+        "means": "the Father's power and protection, by which the sheep are kept safe"
+      },
+      "evidence": "E. W. Bullinger lists the verse where a hand is attributed to God, for protection, gracious deliverance and security. Augustine, in the Catena Aurea of Thomas Aquinas, says hand here signifies power, and that the Father's power and the Son's are one. John Calvin: God's power is invincible, and His hand protects believers. Matthew Henry: no man or devil can put them out of God's protection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 10:29",
+          "at": "Anthropopatheia, or Condescension, p. 878",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/878/mode/1up",
+          "quote": "A Hand is attributed to God, by which various powers and actions are indicated ... Protection, gracious deliverance, and security. ... “None can pluck them out of my Father’s hand.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 10:22-30",
+          "at": "Augustine, Tractates on John 48",
+          "url": "https://www.ecatholic2000.com/catena/untitled-98.shtml",
+          "quote": "If by hand we understand power, the power of the Father and the Son is one, even as Their divinity is one. ... In this place, however, hand signifies power.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 10:28-29",
+          "quote": "since the power of God is invincible, Christ infers that the salvation of believers is not exposed to the ungovernable passions of their enemies, because, ere they perish, God must be overcome, who has taken them under the protection of his hand.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 10:22-38",
+          "quote": "none (neither man nor devil) is able to pluck them out of the Father's hand, not able to deprive them of the grace they have, nor to hinder them from the glory that is designed them; not able to put them out of God's protection, nor get them into their own power.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-10-35-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -3766,6 +4715,42 @@
       ]
     },
     {
+      "id": "john-11-41-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 11:41",
+      "strength": "some interpreters",
+      "short": "“His eyes”: the word “His” is left unsaid",
+      "about": "Jesus lifts His eyes upward and thanks the Father. The original wording has only “the eyes”, without saying whose they are. The word “His” is left out and has to be understood: the eyes are Jesus' own.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the pronoun",
+        "ref": "John 11:41",
+        "words": "His",
+        "means": "Left out and understood: the eyes are Jesus' own"
+      },
+      "original": {
+        "note": "In John's Greek the words are “the eyes”, with no word there for “His”.",
+        "strong": [
+          "G3788"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the pronoun. He gives the wording as the eyes, supplies of Him in brackets, and explains it as his eyes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 11:41",
+          "at": "Ellipsis, The omission of the Pronoun, p. 18",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/18/mode/1up",
+          "quote": "“And Jesus lifted up the eyes [of Him],” i.e., his eyes.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in the word “His”."
+    },
+    {
       "id": "john-11-43-type",
       "kind": "figure",
       "form": "type",
@@ -3979,6 +4964,50 @@
       ]
     },
     {
+      "id": "john-12-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 12:25",
+      "strength": "commonly held",
+      "short": "“In this world” can be read in both halves",
+      "about": "Jesus says that whoever loves his life will lose it, but whoever hates his life in this world will keep it. The words “in this world” are said once, in the second half, and can be carried back to the first: the one who loses his life is the one who loves it in this world.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "John 12:25",
+        "words": "loves his life",
+        "means": "“in this world” is left unsaid here and can be understood from the second half: loves his life in this world"
+      },
+      "original": {
+        "note": "In John's Greek the words for “in this world” come only once, beside the one who hates his life.",
+        "strong": [
+          "G2889",
+          "G3778"
+        ]
+      },
+      "evidence": "E. W. Bullinger says two expressions are to be repeated from the latter clause in the former, and supplies in this world and unto eternity. John Calvin says the phrase in this world is expressed only once but ought to be repeated twice, and writes out the meaning with it in both halves.",
+      "limit": "The BSB does not fill the words in, and the first half also makes sense just as it stands. On one reading a second phrase is carried back as well, so that he will lose his life for eternity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 12:25",
+          "at": "Ellipsis, Where the omitted word is to be supplied out of a Succeeding Clause, p. 107",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/107/mode/1up",
+          "quote": "Here two expressions are to be repeated from the latter clause, in the former:-“He that loveth his life [ in this world ] shall lose it [ unto eternity ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 12:25",
+          "quote": "To make the meaning still more clear, the phrase in this world, which is but once expressed, ought to be twice repeated, so that the meaning may be, “They do not take the proper method of preserving their life who love it in this world, but, on the other hand, they truly know how to preserve their life who despise it in this world.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-12-27-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4020,6 +5049,39 @@
           "retrieved": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "john-12-28-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 12:28",
+      "strength": "some interpreters",
+      "short": "“Glorified it”: the word “it” is left unsaid",
+      "about": "Jesus asks the Father to glorify His name, and a voice from heaven answers. In the original wording the voice says “I have glorified”, without the word “it”. What was glorified is understood from the prayer just before: the Father's name.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "John 12:28",
+        "words": "glorified it",
+        "means": "“it” is left out and understood: the Father's name"
+      },
+      "original": {
+        "note": "In John's Greek the voice says “I have glorified”, and no word for “it” follows.",
+        "strong": [
+          "G1392"
+        ]
+      },
+      "evidence": "Albert Barnes notes that the word it is not here in the original, that the translators have not improperly supplied it, and that God is saying here that He had glorified His name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 12:28",
+          "quote": "The word \"it\" is not here in the original, but it is not improperly supplied by the translators. There can be no doubt that when God says here that he had glorified his name, he refers to what had been done by Christ",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in the word “it”."
     },
     {
       "id": "john-12-32-synecdoche",
@@ -4119,6 +5181,61 @@
           "quote": "They thought this proved however that He was not Christ. Then they ask, Who is this Son of man? another malicious question; as if to say, Do not charge us with putting this question out of hatred to Thee; for we simply ask for information.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-12-38-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "John 12:38",
+      "strength": "widely agreed",
+      "short": "“The arm of the Lord” stands for His power",
+      "about": "John repeats Isaiah's question: to whom has the arm of the Lord been revealed? An arm is spoken of the Lord in human terms, and it stands for His power. Here it can mean His power shown in the signs and life of Jesus, for verse 37 says He did many signs before people who still did not believe.",
+      "refs": [
+        "Isaiah 53:1",
+        "John 12:37"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "John 12:38",
+        "words": "the arm of the Lord",
+        "means": "the power of the Lord"
+      },
+      "evidence": "E. W. Bullinger, on Isaiah 53:1, compares this verse: the arm is used of making known God's grace in wondrous power. Albert Barnes: the arm is a symbol of power, put for the power of God, here shown by the miracles of Christ. John Calvin: arm denotes power, here contained in the doctrine of the Gospel. H. W. Watkins (Ellicott's Commentary): the power of the Lord shown in the whole life of Christ.",
+      "limit": "The writers agree that the arm is the Lord's power. They place it differently: in the miracles of Christ, in His whole life, or in the message of the gospel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 12:38",
+          "at": "Anthropopatheia, or Condescension, p. 877",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/877/mode/1up",
+          "quote": "The Arm of the Lord is also used of the making known of His grace in wondrous power. ... and to whom is the arm of Jehovah revealed?” ... Compare Joh 12:38",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 12:38",
+          "quote": "The arm is a symbol of power, as it is the instrument by which we execute our purposes. It is put for the power of God ... In this place it clearly denotes the power displayed by the miracles of Christ.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 12:38",
+          "quote": "The word arm, it is well known, denotes power. The prophet declares that the arm of God, which is contained in the doctrine of the Gospel, lies hid until it is revealed",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 12:38",
+          "quote": "to express the power of the Lord, and here refers especially to the power of the Lord manifested in the whole life of Christ. The signs which were revelations of this power are, of course, prominent in the thought",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4506,6 +5623,78 @@
       ]
     },
     {
+      "id": "john-13-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 13:18",
+      "strength": "some interpreters",
+      "short": "“But this is”: words can be filled in after “But”",
+      "about": "Jesus says He knows whom He has chosen, then adds, “But this is to fulfill the Scripture”. The original wording goes straight from “but” to the Scripture being fulfilled. “This is” fills the gap; it can also be filled out as Jesus saying that He has done this so that the Scripture may be fulfilled.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of certain connected words",
+        "ref": "John 13:18",
+        "words": "this is",
+        "means": "Not in the original after “But”; the gap can also be filled out as: I have done this"
+      },
+      "original": {
+        "note": "In John's Greek the sentence goes from “but” straight to “that the Scripture”, with no words for “this is”.",
+        "strong": [
+          "G0235",
+          "G2443",
+          "G1124"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where certain connected words are omitted in the same member of a passage, and supplies after but, in brackets, the words I have done this.",
+      "limit": "Saying that Jesus has done this is one reading. The BSB fills the gap with “this is”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 13:18",
+          "at": "Ellipsis, When Certain Connected Words are omitted in the same Member of a Passage, pp. 49-50",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/49/mode/1up",
+          "quote": "“I speak not of you all: I know whom I have chosen: but [ I have done this ] that the Scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-13-31-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "John 13:31",
+      "strength": "commonly held",
+      "short": "Glory in a death that men counted shameful",
+      "about": "Judas has gone out to betray Jesus to a death men counted shameful. Jesus says, “Now the Son of Man is glorified.” Glory and such a death seem to clash. Yet both hold: by the cross He defeats Satan, saves His people and brings glory to God the Father, and so the cross is His own glory too.",
+      "figure": {
+        "name": "Paradox",
+        "ref": "John 13:31",
+        "words": "Now the Son of Man is glorified",
+        "means": "the cross, a death of shame in men's eyes, brings Jesus glory: by it He defeats Satan, saves His people and glorifies the Father"
+      },
+      "evidence": "John Calvin calls it a paradoxical statement that the glory of the Son of Man came from a death men held shameful, and answers that by that death He glorifies God the Father. Matthew Henry says that now, when He is to be put to the greatest disgrace, He is yet glorified, for He is to win a glorious victory over Satan and save His people.",
+      "limit": "The verse does not name the cross. The writers cited take Jesus to be speaking of it, now that Judas has gone out to betray Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 13:31",
+          "quote": "it was a paradoxical statement, that the glory of the Son of man arose from a death which was reckoned ignominious among men, and was even accursed before God. He shows, therefore, in what manner he would obtain glory to himself from such a death. It is, because by it he glorifies God the Father",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 13:31",
+          "quote": "Now the Son of man is to be exposed to the greatest ignominy and disgrace, to be despitefully used to the last degree, and dishonoured both by the cowardice of his friends and the insolence of his enemies; yet now he is glorified; ... Now he is to obtain a glorious victory over Satan and all the powers of darkness ... Now he is to work out a glorious deliverance for his people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-13-38-irony",
       "kind": "figure",
       "form": "irony",
@@ -4538,6 +5727,72 @@
           "on": "John 13:36-38",
           "quote": "He upbraids Peter with his confidence: Wilt thou lay down thy life for my sake? Me thinks, he seems to have said this with a smile: \"Peter, thy promises are too large, too lavish to be relied on; thou dost not consider with what reluctancy and struggle a life is laid down, and what a hard task it is to die; not so soon done as said.\"",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-14-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 14:10",
+      "strength": "some interpreters",
+      "short": "Words and works: each half can fill out the other",
+      "about": "Jesus says He does not speak His words on His own, and that the Father dwelling in Him performs His works. Each half can be filled out from the other: it is the Father who speaks the words too, and Jesus does not do the works on His own either.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Complex: where sentences are involved",
+        "ref": "John 14:10",
+        "words": "I do not speak on My own",
+        "means": "Left unsaid, on one reading: the Father speaks the words, and Jesus does not do the works on His own"
+      },
+      "original": {
+        "note": "In John's Greek the first half names only the words and the second only the works. Nothing is written there about the Father speaking the words, or about Jesus not doing the works on His own.",
+        "strong": [
+          "G4487",
+          "G2041"
+        ]
+      },
+      "evidence": "E. W. Bullinger calls this a complex ellipsis. He supplies in brackets that the Father who dwells in Jesus speaks the words, and that the works Jesus does He does not do of Himself, before the closing words that the Father does the works.",
+      "limit": "This fuller wording is one reading. The BSB leaves the sentence as it stands.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 14:10",
+          "at": "Ellipsis, Complex: Where both Clauses are Involved, Where Sentences are involved, p. 112",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/112/mode/1up",
+          "quote": "This complex Ellipsis must be understood as follows:-“The words which I speak unto you, I speak not of myself, [ but the Father that dwelleth in me, he speaketh them ]: and [ the works which I do, I do not of myself ], but the Father that dwelleth in me, he doeth the works.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-14-17-antimetabole",
+      "kind": "figure",
+      "form": "antimetabole",
+      "ref": "John 14:17",
+      "strength": "some interpreters",
+      "short": "The world and the disciples, told in reverse order",
+      "about": "First comes what the world lacks: it cannot receive the Spirit, does not see Him, does not know Him. Then the thoughts come back in reverse for the disciples: they know Him, He abides with them, and He will be in them. The turn at “know” sets the two against each other.",
+      "figure": {
+        "name": "Antimetabole",
+        "ref": "John 14:17",
+        "words": "The world cannot receive Him, because it neither sees Him nor knows Him. But you do know Him, for He abides with you and will be in you",
+        "means": "the world, which cannot receive or know the Spirit, set against the disciples, who know Him: He abides with them and will be in them"
+      },
+      "evidence": "Bullinger sets the verse out under Antimetabole, or Counterchange, marking its clauses a b c c b a. He adds that the words are not all repeated, but the fact is stated as to seeing and receiving.",
+      "limit": "Only the word “know” is truly repeated. The other clauses answer each other in thought, not in the same words: seeing Him with “He abides with you,” and receiving Him with “in you.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 14:17",
+          "at": "Antimetabole, or Counterchange, p. 302",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/302/mode/1up",
+          "quote": "a whom the world cannot receive , b because it seeth him not, c neither knoweth him: c but ye know him; b for he dwelleth with you, a and shall be in you.” Here the words are not repeated in b and c , but the fact is stated as to seeing and receiving",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4745,6 +6000,82 @@
       ]
     },
     {
+      "id": "john-15-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 15:4",
+      "strength": "some interpreters",
+      "short": "“Bear fruit” is left unsaid the second time",
+      "about": "Jesus says no branch can bear fruit by itself, and neither can His disciples unless they remain in Him. The original wording of the second half does not say again what they cannot do. “Bear fruit” is carried over from the branch: without remaining in Him, they cannot bear fruit.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Repeated from the preceding clause",
+        "ref": "John 15:4",
+        "words": "you bear fruit",
+        "means": "“bear fruit” is left out here and understood again from what is said of the branch"
+      },
+      "original": {
+        "note": "In John's Greek the second half goes from “neither you” straight to “unless”; the words about bearing fruit stand in the first half alone.",
+        "strong": [
+          "G3761",
+          "G5342",
+          "G2590"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where the omission is supplied by repeating words out of the preceding clause, and adds bear fruit in brackets to what is said of the disciples.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 15:4",
+          "at": "Ellipsis, Where the Omission is to be supplied by REPEATING a word or words out of the Preceding Clause, pp. 84-85",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/84/mode/1up",
+          "quote": "“No more can ye, except ye abide in me,” i.e. , “No more can ye [ bear fruit ] except ye abide in me”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in the words “bear fruit”."
+    },
+    {
+      "id": "john-15-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 15:6",
+      "strength": "some interpreters",
+      "short": "“Thrown into the fire”: “them” is not repeated",
+      "about": "Jesus says such branches are gathered up, thrown into the fire and burned. In the original wording “them” comes once, with the gathering, and is not repeated with the throwing. The reader carries it over: the branches that are gathered are the ones thrown into the fire.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the object after the verb",
+        "ref": "John 15:6",
+        "words": "thrown into the fire",
+        "means": "“them” is not repeated here; the gathered branches are the ones thrown in"
+      },
+      "original": {
+        "note": "In John's Greek the word for “them” stands with “gather”, and it is not said again with the word for throwing into the fire.",
+        "strong": [
+          "G4863",
+          "G0846",
+          "G0906"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the object after the verb, and says of its wording that the word them is not repeated.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 15:6",
+          "at": "Ellipsis, The Omission of the Object or Accusative, etc., after the verb, p. 12",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/12/mode/1up",
+          "quote": "“If a man abide not in me, he is cast forth as a branch, and is withered; and men gather them and cast them into the fire, and they are burned.” Here the accusative “them” is not repeated.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB words this another way, with no “them” at all: “Such branches are gathered up, thrown into the fire, and burned.”"
+    },
+    {
       "id": "john-15-9-simile",
       "kind": "figure",
       "form": "simile",
@@ -4788,6 +6119,35 @@
           "on": "John 15:9",
           "quote": "that which is prominent in the thought here is His love to the disciples, which He has just compared to the Father’s love to Himself.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-15-16-antimetabole",
+      "kind": "figure",
+      "form": "antimetabole",
+      "ref": "John 15:16",
+      "strength": "some interpreters",
+      "short": "“You did not choose Me, but I chose you”",
+      "about": "The disciples and Jesus are named, then named again in reverse order: “You did not choose Me, but I chose you.” Turning the words around sets the two in contrast. The choosing was His, not theirs.",
+      "figure": {
+        "name": "Antimetabole",
+        "ref": "John 15:16",
+        "words": "You did not choose Me, but I chose you",
+        "means": "the choosing was Christ's: He chose the disciples, and not the other way round"
+      },
+      "evidence": "Bullinger lists the verse under Antimetabole, or Counterchange, marking the words a b b a.",
+      "limit": "This note is only about how the words are set out. It does not say how far the choosing reaches beyond the disciples Jesus is speaking to.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 15:16",
+          "at": "Antimetabole, or Counterchange, p. 302",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/302/mode/1up",
+          "quote": "a “ Ye have not chosen b me , b but I a have chosen you. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4861,6 +6221,98 @@
           "on": "John 15:22-25",
           "quote": "These very words, strictly speaking, were spoken concerning David, and are here applied to the Messiah, both because David was a type of him, and because he was hated without a cause ... as David was.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-15-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 15:25",
+      "strength": "widely agreed",
+      "short": "“This is” is left unsaid after “But”",
+      "about": "Jesus says of the hatred against Him, “But this is to fulfill what is written in their Law”. The original wording has no “this is” and goes straight from “But” to the purpose. The shortness can be read as hurrying us on to the words that follow: they hated Him without reason.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of certain connected words",
+        "ref": "John 15:25",
+        "words": "this is",
+        "means": "Left out after “But” and understood: this happens so that what is written may be fulfilled"
+      },
+      "original": {
+        "note": "In John's Greek the sentence goes from “but” straight to “that”, with no words for “this is”.",
+        "strong": [
+          "G0235",
+          "G2443"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where certain connected words are omitted in the same member of a passage, and says the abbreviated expression emphasizes the statement to which we are thus hastened on. H. W. Watkins (Ellicott's Commentary) says the words in italics are not in the original but rightly complete the sense. J. A. Bengel fills out the opening after but: this cometh to pass.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 15:25",
+          "at": "Ellipsis, When Certain Connected Words are omitted in the same Member of a Passage, pp. 49-50",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/49/mode/1up",
+          "quote": "“But this cometh to pass , that the word might be fulfilled that is written in their law, They hated me without a cause.” The abbreviated expression emphasizes the statement to which we are thus hastened on.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 15:25",
+          "quote": "But this cometh to pass, that the word might be fulfilled... — The words in italics are not found in the original, but they rightly complete the sense.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "John 15:25",
+          "quote": "but that) But, viz. this cometh to pass",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/john/15.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-15-27-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 15:27",
+      "strength": "commonly held",
+      "short": "With Him from the beginning, and with Him still",
+      "about": "Jesus tells the disciples, “you have been with Me from the beginning.” In John's Greek it is “you are” with Me from the beginning. It can be filled out in two parts: you have been with Me from the beginning, and you are with Me still. The Greek does not spell out both, and the BSB gives the first.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Certain connected words omitted",
+        "ref": "John 15:27",
+        "words": "have been with Me",
+        "means": "you have been with Me from the beginning, and you are still with Me; the one word “you are” does not spell out both"
+      },
+      "original": {
+        "note": "In John's Greek the one word “you are” stands here; “have been” and “still are” are not both written out.",
+        "strong": [
+          "G1510"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under the heading for certain connected words omitted, gives the verse and supplies the words: and are still with me. J. A. Bengel takes the word, you are, in the same way: they have been from the beginning, and still are with Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 15:27",
+          "at": "Ellipsis: When Certain Connected Words are omitted in the same Member of a Passage, pp. 49-50",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/49/mode/1up",
+          "quote": "“Ye have been with me from the beginning [ and are still with me ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "John 15:27",
+          "quote": "Ye are (ἐστε) from the beginning, i.e., Ye have been from the beginning, and still are with Me.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/john/15.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5055,6 +6507,77 @@
           "on": "John 17:17-18",
           "quote": "He was Himself “set apart and sent into the world.” He has to send them into the world in the same way ( Joh 17:18 , and Joh 10:36 ), and prays that they may be in the same way consecrated for their work.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-17-25-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "John 17:25",
+      "strength": "some interpreters",
+      "short": "“Known”, “know”, “know”: one verb three times",
+      "about": "One verb comes three times in this sentence, each time for someone new. The world has not known the Father, Jesus knows Him, and the disciples know that the Father sent Jesus.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of a verb in different forms",
+        "ref": "John 17:25",
+        "words": "has not known You, I know You, and they know",
+        "means": "knowing, said in turn of the world, of Jesus and of His disciples"
+      },
+      "original": {
+        "note": "In John's Greek the one verb ginosko, to know, takes three forms: egno for the world, egnon for Jesus, and egnosan for the disciples.",
+        "strong": [
+          "G1097"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs repeated in different moods and tenses, and sets out the three Greek forms of the verb to know: one for the world, one for Jesus and one for the disciples. He gives the forms without saying more of what they do here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 17:25",
+          "at": "Polyptoton: verbs repeated in different moods and tenses, pp. 271-272",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/271/mode/1up",
+          "quote": "“O righteous Father, the world hath not known ( ἒγνω , egnō ) thee: but I have known ( ἔγνων , egnōn ) thee, and these have known ( ἔγνωσαν , egnosan ) that thou hast sent me.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-17-26-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "John 17:26",
+      "strength": "some interpreters",
+      "short": "Made known, and still to be made known",
+      "about": "The same verb comes twice, first for the past and then for the future. Jesus has made the Father's name known to His disciples, and He will go on making it known.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of a verb in different tenses",
+        "ref": "John 17:26",
+        "words": "made Your name known to them and will continue to make it known",
+        "means": "the name He has made known He will go on making known"
+      },
+      "original": {
+        "note": "In John's Greek both are the one verb gnorizo, to make known: egnorisa, I made known, then gnoriso, I will make known.",
+        "strong": [
+          "G1107"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs repeated in different moods and tenses. He gives the pair, one past and one future, without saying more of what it does here.",
+      "limit": "John's Greek has no word for “it” after the second verb. The BSB supplies the word, taking what is still to be made known as the Father's name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 17:26",
+          "at": "Polyptoton: verbs repeated in different moods and tenses, pp. 271-272",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/271/mode/1up",
+          "quote": "We have arranged the different forms of Polyptoton, as follows:- I. Verbs. 1. Verbs repeated in different moods and tenses. ... “And I have declared unto them thy name and will declare it.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

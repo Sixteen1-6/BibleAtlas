@@ -1,6 +1,71 @@
 {
   "notes": [
     {
+      "id": "song-of-solomon-1-1-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Song of Solomon 1:1",
+      "strength": "widely agreed",
+      "short": "“Song of Songs”: a song above all other songs",
+      "about": "The title sets one word beside its own plural, “Song of Songs.” It ranks this song above every other, as the most excellent of all. Noah speaks in the same way of a “servant of servants” (Genesis 9:25), one who is a servant more than all the rest.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "Song of Solomon 1:1",
+        "words": "Song of Songs",
+        "means": "the most excellent song, one that surpasses all other songs"
+      },
+      "refs": [
+        "Genesis 9:25"
+      ],
+      "original": {
+        "note": "In Hebrew the title opens with shir hashirim, the noun for a song set before its own plural.",
+        "strong": [
+          "H7892"
+        ]
+      },
+      "evidence": "E. W. Bullinger and T. L. Kingsbury (Barnes' Notes) read the phrase as the most excellent song. A. R. Fausset (Jamieson, Fausset and Brown) calls it a Hebrew idiom for the most excellent of all songs, and Matthew Henry sets this song above all others. Franz Delitzsch (Keil and Delitzsch) says it means the song that surpasses all songs, and compares Genesis 9:25.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Song of Solomon 1:1",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "The song of songs ... i.e., the most beautiful or excellent song.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Song of Solomon 1:1",
+          "quote": "The song of songs--The most excellent of all songs, Hebrew idiom ( Exo 29:37 ; Deu 10:14 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Song of Solomon 1:1",
+          "quote": "The \"Song of songs,\" i. e., the best or most excellent of songs.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Song of Solomon 1:1",
+          "quote": "it is the song of songs, a most excellent song, not only above any human composition, or above all other songs which Solomon penned, but even above any other of the scripture-songs, as having more of Christ in it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Song of Solomon 1:1",
+          "quote": "signifies that song which, as such, surpasses the songs one and all of them; as \"servant of servants,\" Gen 9:25 , denotes a servant who is such more than all servants together.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "song-of-solomon-1-1-type",
       "kind": "figure",
       "form": "type",
@@ -41,6 +106,58 @@
           "source": "jfb",
           "on": "Song of Solomon 1:1",
           "quote": "his personality is hid under that of Christ, the true Solomon (equivalent to Prince of Peace) ... Aaron prefigured Him as priest; Moses, as prophet; David, as a suffering king; Solomon, as the triumphant prince of peace.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "song-of-solomon-1-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Song of Solomon 1:3",
+      "strength": "commonly held",
+      "short": "His perfume is sweet; his name is sweeter",
+      "about": "The praise climbs a step from the first line to the second. First the fragrance of the king's perfume is “pleasing”; then his very name is “like perfume poured out.” The second line takes up the word “perfume” and gives it to his name, the best perfume of all.",
+      "lines": [
+        {
+          "ref": "Song of Solomon 1:3",
+          "words": "The fragrance of your perfume is pleasing;",
+          "key": "perfume"
+        },
+        {
+          "ref": "Song of Solomon 1:3",
+          "words": "your name is like perfume poured out.",
+          "key": "name"
+        }
+      ],
+      "pairs": [
+        [
+          "your perfume",
+          "your name"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew “name” is shem and “perfume” is shemen. The two words sound alike, which draws the comparison closer.",
+        "strong": [
+          "H8034",
+          "H8081"
+        ]
+      },
+      "evidence": "T. L. Kingsbury (Barnes' Notes) says the two clauses make two steps of a climax: the perfumes are good, and the name is the best of all perfumes. Franz Delitzsch (Keil and Delitzsch) says the fragrance of the perfumes is surpassed by the fragrance of the name, and that the likeness in sound between name and perfume brings the comparison nearer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Song of Solomon 1:3",
+          "quote": "making with the clause that follows two steps of a climax: \"thy perfumes are good, thy name the best of all perfumes.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Song of Solomon 1:3",
+          "quote": "By \"thy ointments,\" line 3, spices are meant, by which the palace was perfumed; but the fragrance of which, as line 4 says, is surpassed by the fragrance of his name. שׁם (name) and שׁמן (fragrance) form a paranomasia by which the comparison is brought nearer",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -658,6 +775,41 @@
           "quote": "bed--full, like the raised surface of the garden bed; fragrant with ointments, as beds with aromatic plants (literally, \"balsam\"). sweet flowers--rather, \"terraces of aromatic herbs\"--\"high-raised parterres of sweet plants,\" in parallelism to \"bed,\" which comes from a Hebrew root, meaning \"elevation.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "song-of-solomon-5-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Song of Solomon 5:14",
+      "strength": "some interpreters",
+      "short": "His arms can be read as “like” rods of gold",
+      "about": "The bride says his arms “are rods of gold set with beryl.” The Hebrew sets his hands (the BSB's “arms”) and the gold side by side, with no word between them. The words “are as” can be understood there, so that his hands are compared to gold set with beryl.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Song of Solomon 5:14",
+        "words": "are",
+        "means": "“are as” is left out and can be understood: his hands are compared to gold set with beryl"
+      },
+      "original": {
+        "note": "In Hebrew “his hands” (the BSB's “His arms”) and “rods of gold” stand side by side, with no word for “are” or “like.”",
+        "strong": [
+          "H3027",
+          "H1550",
+          "H2091"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says that “are as” is plainly to be supplied, rather than “have,” and points to a similar ellipsis in the verse before. He reads the hands, bent in, as compared to beautiful rings in which beryl is set, as the nails are in the fingers.",
+      "limit": "This reading takes the pieces of gold as rings, with the hands bent in and the nails like the beryl set in them. The BSB has “rods of gold.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Song of Solomon 5:14",
+          "quote": "\"Are as,\" is plainly to be supplied, see in Sol 5:13 a similiar ellipsis; not as MOODY STUART: \"have gold rings.\" The hands bent in are compared to beautiful rings, in which beryl is set, as the nails are in the fingers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

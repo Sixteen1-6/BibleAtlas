@@ -8,9 +8,11 @@
 /web/public/data
 /web/src/engine/atlas.wasm
 /web/dist
+/mcp/dist
 
 # Node
 /web/node_modules
+/mcp/node_modules
 
 # Secrets
 .env

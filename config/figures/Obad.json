@@ -142,6 +142,50 @@
       ]
     },
     {
+      "id": "obadiah-1-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Obadiah 1:4",
+      "strength": "commonly held",
+      "short": "“Soar”: what Edom lifts so high is left unsaid",
+      "about": "Though Edom soars like the eagle, the LORD will bring it down. In Hebrew the first line does not name what Edom lifts so high. It can be filled out from the second line: though you make your nest high like the eagle. Jeremiah 49:16 says it in full: “Though you elevate your nest like the eagle.”",
+      "refs": [
+        "Jeremiah 49:16"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Obadiah 1:4",
+        "words": "soar",
+        "means": "what Edom raises high is left unsaid; it can be understood as “your nest,” named in the next line, or as “yourself”"
+      },
+      "original": {
+        "note": "In Hebrew, the first line speaks only of making high, like the eagle. The word for “nest” comes in the second line. In Jeremiah 49:16 the same two words stand in one line.",
+        "strong": [
+          "H1361",
+          "H7064"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the object, thy nest, does not follow till the second clause, and reads: if thou makest thy nest high like the eagle. E. B. Pusey (Barnes' Notes) gives thyself as what is exalted, or, in brackets, thy nest.",
+      "limit": "The first line can also be filled out with “yourself”: though you lift yourself high like the eagle. The BSB is close to this, with Edom itself soaring.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:4",
+          "quote": "The object to תּגבּיהּ, viz., קנּך, does not follow till the second clause: If thou makest thy nest high like the eagle, which builds its nest upon the loftiest jagged rocks",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Obadiah 1:4",
+          "quote": "Though thou exalt thyself as the eagle - (or, thy nest) The eagle builds its nest in places nearly inaccessible to man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "obadiah-1-5-question",
       "kind": "figure",
       "form": "question",
@@ -184,6 +228,39 @@
           "quote": "They must doubtless have stolen, and have taken away what they thought sufficient for them; but now nothing shall be left to thee. ... To be sure, they commonly leave some clusters; but the Assyrians will leave, no, not one: they shall depart so laden with plunders, that thou shalt be left empty.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-5-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Obadiah 1:5",
+      "strength": "some interpreters",
+      "short": "“If robbers by night”: “came to you” is understood",
+      "about": "Obadiah pictures thieves coming to Edom, and then robbers, who would steal only what they wanted. The first line says “If thieves came to you,” but the next says only “if robbers by night.” The words “came to you” are not said again. They can be understood from the line before.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Obadiah 1:5",
+        "words": "robbers by night",
+        "means": "“came to you” is not said again here, and can be understood from the line before: robbers who came to you by night"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “came,” with “to you,” stands after the thieves and again after the grape gatherers, but not after the robbers.",
+        "strong": [
+          "H0935",
+          "H7703"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) tells the common thieves from the robbers by night, who carry off another's property by force, and says that with this second expression the verb for came, with to thee, must be repeated.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:5",
+          "quote": "גּנּבים are common thieves, and שׁדדי לילה robbers by night, who carry off another's property by force. With this second expression, the verb בּאוּ לך must be repeated.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -271,6 +348,43 @@
           "quote": "And thy mighty men , O Teman, shall be dismayed , &c. Teman was one of the grandsons of Esau, after whom some city and district in Idumea was named. Here it seems to be used to signify the whole country of Idumea.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-11-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Obadiah 1:11",
+      "strength": "some interpreters",
+      "short": "Wealth, then the gate, then Jerusalem itself",
+      "about": "The three lines can be read as a climb. Strangers carry off Judah's wealth, probably from the open country; then they force their way in at the gate, which may stand for the cities; last, they cast lots for the capital itself. Edom stood aloof while it happened, and was just like one of the enemy.",
+      "lines": [
+        {
+          "ref": "Obadiah 1:11",
+          "words": "while strangers carried off his wealth",
+          "key": "wealth"
+        },
+        {
+          "ref": "Obadiah 1:11",
+          "words": "and foreigners entered his gate",
+          "key": "gate"
+        },
+        {
+          "ref": "Obadiah 1:11",
+          "words": "and cast lots for Jerusalem,",
+          "key": "Jerusalem"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the three clauses form a climax: first Judah's goods are carried off, probably those of the open country; then a way is forced into the cities, which the gates stand for; and last the enemies do as they please in and with the capital, casting lots over it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:11",
+          "quote": "his (Judah's) gates, used rhetorically for his cities. Lastly, Jerusalem is also mentioned as the capital, upon which the enemies cast lots. The three clauses form a climax: first, the carrying away of Judah's possessions, that is to say, probably those of the open country; then the forcing of a way into the cities; and lastly, arbitrary proceedings both in and with the capital.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

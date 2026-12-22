@@ -193,6 +193,49 @@
       ]
     },
     {
+      "id": "lamentations-1-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 1:1",
+      "strength": "commonly held",
+      "short": "One “How” can carry on through the whole verse",
+      "about": "The verse opens with “How”, a cry over the lonely city. The word is not said again in the lines that follow, but it can be understood there too: how the great one has become a widow, how the princess has become a slave! Read so, each line shares the cry of the first.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Lamentations 1:1",
+        "words": "has become a slave",
+        "means": "the word “how” is left out here and can be understood from the start of the verse: how the princess has become a slave!"
+      },
+      "original": {
+        "note": "In Hebrew the word for “how”, ekhah, stands once, as the first word of the verse, and not again before the widow or the slave.",
+        "strong": [
+          "H0349"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, says the word How is frequently left out in Lamentations and to be supplied by repetition, and he gives this verse, with how before both the widow and the tributary. A. R. Fausset (Jamieson, Fausset and Brown), giving another writer's rendering as better balanced, has how in brackets before the princess.",
+      "limit": "The lines can also be read as plain statements, as they stand here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:1-2",
+          "at": "Ellipsis: Where the Omission is to be supplied by Repeating a word or words out of the Preceding Clause, p. 95",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/95/mode/1up",
+          "quote": "the word very frequently occurs in the book of Lamentations; and its Ellipsis or omission is frequently to be supplied by repetition. ... How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:1",
+          "quote": "the members of each sentence are better balanced in antithesis, thus, \"how is she that was great among the nations become as a widow! (how) she who was princess among the provinces ... become tributary!\" [MAURER].",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-4-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -608,6 +651,60 @@
       ]
     },
     {
+      "id": "lamentations-2-1-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Lamentations 2:1",
+      "strength": "widely agreed",
+      "short": "God's “footstool”: the sign of His presence given up",
+      "about": "God is spoken of in human terms, as one who sits enthroned with a footstool at His feet. Many take the footstool to be the ark of the covenant (1 Chronicles 28:2 names the two together); it can also be read as the temple. In His anger God gave up the very place where He had shown His presence.",
+      "refs": [
+        "1 Chronicles 28:2"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Circumstances attributed to God",
+        "ref": "Lamentations 2:1",
+        "words": "His footstool",
+        "means": "the ark of the covenant, or on another reading the temple, where God gave tokens of His presence"
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia: the ark is spoken of as God's footstool. Matthew Henry: the ark was His footstool, the most sacred symbol of His presence. Joseph Benson: the ark, where the divine glory appeared as if enthroned on the mercy seat. John Calvin: by a very suitable metaphor the temple, where God gave tokens of His presence, is called His footstool.",
+      "limit": "Interpreters differ on whether the footstool here is the ark or the whole temple.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:1",
+          "at": "Anthropopatheia, Circumstances attributed to God, p. 892",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/892/mode/1up",
+          "quote": "The Ark of the Covenant is spoken of as His footstool. 1Ch 28:2 ... Lam 2:1.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 2:1-9",
+          "quote": "The ark was God's footstool, under the mercy-seat, between the cherubim; this was of all others the most sacred symbol of God's presence ... there the Shechinah rested, and with an eye to this Israel was often protected and saved; but now he remembered not his footstool.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 2:1",
+          "quote": "Hath not spared even the ark itself, the footstool of the shekinah , or divine glory, which was wont to appear, sitting, as it were, enthroned upon the mercy-seat, between the cherubim",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:1",
+          "quote": "And the Temple, by a very suitable metaphor, is called the footstool of God. ... It was the house of God, because the faithful found by experience that he was there present; as, then, God gave tokens of his presence ... But that the faithful might not fix their minds on the visible sanctuary ... the Temple was called the footstool of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-1-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -714,6 +811,102 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
           "quote": "Cities and Villages are spoken of as Daughters ... Lam 2:1 , etc.-The “daughter of Zion.” Lam 2:2 . -The “daughter of Judah.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-3-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Lamentations 2:3",
+      "strength": "widely agreed",
+      "short": "God's “right hand” withdrawn: His help taken away",
+      "about": "God draws back His right hand as the enemy comes near. The right hand, a human part spoken of God, stands here for His protection and help. He had kept His people before; now He leaves them without His help against their enemies. Psalm 74:11 also asks why He withdraws His right hand.",
+      "refs": [
+        "Psalm 74:11"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Lamentations 2:3",
+        "words": "His right hand",
+        "means": "God's protection and help of His people"
+      },
+      "evidence": "John Calvin says the prophet speaks figuratively: God's right hand means His protection. R. Payne Smith (Barnes' Notes): its drawing back is the withdrawal of the special Providence that used to protect the chosen people. C. F. Keil (Keil and Delitzsch): He withdrew His assistance in the struggle. A. R. Fausset (Jamieson, Fausset and Brown): He withdrew the help He gave before.",
+      "limit": "Some have read this as Israel's own right hand, turned back by God; in the BSB it is the LORD's.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:3",
+          "quote": "The first clause, then, declares, that God would not be the deliverer of his people as formerly, because they had forsaken him. But he speaks figuratively, that God had drawn back his right hand; and God’s right hand means his protection, as it is well known.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 2:3",
+          "quote": "The drawing back of God's right hand signifies the withdrawal of that special Providence which used to protect the chosen people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:3",
+          "quote": "God drew back His hand before the enemy, i.e., He withdrew from the people His assistance in the struggle against the enemy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 2:3",
+          "quote": "God has withdrawn the help which He before gave them. Not as HENDERSON, \"He has turned back his (Israel's) right hand\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Lamentations 2:3",
+      "strength": "commonly held",
+      "short": "Strength gone, help withdrawn, then fire",
+      "about": "The verse can be read as three rising steps. Israel’s horn, its power to resist, is cut off; then God draws back the right hand that used to help; then He burns among them like a fire. It was hard to lose His help, and harder still to have Him against them.",
+      "lines": [
+        {
+          "ref": "Lamentations 2:3",
+          "words": "In fierce anger He has cut off every horn of Israel",
+          "key": "horn"
+        },
+        {
+          "ref": "Lamentations 2:3",
+          "words": "and withdrawn His right hand at the approach of the enemy.",
+          "key": "right hand"
+        },
+        {
+          "ref": "Lamentations 2:3",
+          "words": "He has burned in Jacob like a flaming fire that consumes everything around it.",
+          "key": "fire"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the three members of the verse make a climax: power to resist taken away, aid withdrawn, and the burning that had to follow. John Calvin says it was grievous to be left without God's help, but that a second and harder thing is added, that He came armed against His people, and the picture of fire makes it far more dreadful.",
+      "limit": "Not everyone counts three steps. Some count two: the help withdrawn, and then the fire.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:3",
+          "quote": "The three members of Lam 2:3 contain a climax: deprivation of the power to resist; the withdrawal of aid; the necessary consequence of which was the burning like a flame of fire.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:3",
+          "quote": "But there is a second thing added, even that God’s hand burned like fire. Now it was in itself a grievous thing that the people had been so rejected by God, that no help could be expected from him; but it was still a harder thing, that he went forth armed to destroy his people. ... when he compared God’s right hand to fire which burned ... it was a much more dreadful thing",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1541,6 +1734,116 @@
       ]
     },
     {
+      "id": "lamentations-3-25-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "Lamentations 3:25-27",
+      "strength": "widely agreed",
+      "short": "In Hebrew, three verses in a row open with “good”",
+      "about": "In Hebrew each of these three verses begins with the same word, “good.” First the LORD Himself is good; then it is good for a person to wait quietly for His salvation, and good to bear the yoke while young. The word said three times over adds weight to the thought.",
+      "lines": [
+        {
+          "ref": "Lamentations 3:25",
+          "words": "The LORD is good to those who wait for Him, to the soul who seeks Him.",
+          "key": "good"
+        },
+        {
+          "ref": "Lamentations 3:26",
+          "words": "It is good to wait quietly for the salvation of the LORD.",
+          "key": "good"
+        },
+        {
+          "ref": "Lamentations 3:27",
+          "words": "It is good for a man to bear the yoke while he is still young.",
+          "key": "good"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew tov, “good,” is the very first word of all three verses; the BSB keeps it in each opening line, a few words in.",
+        "strong": [
+          "H2896"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says “good” repeated at the head of the three verses heightens the effect. R. Payne Smith (Barnes' Notes) says each begins in Hebrew with good, and the basic thought comes first, that the LORD is good. E. H. Plumptre (Ellicott's Commentary) says good is the first word of all three, said of the LORD's nature, then of what in man its showing depends on.",
+      "limit": "In this poem each letter of the Hebrew alphabet begins three verses in a row, so these three share a first letter by design. The note is about the whole word, said three times.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Lamentations 3:25",
+          "quote": "The repetition of \"good\" at the beginning of each of the three verses heightens the effect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 3:25",
+          "quote": "In these three verses, each beginning in the Hebrew with the word good, we have first the fundamental idea that Yahweh Himself is good, and if good to all, then especially is He so to those who being in adversity can yet wait in confidence upon His mercy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 3:25",
+          "quote": "The alliterative form of the Hebrew makes “good” the first word of this and the two following verses, the adjective being predicated, first of the essential character of Jehovah, and then of the conditions in man on which the manifestation of that character depends.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-28-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Lamentations 3:28-30",
+      "strength": "widely agreed",
+      "short": "Silence, face in the dust, then the offered cheek",
+      "about": "These verses climb from the easier to the harder. First a man sits silent under God’s discipline; next he bows his face to the dust and still hopes; last and hardest, he patiently takes blows and insults from other people.",
+      "lines": [
+        {
+          "ref": "Lamentations 3:28",
+          "words": "Let him sit alone in silence,",
+          "key": "silence"
+        },
+        {
+          "ref": "Lamentations 3:29",
+          "words": "Let him bury his face in the dust—",
+          "key": "dust"
+        },
+        {
+          "ref": "Lamentations 3:30",
+          "words": "Let him offer his cheek to the one who would strike him;",
+          "key": "cheek"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) finds a gradation in the three verses: silence, bowing under God's hand, then bearing abuse from men. R. Payne Smith (Barnes' Notes) calls the offered cheek the harder task, since many who submit to God resent wrongs from men. E. H. Plumptre (Ellicott's Commentary) says the submission reaches its highest point there.",
+      "limit": "Some take the silence and the face in the dust as one act, so that the climb has two steps, not three.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:28-30",
+          "quote": "Let him sit solitary, as becomes those in sorrow ... and be silent, without murmuring ... \"Let him put his mouth in the dust,\" i.e., humbly bow beneath the mighty hand of God. ... Let him also learn patiently to bear abuse and reviling from men. ... There is a certain gradation in the three verses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 3:28-30",
+          "quote": "This reverential silence is described Lam 3:29, as putting the mouth in the dust, and so lying prostrate before the Deity; while Lam 3:30 the harder task is imposed of bearing contumely with meekness ... Many who submit readily to God are indignant when the suffering comes through men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 3:30",
+          "quote": "The submission enjoined reaches its highest point — a patience like that of Job 16:10 ... It was harder to accept the Divine chastisement when it came through human agents.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-30-type",
       "kind": "figure",
       "form": "type",
@@ -1675,6 +1978,45 @@
       ]
     },
     {
+      "id": "lamentations-3-41-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 3:41",
+      "strength": "some interpreters",
+      "short": "“Saying” may be left out before the prayer",
+      "about": "The people are called to lift “our hearts and hands to God in heaven”, and the next verse is at once a prayer: “We have sinned and rebelled”. No word joins the two. On one reading “saying” is left out and to be understood, so that the call leads into the words to be prayed.",
+      "refs": [
+        "Lamentations 3:42"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of verbs",
+        "ref": "Lamentations 3:41",
+        "words": "in heaven",
+        "means": "after these words “saying” is left out and can be understood, leading into the prayer of the next verse"
+      },
+      "original": {
+        "note": "In Hebrew the verse ends with “in the heavens”, and no word for “saying” follows before the prayer begins.",
+        "strong": [
+          "H8064"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, in The Omission of Verbs and Participles, and supplies the missing word, saying, in brackets at its end.",
+      "limit": "This is one reading. The prayer can also be taken to follow straight on the call to pray, with no word missing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:41",
+          "at": "Ellipsis: The Omission of Verbs and Participles, pp. 34-35",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/34/mode/1up",
+          "quote": "“Let us lift up our heart with our hands unto God in the heavens, [saying].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-52-type",
       "kind": "figure",
       "form": "type",
@@ -1701,6 +2043,40 @@
           "source": "jfb",
           "on": "Lamentations 3:52",
           "quote": "without cause-- ( Psa 69:4 ; Psa 109:3-4 ). Type of Messiah ( Joh 15:25 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-53-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 3:53",
+      "strength": "some interpreters",
+      "short": "The throwing down can be read as left unsaid",
+      "about": "The sufferer says his enemies dropped him alive into a pit. The Hebrew says it more tightly: they were destroying his life in the pit. The throwing itself can be read as left unsaid, for the reader to supply: they sought to destroy his life when they threw him in.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Lamentations 3:53",
+        "words": "dropped",
+        "means": "the throwing down, which can be understood though the Hebrew does not say it: they sought to destroy his life when they threw him into the pit"
+      },
+      "original": {
+        "note": "In Hebrew the line says that they were destroying, or cutting off, his life in the pit. It has no word for throwing him down into it.",
+        "strong": [
+          "H6789",
+          "H0953",
+          "H2416"
+        ]
+      },
+      "evidence": "C. F. Keil calls the line a pregnant construction, that they were destroying (cutting off) his life down into the pit, and fills it out: they sought to destroy his life when they hurled him down into the pit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:53",
+          "quote": "צמתוּ בבּור, \"they were destroying (cutting off) my life down into the pit,\" is a pregnant construction, and must be understood de conatu: \"they sought to destroy my life when they hurled me down into the pit, and cast stones on me,\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1918,6 +2294,66 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "lamentations-4-16-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Lamentations 4:16",
+      "strength": "widely agreed",
+      "short": "“The presence of the LORD”: His face, in anger",
+      "about": "The Hebrew word behind “presence” means “face.” God's face is spoken of in human terms: a man's face shows his anger, and here the LORD's face stands for His anger, which has scattered them. Psalm 34:16 speaks of the face of the LORD in the same way, against those who do evil.",
+      "refs": [
+        "Psalm 34:16"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Lamentations 4:16",
+        "words": "The presence",
+        "means": "the LORD's face, standing here for His anger"
+      },
+      "original": {
+        "note": "In Hebrew “presence” is panim, the word for the face.",
+        "strong": [
+          "H6440"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, reads the face of the Lord in Psalm 34:16 as His anger, as in this verse. A. R. Fausset (Jamieson, Fausset and Brown): literally the face, which by its expression manifests anger. C. F. Keil (Keil and Delitzsch): His face, in this connection His angry look, has scattered them. E. H. Plumptre (Ellicott): the face as the symbol of wrath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 4:16",
+          "at": "Anthropopatheia, Parts and Members of Man, pp. 873-874",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/873/mode/1up",
+          "quote": "“The face of the Lord is against them that do evil” (i.e., the anger of the Lord, as in 21:9 and Lam 4:16.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 4:16",
+          "quote": "anger--literally, \"face\"; it is the countenance which, by its expression, manifests anger ( Psa 34:16 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 4:16",
+          "quote": "This was the judgment of God. His face (i.e., in this connection, His angry look; cf. Lev 17:10 ; Psa 21:10 ) has scattered them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 4:16",
+          "quote": "The anger of the Lord. — Literally, the face, as the symbol of wrath.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The picture of a face is there in the Hebrew. The BSB gives its sense with “presence”, so it does not show in the English."
     },
     {
       "id": "lamentations-4-17-same",

@@ -1,6 +1,65 @@
 {
   "notes": [
     {
+      "id": "1-timothy-1-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Timothy 1:3-4",
+      "strength": "widely agreed",
+      "short": "“As I urged you”: the second half is left unsaid",
+      "about": "Paul writes, “As I urged you on my departure to Macedonia, you should stay on at Ephesus.” The Greek has only the first half: as I urged you to stay there. The half that should answer it never comes in these verses. It can be filled out as: so I urge you still, or, so do.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When the comparison is wanting",
+        "ref": "1 Timothy 1:3",
+        "words": "you should stay on",
+        "means": "the second half of the sentence, which the Greek leaves unsaid: so I urge you still, or, so do"
+      },
+      "original": {
+        "note": "In Paul's Greek, “stay on” belongs to the first half: as I urged you to stay on at Ephesus. The “so” that should answer “as” never comes in these verses.",
+        "strong": [
+          "G2531",
+          "G3870",
+          "G4357"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists it where the comparison is wanting and supplies that Paul repeats his charge. A. R. Fausset (Jamieson, Fausset and Brown) says Paul meant to add that he still beseeches him. H. D. M. Spence (Ellicott's Commentary) says Paul in his fervour forgets to conclude the sentence. Albert Barnes says the supplied words “So do” are necessary to the sense.",
+      "limit": "The missing words can be filled out in two ways: as Paul's own plea made again, or as a direction to Timothy to do as he was asked.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 1:3-4",
+          "at": "Ellipsis, When the Comparison is wanting, p. 55",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/55/mode/1up",
+          "quote": "“As I besought thee to abide still at Ephesus, when I went into Macedonia, that thou mightest charge some that they teach no other doctrine ... rather than godly edifying which is in faith [ so I repeat my charge, that thou remain at Ephesus, etc. ]”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Timothy 1:3",
+          "quote": "As I besought thee to abide still--He meant to have added, \"so I still beseech thee,\" but does not complete the sentence until he does so virtually, not formally, at Ti1 1:18 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Timothy 1:4",
+          "quote": "The Apostle, in 1Ti 1:3 , begins this sentence of earnest exhortation, but in his fervour forgets to conclude it. The closing words would naturally come in here: “For remember how I besought thee when I left thee behind at Ephesus ... so I do now;” or, so I repeat to you now.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Timothy 1:4",
+          "quote": "\"So do.\" These words are supplied by our translators, but they are necessary to the sense. The meaning is, that Timothy was to remain at Ephesus, and faithfully perform the duty which he had been left there to discharge.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-timothy-1-5-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -31,6 +90,46 @@
           "at": "Polysyndeton, or Many-Ands, p. 225",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/225/mode/1up",
           "quote": "Here, the figure points us to the true genealogy of charity, or love. ... If the faith be not right and unfeigned, then the “conscience” cannot be “good.” ... If the conscience be not “good,” the heart cannot be pure; and if the heart be not pure, there can be no true, divine love.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-1-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Timothy 1:16",
+      "strength": "some interpreters",
+      "short": "“Of sinners” can be understood from verse 15",
+      "about": "Paul says that in him, “the worst of sinners,” Christ showed His perfect patience. Paul's Greek here has only “the worst,” without “of sinners.” It can be filled out from the verse before, where Paul calls himself the worst of the sinners Christ came to save.",
+      "refs": [
+        "1 Timothy 1:15"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "1 Timothy 1:16",
+        "words": "of sinners",
+        "means": "“sinners,” not said again here, can be understood from the verse before"
+      },
+      "original": {
+        "note": "In Paul's Greek, this verse has only “in me, the worst,” with the same word for “worst” as in verse 15. “Of sinners” is not said again.",
+        "strong": [
+          "G1473",
+          "G4413"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists it where the omission is supplied by repeating a word from the preceding clause, and says that, if the word is rendered “chief,” it may be filled from the same context: the chief of sinners.",
+      "limit": "The word for “worst” can also mean “first,” and the verse has been put into English that way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 1:16",
+          "at": "Ellipsis of Repetition, Where the Omission is to be supplied by Repeating a word, p. 80",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/80/mode/1up",
+          "quote": "Here πρῶτος ( prōtos ), translated “first,” is the same word which is translated “chief” in the preceding verse. If We retain this rendering, we may also supply the Ellipsis from the same context, thus:-“That in me the chief [ of sinners ], Jesus Christ might show forth all long suffering.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -68,6 +167,42 @@
           "at": "Asyndeton, or No-Ands, p. 144",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/144/mode/1up",
           "quote": "“Now unto the King eternal, -immortal, -invisible, -the only wise God, be honour and glory for ever and ever. Amen. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-1-18-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Timothy 1:18",
+      "strength": "some interpreters",
+      "short": "“Fight the good fight”: one root as verb and noun",
+      "about": "Paul wants Timothy to “fight the good fight.” In Greek too the verb and the noun come from one root, said in two forms: word for word, war the good warfare.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "a verb with its own noun",
+        "ref": "1 Timothy 1:18",
+        "words": "fight the good fight",
+        "means": "a verb with its own noun, one root in two forms: word for word, war the good warfare"
+      },
+      "original": {
+        "note": "In Paul's Greek the verb is strateue, you may war, and the noun is strateian, warfare, both from one root.",
+        "strong": [
+          "G4754",
+          "G4752"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs joined to their own noun. He sets the two Greek words side by side, and adds that they also belong under Paronomasia, words that sound alike.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 1:18",
+          "at": "Polyptoton, or Many Inflections, p. 279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/279/mode/1up",
+          "quote": "“That thou … mightest war a good warfare ” (στρατεύῃ στρατείαν, strateuee strateian). This comes also under the figure of Paronomasia",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -155,6 +290,51 @@
       ]
     },
     {
+      "id": "1-timothy-2-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Timothy 2:6",
+      "strength": "commonly held",
+      "short": "Paul names the testimony and leaves out “given”",
+      "about": "Jesus “gave Himself as a ransom for all,” and the verse goes on, “the testimony that was given at just the right time.” The Greek names only the testimony and its times, with no word like “given” beside them. The gap can also be filled as a testimony that was to be told when its time came.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the verb",
+        "ref": "1 Timothy 2:6",
+        "words": "that was given",
+        "means": "left out in the Greek and to be understood: the testimony was given, or was to be told, at its proper time"
+      },
+      "original": {
+        "note": "In Paul's Greek, to marturion is “the testimony” and kairois idiois is “own times.” No word for giving or telling stands with them.",
+        "strong": [
+          "G3142",
+          "G2540",
+          "G2398"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Ellipsis, When the Verb Finite is wanting) says the latter clause has no verb, and fills it out as a testimony that was to be borne by us. Albert Barnes gives the Greek as the testimony in its own times, or in proper times, and takes it to mean that the testimony will be furnished, or made known, in the proper time.",
+      "limit": "The gap is filled in different words: on one reading the testimony was to be borne by us, on another it was to be made known at the proper time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 2:6",
+          "at": "Ellipsis, When the Verb Finite is wanting, pp. 31-32",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/31/mode/1up",
+          "quote": "“Who gave himself a ransom for all, to be testified in due time.” Here there is no verb in the latter clause. The Greek reads, “the testimony in due times “or in its own seasons. ... We may supply the Ellipsis more fully thus: “the testimony [ of which, was to be borne by us ] in his own appointed season.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Timothy 2:6",
+          "quote": "The Greek is, \"the testimony in its own times,\" or in proper times ... The common interpretation, and that which seems to me to be correct, is, that \"the testimony of this will be furnished in the proper time; that is, in the proper time it shall be made known through all the world;\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-timothy-2-8-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -188,6 +368,51 @@
           "quote": "Lifting up holy hands - To lift up the hands denotes supplication, as it was a common attitude of prayer to spread abroad the hands toward heaven ... \"Holy hands\" here, mean hands that are not defiled by sin, and that have not been employed for any purpose of iniquity.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-2-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Timothy 2:9",
+      "strength": "commonly held",
+      "short": "“I want” can be carried over from verse 8",
+      "about": "Paul has just said how he wants the men to pray. He goes on, “Likewise, I want the women to adorn themselves with respectable apparel.” The Greek does not say “I want” a second time. It can be carried over from verse 8, so what Paul wants of the men leads straight on to what he wants of the women.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Timothy 2:9",
+        "words": "I want",
+        "means": "left out in the Greek of this verse; it can be understood from verse 8, where Paul says it of the men"
+      },
+      "refs": [
+        "1 Timothy 2:8"
+      ],
+      "original": {
+        "note": "In Paul's Greek the verse has hōsautōs, “likewise,” then the women and kosmein, “to adorn,” with no word for wanting. That word, boulomai, stands in verse 8.",
+        "strong": [
+          "G5615",
+          "G1135",
+          "G2885"
+        ]
+      },
+      "evidence": "Albert Barnes says the words “I will” are to be understood here as repeated from verse 8. Joseph Benson supplies “I command” in the same place.",
+      "limit": "The gap is filled in two ways: with Paul's own word repeated from verse 8, or with “I command.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Timothy 2:9",
+          "quote": "That women adorn themselves - The words \"I will\" are to be understood here as repeated from Ti1 2:8 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Timothy 2:9",
+          "quote": "In like manner also , I command that women Particularly when they are about to appear in public assemblies for divine worship; adorn themselves in modest",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -492,6 +717,55 @@
       ]
     },
     {
+      "id": "1-timothy-5-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Timothy 5:14",
+      "strength": "widely agreed",
+      "short": "Paul writes only “younger”; widows are meant",
+      "about": "Paul advises “the younger widows to marry.” The Greek has only a word for younger women and does not name them as widows. The word is understood from what he has been saying, since “younger widows” are his subject from verse 11 on.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Timothy 5:14",
+        "words": "widows",
+        "means": "left out in the Greek and to be understood: the younger women Paul means are the younger widows"
+      },
+      "refs": [
+        "1 Timothy 5:11"
+      ],
+      "original": {
+        "note": "In Paul's Greek the one word neōteras, “younger,” is used of women and stands alone here. In verse 11 the word for widows, chēras, is written beside it.",
+        "strong": [
+          "G3501"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it an ellipsis, to be supplied as the younger widows. Albert Barnes says the word women is not expressed or necessarily implied in the original, and that Paul evidently had widows in view. Joseph Benson puts widows in place of women, since Paul is speaking only of widows here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Timothy 5:14",
+          "quote": "younger women--rather, as ellipsis ought to be supplied, \"the younger widows,\" namely younger widows in general, as distinguished from the older widows taken on the roll of presbyteresses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Timothy 5:14",
+          "quote": "The word \"women\" is not expressed or necessarily implied in the original - neooteras - - and it is evident that the apostle here had particular reference to \"widows,\" and that the injunction should be understood as relating to them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Timothy 5:14",
+          "quote": "I will therefore that the younger women Or widows rather, (concerning whom only the apostle is here speaking,) marry",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-timothy-5-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -535,6 +809,44 @@
           "quote": "Be counted worthy of double honour - Of double respect; that is, of a high degree of respect; of a degree of respect becoming their age and office ... it would seem probable that the apostle had some reference also to their support, or to what was necessary for their maintenance.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-6-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Timothy 6:1",
+      "strength": "some interpreters",
+      "short": "Whose teaching? The Greek leaves it unsaid",
+      "about": "Slaves are to honor their masters so that “God’s name and our teaching will not be discredited.” The Greek says only “the teaching,” without saying whose. Here “our” fills the gap. On one reading the word to be understood is “His,” so that the name and the teaching are both God’s.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the pronoun",
+        "ref": "1 Timothy 6:1",
+        "words": "our",
+        "means": "the Greek leaves out whose teaching it is; on one reading it is God's own"
+      },
+      "original": {
+        "note": "In Paul's Greek, didaskalia, “teaching,” has only “the” before it. No word says whose it is, while onoma, “name,” has theou, “of God,” beside it.",
+        "strong": [
+          "G1319",
+          "G3686",
+          "G2316"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, the omission of the pronoun. He sets down a rendering that has only the doctrine, and says it is better filled out as the doctrine of him, that is, his doctrine.",
+      "limit": "This is one reading. The Greek itself does not say whose teaching is meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 6:1",
+          "at": "Ellipsis, The omission of the Pronoun, pp. 19-20",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/19/mode/1up",
+          "quote": "“That the name of God and his doctrine be not blasphemed.” The R.V. ... reads “that the name of God and the doctrine be not blasphemed,” but it is better “the doctrine [ of him ],” i.e. , his doctrine",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

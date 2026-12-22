@@ -1,6 +1,95 @@
 {
   "notes": [
     {
+      "id": "numbers-3-32-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 3:32",
+      "strength": "some interpreters",
+      "short": "“Chief of the leaders”: one word, then its plural",
+      "about": "Eleazar is “chief of the leaders of the Levites”. In Hebrew “chief” and “leaders” are one word, first singular and then plural: “chief of chiefs”. Hebrew repeats a noun in this way to say the highest. The Gershonites, Kohathites and Merarites each have a leader here; Eleazar is over them all.",
+      "refs": [
+        "Numbers 3:24",
+        "Numbers 3:30",
+        "Numbers 3:35"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated in singular and genitive plural",
+        "ref": "Numbers 3:32",
+        "words": "chief of the leaders",
+        "means": "the highest of the Levite leaders; the noun is repeated in the plural to say so with force"
+      },
+      "original": {
+        "note": "In Hebrew the noun nasi, a chief or leader, comes twice, first singular and then plural: “chief of chiefs”.",
+        "strong": [
+          "H5387"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among nouns repeated in the genitive plural to express very emphatically the superlative degree, which he says Hebrew does not have: chief of the chief, which the King James Bible renders chief over the chief.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 3:32",
+          "at": "Polyptoton: Nouns repeated in different numbers, in singular and genitive plural, p. 283",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/283/mode/1up",
+          "quote": "A noun is repeated in the genitive plural in order to express very emphatically the superlative degree which does not exist in Hebrew. ... “ Chief of the chief. ” In A.V. ... : “chief over the chief.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-4-23-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 4:23",
+      "strength": "commonly held",
+      "short": "“To serve in the work”: verbs with their own nouns",
+      "about": "The Gershonites from thirty to fifty years old are counted, everyone who comes “to serve in the work”. In Hebrew two verbs stand here, each with a noun of its own root: to serve the service, to work the work. The pairs add weight to the duty. The first can also be read as the language of war.",
+      "refs": [
+        "Numbers 4:22"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Numbers 4:23",
+        "words": "to serve in the work",
+        "means": "to serve the service and work the work: the Levites' duty at the tent, said with great emphasis"
+      },
+      "original": {
+        "note": "In Hebrew the pairs are litzvo tzava, to serve the service (or, to war the warfare), and laavod avodah, to work the work.",
+        "strong": [
+          "H6633",
+          "H6635",
+          "H5647",
+          "H5656"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs used with their own nouns for great emphasis: to serve the service, to work the work. T. E. Espin and J. F. Thrupp (Barnes' Notes) give the first pair literally as to war the warfare, call the language military, and say the service of God is a sacred warfare.",
+      "limit": "The writers take the first pair differently: one as plain service, the others as the language of war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 4:23",
+          "at": "Polyptoton: Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "A verb and a cognate noun are used together, when great emphasis is placed upon the assertion or expression. ... “All that enter in to serve the service to work the work in the Tabernacle of the congregation.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Numbers 4:23",
+          "quote": "enter in to perform the service - literally, as in the margin, \"to war the warfare,\" or, as the same phrase in part is rendered, Num 4:3, \"enter into the host to do the work.\" The language is military. The service of God is a sacred warfare",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-5-2-type",
       "kind": "figure",
       "form": "type",
@@ -176,6 +265,57 @@
       ]
     },
     {
+      "id": "numbers-6-24-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Numbers 6:24-26",
+      "strength": "widely agreed",
+      "short": "Three blessings that climb to “peace”",
+      "about": "The priests' blessing climbs in three steps. It asks the LORD first to bless and keep His people; then to let His face shine on them and be gracious; and at the top, to give them peace, the last and highest gift, which can be read as the sum of all His good.",
+      "lines": [
+        {
+          "ref": "Numbers 6:24",
+          "words": "May the LORD bless you and keep you;",
+          "key": "keep"
+        },
+        {
+          "ref": "Numbers 6:25",
+          "words": "may the LORD cause His face to shine upon you and be gracious to you;",
+          "key": "gracious"
+        },
+        {
+          "ref": "Numbers 6:26",
+          "words": "may the LORD lift up His countenance toward you and give you peace.",
+          "key": "peace"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says three gradations unfold the blessing step by step with ever increasing emphasis: its most general form, God's favour and grace, then peace, the sum of all good. T. E. Espin and J. F. Thrupp (Barnes' Notes) say it mounts by gradual stages to peace, the last and greatest gift. C. J. Elliott (Ellicott's Commentary) sees a rising gradation that culminates in peace.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 6:24-26",
+          "quote": "the three gradations unfolded the substance of the blessing step by step with ever increasing emphasis. ... The first ... conveyed the blessing in the most general form ... The second ... the favour and grace of God. ... The third ... a manifestation of power ... the end of which is peace (shalom), the sum of all the good which God sets, prepares, or establishes for His people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Numbers 6:24-26",
+          "quote": "The structure of the blessing is remarkable. It is rhythmical, consists of three distinct parts, and mounts by gradual stages to that peace which forms the last and most consummate gift which God can give His people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 6:24-26",
+          "quote": "In each of these three clauses the sacred name Jehovah is repeated, and there is a rising gradation in the blessing invoked, until it culminates in that peace which is the highest of those gifts that God can bestow and that man can possess.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-6-26-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -221,6 +361,76 @@
           "quote": "Peace Peace with God, with thy own conscience, and with all men; all prosperity is comprehended under this word.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "numbers-8-12-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Numbers 8:12",
+      "strength": "some interpreters",
+      "short": "Begins with the Levites, ends with the Levites",
+      "about": "The verse begins and ends with the Levites. At the start they lay their hands on the heads of the two bulls. At the end the bulls, one a sin offering and the other a burnt offering, are offered to make atonement for them.",
+      "lines": [
+        {
+          "ref": "Numbers 8:12",
+          "words": "And the Levites are to lay their hands on the heads of the bulls,",
+          "key": "Levites"
+        },
+        {
+          "ref": "Numbers 8:12",
+          "words": "to make atonement for the Levites.",
+          "key": "Levites"
+        }
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, which he says the Latins called inclusion, where the first word of the sentence comes again at its end. As he gives the verse, the Levites are both its first words and its last.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 8:12",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "The Latins called it INCLUSIO, inclusion: either because the first word of the sentence is included at the end, or because of the importance of the matter which is thus included between the two words. ... The Levites shall lay their hand upon the bullocks ... to make an atonement for the Levites.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-9-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 9:20",
+      "strength": "some interpreters",
+      "short": "A short stay: verse 19’s words can be carried over",
+      "about": "When the cloud stayed many days, Israel “kept the LORD’s charge” (verse 19). This verse turns to a stay of “only a few days”, then says they camped and set out at His command. On one reading the words of verse 19 are to be understood here too: in a short stay they also kept His charge.",
+      "refs": [
+        "Numbers 9:19"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Numbers 9:20",
+        "words": "only a few days",
+        "means": "words that can be understood after the short stay: then too they “kept the LORD’s charge”, as verse 19 says of a long one"
+      },
+      "original": {
+        "note": "In Hebrew the words for keeping the LORD’s charge stand in verse 19 and not here, and the BSB adds none here. This verse goes on from the few days to the LORD’s command.",
+        "strong": [
+          "H3117",
+          "H4557"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that after Numbers 9:20 the words they kept the charge of the Lord are to be repeated in thought from Numbers 9:19. He explains them as observing what was to be observed towards Jehovah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 9:19-20",
+          "quote": "\"Kept the charge of the Lord\" ( Num 9:19 and Num 9:23 ), i.e., observed what was to be observed towards Jehovah ... two other possible cases are introduced. After Num 9:20 , the apodosis, \"they kept the charge of the Lord,\" is to be repeated in thought from Num 9:19 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -293,6 +503,94 @@
           "quote": "according to the laws of a poetical parallelism: The one thought that the ark of the covenant, with the cloud soaring above it, led the way and sheltered those who were marching, is divided into two clauses; in Num 10:33 only the ark of the covenant is mentioned as going in front of the Israelites, and in Num 10:34 only the cloud as a shelter over them",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "numbers-11-4-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 11:4",
+      "strength": "commonly held",
+      "short": "“A strong craving”: in Hebrew, “craved a craving”",
+      "about": "The rabble among Israel “had a strong craving” for other food. In Hebrew they “craved a craving”, a verb with a noun of its own root. The pair gives the words great emphasis. It may show that this was no mere wish for meat, but a desire that threw off self-control and went beyond all bounds.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Numbers 11:4",
+        "words": "had a strong craving",
+        "means": "their craving was very strong, and may have gone beyond all bounds"
+      },
+      "original": {
+        "note": "In Hebrew the verb avah, to crave, stands with the noun taavah, a craving, from the same root: they “craved a craving”.",
+        "strong": [
+          "H0183",
+          "H8378"
+        ]
+      },
+      "evidence": "Calvin says Moses writes that they lusted a lust to show that they abandoned all self-control and went beyond all bounds. Bullinger lists the verse under Polyptoton, among verbs used with their own nouns for great emphasis, and gives the Hebrew as lusted a lust.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 11:4",
+          "quote": "their disobedience displeased Him ... and then their intemperance and violent passion. For this reason Moses says that they “lusted a lust,” indicating that they abandoned all self-control, so as to go beyond all bounds.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 11:4",
+          "at": "Polyptoton: Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "A verb and a cognate noun are used together, when great emphasis is placed upon the assertion or expression. ... “And the mixt multitude that was among them fell a lusting.” Hebrew, lusted a lust",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-11-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 11:14",
+      "strength": "commonly held",
+      "short": "Carrying “all these people”: the burden of them",
+      "about": "Moses says, “I cannot carry all these people by myself”. The Hebrew leaves out a word that verse 17 has: the burden of the people. What Moses cannot carry is the burden of them, which can be read as the burden of providing for them and satisfying them.",
+      "refs": [
+        "Numbers 11:17"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "The noun suggested by the verb",
+        "ref": "Numbers 11:14",
+        "words": "all these people",
+        "means": "the burden of all these people: “burden” is left out, and is understood from the word “carry”"
+      },
+      "original": {
+        "note": "In Hebrew the word for burden in verse 17, massa, is not in this verse, and the BSB does not add it. It is a noun from the word for “carry” here, nasa, and can be supplied from it.",
+        "strong": [
+          "H5375"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, where the noun is suggested by the verb: the noun is latent in the verb, giving the burden of all this people, and the word it means the burden of them, not the people. Joseph Benson fills out the words to bear with the burden of providing for and satisfying them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 11:14",
+          "at": "Ellipsis, I. 1. Where the Noun is suggested by the Verb, p. 56",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/56/mode/1up",
+          "quote": "Here the noun is latent in the verb, and is naturally supplied by it thus:-“I am not able to bear the burden of all this people alone, because it is too heavy for me.” The word “it” does not refer to the People, but to the burden of them. In verse 17 it is translated fully.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 11:14",
+          "quote": "To bear The burden of providing for and satisfying them. Alone Others were only assistant to him in smaller matters",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -383,6 +681,128 @@
           "quote": "I have therefore retained the word sanctify, which is, however, here used ironically, for Moses does not exhort: them to purge themselves ... and piously and sincerely to receive the grace of God, but he chastises their profane and brutal gluttony. ... there is a reproof implied, because they are polluted by a foul and wicked desire, so as to be incapable of receiving God’s paternal favor",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "numbers-11-23-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Numbers 11:23",
+      "strength": "widely agreed",
+      "short": "“The LORD’s arm” stands for His power",
+      "about": "Moses cannot see how so many people could be given meat, and God asks him whether the LORD's arm is too short. God's arm is spoken of here in human terms, and it stands for His power. The question tells Moses that God's power has not grown less.",
+      "refs": [
+        "Numbers 11:21-22",
+        "Isaiah 59:1"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Numbers 11:23",
+        "words": "the LORD’s arm",
+        "means": "God's power"
+      },
+      "original": {
+        "note": "In Hebrew “arm” here is yad, “hand”. Isaiah 59:1 uses the same two words, yad and qatsar, “to be short”, when it says that the arm of the LORD “is not too short to save”.",
+        "strong": [
+          "H3027",
+          "H7114"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, says a hand attributed to God indicates various powers and actions, and reads the question as: has His power got less? Adam Clarke takes it as asking if God's power is decreased, and C. F. Keil (Keil and Delitzsch) if His arm is too weak and powerless. Matthew Henry says God's hand is not short: only His own will can restrain His power.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 11:23",
+          "at": "Anthropopatheia, or Condescension, p. 878",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/878/mode/1up",
+          "quote": "A Hand is attributed to God, by which various powers and actions are indicated ... “Is Jehovah’s hand waxed short?” i.e. , has His power got less? So Isa 59:1 .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Numbers 11:23",
+          "quote": "Is the Lord's hand waxed short? - Hast thou forgotten the miracles which I have already performed? or thinkest thou that my power is decreased? The power that is unlimited can never be diminished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 11:21-23",
+          "quote": "Is the arm of Jehovah too short (i.e., does it not reach far enough; is it too weak and powerless)?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Numbers 11:16-23",
+          "quote": "Had that power abated? Was God weaker than he used to be? ... God's hand is not short; his power cannot be restrained in the exerting of itself by any thing but his own will; with him nothing is impossible.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-12-8-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Numbers 12:8",
+      "strength": "widely agreed",
+      "short": "“Face to face”: God speaks as with a friend",
+      "about": "God says that He speaks with Moses face to face. The words speak of God as of a man who talks with another. They stand for close and open speech, as friends talk together. To other prophets God made Himself known in a vision or a dream (Numbers 12:6).",
+      "refs": [
+        "Numbers 12:6",
+        "Exodus 33:11"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Numbers 12:8",
+        "words": "face to face",
+        "means": "God's speaking with Moses closely and freely, as friends talk together"
+      },
+      "original": {
+        "note": "In Hebrew the words are “mouth to mouth”, from peh, “mouth”. Exodus 33:11 says that the LORD spoke to Moses “face to face, as a man speaks to his friend”.",
+        "strong": [
+          "H6310"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, reads the words as familiarly, and with really audible words. John Calvin says they denote more intimate and familiar communication, C. F. Keil (Keil and Delitzsch) the closeness and freedom with which friends converse, and Joseph Benson a most familiar manner, by an articulate voice, as one friend discourses with another.",
+      "limit": "The figure does not make the speaking less real: some writers add that God spoke to Moses in a voice he could hear.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 12:8",
+          "at": "Anthropopatheia, or Condescension, p. 876",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/876/mode/1up",
+          "quote": "A Mouth and Lips and a Tongue are attributed to God, in connection with His will, His word, His commands, etc. ... “With him (Moses) will I speak mouth to mouth”: i.e. , familiarly, and with really audible words.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Numbers 12:6-8",
+          "quote": "God speaks to him “mouth to mouth,” by which expression, as I have said elsewhere, more intimate and familiar communication is denoted.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 12:4-10",
+          "quote": "\"Mouth to mouth\" answers to the \"face to face\" in Exo 33:11 (cf. Deu 34:10 ), i.e., without any mediation or reserve, but with the same closeness and freedom with which friends converse together",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 12:8",
+          "quote": "Mouth to mouth In a most familiar manner, distinctly, and by an articulate voice, as one friend discourses with another, or as two friends in conversation hear and answer each other by turns.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -489,6 +909,43 @@
       ]
     },
     {
+      "id": "numbers-14-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 14:9",
+      "strength": "some interpreters",
+      "short": "Like bread: the Hebrew leaves the likeness unsaid",
+      "about": "Joshua and Caleb tell Israel not to fear the people of the land, “for they will be like bread for us”. The Hebrew has no words for “will be like”; it only sets “they” beside “our bread”. The gap can be filled with “are like”: the bread is a picture of the people of the land.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "When the verb “to be” is omitted",
+        "ref": "Numbers 14:9",
+        "words": "will be like",
+        "means": "words of likeness left unsaid: the people of the land “are like” Israel’s own bread"
+      },
+      "original": {
+        "note": "In Hebrew “they will be like bread for us” is only two words: lachmenu, “our bread”, and hem, “they”. No word for “are” or “like” is there; the reader has to join the two.",
+        "strong": [
+          "H1992",
+          "H3899"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, when the verb substantive (the verb to be) is omitted. He says our bread aptly represents their condition, and renders the words with the gap filled in brackets: they are like our bread.",
+      "limit": "The note claims only that words of likeness can be understood here. It does not settle in what way the people of the land are like bread.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 14:9",
+          "at": "Ellipsis, II. 3. When the Verb Substantive is omitted, pp. 37-38",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/37/mode/1up",
+          "quote": "The A.V. ... correctly supplies the Ellipsis, i.e. , our bread aptly represents their condition. ... So that we may render it thus:-“Only rebel not ye against Jehovah, neither fear ye the people of the land; for they [ are like ] our bread",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-14-19-type",
       "kind": "figure",
       "form": "type",
@@ -585,6 +1042,44 @@
           "quote": "By synecdoche Caleb alone is now excepted, although Joshua was a partaker of the same grace, as he had been also a sharer in his courageous conduct; but Caleb is especially distinguished, because he had, as it were, uplifted the banner, and had stood forth first to encourage Joshua,",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "numbers-14-24-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 14:24",
+      "strength": "some interpreters",
+      "short": "“Followed Me”: a word for walking is left unsaid",
+      "about": "God says Caleb “has followed Me wholeheartedly”. The Hebrew is shorter: he filled up after Me, with no word for walking. It can be filled out as walking fully behind the LORD, which speaks of Caleb's unwavering faithfulness.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Numbers 14:24",
+        "words": "followed Me",
+        "means": "he walked behind the LORD: the word for walking is left out and can be understood"
+      },
+      "refs": [
+        "Deuteronomy 1:36",
+        "Joshua 14:8"
+      ],
+      "original": {
+        "note": "In Hebrew the words are vaymalle acharai: and he filled after Me. No word for walking is there. The same short wording is used of Caleb in Deuteronomy 1:36 and Joshua 14:8.",
+        "strong": [
+          "H4390",
+          "H0310"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) gives the literal sense as fulfilled to walk behind Jehovah, and explains it as following Him with unwavering fidelity. He calls the Hebrew here a constructio praegnans, a shortened wording that stands for a longer one, and writes out the longer one with the word for walking in it.",
+      "limit": "The words can also be taken as complete in themselves, with nothing to add. Either way they praise Caleb for following the LORD.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 14:24",
+          "quote": "so that \"he followed Jehovah fully\" (lit., \"fulfilled to walk behind Jehovah\"), followed Him with unwavering fidelity ... (אחרי מלּא here, and at Num 32:11-12 ; Deu 1:36 ; Jos 14:8-9 ; Kg1 11:6 , is a constructio praegnans for אחרי ללכת מלּא",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -721,6 +1216,101 @@
           "quote": "They charge him with having done them a great deal of wrong in bringing them out of Egypt, invidiously calling that a land flowing with milk and honey ... Onions, and garlick, and fish, they had indeed plenty of in Egypt, but it never pretended to milk and honey; only they would thus banter the promise of Canaan.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "numbers-16-28-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 16:28",
+      "strength": "some interpreters",
+      "short": "“Not my own doing”: some words are left unsaid",
+      "about": "Moses says the LORD sent him to do all these things, “for it was not my own doing”. The Hebrew is shorter: for not from my heart. It does not say what did not come from his heart. The BSB speaks of what he does; the gap can also be filled with what he has said.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When the verb is wanting",
+        "ref": "Numbers 16:28",
+        "words": "not my own doing",
+        "means": "that what he has said did not come from his own heart: on this reading, the words for his saying these things are left out"
+      },
+      "original": {
+        "note": "In Hebrew the line is only three words, ki lo millibbi: for not from my heart. No word for doing or saying stands in it.",
+        "strong": [
+          "H3588",
+          "H3808",
+          "H3820"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, when the verb finite is wanting, says we may render the words with the gap filled in brackets: for not of mine own heart have I said these things.",
+      "limit": "This is one way to fill the gap. Moses has just spoken of what the LORD sent him to do, so the words can also be taken of what he does, as the BSB has them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 16:28",
+          "at": "Ellipsis, When the Verb Finite is wanting, pp. 26-27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/26/mode/1up",
+          "quote": "Here we may render it, “for not of mine own heart [ have I said these things ].",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-16-30-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 16:30",
+      "strength": "widely agreed",
+      "short": "“Something unprecedented”: a deed never done before",
+      "about": "Moses says the rebels' guilt will be plain if the LORD “brings about something unprecedented.” Behind these words the verb for create is joined with its own noun, a creation. The pair speaks of a wonder such as was never done before; here the earth would open and swallow them.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Numbers 16:30",
+        "words": "brings about something unprecedented",
+        "means": "does a wonder such as had never been done or known before"
+      },
+      "original": {
+        "note": "In Hebrew the verb bara, to create, is joined with its own noun, beriah, a creation: “create a creation”.",
+        "strong": [
+          "H1254",
+          "H1278"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, a verb with its own noun, and explains the pair as doing something wonderful. Clarke gives the same literal words and explains them as a thing never done before; Keil (Keil and Delitzsch), as working an extraordinary miracle; C. J. Elliott (Ellicott's Commentary), as doing something unknown till then.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 16:30",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“But if the Lord make a new thing.” Hebrew, create a creation: i.e., do something wonderful.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Numbers 16:30",
+          "quote": "and if Jehovah should create a creation, i. e., do such a thing as was never done before.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 16:27-30",
+          "quote": "But if Jehovah create a creation (בריאה בּרא, i.e., work an extraordinary miracle), and the earth open its mouth and swallow them up",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 16:30",
+          "quote": "Literally, create a creation — i.e., do something hitherto unknown.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1724,6 +2314,41 @@
       ]
     },
     {
+      "id": "numbers-23-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 23:10",
+      "strength": "some interpreters",
+      "short": "“Who can count”: said once, it may cover both lines",
+      "about": "Balaam asks who can count the dust of Jacob, “or number even a fourth of Israel”. In Hebrew the second line has no “who” and no “count” of its own. They can be carried over from the first line, so that the one question covers both lines.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Numbers 23:10",
+        "words": "or number",
+        "means": "“who can count”, said in the first line, which can be understood again in the second"
+      },
+      "original": {
+        "note": "In Hebrew the second line can be read: and in number, the fourth part of Israel. Its word mispar means a number; the BSB has the verb “number”. “Who” and “count” (manah) stand only in the first line.",
+        "strong": [
+          "H4557",
+          "H4487",
+          "H7255"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) translates the second line as: and in number the fourth part of Israel. He says that its subject and verb are to be repeated from the first clause, so that there is no need to alter the Hebrew word for number.",
+      "limit": "Some would alter the Hebrew word for “number”, so that the second line has its own “who” and its own word for counting. Then nothing is left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 23:10",
+          "quote": "Who determines the dust of Jacob, and in number the fourth part of Israel? ... מספּר is an accusative of definition, and the subject and verb are to be repeated from the first clause; so that there is no necessity to alter מספּר into ספר מי.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-24-7-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -1975,6 +2600,132 @@
       ]
     },
     {
+      "id": "numbers-24-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 24:19",
+      "strength": "commonly held",
+      "short": "The Hebrew says only that one will rule from Jacob",
+      "about": "“A ruler will come from Jacob” is shorter in Hebrew: one will rule from Jacob. It does not name him, and “will come” has no word of its own. On one reading the ruler himself is to be supplied, the star and scepter of verse 17; on another, his being born from Jacob.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Numbers 24:19",
+        "words": "A ruler will come",
+        "means": "the one who will rule, whom the Hebrew does not name; on another reading, his being born from Jacob"
+      },
+      "refs": [
+        "Numbers 24:17"
+      ],
+      "original": {
+        "note": "In Hebrew the line is only two words: the word radah, to rule, and “from Jacob”. No separate word for a ruler or for coming stands in it.",
+        "strong": [
+          "H7287",
+          "H3290"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the subject is indefinite and to be supplied from the verb itself, and that we are to think of the ruler foretold as star and sceptre. E. W. Bullinger, under Ellipsis, when the participle is wanting, says the Hebrew is simply that one shall rule out of Jacob, and supplies: being born.",
+      "limit": "The two readings supply different words: one says who will rule, the other how he comes from Jacob.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 24:19",
+          "quote": "The subject to ירדּ is indefinite, and to be supplied from the verb itself. We have to think of the ruler foretold as star and sceptre. ... One out of Jacob shall rule.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 24:19",
+          "at": "Ellipsis, When the Participle is wanting, pp. 46-47",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/46/mode/1up",
+          "quote": "The Heb. is simply:-“And one shall rule (or have dominion) out of Jacob.” The Ellipsis of the participle being supplied, it reads:-“And one shall rule [ being born ] out of Jacob.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-25-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 25:1",
+      "strength": "some interpreters",
+      "short": "Sinning “with” them: a joining is left unsaid",
+      "about": "The men began “to indulge in sexual immorality” with the daughters of Moab. Where the BSB has “with”, the Hebrew has “to”. It can be read as leaving words out: they sinned, and joined themselves to the daughters of Moab.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "An omitted word contained in another word",
+        "ref": "Numbers 25:1",
+        "words": "with",
+        "means": "and joined themselves to: words that can be understood here though they are left out"
+      },
+      "original": {
+        "note": "In Hebrew the small word before “daughters” is el, which means to. No word for joining stands in the verse.",
+        "strong": [
+          "H0413",
+          "H2181",
+          "H1323"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where the omitted word is contained in another word, notes that the Hebrew el means to, and fills out the sentence in brackets: they began to commit whoredom and to join themselves to the daughters of Moab.",
+      "limit": "The small Hebrew word can also be taken here simply as “with”, as the BSB has it. Then nothing is left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 25:1",
+          "at": "Ellipsis, Where the omitted Word is contained in another Word, pp. 63-64",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/63/mode/1up",
+          "quote": "אֶל ( el ) which means to ... i.e. , they “began to commit whoredom [ and to join themselves ] to the daughters of Moab.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-25-11-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Numbers 25:11",
+      "strength": "commonly held",
+      "short": "“My zeal”: God's jealousy, in human terms",
+      "about": "Phinehas turned God's wrath away, so that God did not consume Israel in His zeal, or jealousy. God speaks of Himself here in human terms, so that we can understand Him. The words can mean that His own glory and the salvation of men call for severity against some sins.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Human Affections and Feelings: Jealousy",
+        "ref": "Numbers 25:11",
+        "words": "My zeal",
+        "means": "can mean the severity that God's own glory and the salvation of men call for against some sins"
+      },
+      "original": {
+        "note": "In Hebrew “zeal” here is qinah, a word that can also mean jealousy.",
+        "strong": [
+          "H7068"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, gives the verse as a place where jealousy is attributed to God, who is so spoken of that we may comprehend Him. Joseph Benson says that God, in ascribing jealousy to Himself, speaks after the manner of men, and that His own glory and man's salvation make it necessary to proceed with severity against some particular crimes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 25:11",
+          "at": "Anthropopatheia, or Condescension, p. 882",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/882/mode/1up",
+          "quote": "Human affections and feelings are attributed to God: not that He has such feelings; but, in infinite condescension, He is thus spoken of in order to enable us to comprehend Him. ... Jealousy. ... “That I consumed not the children of Israel in my jealousy.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 25:11",
+          "quote": "When God ascribes jealousy and the passions to himself, in Scripture, he speaks after the manner of men, and in conformity to our apprehension. The meaning is, that his own glory and the salvation of mankind render it necessary that he should proceed with severity against some particular crimes, like that wherewith men proceed when they are prompted by jealousy and other angry passions.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-25-13-type",
       "kind": "figure",
       "form": "type",
@@ -2020,6 +2771,97 @@
           "on": "Numbers 25:12-13",
           "quote": "It is here called an everlasting priesthood, because it should continue to the period of the Old-Testament dispensation, and should then have its perfection and perpetuity in the unchangeable priesthood of Christ, who is consecrated for evermore.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-26-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 26:4",
+      "strength": "commonly held",
+      "short": "“Take a census” is understood from verse 2",
+      "about": "Moses and Eleazar pass on God's order: “Take a census of the men twenty years of age or older”. In Hebrew their words begin with the age: from twenty years old and up. The order to take the census is left out here, and is easily supplied from verse 2.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied by repeating words from the preceding clause",
+        "ref": "Numbers 26:4",
+        "words": "Take a census of the men",
+        "means": "the order to number the people, left out here and supplied from verse 2"
+      },
+      "refs": [
+        "Numbers 26:2"
+      ],
+      "original": {
+        "note": "In Hebrew the spoken words begin: from the age of twenty years and up. No word for taking a census stands in this verse.",
+        "strong": [
+          "H1121",
+          "H6242",
+          "H8141"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause, says the words are correctly repeated from verse 2. C. F. Keil (Keil and Delitzsch) says only the leading point, the age, is mentioned, since it was very simple to supply the rest from verse 2.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 26:3-4",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 96",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/96/mode/1up",
+          "quote": "Take the sum of the people , from twenty years old and upward,” which words are correctly repeated from verse 2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 26:3-4",
+          "quote": "Only the leading point in their words is mentioned, viz., \"from twenty years old and upwards\" (sc., shall ye take the number of the children of Israel), since it was very simple to supply the words \"take the sum\" from Num 26:2 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-26-59-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 26:59",
+      "strength": "commonly held",
+      "short": "“Born to Levi”: who bore her is left unsaid",
+      "about": "Jochebed was “born to Levi in Egypt”. The Hebrew says that someone bore her to Levi, but does not say who. The one left out can be understood as her mother.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Numbers 26:59",
+        "words": "born to Levi",
+        "means": "the one who bore Jochebed to Levi is left unsaid; she can be understood as her mother"
+      },
+      "refs": [
+        "1 Kings 1:6"
+      ],
+      "original": {
+        "note": "In Hebrew the words run: whom she bore to Levi in Egypt. No word says who “she” is. The words about Adonijah's birth in 1 Kings 1:6 are short in the same way.",
+        "strong": [
+          "H3205",
+          "H3878"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the subject is left indefinite, and the missing one must be derived from the verb itself: the one bearing, or her mother, as in 1 Kings 1:6. C. J. Elliott (Ellicott's Commentary) renders it who was born to Levi, and notes a similar omission of the subject in 1 Kings 1:6.",
+      "limit": "The Hebrew does not say who the mother was. On one reading she cannot have been Levi's own wife.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 26:59",
+          "quote": "on account of the subject being left indefinite. It cannot be Levi's wife ... The missing subject must be derived from the verb itself, viz., either היּלדת or אמּהּ (her mother), as in Kg1 1:6",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 26:59",
+          "quote": "Or, who was born to Levi, &c. There is a similar omission of the subject of the verb in 1Ki 1:6 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2137,6 +2979,41 @@
       ]
     },
     {
+      "id": "numbers-27-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Numbers 27:20",
+      "strength": "some interpreters",
+      "short": "“Obey him”: the Hebrew leaves “him” unsaid",
+      "about": "God tells Moses to give Joshua some of his authority, so that all Israel will “obey him”. The Hebrew has no word for “him” after “obey”. It can be supplied from the words before, and from Deuteronomy 34:9, where “the Israelites obeyed him” is said in full.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Numbers 27:20",
+        "words": "obey him",
+        "means": "to hearken to Joshua: the word “him” is left out and supplied from what goes before"
+      },
+      "refs": [
+        "Deuteronomy 34:9"
+      ],
+      "original": {
+        "note": "In Hebrew the word is shama, to hear or obey, with no word to say whom they are to obey. In Deuteronomy 34:9 the same word is followed by “to him”.",
+        "strong": [
+          "H8085"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the one the people are to hearken to must be supplied from the context, namely “to him”, as Deuteronomy 34:9 clearly shows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 27:20",
+          "quote": "The object to ישׁמעוּ (hearken) must be supplied from the context, viz., אליו (to him), as Deu 34:9 clearly shows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-28-11-type",
       "kind": "figure",
       "form": "type",
@@ -2202,6 +3079,50 @@
           "on": "Numbers 28:16-31",
           "quote": "sin-offerings were typical of Christ's sacrifice of himself, by which we and our services are perfected and sanctified.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-32-41-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Numbers 32:41",
+      "strength": "some interpreters",
+      "short": "The verse opens and closes with Jair's name",
+      "about": "The verse opens with Jair and closes with his name again, now given to the villages he captured: Havvoth-jair. The words between tell how his name came to be on them. Deuteronomy says he “renamed Bashan after himself, Havvoth-jair, by which it is called to this day.”",
+      "refs": [
+        "Deuteronomy 3:14"
+      ],
+      "lines": [
+        {
+          "ref": "Numbers 32:41",
+          "words": "Jair, a descendant of Manasseh,",
+          "key": "Jair"
+        },
+        {
+          "ref": "Numbers 32:41",
+          "words": "and called them Havvoth-jair.",
+          "key": "Havvoth-jair"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew Havvoth-jair is two words, and the second, the last word of the verse, is Jair's own name.",
+        "strong": [
+          "H2971",
+          "H2334"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, which he says the Latins called inclusion, where the first word of the sentence comes again at its end. As he gives the verse, it begins with Jair and ends with Havoth-Jair.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 32:41",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "The Latins called it INCLUSIO, inclusion: either because the first word of the sentence is included at the end, or because of the importance of the matter which is thus included between the two words. ... And Jair, the son of Manasseh, went and took the small towns thereof, and called them Havoth-Jair.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

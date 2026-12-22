@@ -181,7 +181,7 @@ fn mark(c: &Check, v: u32, off: usize, t: &str) -> Value {
 }
 
 /// Verses as runs of consecutive verses, `[first, last]`.
-fn runs(vs: &BTreeSet<u32>) -> Vec<[u32; 2]> {
+pub(crate) fn runs(vs: &BTreeSet<u32>) -> Vec<[u32; 2]> {
     let mut out: Vec<[u32; 2]> = Vec::new();
     for &v in vs {
         match out.last_mut() {

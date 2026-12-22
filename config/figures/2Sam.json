@@ -38,6 +38,57 @@
       ]
     },
     {
+      "id": "2-samuel-1-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 1:18",
+      "strength": "widely agreed",
+      "short": "The bow is named, the song is understood",
+      "about": "David orders that the sons of Judah be taught the Song of the Bow. The Hebrew names only the bow, and the reader understands that a song is meant. The bow is taken as the title of David's lament for Saul and Jonathan, a title that may come from “the bow of Jonathan” in 1:22.",
+      "refs": [
+        "2 Samuel 1:17",
+        "2 Samuel 1:22"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "2 Samuel 1:18",
+        "words": "the Song of",
+        "means": "the words for a song are left out and must be understood: a song with the title The Bow"
+      },
+      "original": {
+        "note": "In Hebrew, David orders the sons of Judah to be taught “bow”, the one word qeshet, with no word for a song beside it.",
+        "strong": [
+          "H7198"
+        ]
+      },
+      "evidence": "Adam Clarke says the Hebrew has simply the bow, that is, a song so entitled. Lord Arthur Hervey (Barnes' Notes) says The bow is the name this dirge was known by, from Jonathan's bow in 1:22, and gives the sense as the song called the bow. C. F. Keil (Keil and Delitzsch) explains the word bow as a song to which that title was given.",
+      "limit": "The BSB fills in “the Song of”. On another reading, what is left out is the use of the bow, so that David orders training in archery.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "2 Samuel 1:18",
+          "quote": "The use of is not in the Hebrew; it is simply the bow, that is, a song thus entitled.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Samuel 1:18",
+          "quote": "\"The bow\" is the name by which this dirge was known, being so called from the mention of Jonathan's bow in Sa2 1:22 . The sense would then be: And he commanded them to teach the children of Israel the song called Kasheth (the bow)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 1:18",
+          "quote": "he commanded the children of Judah to practise or learn it. קשׁת, bow; i.e., a song to which the title Kesheth or bow was given, not only because the bow is referred to ( Sa2 1:22 ), but because it is a martial ode",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-1-19-refrain",
       "kind": "parallelism",
       "form": "refrain",
@@ -136,6 +187,41 @@
       ]
     },
     {
+      "id": "2-samuel-1-21-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 1:21",
+      "strength": "some interpreters",
+      "short": "David's wish leaves out “let there be”",
+      "about": "David wishes that no dew or rain may come on the mountains of Gilboa, where Saul and Jonathan fell. In Hebrew the line names only what he wishes away: no dew and no rain upon them. The word for “let there be” is left for the reader to supply.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "2 Samuel 1:21",
+        "words": "may you have",
+        "means": "the words “let there be” are left out and must be understood: let there be no dew or rain upon the mountains"
+      },
+      "original": {
+        "note": "In Hebrew, the line has only the words for no dew, and no rain, upon you. The “no” is the one used in a wish, but the word for “let there be” is not there.",
+        "strong": [
+          "H0408",
+          "H2919",
+          "H4306"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) explains the line as a wish that God would withdraw His blessing, so that dew and rain may not moisten the mountains. He says that the verb (the Hebrew word for let there be) is wanting in the words about dew and rain, and supplies it himself in the words about the fields that follow.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 1:21",
+          "quote": "May God withdraw His blessing from the mountains upon which the heroes have fallen, that they may not be moistened by the dew and rain of heaven ... In עליכם ... אל the verb יהי is wanting. The following words, תרוּמות וּשׂדי, are in apposition to the foregoing: \"and let not fields of first-fruit offerings be upon you,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills the gap with “may you have”."
+    },
+    {
       "id": "2-samuel-1-24-apostrophe",
       "kind": "figure",
       "form": "apostrophe",
@@ -202,6 +288,54 @@
           "on": "2 Samuel 2:8-11",
           "quote": "A rivalship between two kings—David, whom God made king, and Ishbosheth, whom Abner made king. ... Herein David's kingdom was typical of the Messiah's, against which the heathens rage and the rulers take counsel",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-2-27-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 2:27",
+      "strength": "commonly held",
+      "short": "What Abner spoke is left unsaid",
+      "about": "Joab says the chase would have gone on until morning if Abner had not spoken up, but he does not say what Abner spoke. It can be his plea to stop the pursuit (2:26). On another reading it is his challenge to fight (2:14), which provoked the battle.",
+      "refs": [
+        "2 Samuel 2:14",
+        "2 Samuel 2:26"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a whole clause",
+        "ref": "2 Samuel 2:27",
+        "words": "spoken up",
+        "means": "what Abner said is left out: his plea for peace (2:26) or, on another reading, his challenge to fight (2:14)"
+      },
+      "original": {
+        "note": "In Hebrew, Joab says only “if you had not spoken”, and nothing follows to tell what Abner spoke.",
+        "strong": [
+          "H3884",
+          "H1696"
+        ]
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) supplies what was spoken in two ways, a challenge to fight (2:14) or a request for peace (2:26), and says the request for peace agrees better with Joab's boastful character. E. W. Bullinger, under Ellipsis, when a whole clause is omitted in a connected passage, supplies the words which gave the provocation, and points to 2:14.",
+      "limit": "On the reading that makes it his challenge, the end of the verse is taken differently too: without it, the troops would have turned back from chasing their brothers that same morning.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Samuel 2:27",
+          "quote": "Joab's speech means either \"unless thou hadst spoken (challenged us to fight, Sa2 2:14 ), the people would have returned ... (many hours ago, even) this morning;\" or, \"If thou hadst not spoken (asked for peace, Sa2 2:26 ), surely the people ... would not have ceased the pursuit until the morning.\" The latter interpretation is the more accordant with Joab's boastful character.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 2:27",
+          "at": "Ellipsis: when a whole clause is omitted in a connected passage, p. 53",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/53/mode/1up",
+          "quote": "And Joab said [to Abner], As God liveth, unless thou hadst spoken [the words which gave the provocation (see verse 14)], surely then in the morning the people had gone up",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -527,6 +661,44 @@
           "on": "2 Samuel 6:1-23",
           "quote": "when we consider that the ark was both the token of God's presence and a type of Christ, we shall see that this story is very instructive",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-6-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 6:6",
+      "strength": "some interpreters",
+      "short": "Uzzah reaches out, his hand left unsaid",
+      "about": "Uzzah reached out and took hold of the ark of God when the oxen stumbled. The Hebrew leaves out “his hand”, which the reader supplies. Leaving it out can be read as drawing attention to what he did rather than to how he did it.",
+      "refs": [
+        "1 Chronicles 13:9"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the object",
+        "ref": "2 Samuel 6:6",
+        "words": "reached out",
+        "means": "the words “his hand” are left out and must be understood: Uzzah put out his hand to the ark"
+      },
+      "original": {
+        "note": "In Hebrew, Uzzah stretched out to the ark, and nothing is said of what he stretched out. The same account in 1 Chronicles 13:9 has the word for his hand.",
+        "strong": [
+          "H7971"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, the omission of the object or accusative after the verb, supplies his hand, and says that the object is omitted to call our attention to the act rather than to the manner of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 6:6",
+          "at": "Ellipsis: the omission of the object or accusative after the verb, pp. 8-9",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/8/mode/1up",
+          "quote": "“And when they came to Nachon’s threshing-floor, Uzzah put forth his hand to the ark of God.” Here the omission is supplied. The Ellipsis is used, and the accusative is omitted, in order to call our attention to the act, rather than to the manner of it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -892,6 +1064,46 @@
       ]
     },
     {
+      "id": "2-samuel-9-12-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "2 Samuel 9:12",
+      "strength": "some interpreters",
+      "short": "The verse begins and ends with Mephibosheth",
+      "about": "The verse opens and closes with the same name. Mephibosheth had a young son, Mica, and all who lived in Ziba's house were servants of Mephibosheth. His name at both ends closes the verse like a circle, which may mark it as one complete statement about him.",
+      "lines": [
+        {
+          "ref": "2 Samuel 9:12",
+          "words": "And Mephibosheth had a young son named Mica,",
+          "key": "Mephibosheth"
+        },
+        {
+          "ref": "2 Samuel 9:12",
+          "words": "and all who dwelt in the house of Ziba were servants of Mephibosheth.",
+          "key": "Mephibosheth"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew his name is both the first word of the verse, joined to “and”, and the last.",
+        "strong": [
+          "H4648"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, where the same word begins and ends a sentence; as he gives it, the name Mephibosheth comes first and last. He says the figure marks what is said as one complete circle and gives the statement completeness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 9:12",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "Epanadiplosis; or, Encircling ... the same word is repeated both at the beginning and at the end of a sentence ... it marks what is said as being comprised in one complete circle ... giving completeness of the statement that is made ... Mephibosheth had a young son ... all that dwelt in the house of Ziba were servants unto Mephibosheth",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-10-3-question",
       "kind": "figure",
       "form": "question",
@@ -1110,6 +1322,42 @@
       ]
     },
     {
+      "id": "2-samuel-12-16-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Samuel 12:16",
+      "strength": "some interpreters",
+      "short": "“He fasted”: in Hebrew, he “fasted a fast”",
+      "about": "David pleads with God for his sick child, and “he fasted”. Behind those words stand two Hebrew words from one root, the verb and its own noun: he fasted a fast. The doubling can show that his fast was a true and complete one.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "2 Samuel 12:16",
+        "words": "He fasted",
+        "means": "that David truly and completely fasted"
+      },
+      "original": {
+        "note": "In Hebrew the verb is joined with its own noun: “fasted a fast”.",
+        "strong": [
+          "H6684",
+          "H6685"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs joined with a noun of the same root, and takes it to mean that David fasted completely, or truly.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 12:16",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“And David fasted,” lit., fasted a fast: i.e., completely or truly fasted.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-12-24-type",
       "kind": "figure",
       "form": "type",
@@ -1194,6 +1442,42 @@
           "retrieved": "2026-11-22"
         }
       ]
+    },
+    {
+      "id": "2-samuel-13-37-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 13:37",
+      "strength": "some interpreters",
+      "short": "The Hebrew does not name David as the mourner",
+      "about": "Absalom flees to Geshur, and David mourns for his son every day. The original does not name the mourner here. The line about Absalom can be read as an aside. Then the mourning follows on from the king’s weeping in the verse before, and David is the one meant.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Samuel 13:37",
+        "words": "David",
+        "means": "the one who mourned is not named; “the king” in the verse before supplies him: David"
+      },
+      "refs": [
+        "2 Samuel 13:36"
+      ],
+      "original": {
+        "note": "In Hebrew, the last sentence says only that “he mourned” for his son every day. The name David is not written there.",
+        "strong": [
+          "H0056"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes the words about Absalom as a parenthesis, and says the subject of “mourned”, David, may very easily be supplied from “the king” just before.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 13:37",
+          "quote": "If we take these words as a parenthesis, there will be no difficulty in explaining the following word \"mourned,\" as the subject (David) may very easily be supplied from the preceding words \"the king,\" etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in the name David."
     },
     {
       "id": "2-samuel-14-5-parable",
@@ -1437,6 +1721,44 @@
       ]
     },
     {
+      "id": "2-samuel-18-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 18:11",
+      "strength": "some interpreters",
+      "short": "The Hebrew leaves the word “shekels” unsaid",
+      "about": "Joab tells the man he would have given him ten shekels of silver for striking Absalom down. The original gives the number and the metal but not the weight. The word “shekels” is left to be understood, as it is where Joseph is sold for “twenty shekels of silver”.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Samuel 18:11",
+        "words": "shekels",
+        "means": "the word for the weight is left out, and “shekel” is to be understood"
+      },
+      "refs": [
+        "Genesis 20:16",
+        "Genesis 37:28"
+      ],
+      "original": {
+        "note": "In Hebrew, the offer is simply “ten” and “silver”, with no word for shekels between them.",
+        "strong": [
+          "H6235",
+          "H3701"
+        ]
+      },
+      "evidence": "Lord Arthur Hervey (Barnes’ Notes) says on “ten shekels” that the word “shekel” is understood, and points to Genesis 20:16 and 37:28 for the same.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Samuel 18:11",
+          "quote": "Ten shekels - (About 25 shillings.) The word \"shekel\" is understood, as in Gen 20:16 ; Gen 37:28 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in the word “shekels”, here and in Genesis 37:28."
+    },
+    {
       "id": "2-samuel-18-32-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -1480,6 +1802,79 @@
           "quote": "A decent way this of informing him that Absalom was dead.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-19-7-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "2 Samuel 19:7",
+      "strength": "some interpreters",
+      "short": "Joab’s warning runs from “Now” to “until now”",
+      "about": "The end of Joab's warning to David begins and ends with the word now. David must get up now and speak comfort to his men, or he will face worse than all the trouble he has had from his youth until now. The word at both ends closes it like a circle, which may call attention to how solemn it is.",
+      "lines": [
+        {
+          "ref": "2 Samuel 19:7",
+          "words": "Now therefore get up!",
+          "key": "Now"
+        },
+        {
+          "ref": "2 Samuel 19:7",
+          "words": "This will be worse for you than all the adversity that has befallen you from your youth until now!",
+          "key": "now"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the word is attah, “now”: the verse opens with it, joined to “and”, and it is also the last word.",
+        "strong": [
+          "H6258"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse, which he numbers 19:8 as the Hebrew does, under Epanadiplosis, or Encircling, where the same word begins and ends a sentence, and prints the Hebrew word for now at its start and its end. He says the figure marks what is said as one complete circle and calls attention to its solemnity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 19:7",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "Epanadiplosis; or, Encircling ... the same word is repeated both at the beginning and at the end of a sentence ... it marks what is said as being comprised in one complete circle, thus calling our attention to its solemnity ... Now (עַתָּה, attah) therefore, arise, go forth ... the evil that befel thee from thy youth until now (עַתָּה, attah).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-19-38-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 19:38",
+      "strength": "some interpreters",
+      "short": "“Desire of me”: a second act may be left unsaid",
+      "about": "David promises Barzillai whatever he desires of him. In the original the wish is chosen “upon me”. That can be read as two acts put into one word: to choose a thing and to lay it on David. The laying is left unsaid. What Barzillai chooses is for David to grant.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Samuel 19:38",
+        "words": "desire of me",
+        "means": "can be read as choose and lay upon me: the laying is left unsaid, and the thing chosen is for David to grant"
+      },
+      "original": {
+        "note": "In Hebrew, the words are “choose upon me”. No second word is written for laying the choice on David.",
+        "strong": [
+          "H0977",
+          "H5921"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls “choose” joined with “upon” a pregnant construction that signifies to choose and impose: “choose upon me”, that is, the thing for me to grant thee.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 19:38",
+          "quote": "בּחר with על is a pregnant construction, signifying to choose and impose, \"choose upon me,\" i.e., the thing for me to grant thee.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1608,6 +2003,46 @@
       ]
     },
     {
+      "id": "2-samuel-21-1-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "2 Samuel 21:1",
+      "strength": "commonly held",
+      "short": "“The face of the LORD”: David seeks God Himself",
+      "about": "After three years of famine David “sought the face of the LORD”. A face is spoken of God in human terms, though God is Spirit (John 4:24). It stands for the LORD Himself: David came to Him in prayer to ask why the famine had come, and the LORD answered.",
+      "refs": [
+        "John 4:24",
+        "Psalm 105:4"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "2 Samuel 21:1",
+        "words": "the face of the LORD",
+        "means": "the LORD Himself, whom David approached in prayer"
+      },
+      "evidence": "E. W. Bullinger sets this verse under the face, among the human parts spoken of God, beside Psalm 105:4, where he explains God's face as God Himself. C. F. Keil (Keil and Delitzsch) explains that to seek the face of Jehovah is to approach God in prayer, here to ask the cause of the famine.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 21:1",
+          "at": "Anthropopatheia, Parts and Members of Man: The Face, pp. 873-874",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/873/mode/1up",
+          "quote": "“Seek his face (i.e., Himself) evermore.” So 2Sa 21:1: “And David enquired of the Lord”: lit., sought the face of the Lord.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 21:1",
+          "quote": "A famine, which lasted for three successive years, induced David to seek the face of Jehovah, i.e., to approach God in prayer and ask the cause of this judgment which had fallen upon the land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-21-6-irony",
       "kind": "figure",
       "form": "irony",
@@ -1703,6 +2138,39 @@
       ]
     },
     {
+      "id": "2-samuel-22-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 22:22",
+      "strength": "some interpreters",
+      "short": "“Departed” from God: the going is left unsaid",
+      "about": "David says he has kept the ways of the LORD and has not wickedly departed from his God. The original has no separate word for departing. It speaks only of being wicked “from my God”, which can be read as going away from Him wickedly.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Samuel 22:22",
+        "words": "departed",
+        "means": "the going away is left unsaid: to be wicked “from” God can be understood as departing wickedly from Him"
+      },
+      "original": {
+        "note": "In Hebrew, the words are “acted wickedly” and then “from my God”. No word for departing stands between them.",
+        "strong": [
+          "H7561",
+          "H0430"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew, to be wicked from, a pregnant expression, and says it signifies to depart wickedly from God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 22:21-24",
+          "quote": "מן רשׁע, to be wicked from, is a pregnant expression, signifying to depart wickedly from God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-22-26-building",
       "kind": "parallelism",
       "form": "building",
@@ -1755,6 +2223,45 @@
       ]
     },
     {
+      "id": "2-samuel-23-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 23:4",
+      "strength": "some interpreters",
+      "short": "Grass after rain: what it does is left unsaid",
+      "about": "The just ruler is like a cloudless dawn, and like the glistening after the rain on sprouting grass. In the original, no word says what the grass does. The line can also be filled out so that fresh green “comes” out of the earth, from the shining that follows rain.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Samuel 23:4",
+        "words": "sprouting grass",
+        "means": "the word for what the grass does is left out; “comes” can be understood: fresh green comes out of the earth"
+      },
+      "refs": [
+        "2 Samuel 23:3"
+      ],
+      "original": {
+        "note": "In Hebrew, the line is only a row of things: from brightness, from rain, green from the earth. No word says that the green comes or grows.",
+        "strong": [
+          "H5051",
+          "H4306",
+          "H1877",
+          "H0776"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb is wanting in the second half of the verse, and fills the gap in brackets with “is, comes”: fresh green out of the earth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 23:4",
+          "quote": "The verb is also wanting in the second hemistich. \"From the shining from rain (is, comes) fresh green out of the earth.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading of the Hebrew. The BSB adds no word such as “comes.” It joins the words another way, as the glistening after the rain “on the sprouting grass of the earth.” Its “sprouting” describes the grass, where the Hebrew has only a word for fresh green."
+    },
+    {
       "id": "2-samuel-23-5-type",
       "kind": "figure",
       "form": "type",
@@ -1781,6 +2288,45 @@
           "on": "2 Samuel 23:5",
           "quote": "David's house was typical of the church of Christ, which is his house ... suppose it be diminished, distressed, disgraced, and weakened, by errors and corruptions, yea, almost extinct, yet God has made a covenant with the church's head, the Son of David, that he will preserve to him a seed, that the gates of hell shall never prevail against his house.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-23-17-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 23:17",
+      "strength": "some interpreters",
+      "short": "“Is this not the blood”: a word is left unsaid",
+      "about": "David calls the water the blood of the men who risked their lives to fetch it. In the original, his question is only “the blood of the men”, and “Is this not” fills it out. It can also be filled out from 1 Chronicles 11:19, where David asks how he can drink the blood of these men.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When the verb is wanting",
+        "ref": "2 Samuel 23:17",
+        "words": "Is this not",
+        "means": "the question has no word for what is done; it can be filled out as drinking: shall I drink the blood of the men?"
+      },
+      "refs": [
+        "1 Chronicles 11:19"
+      ],
+      "original": {
+        "note": "In Hebrew, the question is only “the blood of” the men who went at the risk of their lives. The word for drinking that 1 Chronicles 11:19 has in the same question is not in this one.",
+        "strong": [
+          "H1818"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse among those where the finite verb is wanting, and says the Revised Version rightly supplies it from 1 Chronicles 11:19, so that David asks if he shall drink the blood of the men.",
+      "limit": "This is one reading. The question can also be taken as one David breaks off short, not as one from which a word has been left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 23:17",
+          "at": "Ellipsis: When the Verb Finite is wanting, pp. 26-27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/26/mode/1up",
+          "quote": "The R.V. ... rightly supplies from 1Ch 11:19 , “Be it far from me, O Lord, that I should do this: shall I drink the blood of the men, etc.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

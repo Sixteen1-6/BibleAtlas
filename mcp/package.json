@@ -1,0 +1,25 @@
+{
+  "name": "bible-atlas-mcp",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Read-only MCP server for Bible Atlas: the Bible's text, links, original words, people, places and themes, each with its source.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "npm run build && node --test test/server.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

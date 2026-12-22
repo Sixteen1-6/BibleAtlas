@@ -1,6 +1,51 @@
 {
   "notes": [
     {
+      "id": "james-1-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 1:3-4",
+      "strength": "some interpreters",
+      "short": "Testing, perseverance, maturity: step by step",
+      "about": "The words can be read as steps, each taking up the one before. The testing of faith develops perseverance; perseverance is then named again and must be allowed to finish its work; and that finished work leads to the goal, believers who are mature and complete.",
+      "lines": [
+        {
+          "ref": "James 1:3",
+          "words": "the testing of your faith develops perseverance.",
+          "key": "perseverance"
+        },
+        {
+          "ref": "James 1:4",
+          "words": "Allow perseverance to finish its work,",
+          "key": "perseverance"
+        },
+        {
+          "ref": "James 1:4",
+          "words": "so that you may be mature and complete, not lacking anything.",
+          "key": "complete"
+        }
+      ],
+      "original": {
+        "note": "In James's Greek, “perseverance” (hupomonē) ends verse 3 and opens verse 4, so the word that closes one step begins the next.",
+        "strong": [
+          "G5281"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Climax, and under Anadiplosis turns the words so that “patience” ends one clause and begins the next.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:3",
+          "at": "Anadiplosis, or Like Sentence Endings and Beginnings, p. 255",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/255/mode/1up",
+          "quote": "“The trying of your faith worketh patience , but patience -let it have its perfect work, etc.” See below, under Climax.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-1-10-simile",
       "kind": "figure",
       "form": "simile",
@@ -84,6 +129,55 @@
           "on": "James 1:14-15",
           "quote": "We are therefore to look for the causes of every sin chiefly in ourselves; in our appetites, passions, and corrupt inclinations. ... Thus St. James “represents men's lust as a harlot, which entices their understanding and will into its impure embraces, and from that conjunction conceives sin.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-1-14-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 1:14-15",
+      "strength": "commonly held",
+      "short": "Desire, then sin, then death: step by step",
+      "about": "Each step takes up the one before. A man is drawn by his own evil desires; desire, once it has conceived, gives birth to sin; and sin, when it is full-grown, gives birth to death. The chain traces death back through sin to desire, so its root is in us, not in God.",
+      "lines": [
+        {
+          "ref": "James 1:14",
+          "words": "by his own evil desires he is lured away and enticed.",
+          "key": "desires"
+        },
+        {
+          "ref": "James 1:15",
+          "words": "after desire has conceived, it gives birth to sin;",
+          "key": "desire"
+        },
+        {
+          "ref": "James 1:15",
+          "words": "and sin, when it is full-grown, gives birth to death.",
+          "key": "death"
+        }
+      ],
+      "refs": [
+        "James 1:13"
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Climax, or Gradation. John Calvin says James proceeds gradually, showing that sin ends in eternal death, that it arises from depraved desires, and that these have their root in lust. James means to teach, he says, that the root of our ruin is in ourselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:14-15",
+          "at": "Climax, or Gradation, p. 259",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/259/mode/1up",
+          "quote": "“But every man is tempted when he is drawn away of his own lust , and enticed. Then when lust hath conceived, it bringeth forth sin : and sin when it is finished, bringeth forth death.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "James 1:15",
+          "quote": "For he proceeds gradually and shews that the consummation of sin is eternal death, and that sin arises from depraved desires, and that these depraved desires or affections have their root in lust. ... his object was only this, to teach that there is in us the root of our own destruction.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -190,6 +284,78 @@
           "on": "James 1:17",
           "quote": "As from the sun, which is the father or fountain of light, all light comes; so from God, who is the infinite Fountain, Father, and Source of good, all good comes. ... The sun, the fountain of light to the whole of our system, may be obscured by clouds ... But there is nothing of this kind with God; he is never affected by the changes and chances to which mortal things are exposed.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-1-17-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 1:17",
+      "strength": "some interpreters",
+      "short": "No change in God, not even a shifting shadow",
+      "about": "The denial can be read as climbing. With the Father there is no change, and more than that, not so much as a shifting shadow. The second step goes further than the first: it rules out even the shadow of a turning.",
+      "lines": [
+        {
+          "ref": "James 1:17",
+          "words": "with whom there is no change",
+          "key": "change"
+        },
+        {
+          "ref": "James 1:17",
+          "words": "or shifting shadow.",
+          "key": "shadow"
+        }
+      ],
+      "evidence": "J. A. Bengel (Gnomon) finds a gradation in the negative sentence: the word for change denotes something greater, and the sentence goes on to deny even the shadow of turning.",
+      "limit": "The writer cited also takes the two words as two kinds of change, in the understanding and in the will. The note does not rest on that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "James 1:17",
+          "quote": "Παραλλαγὴ denotes something greater: hence there is a gradation in the negative sentence: not even the shadow of turning.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-1-17-metaphor",
+      "kind": "figure",
+      "form": "metaphor",
+      "ref": "James 1:17",
+      "strength": "commonly held",
+      "short": "God as “Father of the heavenly lights”",
+      "about": "James calls God the “Father” of the lights of heaven. On one reading this means that He is their source: the sun, moon and stars, and all light, come from Him. On another, it tells of His highest excellence and dignity. With Him, James adds, there is no “change or shifting shadow”.",
+      "refs": [
+        "James 1:18"
+      ],
+      "figure": {
+        "name": "Metaphor",
+        "ref": "James 1:17",
+        "words": "Father of the heavenly lights",
+        "means": "the source of all light and of all that gives light, or, on another reading, God's highest excellence and dignity"
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, among things used as figures of God: the words mean the source, not only of light itself but of all that gives light, such as the sun, moon and stars. John Calvin: God is called Father of lights as possessing all excellency and the highest dignity, and James then continues the metaphor, so that we may not measure God's brightness by the sun.",
+      "limit": "This is about God as Father of the lights. It does not say that He is Father to His own people only in a figure of speech (James 1:18).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:17",
+          "at": "Anthropopatheia, or Condescension: Inanimate Things are sometimes used as figures of God, pp. 895-896",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/895/mode/1up",
+          "quote": "“The Father of lights”: i.e., the source, not only of light itself, but of all light producers and light-bearers and light givers: viz., the sun, moon, stars, planets",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "James 1:17",
+          "quote": "God is called the Father of lights, as possessing all excellency and the highest dignity. And when he immediately adds, that there is in him no shadow of turning, he continues the metaphor; so that we may not measure the brightness of God by the irradiation of the sun which appears to us.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -367,6 +533,44 @@
       ]
     },
     {
+      "id": "james-2-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "James 2:13",
+      "strength": "some interpreters",
+      "short": "For whom mercy triumphs is left unsaid",
+      "about": "Judgment will be without mercy for anyone who has shown none. Then James says, “Mercy triumphs over judgment”, and does not say for whom. It can be filled out from the sentence before: for the one who has shown mercy.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a whole clause",
+        "ref": "James 2:13",
+        "words": "Mercy triumphs over judgment",
+        "means": "for whom is left unsaid; it can be filled out as for the one who has shown mercy"
+      },
+      "original": {
+        "note": "In Greek the saying has only the words for triumph, mercy and judgment. No word says for whom mercy triumphs.",
+        "strong": [
+          "G2620",
+          "G1656",
+          "G2920"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, when a whole clause is omitted in a connected passage. After “judgment” he supplies words in brackets to say for whom this is: the one who has showed mercy.",
+      "limit": "This is one reading. It does not say that anyone earns acquittal from God by showing mercy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 2:13",
+          "at": "Ellipsis: When a Whole Clause is omitted in a Connected Passage, pp. 54-55",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/54/mode/1up",
+          "quote": "“For he shall have judgment without mercy, that hath showed no mercy; and mercy rejoiceth against judgment [to him that hath showed mercy].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-2-14-question",
       "kind": "figure",
       "form": "question",
@@ -407,6 +611,54 @@
           "quote": "Can that faith, which is without works, save him? Surely not.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "james-2-14-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "James 2:14-16",
+      "strength": "commonly held",
+      "short": "The same question at the start and at the end",
+      "about": "The passage begins and ends with the same question. James asks what good it is to claim faith without deeds, tells of a needy brother or sister sent away with nothing but kind words, and asks again what good that is. The kind words help no one, and neither does a faith that is only claimed.",
+      "lines": [
+        {
+          "ref": "James 2:14",
+          "words": "What good is it, my brothers,",
+          "key": "What good is"
+        },
+        {
+          "ref": "James 2:16",
+          "words": "what good is that?",
+          "key": "what good is"
+        }
+      ],
+      "original": {
+        "note": "In James's Greek, the question is the same three words both times, Ti to ophelos, asking what the profit is.",
+        "strong": [
+          "G5101",
+          "G3786"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Epanadiplosis, or Encircling: the passage begins and ends with the same words. A. R. Fausset (Jamieson, Fausset and Brown) says James concludes with the same question as at the beginning, for kind professions without deeds profit neither the needy nor the one who makes them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 2:14-16",
+          "at": "Epanadiplosis, or Encircling, pp. 249-250",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/249/mode/1up",
+          "quote": "The passage begins and ends with the words, “ What doth it profit. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "James 2:16",
+          "quote": "what doth it profit--concluding with the same question as at the beginning, Jam 2:14 . Just retribution: kind professions unaccompanied with corresponding acts, as they are of no \"profit\" to the needy object of them, so are of no profit to the professor himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -640,6 +892,51 @@
       ]
     },
     {
+      "id": "james-4-2-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 4:2",
+      "strength": "commonly held",
+      "short": "From craving, to killing, to open fighting",
+      "about": "The three charges climb. First comes craving, one person's desire for a thing; then killing and coveting, one person against another; then quarrels and fights, many against many. It may be the same thought coming back each time with more force.",
+      "lines": [
+        {
+          "ref": "James 4:2",
+          "words": "You crave what you do not have;",
+          "key": "crave"
+        },
+        {
+          "ref": "James 4:2",
+          "words": "you kill and covet, but are unable to obtain it.",
+          "key": "kill and covet"
+        },
+        {
+          "ref": "James 4:2",
+          "words": "You quarrel and fight.",
+          "key": "quarrel and fight"
+        }
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) finds a climax: the individual lust for an object, then the feeling and action of individuals against individuals, then the action of many against many. J. A. Bengel (Gnomon) says the thought is repeated with increased force: killing and envy are of individuals against individuals, fighting and war of many against many.",
+      "limit": "Writers differ on whether “kill” is meant literally here or of murderous hatred and envy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "James 4:2",
+          "quote": "There is a climax: \"Ye desire,\" the individual lust for an object; \"ye kill and envy,\" the feeling and action of individuals against individuals; \"ye fight and war,\" the action of many against many.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "James 4:2",
+          "quote": "whereby the sentiment is repeated with increased force. ... ye kill and envy, with the action and disposition of individuals against individuals ... ye fight and war, with the action of many against many.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/4.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-4-6-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -763,6 +1060,102 @@
       ]
     },
     {
+      "id": "james-5-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "James 5:3",
+      "refs": [
+        "Romans 2:5"
+      ],
+      "strength": "widely agreed",
+      "short": "What they stored up can be read as wrath",
+      "about": "James tells the rich they have hoarded treasure in the last days. The original has one word for this, to treasure up, and does not name what. The plain sense is their wealth. It can also be filled out as wrath: they were storing up God’s wrath, as in Romans 2:5.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the object, after the verb",
+        "ref": "James 5:3",
+        "words": "hoarded treasure",
+        "means": "in the original, what was treasured up is left unsaid; it can be filled out as wrath"
+      },
+      "original": {
+        "note": "In Greek “hoarded treasure” is a single word, thēsaurizō, to treasure up. No other word names what was treasured up.",
+        "strong": [
+          "G2343"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, the omission of the object, and says we may supply “wrath”, as in Romans 2:5. John Calvin gives two explanations and embraces the second, that they heap together the wrath and curse of God. A. R. Fausset (Jamieson, Fausset and Brown) says they heaped together not treasures, as they suppose, but wrath.",
+      "limit": "This is one reading. Another is that the rich are never satisfied and wear themselves out heaping up enough to last to the end of the world.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:3",
+          "at": "Ellipsis: The Omission of the Object or Accusative, etc., after the verb, p. 17",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/17/mode/1up",
+          "quote": "θησαυρίζω (theesaurizo) means simply to treasure up. In Rom 2:5, we have the expression “treasurest up wrath.” So here, there is the Ellipsis of what is treasured up. We may supply “wrath” here. “Ye have treasured up [wrath] for the last days,” or in last (or final) days, i.e., days of extremity.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "James 5:3",
+          "quote": "These words may also admit of two explanations: — that the rich, as they would always live, are never satisfied, but weary themselves in heaping together what may be sufficient to the end of the world, — or, that they heap together the wrath and curse of God for the last day; and this second view I embrace.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "James 5:3",
+          "quote": "Ye have heaped together, not treasures as ye suppose (compare Luk 12:19), but wrath against the last days, namely, the coming judgment of the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-5-4-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "James 5:4",
+      "strength": "widely agreed",
+      "short": "The Lord's “ears”: He hears those who are wronged",
+      "about": "James says the cries of the cheated harvesters have reached the Lord's ears. Ears are a human part, spoken of God so that we can understand Him. The words tell us that He hears the cry of those who are wronged, and that the wrong done to them will not go unpunished.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "James 5:4",
+        "words": "the ears of the Lord",
+        "means": "that God hears the cry of those who are wronged and will not leave the wrong unpunished"
+      },
+      "evidence": "E. W. Bullinger lists the verse where ears are attributed to God. John Calvin says James adds that the cries of the poor come to God's ears so that we may know the wrong done to them will not go unpunished. Albert Barnes says that God hears the reapers, will attend to their cry and will avenge them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:4",
+          "at": "Anthropopatheia, or Condescension, p. 875",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/875/mode/1up",
+          "quote": "Ears are attributed to God. ... Jas 5:4. -“The cries of them which have reaped are entered into the ears of the Lord of sabaoth.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "James 5:4",
+          "quote": "We ought to notice what he adds, that the cries of the poor come to the ears of God, so that we may know that the wrong done to them shall not be unpunished.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "James 5:4",
+          "quote": "And the cries of them which have reaped are entered into the ears of the Lord of sabaoth - That is, he hears them, and he will attend to their cry. ... they go and appeal to that God who will regard their cry, and avenge them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-5-6-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -805,6 +1198,103 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/148/mode/1up",
           "quote": "Here the translators have inserted “ and ” twice in italics, utterly destroying the figure and hiding the conclusion. “Ye have condemned, -ye have killed the just [ One ]; -He doth not resist you. Be patient therefore, brethren, unto the coming of the Lord.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-5-13-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "James 5:13-14",
+      "strength": "some interpreters",
+      "short": "Suffering, cheerful, sick: three questions alike",
+      "about": "Three questions in a row begin alike, and each is answered at once with what to do. The one who suffers should pray, the cheerful one should sing praises, and the sick one should call the elders to pray over him. The repeated question sets prayer in trouble beside praise in gladness.",
+      "lines": [
+        {
+          "ref": "James 5:13",
+          "words": "Is any one of you suffering?",
+          "key": "Is any one"
+        },
+        {
+          "ref": "James 5:13",
+          "words": "Is anyone cheerful?",
+          "key": "Is anyone"
+        },
+        {
+          "ref": "James 5:14",
+          "words": "Is any one of you sick?",
+          "key": "Is any one"
+        }
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Anaphora, like sentence-beginnings. He points to the question “Is any?” (he counts it twice, but quotes all three questions with their answers), and says prayer and praise are contrasted here.",
+      "limit": "In Greek each question opens with its own verb and the word for “anyone” comes second, so the likeness there is in the shape of the questions, not in their first word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:13-14",
+          "at": "Anaphora, or Like Sentence-Beginnings, p. 205",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/205/mode/1up",
+          "quote": "Twice we have the question “ Is any? ” “ Is any among you afflicted? Let him pray. Is any merry? Let him sing psalms. Is any sick among you? Let him call,” etc. Here are contrasted prayer and praise",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-5-17-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "James 5:17",
+      "strength": "widely agreed",
+      "short": "“Prayed earnestly”: in Greek, prayed with prayer",
+      "about": "Where the BSB says that Elijah “prayed earnestly,” the Greek says that he prayed with prayer. The noun and the verb come from one root and stand side by side. It is a Hebrew way of speaking, and it means that he prayed fervently.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "a verb with its own noun",
+        "ref": "James 5:17",
+        "words": "prayed earnestly",
+        "means": "in Greek, he prayed with prayer: he prayed fervently and intensely"
+      },
+      "original": {
+        "note": "In Greek the noun proseuche, prayer, stands beside the verb proseuxato, he prayed.",
+        "strong": [
+          "G4335",
+          "G4336"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs joined to their own noun, and calls praying earnestly a beautiful rendering of the figure. Clarke, Barnes and Fausset (Jamieson, Fausset and Brown) each give the Greek as praying with prayer, and call it a Hebraism for praying fervently, earnestly or intensely.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:17",
+          "at": "Polyptoton, or Many Inflections, p. 279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/279/mode/1up",
+          "quote": "“He prayed earnestly.” This is the beautiful rendering of the figure προσευχῇ προσηύξατο (proseuchee proseeuxato) with prayer he prayed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "James 5:17",
+          "quote": "He prayed with prayer; a Hebraism for, he prayed fervently.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "James 5:17",
+          "quote": "And he prayed earnestly - Greek, \"He prayed with prayer\" - a Hebraism, to denote that he prayed earnestly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "James 5:17",
+          "quote": "prayed earnestly--literally, \"prayed with prayer\": Hebraism for prayed intensely.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

@@ -1,6 +1,90 @@
 {
   "notes": [
     {
+      "id": "2-thessalonians-1-5-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Thessalonians 1:5",
+      "strength": "commonly held",
+      "short": "“All this is” fills a gap Paul's Greek leaves open",
+      "about": "The verse calls something clear evidence of God's righteous judgment. Paul's Greek has no words to join “evidence” to what goes before. The BSB puts in “All this is”; “which” or “being” could be supplied. On one reading it points to the whole sentence before; on another, to the believers' enduring.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Thessalonians 1:5",
+        "words": "All this is",
+        "means": "the joining words are left out: on one reading they point back to the whole sentence before, on another to the believers' enduring"
+      },
+      "refs": [
+        "2 Thessalonians 1:4"
+      ],
+      "original": {
+        "note": "In Paul's Greek the verse begins with endeigma, a token or proof. No word before it stands for “all this is”.",
+        "strong": [
+          "G1730"
+        ]
+      },
+      "evidence": "Albert Barnes says the word “which” is supplied by the translators, that a relative must be supplied here, and that it probably refers to the whole sentence before. J. A. Bengel supplies the Greek word ὄν, “being”: it being a token. He takes the proof to be the fact of their enduring, in verse 4.",
+      "limit": "Others take it to point back to their persecutions and troubles.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Thessalonians 1:5",
+          "quote": "The word \"which\" is supplied by our translators ... It is evident that a relative must be supplied here, as our translators have done, but there has been a difference of view as to what it refers. Some suppose that it is to \"patience,\" others to \"persecutions and tribulations,\" and others to the \"whole sentence\" preceding. The latter is probably the true construction",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "2 Thessalonians 1:5",
+          "quote": "Ἔνδειγμα) namely, ὄν [It being a token, etc.] The Accusative absolute; comp. Acts 26:3, note. The fact of your ἀνέχεσθαι, enduring, 2 Thessalonians 1:4, is a proof or token.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/2_thessalonians/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-1-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Thessalonians 1:9",
+      "strength": "some interpreters",
+      "short": "“Separated”: a word the Greek leaves out",
+      "about": "Paul says that those who do not know God will suffer eternal destruction, “separated from the presence of the Lord.” Paul's Greek has only “from,” with no word for being separated or sent away. It can be filled out as: driven out from the presence of the Lord.",
+      "refs": [
+        "2 Thessalonians 1:8"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When the participle is wanting",
+        "ref": "2 Thessalonians 1:9",
+        "words": "separated",
+        "means": "driven out: the Greek has only “from,” and a word for being sent away can be understood"
+      },
+      "original": {
+        "note": "In Paul's Greek, the verse goes straight from “eternal destruction” to “from the presence of the Lord,” with no word for “separated” between them.",
+        "strong": [
+          "G3639",
+          "G0575",
+          "G4383"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse where the participle is wanting, and supplies “driven out” between the everlasting destruction and the presence of the Lord.",
+      "limit": "“From” can also be read as saying where the punishment comes from: the presence of the Lord Himself. This note gives one reading and does not settle the question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Thessalonians 1:9",
+          "at": "Ellipsis, When the Participle is wanting, pp. 47-48",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/47/mode/1up",
+          "quote": "“Who shall be punished with everlasting destruction [ driven out ] from the presence of the Lord.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-thessalonians-1-11-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -34,6 +118,41 @@
           "quote": "that he would account you worthy of this calling That is, would make you meet for the glory to which you are called; see Eph 4:4",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-1-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Thessalonians 1:11",
+      "strength": "some interpreters",
+      "short": "“Every” is said once and may cover two things",
+      "about": "Paul prays that God will fulfill “your every good desire and work of faith.” The word “every” is said once, with the good desire. On one reading it is to be understood again with the second part: every work of faith, that is, faith shown by what it does.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Thessalonians 1:11",
+        "words": "work of faith",
+        "means": "every work of faith: the “every” said with the good desire may be understood again here"
+      },
+      "original": {
+        "note": "In Paul's Greek, “every” stands before the good desire, and “work of faith” follows with neither “every” nor “the” before it.",
+        "strong": [
+          "G3956",
+          "G2041",
+          "G4102"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) notes that the Greek has no article before “work of faith,” says to supply “all” from the previous clause, and explains the phrase as faith manifested by work.",
+      "limit": "This is one reading of the wording: the verse itself does not say “every” a second time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Thessalonians 1:11",
+          "quote": "\"The work of faith\"; Greek, (no article; supply from the previous clause all) work of faith\"; faith manifested by work, which is its perfected development",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -84,6 +203,140 @@
           "quote": "Neither by spirit By pretence of some revelation from the Spirit of God; nor by words Some declaration pretended to have been uttered by me",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Thessalonians 2:3",
+      "strength": "commonly held",
+      "short": "“It will not come”: words left unsaid",
+      "about": "Paul warns that the Day of the Lord “will not come until the rebellion occurs.” Paul's Greek leaves out the first half and says only: unless the rebellion comes first. What will not come is understood from the verse before. This silence may show reverent care.",
+      "refs": [
+        "2 Thessalonians 2:2"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When a whole clause is omitted",
+        "ref": "2 Thessalonians 2:3",
+        "words": "it will not come",
+        "means": "the Day of the Lord will not come: this is left unsaid and is understood from the verse before"
+      },
+      "original": {
+        "note": "In Paul's Greek, the warning is followed only by: for unless the rebellion comes first. No words there say what will not come.",
+        "strong": [
+          "G1437",
+          "G2064",
+          "G0646"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse where the first member of a clause is omitted, calls it an Ellipsis, and supplies the day of the Lord from the preceding verse. J. A. Bengel says to supply from what goes before that it does not come to pass, that is, that day shall not come, and says this ellipsis shows pious, reverent caution.",
+      "limit": "This note does not say what the rebellion is or when it comes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Thessalonians 2:3",
+          "at": "Ellipsis, When the first member of a clause is omitted, p. 52",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/52/mode/1up",
+          "quote": "fills up the Ellipsis of the prior member, by the words “ it will not be ,” ... What is referred to is the day of the Lord, ... mentioned in the preceding verse. “Let no man deceive you by any means: for [ the day of the Lord shall not come ] except there come the falling away first:”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "2 Thessalonians 2:3",
+          "quote": "Supply from what goes before, the negative particle with the substantive verb, it does not come to pass (that day shall not come), unless, etc. But this ellipsis shows εὐλάβεια, pious, reverent caution.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/2_thessalonians/2.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-2-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Thessalonians 2:7",
+      "strength": "commonly held",
+      "short": "“Will continue”: words the Greek leaves out",
+      "about": "The one who now restrains lawlessness “will continue until he is taken out of the way.” Paul's Greek has no word for “will continue.” On one reading it means that he goes on holding back; on another, that lawlessness works in secret only until he is gone.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "2 Thessalonians 2:7",
+        "words": "will continue",
+        "means": "words left unsaid and to be understood: on one reading, that he goes on holding back"
+      },
+      "original": {
+        "note": "In Paul's Greek, the line runs: only the one now restraining, until he is out of the way. No word for “will continue” stands there.",
+        "strong": [
+          "G3441",
+          "G2722",
+          "G2193"
+        ]
+      },
+      "evidence": "J. A. Bengel calls what is said of the one holding back elliptical, and supplies that he holds back, or continues to be in the way. A. R. Fausset (Jamieson, Fausset and Brown) says the words “will let” in his English Bible are not in the Greek, and takes it that the secret working of iniquity goes on only until the one who withholds is taken out of the way.",
+      "limit": "The verse does not name the one who restrains, and this note does not say who he is.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "2 Thessalonians 2:7",
+          "quote": "The subject is, he, who now holdeth back ['letteth']: the predicate is elliptical, holdeth back, or continues to be in the way, till he be taken out of the way or ceases to exist",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/2_thessalonians/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Thessalonians 2:7",
+          "quote": "only he who now letteth will let--The italicized words are not in the Greek. Therefore, translate rather, \"only (that is, the continuance of the MYSTERY of iniquity-working will be only) until he who now withholdeth ... be taken out of the way.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-2-10-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "2 Thessalonians 2:10-11",
+      "strength": "some interpreters",
+      "short": "Truth refused, delusion sent, the lie believed",
+      "about": "Three steps follow one another. First people refuse the love of the truth; then God, in judgment, gives them over to a powerful delusion; then they settle into believing the lie. The order can be read as a dreadful climb, each step worse than the last, that begins with their own refusal.",
+      "lines": [
+        {
+          "ref": "2 Thessalonians 2:10",
+          "words": "they refused the love of the truth",
+          "key": "refused"
+        },
+        {
+          "ref": "2 Thessalonians 2:11",
+          "words": "God will send them a powerful delusion",
+          "key": "delusion"
+        },
+        {
+          "ref": "2 Thessalonians 2:11",
+          "words": "so that they believe the lie",
+          "key": "lie"
+        }
+      ],
+      "pairs": [
+        [
+          "truth",
+          "lie"
+        ]
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) sets out the three steps in order, casting off the love of the truth, being given up by God to Satan's delusions, and settling down into believing the lie, and calls them an awful climax.",
+      "limit": "The note follows the order of the steps. It does not settle how God sends the delusion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Thessalonians 2:11",
+          "quote": "God judicially sends hardness of heart on those who have rejected the truth, and gives them up in righteous judgment to Satan's delusions ... They first cast off the love of the truth, then God gives them up to Satan's delusions, then they settle down into \"believing the lie\": an awful climax",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

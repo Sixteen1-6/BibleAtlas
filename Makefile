@@ -1,6 +1,6 @@
 ATLAS := cargo run --release -q -p atlas-cli --
 
-.PHONY: all data fetch build-data verify wasm install web dev serve test clean
+.PHONY: all data fetch build-data verify wasm install web dev serve mcp test clean
 
 ## Everything: download sources, build and verify data, build the engine and the site.
 all: data wasm web
@@ -36,9 +36,13 @@ dev: install
 serve:
 	node server/serve.mjs
 
+## Build and test the read-only MCP server (mcp/README.md). Needs `make data` and `make wasm` first.
+mcp:
+	cd mcp && npm ci && npm test
+
 test:
 	cargo test --workspace
 	cd web && npm run typecheck
 
 clean:
-	rm -rf target web/dist web/public/data web/src/engine/atlas.wasm
+	rm -rf target web/dist mcp/dist web/public/data web/src/engine/atlas.wasm

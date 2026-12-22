@@ -37,6 +37,41 @@
       ]
     },
     {
+      "id": "daniel-1-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 1:15",
+      "strength": "some interpreters",
+      "short": "“Better nourished”: the Hebrew does not say who",
+      "about": "After ten days Daniel and his friends looked healthier and better nourished than the rest. The Hebrew says that “their appearance” looked good, then says “fat of flesh” with no word for who. The word “their” can supply it: they were well nourished.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Daniel 1:15",
+        "words": "better nourished",
+        "means": "“they” is left out before these words in the Hebrew: they were well nourished in flesh"
+      },
+      "original": {
+        "note": "In Hebrew it is “their appearance” (mareh) that looks good. The next words, “fat of flesh” (bari, basar), have no word for they beside them.",
+        "strong": [
+          "H4758",
+          "H1277",
+          "H1320"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the words for well nourished in flesh are united to the ending that means their, on the word for appearance, and that the pronoun is easily supplied from it in thought.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 1:15",
+          "quote": "בּשׂר בּריאי, fat, well nourished in flesh, is grammatically united to the suffix of מראיהם, from which the pronoun is easily supplied in thought.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB does not show the gap. Its one “they” covers both parts: “they looked healthier and better nourished”."
+    },
+    {
       "id": "daniel-2-31-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -175,6 +210,54 @@
       ]
     },
     {
+      "id": "daniel-2-37-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Daniel 2:37",
+      "strength": "widely agreed",
+      "short": "“King of kings”: a king set above all others",
+      "about": "Daniel calls Nebuchadnezzar “the king of kings,” the same word for one king and then for many. The title sets him above other kings: it can mean the highest king on earth, or a king with other kings under him. Yet the God of heaven gave him this rule. Revelation gives Christ the same title.",
+      "refs": [
+        "Ezekiel 26:7",
+        "Revelation 17:14",
+        "Revelation 19:16"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Noun repeated in different numbers",
+        "ref": "Daniel 2:37",
+        "words": "king of kings",
+        "means": "the most mighty king, the highest on earth, or a king with other kings under him"
+      },
+      "evidence": "E. W. Bullinger lists it among nouns repeated in singular and plural: the most mighty king. Albert Barnes (Barnes' Notes) calls it a Hebrew idiom for a supreme monarch, or one with other kings under him, and says it is given above all to the Son of God. Matthew Henry offers a monarch over many kings, or the highest king on earth, as a servant of servants is the lowest servant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 2:37",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "“ A king of kings ”: i.e. , the most mighty king.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 2:37",
+          "quote": "The phrase \"king of kings\" is a Hebraism, to denote a supreme monarch, or one who has other kings under him as tributary ... As such it is applied by way of eminence to the Son of God, in Rev 17:14; Rev 19:16. As here used, it means that Nebuchadnezzar ruled over tributary kings and princes, or that he was the most eminent of the kings of the earth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 2:31-45",
+          "quote": "Thou, O king! art (or rather, shalt be) a king of kings, a universal monarch, to whom many kings and kingdoms shall be tributaries; or, Thou art the highest of kings on earth at this time (as a servant of servants is the meanest servant); thou dost outshine all other kings.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-2-46-type",
       "kind": "figure",
       "form": "type",
@@ -202,6 +285,57 @@
           "on": "Daniel 2:46",
           "quote": "fell upon . . . face, and worshipped Daniel--worshipping God in the person of Daniel. Symbolical of the future prostration of the world power before Messiah and His kingdom ( Phi 2:10 ).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-2-47-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Daniel 2:47",
+      "strength": "widely agreed",
+      "short": "“God of gods”: the God above all others",
+      "about": "The king of Babylon says one word in two forms, first of one and then of many: “the God of gods.” Set beside itself, the word lifts the One above all the rest. The king is saying that the God of Daniel is the highest and mightiest there is.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated in different numbers",
+        "ref": "Daniel 2:47",
+        "words": "God of gods",
+        "means": "the highest and mightiest God, above all that are called gods"
+      },
+      "evidence": "E. W. Bullinger lists the phrase as Polyptoton, a noun repeated in another number, for the most mighty God. Albert Barnes (Barnes' Notes) reads it as superior to all other gods, supreme over all. C. F. Keil (Keil and Delitzsch) reads the highest or most exalted of the gods. Matthew Henry reads a God like no other, above all gods in dignity and rule.",
+      "limit": "The writers differ on how much the king meant. Some take him to confess the one true God; another says he still believed in many gods and only ranked this One the highest.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 2:47",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "“ God of gods ”: i.e., the great, living, or true God. The most mighty God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 2:47",
+          "quote": "That your God is a God of gods - Is superior to all other gods; is supreme over all. ... The idea is, that whatever subordinate beings there may be, He is supreme.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 2:47",
+          "quote": "He did not recognise the God of the Jews as the only, or the alone true God, but only as God of gods, as the highest or the most exalted of the gods, who excelled the other gods in might and in wisdom, and was a Lord of kings",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 2:46-49",
+          "quote": "He readily acknowledged the God of Daniel to be the great God, the true God, the only living and true God. ... Of a truth your God is a God of gods, such a God as there is no other, above all gods in dignity, over all gods in dominion.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -337,6 +471,36 @@
           "quote": "He saw a stately flourishing tree, remarkable above all the trees of the wood. This tree was planted in the midst of the earth ... fitly representing him who reigned in Babylon, which was about the midst of the then known world. His dignity and eminency above all his neighbours were signified by the height of this tree",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "daniel-4-17-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Daniel 4:17",
+      "strength": "some interpreters",
+      "short": "May picture God as consulting the watchers",
+      "about": "The sentence on the king is called the decree of the watchers. This can be read as God spoken of in human terms, as if He took counsel with the angels, to show how solemn the sentence is. He does not need their counsel: Daniel calls it “the decree that the Most High has issued” (Daniel 4:24).",
+      "refs": [
+        "Daniel 4:24"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Daniel 4:17",
+        "words": "the decree of the watchers",
+        "means": "what God determined, told as if He had consulted the angels who serve in carrying out His counsels"
+      },
+      "evidence": "Matthew Henry says the great God does not need the counsel or concurrence of the angels in anything He determines or does. But as He uses their ministration in executing His counsels, He is sometimes represented, after the manner of men, as if He consulted them; so it denotes the solemnity of this sentence.",
+      "limit": "This is one reading. The line names the watchers, not God, and it can also be taken plainly, of angels who give their assent to what God has decreed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Daniel 4:4-18",
+          "quote": "It is by the decree of the watchers; not that the great God needs the counsel or concurrence of the angels in any thing he determines or does, but, as he uses their ministration in executing his counsels, so he is sometimes represented, after the manner of men, as if he consulted them. ... So it denotes the solemnity of this sentence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -947,6 +1111,75 @@
       ]
     },
     {
+      "id": "daniel-8-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 8:11",
+      "strength": "some interpreters",
+      "short": "“Daily sacrifice” is just “the continual” in Hebrew",
+      "about": "The horn takes away the sacrifice offered every day in the temple. The Hebrew names it with one word, “the continual”, and does not say the continual what. The word “sacrifice” can be filled in: the one offered there each morning and evening.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Daniel 8:11",
+        "words": "sacrifice",
+        "means": "the word is left out in the Hebrew, which says only “the continual”: the daily sacrifice in the temple can be understood"
+      },
+      "original": {
+        "note": "In Hebrew the word is tamid, “continual” or “constant”, with “the” before it. No word for a sacrifice stands beside it.",
+        "strong": [
+          "H8548"
+        ]
+      },
+      "evidence": "Albert Barnes explains the words of the sacrifice offered daily in the temple, morning and evening. He says that the word sacrifice is supplied by the translators and that the Hebrew word properly means continuance, and then what is constant, as a sacrifice or service daily occurring.",
+      "limit": "The Hebrew word by itself could cover other daily service as well as the sacrifice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Daniel 8:11",
+          "quote": "The sacrifice that was offered daily in the temple, morning and evening, was suspended. ... The word which is rendered \"daily sacrifice\" - the word \"sacrifice\" being supplied by the translators ... means, properly, continuance ... and then what is continuous or constant - as a sacrifice or service daily occurring.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-8-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 8:12",
+      "strength": "some interpreters",
+      "short": "The Hebrew does not name the horn that flings truth",
+      "about": "The horn flings truth to the ground and succeeds. In the Hebrew of this verse the horn is not named at all: the words say only that “it” flings truth down, acts and succeeds. Who does this can be filled in from the verses before, which tell of the little horn.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Daniel 8:12",
+        "words": "it flung",
+        "means": "the horn flung truth down: the horn is left unnamed in the Hebrew here and is understood from what comes before"
+      },
+      "refs": [
+        "Daniel 8:9"
+      ],
+      "original": {
+        "note": "In Hebrew the word is shalak, “throw down”, and its form shows only that “it” does so. The word for horn does not stand in this verse.",
+        "strong": [
+          "H7993"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the horn is easily supplied from the foregoing context as the subject of the verbs in the second half of the verse, and gives the thought: thus must the horn throw the truth to the ground, and he shall succeed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 8:12",
+          "quote": "To the verbs of the second half of the verse קרן (horn) is easily supplied from the foregoing context as the subject; and the passage closes with the thought: thus must the horn throw the truth to the ground, and he shall succeed in this.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB does name the horn in the first half of this verse (“given over to the horn”), where the Hebrew has no word for it. At the gap itself the BSB has only “it”."
+    },
+    {
       "id": "daniel-8-14-type",
       "kind": "figure",
       "form": "type",
@@ -972,6 +1205,43 @@
           "source": "keil-delitzsch",
           "on": "Daniel 8:14",
           "quote": "the great tribulation of the end, the duration of which God the Lord indeed determined accurately and firmly beforehand, but according to a measure of time whose extent men cannot calculate in advance. In this respect the designation of the time of the affliction ... becomes a type for the duration of the oppression of the last enemy of the church of the Lord at the end of the days.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-8-25-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Daniel 8:25",
+      "strength": "commonly held",
+      "short": "“Prince of princes”: the Prince above all others",
+      "about": "The proud king of this vision rises even against “the Prince of princes.” One word is said in two forms, first of one and then of many, to set this Prince above every other. The title can be read as God Himself, the ruler over all the kings of the earth.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated in different numbers",
+        "ref": "Daniel 8:25",
+        "words": "Prince of princes",
+        "means": "the most powerful Prince, above every other ruler"
+      },
+      "evidence": "E. W. Bullinger lists the phrase as Polyptoton, a noun repeated in another number, for the most powerful Prince. Albert Barnes (Barnes' Notes) reads it as God, the ruler over the kings of the earth.",
+      "limit": "The verse does not itself say who this Prince is.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 8:25",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "“ The Prince of princes ”: i.e., the most powerful Prince.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 8:25",
+          "quote": "He shall also stand up against the Prince of princes - Notes, Dan 8:11 . Against God, the ruler over the kings of the earth.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1044,6 +1314,73 @@
           "on": "Daniel 9:4",
           "quote": "Daniel takes his countrymen's place of confession of sin, identifying himself with them, and, as their representative and intercessory priest, \"accepts the punishment of their iniquity.\" Thus he typifies Messiah, the Sin-bearer and great Intercessor.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-9-5-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Daniel 9:5",
+      "strength": "widely agreed",
+      "short": "Sinned, rebelled, turned away: a climbing confession",
+      "about": "Daniel's confession can be read as a climb: from sinning and doing wrong, through acting wickedly, to open rebellion and turning away from God's commands. So many words for sin may be meant to stir Daniel and all the people to repent.",
+      "lines": [
+        {
+          "ref": "Daniel 9:5",
+          "words": "we have sinned"
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "and done wrong."
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "We have acted wickedly"
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "and rebelled."
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "We have turned away from Your commandments and ordinances."
+        }
+      ],
+      "refs": [
+        "1 Kings 8:47"
+      ],
+      "original": {
+        "note": "In Hebrew the word for acting wickedly, rasha, may be a stronger word than the one for sinning, chata.",
+        "strong": [
+          "H7561",
+          "H2398"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words a climax, from erring in ignorance to open, stubborn rebellion. Joseph Benson sees a kind of gradation, from sins in general up to rebellion and apostasy. John Calvin says the word for acting wickedly is stronger than the word for sinning, and that so many words are meant to stir Daniel and all the people to repent.",
+      "limit": "Others stress only that the varied words together mean the people had sinned in every way, or see a different kind of sin in each word. The first three words are also in the confession Solomon's prayer foresaw for the exiles (1 Kings 8:47).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Daniel 9:5",
+          "quote": "sinned . . . committed iniquity . . . done wickedly . . . rebelled--a climax. Erred in ignorance . . . sinned by infirmity . . . habitually and wilfully done wickedness . . . as open and obstinate rebels set ourselves against God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 9:5",
+          "quote": "There seems to be a kind of gradation in the prophet's confessions here, beginning with sins in general, and rising to rebellion and apostacy.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Daniel 9:5",
+          "quote": "We, therefore, have sinned; then we have done wickedly; afterwards we have acted impiously; for רשע, reshegn, is stronger than חטא, cheta. ... Whence this copiousness of expression, unless Daniel wished to stimulate himself and the whole people to penitence?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1189,6 +1526,43 @@
       ]
     },
     {
+      "id": "daniel-11-3-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Daniel 11:3",
+      "strength": "some interpreters",
+      "short": "“Rule with great authority”: a rule of vast reach",
+      "about": "The BSB says this king “will rule with great authority.” In Hebrew the verb and its noun come from one root, so the line says that he will rule with a great rule. Naming his rule twice over can tell how vast his dominion would be.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Daniel 11:3",
+        "words": "rule with great authority",
+        "means": "he will have a vast dominion"
+      },
+      "original": {
+        "note": "In Hebrew the verb and its noun share one root: he will “rule a rule,” and a great one.",
+        "strong": [
+          "H4910",
+          "H4474"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse as Polyptoton, among the verbs joined with a noun of their own root. He words it as ruling with a great rule and explains that the king will have a vast dominion.",
+      "limit": "The verse does not name the king. This note is only on how his rule is described.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 11:3",
+          "at": "Polyptoton, Verbs with cognate noun, p. 277",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/277/mode/1up",
+          "quote": "“A mighty King shall stand up that shall rule with a great rule ”; i.e., have a vast dominion.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-11-5-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1232,6 +1606,87 @@
       ]
     },
     {
+      "id": "daniel-11-13-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Daniel 11:13",
+      "strength": "commonly held",
+      "short": "“He will advance”: his coming is certain",
+      "about": "The BSB says that after some years the king of the North “will advance.” In Hebrew the verb is said twice, coming he will come. Saying it twice adds certainty: the king will surely come, and with a great army.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with their Infinitives or Participles",
+        "ref": "Daniel 11:13",
+        "words": "he will advance",
+        "means": "he will surely come; saying the verb twice makes it more certain"
+      },
+      "original": {
+        "note": "In Hebrew the verb “come” is said twice over: coming he will come.",
+        "strong": [
+          "H0935"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse as Polyptoton, among verbs repeated in another form: the Hebrew has coming he shall come, for he shall certainly come. John Calvin reads that he shall surely come, and says the angel seems to use this expression to make it more certain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 11:13",
+          "at": "Polyptoton, Verbs with their Infinitives or Participles, p. 274",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/274/mode/1up",
+          "quote": "“He shall certainly come.” Hebrew, coming he shall come.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Daniel 11:13",
+          "quote": "At the end of the times of the years he shall surely come, that is he shall break forth. The angel seems to use this expression for the sake of increasing its certainty",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-11-28-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 11:28",
+      "strength": "commonly held",
+      "short": "What the king will “do” is left unsaid in Hebrew",
+      "about": "The king of the North sets his heart against the holy covenant, and “he will do damage” before he returns home. The Hebrew says only that he will do, and does not say what. The words just before can fill it in: he carries out what is in his heart against the covenant.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Daniel 11:28",
+        "words": "damage",
+        "means": "the thing done is left unsaid in the Hebrew: he does what he has in his heart against the covenant"
+      },
+      "original": {
+        "note": "In Hebrew the word is asah, “do” or “act”. No word follows it to say what he will do.",
+        "strong": [
+          "H6213"
+        ]
+      },
+      "evidence": "Albert Barnes says that the word exploits is supplied by the translators: the Hebrew is simply that he shall do, that is, he shall accomplish the purpose of his heart on the covenant people. C. F. Keil (Keil and Delitzsch) fills out the same word: he shall do, perform, what his heart thinks, or what he has in his mind against the holy covenant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Daniel 11:28",
+          "quote": "The word \"exploits\" is supplied by the translators. The Hebrew is, simply, \"he shall do;\" that is, he shall accomplish the purpose of his heart on the covenant people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 11:28",
+          "quote": "ועשׂה, and he shall do, perform, that which his heart thinks, or that which he has in his mind against the holy covenant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-11-31-type",
       "kind": "figure",
       "form": "type",
@@ -1265,6 +1720,47 @@
           "source": "keil-delitzsch",
           "on": "Daniel 12:11",
           "quote": "the taking away of the daily sacrifice and the setting up of the idol-abomination by Antiochus Epiphanes shows in a figure how the Antichrist at the time of the end shall take away the worship of the true God ... But this typical relation of the two periods of oppression is clearly set forth in Daniel 11:21-12:3",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-11-32-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 11:32",
+      "strength": "commonly held",
+      "short": "What God’s people will “do” is left unsaid in Hebrew",
+      "about": "Those who know their God will firmly resist the king. The Hebrew says that they will be strong and will do, and does not say what they will do. On one reading it is great deeds in battle; on another, they carry out what they mean to do.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Daniel 11:32",
+        "words": "resist him",
+        "means": "the thing done is left unsaid in the Hebrew: great deeds in battle, or, on another reading, carrying out their design"
+      },
+      "original": {
+        "note": "In Hebrew the verse ends with two words, chazaq, “be strong”, and asah, “do” or “act”. No word follows to say what they will do.",
+        "strong": [
+          "H2388",
+          "H6213"
+        ]
+      },
+      "evidence": "Albert Barnes says that the word exploits is supplied by the translators, but not improperly: they would show great prowess and perform illustrious deeds in battle. C. F. Keil (Keil and Delitzsch) supplies the covenant after the first word, to hold fast to the covenant, and fills out the second as to carry out the design.",
+      "limit": "One reading also fills in a word after “be strong”: they hold fast to the covenant. The BSB shows no gap. For the two Hebrew words, “be strong” and “do”, it has “will firmly resist him”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Daniel 11:32",
+          "quote": "And do exploits - The word \"exploits,\" as in Dan 11:28 , is supplied by the translators, but not improperly. The meaning is, that they would show great prowess, and perform illustrious deeds in battle.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 11:32",
+          "quote": "To יחזיקוּ we are to supply בּבּרית from the context: \"to hold fast to the covenant.\" ועשׂוּ, as Dan 11:17 , Dan 11:28 , Dan 11:30 , to carry out the design.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1348,6 +1844,48 @@
           "source": "jfb",
           "on": "Daniel 11:36",
           "quote": "The wilful king here, though primarily Antiochus, is antitypically and mainly Antichrist ... Antiochus forbade the worship of Jehovah by a decree \"marvellous\" for its wickedness: thus he was a type of Antichrist.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-11-41-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 11:41",
+      "strength": "commonly held",
+      "short": "The Hebrew says only “many”, not many what",
+      "about": "As the king invades, “many countries will fall”. The Hebrew says only that many will fall, and does not say many what. On one reading it means the countries spoken of in the verse before; on another it can be wider: cities, dwellings and institutions.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Daniel 11:41",
+        "words": "countries",
+        "means": "the word is left out in the Hebrew, which says only “many”: countries, or, on another reading, many things such as cities and dwellings"
+      },
+      "refs": [
+        "Daniel 11:40"
+      ],
+      "original": {
+        "note": "In Hebrew the word is rab, “many”, here in the form rabbot. No word for countries stands beside it.",
+        "strong": [
+          "H7227"
+        ]
+      },
+      "evidence": "Albert Barnes says that the word countries is supplied by the translators, and that the Hebrew word may denote many things and might refer to cities, dwellings, institutions. C. F. Keil (Keil and Delitzsch) gives the words as many shall be overthrown, and says that many refers to the Hebrew word in Daniel 11:40 that he renders the countries.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Daniel 11:41",
+          "quote": "The word countries here is supplied by the translators. The Hebrew word רבות rabôth may denote \"many things,\" and might refer to cities, dwellings, institutions, etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 11:41",
+          "quote": "Penetrating into the countries and overflowing them with his host, he comes into the glorious land ... \"And many shall be overthrown.\" רבּות is not neuter, but refers to ארצות, Dan 11:40 .",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1507,6 +2045,42 @@
           "quote": "that are truly godly and righteous, shall shine as the brightness of the firmament ... and especially those shall be thus glorious who are wise to win souls ... such shall shine as the stars ... This seems chiefly to refer to the teachers of divine truth, and especially to those who confirm their doctrine by their sufferings and example: such shall undoubtedly receive a distinguished reward",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Daniel 12:8",
+      "strength": "some interpreters",
+      "short": "Daniel does not say what he failed to understand",
+      "about": "Daniel says that he heard but did not understand. Neither in Hebrew nor in English does he say what it was. It can be filled in from the verse before, where the man dressed in linen gives his answer: Daniel heard that answer but did not understand its meaning.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Daniel 12:8",
+        "words": "did not understand",
+        "means": "what he did not understand is left unsaid: it can be filled in as the meaning of the answer he had just heard"
+      },
+      "refs": [
+        "Daniel 12:7"
+      ],
+      "original": {
+        "note": "In Hebrew the words are shama, “hear”, and bin, “understand”. Neither is followed by a word for the thing heard or understood.",
+        "strong": [
+          "H8085",
+          "H0995"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that with both words, heard and understood not, the object is wanting, because it can easily be supplied from the connection: the meaning of the answer of the man clothed in linen.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 12:8",
+          "quote": "Daniel heard his answer, but he understood it not. To שׁמעתּי, as to אבין לא, the object is wanting, because it can easily be supplied from the connection, namely, the meaning of the answer of the man clothed in linen.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
