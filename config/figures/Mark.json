@@ -1533,6 +1533,40 @@
       ]
     },
     {
+      "id": "mark-13-35-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Mark 13:35-37",
+      "strength": "some interpreters",
+      "short": "“Keep watch” opens the charge and closes it",
+      "about": "The charge begins with “keep watch” and ends with “Keep watch!” Between the two stands the reason: those who hear it do not know when the master of the house will return, and he may come without notice and find them sleeping. The last words give the same command to everyone.",
+      "lines": [
+        {
+          "ref": "Mark 13:35",
+          "words": "Therefore keep watch, because you do not know when the master of the house will return",
+          "key": "keep watch"
+        },
+        {
+          "ref": "Mark 13:37",
+          "words": "And what I say to you, I say to everyone: Keep watch!",
+          "key": "Keep watch"
+        }
+      ],
+      "evidence": "E. W. Bullinger lists these verses under Epanadiplosis, or Encircling, the figure in which the same word or words stand at the beginning and end of a sentence, and gives them with “Watch” as both the first word and the last.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 13:35-37",
+          "at": "Epanadiplosis, or Encircling, pp. 247-248",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/247/mode/1up",
+          "quote": "Epanadiplosis; or, Encircling ... The Repetition of the same Word or Words at the beginning and end of a Sentence ... Watch ye, therefore: for ye know not when the master of the house cometh, at even, or at midnight, or at the cock-crowing, or in the morning: lest coming suddenly he find you sleeping. And what I say unto you I say unto all, Watch.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "mark-14-14-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1915,6 +1949,61 @@
           "quote": "preach the gospel to every creature That is, to all mankind, to every human being, whether Jew or Gentile",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mark-16-19-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Mark 16:19",
+      "strength": "widely agreed",
+      "short": "God’s “right hand”: the highest honor and power",
+      "about": "Jesus sat down at the right hand of God. God is spirit and has no hands as men have (John 4:24), so the words speak of Him in human terms. They say that Jesus, now in heaven, has been raised to the highest honor and given power to rule. Paul tells of the same honor in Ephesians 1:20-22.",
+      "refs": [
+        "John 4:24",
+        "Ephesians 1:20-22"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Mark 16:19",
+        "words": "the right hand of God",
+        "means": "the highest honor and authority, to which Jesus has been raised in heaven"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Anthropopatheia: God’s right hand is used of the place given to Christ, now exalted. Albert Barnes: we are not to suppose that God has hands; the phrase, taken from the way men speak, means He was exalted to honor and power. Matthew Henry: it denotes the sovereign dignity He is advanced to. Joseph Benson: He was invested with the highest dignity and authority.",
+      "limit": "Only the right hand of God is spoken of in human terms here. That Jesus was taken up into heaven is told as plain fact.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 16:19",
+          "at": "Anthropopatheia, Parts and Members of Man: a Right Hand, pp. 880-881",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/880/mode/1up",
+          "quote": "A Right Hand is attributed to God; to denote the highest power, and most Divine authority. ... It is used also of the place accorded to Christ in His human nature as now exalted. ... Mar 16:19",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Mark 16:19",
+          "quote": "We are not to suppose that God has hands, or that Jesus sits in any particular direction from God. This phrase is taken from the manner of speaking among men, and means that he was exalted to honor and power in the heavens.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Mark 16:19",
+          "quote": "he sat at the right hand of God, which denotes the sovereign dignity he is advanced to, and the universal agency he is entrusted with.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Mark 16:19",
+          "quote": "and sat on the right hand of God That is, was invested with the highest dignity and authority, there to reign in all the glory of his mediatorial kingdom",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

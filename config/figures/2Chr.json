@@ -235,6 +235,39 @@
       ]
     },
     {
+      "id": "2-chronicles-7-14-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "2 Chronicles 7:14",
+      "strength": "some interpreters",
+      "short": "“Seek My face”: a call to seek God Himself",
+      "about": "The LORD calls His people to seek His face. A face is a human part spoken of God, who is Spirit (John 4:24). It can be read here as the LORD Himself: His people are to seek Him. Psalm 27:8 speaks of seeking His face in the same way.",
+      "refs": [
+        "John 4:24",
+        "Psalm 27:8"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "2 Chronicles 7:14",
+        "words": "My face",
+        "means": "the LORD Himself"
+      },
+      "evidence": "E. W. Bullinger lists this verse, without further comment, among the places where God's face is used of Jehovah Himself, for emphasis. In the same list he explains the call to seek God's face in Psalm 27:8 as a call to seek God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Chronicles 7:14",
+          "at": "Anthropopatheia, Parts and Members of Man: The Face, pp. 873-874",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/873/mode/1up",
+          "quote": "It is used of Jehovah Himself, for emphasis. ... Psa 27:8. -“Seek ye my face”: i.e., seek me. ... 2Ch 7:14.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-chronicles-9-17-type",
       "kind": "figure",
       "form": "type",
@@ -690,6 +723,54 @@
           "quote": "This figure repeats the word or words in a reverse order, for the purpose of opposing one thing to another, or of contrasting two or more things. ... a There be more with us b than with him; b With him is an arm of flesh, a but with us is the Lord our God.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-36-12-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "2 Chronicles 36:12-16",
+      "strength": "some interpreters",
+      "short": "Sin upon sin, up to mocking God's own messengers",
+      "about": "The sins are told as a climb. The king will not humble himself, he rebels, he hardens his heart; then the leaders of the priests and the people multiply their sins; and at the top they mock God's own messengers. Then His wrath is stirred up “beyond remedy.”",
+      "lines": [
+        {
+          "ref": "2 Chronicles 36:12",
+          "words": "And he did evil in the sight of the LORD his God and did not humble himself before Jeremiah the prophet,",
+          "key": "humble"
+        },
+        {
+          "ref": "2 Chronicles 36:13",
+          "words": "He also rebelled against King Nebuchadnezzar,",
+          "key": "rebelled"
+        },
+        {
+          "ref": "2 Chronicles 36:13",
+          "words": "But Zedekiah stiffened his neck and hardened his heart against turning to the LORD, the God of Israel.",
+          "key": "hardened"
+        },
+        {
+          "ref": "2 Chronicles 36:14",
+          "words": "all the leaders of the priests and the people multiplied their unfaithful deeds,",
+          "key": "multiplied"
+        },
+        {
+          "ref": "2 Chronicles 36:16",
+          "words": "But they mocked the messengers of God, despising His words and scoffing at His prophets,",
+          "key": "mocked"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says verses 12 to 16 do not describe the sins of the king and the people in the order they happened, but portray them in a rhetorical gradation, and that judgment broke upon them when the corruption had reached this height.",
+      "limit": "The climb is in the way the account is told. It does not claim that each sin came later in time than the one before it. The cited writer speaks of the sins as a whole and does not mark off each step.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 36:12-16",
+          "quote": "When the moral corruption had reached this height, judgment broke upon the incorrigible race. As in Ch2 36:12-16 the transgressions of the king and people are not described according to their historical progression, but are portrayed in rhetorical gradation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

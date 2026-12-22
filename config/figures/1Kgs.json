@@ -1532,6 +1532,39 @@
       ]
     },
     {
+      "id": "1-kings-19-13-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "1 Kings 19:13",
+      "strength": "some interpreters",
+      "short": "“What are you doing here”: God asks as men ask",
+      "about": "The LORD asks Elijah why he is there, as a man asks who does not know. But the LORD knows, so the question can be read as God speaking in human terms. In the same way He asked Adam, “Where are you?” (Genesis 3:9), though He knew. He had put this question to Elijah before (1 Kings 19:9).",
+      "refs": [
+        "1 Kings 19:9",
+        "Genesis 3:9"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Human Actions",
+        "ref": "1 Kings 19:13",
+        "words": "What are you doing here, Elijah?",
+        "means": "a question asked as if the LORD did not know, though He does"
+      },
+      "evidence": "E. W. Bullinger lists this question to Elijah under the heading that not knowing, the opposite of knowledge, is attributed to God. Of the first question he lists there, the one to Adam, he says that the Lord knew, and that it was put to make Adam know and realize his changed condition.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 19:13",
+          "at": "Anthropopatheia, Human Actions: Not Knowing, p. 884",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/884/mode/1up",
+          "quote": "Not Knowing, the opposite of knowledge, is attributed to God. ... The Lord knew; but the question is put to make Adam know and realise his changed condition. ... “What doest thou here, Elijah?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-19-18-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1904,6 +1937,52 @@
       ]
     },
     {
+      "id": "1-kings-22-20-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "1 Kings 22:20",
+      "strength": "widely agreed",
+      "short": "The LORD asks for counsel, told in human terms",
+      "about": "In Micaiah's vision the LORD asks who will entice Ahab, as if He sought advice. The words speak of God after the manner of men. He is never at a loss and needs no counselor (Romans 11:34). The scene shows that He had already resolved that Ahab should fall at Ramoth-gilead.",
+      "refs": [
+        "1 Kings 22:19",
+        "1 Kings 22:22",
+        "Romans 11:34"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "1 Kings 22:20",
+        "words": "Who will entice Ahab",
+        "means": "the LORD's settled purpose that Ahab should fall at Ramoth-gilead, told as if He sought advice"
+      },
+      "evidence": "Matthew Henry says the matter is represented after the manner of men: God, who had determined Ahab's fall, is never at a loss and need not consult angels. Joseph Benson calls it a symbolical representation of what the Lord had resolved. Robert Jamieson (Jamieson, Fausset and Brown), following an earlier writer, says God is represented as consulting, as princes do, and that this is not literal.",
+      "limit": "The words do not make God the author of the lie that Ahab's prophets told. His word to the spirit in 1 Kings 22:22 can be read as leave given, not as a command to deceive.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Kings 22:19-23",
+          "quote": "the God of heaven had determined he should fall at Ramoth-Gilead ... This matter is here represented after the manner of men. We are not to imagine that God is ever put upon new counsels, or is ever at a loss for means whereby to effect his purposes, nor that he needs to consult with angels, or any creature, about the methods he should take, nor that he is the author of sin",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 22:20",
+          "quote": "This is not to be understood grossly, as if God were at a loss to find out an expedient to accomplish his own designs ... But this is a symbolical representation, to signify that the Lord resolved to suffer Ahab to be deceived and perish at Ramoth-Gilead",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Kings 22:20-22",
+          "quote": "as earthly princes do nothing of importance without asking the advice of their counsellors, God is represented as consulting about the fate of Ahab. This prophetic language must not be interpreted literally, and the command must be viewed as only a permission to the lying spirit",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-22-24-type",
       "kind": "figure",
       "form": "type",
@@ -1959,6 +2038,46 @@
           "quote": "Commanded - \"Had commanded.\" Ben-hadad delivers his order in the hyperbolical style common in the East. His meaning is, \"Make it your chief object to kill or take the king of Israel.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-22-47-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "1 Kings 22:47",
+      "strength": "some interpreters",
+      "short": "No king in Edom, only a deputy as king",
+      "about": "The word king stands in the opening words of the verse and again in its closing words: there was no king in Edom, and a deputy served as king. The word at both ends closes the short statement like a circle, which may call attention to it.",
+      "lines": [
+        {
+          "ref": "1 Kings 22:47",
+          "words": "And there was no king in Edom;",
+          "key": "king"
+        },
+        {
+          "ref": "1 Kings 22:47",
+          "words": "a deputy served as king.",
+          "key": "king"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the word is melek, “king”: the verse opens with it, joined to “and”, and it is also the last word. The BSB opens with “And there was no king” instead.",
+        "strong": [
+          "H4428"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, where the same word begins and ends a sentence; he words it so that king stands at its start and at its end. He says the figure marks what is said as one complete circle and calls attention to its solemnity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 22:47",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "Epanadiplosis; or, Encircling ... the same word is repeated both at the beginning and at the end of a sentence ... it marks what is said as being comprised in one complete circle, thus calling our attention to its solemnity ... A king there was not in Edom; a deputy was king",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

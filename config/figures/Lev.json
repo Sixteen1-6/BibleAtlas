@@ -91,6 +91,60 @@
       ]
     },
     {
+      "id": "leviticus-1-9-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Leviticus 1:9",
+      "strength": "widely agreed",
+      "short": "“A pleasing aroma”: God accepts the offering",
+      "about": "The burnt offering is called “a pleasing aroma to the LORD,” as if God smelled it with pleasure as people do. The words mean that He is pleased with the sacrifice and accepts it. Genesis 8:21 speaks in the same way, and Ephesians 5:2 calls Christ's gift of Himself a fragrant offering to God.",
+      "refs": [
+        "Genesis 8:21",
+        "Ephesians 5:2"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Human Actions: Smelling",
+        "ref": "Leviticus 1:9",
+        "words": "a pleasing aroma",
+        "means": "God's being pleased with the sacrifice and accepting it"
+      },
+      "original": {
+        "note": "In Hebrew the words can be read as an aroma of rest; Genesis 8:21 has the same two words for the aroma of Noah's offering.",
+        "strong": [
+          "H7381",
+          "H5207"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the phrase an anthropomorphic description of God's satisfaction with the sacrifices, or His gracious acceptance of them. Matthew Henry says burning flesh is unsavoury in itself, but this, as an act of obedience and a type of Christ, was well pleasing to God. E. W. Bullinger lists the verse under Anthropopatheia, among human actions said of God, as smelling.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 1:7-9",
+          "quote": "an anthropomorphic description of the divine satisfaction with the sacrifices offered, or the gracious acceptance of them on the part of God (see Gen 8:21 ), which is used in connection with all the sacrifices",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 1:3-9",
+          "quote": "This is said to be an offering of a sweet savour, or savour of rest, unto the Lord. The burning of flesh is unsavoury in itself; but this, as an act of obedience to a divine command, and a type of Christ, was well pleasing to God ... Christ's offering of himself to God is said to be of a sweet-smelling savour",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 1:9",
+          "at": "Anthropopatheia, Human Actions: Smelling, pp. 883-884",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/883/mode/1up",
+          "quote": "Human Actions are attributed to God. ... Smelling. ... Lev 1:9",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-1-9-type",
       "kind": "figure",
       "form": "type",
@@ -867,6 +921,56 @@
       ]
     },
     {
+      "id": "leviticus-17-10-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Leviticus 17:10",
+      "strength": "widely agreed",
+      "short": "“My face”: God's anger, or God Himself",
+      "about": "God says He will set His face against anyone who eats blood. His face is spoken of here in human terms. On one reading it stands for His anger; on another it means God Himself. Either way the warning is real: God will be against that person and will punish him.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Leviticus 17:10",
+        "words": "My face",
+        "means": "God's anger against the one who eats blood, or, on another reading, God Himself"
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, reads the face as God Himself, said for emphasis. Robert Jamieson (Jamieson, Fausset and Brown) says the face of God is often used in Scripture to denote His anger, and C. D. Ginsburg (Ellicott) that the expression denotes anger. Joseph Benson explains it as God being an enemy to the man and executing vengeance upon him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 17:10",
+          "at": "Anthropopatheia, or Condescension, pp. 873-874",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/873/mode/1up",
+          "quote": "The Face, to signify presence. ... It is used of Jehovah Himself, for emphasis. ... “I will set my face ( i.e. , myself) against that soul.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Leviticus 17:10",
+          "quote": "I will even set my face against that soul that eateth blood, and will cut him off from among his people--The face of God is often used in Scripture to denote His anger",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 17:10",
+          "quote": "I will even set my face against that soul. — That is, make him feel my anger. ... it is clear that the expression “face” denotes anger, which shows itself in the countenance.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 17:10",
+          "quote": "I will set my face I will be an enemy to him, and execute vengeance upon him immediately",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-17-11-type",
       "kind": "figure",
       "form": "type",
@@ -1426,6 +1530,49 @@
       ]
     },
     {
+      "id": "leviticus-23-42-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Leviticus 23:42",
+      "strength": "some interpreters",
+      "short": "Dwelling in booths begins and ends the verse",
+      "about": "The verse begins and ends with dwelling in booths. It opens, “You are to dwell in booths,” and it closes by saying that all the native-born of Israel must do so. The next verse says why: so that their descendants would know that the LORD had Israel dwell in booths when He brought them out of Egypt.",
+      "refs": [
+        "Leviticus 23:43"
+      ],
+      "lines": [
+        {
+          "ref": "Leviticus 23:42",
+          "words": "You are to dwell in booths for seven days.",
+          "key": "in booths"
+        },
+        {
+          "ref": "Leviticus 23:42",
+          "words": "All the native-born of Israel must dwell in booths,",
+          "key": "in booths"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the first word of the verse and the last are the same, basukkot, “in booths.” The BSB opens with “You are to dwell” and then has “in booths.”",
+        "strong": [
+          "H5521"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, which he says the Latins called inclusion, where the first word of the sentence comes again at its end. He renders the verse so that in booths are its first words and its last.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 23:42",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "The Latins called it INCLUSIO, inclusion: either because the first word of the sentence is included at the end, or because of the importance of the matter which is thus included between the two words. ... In booths shall ye dwell seven days; all that are Israelites born shall dwell in booths.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-24-5-type",
       "kind": "figure",
       "form": "type",
@@ -1761,6 +1908,38 @@
       "limit": "The passage itself does not call the words a common saying."
     },
     {
+      "id": "leviticus-26-11-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Leviticus 26:11",
+      "strength": "some interpreters",
+      "short": "“My soul” can mean God Himself",
+      "about": "If His people keep His commands, God promises to make His dwelling place among them, and says that His soul will not despise them. His soul is spoken of here in human terms, so that we may understand Him. The words can be read as a promise that God Himself will not despise them.",
+      "refs": [
+        "Leviticus 26:3"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Leviticus 26:11",
+        "words": "My soul",
+        "means": "God Himself, spoken of in human terms so that we may understand Him"
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, says a soul is attributed to God in condescension, so that we may understand His essence and will, and that it means God Himself. He reads the words of this verse as God saying: I myself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 26:11",
+          "at": "Anthropopatheia, or Condescension, p. 872",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/872/mode/1up",
+          "quote": "A Soul is attributed to God in condescension, so that we may understand His essence and will: i.e. , God Himself. ... “And I will set my tabernacle among you: and my soul shall not abhor you”: i.e., I myself",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-26-11-understatement",
       "kind": "figure",
       "form": "understatement",
@@ -1785,6 +1964,93 @@
           "on": "Leviticus 26:11",
           "quote": "The favour of God, which is the fountain of all good ... More is implied than is expressed in that promise, My soul shall not abhor you ... as there is in that threatening, My soul shall have no pleasure in him ... Though there was that among them which might justly have alienated him from them, yet, if they would closely adhere to his institutions, he would not abhor them.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-31-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Leviticus 26:31",
+      "strength": "widely agreed",
+      "short": "Not to “smell” a sacrifice is not to accept it",
+      "about": "God warns that if His people will not obey Him, He will refuse to smell the pleasing aroma of their sacrifices. To smell an offering is a human act spoken of God, and it stands for His being pleased with it. To refuse to smell it means that He will not accept it.",
+      "refs": [
+        "Leviticus 26:27"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Leviticus 26:31",
+        "words": "smell",
+        "means": "God's being pleased with a sacrifice; to refuse to smell it is not to accept it"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls smelling an anthropomorphic designation of divine satisfaction, and says God took no pleasure in their sacrificial worship. Joseph Benson calls the expression metaphorical: neither their prayers nor sacrifices should be accepted. Matthew Henry reads the words as a threat that they should find no acceptance with God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:31",
+          "quote": "Their towns and their sanctuaries He would destroy, because He took no pleasure in their sacrificial worship. ... ריח, to smell, an anthropomorphic designation of divine satisfaction",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 26:31",
+          "quote": "he here threatens he will not smell , or accept, as being presented in hypocrisy and unbelief. The expression is metaphorical, and signifies that neither their prayers nor sacrifices should be accepted.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 26:14-39",
+          "quote": "That they should find no acceptance with God: I will not smell the savour of your sweet odours",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-42-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Leviticus 26:42",
+      "strength": "widely agreed",
+      "short": "For God to “remember” His covenant is to keep it",
+      "about": "God says that if His people confess their sin He will remember His covenant with Jacob, Isaac and Abraham. To remember is a human act. Said of God here, it stands for His keeping His word: He is said to remember the covenant when He performs what He promised in it.",
+      "refs": [
+        "Leviticus 26:40"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Leviticus 26:42",
+        "words": "remember My covenant",
+        "means": "God's performing all that He promised in His covenant"
+      },
+      "evidence": "Matthew Henry says God is said to remember the covenant when He performs its promises, for His faithfulness' sake. C. D. Ginsburg (Ellicott) explains it as performing the covenant, and says the word often has this sense when used of God. Joseph Benson reads it as making good all that He has promised, and says such words in Scripture commonly denote affection and kindness.",
+      "limit": "The words need not mean that God had forgotten. On one reading the covenant is named three times to show that He is ever mindful of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Leviticus 26:40-46",
+          "quote": "God is said to remember the covenant when he performs the promises of it, purely for his faithfulness' sake; not because there is any thing in us to recommend us to his favour, but because he will be as good as his word. ... The word covenant is thrice repeated, to intimate that God is ever mindful of it and would have us to be so.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 26:42",
+          "quote": "Then will I remember. — That is, perform the covenant God made. The expression “remember” frequently denotes “to be mindful,” “to perform,” especially when used with regard to God",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 26:42",
+          "quote": "I will remember my covenant So as to make good all that I have promised in it. For words of knowledge or remembrance, in Scripture, commonly denote affection and kindness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

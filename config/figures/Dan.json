@@ -341,6 +341,36 @@
       ]
     },
     {
+      "id": "daniel-4-17-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Daniel 4:17",
+      "strength": "some interpreters",
+      "short": "May picture God as consulting the watchers",
+      "about": "The sentence on the king is called the decree of the watchers. This can be read as God spoken of in human terms, as if He took counsel with the angels, to show how solemn the sentence is. He does not need their counsel: Daniel calls it “the decree that the Most High has issued” (Daniel 4:24).",
+      "refs": [
+        "Daniel 4:24"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Daniel 4:17",
+        "words": "the decree of the watchers",
+        "means": "what God determined, told as if He had consulted the angels who serve in carrying out His counsels"
+      },
+      "evidence": "Matthew Henry says the great God does not need the counsel or concurrence of the angels in anything He determines or does. But as He uses their ministration in executing His counsels, He is sometimes represented, after the manner of men, as if He consulted them; so it denotes the solemnity of this sentence.",
+      "limit": "This is one reading. The line names the watchers, not God, and it can also be taken plainly, of angels who give their assent to what God has decreed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Daniel 4:4-18",
+          "quote": "It is by the decree of the watchers; not that the great God needs the counsel or concurrence of the angels in any thing he determines or does, but, as he uses their ministration in executing his counsels, so he is sometimes represented, after the manner of men, as if he consulted them. ... So it denotes the solemnity of this sentence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-4-17-same",
       "kind": "parallelism",
       "form": "same",
@@ -1044,6 +1074,73 @@
           "on": "Daniel 9:4",
           "quote": "Daniel takes his countrymen's place of confession of sin, identifying himself with them, and, as their representative and intercessory priest, \"accepts the punishment of their iniquity.\" Thus he typifies Messiah, the Sin-bearer and great Intercessor.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-9-5-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Daniel 9:5",
+      "strength": "widely agreed",
+      "short": "Sinned, rebelled, turned away: a climbing confession",
+      "about": "Daniel's confession can be read as a climb: from sinning and doing wrong, through acting wickedly, to open rebellion and turning away from God's commands. So many words for sin may be meant to stir Daniel and all the people to repent.",
+      "lines": [
+        {
+          "ref": "Daniel 9:5",
+          "words": "we have sinned"
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "and done wrong."
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "We have acted wickedly"
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "and rebelled."
+        },
+        {
+          "ref": "Daniel 9:5",
+          "words": "We have turned away from Your commandments and ordinances."
+        }
+      ],
+      "refs": [
+        "1 Kings 8:47"
+      ],
+      "original": {
+        "note": "In Hebrew the word for acting wickedly, rasha, may be a stronger word than the one for sinning, chata.",
+        "strong": [
+          "H7561",
+          "H2398"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words a climax, from erring in ignorance to open, stubborn rebellion. Joseph Benson sees a kind of gradation, from sins in general up to rebellion and apostasy. John Calvin says the word for acting wickedly is stronger than the word for sinning, and that so many words are meant to stir Daniel and all the people to repent.",
+      "limit": "Others stress only that the varied words together mean the people had sinned in every way, or see a different kind of sin in each word. The first three words are also in the confession Solomon's prayer foresaw for the exiles (1 Kings 8:47).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Daniel 9:5",
+          "quote": "sinned . . . committed iniquity . . . done wickedly . . . rebelled--a climax. Erred in ignorance . . . sinned by infirmity . . . habitually and wilfully done wickedness . . . as open and obstinate rebels set ourselves against God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 9:5",
+          "quote": "There seems to be a kind of gradation in the prophet's confessions here, beginning with sins in general, and rising to rebellion and apostacy.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Daniel 9:5",
+          "quote": "We, therefore, have sinned; then we have done wickedly; afterwards we have acted impiously; for רשע, reshegn, is stronger than חטא, cheta. ... Whence this copiousness of expression, unless Daniel wished to stimulate himself and the whole people to penitence?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

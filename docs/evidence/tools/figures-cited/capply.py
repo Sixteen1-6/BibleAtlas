@@ -3,7 +3,7 @@
 
 Each RESULT is what review.js returns; the verdicts' ops are applied to the hand-off's own notes.json and evidence record
 (cite_index is the batch file's numbering, before any change). EXTRA.json, when a name ends in extra.json, is
-[{note, reason, ops}], fixes made after the review; they are applied last with the same numbering. Strength is always set from the writers left; a changed
+[{note, reason, ops, instead?}], fixes made after the review; they are applied last with the same numbering, and with "instead" they replace the judge's. Strength is always set from the writers left; a changed
 quotation gets its context from the pinned copy, and its record says it was re-checked. Writes OUTDIR/notes.json, the
 evidence file and OUTDIR/changes.json (every change with its reason), then runs pack.py's checks on the outcome.
 Refuses to write when a batch is incomplete or an op cannot be applied, unless --anyway."""
@@ -22,7 +22,9 @@ bad, ops, why, verdicts, seen = [], collections.OrderedDict(), {}, collections.C
 for f in files:
     r = json.load(open(f))
     if f.endswith('extra.json'):
-        for x in r: ops.setdefault(x['note'], []).extend(x['ops']); why[x['note']] = (why.get(x['note'], '') + ' ' + x['reason']).strip()
+        for x in r:
+            if x.get('instead'): ops[x['note']] = []; why[x['note']] = ''; verdicts['ruled again by hand'] += 1
+            ops.setdefault(x['note'], []).extend(x['ops']); why[x['note']] = (why.get(x['note'], '') + ' ' + x['reason']).strip()
         continue
     assert r['hn'] == hn, f
     bad += [f'incomplete batch {b}' for b in r['incomplete']]
@@ -74,6 +76,8 @@ for nid, os_ in ops.items():
                 if h:
                     tag = new[k]['on'].split(' ')[-1].split('-')[0]; b = next((x for x in h if tag in x[0]), h[0])
                     r['context'] = K.window(*b[1:], 200, 200).replace('>>>', '').replace('<<<', '')
+                elif h is None and new[k]['quote'] in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'webok.json'))): pass  # a new web quotation whose words the web check read on the page
+                elif h is None and all(x.strip() in c0[k]['quote'] for x in new[k]['quote'].split(' ... ')): pass  # a web page's quotation, only cut: the web check read the whole of it
                 elif h is None: bad.append(f"{nid} cite {k}: new quotation, but no copy here ({r['found_in']})")
                 r['rechecked'] = f'{date}, Layers: the quotation was changed to the words that carry the note; word for word in the copy named'
                 tally['quotations changed'] += 1

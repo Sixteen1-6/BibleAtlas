@@ -577,6 +577,47 @@
       ]
     },
     {
+      "id": "romans-1-18-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Romans 1:18",
+      "strength": "widely agreed",
+      "short": "God's “wrath”: His judgment on sin, in human terms",
+      "about": "“Wrath” is a word for human anger, said here of God so that we can understand Him. In God it is not a passion like man's. It tells of His punishing of sin and, as some read it, of His righteous displeasure at sin, which the punishing shows.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Romans 1:18",
+        "words": "wrath",
+        "means": "God's punishing of sin; as some read it, also His righteous displeasure at it"
+      },
+      "evidence": "John Calvin says “wrath” is spoken after the manner of men and means God's vengeance: in punishing He appears to us as one in wrath. Albert Barnes says that, said of God, the word must be freed of everything like human passion, and means His displeasure against sin and purpose to punish it. Adam Clarke: no uneasy passion in God, but the displeasure of His righteousness, expressed in punishments.",
+      "limit": "On one reading the word speaks only of God's punishing and of how the sinner feels it. On another it also tells of God's own displeasure and indignation against sin.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 1:18",
+          "quote": "The word wrath, according to the usage of Scripture, speaking after the manner of men, means the vengeance of God; for God, in punishing, has, according to our notion, the appearance of one in wrath. It imports, therefore, no such emotion in God, but only has a reference to the perception and feeling of the sinner who is punished.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 1:18",
+          "quote": "it must be divested of everything like human passion ... it was indispensable to use words which people used; but it does not follow that when applied to God they mean precisely what they do when applied to man. ... the word denotes the \"divine displeasure\" or \"indignation\" against sin; the divine purpose to \"inflict punishment. It is the opposition of the divine character against sin;\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 1:18",
+          "quote": "the wrath of God, we are not to understand any uneasy passion in the Divine Being; but the displeasure of his righteousness, which is expressed by the punishments inflicted on the ungodly",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-1-29-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -975,6 +1016,49 @@
       ]
     },
     {
+      "id": "romans-3-26-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "Romans 3:26",
+      "strength": "widely agreed",
+      "short": "God is just, and yet He justifies the guilty",
+      "about": "God is just, and He justifies those who believe in Jesus. The two seem to clash, for how can a just judge clear the guilty? Both hold because of Christ's blood (verse 25): He died as the sacrifice for sin, so God can pardon without giving up His justice.",
+      "refs": [
+        "Romans 3:25"
+      ],
+      "figure": {
+        "name": "Paradox",
+        "ref": "Romans 3:26",
+        "words": "so as to be just and to justify the one who has faith in Jesus",
+        "means": "God clears the guilty who believe and is still just, because Christ died as the sacrifice for sin"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls it a glorious paradox that God is just in justifying the guilty, and says the atoning blood of Christ resolves it. Albert Barnes calls it the wonder of the gospel that God keeps His holy character even while He pardons. Adam Clarke says that because Jesus was an atonement, God can pardon every believer consistently with His justice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 3:26",
+          "quote": "Glorious paradox! \"Just in punishing,\" and \"merciful in pardoning,\" men can understand; but \"just in justifying the guilty,\" startles them. But the propitiation through faith in Christ's blood resolves the paradox and harmonizes the discordant elements.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 3:26",
+          "quote": "This is the uniqueness and the wonder of the gospel. Even while pardoning, and treating the ill-deserving as if they were innocent, he can retain his pure and holy character. ... He shows no less regard to his law in pardoning than in punishing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 3:26",
+          "quote": "that he might still appear to be the just God, and yet the justifier, the pardoner, of him who believeth in Jesus. ... Thus, because Jesus was an atonement, a ransom price, for the sin of the world, therefore God can, consistently with his justice, pardon every soul that believeth in Jesus.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-3-30-irony",
       "kind": "figure",
       "form": "irony",
@@ -1172,6 +1256,71 @@
       ]
     },
     {
+      "id": "romans-5-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Romans 5:3-5",
+      "strength": "widely agreed",
+      "short": "Suffering, perseverance, character, hope",
+      "about": "Each step takes up the word that ended the one before: suffering produces perseverance, perseverance character, and character hope. The steps climb to a hope that does not disappoint, and so they show why believers can rejoice even in their sufferings.",
+      "lines": [
+        {
+          "ref": "Romans 5:3",
+          "words": "suffering produces perseverance;",
+          "key": "perseverance"
+        },
+        {
+          "ref": "Romans 5:4",
+          "words": "perseverance, character;",
+          "key": "character"
+        },
+        {
+          "ref": "Romans 5:4",
+          "words": "and character, hope.",
+          "key": "hope"
+        },
+        {
+          "ref": "Romans 5:5",
+          "words": "And hope does not disappoint us,",
+          "key": "hope"
+        }
+      ],
+      "evidence": "E. W. Bullinger lists these verses under Climax, each clause taking up the last word of the one before. John Calvin says Paul uses a remarkable gradation to show that all our sorrows serve our salvation. W. Sanday (Ellicott's Commentary) calls it a climax of higher and higher grades of fortitude and constancy. Albert Barnes says Paul traces the steps and stages of the benefits of afflictions.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 5:3-5",
+          "at": "Climax, or Gradation, p. 258",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/258/mode/1up",
+          "quote": "knowing that tribulation worketh patience; and patience [worketh] experience; and experience worketh hope; and hope maketh not ashamed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 5:3",
+          "quote": "To prove this he takes his argument from the effects, and adopts a remarkable gradation, and at last concludes, that all the sorrows we endure contribute to our salvation and final good.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 5:3-4",
+          "quote": "A climax in which are put forward higher and higher grades of fortitude and constancy.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 5:4",
+          "quote": "The various steps and stages of the benefits of afflictions are thus beautifully delineated by the apostle in a manner which accords with the experience of all the children of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-5-5-understatement",
       "kind": "figure",
       "form": "understatement",
@@ -1267,6 +1416,49 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/160/mode/1up",
           "quote": "“For when we were yet without strength” (ἀσθενῶν, asthenōn, sick). We were really “dead in sin,” but are spoken of as infirm, because called “ungodly,” “sinners” (verses 6-8), “enemies” (verse 10).",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-5-6-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Romans 5:6-10",
+      "strength": "some interpreters",
+      "short": "Powerless, ungodly, sinners, enemies of God",
+      "about": "Paul gives four names for what people were when Christ died for them: powerless, ungodly, sinners, enemies of God. They can be read as steps, each going further than the last, from having no strength to being openly against God.",
+      "lines": [
+        {
+          "ref": "Romans 5:6",
+          "words": "while we were still powerless",
+          "key": "powerless"
+        },
+        {
+          "ref": "Romans 5:6",
+          "words": "Christ died for the ungodly",
+          "key": "ungodly"
+        },
+        {
+          "ref": "Romans 5:8",
+          "words": "While we were still sinners",
+          "key": "sinners"
+        },
+        {
+          "ref": "Romans 5:10",
+          "words": "when we were enemies of God",
+          "key": "enemies"
+        }
+      ],
+      "evidence": "Adam Clarke finds a gradation in the four names, without strength, ungodly, sinners and enemies: strength is lost first, then the power to worship God, then people keep missing the mark, and at last indulged sin grows into enmity and acts of hostility.",
+      "limit": "All four names describe the same people. That the names also climb, each worse than the one before, is one way of reading them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Romans 5:6",
+          "quote": "What a gradation is here! 1. In our fall from God, our first apparent state is, that we are without strength ... 2. We are ungodly ... we have also lost all power to worship God aright. ... 3. We are sinners; ... continually missing the mark ... 4. We are enemies; sin, indulged, increases in strength; ... and mere aversion produces enmity; and enmity, acts of hostility",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2916,6 +3108,47 @@
       ]
     },
     {
+      "id": "romans-8-24-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Romans 8:24",
+      "strength": "some interpreters",
+      "short": "“Hope” opens the saying and closes it",
+      "about": "The saying begins with hope and comes back to hope at its close: “hope that is seen is no hope at all.” What is already seen is no longer hoped for, as the next question makes plain: “Who hopes for what he can already see?”",
+      "lines": [
+        {
+          "ref": "Romans 8:24",
+          "words": "hope that is seen",
+          "key": "hope"
+        },
+        {
+          "ref": "Romans 8:24",
+          "words": "is no hope at all",
+          "key": "hope"
+        }
+      ],
+      "original": {
+        "note": "In Paul's Greek the saying opens with elpis, “hope,” and the same word is its very last. The BSB closes it with “no hope at all.”",
+        "strong": [
+          "G1680"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists this saying under Epanadiplosis, or Encircling, the repetition of the same word or words at the beginning and end of a sentence.",
+      "limit": "The word is the same both times, but the first “hope” can mean the thing hoped for.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 8:24",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 248-249",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/248/mode/1up",
+          "quote": "The Repetition of the same Word or Words at the beginning and end of a Sentence ... Hope that is seen is not hope.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-8-24-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2987,6 +3220,65 @@
           "quote": "Rom 8:29. -“That he might be the first-born among many brethren”: i.e., many relatively to others; but all with respect to his own brethren.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "romans-8-29-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Romans 8:29-30",
+      "strength": "widely agreed",
+      "short": "Foreknown, predestined, called, justified, glorified",
+      "about": "Each clause starts from the word the one before it led to, and goes a step further: God foreknew, predestined, called, justified and glorified His people. The steps rise to final glory, and they are so joined that they cannot be pulled apart.",
+      "lines": [
+        {
+          "ref": "Romans 8:29",
+          "words": "those God foreknew, He also predestined",
+          "key": "predestined"
+        },
+        {
+          "ref": "Romans 8:30",
+          "words": "those He predestined, He also called;",
+          "key": "called"
+        },
+        {
+          "ref": "Romans 8:30",
+          "words": "those He called, He also justified;",
+          "key": "justified"
+        },
+        {
+          "ref": "Romans 8:30",
+          "words": "those He justified, He also glorified.",
+          "key": "glorified"
+        }
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) sees God settling all the successive steps up to final glory, and calls it a noble climax. John Calvin calls it a graduating process: sharing the cross is so joined to calling, justification and glory that they cannot be separated. E. W. Bullinger sets the verses under Climax, or Gradation, where each clause takes up the word the last one ended on.",
+      "limit": "Christians differ on how God's foreknowing and predestining are related; this note is only about how the sentence climbs. The repeated “also” may instead be read as building to no high point, so that each fact is weighed by itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 8:30",
+          "quote": "In \"predestinating us to be conformed to the image of His Son\" in final glory, He settled all the successive steps of it. ... and whom he justified, them he also glorified--brought to final glory ... Noble climax, and so rhythmically expressed!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 8:30",
+          "quote": "he adopts a graduating process, by which he teaches us, that a participation of the cross is so connected with our vocation, justification, and, in short, with our future glory, that they can by no means be separated.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 8:29-30",
+          "at": "Climax, or Gradation, pp. 258-259",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/258/mode/1up",
+          "quote": "For whom he did foreknow, he did predestinate also to be conformed to the image of his Son ... Moreover, whom He did predestinate, them he called also; and whom he called, them He justified also; but whom he justified, them he glorified also.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3063,6 +3355,102 @@
         }
       ],
       "limit": "The match is not exact: being declared righteous is the strict opposite of being condemned, asked in the next verse, and Christ's interceding answers a charge. The pairs are crossed here on purpose."
+    },
+    {
+      "id": "romans-8-33-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "Romans 8:33-35",
+      "strength": "some interpreters",
+      "short": "Three questions, each beginning with “Who”",
+      "about": "Three questions each open with “Who”: who will charge God's people, who will condemn them, who will separate them from Christ's love? The repeated word gives them weight, and each expects the answer that no one can. God, who justifies, will not, and Christ, who died, will not.",
+      "lines": [
+        {
+          "ref": "Romans 8:33",
+          "words": "Who will bring any charge against God’s elect?",
+          "key": "Who"
+        },
+        {
+          "ref": "Romans 8:34",
+          "words": "Who is there to condemn us?",
+          "key": "Who"
+        },
+        {
+          "ref": "Romans 8:35",
+          "words": "Who shall separate us from the love of Christ?",
+          "key": "Who"
+        }
+      ],
+      "original": {
+        "note": "In Paul's Greek all three questions open with the same word, tis, “who.”",
+        "strong": [
+          "G5101"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives these verses under Anaphora, or Like Sentence-Beginnings, a figure he says adds weight and emphasis: three questions, each beginning alike. He would have the first two answered as the third is, by asking whether God who justifies, or Christ who died, would do it.",
+      "limit": "The BSB prints “It is God who justifies” as a statement; some read it as another question, whether God who justifies would bring a charge. Either way the answer is no.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 8:33-35",
+          "at": "Anaphora, or Like Sentence-Beginnings, p. 199 and p. 202",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/202/mode/1up",
+          "quote": "thus adding weight and emphasis to statements and arguments ... Here we have the three questions, each beginning with “ Who shall? ” ... The first two questions should be answered like the third. “ Who shall lay anything to the charge of God’s elect? Shall God that justifieth? Who is he that condemneth? Shall Christ that died, …? Who shall separate us …? Shall tribulation? etc.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-8-34-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Romans 8:34",
+      "strength": "commonly held",
+      "short": "Died, raised, at God’s right hand, interceding",
+      "about": "Four facts answer the question who can condemn us, and each adds something more: Christ died, He was raised to life, He is at the right hand of God, and He is interceding for us. The steps end with His pleading for us, so God's people need not fear being condemned.",
+      "lines": [
+        {
+          "ref": "Romans 8:34",
+          "words": "who died,",
+          "key": "died"
+        },
+        {
+          "ref": "Romans 8:34",
+          "words": "and more than that was raised to life,",
+          "key": "raised"
+        },
+        {
+          "ref": "Romans 8:34",
+          "words": "is at the right hand of God",
+          "key": "right hand"
+        },
+        {
+          "ref": "Romans 8:34",
+          "words": "He is interceding for us.",
+          "key": "interceding"
+        }
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) follows the clauses from death to resurrection to the right hand of God, and calls Christ's intercession the top of the climax. John Calvin says Christ not only died but also rose as conqueror, that Paul then adds still more, His seat at the Father's right hand, and that He sits there to intercede for us.",
+      "limit": "The climb does not mean that Christ's rising saves us more than His death does; His death put away sin, and He lives to make it count for us.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 8:34",
+          "quote": "yea rather, that is risen again--to make good the purposes of His death. ... not meaning that the resurrection of Christ was of more saving value than His death ... who is even--\"also\" at the right hand of God ... who also maketh intercession for us--using all His boundless interest with God in our behalf. This is the top of the climax.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 8:34",
+          "quote": "But he has not only died, but also came forth, by a resurrection, as the conqueror of death and triumphed over all its power. He adds still more, — that he now sits at the right hand of the Father ... He teaches us also, that he thus sits, that he may be a perpetual advocate and intercessor in securing our salvation.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "romans-8-38-hyperbole",
@@ -3490,6 +3878,84 @@
           "quote": "Ye have not to sigh over the impossibility of attaining to justification; as if one should say, oh! if I could but get someone to mount up to heaven and fetch me down Christ, there might be some hope, but since that cannot be, mine is a desperate case.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "romans-10-14-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Romans 10:14-15",
+      "strength": "widely agreed",
+      "short": "Call, believe, hear, preach, sent: linked steps",
+      "about": "Four questions, each taking up the thought the one before it ended on. To call on the Lord people must believe, to believe they must hear, to hear someone must preach, and to preach they must be sent. So the steps lead back from calling on God to God, who sends.",
+      "lines": [
+        {
+          "ref": "Romans 10:14",
+          "words": "How then can they call on the One in whom they have not believed?",
+          "key": "believed"
+        },
+        {
+          "ref": "Romans 10:14",
+          "words": "And how can they believe in the One of whom they have not heard?",
+          "key": "heard"
+        },
+        {
+          "ref": "Romans 10:14",
+          "words": "And how can they hear without someone to preach?",
+          "key": "preach"
+        },
+        {
+          "ref": "Romans 10:15",
+          "words": "And how can they preach unless they are sent?",
+          "key": "sent"
+        }
+      ],
+      "pairs": [
+        [
+          "believed",
+          "believe"
+        ],
+        [
+          "heard",
+          "hear"
+        ]
+      ],
+      "refs": [
+        "Romans 10:13"
+      ],
+      "evidence": "John Calvin calls it a gradation: calling on God shows faith, faith shows that the word came first, and the word is preached only by God's appointment. David Brown (Jamieson, Fausset and Brown) says each step implies the next, down to a mission to preach. Adam Clarke says Paul lays it all down in a graduated order. E. W. Bullinger sets the verses under Climax, or Gradation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 10:14",
+          "quote": "That you may then understand the design of this gradation ... the word of God is nowhere preached, except through God’s special providence and appointment. Where then there is a calling on God, there is faith; and where faith is, the seed of the word has preceded; where there is preaching there is the calling of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 10:14",
+          "quote": "But this calling implies believing, and believing hearing, and hearing preaching, and preaching a mission to preach",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 10:14",
+          "quote": "it was necessary to show how this faith was produced; and therefore he lays the whole doctrine down in a beautifully graduated order. ... How shall they Call upon him in whom they have not believed? And how shall they Believe in him of whom they have not heard?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 10:14-15",
+          "at": "Climax, or Gradation, pp. 258-259",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/258/mode/1up",
+          "quote": "Whosoever shall call upon the name of Lord shall be saved. How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? And how shall they hear without a preacher? And how shall they preach, except they may be sent.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

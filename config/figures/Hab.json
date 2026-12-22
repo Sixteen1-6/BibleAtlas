@@ -1,6 +1,68 @@
 {
   "notes": [
     {
+      "id": "habakkuk-1-5-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Habakkuk 1:5",
+      "strength": "some interpreters",
+      "short": "Look and be amazed, then the reason for each",
+      "about": "Four lines take turns. The third gives the reason for the first: they are to look, because the LORD is about to do a work. The fourth gives the reason for the second: they are to be astounded, because the work is an amazing or a terrible one, past believing even when told.",
+      "lines": [
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "Look at the nations and observe—",
+          "mark": "A",
+          "key": "Look"
+        },
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "be utterly astounded!",
+          "mark": "B",
+          "key": "astounded"
+        },
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "For I am doing a work in your days",
+          "mark": "A'",
+          "key": "work"
+        },
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "that you would never believe even if someone told you.",
+          "mark": "B'",
+          "key": "never believe"
+        }
+      ],
+      "pairs": [
+        [
+          "Look",
+          "work"
+        ],
+        [
+          "astounded",
+          "never believe"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the second line is one verb said twice, in two forms, which strengthens it to the highest degree of amazement.",
+        "strong": [
+          "H8539"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the two clauses of the verse's second half correspond to the two clauses of its first half: they are to look round because Jehovah is about to perform a work, and to be amazed or terrified because this work is an amazing or a terrible one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 1:5",
+          "quote": "The combination of the kal, tâmâh, with the hiphil of the same verb serves to strengthen it, so as to express the highest degree of amazement ... The two clauses of the second hemistich correspond to the two clauses of the first half ... They are to look round, because Jehovah is about to perform a work; they are to be amazed, or terrified, because this work is an amazing or a terrible one.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-1-5-type",
       "kind": "figure",
       "form": "type",

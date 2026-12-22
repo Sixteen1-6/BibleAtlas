@@ -47,6 +47,58 @@
       ]
     },
     {
+      "id": "song-of-solomon-1-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Song of Solomon 1:3",
+      "strength": "commonly held",
+      "short": "His perfume is sweet; his name is sweeter",
+      "about": "The praise climbs a step from the first line to the second. First the fragrance of the king's perfume is “pleasing”; then his very name is “like perfume poured out.” The second line takes up the word “perfume” and gives it to his name, the best perfume of all.",
+      "lines": [
+        {
+          "ref": "Song of Solomon 1:3",
+          "words": "The fragrance of your perfume is pleasing;",
+          "key": "perfume"
+        },
+        {
+          "ref": "Song of Solomon 1:3",
+          "words": "your name is like perfume poured out.",
+          "key": "name"
+        }
+      ],
+      "pairs": [
+        [
+          "your perfume",
+          "your name"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew “name” is shem and “perfume” is shemen. The two words sound alike, which draws the comparison closer.",
+        "strong": [
+          "H8034",
+          "H8081"
+        ]
+      },
+      "evidence": "T. L. Kingsbury (Barnes' Notes) says the two clauses make two steps of a climax: the perfumes are good, and the name is the best of all perfumes. Franz Delitzsch (Keil and Delitzsch) says the fragrance of the perfumes is surpassed by the fragrance of the name, and that the likeness in sound between name and perfume brings the comparison nearer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Song of Solomon 1:3",
+          "quote": "making with the clause that follows two steps of a climax: \"thy perfumes are good, thy name the best of all perfumes.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Song of Solomon 1:3",
+          "quote": "By \"thy ointments,\" line 3, spices are meant, by which the palace was perfumed; but the fragrance of which, as line 4 says, is surpassed by the fragrance of his name. שׁם (name) and שׁמן (fragrance) form a paranomasia by which the comparison is brought nearer",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "song-of-solomon-1-5-turns",
       "kind": "parallelism",
       "form": "turns",

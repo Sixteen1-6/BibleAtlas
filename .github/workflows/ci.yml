@@ -43,3 +43,6 @@ jobs:
           cd web
           npm ci
           npm run build
+
+      - name: Build and test the MCP server
+        run: make mcp
