@@ -9,6 +9,7 @@ The repository does not contain Bible text or source data. `atlas fetch` downloa
 | Cross-references and vote counts | OpenBible.info, via the unmodified copy in scrollmapper/bible_databases | CC BY 4.0 |
 | Where the New Testament quotes the Old (the BSB's footnotes) | berean.bible, via the USFM edition in usfm-bible/examples.bsb | Public domain |
 | Two readings (where the old copies and translations differ, from the BSB's footnotes) | berean.bible, via the USFM edition in usfm-bible/examples.bsb | Public domain |
+| Journeys on the Places map (config/journeys.json: this project's own choice of stops, each checked against its verse; the places and their sites are the Places data below) | The verses are the BSB's; places from OpenBible.info | Public domain (BSB); CC BY 4.0 (places) |
 | Berean Standard Bible (English) | berean.bible, via scrollmapper/bible_databases | Public domain |
 | Which verses go with each question and subject in Ask the Bible, and the subjects the Themes tab names at Study for a verse no theme reaches (used as an index; only its subject headings are shown, never the text of its entries) | Nave's Topical Bible (Orville J. Nave, 1896), as a table by Brady Stephenson, via BradyStephenson/bible-data | CC BY 4.0 (this edition); the 1896 work is public domain |
 | King James Version (1769) and American Standard Version (1901), used by search to recognize other wording, and the KJV also to tell which Nave's subject headings are names; never shown | via scrollmapper/bible_databases | Public domain |

@@ -3,13 +3,15 @@
 
 import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import type { BaseFile } from './model';
-import { MapView, type Marker, type Shade, geometry } from './view';
+import { type Leg, MapView, type Marker, type Shade, geometry } from './view';
 
 export interface MapCanvasProps {
   base: BaseFile;
   markers: Marker[];
   /** Regions and lands to shade. */
   shades: Shade[];
+  /** A journey's legs. */
+  legs?: Leg[];
   /** A new key fits the map to these projected points. */
   fitKey: string;
   fitPoints: [number, number][];
@@ -19,9 +21,12 @@ export interface MapCanvasProps {
   onTap: (place: number) => void;
   /** What the map shows, for screen readers. */
   label: string;
+  /** What the third button goes back to. */
+  home?: string;
 }
 
 export function MapCanvas(props: MapCanvasProps) {
+  const home = props.home ?? "Back to this verse's places";
   const box = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const view = useRef<MapView | null>(null);
@@ -37,6 +42,7 @@ export function MapCanvas(props: MapCanvasProps) {
     view.current = v;
     v.setMarkers(latest.current.markers);
     v.setShades(latest.current.shades);
+    v.setLegs(latest.current.legs ?? []);
     v.fit(latest.current.fitPoints, false);
     const size = () => {
       if (!live) return;
@@ -77,6 +83,10 @@ export function MapCanvas(props: MapCanvasProps) {
     view.current?.setShades(props.shades);
   }, [props.shades]);
 
+  useLayoutEffect(() => {
+    view.current?.setLegs(props.legs ?? []);
+  }, [props.legs]);
+
   const fitted = useRef(props.fitKey);
   useLayoutEffect(() => {
     if (fitted.current === props.fitKey) return;
@@ -105,7 +115,7 @@ export function MapCanvas(props: MapCanvasProps) {
             <path d="M2 7h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
           </svg>
         </button>
-        <button type="button" aria-label="Back to this verse's places" title="Back to this verse's places" onClick={() => view.current?.refit()}>
+        <button type="button" aria-label={home} title={home} onClick={() => view.current?.refit()}>
           <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
             <circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4" />
             <circle cx="7" cy="7" r="1.4" fill="currentColor" />
