@@ -1,6 +1,54 @@
 {
   "notes": [
     {
+      "id": "amos-1-1-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Amos 1:1",
+      "strength": "widely agreed",
+      "short": "An earthquake the history books do not record",
+      "about": "Amos dates what he saw to two years before the earthquake. The books that tell of Uzziah's reign do not record it (2 Kings 15:1-7; 2 Chronicles 26:1-23). Zechariah 14:5 also recalls an earthquake in Uzziah's days. So the prophets add to what the history tells.",
+      "refs": [
+        "Zechariah 14:5",
+        "2 Kings 15:1-7",
+        "2 Chronicles 26:1-23"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Amos 1:1",
+        "words": "the earthquake",
+        "means": "a real earthquake in Uzziah's days, known to us from the prophets and not from the Bible's history books"
+      },
+      "evidence": "E. W. Bullinger, under Subsequent Narration, says no historical record is given of this earthquake, which is possibly the one in Zechariah 14:5. Joseph Benson says only this text and Zechariah 14:5 make particular mention of it. John Calvin says sacred history does not mention its time, but Amos and other prophets spoke of it as well known.",
+      "limit": "Some take it as sure that Zechariah 14:5 speaks of this same earthquake; others say only that it is possible.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 1:1",
+          "at": "Hysteresis; or, Subsequent Narration, pp. 709-710",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/709/mode/1up",
+          "quote": "A particular earthquake is here mentioned, of which no historical record is given. It is possibly the earthquake mentioned in Zec 14:5",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 1:1",
+          "quote": "Two years, before the earthquake Of which only this text, and Zec 14:5 , make particular mention",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 1:1",
+          "quote": "The time this earthquake happened, sacred history does not mention. ... But Amos, as well as other Prophets, spoke of it as a thing well known: thus Zechariah, after the people’s return, refers to it in chapter 14",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-1-2-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -72,6 +120,40 @@
           "on": "Amos 1:3",
           "quote": "The reference is to the punishment threatened afterwards, where the masculine stands in the place of the neuter.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-3-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Amos 1:3",
+      "strength": "commonly held",
+      "short": "Many sins charged, then one of them named",
+      "about": "The LORD speaks of “three transgressions of Damascus, even four.” The end of the verse fills out that general charge by naming a sin: “they threshed Gilead with sledges of iron.” Many sins are charged, but only this cruelty is named.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Amos 1:3",
+        "words": "they threshed Gilead with sledges of iron",
+        "means": "the one sin named out of the many that Damascus is charged with"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the close of the verse contains the epexegesis of the first clause, and that only one especially grievous crime is mentioned, by way of example. Matthew Henry says these nations are charged in general with many transgressions, while one particular sin, the fourth, is alone specified: for Damascus, its barbarous use of the Gileadites.",
+      "limit": "On one reading the sin named is an example taken from many; on another it is the fourth sin, the only one the verse tells.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:3",
+          "quote": "as a rule, only one especially grievous crime is mentioned by way of example. ... Consequently the close of the verse contains the epexegesis of the first clause",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 1:3-15",
+          "quote": "they are charged in general with three transgressions, and with four, that is, with many transgressions ... the particular sin which is fastened upon as the fourth, and which alone is specified, is the sin of persecution ... The peculiar sin of Damascus was using the Gileadites barbarously: They threshed Gilead with threshing-instruments of iron",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -363,6 +445,46 @@
       ]
     },
     {
+      "id": "amos-1-6-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 1:6-8",
+      "strength": "widely agreed",
+      "short": "Gaza and other Philistine cities threatened",
+      "about": "The LORD says He will not revoke His judgment on Gaza, whose people had handed a whole population over to Edom. It is a threat, and the next verses spell it out city by city: fire on the walls of Gaza, the rulers of Ashdod and Ashkelon cut off, and God’s hand turned against Ekron.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 1:6",
+        "words": "I will not revoke My judgment",
+        "means": "the threat of punishment on Gaza, spelled out in the next verses for it and for other Philistine cities"
+      },
+      "evidence": "John Calvin says God here denounces punishment on the Philistines, and that Amos threatens Gaza with destruction. Adam Clarke says Ekron, Ashdod and Ashkelon are threatened here equally with Gaza. C. F. Keil (Keil and Delitzsch) says the threat is made particular, with burning foretold for one city and the destruction of the people for another.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 1:6",
+          "quote": "God then now denounces punishment on them. ... But Amos speaks of the first Gaza; for he threatens to it that destruction, through which it happened that the city was removed to the shores of the Mediterranean.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Amos 1:6",
+          "quote": "Gaza is well known to have been one of the five lordships of the Philistines ... Erkon, Ashdod, and Askelon, were other signories of the same people, which are here equally threatened with Gaza.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:6-8",
+          "quote": "the threat is rhetorically individualized, so that in the case of one city the burning of the city itself is predicted, and in that of another the destruction of its inhabitants.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-1-7-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -388,6 +510,87 @@
           "quote": "Wall is put for the whole city encompassed by it ... “I will send a fire on the wall of Gaza (i.e., I will burn the city of Gaza with fire, as the rest of the verse declares), which shall devour the palaces thereof.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-11-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 1:11",
+      "strength": "commonly held",
+      "short": "Edom rebuked for cruelty to his own brother",
+      "about": "Edom came from Esau and Israel from Jacob, twin brothers, so Israel was Edom's own kin. Through Amos the LORD rebukes Edom for cruelty to that brother: he took up the sword against his own blood, and his hatred would not let go.",
+      "refs": [
+        "Genesis 25:24-26",
+        "Genesis 36:1"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 1:11",
+        "words": "pursued his brother with the sword",
+        "means": "a rebuke for cruelty: Edom hated and attacked his own kin"
+      },
+      "evidence": "John Calvin says the prophet reproaches them with cruelty for arming themselves against their own kindred, with no regard for their own blood. C. F. Keil (Keil and Delitzsch) says Amos condemns no particular sins here, but simply Edom's implacable, mortal hatred towards its brother nation Israel, which broke out into acts of cruelty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 1:11",
+          "quote": "the Prophet reproaches them with cruelty for arming themselves against their own kindred, without any regard for their own blood.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:11",
+          "quote": "In the case of Edom, Amos does not condemn any particular sins, but simply its implacable, mortal hatred towards its brother nation Israel, which broke out into acts of cruelty at every possible opportunity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-13-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Amos 1:13",
+      "strength": "widely agreed",
+      "short": "A cruelty of Ammon the histories do not record",
+      "about": "The LORD says why He will not revoke His judgment on the Ammonites: they tore open the pregnant women of Gilead to widen their land. The history books of the Old Testament do not record this deed. The prophet makes known a crime that the history leaves out.",
+      "refs": [
+        "2 Kings 10:32-33"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Amos 1:13",
+        "words": "they ripped open the pregnant women of Gilead",
+        "means": "a real act of cruelty by the Ammonites that the history books do not record"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the occasion of this cruelty is not recorded in the historical books of the Old Testament. Adam Clarke says the sacred historians make no distinct mention of it. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary) say the precise event is not mentioned in the historical books.",
+      "limit": "When it happened is not known. It may have been while Hazael of Syria was at war with Israel (2 Kings 10:32-33).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:13",
+          "quote": "The occasion on which the Ammonites were guilty of such cruelty towards the Israelites as is here condemned, is not recorded in the historical books of the Old Testament; possibly during the wars of Hazael with Israel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Amos 1:13",
+          "quote": "This refers to some barbarous transaction well known in the time of this prophet, but of which we have no distinct mention in the sacred historians.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Amos 1:13",
+          "quote": "The precise event of atrocious cruelty is not mentioned in the historical books",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -420,6 +623,52 @@
           "quote": "Wall is put for the whole city encompassed by it ... (i.e., I will burn the city of Gaza with fire, as the rest of the verse declares) ... Amo 1:10 ; Amo 1:14",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-2-1-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Amos 2:1",
+      "strength": "widely agreed",
+      "short": "A deed of Moab the histories do not record",
+      "about": "The LORD charges Moab with burning the bones of Edom's king to lime. The history books of the Old Testament do not record this. It may go back to the war in 2 Kings 3, when Edom's king marched with Israel and Judah against Moab. The prophet makes known a cruelty the history leaves out.",
+      "refs": [
+        "2 Kings 3:9",
+        "2 Kings 3:26-27"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Amos 2:1",
+        "words": "he burned to lime the bones of Edom’s king",
+        "means": "a real act of cruelty by Moab that the history books do not record"
+      },
+      "evidence": "E. W. Bullinger, under Subsequent Narration, calls it a fact of which we have no historical mention. C. F. Keil (Keil and Delitzsch) says no record of it is preserved in the historical books of the Old Testament, and links it to the war of 2 Kings 3. E. B. Pusey (Barnes' Notes) says the deed is unknown, but doubtless tied to the hatred of Edom that Moab's king showed when besieged.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 2:1",
+          "at": "Hysteresis; or, Subsequent Narration, p. 710",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/710/mode/1up",
+          "quote": "Moab is here said to have “burned the bones of the king of Edom into lime,” a fact of which we have no historical mention.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:1",
+          "quote": "No record has been preserved of this event in the historical books of the Old Testament; but it was no doubt connected with the war referred to in 2 Kings 3, which Joram of Israel and Jehoshaphat of Judah waged against the Moabites in company with the king of Edom",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 2:1",
+          "quote": "The deed here condemned, is unknown. Doubtless it was connected with that same hatred of Edom, which the king of Moab showed, when besieged by Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -549,6 +798,57 @@
       ]
     },
     {
+      "id": "amos-2-8-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 2:8",
+      "strength": "widely agreed",
+      "short": "Rebuked for bringing ill-gotten comforts to worship",
+      "about": "Men of Israel lie beside the altars on garments held as pledges, and in the house of their God they drink wine bought with fines. The Law said a poor man's pledged cloak must go back by sunset. The prophet rebukes them for the wrong done to others, and for carrying it into worship.",
+      "refs": [
+        "Exodus 22:26-27",
+        "Deuteronomy 24:12-13"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 2:8",
+        "words": "in the house of their God",
+        "means": "a rebuke: they drank ill-gotten wine in the very place of worship"
+      },
+      "evidence": "John Calvin says the prophet sharply reproves them for blending their spoils with their sacrifices. Joseph Benson says he reproves them for keeping the poor's pledged clothes and carousing on unjust fines. E. B. Pusey (Barnes' Notes) says he condemns their mixture of sin and worship, and C. F. Keil (Keil and Delitzsch) that he condemns their drinking carousals in the sanctuary.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 2:8",
+          "quote": "the Prophet here sharply reproves them: they even dared to make God a witness of their cruelty by bringing pledged garments and by blending their spoils with their sacrifices, as though God had a participation with robbers.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 2:8",
+          "quote": "the prophet reproves them for three abuses. 1st, That they kept the clothes which they had received as pledges from the poor, contrary to the law ... 3d, That they caroused at the expense of those on whom they had unjustly laid fines",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 2:8",
+          "quote": "Amos, with wonderful irony, marks the ghastly mixture of sin and worship, \"they drank the wine of the amerced\" - where? \"in the house of their God,\" condemning in five words their luxury, oppression, perversion of justice, cruelty, profaneness, unreal service and real apostasy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:6-8",
+          "quote": "The prophet condemns four kinds of crimes. ... and the fourth, desecration of the sanctuary by drinking carousals ... Here again the emphasis rests upon the fact, that such drinking carousals were held in the house of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-2-9-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -592,6 +892,49 @@
           "on": "Amos 2:9",
           "quote": "It was then God who prostrated the cedars and the oaks before his people. ... He says that their fruit above and root below were destroyed. By this metaphor God enlarges on what he said before, that the Amorites had been exterminated, so that none of them remained.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-2-9-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 2:9",
+      "strength": "widely agreed",
+      "short": "“Yet it was I”: the LORD rebukes ingratitude",
+      "about": "After naming Israel's sins, the LORD reminds them of what He did for them: He destroyed the Amorite before them, though he was tall as the cedars and strong as the oaks. The reminder is a rebuke. They had met such kindness with ingratitude and contempt.",
+      "refs": [
+        "Amos 2:6-8"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 2:9",
+        "words": "Yet it was I",
+        "means": "the LORD sets His kindness against their sins, to rebuke their ingratitude"
+      },
+      "evidence": "John Calvin says God complains here that He had ill bestowed His blessings, and reproves the people for their impiety. Matthew Henry says God reminds Israel of the great things He did for them, justly upbraids us with ingratitude, and likewise upbraids them with their spiritual privileges. C. F. Keil (Keil and Delitzsch) says verses 9 to 12 condemn Israel's contempt of the Lord's benefits.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 2:9",
+          "quote": "God here complains that he had ill bestowed his blessings; and he reproves the people for their impiety, inasmuch as they did not lead a holier life after having been freely redeemed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 2:9-16",
+          "quote": "God puts his people Israel in mind of the great things he has done for them ... he justly upbraids us with our ingratitude, and ill requital of his favours, and tells us what he has done for us, to shame us ... How ungrateful then were those who put such contempt upon him! ... He likewise upbraids them with the spiritual privileges and advantages they enjoyed",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:9-12",
+          "quote": "he gives a fuller description of the sins of Israel, condemning first of all the prevailing crimes of injustice and oppression ... and secondly, its scornful contempt of the benefits conferred by the Lord ( Amo 2:9-12 )",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -647,6 +990,50 @@
       ]
     },
     {
+      "id": "amos-2-12-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 2:12",
+      "strength": "widely agreed",
+      "short": "Rebuked for treating God's gifts with contempt",
+      "about": "God had raised up prophets and Nazirites from among Israel's own people. Nazirites were vowed to drink no wine, yet Israel made them drink it, and told the prophets to be silent. The words rebuke them for treating these gifts of His with contempt.",
+      "refs": [
+        "Amos 2:11",
+        "Numbers 6:2-3"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 2:12",
+        "words": "you made the Nazirites drink wine",
+        "means": "a rebuke for leading those set apart to God to break their vow"
+      },
+      "evidence": "John Calvin says the prophet reproves the Israelites for giving wine to the Nazirites and rebukes the command to the prophets. Matthew Henry says God charges them with abusing the means of grace and opposing His designs in them. C. F. Keil (Keil and Delitzsch) says verses 9 to 12 condemn their scornful contempt of His benefits.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 2:12",
+          "quote": "the Prophet here reproves the Israelites for giving wine to the Nazarites. ... It is then this sacrilege that the Prophet now rebukes, when he says, that the ungodly commanded the Prophets, that they should not prophecy",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 2:9-16",
+          "quote": "He charges them with the abuse of the means of grace they enjoyed, and the opposition they gave to God's designs in affording them those means ... You gave the Nazarites wine to drink, contrary to their vow",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:6-12",
+          "quote": "he gives a fuller description of the sins of Israel, condemning first of all the prevailing crimes of injustice and oppression ... and secondly, its scornful contempt of the benefits conferred by the Lord ( Amo 2:9-12 )",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-2-13-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -675,6 +1062,84 @@
           "source": "keil-delitzsch",
           "on": "Amos 2:13",
           "quote": "The comparison instituted here to the pressure of a cart filled with sheaves, does not warrant the conclusion that Jehovah must answer to the cart; the simile is not to be carried out to this extent. The object to תּעיק is wanting, but may easily be supplied from the thought, namely, the ground over which the cart is driven.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-2-13-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 2:13-16",
+      "strength": "widely agreed",
+      "short": "A crushing threat that no one can outrun",
+      "about": "The LORD tells Israel that He is about to crush them, as with a cart full of grain. The threat runs on through the next verses: the swift, the strong, the archer and the horseman will all fail. No one will be able to escape the punishment.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 2:14",
+        "words": "Escape will fail the swift",
+        "means": "the threat that no one, however swift, will be able to escape the punishment"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Lord threatens as a punishment a severe oppression that no one will escape. Matthew Henry says God threatens unavoidable ruin, and that it is threatened here that they will not be able to stand before Him or flee. John Calvin says the prophet now denounces the vengeance they deserved: no one will be swift enough to escape.",
+      "limit": "Some read verse 13 the other way: God is the one pressed down, as a full cart is, under the weight of Israel’s sins. The threat then stands in the verses that follow.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:13-16",
+          "quote": "The Lord threatens as a punishment a severe oppression, which no one will be able to escape. ... This threat, which implies that the kingdom will be destroyed, is carried out still further in the prophet's following addresses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 2:9-16",
+          "quote": "He threatens them with unavoidable ruin. ... And it is here threatened ... that, when God comes forth to contend with this provoking people, they shall not be able to stand before him, to flee from him, nor to make their part good with him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 2:14-16",
+          "quote": "Hence the Prophet now denounces vengeance such as they deserved; and he says first, Perish shall flight from the swift, etc., that is, no one will be so swift as to escape by fleeing",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-1-concession",
+      "kind": "figure",
+      "form": "concession",
+      "ref": "Amos 3:1",
+      "strength": "commonly held",
+      "short": "Chosen by God, as they boast, yet still judged",
+      "about": "God speaks against Israel, yet calls them the family He brought up out of Egypt. This can be read as granting their boast, that they were His chosen people, though it will not hold back His judgment. The next verse joins the two: “Only you have I known,” and “therefore I will punish you.”",
+      "figure": {
+        "name": "Synchoresis, or concession",
+        "ref": "Amos 3:1",
+        "words": "the whole family that I brought up out of the land of Egypt",
+        "means": "granted: they are the chosen people God redeemed, as they boasted, yet that will not spare them"
+      },
+      "refs": [
+        "Amos 3:2"
+      ],
+      "evidence": "John Calvin says the prophet concedes to the Israelites what they boasted, that they were the elect people, yet God will not on this account desist from judging them. A. R. Fausset (Jamieson, Fausset and Brown), who credits Calvin for the reading, says Amos concedes their boast but implies that this only heightens their sins.",
+      "limit": "The words can also be read as a plain reminder of what God had done for Israel. Writers differ on how far they take in Judah as well as the northern kingdom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 3:1",
+          "quote": "Then the Prophet includes not here the kingdom of Judah, but concedes to the Israelites what they boasted, — that they were the elect people, the holy race of Abraham, the very nation which had been miraculously delivered. “Let, then,” he says, “all these boastings be granted, yet God will not, on this account, desist from executing his judgment upon them.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 3:1",
+          "quote": "all the descendants of Jacob, including Judah and Benjamin. ... However, as the prophecy following refers to the ten tribes, they must be chiefly, if not solely, meant: they were the majority of the nation; and so Amos concedes what they so often boasted, that they were the elect people of God [CALVIN], but implies that this only heightens their sins.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -738,6 +1203,130 @@
       ]
     },
     {
+      "id": "amos-3-2-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 3:2",
+      "strength": "some interpreters",
+      "short": "“Only you have I known”: a reproach, on one reading",
+      "about": "The LORD says that out of all the families of the earth He has known only Israel. On one reading this is a reproach: by nature they were no different from other nations, yet He chose them, and they answered His kindness with ingratitude.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 3:2",
+        "words": "Only you have I known",
+        "means": "God reminds them of His choice of them, to reproach their ingratitude"
+      },
+      "evidence": "John Calvin says many take the words as granting what Israel boasted of, but to him they seem rather a reproach: God expostulates with them for being so ungrateful, and upbraids them with this, that He had known them only, though they differed in nothing from other nations.",
+      "limit": "The words can also be read as granting what Israel boasted of, that the LORD had set them apart.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 3:2",
+          "quote": "Many think that he still concedes to the Israelites what they were wont to boast of ... but it seems rather to be a reproach cast on them. ... God then expostulates with them for being so ungrateful: You only, he says, have I known. ... as they in nothing differed from other nations ... the Lord upbraids them with this, that he had known them only",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-5-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 3:5",
+      "strength": "some interpreters",
+      "short": "The trap: on one reading, a rebuke to deaf ears",
+      "about": "The question expects the answer no: a trap is not sprung for nothing. On one reading God's warnings are like a net that stays until it takes its prey: what He declares will surely be done. So the picture rebukes Israel for hearing Him carelessly, as though He were only trifling with them.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 3:5",
+        "words": "when it has nothing to catch",
+        "means": "God's warnings are not empty: a rebuke to those who hear them with deaf ears"
+      },
+      "evidence": "John Calvin says that God's nets remain until He has taken His prey, so that His word is not ineffectual but sure to be accomplished, and that the prophet hence reproves the Israelites for receiving God's threats so heedlessly and with deaf ears, as though He were only trifling with them.",
+      "limit": "The rebuke is drawn from the picture; the verse itself only asks the question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 3:5",
+          "quote": "his nets remain until he has taken his prey ... The meaning then is, that God’s word is not ineffectual, but when God declares any thing, it is sure to be accomplished: and hence he reproves the Israelites for receiving so heedlessly and with deaf ears all God’s threatening, as though he was only trifling with them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-8-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Amos 3:8",
+      "strength": "some interpreters",
+      "short": "The lion's roar can mean that God has spoken",
+      "about": "The verse gives a picture first: a lion has roared, so who will not fear? What follows can be read as the meaning of the picture: the Lord GOD has spoken, so who will not prophesy? On this reading the lion's roar is God's own word, and one who has heard Him speak cannot but prophesy.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Amos 3:8",
+        "words": "The Lord GOD has spoken",
+        "means": "the meaning of the picture just before it: the lion's roar is the Lord GOD speaking"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hermeneia, or Interpretation: first comes the roaring lion with the question who will not fear, and then the interpretation, that the Lord has spoken, with the question who can but prophesy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 3:8",
+          "at": "Hermeneia; or, Interpretation, p. 402",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/402/mode/1up",
+          "quote": "Here we have first “The lion hath roared, Who will not fear?” and then the interpretation: “Adonai Jehovah hath spoken, Who can but prophesy?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The second half can also be read as a new thought set beside the first: as a lion's roar makes people fear, so the word of the Lord GOD makes His prophets speak."
+    },
+    {
+      "id": "amos-3-9-god-takes-his-people-to-court",
+      "kind": "figure",
+      "form": "god-takes-his-people-to-court",
+      "ref": "Amos 3:9",
+      "strength": "widely agreed",
+      "short": "Samaria put on trial before the nations",
+      "about": "God calls the great men in the citadels of Ashdod and Egypt to gather on the hills round Samaria and see the wrong done there. It is pictured as an open trial. Samaria is the one accused, the hills are the court, and foreign nations see her crimes, so that God’s judgment on her is shown to be just.",
+      "figure": {
+        "name": "Covenant lawsuit",
+        "ref": "Amos 3:9",
+        "words": "Assemble on the mountains of Samaria",
+        "means": "the nations are called to an open trial, with Samaria as the one accused"
+      },
+      "evidence": "Matthew Henry says the judgment is set there, Samaria is the criminal to be tried, and the trial is public. A. R. Fausset (Jamieson, Fausset and Brown) calls the mountains the tribunal, where Philistines and Egyptians sit as witnesses that the punishment is just. John Calvin says judges are set over Israel, as if seated on a tribunal, and God lays the kingdom’s oppressions before them.",
+      "limit": "The nations’ part in the trial is read in different ways: as judges, or as witnesses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Amos 3:9",
+          "quote": "There, upon a throne high and lifted up, the judgment is set. Samaria is the criminal that is to be tried; let them be present at the trial, for it shall be (as other trials are) public, in the face of the country; let them make an appointment to meet there from all parts, to judge between God and his vineyard.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 3:9",
+          "quote": "as it is the sin of princes that he arraigns, he calls on princes (the occupants of the \"palaces\") to be the witnesses. ... The mountains are to be the tribunal on which the Philistines and Egyptians are to sit aloft to have a view of your crimes, so as to testify to the justice of your punishment",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 3:9",
+          "quote": "Amos begins here to set judges over the Israelites ... I will prove to you how true my judgment is ... the idea of a tribunal is more suitable to the similitude that is used. It was then, as though the Egyptians and Idumeans were to be seated on an elevated place; and God were to set before them the oppressions, the robberies and iniquitous pillages, which prevailed in the kingdom of Israel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-3-10-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -761,6 +1350,49 @@
           "quote": "and he mentions one thing in particular ... that they accumulated much wealth by plunder and robbery. The Israelites were no doubt guilty of many other crimes; but by stating a part for the whole, he mentions one thing which includes other things, and intimates, that the people were wholly given to all kinds of crimes",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-11-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Amos 3:11",
+      "strength": "widely agreed",
+      "short": "Citadels full of plunder will be plundered",
+      "about": "In verse 10 the LORD says the people of Samaria store up violence and destruction in their citadels: what they robbed from others is heaped up there. So the judgment falls on the same place. An enemy will surround the land and plunder those citadels, and the robbers will themselves be robbed.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Amos 3:11",
+        "words": "plunder your citadels",
+        "means": "the citadels where they stored up what they robbed from others are themselves plundered"
+      },
+      "refs": [
+        "Amos 3:9-10"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it a just retribution in kind: palaces where the spoils of robbery were stored are spoiled. Matthew Henry says the punishment answers to the sin, for those who spoiled others shall themselves be spoiled. E. B. Pusey (Barnes' Notes) says they had heaped up the spoils of the oppressed there, and their spoiling should invite the spoiler.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 3:11",
+          "quote": "palaces shall be spoiled--a just retribution in kind ( Amo 3:10 ). The palaces in which spoils of robbery were stored up, \"shall be spoiled.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 3:11",
+          "quote": "observe how the punishment answers to the sin. ... They stored up robbery in their palaces, and therefore their palaces shall be spoiled; for what is got and kept wrongfully will not be kept long. ... the greatest of men, if they have spoiled others, shall themselves be spoiled, for the Lord is the avenger of all such.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 3:11",
+          "quote": "Thy palaces shall be spoiled;\" those palaces, in which they had heaped up the spoils of the oppressed. Man's sins are, in God's Providence, the means of their punishment. ... Their spoiling should invite the spoiler, their oppressions should attract the oppressor",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -811,6 +1443,153 @@
           "source": "keil-delitzsch",
           "on": "Amos 3:11",
           "quote": "The threat is introduced in the form of an aposiopesis. צר, enemy, וּסביב הארץ, and indeed round about the land ... i.e., will come, attack the land on all sides, and take possession of it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-12-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 3:12",
+      "strength": "commonly held",
+      "short": "“Rescued” here still belongs to the threat",
+      "about": "The LORD compares the Israelites in Samaria who will be rescued to the two legs or bit of an ear a shepherd snatches from a lion. “Rescued” may sound like comfort, but the words carry on the threat of verse 11. The people would be like a lion's prey, and very little would be saved.",
+      "refs": [
+        "Amos 3:11"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 3:12",
+        "words": "two legs or a piece of an ear",
+        "means": "the scraps a lion leaves: a threat that almost nothing of the people will be saved"
+      },
+      "evidence": "John Calvin says the threat before this verse is not softened here: the Prophet goes on to show that the whole people would become a prey to enemies like lions, though some hope is given. C. F. Keil (Keil and Delitzsch), taking verses 11 and 12 together as a threat, says the luxurious grandees of Samaria will only be able to save their life to the very smallest extent.",
+      "limit": "The verse still leaves some hope, since a few would be saved.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 3:12",
+          "quote": "They are then mistaken who think that the preceding commination is here designedly mitigated; for the Prophet does not do this, but continues the same subject, and shows that the whole people would become a prey, that their enemies would be like lions, and that they would have no strength to resist. Some hope, I indeed allow, is here given to the people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 3:11-12",
+          "quote": "The threat is introduced in the form of an aposiopesis. ... On the fall of Samaria, and the plundering thereof, the luxurious grandees, who rest upon costly pillows, will only be able to save their life to the very smallest extent, and that with great difficulty.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-13-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 3:13-14",
+      "strength": "widely agreed",
+      "short": "God threatens the altars Israel trusted in",
+      "about": "The God of Hosts calls for hearers and declares what He will do. When He punishes Israel, the altars of Bethel will be punished too. This is a threat against false worship: the altars Israel leaned on would be no help on that day, but would come under His judgment themselves.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 3:14",
+        "words": "I will visit destruction on the altars of Bethel",
+        "means": "God's threat that His judgment on Israel will reach even the altars of its idol worship"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says a fresh introduction brings out this feature in the threat: the punishment reaches even the altars of Bethel. John Calvin says the superstitions Israel trusted in would be no help, and that God Himself is the author of this threat. A. R. Fausset (Jamieson, Fausset and Brown) says God threatens the guilty, and that Israel thought Bethel's calves won God's favor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 3:13-14",
+          "quote": "This feature in the threat is brought out into peculiar prominence by a fresh introduction. ... The punishment of the sins of Israel is to extend even to the altars of Bethel, the seat of the idolatrous image-worship",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 3:14",
+          "quote": "the superstitions, in which he knew the Israelites falsely trusted, would be so far from being of any help to them, that they would, on the contrary, lead them to ruin ... God would visit the altars of Bethel ... the Israelites ... might have pretended that Amos had, without authority, threatened such a punishment. ... he shows God to be the author of this prophecy",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 3:13-14",
+          "quote": "God of hosts--having all the powers of heaven and earth at His command, and therefore One calculated to strike terror into the hearts of the guilty whom He threatens. ... Beth-el--the golden calves ... though Israel thought that by them their transgressions were atoned for and God's favor secured",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-4-1-anti-personification",
+      "kind": "figure",
+      "form": "anti-personification",
+      "ref": "Amos 4:1",
+      "strength": "some interpreters",
+      "short": "The proud rich spoken to as cattle",
+      "about": "Amos speaks to the rich of Samaria, who crush the poor, as cows. This can be read as contempt for their pride: he will not give them the name of men. On this reading he counts them, for all their wealth, as no more than cattle, and their rank is no excuse for not hearing the word of the LORD.",
+      "figure": {
+        "name": "Antiprosopopœia",
+        "ref": "Amos 4:1",
+        "words": "cows",
+        "means": "proud, rich people spoken of as cattle, to show contempt"
+      },
+      "evidence": "John Calvin says the prophet calls them cows by way of contempt and withholds from them the name of men. As he explains it, their riches and authority give them no excuse for not hearing the word of the Lord, and the prophet will regard them as cows and deal with them as freely as with his own cattle.",
+      "limit": "The BSB has “you women who oppress the poor”. The Hebrew has feminine forms but no separate word for women, and this reading takes them as the leading men of Samaria. Either way, Amos charges them with crushing the needy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 4:1",
+          "quote": "The Prophet asks by what privilege they meant to excuse themselves for not hearing the word of the Lord. If they pleaded their riches and their own authority ... ye are at the same time cows and I will regard you as cows; and I will not deal with you less freely than I do with my cattle.” ... The Prophet, by way of contempt, calls them here cows; and he also withholds from them the name of men.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-4-1-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Amos 4:1",
+      "strength": "commonly held",
+      "short": "“Cows” may be a female word used for rich men",
+      "about": "The rich of Samaria are called cows, a word for female cattle, and the rest of the verse speaks to them as women. It can be read as said of men, the nobles who crushed the poor. Called cows and not bulls, they are shown as men gone soft with ease, with little that is manly left in them.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Amos 4:1",
+        "words": "cows",
+        "means": "usually female cattle; here, on this reading, rich men who had grown soft in luxury"
+      },
+      "original": {
+        "note": "In Hebrew the words for cows, oppress and crush are in the form used for females, while the word for hear is in the form used for males. On this reading the male forms show who is really meant.",
+        "strong": [
+          "H6510",
+          "H6231",
+          "H7533",
+          "H8085"
+        ]
+      },
+      "evidence": "Adam Clarke thinks the prophet speaks catachrestically and means men of effeminate manners and idle lives, not the bulls of Bashan but the cows. A. R. Fausset (Jamieson, Fausset and Brown) calls the cows figurative for the luxurious nobles: the feminine expresses their effeminacy, and the masculine forms mixed with it show the real persons meant.",
+      "limit": "Others take the words as spoken to the rich women of Samaria themselves, as “you women” and “your husbands” in the BSB suggest. The note does not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Amos 4:1",
+          "quote": "But as the words in the text are generally feminine, it has been supposed that the prophecy is against the proud, powerful, voluptuous women. I rather think that the prophet speaks catachrestically; and means men of effeminate manners and idle lives. They are not the bulls of Bashan, but the cows; having little of the manly character remaining.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 4:1",
+          "quote": "Figurative for those luxurious nobles mentioned, Amo 3:9-10 ... The feminine, kine, or cows, not bulls, expresses their effeminacy. This accounts for masculine forms in the Hebrew being intermixed with feminine; the latter being figurative, the former the real persons meant.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -872,6 +1651,40 @@
       ]
     },
     {
+      "id": "amos-4-1-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 4:1",
+      "strength": "commonly held",
+      "short": "“You cows of Bashan”: a name meant as a rebuke",
+      "about": "Amos calls the rich of Samaria “cows of Bashan,” cattle from fat pastures. The name is a reproach. It rebukes people whom riches and ease had made dull, and who oppressed the poor and crushed the needy.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 4:1",
+        "words": "you cows of Bashan",
+        "means": "a name of reproach for rich people, dulled by ease, who oppressed the poor"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says Amos upbraids them for an unfeelingness that is the fruit of luxury, and that the reproachful name was probably meant to shame both men and ladies. John Calvin says the Prophet rebukes the torpid rich with greater asperity, calls them cows by way of reproach, and chiefly reproves them because they oppressed the poor.",
+      "limit": "The name may be aimed at the rich women of Samaria, at its rich men, or at both.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 4:1",
+          "quote": "He upbraids them not for fierceness, but for a more delicate and wanton unfeelingness, the fruit of luxury, fullness of bread, a life of sense, which destroy all tenderness, dull the mind ... The reproachful name was then probably intended to shame both; men, who laid aside their manliness in the delicacy of luxury; or ladies, who put off the tenderness of womanhood by oppression.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 4:1",
+          "quote": "As then this security makes the rich torpid and inattentive to any threatenings, and disobedient to God’s word ... the Prophet here rebukes them with greater asperity, and addresses them, by way of reproach, under the name of cows. ... But the Prophet chiefly reproves them, because they oppressed the poor and consumed the needy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-4-1-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -920,6 +1733,144 @@
       ]
     },
     {
+      "id": "amos-4-2-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Amos 4:2",
+      "strength": "widely agreed",
+      "short": "The LORD swears by His own holiness",
+      "about": "The LORD warns those who crush the poor in Samaria (verse 1), and He puts the warning as an oath. He swears by His own holiness: as surely as He is holy, the days are coming when they will be taken away with hooks. The Holy One will not let such wrong go unpunished.",
+      "refs": [
+        "Amos 4:1"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Amos 4:2",
+        "words": "sworn by His holiness",
+        "means": "God pledges His own holiness that the judgment He threatens will surely come"
+      },
+      "evidence": "Matthew Henry says God had often said it and was not heeded, so He swears it, and as sure as He is a holy God the wicked shall reap what they sow. C. F. Keil (Keil and Delitzsch) calls it a solemn oath by the Holy One, who cannot tolerate unrighteousness. E. B. Pusey (Barnes' Notes) says He pledges His own holiness. Joseph Benson says that as sure as God is holy, the judgment will come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Amos 4:2",
+          "quote": "He had often said it, and they regarded it not ... therefore he swears it in his wrath, and what he has sworn he will not revoke. He swears by his holiness, that attribute of his which is so much his glory ... for, as sure as God is a holy God, those that plough iniquity and sow wickedness shall reap the same.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 4:2",
+          "quote": "The announcement of the punishment for such conduct is introduced with a solemn oath, to make an impression, if possible, upon the hardened hearts. Jehovah swears by His holiness, i.e., as the Holy One, who cannot tolerate unrighteousness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 4:2",
+          "quote": "God swears by that holiness which they had profaned in themselves on whom it was called, and which they had caused to be profaned by others. He pledges His own holiness, that He will avenge their unholiness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 4:2",
+          "quote": "As sure as God is holy and true, so certainly will he bring the threatened judgment upon you",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-4-4-admission",
+      "kind": "figure",
+      "form": "admission",
+      "ref": "Amos 4:4",
+      "strength": "widely agreed",
+      "short": "Go on, then: God gives them up to their own way",
+      "about": "The LORD tells Israel to go on to Bethel and sin there, as they are set on doing. He does not approve of it or urge them to sin. Since they will not be turned back, He gives them up to the way they have chosen, and more of such worship will only be more rebellion.",
+      "refs": [
+        "Amos 4:5",
+        "Ezekiel 20:39"
+      ],
+      "figure": {
+        "name": "Epitrope, or admission",
+        "ref": "Amos 4:4",
+        "words": "Go to Bethel and transgress",
+        "means": "go on, then, in the way you will not leave: God giving them up to it, not approving it"
+      },
+      "evidence": "E. W. Bullinger lists Amos 4:4-5 under Epitrope, or Admission. A. R. Fausset (Jamieson, Fausset and Brown): God gives them up to self-willed idolatry. Joseph Benson: a strong irony, giving them over as incorrigible. John Calvin: God does not stir sinners on, but says Go to people who cannot be restrained. E. B. Pusey (Barnes' Notes): in irony Amos bids them go on in what they were set upon doing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 4:4-5",
+          "at": "Epitrope; or, Admission, p. 972",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/972/mode/1up",
+          "quote": "The Figure is used when we surrender a point which we feel to be wrong, but we admit it for the sake of argument. ... Amo 4:4-5 . -See under Irony",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 4:4",
+          "quote": "God gives them up to their self-willed idolatry, that they may see how unable their idols are to save them from their coming calamities. So Eze 20:39 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 4:4",
+          "quote": "A strong irony, giving them over as incorrigible: like that of Eze 20:39 , Go ye, serve every man his idols.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 4:4",
+          "quote": "It is indeed certain, that God does not stimulate sinners; but he thus manifests his extreme indignation. After having tried to restrain men, and seeing their ungovernable madness, he then says, “Go;” as though he said, “Ye are wholly irreclaimable; I effect nothing by my good advice ... Go then to Bethel, and there transgress; go to Gilgal, and transgress there again; heap sins on sins.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 4:4",
+          "quote": "But his irony is in bidding them go on to do, what they were doing earnestly, what they were set upon doing, and would not be withdrawn from. ... so Amos bids them do all they did, in their divided service of God, but tells them that to multiply all such service was to multiply transgression.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as irony, spoken in displeasure. Either way they are no command to sin and do not make this worship right."
+    },
+    {
+      "id": "amos-4-4-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Amos 4:4",
+      "strength": "some interpreters",
+      "short": "“Go to Bethel” can be heard as scorn",
+      "about": "Amos, speaking for God, tells Israel to go to Bethel and Gilgal and sin even more there. On this reading the people felt sure God fully approved of their worship, and trusted in it for their safety. The words can be heard as scorn for that trust: the worship they leaned on was hateful to God.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Amos 4:4",
+        "words": "Go to Bethel",
+        "means": "scorn for their trust that God approved their worship there and that it kept them safe"
+      },
+      "evidence": "John Calvin says the Prophet pours contempt on the perverse confidence in which the Israelites were hardened. They thought God fully approved their worship and confided in it as their safety, though it was nothing but abominations. That, he says, is the reason for the words that send them to Bethel.",
+      "limit": "The scorn is for their false trust in the worship at Bethel and Gilgal. The note does not say that God despised the sacrifices His own law commanded.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 4:4",
+          "quote": "The Prophet here again pours contempt on the perverse confidence, in which the Israelites were become hardened. They thought, indeed, that their worship was fully approved by God ... all their profane modes of worship were nothing but abominations, however much the Israelites confided in them as their safety. This is the reason why he now says Go ye to Bethel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-4-4-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -962,6 +1913,74 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "amos-4-4-indignation",
+      "kind": "figure",
+      "form": "indignation",
+      "ref": "Amos 4:4",
+      "strength": "some interpreters",
+      "short": "“Go to Bethel”: it can be heard as indignation",
+      "about": "“Go to Bethel and transgress” can be read as the language of indignation. God had tried to hold Israel back, and they would not be corrected. So, on this reading, He says “Go” to show how greatly He is displeased. He does not stir anyone up to sin.",
+      "figure": {
+        "name": "Aganactesis, or indignation",
+        "ref": "Amos 4:4",
+        "words": "Go to Bethel and transgress",
+        "means": "God's high displeasure with people who would not be restrained, not leave to sin"
+      },
+      "evidence": "John Calvin calls these words the language of indignation. He says God speaks ironically and at the same time shows His high displeasure with people no correction could restrain. God does not stimulate sinners; He so manifests His extreme indignation, saying “Go” after trying to restrain them.",
+      "limit": "The words are ironic as well: they sound like a command and are not one. The verse does not name the feeling, so the indignation is a reading of the tone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 4:4",
+          "quote": "It is the language of indignation; God indeed speaks ironically, and at the same time manifests his high displeasure, as though he had said, that they were wholly intractable, and could not be restrained by any corrections ... God does not stimulate sinners; but he thus manifests his extreme indignation. After having tried to restrain men, and seeing their ungovernable madness, he then says, “Go;”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-4-5-admission",
+      "kind": "figure",
+      "form": "admission",
+      "ref": "Amos 4:5",
+      "strength": "widely agreed",
+      "short": "Go on and proclaim the offerings you love",
+      "about": "The LORD tells Israel to go on and loudly proclaim their freewill offerings, since that is what they love to do. He does not approve of it: they were worshiping by their own will, not by His command. He lets them have their way, though it may only add sin to sin.",
+      "figure": {
+        "name": "Epitrope, or admission",
+        "ref": "Amos 4:5",
+        "words": "loudly proclaim your freewill offerings",
+        "means": "go on, then, with the worship you have chosen for yourselves: God letting them have their way, not approving it"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says self-will was their only rule, and Amos bids them go on in it. Adam Clarke has God tell them to proceed yet farther, publish the offerings, and see what their gods can do for them when He sends famine and the sword. John Calvin takes it as telling them to proclaim offerings that only add sin to sin, a worship devised at their own will.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 4:5",
+          "quote": "Self-will was their only rule. What they willed, they kept; and what they willed, they brake. Amos bids them then go on, as they did in their willfulness, breaking God's commands of set purpose, and keeping them by accident.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Amos 4:5",
+          "quote": "Proceed yet farther, and bring free-will offerings; testify superabundant gratitude to your wooden and metallic gods ... Proclaim and publish these offerings, and set forth the perfections of the objects of your worship; and see what they can do for you, when I, Jehovah, shall send drought, and blasting, and famine, and pestilence, and the sword among you.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 4:5",
+          "quote": "Bring forth then, and proclaim voluntary offerings; that is, “Appoint solemn assemblies with great pomp; yet this would be nothing else than to add sin to sin ... By saying that the Israelites loved to do these things, he reprobates their presumption in devising at their own will new modes of worship",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as irony, or as a challenge to see what such worship can do for them when famine and the sword come. Either way they are no command to do wrong, and God is not pleased with these offerings."
     },
     {
       "id": "amos-4-5-irony",
@@ -1243,6 +2262,33 @@
       ]
     },
     {
+      "id": "amos-4-11-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Amos 4:11",
+      "strength": "some interpreters",
+      "short": "Likeness to Sodom may be corrected: a few escaped",
+      "about": "The LORD says He overthrew some of Israel as He overthrew Sodom and Gomorrah. The next words can be read as correcting that saying: the ruin was nearly the same, but a few escaped, like a stick snatched from the fire. Even so, they did not return to Him.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Amos 4:11",
+        "words": "like a firebrand snatched from a blaze",
+        "means": "the likeness to Sodom would by itself say too much; these words add that a few were left"
+      },
+      "evidence": "John Calvin says nearly the same ruin as Sodom's came on Israel, only that a few escaped. He takes the second clause as a modification: with only the likeness to Sodom, Amos would have said too much, so he corrects or modifies his expression by saying that a few had remained.",
+      "limit": "The note does not say that the LORD misspoke. On this reading the second clause shows how far the likeness to Sodom goes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 4:11",
+          "quote": "nearly the same ruin had taken place among the people of Israel, only that a few escaped ... for the second clause of the verse ought no doubt to be taken as a modification; for had Amos only said, that they had been overthrown as Sodom and Gomorrah, he would have said too much. The Prophet then corrects or modifies his expression by saying, that a few had remained",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-4-11-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1278,6 +2324,162 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "amos-4-12-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 4:12",
+      "strength": "widely agreed",
+      "short": "God threatens worse than Israel has yet known",
+      "about": "Hunger, drought, plague and war have not turned Israel back. Now God says, “that is what I will do to you.” It is a threat of something worse than before, and can be read as leaving unsaid what will come. Not knowing may move Israel to repent before it falls.",
+      "refs": [
+        "Amos 4:2-3",
+        "Amos 4:6-11"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 4:12",
+        "words": "that is what I will do to you",
+        "means": "God's threat of a judgment worse than any He has yet sent"
+      },
+      "evidence": "Matthew Henry says God threatens sorer judgments than before, and does not say how. John Calvin has God say He will now bring the last punishment. A. R. Fausset (Jamieson, Fausset and Brown) calls it the last and worst, as already threatened. E. B. Pusey (Barnes' Notes) says God says more by His silence. C. F. Keil (Keil and Delitzsch) gives Jerome's words: the silence may lead Israel to repent.",
+      "limit": "The words can also be read as pointing back, to the judgment already threatened in verses 2 and 3.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Amos 4:6-13",
+          "quote": "How God threatens them with sorer judgments than any they had yet been under: \"Therefore, seeing you have not been wrought upon by correction hitherto, thus will I do unto thee, O Israel!\" He does not say how he will do, but it shall be something worse than had come yet",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 4:12",
+          "quote": "God says more by His silence. He had enumerated successive scourges. Now, with His hand uplifted to strike, He mentions none, but says, \"thus.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 4:12",
+          "quote": "This will I do to thee, Israel: “Thou hast already perceived with how many things I armed myself to take vengeance on the despisers of my law; I will now deal more severely with thee, for thy obstinacy compels me. Since, then, I have hitherto produced no effect on you, I will now bring the last punishment",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 4:12",
+          "quote": "thus will I do unto thee--as I have threatened (Amo 4:2-3). ... God is about to inflict the last and worst judgment on thee, the extinction of thy nationality",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 4:12",
+          "quote": "What Jehovah is now about to do is not expressed here more iratorum, but may clearly be discerned from what follows. \"When He has said, 'This will I do to thee,' He is silent as to what He will do, in order that, whilst Israel is left in uncertainty ... it may repent of its sins, and so avert the things which God threatens here\" (Jerome).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-1-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Amos 5:1",
+      "strength": "commonly held",
+      "short": "“This word” is then named: a lamentation",
+      "about": "Israel is called to hear “this word.” The verse then says what kind of word it is: “this lamentation I take up against you.” What the prophet brings the house of Israel is a word of mourning.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Amos 5:1",
+        "words": "this lamentation",
+        "means": "what “this word” is: a word of mourning"
+      },
+      "original": {
+        "note": "In Hebrew the word for “lamentation” is the one for a mournful song, a dirge for someone who has died.",
+        "strong": [
+          "H7015"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the lamentation an explanatory apposition, as if to say: namely, a lamentation. He takes it as a mournful song, a dirge for one who is dead. John Calvin reads the verse with an exegetic particle, so that “this word” is even a lamentation, a word that will constrain them to mourn.",
+      "limit": "On one reading the lamentation is a funeral song over Israel; on another it is a word that will bring Israel itself to mourn.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:1",
+          "quote": "a mournful song, lit., a lamentation or dirge for one who is dead ... is an explanatory apposition: which I raise or commence as (or \"namely\") a lamentation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 5:1",
+          "quote": "I rather think that another sense is more suitable to this place, which becomes evident by putting in an exegetic particle, Hear ye then this word which I raise upon you, even a lamentation ... I raise upon you a word, which will constrain you to mourn and lament",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-1-funeral-song",
+      "kind": "figure",
+      "form": "funeral-song",
+      "ref": "Amos 5:1-2",
+      "strength": "widely agreed",
+      "short": "“This lamentation”: a funeral song over Israel",
+      "about": "Amos calls Israel to hear a lamentation, the kind of song raised for the dead. Its words follow at once: “Fallen is Virgin Israel, never to rise again.” He mourns the kingdom as dead before its ruin comes, which may press the warning home to people who think themselves safe.",
+      "refs": [
+        "2 Samuel 1:17"
+      ],
+      "figure": {
+        "name": "Lament, or dirge",
+        "ref": "Amos 5:1",
+        "words": "this lamentation",
+        "means": "a dirge, as for the dead, over the destruction coming on the kingdom of Israel"
+      },
+      "original": {
+        "note": "In Hebrew this lamentation is a qinah, a mournful song for one who is dead, the word used of David's lament for Saul and Jonathan.",
+        "strong": [
+          "H7015"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) heads it an elegy, a dirge for one who is dead. E. B. Pusey (Barnes' Notes) says Amos begins with a funeral dirge over Israel's destruction, over people who thought themselves safe. Joseph Benson says it alludes to laments at funerals and bemoans the kingdom as dead. A. R. Fausset (Jamieson, Fausset and Brown) calls it an elegy for the coming destruction.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:1",
+          "quote": "The Elegy. ... a mournful song, lit., a lamentation or dirge for one who is dead (cf. Sa2 1:17 ; Ch2 35:25 ). ... The lamentation follows in Amo 5:2 , showing itself to be a song by the rhythm and by its poetical form.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 5:1",
+          "quote": "In order to impress Israel the more, Amos begins this his third appeal by a \"dirge\" over its destruction, mourning over those who were full of joy, and thought themselves safe and enviable. ... Amos said, \"Hear this word which I am lifting up,\" as a heavy weight, to cast it down \"against\" or \"upon you,\" a funeral \"dirge,\" O house of Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 5:1",
+          "quote": "It alludes to the lamentations made at funerals: so here the prophet bemoans the state of the kingdom of Israel as dead.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 5:1",
+          "quote": "ELEGY OVER THE PROSTRATE KINGDOM ... lamentation--an elegy for the destruction coming on you.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The song is also a prophecy: the ruin it mourns was still to come when Amos spoke, and in the same chapter God still calls Israel to seek Him and live."
     },
     {
       "id": "amos-5-2-prosopopoeia",
@@ -1338,6 +2540,57 @@
       ]
     },
     {
+      "id": "amos-5-4-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Amos 5:4",
+      "strength": "widely agreed",
+      "short": "“Seek Me and live!”: a promise put as an appeal",
+      "about": "Israel has just been mourned as fallen (verse 2), yet the LORD still calls to it: “Seek Me and live!” The promise that those who seek Him will live is put as an appeal, in two commands. It can be read as showing that mercy was still open to them if they would turn back to God.",
+      "refs": [
+        "Amos 5:2"
+      ],
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Amos 5:4",
+        "words": "Seek Me and live!",
+        "means": "a call that holds a promise: seek the LORD, and you will live"
+      },
+      "original": {
+        "note": "In Hebrew both words are commands, “seek Me” and “live”. The second carries the promise: those who seek Him shall live.",
+        "strong": [
+          "H1875",
+          "H2421"
+        ]
+      },
+      "evidence": "John Calvin says the prophet exhorts Israel to return and offers God's mercy, the gate of mercy being still open. Matthew Henry says they are exhorted to be sincere toward God, since seeking Him will be their life. C. F. Keil (Keil and Delitzsch) calls it an exhortation: seek me, so shall ye live.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:4",
+          "quote": "In saying, Seek me, the Prophet exhorts the Israelites to return to a sane mind: and then he offers them the mercy of God, if only they sought from the heart to reconcile themselves to him. ... intimating that the gate of mercy was still open, provided the Israelites did not persevere in their obstinacy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 5:4",
+          "quote": "They are here exhorted to be sincere and devout in their addresses to God ... To press this exhortation we are told to consider, (1.) What we shall get by seeking God; it will be our life; we shall find him, and shall be happy in him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:4-6",
+          "quote": "God requires that they should seek Him, and forsake idolatry, in order to live ... \"Seek me, and live,\" for \"Seek me, so shall ye live.\" ... After this warning the prophet repeats the exhortation to seek Jehovah",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not say that seeking God earns life. The call and the promise both come from the LORD, and they are held out to a nation just mourned as fallen (verse 2)."
+    },
+    {
       "id": "amos-5-4-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -1374,6 +2627,61 @@
           "quote": "but in this place he ascends higher, and says that these two things are wholly contrary — to seek God, and to seek Bethel; as though he said, “If ye from the heart return to me, renounce all the superstitions to which you have been hitherto attached.”",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-5-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Amos 5:5",
+      "strength": "widely agreed",
+      "short": "Gilgal's name sounds like its own exile",
+      "about": "God warns Israel away from its shrines, for Gilgal itself will go into exile. In Hebrew the town's name and the word for going into exile begin with the same sounds, so the name rings with its ruin. This can be read as saying that the place Israel trusted for safety would itself be destroyed.",
+      "figure": {
+        "name": "Homœopropheron, or alliteration",
+        "ref": "Amos 5:5",
+        "words": "Gilgal will surely go into exile",
+        "means": "in Hebrew, a run of like sounds, ha-gilgal galoh yigleh, that ties Gilgal's name to its fall"
+      },
+      "original": {
+        "note": "In Hebrew the words are ha-gilgal galoh yigleh. Gilgal and galoh both begin with g and l, and yigleh, from the same verb as galoh, repeats those sounds.",
+        "strong": [
+          "H1537",
+          "H1540"
+        ]
+      },
+      "evidence": "John Calvin names an alliteration in the prophet's words, and says the place where Israel thought itself safe would be destroyed. A. R. Fausset (Jamieson, Fausset and Brown) calls it a play on similar sounds, Gilgal, galoh, yigleh. E. B. Pusey (Barnes' Notes) points to the likeness of sound, and C. F. Keil (Keil and Delitzsch) to the similar ring of the words.",
+      "limit": "Some also hear the meaning of Gilgal, rolling, in the words: the place of rolling will be rolled away. The verb in the verse is the one for going into exile.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:5",
+          "quote": "There is an alliteration in the words of the Prophet, “Gilgal by rolling shall be rolled;” for Gilgal means rolling. ... God intimates that this place, under the protection of which the Israelites thought themselves safe, would be destroyed",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 5:5",
+          "quote": "Gilgal shall surely go into captivity--a play on similar sounds in the Hebrew, Gilgal, galoh, yigleh: \"Gilgal (the place of rolling) shall rolling be rolled away.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 5:5",
+          "quote": "the words are connected, although not the same. In all cases, the likeness of sound was calculated to fix them in men's memories. ... Still more would the words, Hag-gilgal galo yigleh, because the name Gilgal still retained its first meaning",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:4-6",
+          "quote": "Gilgal would wander into captivity (an expression used here on account of the similarity in the ring of גּלגּל and גּלה יגלה).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1475,6 +2783,44 @@
       ]
     },
     {
+      "id": "amos-5-8-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Amos 5:8",
+      "strength": "some interpreters",
+      "short": "“The face of the earth”: may be a fuller phrase",
+      "about": "The LORD pours the waters of the sea over “the face of the earth.” The sentence would be complete with “the earth” alone, so “the face of” can be read as a fuller wording that gives “the earth” more force. It may be a Hebrew way of speaking that the New Testament keeps in Greek, as in Luke 21:35.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Words",
+        "ref": "Amos 5:8",
+        "words": "the face of",
+        "means": "a fuller wording that can be read as giving “the earth” more force"
+      },
+      "refs": [
+        "Luke 21:35"
+      ],
+      "original": {
+        "note": "In Hebrew the added word is panim, “face,” here in the form pene.",
+        "strong": [
+          "H6440"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words in Figures of Speech under Pleonasm, or Redundancy, among his examples of the Hebrew word for faces. He says that of two such nouns one appears to be redundant, but is used to enhance and emphasize the force of the other, and that in the New Testament, though the words are Greek, we have the same Hebrew idiom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 5:8",
+          "at": "Pleonasm; or, Redundancy: Words, “faces,” pp. 406-407",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/407/mode/1up",
+          "quote": "two nouns are often used together, one of which appears to be redundant. ... certain words, which are thus commonly used to enhance and emphasize the force of the other noun. ... “And poureth them out upon the face of the earth.” In the N.T., though we have Greek words, we have the same Hebrew idiom.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-5-10-same",
       "kind": "parallelism",
       "form": "same",
@@ -1530,6 +2876,43 @@
           "retrieved": "2026-11-22"
         }
       ]
+    },
+    {
+      "id": "amos-5-15-lingering",
+      "kind": "figure",
+      "form": "lingering",
+      "ref": "Amos 5:15",
+      "strength": "commonly held",
+      "short": "“Hate evil and love good”: the same call again",
+      "about": "Amos has just said, “Seek good, not evil”. Now he gives the same call in other words: “Hate evil and love good”. This may explain what seeking good means: to love it, and to set up justice in the gate. He may also repeat it to goad a people slow to repent.",
+      "figure": {
+        "name": "Epimone, or lingering",
+        "ref": "Amos 5:15",
+        "words": "Hate evil and love good",
+        "means": "the call of the verse before, to seek good and not evil, given again in other words"
+      },
+      "refs": [
+        "Amos 5:14"
+      ],
+      "evidence": "John Calvin says Amos inculcates the same truth, and does so on purpose, since it was hard to bring this people to repentance and they needed to be goaded often. C. F. Keil (Keil and Delitzsch) says Amos repeats the admonition to seek good and hate evil, and that seeking good is explained in verse 15 as loving good, and further defined as setting up justice in the gate.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:15",
+          "quote": "The Prophet inculcates the same truth; and he did this designedly; for he saw that nothing was more difficult than to bring this people to repentance ... it was therefore necessary often to goad them as Amos does here. Hence he bids them to hate evil and to love good.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:13-15",
+          "quote": "Amos repeats the admonition to seek good and hate evil, if they would live and obtain favour with God ... Seeking good is explained in v. 15 as loving good, and this is still further defined as setting up justice in the gate, i.e., maintaining a righteous administration of justice at the place of judgment",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse also adds a call that the verse before does not have: “establish justice in the gate.”"
     },
     {
       "id": "amos-5-15-synecdoche",
@@ -1618,6 +3001,156 @@
       ]
     },
     {
+      "id": "amos-5-16-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "Amos 5:16",
+      "strength": "commonly held",
+      "short": "“Therefore” again, after the call to seek good",
+      "about": "In verse 13 Amos said “Therefore”, then turned to call Israel to seek good and hate evil. Here he says “Therefore” again and goes on from verse 13, not from that call. The people will not listen but hold on to their wrongdoing, and so wailing will fill their streets.",
+      "refs": [
+        "Amos 5:13-15"
+      ],
+      "figure": {
+        "name": "Epanalepsis, or resumption",
+        "ref": "Amos 5:16",
+        "words": "Therefore",
+        "means": "the “Therefore” of verse 13, taken up again after the appeal of verses 14 and 15 to bring in the judgment"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): “Therefore” is resumed from verse 13, since God foresees that they will not obey the appeal of verses 14 and 15. C. F. Keil (Keil and Delitzsch): the word is not connected with the admonitions of verses 14 and 15 but links on to the substance of verse 13, that calls to return are fruitless and the ungodly persist.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 5:16",
+          "quote": "Therefore--resumed from Amo 5:13 . God foresees they will not obey the exhortation ( Amo 5:14-15 ), but will persevere in the unrighteousness stigmatized",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:16",
+          "quote": "Lâkhēn (therefore) is not connected with the admonitions in Amo 5:14 , Amo 5:15 , ... it rather links on to the substance of Amo 5:13 , which involves the thought that all admonition to return is fruitless, and the ungodly still persist in their unrighteousness",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "“Therefore” can also be read as a new start, opening God's sentence on the wrongs named earlier, in verses 7 and 10 to 12."
+    },
+    {
+      "id": "amos-5-17-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Amos 5:17",
+      "strength": "widely agreed",
+      "short": "Why every vineyard will be full of wailing",
+      "about": "There will be wailing even in the vineyards, once places of gladness, and God gives the reason: He Himself will pass through the land. He once passed through Egypt in judgment; now He will pass through Israel to judge it.",
+      "refs": [
+        "Exodus 12:12"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Amos 5:17",
+        "words": "for I will pass through your midst",
+        "means": "the reason for the wailing: the LORD Himself will pass through the land in judgment"
+      },
+      "evidence": "John Calvin says a reason is added why the whole country would mourn: the Lord would pass through it as an enemy. C. F. Keil (Keil and Delitzsch) says the verse names the event that occasions the lamentation: He will pass through Israel in judgment, as once through Egypt. Matthew Henry says the ruin of the land is the occasion of all this wailing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:17",
+          "quote": "A reason is now added, why the whole country would be taken up with lamentation and mourning; for the Lord would pass through the whole land. Surely nothing was more to be desired, than that God should visit his own land; but he here declares that he would pass through as an enemy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:16-17",
+          "quote": "Amo 5:17 mentions the event which occasions the lamentation everywhere. ... And just as the Lord once passed through Egypt, so will He now pass judicially through Israel, and slay the ungodly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 5:16-20",
+          "quote": "Even in all vineyards, where there used to be nothing but mirth and pleasure, there shall be general wailing ... the advances of that ruin are the occasion of all this wailing: I will pass through thee, as the destroying angel passed through the land of Egypt to destroy the first-born",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-17-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 5:17",
+      "strength": "widely agreed",
+      "short": "“I will pass through your midst”: said as a threat",
+      "about": "Even Israel's vineyards will be full of wailing, for the LORD will pass through. A visit from God might seem a blessing, but this is a threat: He would come like an enemy who lays a land waste. The words can recall Exodus 12:12, “I will pass through the land of Egypt”, when He struck the firstborn.",
+      "refs": [
+        "Exodus 12:12"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 5:17",
+        "words": "I will pass through your midst",
+        "means": "a threat that God will go through the land of Israel as an enemy does, to punish"
+      },
+      "evidence": "John Calvin says the Prophet threatens a passing through like that of an enemy who spreads devastation wherever he comes. Matthew Henry calls verses 16 and 17 a very terrible threatening, and compares the destroying angel who passed through Egypt. Joseph Benson speaks of the prophet's threatenings here, and explains that God will act like an enemy that destroys a country as he marches through it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:17",
+          "quote": "Surely nothing was more to be desired, than that God should visit his own land; but he here declares that he would pass through as an enemy. As then an enemy runs through a country and spreads devastation wherever he comes, such would be the passing through, which the Prophet now threatens.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 5:16-20",
+          "quote": "A very terrible threatening of destruction approaching ... I will pass through thee, as the destroying angel passed through the land of Egypt to destroy the first-born, but then passed over the houses of the Israelites.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 5:16-17",
+          "quote": "the word therefore, which introduces his threatenings, is to be referred to the twelfth verse ... For I will pass through thee, saith the Lord To punish all everywhere: I will act like an enemy that invades and destroys a country as he marches through it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-18-common-cause",
+      "kind": "figure",
+      "form": "common-cause",
+      "ref": "Amos 5:18",
+      "strength": "some interpreters",
+      "short": "Amos asks them what that day will be for them",
+      "about": "Some in Israel said they longed for the Day of the LORD. Amos stops to ask them what that day will be for them. The question can be read as an appeal to their own consciences, whether they scoffed or only pretended to hope: whatever good that day held was not for people like them.",
+      "figure": {
+        "name": "Anacœnosis",
+        "ref": "Amos 5:18",
+        "words": "What will the Day of the LORD be for you",
+        "means": "a question put to their own consciences: what good would that day be to them?"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says Amos meets the hypocrisy or the scoff of these people by the appeal to their consciences in this question. They had nothing in common with that day or with God, and whatever good it had was not for such as they.",
+      "limit": "Amos does not wait for their answer. He gives it himself in the next words: “It will be darkness and not light.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 5:18",
+          "quote": "Amos meets the hypocrisy or the scoff, by the appeal to their consciences, \"to what end is it to you?\" They had nothing in common with it or with God. Whatever it had of good, was not for such as them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-5-18-exclamation",
       "kind": "figure",
       "form": "exclamation",
@@ -1695,6 +3228,42 @@
       ]
     },
     {
+      "id": "amos-5-20-common-cause",
+      "kind": "figure",
+      "form": "common-cause",
+      "ref": "Amos 5:20",
+      "strength": "commonly held",
+      "short": "Amos lets their own consciences answer",
+      "about": "Amos has told those who long for the Day of the LORD that it will be darkness for them. Now he turns the same words into a question and puts it to them: is it not so? He appeals to what their own consciences already know: that day will be dark for them.",
+      "figure": {
+        "name": "Anacœnosis",
+        "ref": "Amos 5:20",
+        "words": "Will not the Day of the LORD be darkness",
+        "means": "a question put to their own consciences, which already know the answer"
+      },
+      "refs": [
+        "Amos 5:18"
+      ],
+      "evidence": "E. B. Pusey (Barnes' Notes) says Amos appeals to their own consciences whether it is not as he has said, and turns quickly round upon the conscience to make it tell what it knows. Matthew Henry puts the question as one to their own consciences, whether these do not tell them that it will be so.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 5:20",
+          "quote": "and then appeals to their own consciences, \"is it not so, as I have said?\" ... The prophet then, turns quick round upon the conscience, and says, \"tell me, for you know.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 5:18-20",
+          "quote": "The day of the Lord is darkness, and not light ... Shall it not be so? ... Do not your own consciences tell you that it will be so, that it will be very dark, and no brightness in it?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-5-20-question",
       "kind": "figure",
       "form": "question",
@@ -1754,6 +3323,35 @@
       ]
     },
     {
+      "id": "amos-5-20-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Amos 5:20",
+      "strength": "some interpreters",
+      "short": "“And not light”: may repeat “darkness” for stress",
+      "about": "Amos asks, “Will not the Day of the LORD be darkness,” and adds, “and not light.” The added words can be read as saying the same thing again by denying its opposite. Put both ways, the statement is stressed and calls for special attention.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Sentences",
+        "ref": "Amos 5:20",
+        "words": "and not light",
+        "means": "the same thing said again by denying its opposite, to stress it"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Pleonasm, or Redundancy, among sentences where the sense is put positively and then negatively, or the other way round. He says this greatly emphasizes the original statement and calls very special attention to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 5:20",
+          "at": "Pleonasm; or, Redundancy: Sentences, Negatively, p. 416",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/416/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “Shall not the day of the Lord be darkness, and not light?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-5-21-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -1782,6 +3380,102 @@
           "on": "Amos 5:21",
           "quote": "I hate, I despise--The two verbs joined without a conjunction express God's strong abhorrence.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-25-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Amos 5:25-26",
+      "strength": "commonly held",
+      "short": "Idols of the wilderness, told long afterward",
+      "about": "The LORD speaks of Israel's forty years in the wilderness and names idols they took along, Sakkuth and Kaiwan. The books of Moses tell of the golden calf (Exodus 32:1-6) but do not mention this worship. We learn of it long afterward through Amos, whose words Stephen quotes (Acts 7:42-43).",
+      "refs": [
+        "Exodus 32:1-6",
+        "Acts 7:42-43"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Amos 5:26",
+        "words": "Sakkuth your king and Kaiwan your star god",
+        "means": "idols Israel worshiped in the wilderness, which the books of Moses do not mention"
+      },
+      "evidence": "E. W. Bullinger, under Subsequent Narration, says that here we learn the names of certain gods which Israel worshipped in the wilderness. E. B. Pusey (Barnes' Notes) says this worship came after that of the calf, and that Moses makes no mention of it; he takes Kaiwan more naturally as a common noun than as a name.",
+      "limit": "Scholars differ on verse 26: some read Kaiwan as a common word and not a name, and some take the verse of Israel in Amos's own day or in days to come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 5:25-26",
+          "at": "Hysteresis; or, Subsequent Narration, pp. 710-711",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/710/mode/1up",
+          "quote": "Here we learn the names of certain of the gods which the Children of Israel worshipped in the wilderness.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 5:26",
+          "quote": "certainly it is most natural to render it not as a name, but as a common noun. ... The worship was certainly some form of star-worship, since there follows, \"the star of your god.\" It took place after the worship of the calf. ... Of the special idolatry there is no mention in Moses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-26-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Amos 5:26",
+      "strength": "some interpreters",
+      "short": "Why their sacrifices may not have been for God",
+      "about": "God asks whether Israel brought Him sacrifices in the wilderness. The question can be read as meaning no, and these next words as giving the reason: they carried idols along with them. On this reading the two could not go together, so they were not really worshiping God.",
+      "refs": [
+        "Amos 5:25"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Amos 5:26",
+        "words": "You have taken along Sakkuth your king",
+        "means": "can be read as the reason God denies that they sacrificed to Him: they carried idols along with them"
+      },
+      "evidence": "E. B. Pusey (Barnes’ Notes) says verse 26 assigns the reason for the denial that they sacrificed to God in the wilderness: since they carried about the tabernacle of their king, they did not really worship God, for the two were incompatible.",
+      "limit": "The note does not claim that no sacrifices were made in the wilderness, only that, on this reading, they were not truly for God. Scholars differ on whether the word given here as Sakkuth is an idol's name or a word for the tent the idol was carried in.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 5:26",
+          "quote": "He assigns the reason, why he had denied that they ... to God in the wilderness. \"Did ye offer sacrifices unto Me, and ye bare?\" that is, seeing that ye bare. The two were incompatible. Since they did \"carry about the tabernacle of their king,\" they did not really worship God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-26-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 5:26",
+      "strength": "some interpreters",
+      "short": "“Your king”: a title that may be a reproach",
+      "about": "The LORD names Sakkuth, an idol Israel carried, and calls it “your king.” The title can be read as a sharp reproach. God Himself was Israel's King, so on this reading the words rebuke their ingratitude in refusing His rule and seeking an idol as king instead.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 5:26",
+        "words": "your king",
+        "means": "a reproach: they had refused God's rule and taken an idol as king"
+      },
+      "evidence": "John Calvin says the idol is called their king by way of reproach. Since God would be deemed the king of Israel, it was the basest ingratitude in them to seek an idol to be their king, and he sharply upbraids them for refusing God His own kingdom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:26",
+          "quote": "He called it their king by way of reproach ... Since then God would be deemed the king of Israel ... it was the basest ingratitude in them to seek an idol to be their king; it was indeed a denial of God which could not be borne, not to allow themselves to be governed by him. We hence see how sharply he upbraids them, for had refused to God his own kingdom",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1837,6 +3531,50 @@
       ]
     },
     {
+      "id": "amos-6-1-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 6:1",
+      "strength": "widely agreed",
+      "short": "“Those at ease in Zion”: a rebuke of false security",
+      "about": "Amos pronounces woe on the leading men of Zion and Samaria. The words rebuke their false security: they lived at ease, sure of themselves, and dismissed “the day of calamity” (verse 3) as if it were far off.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 6:1",
+        "words": "Woe to those at ease",
+        "means": "a rebuke of leading men for their careless security"
+      },
+      "refs": [
+        "Amos 6:3"
+      ],
+      "evidence": "John Calvin says the Prophet inveighs against the gross and heedless security of the chiefs of both kingdoms. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary) say the confident, or complacent, rulers are summoned to listen to the rebuke of the Divine Judge. Alexander Maclaren says Amos begins with scourging their reckless security, at ease because they put far away the evil day.",
+      "limit": "Quiet leisure may not itself be what is blamed, but ease that is not moved when God shows His displeasure.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 6:1",
+          "quote": "Hence he pronounces here a curse on the secure and those at ease; not that it is an evil thing ... when any one quietly enjoys his leisure; but, not to be moved, when the Lord openly shows himself to be displeased and angry ... The Prophet then, after having inveighed against the gross and heedless security, with which the chiefs of both kingdoms were inebriated",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Amos 6:1",
+          "quote": "the confident (or complacent) dwellers in the mountain of Samaria; i.e., the upper luxurious classes, “the chief of the first of nations,” meaning the rulers, to whom Israel, the supreme and highly-favoured nation, comes up for judgment and for guidance in all civil affairs. These are now summoned to listen to the rebuke of the Divine Judge.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "maclaren",
+          "on": "Amos 6:1-8",
+          "quote": "He begins with scourging the reckless security already referred to. These notables in Israel were ‘at ease’ because they ‘put far away the evil day,’",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/amos/6.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-6-3-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -1883,6 +3621,72 @@
       ]
     },
     {
+      "id": "amos-6-3-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 6:3",
+      "strength": "commonly held",
+      "short": "Rebuked for waving away the day of calamity",
+      "about": "Amos tells the leading men, “You dismiss the day of calamity.” He says it to rebuke them. They put the thought of God's judgment far from them and felt secure, and they may have taken His warnings as empty words that would never come true.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 6:3",
+        "words": "You dismiss the day of calamity",
+        "means": "a rebuke for putting the thought of God's judgment far away"
+      },
+      "evidence": "John Calvin says the Prophet reproves them for rejecting, through haughtiness and obstinacy, all God's threatening, as if it were vain and would never be executed. Alexander Maclaren says Amos begins with scourging the reckless security of men who were at ease because they put far away the evil day.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 6:3",
+          "quote": "The Prophet here reproves the Jews and Israelites for another crime, — that they had often provoked God’s wrath, and ceased not by their sins to call forth new punishments, and in the meantime rejected, through their haughtiness and obstinacy, all his threatening, as if they were vain, and would never be executed on them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "maclaren",
+          "on": "Amos 6:1-8",
+          "quote": "He begins with scourging the reckless security already referred to. These notables in Israel were ‘at ease’ because they ‘put far away the evil day,’",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/amos/6.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-6-4-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 6:4",
+      "strength": "commonly held",
+      "short": "Rebuked for lounging when God called them to mourn",
+      "about": "Amos describes the rich lying on ivory beds and feasting on lambs and calves. The words are a rebuke, though such things were not sinful in themselves. The rich are blamed for giving themselves up to pleasure at the very time God was calling them to mourn.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 6:4",
+        "words": "You lie on beds inlaid with ivory",
+        "means": "a rebuke for going on with pleasure while God was calling them to mourn"
+      },
+      "evidence": "John Calvin says luxury is not simply what is blamed: Amos upbraids them for an iron neck against God's judgments, going on in indulgence when the Lord called them to mourning. Matthew Henry says what they are charged with is not in itself sinful, but they exceeded all bounds in it while God was calling them to weeping and mourning.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 6:4",
+          "quote": "luxury is not simply reprehended by the Prophet ... but he upbraids the Israelites for setting up an iron neck against God’s judgments ... To use ivory beds was not in itself bad, except that excess is ever to be condemned ... but when the Lord called them to mourning ... it was a stupidity not to be endured, for them to continue their indulgences",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 6:1-7",
+          "quote": "That which they are here charged with is not in itself sinful (these things might be soberly and moderately used), but they placed their happiness in the gratification of their carnal appetites ... they exceeded all bounds in them, and this at a time when God in his providence was calling them to weeping and mourning",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-6-6-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1908,6 +3712,101 @@
           "quote": "An integral part of men (collectively) is put for the whole, or others associated with them ... Amo 5:15; Amo 6:6. -“Joseph” is put for the ten tribes or the kingdom of Israel.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-6-8-adjournment-i-e-an-old-name-for-a-new-thing",
+      "kind": "figure",
+      "form": "adjournment-i-e-an-old-name-for-a-new-thing",
+      "ref": "Amos 6:8",
+      "strength": "commonly held",
+      "short": "Can be read as a name kept after its honor was lost",
+      "about": "“Jacob’s pride” was once a good name, for the honor God had given him (Psalm 47:4). Now the LORD abhors it. The words can be read as an old name kept after its reason was gone: Israel had taken God’s gift as his own, and what bore the name was no longer worthy of it.",
+      "refs": [
+        "Psalm 47:4"
+      ],
+      "figure": {
+        "name": "Ampliatio",
+        "ref": "Amos 6:8",
+        "words": "Jacob’s pride",
+        "means": "what was once called Jacob’s excellence, but was no longer worthy of the name"
+      },
+      "original": {
+        "note": "In Hebrew the word is gaon, which can mean excellence as well as pride. Psalm 47:4 has the same two words in a good sense: “the pride of Jacob, whom He loves.”",
+        "strong": [
+          "H1347"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ampliatio: the words name what was once so called but was no longer worthy of the name, if the temple is meant. E. B. Pusey (Barnes' Notes) says the word was used of the excellency God had given Jacob, and that when Israel took as his own what he held from God, it became pride, which God abhors.",
+      "limit": "On one reading the words mean the temple, still called by its old name of honor. They can also be read simply as Jacob’s pride, or as everything Jacob was proud of.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 6:8",
+          "at": "Ampliatio; or, Adjournment: i.e. , an Old Name for a New Thing, p. 690",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/690/mode/1up",
+          "quote": "“I abhor the excellency of Jacob”: i.e. , that which was once so called, but was no longer worthy of the name, if this were the Temple, it is so called by Ampliatio",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 6:8",
+          "quote": "The word \"excellency\" is used of the Majesty of God Himself; ... then of that \"excellency\" which God had given to \"Jacob\" Psa 47:4 . ... Now that Israel took as his own what he held from God, his \"excellency\" became pride, and God says, \"I abhor\" it, as a thing loathsome and abominable",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-6-8-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Amos 6:8",
+      "strength": "widely agreed",
+      "short": "God swears by Himself to give up the proud city",
+      "about": "The Lord backs His threat with an oath, and He swears by Himself, since there is no one greater to swear by. People call on God to witness that they speak the truth; God takes up this human way of speaking and pledges His own self, so that no one may treat the threat as empty.",
+      "refs": [
+        "Hebrews 6:13",
+        "Hebrews 6:17"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Amos 6:8",
+        "words": "has sworn by Himself",
+        "means": "God’s oath on His own self: as surely as He is God, this will come true"
+      },
+      "original": {
+        "note": "In Hebrew the words are “by His soul,” which can mean by His own life.",
+        "strong": [
+          "H5315"
+        ]
+      },
+      "evidence": "John Calvin says the threat is confirmed by an oath, in a form of swearing God borrows from men. E. B. Pusey (Barnes' Notes) says God confirms the truth of His word by an oath, meaning that this is as true as that He is God. Matthew Henry says that, having no one greater to swear by, He swore by Himself, and that the oath puts the sentence past recall.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 6:8",
+          "quote": "But that this threatening might not be slighted, the Prophet confirms it by interposing an oath. ... He swears by his soul, that is, by his life, as though he were one of mankind. ... God borrows from men this mode of swearing; as though he said, “If men be believed when swearing by their life, which yet is evanescent, of how much greater weight must that oath be, by which I pledge my own life?”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 6:8",
+          "quote": "It is a yet greater condescension that God should confirm the truth of His word by an oath. For we call God to witness, lest, by reason of the vast reign of falsehood among people, we should be thought not to speak true. ... Our oaths mean, \"As God is true, and as He avenges untruth, this which I say is true.\" So God says, \"As I am God, this is true.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 6:8",
+          "quote": "it is bound with an oath, which puts the sentence past revocation: The Lord God has sworn, and he will not repent, and, since he could swear by no greater, he has sworn by himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1970,6 +3869,111 @@
       ]
     },
     {
+      "id": "amos-6-12-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 6:12",
+      "strength": "some interpreters",
+      "short": "“Justice into poison”: may rebuke Israel's pride",
+      "about": "After two questions, about horses on cliffs and oxen plowing the sea, Israel is told, “you have turned justice into poison.” It can be read as a rebuke of their pride: they thought God was bound to them, while they broke His covenant and provoked His anger.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Amos 6:12",
+        "words": "you have turned justice into poison",
+        "means": "a rebuke of people who thought God bound to them while they provoked Him"
+      },
+      "evidence": "John Calvin says the Prophet reproves the supreme haughtiness of the people, who thought God bound to them though they, as it were, designedly provoked His wrath. They had turned judgment into gall, and so were covenant-breakers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 6:12",
+          "quote": "the Prophet here reproves the supreme haughtiness of the Israelitic people, who thought God bound to them though, at the same time, they, as it were, designedly provoked his wrath. ... But ye have turned judgment into gall, and righteousness into hemlock Since then ye are thus covenant-breakers, what can God now do?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-6-13-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Amos 6:13",
+      "strength": "some interpreters",
+      "short": "“You who rejoice” can be heard as scorn",
+      "about": "Amos calls these people by the thing they do, as if it were their name: the rejoicers. It can be read as said with contempt, and with wonder at their folly. They were glad of a power and strength they thought they had, and it was soon to pass away.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Amos 6:13",
+        "words": "you who rejoice",
+        "means": "a scornful name for them, the rejoicers, said in wonder at their folly"
+      },
+      "original": {
+        "note": "In Hebrew this is one word, hasemechim, the rejoicers, set first in the verse like a name for the people it speaks of.",
+        "strong": [
+          "H8056"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) renders the words literally as the rejoicers, and says Amos speaks of them with contempt and wonder at their folly, much as we call people cowards or renegades. What they rejoiced in, he says, was the power and strength they thought they had, soon to shrivel away.",
+      "limit": "The scorn is read in the opening word. The note does not settle whether Lo-debar is a town here, as the BSB has it, or the words for a thing that is nothing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 6:13",
+          "quote": "Literally, \"the rejoicers!\" Amos, as is his wont, speaks of them with contempt and wonder at their folly, \"the rejoicers!\" much as we say, the cowards! the renegades! ... This \"non-thing\" was their power, strength, empire, which they thought they had, but which was soon to shrivel away as a scroll.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-6-13-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 6:13",
+      "strength": "widely agreed",
+      "short": "Amos rebukes Israel's boast in its own strength",
+      "about": "Israel is glad over its victories and says it won them by its own strength. Amos puts that boast into words in order to rebuke it. They trust in their own power and leave God out, though a strength without God is nothing to be glad about.",
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "Amos 6:13",
+        "words": "by our own strength",
+        "means": "the boast Amos rebukes: Israel trusts in its own power and not in God"
+      },
+      "original": {
+        "note": "In Hebrew the name Lo-debar can also be read as “nothing”. Read so, the rebuke is that they are glad over nothing.",
+        "strong": [
+          "H3810"
+        ]
+      },
+      "evidence": "John Calvin says the prophet reproves them because they rejoiced in nothing and sought their strength from themselves. E. B. Pusey (Barnes' Notes) says Amos speaks of them with contempt and wonder at their folly, and that Israel ascribed God's gift to himself. C. F. Keil (Keil and Delitzsch) says the verse condemns the perversity of trusting in their own power.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 6:13",
+          "quote": "Hence the Prophet here reproves them, because they rejoiced in nothing ... But as they renounced God, and despised all his instructions, nay, as they were manifestly his enemies, whence was this safety to come, which they promised to themselves, except they sought to derive their strength from themselves?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 6:13",
+          "quote": "Amos, as is his wont, speaks of them with contempt and wonder at their folly, \"the rejoicers!\" much as we say, the cowards! the renegades! ... Israel ascribed God's gift to himself. ... \"By our own strength,\" he said, instead of, \"by the help of God;\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 6:12-14",
+          "quote": "here they stand for the military resources, with which they fancied that they could conquer every foe. ... the perversity condemned in Amo 6:12 , Amo 6:13 , of trusting in their own power.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-6-13-same",
       "kind": "parallelism",
       "form": "same",
@@ -2017,6 +4021,50 @@
       ]
     },
     {
+      "id": "amos-7-1-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Amos 7:1-7",
+      "strength": "widely agreed",
+      "short": "Four visions open with nearly the same words",
+      "about": "“This is what the Lord GOD showed me” opens the vision of the locusts. The same words, or nearly the same, open the next three: the fire (verse 4), the plumb line (verse 7) and the summer fruit (8:1). They can set these four visions apart from the fifth, which opens with “I saw the Lord” (9:1).",
+      "refs": [
+        "Amos 8:1",
+        "Amos 9:1"
+      ],
+      "figure": {
+        "name": "Epibole, or overlaid repetition",
+        "ref": "Amos 7:1",
+        "words": "This is what the Lord GOD showed me",
+        "means": "the opening that comes back at the head of the next three visions"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the first four visions all begin with the same formula, which marks them off from the fifth. A. R. Fausset (Jamieson, Fausset and Brown) says the same formula prefaces the three visions of this chapter and the fourth in 8:1. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary) say each vision is introduced with closely resembling words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 7",
+          "quote": "The first four visions, however (ch. 7 and Amo 8:1-14 ), are distinguished from the fifth and last ( Amo 9:1-15 ) by the fact, that whereas the former all commence with the same formula, \"Thus hath the Lord showed me,\" the latter commences with the words, \"I saw the Lord,\" etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 7:1",
+          "quote": "The same formula prefaces the three visions in this chapter, and the fourth in Amo 8:1 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Amos 7:1",
+          "quote": "Each of the visions is introduced with closely resembling words.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-7-9-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -2046,6 +4094,51 @@
           "on": "Amos 7:9",
           "quote": "Against the house of Jeroboam I will rise up with the sword; that is, “I will begin to execute my judgment on the offspring of the king himself; though I may spare him, yet his posterity shall not escape my hand.”",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-7-9-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 7:9",
+      "strength": "widely agreed",
+      "short": "God threatens the shrines and the king's house",
+      "about": "The LORD threatens Israel's high places and sanctuaries, where His true worship had been corrupted, and then the royal family. He will rise up against Jeroboam's house with His sword. The threat came true when Shallum killed Jeroboam's son Zechariah (2 Kings 15:8-10).",
+      "refs": [
+        "Amos 7:11",
+        "2 Kings 15:8-10"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 7:9",
+        "words": "I will rise up against the house of Jeroboam with My sword",
+        "means": "God's threat of ruin on the family of King Jeroboam"
+      },
+      "evidence": "John Calvin says the high places and temples are expressly threatened because Israel had corrupted the true worship of God, and that destruction is denounced on Jeroboam's house. Adam Clarke says the threatening in this verse fell on Zechariah, whom Shallum murdered. Joseph Benson, on verses 10 and 11, says the prophet threatened the house of Jeroboam, not the king himself but his family.",
+      "limit": "The threat is against the king's house. In verse 11 Amaziah reports it as if Amos had said that Jeroboam himself would die by the sword.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 7:9",
+          "quote": "He would not indeed have expressly threatened the high places and the temples, unless the Israelites had provoked ... the vengeance of God against themselves, inasmuch as they had corrupted the true and lawful worship of God. ... he denounced destruction on Jeroboam; hence he says, Against the house of Jeroboam I will rise up with the sword",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Amos 7:9",
+          "quote": "Zechariah, the son of Jeroboam, was the fourth in order after Jehu; and on him the threatening in this verse fell; for he was murdered by Shallum after he had reigned six months, and in him the family became extinct.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 7:10-11",
+          "quote": "he denounced destruction against the kingdom, and threatened the house of Jeroboam. ... This was a perverting of the prophet's words; for he did not prophesy against the king himself, but against his family, or posterity.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2142,6 +4235,153 @@
       ]
     },
     {
+      "id": "amos-7-12-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Amos 7:12",
+      "strength": "some interpreters",
+      "short": "“You seer!” can be heard as a jab at Amos",
+      "about": "Amaziah, the priest of Bethel, tells Amos to go home to Judah, and may want it to sound like friendly advice. But the name he calls him by, seer, can be read as said with contempt: a jab at the visions Amos had just been telling.",
+      "refs": [
+        "Amos 7:1-9",
+        "Amos 7:10"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Amos 7:12",
+        "words": "you seer",
+        "means": "said with contempt, pointing at the visions Amos had just told"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the word seer is said contemptuously, in reference to the visions of Amos that come before, while Amaziah pretends to advise him in friendliness.",
+      "limit": "Others hear no scorn in the word and take seer here as an honorable title for a prophet. The note does not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 7:12",
+          "quote": "Amaziah urges the troublesome prophet himself to go back to his own land Judah, pretending to advise him in friendliness. seer--said contemptuously in reference to Amos visions which precede.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-7-14-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Amos 7:14",
+      "strength": "some interpreters",
+      "short": "The Hebrew puts “prophet” first, maybe for weight",
+      "about": "Amos tells Amaziah that he was no prophet and no prophet's son, but a herdsman. In Hebrew each of these comes before the word for I, an order that can be read as emphatic. He may be telling above all how unusual his mission was: he did not belong to the order of the prophets.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Amos 7:14",
+        "words": "not a prophet",
+        "means": "set before the word for I in the Hebrew, an order that may be there for emphasis"
+      },
+      "original": {
+        "note": "In Hebrew the words run lo navi anokhi, no prophet I, then no prophet's son I, then for a herdsman I. Each time anokhi, the word for I, comes after.",
+        "strong": [
+          "H5030",
+          "H0595",
+          "H0951"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the order of the words is emphatic, and gives it as no prophet I, no prophet's son I, for a herdsman I. He says Amos chiefly tells of the unusual character of his mission, since he did not belong to the order of the prophets.",
+      "limit": "The BSB puts the words in their usual English order, so the stress shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 7:14",
+          "quote": "The order of the words is emphatic. \"No prophet I, and no prophet's son I, for a herdsman I, and dresser of sycamores.\" ... But chiefly he tells them of the unusual character of his mission. He did not belong to the order of the prophets, nor had he been educated in the schools of the prophets, nor had he any human training.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-7-16-retort",
+      "kind": "figure",
+      "form": "retort",
+      "ref": "Amos 7:16-17",
+      "strength": "widely agreed",
+      "short": "The priest's ban, turned back on him",
+      "about": "Amaziah the priest had told Amos never to prophesy at Bethel again. Amos gives him back that ban, “Do not prophesy against Israel”, and meets it with the word of the LORD. The ban does not silence God: the priest who gave it now hears a prophecy against himself.",
+      "refs": [
+        "Amos 7:12-13"
+      ],
+      "figure": {
+        "name": "Antistrophe, or retort",
+        "ref": "Amos 7:16",
+        "words": "Do not prophesy against Israel",
+        "means": "Amaziah's own ban, given back to him and met with the word of the LORD against him"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): Amos meets the priest's words with a keen retort, that the LORD speaks. E. B. Pusey (Barnes' Notes): in silencing Amos the priest would silence God, but like one who would stop lightning he draws it on his own head; Amos contrasts his word with God's. John Calvin: God's word is set against Amaziah's ban; he speaks, but God will speak in His turn.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 7:16",
+          "quote": "In return for this rebellion against Jehovah, Amos foretels to the priest the punishment which will fall upon him when the judgment shall come upon Israel, meeting his words, \"Thou sayst, Thou shalt not prophesy,\" with the keen retort, \"Thus saith Jehovah.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 7:16",
+          "quote": "in silencing Amos, he would silence God. But, like one who would arrest the lightning, he draws it on his own head. Amos contrasts the word of Amaziah, and the word of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 7:16",
+          "quote": "He sets here the word or the decree of God in opposition to the prohibition of Amaziah: for the ungodly priest had forbidden God’s servant to proclaim his words any more in the land of Israel: “Who art thou? Thou indeed thus speakest; but God will also speak in his turn.” ... Thou then, who sayest, Prophesy not against Israel, and speak not, hear the word of Jehovah",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Amos 7:13 tells the ban in other words, “never prophesy at Bethel again”. The reply may also be heard as a plain answer, God's word set against the priest's."
+    },
+    {
+      "id": "amos-7-17-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Amos 7:17",
+      "strength": "commonly held",
+      "short": "“In the city”: where it happens adds to the grief",
+      "about": "The LORD tells Amaziah, who had ordered Amos to stop prophesying, what judgment will bring on his house. The words “in the city” add where his wife will suffer: in public, before the eyes of all. Her husband may have to look on, unable to stop it. The place makes his grief heavier.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Amos 7:17",
+        "words": "in the city",
+        "means": "publicly, before the eyes of all, which makes Amaziah’s grief greater"
+      },
+      "refs": [
+        "Amos 7:12-13"
+      ],
+      "evidence": "John Calvin says that its being done in the city, publicly and before the eyes of all, was far more grievous, and that the punishment was much increased by this circumstance. E. B. Pusey (Barnes' Notes) says Amaziah saw it, unable to hinder it, and quotes Jerome on how great the husband's grief is in the midst of the city and in the presence of all.",
+      "limit": "The cited writers take this as violence done to her by the enemy, against her will, not as her own choice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 7:17",
+          "quote": "But he says, in the city; which was far more grievous, than if the wife of Amaziah had been led to a distance ... But when his wife was publicly and before the eyes of all constrained to submit to this baseness and turpitude, it was much more hard to be endured ... We hence see that the punishment was much increased by this circumstance",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 7:17",
+          "quote": "His own sentence comes last, when he had seen the rest, unable to hinder it. Against his and her own will, she should suffer this. Jerome: \"Great is the grief, and incredible the disgrace, when the husband, in the midst of the city and in the presence of all, cannot hinder the wrong done to his wife",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-7-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2186,6 +4426,50 @@
       ]
     },
     {
+      "id": "amos-8-1-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Amos 8:1",
+      "strength": "widely agreed",
+      "short": "Amos comes back to his visions",
+      "about": "Amos had told three visions (Amos 7:1-9) when Amaziah the priest of Bethel broke in, and Amos answered him (Amos 7:10-17). Now he takes up the visions again, with the same words that opened the first, “This is what the Lord GOD showed me,” and adds a fourth, the basket of summer fruit.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Amos 8:1",
+        "words": "This is what the Lord GOD showed me",
+        "means": "back to the visions that Amaziah had interrupted"
+      },
+      "refs": [
+        "Amos 7:1",
+        "Amos 7:10-17"
+      ],
+      "evidence": "E. B. Pusey (Barnes' Notes) says Amos resumes just where he left off before Amaziah broke in upon him, in the self-same calm words. A. R. Fausset (Jamieson, Fausset and Brown) says he resumes the series of symbols interrupted by Amaziah and adds a fourth. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary) say the visions are resumed as though the priest had ceased to persecute him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 8:1",
+          "quote": "The sentence of Amaziah pronounced, Amos resumes just where he left off, before Amaziah broke in upon him. ... He resumes in the self-same calm words.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 8:1",
+          "quote": "RESUMING THE SERIES OF SYMBOLS INTERRUPTED BY AMAZIAH, AMOS ADDS A FOURTH.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Amos 8:1",
+          "quote": "The visions are resumed as though the priest at Bethel had trembled at the presence of Amos, and had ceased to persecute him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-8-4-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2215,6 +4499,101 @@
           "on": "Amos 8:4",
           "quote": "those who greedily pant for the poor man ... This is affirmed in the second clause of the verse, in which שׁאפים is to be repeated in thought before להשׁבּית: they gape to destroy the quiet in the land",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-5-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Amos 8:5",
+      "strength": "widely agreed",
+      "short": "Amos rebukes sellers who cheat the poor",
+      "about": "Amos gives the grain sellers' own words. They want the New Moon and the Sabbath to be over so that they can sell again, with a small measure, a heavy shekel and false scales. He sets these words before them to rebuke their greed and their fraud on the poor.",
+      "refs": [
+        "Amos 8:4",
+        "Micah 6:10-12"
+      ],
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "Amos 8:5",
+        "words": "cheat with dishonest scales",
+        "means": "the fraud Amos rebukes: these sellers cheat the people who buy from them"
+      },
+      "evidence": "John Calvin says the prophet justly reproves the avaricious sellers. E. B. Pusey (Barnes' Notes) speaks here of the denunciations of Amos, against men who loathed the sabbath's rest from their frauds. Matthew Henry says God shows proud oppressors how heinous their sin was. Joseph Benson, on Micah 6:10-12, says the reproof of scant measures there is the same as that of Amos 8:5.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:5",
+          "quote": "As then the avaricious are so extremely careful, it is probable that the Prophet here refers to this disease of the mind ... Since then they so cruelly dealt with the people, the Prophet justly reproves them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 8:5",
+          "quote": "They loathed the rest of the sabbath, because they had, thereon, to rest from their frauds. ... Prayer went up to God on \"the sabbath,\" and fraud on the poor went up to God in every transaction on the other six days. We admire the denunciations of Amos, and condemn the makebelieve service of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 8:4-10",
+          "quote": "God is here contending with proud oppressors, and showing them, I. The heinousness of the sin they were guilty of ... They cheat those they deal with. When they sell their corn they impose upon the buyer, both in giving out the goods and in receiving the money for them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Micah 6:10-12",
+          "quote": "still are there many that use unjust and fraudulent means to enrich themselves? who keep scant measures to sell their goods by, which the law of God often declares to be an abomination to him? The reproof is the same with that of Amo 8:5",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-7-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Amos 8:7",
+      "strength": "widely agreed",
+      "short": "God swears never to forget wrongs done to the poor",
+      "about": "The LORD binds Himself by an oath to punish those who cheat the poor. On one reading “the Pride of Jacob” is God Himself, the glory of Israel, so that He pledges His own glory. On another it is the honor He gave Israel, and the oath rebukes their pride in it.",
+      "refs": [
+        "Amos 4:2",
+        "Amos 6:8"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Amos 8:7",
+        "words": "has sworn by the Pride of Jacob",
+        "means": "an oath by God Himself, the glory of Israel, or by the honor He had given Israel"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says God swears by the pride of Jacob as the One who is Israel's glory: as truly as He is so, He must punish. E. B. Pusey (Barnes' Notes) takes it as God swearing by Himself, Israel's Glory. John Calvin takes it of the benefits God had conferred on them, a form of oath fit to rebuke their presumption.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:7",
+          "quote": "Jehovah swears by the pride of Jacob, as He does by His holiness in Amo 4:2 , or by His soul in Amo 6:8 , i.e., as He who is the pride and glory of Israel: i.e., as truly as He is so, will He and must He punish such acts as these.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 8:7",
+          "quote": "that is, by Himself who was its Glory ... Amos had before said, \"God sware by His Holiness\" and \"by Himself\" or \"His soul.\" Now, in like way, He pledges that Glory wherewith He was become the Glory of His people. ... God must cease to be God, if He did not do what He sware to do, punish the oppressors and defrauders of the poor.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 8:7",
+          "quote": "They were proud of their dignity which yet was the free gift of God, hence God interposes a form of oath, the fittest to reprove their presumption. ... I therefore swear by the excellency of Jacob, — I swear by the benefits which I conferred on you, — that I will not allow that which is justly precious in my sight to be disgracefully profaned.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2431,6 +4810,42 @@
       ]
     },
     {
+      "id": "amos-8-10-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 8:10",
+      "strength": "commonly held",
+      "short": "God threatens to turn their feasts into mourning",
+      "about": "Those in Israel who cheated the poor kept the holy days, but longed to get back to selling (verses 4 to 6). Now God threatens to turn Israel's feasts into mourning and its songs into lamentation. The threat is of punishment for sin, and can be read as meant to frighten them into true repentance.",
+      "refs": [
+        "Amos 8:4-6"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 8:10",
+        "words": "I will turn your feasts into mourning",
+        "means": "God's threat to end the people's joy and give them grief for their sin"
+      },
+      "evidence": "John Calvin says the Prophet here denounces vengeance more openly, and threatens mourning among the whole people for having too long abused the forbearance of God. Matthew Henry says the punishment here threatened for their sin is described in many emphatic expressions so that, if possible, they might be frightened into sincere repentance, and that it shall mar all their mirth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:10",
+          "quote": "He therefore denounces vengeance more openly, — that God would turn their festal-days into mourning, and their songs into lamentation. ... the Prophet threatens generally what we have before noticed, — that there would be mourning among the whole people for having too long abused the forbearance of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 8:4-10",
+          "quote": "The grievousness of the punishment that shall be inflicted on them for this sin. ... It is here described largely, and in a great variety of emphatic expressions, that, if possible, they might be frightened into a sincere repentance and reformation. ... this which is here threatened ... It shall change their note, and mar all their mirth",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-8-11-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -2472,6 +4887,165 @@
       ]
     },
     {
+      "id": "amos-8-12-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Amos 8:12",
+      "strength": "some interpreters",
+      "short": "“Sea to sea”: from one end to the other",
+      "about": "God will send a famine of His word, and people will wander from sea to sea to look for it. The two seas can be read as the two ends of the world, and “from north to east” as a short way of naming all four quarters. On that reading they may search the whole world, but they will not find it.",
+      "figure": {
+        "name": "Merism",
+        "ref": "Amos 8:12",
+        "words": "from sea to sea",
+        "means": "from one end of the world to the other"
+      },
+      "refs": [
+        "Amos 8:11"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words do not mean from the Dead Sea to the Mediterranean but from the sea to where the sea occurs again at the other end of the world, and that the north and east are an abridged way of naming every quarter of the globe.",
+      "limit": "The two seas have also been taken as the Dead Sea and the Mediterranean, one on each side of the land. The verse itself does not name the south.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:12",
+          "quote": "from the sea to the sea; that is to say, not \"from the Dead Sea in the east to the Mediterranean in the west,\" ... the meaning is, from the sea to where the sea occurs again, at the other end of the world ... The other clause, \"from the north even to the east,\" contains an abridged expression for \"from north to south and from west to east,\" i.e., to every quarter of the globe.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-13-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Amos 8:13",
+      "strength": "widely agreed",
+      "short": "Even the young and strong “will faint from thirst”",
+      "about": "God has warned of “a famine of hearing the words of the LORD.” This verse describes who will sink when it comes: the lovely young women and the young men, those with the most strength. If even they faint, the weak will all the more. It shows how heavy the judgment is.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Amos 8:13",
+        "words": "the lovely young women— the young men as well",
+        "means": "those in the full strength of youth; if even they faint, how much more the weak"
+      },
+      "refs": [
+        "Amos 8:11"
+      ],
+      "evidence": "John Calvin says the Prophet mentions a circumstance that would greatly aggravate the evil: God would distress even the strongest. C. F. Keil (Keil and Delitzsch) and A. R. Fausset (Jamieson, Fausset and Brown) say that if the strong faint, how much more the weak or infirm. E. B. Pusey (Barnes’ Notes) asks, if those whose life was firmest fainted, what of the rest.",
+      "limit": "The writers differ on the thirst: one takes it as real want of water along with the loss of God’s word, another as thirst for hearing that word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:13",
+          "quote": "the Israelites would be then in want also of all blessings, so that they would not only be without bread, but also without water; and he mentions a circumstance which would greatly aggravate the evil, Faint, he says, shall the fair virgins and the youth in their vigor ... there would be no escape, but that God would distress the strongest",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:13",
+          "quote": "The virgins and young men are individualized, as comprising that portion of the nation which possessed the vigorous fulness of youth. ... If the strongest succumb to the thirst, how much more the weak!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 8:13",
+          "quote": "In this hopelessness as to all relief, those too shall fail and sink under their sufferings, in whom life is freshest and strongest and hope most buoyant. ... If even over those, whose life was firmest, a veil came, and they fainted for thirst, what of the rest?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 8:13",
+          "quote": "faint for thirst--namely, thirst for hearing the words of the Lord, being destitute of all other comfort. If even the young and strong faint, how much more the infirm",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-13-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 8:13",
+      "strength": "widely agreed",
+      "short": "A threat: even the young and strong will faint",
+      "about": "God says that in that day lovely young women and young men will faint from thirst. This is the language of threat. It names those at their strongest: if even they sink, no one can hope to escape. It follows the threat of a famine of hearing the LORD's words.",
+      "refs": [
+        "Amos 8:11"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 8:13",
+        "words": "will faint from thirst",
+        "means": "a threat that even the strongest will sink under the thirst God sends"
+      },
+      "evidence": "John Calvin says thirst is what the prophet threatens here, and that there would be no escape, but God would distress the strongest. Matthew Henry says these verses threaten a spiritual famine, under which those who might have borne it shall sink. C. F. Keil (Keil and Delitzsch) calls the words threats: if the strongest succumb to the thirst, how much more the weak.",
+      "limit": "The thirst is read in two ways: as the want of God's word, the famine of verse 11, or as want of water to drink, sent along with that famine.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:13",
+          "quote": "It is indeed the worst deprivation when men are parched up with thirst; and this is what the Prophet threatens here. ... the Prophet, as I have said, wished to show that there would be no escape, but that God would distress the strongest, when he sent such a famine, and with it the want also of drink.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 8:11-14",
+          "quote": "In these verses is threatened, I. A general judgment of spiritual famine coming upon the whole land ... And in the day of this famine the fair virgins and the young men shall faint for thirst ... those who, one would think, could well enough have borne the toil, shall sink under it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:13",
+          "quote": "Those who now stand in all the fullest and freshest vigour of life, will succumb to this hunger and thirst. ... If the strongest succumb to the thirst, how much more the weak! ... The fulfilment of these threats commenced with the destruction of the kingdom of Israel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-14-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Amos 8:14",
+      "strength": "commonly held",
+      "short": "What it was to swear by Samaria’s guilt",
+      "about": "The verse speaks of those who “swear by the guilt of Samaria.” It then gives the oaths they used: by the god of Dan and by the way of Beersheba. The oaths fill out the first words: they show how these people swore, by idols and false worship.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Amos 8:14",
+        "words": "As surely as your god lives, O Dan",
+        "means": "the oath itself, which shows how they swore: by the idol at Dan"
+      },
+      "evidence": "John Calvin says the prophet explains himself by the words about Dan and Beersheba, two forms of an oath that show the character of the sin of Samaria. C. F. Keil (Keil and Delitzsch) says the second clause gives the manner of their swearing, namely by the life of the god at Dan, the golden calf there.",
+      "limit": "On one reading the oaths show what the guilt of Samaria was; on another that guilt is the golden calf at Bethel, and the oaths show the manner of the swearing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:14",
+          "quote": "And he afterwards explains himself by saying, Live does thy God, Dan; and, Live does the way of Beersheba: for we know that temples were raised both in Dan and in Beersheba. He then subjoins two forms of an oath, but for this end, — to show the character of the sin of Samaria, which he mentions.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:13-14",
+          "quote": "the second clause, in which the manner of their swearing is given, - namely, by the life of the god at Dan, that is to say, the golden calf that was there; so that the guilt of Samaria can only have been the golden calf at Bethel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-9-2-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -2502,6 +5076,35 @@
           "quote": "They do not assume what is impossible as merely hypothetical, in the sense of \"if they should hide themselves;\" but set forth what was no doubt in actual fact an impossible case, as though it were possible, in order to cut off every escape. ... He commences with the height, which a man cannot possibly climb, and the depth, to which he cannot descend, to show that escape is impossible.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "amos-9-2-gradual-descent",
+      "kind": "figure",
+      "form": "gradual-descent",
+      "ref": "Amos 9:2-3",
+      "strength": "some interpreters",
+      "short": "Hiding places that can be read as steps down",
+      "about": "God names places where the guilty might try to hide. Three of them can be read as steps going down: heaven, the top of Carmel, the bottom of the sea. He reaches them on every step, and this shows that no one can escape the judgments of God.",
+      "figure": {
+        "name": "Catabasis, or gradual descent",
+        "ref": "Amos 9:2",
+        "words": "climb up to heaven",
+        "means": "the top step of three; from here the places go down to Carmel and then to the bottom of the sea, and none gives escape"
+      },
+      "evidence": "E. W. Bullinger lists the passage under Catabasis (Gradual Descent), quoting it from heaven to the top of Carmel to the bottom of the sea, and says it powerfully shows how impossible it is to escape from the judgments of God.",
+      "limit": "The steps down begin with heaven. Before it the verse names Sheol, the depths, so the places can also be read as heights set against depths.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 9:2-3",
+          "at": "Catabasis; or, Gradual Descent, p. 433",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/433/mode/1up",
+          "quote": "“Though they climb up to heaven, thence will I bring them down: And though they hide themselves in the top of Carmel, I will search and take them out thence: And though they be hid from my sight in the bottom of the sea, thence will I command the serpent, and he shall bite them.” Thus powerfully is shown the impossibility of escaping from the judgments of God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2588,6 +5191,43 @@
           "source": "henry",
           "on": "Amos 9:4",
           "quote": "God will set his eyes upon them for evil, and not for good. His eyes are in every place, are upon all men and upon all the ways of men, upon some for good, to show himself strong on their behalf, but upon others for evil, to take notice of their sins ... and take all opportunities of punishing them for their sins.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-9-5-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Amos 9:5",
+      "strength": "commonly held",
+      "short": "God's touch on the earth can be read as a threat",
+      "about": "The Lord GOD of Hosts touches the earth and it melts; its people mourn, and the land rises and sinks like the Nile. The words tell of His power, and they can also be read as a threat against Israel. What He had already said He would do to the land, in Amos 8:8, is said here again.",
+      "refs": [
+        "Amos 8:8"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Amos 9:5",
+        "words": "touches the earth and it melts",
+        "means": "a threat that the Lord will strike Israel's land and make it melt and tremble"
+      },
+      "evidence": "John Calvin says the sentence is usually taken as a general declaration, but he does not doubt that it is a special threatening: the Lord will smite the land and it will tremble. Matthew Henry says threatenings are as formidable as the one who threatens is powerful, and that what God had said before He would do, making the land melt and its people mourn, is here repeated.",
+      "limit": "The sentence is often taken instead as a general statement of God's power over the earth, not as a threat against one land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 9:5",
+          "quote": "This sentence, that the earth trembles, when it is smitten by God, is usually regarded as a general declaration; and the Prophets do often exalt the power of God in order to fill us with fear ... Yet I doubt not but that this is a special threatening. The Lord Jehovah, then, he says, will smite the land, and it will tremble.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 9:1-10",
+          "quote": "Threatenings are more or less formidable according to the power of him that threatens. ... What he had before said he would do ... is here repeated, that he would make the land melt and tremble, and all that dwell therein mourn, that the judgment should rise up wholly like a flood",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -2719,6 +5359,42 @@
           "retrieved": "2026-11-14"
         }
       ]
+    },
+    {
+      "id": "amos-9-11-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Amos 9:11",
+      "strength": "some interpreters",
+      "short": "Fallen, gaps, ruins: words of destruction heaped up",
+      "about": "God promises to restore David's fallen tent, repair its gaps and restore its ruins. Words for destruction are heaped one on another. They can be read as showing how decayed and weak David's house would be, so that God Himself, not human strength, would raise it.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Amos 9:11",
+        "words": "its gaps, restore its ruins",
+        "means": "words for destruction, heaped one on another: the decay and weakness of David's house"
+      },
+      "original": {
+        "note": "In Hebrew the words are sukkah, a hut; nophelet, falling; perets, a breach; and harisah, a ruin.",
+        "strong": [
+          "H5521",
+          "H5307",
+          "H6556",
+          "H2034"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says Amos heaps upon one another the words implying destruction, and lists them: a hut, and that falling, then breaches, then ruins. He says the house of David would be in a state of decay and weakness, and that from that state God Himself, not human strength, should raise it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 9:11",
+          "quote": "the abiding condition of the house of David should be a state of decay and weakness, and that from that state, not human strength, but God Himself should \"raise\" it. ... Amos heaps upon one another the words implying destruction. A \"hut\" and that \"falling; breaches; ruins;\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be given senses of their own: the gaps, for example, can be read as the losses David's house suffered, first of all when the ten tribes broke away."
     },
     {
       "id": "amos-9-13-hyperbole",

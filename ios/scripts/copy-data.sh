@@ -10,5 +10,6 @@ if [ ! -f "$from/meta.json" ]; then
 fi
 mkdir -p "$to/text" "$to/search"
 for f in meta.json atlas.bin lemmas.json words.json themes.json bsb.txt; do rsync -t "$from/$f" "$to/$f"; done
-rsync -rt --delete "$from/text/" "$to/text/"
+# Whole books only: the one-chapter files beside them are for the site.
+rsync -rt --delete --delete-excluded --include='/*.json' --exclude='*' "$from/text/" "$to/text/"
 rsync -rt --delete --include='kjv.txt' --include='asv.txt' --exclude='*' "$from/search/" "$to/search/"

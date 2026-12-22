@@ -200,6 +200,42 @@
       ]
     },
     {
+      "id": "1-samuel-1-11-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 Samuel 1:11",
+      "strength": "commonly held",
+      "short": "Hannah pleads twice over: remember, do not forget",
+      "about": "Hannah asks the LORD to remember her, then says the same thing the other way round: not forgetting her. Saying it both ways can be read as giving her plea great weight, and her words, crowded together as she prays, may show how deep her trouble was.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "Negatively",
+        "ref": "1 Samuel 1:11",
+        "words": "not forgetting Your maidservant",
+        "means": "the same plea as “remember me”, said again the other way round, to give it weight"
+      },
+      "evidence": "E. W. Bullinger lists Hannah's words under Pleonasm; or, Redundancy, where the sense is put first positively and then negatively, and says this greatly emphasizes the statement. C. F. Keil (Keil and Delitzsch) says the depth of her trouble was manifest in the crowding together of the words in which she poured out her heart's desire, remember and not forget.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 1:11",
+          "at": "Pleonasm; or, Redundancy: Sentences, Negatively, pp. 416-417",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/417/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “And remember me, and not forget thine handmaid.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 1:9-11",
+          "quote": "The depth of her trouble was also manifest in the crowding together of the words in which she poured out the desire of her heart before God: \"If Thou wilt look upon the distress of Thine handmaid, and remember and not forget,\" etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-1-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -551,6 +587,76 @@
       ]
     },
     {
+      "id": "1-samuel-2-25-derivation",
+      "kind": "figure",
+      "form": "derivation",
+      "ref": "1 Samuel 2:25",
+      "strength": "some interpreters",
+      "short": "“Intercede” may play on two senses of one verb",
+      "about": "Eli warns his sons that God can settle a wrong between two men, but asks who can plead for a man who sins against the LORD. In Hebrew both verbs are forms of palal: the first can mean to settle a dispute, the second to plead. The two can be heard as a play on words.",
+      "figure": {
+        "name": "Paregmenon, or derivation",
+        "ref": "1 Samuel 2:25",
+        "words": "who can intercede",
+        "means": "yitpallel, to plead for someone; the verb before it, pillel, from the same root, is to settle a dispute as arbitrator"
+      },
+      "original": {
+        "note": "In Hebrew the first verb is pillelo (from pillel, to settle a dispute) and the second is yitpallel lo (to plead for him). Both are forms of palal, so the same p and l sounds return.",
+        "strong": [
+          "H6419"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) finds in the two Hebrew forms a play on words that cannot be reproduced in our language: the verb means to settle a dispute as arbitrator, and in its other form to act as mediator, hence to entreat. He says God settles the dispute when one man sins against another, but no one can step in as arbitrator when a man sins against God.",
+      "limit": "The BSB has “intercede” both times, so the change of sense does not show there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 2:25",
+          "quote": "In the use of פּללו and יתפּלּל־לו there is a paranomasia which cannot be reproduced in our language. פּלּל signifies ... to settle a dispute as arbitrator ... and in the Hithpael to act as mediator, hence to entreat. And these meanings are applicable here. In the case of one man's sin against another, God settles the dispute ... when a man sins against God, no one can interpose as arbitrator",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-2-30-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "1 Samuel 2:30",
+      "strength": "commonly held",
+      "short": "Why the LORD says “Far be it from Me” to Eli",
+      "about": "The LORD had said that Eli's house would walk before Him forever. Now He says, “Far be it from Me!” Then He gives the reason, a settled rule of how He deals with people: He honors those who honor Him, and those who despise Him will be disdained. Eli had honored his sons more than Him.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "1 Samuel 2:30",
+        "words": "I will honor those who honor Me, but those who despise Me will be disdained",
+        "means": "the reason for “Far be it from Me”: the settled rule by which the LORD deals with all"
+      },
+      "refs": [
+        "1 Samuel 2:29"
+      ],
+      "evidence": "Matthew Henry says God gives a good reason for taking back the promise, drawn from a settled and standing rule of His government. Adam Clarke says the promise had a condition implied in it, and that because they had walked unworthily it is annulled; he calls the rule a plan God will never depart from, to which every promise refers.",
+      "limit": "This does not mean that God broke His word. The promise can be read as having had a condition in it from the start.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 2:27-36",
+          "quote": "He gives a good reason for this revocation, taken from a settled and standing rule of God's government, according to which all must expect to be dealt with",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 2:30",
+          "quote": "like all other apparently absolute promises of God, it is conditional, i.e., a condition is implied though not expressed. But now - be it far from me - You have walked unworthily; I shall annul my promise, and reverse my ordinance. ... For them that honor me - This is a plan from which God will never depart; this can have no alteration; every promise is made in reference to it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-2-31-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -634,6 +740,32 @@
       ]
     },
     {
+      "id": "1-samuel-3-19-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "1 Samuel 3:19-21",
+      "strength": "some interpreters",
+      "short": "May be a bridge from Samuel’s call to his work",
+      "about": "After the night when the LORD called him, three verses tell how Samuel grew, how the LORD let none of his words fail, and how all Israel knew him as a prophet. They can be read as the passage from his call to the account that follows of his work as a prophet in Israel.",
+      "figure": {
+        "name": "Metabasis",
+        "ref": "1 Samuel 3:20",
+        "words": "confirmed as a prophet of the LORD",
+        "means": "the account passes from the call of Samuel to his work as a prophet in Israel"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that these three verses form the transition from Samuel’s call to the account that follows of his prophetic labours in Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 3:19-21",
+          "quote": "These three verses form the transition from the call of Samuel to the following account of his prophetic labours in Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-4-5-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -665,6 +797,52 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
           "quote": "A verb and a cognate noun are used together, when great emphasis is placed upon the assertion or expression. ... “All Israel shouted with a great shout ”: i.e., with a very loud and prolonged or sustained cry.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-4-21-name-change",
+      "kind": "figure",
+      "form": "name-change",
+      "ref": "1 Samuel 4:21",
+      "strength": "commonly held",
+      "short": "“Ichabod”: a son named for the glory Israel lost",
+      "about": "The ark is captured, and Eli's dying daughter-in-law gives her son a name that tells of the loss. Ichabod can be read as no glory, or inglorious, and her next words explain it: “The glory has departed from Israel.” What has befallen Israel becomes the child's own name.",
+      "refs": [
+        "1 Samuel 4:19-22"
+      ],
+      "figure": {
+        "name": "Antonomasia, or name-change",
+        "ref": "1 Samuel 4:21",
+        "words": "Ichabod",
+        "means": "read as no glory, or inglorious: a word for Israel's loss, given to the child as his name"
+      },
+      "original": {
+        "note": "In Hebrew the name Ichabod holds the word kavod, glory, which she says again in her next words.",
+        "strong": [
+          "H0350",
+          "H3519"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Antonomasia, or Name-Change: she named the child In-glorious, Ichabod meaning there is no glory. Matthew Henry says the name was to perpetuate the remembrance of the calamity, and puts her meaning as a call to name the child inglorious, for so he is, the beauty of Israel being lost.",
+      "limit": "The Hebrew name is also read as a question, where is the glory?, or as a cry, alas for the glory!",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 4:21",
+          "at": "Antonomasia; or, Name-Change, p. 682",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/682/mode/1up",
+          "quote": "“And she named the child ‘In-glorious’ ( i.e. , I-chabōd ), saying, ‘The glory is departed,’ ” I-chabōd meaning there is no glory",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 4:21-22",
+          "quote": "This made her give her child a name which should perpetuate the remembrance of the calamity and her sense of it. ... she orders them to call it I-chabod, that is, Where is the glory? Or, Alas for the glory! or, There is no glory ... Call the child inglorious, for so he is; the beauty of Israel is lost",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -809,6 +987,112 @@
       ]
     },
     {
+      "id": "1-samuel-6-15-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Samuel 6:15",
+      "strength": "commonly held",
+      "short": "The ark may already have been taken down",
+      "about": "The cart is chopped up and the cows are offered (1 Samuel 6:14), and only then do we read that the Levites took down the ark. This can be read as a detail filled in afterward: the Levites had taken the ark down before the offering was made. The account is true, but it is told in another order.",
+      "refs": [
+        "1 Samuel 6:14"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Samuel 6:15",
+        "words": "took down the ark",
+        "means": "can be read as “had taken down”: an earlier act, filled in after the offering of the cart and the cows"
+      },
+      "original": {
+        "note": "In Hebrew the verb is horidu, “brought down”. One reading takes it here as “had brought down”, of something already done.",
+        "strong": [
+          "H3381"
+        ]
+      },
+      "evidence": "Matthew Poole gives “had taken down” as another rendering: though mentioned after, this was done before the sacrifices were offered. C. F. Keil (Keil and Delitzsch) says the verse contains a supplementary remark, and that its Hebrew verb horidu is therefore to be translated as a pluperfect, that is, as “had taken down”.",
+      "limit": "The verse does not itself say when the ark was taken down. The order in time is worked out from the story.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 6:15",
+          "quote": "Sa1 6:15 contains a supplementary remark, therefore הורידוּ is to be translated as a pluperfect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 6:15",
+          "quote": "And the Levites took down, or, for the Levites had taken down; for this, though mentioned after, was done before the sacrifices were offered.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/6.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-6-19-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "1 Samuel 6:19",
+      "strength": "some interpreters",
+      "short": "“He struck down” may resume the broken thought",
+      "about": "God struck down some of the people of Beth-shemesh, and the verse breaks off to give the reason: they had looked inside the ark of the LORD. Then “He struck down” comes again. This can be read as taking up the thought that was broken off, and the verse goes on to say how many died.",
+      "figure": {
+        "name": "Epanalepsis",
+        "ref": "1 Samuel 6:19",
+        "words": "He struck down",
+        "means": "the repeated words take up again the thought that the aside had broken off"
+      },
+      "original": {
+        "note": "In Hebrew the same word, vayyakh (“and He struck”), opens the verse and comes again after the aside.",
+        "strong": [
+          "H5221"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the repeated Hebrew word simply resumes the thought that a parenthetical clause had broken off.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 6:19",
+          "quote": "The repetition of ויּך simply resumes the thought that had been broken off by the parenthetical clause",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The second “He struck down” can also be read as the start of a new sentence, as the BSB prints it, that goes on to give the number who died."
+    },
+    {
+      "id": "1-samuel-6-20-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "1 Samuel 6:20",
+      "strength": "some interpreters",
+      "short": "Their question may put their own blame on God",
+      "about": "Men of Beth-shemesh had died for looking inside the ark (6:19). Their question can be read as passing the blame: it speaks as if God were hard to please, when the fault was wholly their own, since they knew God's rule about who might touch the ark.",
+      "refs": [
+        "1 Samuel 6:19"
+      ],
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "1 Samuel 6:20",
+        "words": "Who can stand in the presence of the LORD, this holy God?",
+        "means": "they may be putting on God, as hard to please, the blame that was theirs"
+      },
+      "evidence": "Adam Clarke says they knew that God had forbidden any to touch His ark but the priests and Levites, yet endeavoured to throw on God, as a Being hard to be pleased, the blame that belonged solely to themselves.",
+      "limit": "Others hear no blame in the question, but awe: sinners owning that they cannot stand before the holy God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 Samuel 6:20",
+          "quote": "They knew that God had forbidden any to touch his ark but the priests and Levites; but they endeavored to throw that blame on God, as a Being hard to be pleased, which belonged solely to themselves.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-6-20-exclamation",
       "kind": "figure",
       "form": "exclamation",
@@ -853,6 +1137,64 @@
       ]
     },
     {
+      "id": "1-samuel-7-6-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "1 Samuel 7:6",
+      "strength": "widely agreed",
+      "short": "Water poured out can stand for repentant hearts",
+      "about": "At Mizpah the people draw water and pour it out before the LORD, then fast and confess their sin. Many read the water as a sign of their hearts, poured out before Him in repentance. Scripture uses the same picture elsewhere: “Pour out your heart like water in the presence of the Lord.”",
+      "figure": {
+        "name": "Symbol",
+        "ref": "1 Samuel 7:6",
+        "words": "drew water and poured it out",
+        "means": "their hearts poured out before the LORD in repentance"
+      },
+      "refs": [
+        "Lamentations 2:19"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says it seems a symbolical act of a desire to pour out their hearts in repentance. H. D. M. Spence (Ellicott): it symbolised the heart poured out. Joseph Benson: an outward sign of that same desire. C. F. Keil (Keil and Delitzsch): the heart poured out in penitence, with distress and humiliation. Adam Clarke: perhaps an emblem of contrition.",
+      "limit": "The verse does not say what the act meant. Some also see in it the people's need of cleansing, and one sees their distress and humiliation before God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Samuel 7:6",
+          "quote": "The drawing water, and pouring it out before the Lord, seems to have been a symbolical act by which, in the people's name, Samuel testified their sense of national corruption, their need of that moral purification of which water is the emblem, and their sincere desire to pour out their hearts in repentance before God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 7:6",
+          "quote": "The solemn pouring out of water before the Lord symbolised, to a people trained so carefully to watch the meaning and signification of symbols and imagery, the heart and whole inner life poured out before the Lord",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 7:6",
+          "quote": "As an external sign, whereby they testified both their own filthiness and need of washing by the grace and Spirit of God, and the blood of the covenant, and their sincere desire to pour out their hearts before the Lord, in true repentance",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 7:6",
+          "quote": "Drawing water and pouring it out before Jehovah was a symbolical act, which has been thus correctly explained by the Chaldee, on the whole: \"They poured out their heart like water in penitence before the Lord.\" ... a symbolical representation of the temporal and spiritual distress in which they were at the time ... an act of the deepest humiliation before the Lord",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 7:6",
+          "quote": "Perhaps the drawing and pouring out of water mentioned in the text was done emblematically, to represent the contrition of their hearts.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-7-9-type",
       "kind": "figure",
       "form": "type",
@@ -885,6 +1227,39 @@
       ]
     },
     {
+      "id": "1-samuel-8-11-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "1 Samuel 8:11-17",
+      "strength": "commonly held",
+      "short": "Life under a king, drawn before the people's eyes",
+      "about": "Israel has asked for a king, and Samuel tells them the LORD's words: a king will take their sons, their daughters, the best of their fields and a tenth of their grain and flocks, and they will be his slaves. The warning is a graphic picture of life under a despotic king, one who rules as he pleases.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "1 Samuel 8:11",
+        "words": "He will take your sons",
+        "means": "the opening of a graphic picture of the people's life under a despotic king"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls what follows a very just and graphic picture of the despotic governments found in the East. H. D. M. Spence (Ellicott's Commentary) says that here follows a graphic picture of the changed life of the people under a despotic monarch.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Samuel 8:11-17",
+          "quote": "The following is a very just and graphic picture of the despotic governments which anciently and still are found in the East, and into conformity with which the Hebrew monarchy, notwithstanding the restrictions prescribed by the law, gradually slid.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 8:11-17",
+          "quote": "Here follows a graphic picture of the changed life of the people under a despotic monarch.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-8-22-type",
       "kind": "figure",
       "form": "type",
@@ -911,6 +1286,80 @@
           "on": "1 Samuel 8:22",
           "quote": "he doubtless saw how much of the evil heart of unbelief there was in the desire to have a visible king for their leader, instead of trusting to the invisible Lord who had hitherto led them. But God had His own purpose in setting up the kingdom which was to be typical of the kingdom of His only begotten Son.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-9-17-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "1 Samuel 9:17-18",
+      "strength": "commonly held",
+      "short": "Back to the meeting of Saul and Samuel",
+      "about": "Saul is entering the town when Samuel comes toward him. The writer then turns aside to the day before, when the LORD told Samuel that He would send him the man to anoint. After this the story comes back to the meeting: Samuel sees Saul, and Saul goes up to him in the gateway.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "1 Samuel 9:18",
+        "words": "Saul approached Samuel",
+        "means": "the story, broken off to tell what the LORD had revealed, is taken up again"
+      },
+      "refs": [
+        "1 Samuel 9:14-16"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the thread of the narrative, broken off in verse 15, is resumed in verse 18. H. D. M. Spence (Ellicott's Commentary) says verse 17 follows closely on verse 14, the statements of verses 15 and 16 being parenthetical.",
+      "limit": "The writers place the return one verse apart: one at verse 17, the other at verse 18.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 9:18",
+          "quote": "The thread of the narrative, which was broken off in Sa1 9:15 , is resumed in Sa1 9:18 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 9:17",
+          "quote": "This verse, it must be remembered, follows closely on 1Sa 9:14 , the statements of 1Sa 9:15-16 being parenthetical.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-9-18-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "1 Samuel 9:18",
+      "strength": "commonly held",
+      "short": "Saul asks the seer the way to the seer’s house",
+      "about": "Saul asks a man in the gateway the way to the seer’s house, not knowing that the man is the seer, Samuel. The reader knows it, and knows that the LORD has just told Samuel that Saul will rule His people (9:15-17). Saul learns who he is speaking to only from the answer, “I am the seer” (9:19).",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "1 Samuel 9:18",
+        "words": "where the seer’s house is",
+        "means": "Saul asks the way to Samuel’s house, not knowing that he is speaking to Samuel himself"
+      },
+      "refs": [
+        "1 Samuel 9:15-17",
+        "1 Samuel 9:19"
+      ],
+      "evidence": "Matthew Henry says that Saul, little thinking that the man was Samuel himself, asked him the way to Samuel's house. Alexander Maclaren says that Samuel knows Saul by divine intimation as soon as he sees him, but that Saul does not know Samuel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 9:18-27",
+          "quote": "Saul found him ... and, little thinking that he was Samuel himself, asked him the way to Samuel's house: Tell me where the seer's house is; for there he expected to find him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "maclaren",
+          "on": "1 Samuel 9:15-27",
+          "quote": "Samuel knows Saul by divine intimation as soon as he sees him, but Saul does not know Samuel.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/1_samuel/9.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1095,6 +1544,53 @@
       ]
     },
     {
+      "id": "1-samuel-11-7-message-acted-out",
+      "kind": "figure",
+      "form": "message-acted-out",
+      "ref": "1 Samuel 11:7",
+      "strength": "widely agreed",
+      "short": "Oxen cut in pieces: a call to war, and a warning",
+      "about": "Saul cuts up a pair of oxen and has the pieces carried through all Israel. The pieces are the summons to war, and they show what will be done to the oxen of anyone who stays behind. Then the terror of the LORD falls on the people, and they turn out as one man.",
+      "figure": {
+        "name": "Acted sign",
+        "ref": "1 Samuel 11:7",
+        "words": "cut them into pieces",
+        "means": "a summons to war, and what will be done to the oxen of anyone who does not march"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls it a symbolical act that made a deep impression. H. D. M. Spence (Ellicott) says the pieces were war-signals sent through the land to rouse the nation. Robert Jamieson (Jamieson, Fausset and Brown) calls it a form of war-summons, with a terrible threat joined to it. Adam Clarke likens it to a custom of the Scottish Highlanders for calling the clans to battle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 11:7",
+          "quote": "He took a yoke of oxen, cut them in pieces, and sent (the pieces) into every possession of Israel by messengers, and said, \"Whoever cometh not forth after Saul and Samuel, so shall it be done unto his oxen.\" ... This symbolical act, like the cutting up of the woman in Jdg 19:29 , made a deep impression.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 11:7",
+          "quote": "he hews them in pieces, and handing a bloody strip to certain of the men standing around him ... bade them swiftly bear these terrible war-signals throughout the length and breadth of the land, and by these means to rouse the nation to prompt action.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Samuel 11:7",
+          "quote": "This particular form of war-summons was suited to the character and habits of an agricultural and pastoral people. Solemn in itself, the denunciation that accompanied it carried a terrible threat to those that neglected to obey it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 11:7",
+          "quote": "The sending the pieces of the oxen was an act similar to that of the Levite ... both customs are similar to the sending about of the bloody cross, to call the clans to battle, practiced by the ancient Highlanders of Scotland.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-12-3-type",
       "kind": "figure",
       "form": "type",
@@ -1126,6 +1622,96 @@
           "source": "barnes",
           "on": "1 Samuel 12:3",
           "quote": "His anointed - i. e., king Saul. The title Messiah ... or anointed, had been given to the High Priests ... but this is the earliest instance of an actual king of Israel bearing the title of God's Christ, and thus typifying the true Messiah or Christ of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-12-7-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Samuel 12:7",
+      "strength": "commonly held",
+      "short": "Samuel rebukes Israel for ingratitude to God",
+      "about": "Samuel calls the people to stand before the LORD while he confronts them with all the good God has done for them and their fathers. Against that goodness he sets their ingratitude, and reproves them for it: they had asked for a king though the LORD was their king (verse 12).",
+      "refs": [
+        "1 Samuel 12:12"
+      ],
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "1 Samuel 12:7",
+        "words": "confront you",
+        "means": "reprove the people for their ingratitude to God, after all the benefits He had given them"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) heads the passage as Samuel reproving the people for ingratitude, and says his address was to show them that, though they had the change of government they desired, their conduct highly displeased their heavenly King. Joseph Benson says Samuel would not dismiss them till he had represented to them God's great benefits and their ingratitude to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Samuel 12:7",
+          "quote": "HE REPROVES THE PEOPLE FOR INGRATITUDE. ... The burden of this faithful and uncompromising address was to show them, that though they had obtained the change of government they had so importunely desired, their conduct was highly displeasing to their heavenly King",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 12:7",
+          "quote": "Having obtained an honourable testimony from them as to his own conduct, he would not dismiss them till he had represented to them the great benefits which they had received from God, and their ingratitude to him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-12-12-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Samuel 12:12",
+      "strength": "widely agreed",
+      "short": "The danger behind Israel's request for a king",
+      "about": "When the elders asked for a king, they spoke of Samuel's age and his sons (1 Samuel 8:5). Here Samuel adds what that account did not tell: they had seen Nahash the Ammonite king moving against them. The two accounts fit together, and this one shows the danger that lay behind their request.",
+      "refs": [
+        "1 Samuel 8:4-5",
+        "1 Samuel 11:1"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Samuel 12:12",
+        "words": "Nahash king of the Ammonites was moving against you",
+        "means": "a detail the earlier account leaves out: the threat from Nahash that led the people to ask for a king"
+      },
+      "evidence": "E. W. Bullinger, under Hysteresis: a prior event is recorded here that the earlier narration does not mention. Joseph Benson: Nahash made war on them before he came to Jabesh-gilead, and from that they took occasion to demand a king. Matthew Henry: this was the immediate occasion of their desiring a king. C. F. Keil (Keil and Delitzsch): this verse shows Nahash invaded before Saul's election.",
+      "limit": "Another reading takes this as a second, more urgent demand, made after the first one in 1 Samuel 8:5.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 12:12",
+          "at": "Hysteresis; or, Subsequent Narration, p. 709",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/709/mode/1up",
+          "quote": "A prior event is here recorded, not mentioned in the earlier narration.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 12:12",
+          "quote": "From this it appears that Nahash had levied war against them some time before he came against Jabesh-gilead, as mentioned in the foregoing chapter; and that they took occasion from thence to demand a king, as being fearful and impatient of staying till God should raise them up a deliverer",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 12:12",
+          "quote": "Now it appears that this was the immediate occasion of their desiring a king: Nahash threatened them; they desired Samuel to nominate a general; he told them that God was commander-in-chief in all their wars and they needed no other",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 11:1",
+          "quote": "The time of this campaign is not mentioned in the Hebrew text. But it is very evident from Sa1 12:12 , where the Israelites are said to have desired a king, when they saw that Nahash had come against them, that Nahash had invaded Gilead before the election of Saul as king.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1286,6 +1872,86 @@
       ]
     },
     {
+      "id": "1-samuel-14-6-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "1 Samuel 14:6",
+      "strength": "some interpreters",
+      "short": "Jonathan's words again, and the story goes on",
+      "about": "In verse 1 Jonathan asks his armor-bearer to cross over to the Philistines. The writer then turns aside to explain the situation: where Saul was, who was with him, and the two cliffs at the pass. Here Jonathan's words are repeated, and the story can be read as taken up where it was left.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "1 Samuel 14:6",
+        "words": "Come, let us cross over",
+        "means": "Jonathan's words from verse 1 said again, taking up the thread of the story"
+      },
+      "refs": [
+        "1 Samuel 14:1-5"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that a series of sentences up to verse 5 is introduced to explain the situation, and that the thread of the narrative is resumed in verse 6 by a repetition of Jonathan's words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 14:1-6",
+          "quote": "there are attached from וּלאביו to Sa1 14:5 a series of sentences introduced to explain the situation, and the thread of the narrative is resumed in Sa1 14:6 by a repetition of Jonathan's words.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-14-12-mocking",
+      "kind": "figure",
+      "form": "mocking",
+      "ref": "1 Samuel 14:12",
+      "strength": "widely agreed",
+      "short": "The Philistines jeer at Jonathan: “Come on up”",
+      "about": "Jonathan and his armor-bearer show themselves to a Philistine outpost, and the guards call them up to be taught a lesson. They say it in scorn of the two men. Yet “Come on up” was the very sign Jonathan had fixed on that the LORD had given the Philistines over (1 Samuel 14:10).",
+      "refs": [
+        "1 Samuel 14:8-11"
+      ],
+      "figure": {
+        "name": "Chleuasmos, or mocking",
+        "ref": "1 Samuel 14:12",
+        "words": "Come on up, and we will teach you a lesson!",
+        "means": "a jeer at the two men, said in contempt"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says the words were said mockingly. Joseph Benson calls them a speech of contempt and derision. C. F. Keil (Keil and Delitzsch) calls them ridicule at the daring of the two men. Matthew Henry says the guards defied and bantered them. Benson and Keil add that these words gave Jonathan the sign he had desired.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Samuel 14:12",
+          "quote": "We will show you a thing - Said mockingly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 14:12",
+          "quote": "Come up to us , &c. A speech of contempt and derision. ... Jonathan, hearing those of the garrison make use of the very words which he had fixed on as a sign of victory, immediately concluded that God had influenced their minds and tongues",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 14:12",
+          "quote": "This was ridicule at the daring of the two men, whilst for all that they had not courage enough to meet them bravely and drive them back. In this Jonathan received the desired sign that the Lord had given the Philistines into the hand of the Israelites",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 14:12",
+          "quote": "They defied them ... Come, and we will show you a thing, as if they came like children to gaze about them ... They bantered them, not doubting but to make a prey of them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not name the tone. The scorn is how the guards' words here and in verse 11 are read, and they can also be heard as a threat meant in earnest."
+    },
+    {
       "id": "1-samuel-14-15-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -1325,6 +1991,44 @@
           "on": "1 Samuel 14:15",
           "quote": "It is called a trembling of God (so the original phrase is), signifying not only, as we render it, a very great trembling, which they could not resist nor reason themselves clear of, but that it was supernatural, and came immediately from the hand of God.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-14-39-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "1 Samuel 14:39",
+      "strength": "commonly held",
+      "short": "Saul swears, not knowing that Jonathan is the man",
+      "about": "Saul swears that whoever has sinned must die, even if it is his own son. The reader knows that it was Jonathan who ate, not having heard his father’s oath (14:24-27). Saul does not know it, and the troops do not tell him. Without knowing it, he has sworn to put Jonathan to death.",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "1 Samuel 14:39",
+        "words": "even if it is my son Jonathan",
+        "means": "Saul says “even if”, not knowing that Jonathan is the man"
+      },
+      "refs": [
+        "1 Samuel 14:24-28",
+        "1 Samuel 14:45"
+      ],
+      "evidence": "Matthew Henry says Saul swore that the offender should die though it were Jonathan himself, little thinking that Jonathan was the man. Joseph Benson says Saul laid himself under a curse to put to death, as it turned out, even his son Jonathan, and that none of those who saw Jonathan eating informed against him.",
+      "limit": "Jonathan had not heard the oath (14:27), and he does not die: the people rescue him (14:45).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 14:36-46",
+          "quote": "Saul swears by his Maker that whoever was the Achan that troubled the camp, by eating the forbidden fruit, should certainly die, though it were Jonathan himself, that is, though ever so dear to himself and the people, little thinking that Jonathan was the man",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 14:39",
+          "quote": "so now he lays himself under an execration to put to death, as it turned out, even his son Jonathan ... None of those that saw Jonathan eating informed against him",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1490,6 +2194,101 @@
           "quote": "Also the Strength of Israel Who is perfectly able to bring to pass all his purposes, and to make good all his declarations; will not lie He gives God his title, to show the reason why he neither can nor will lie.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-15-33-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "1 Samuel 15:33",
+      "strength": "widely agreed",
+      "short": "Samuel gives the reason for Agag's death",
+      "about": "Before Agag is put to death, Samuel tells him why: his sword has made women childless, so his own mother will be childless too. Agag answers for his own cruelty, and not only for the sins of his people long before. What he did to others now comes back on him.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "1 Samuel 15:33",
+        "words": "your sword has made women childless",
+        "means": "the reason for the sentence: Agag's own cruelty in war"
+      },
+      "refs": [
+        "1 Samuel 15:2-3"
+      ],
+      "evidence": "Adam Clarke says Samuel causes Agag to be slain and assigns the reasons for it. C. F. Keil says Samuel's words make it evident that Agag had made war with great cruelty and so, by the law of like for like, had forfeited his life. Matthew Henry says Samuel calls him to account for his own sins as well as his ancestors', and Joseph Benson that he was cut off also for his own merciless cruelty.",
+      "limit": "This is the reason Samuel gives Agag himself. The LORD had already commanded judgment on Amalek in verses 2 and 3.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 Samuel 15",
+          "quote": "Samuel causes Agag to be slain; for which he assigns the reasons",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 15:33",
+          "quote": "From these words of Samuel, it is very evident that Agag had carried on his wars with great cruelty, and had therefore forfeited his life according to the lex talionis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 15:32-35",
+          "quote": "Samuel calls him to account, not only for the sins of his ancestors, but his own sins: Thy sword has made women childless",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 15:33",
+          "quote": "By this it appears that he had been a tyrant; and guilty of many bloody actions; and was now cut off, not merely for the sins of his ancestors four hundred years ago, but also for his own merciless cruelty.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-15-33-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "1 Samuel 15:33",
+      "strength": "widely agreed",
+      "short": "Agag is repaid as he did: a mother left childless",
+      "about": "Samuel names what Agag did and what now comes back on him, and the two match: his sword has made women childless, so his own mother will be childless. The king's death is a just return for his own cruelty.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "1 Samuel 15:33",
+        "words": "your mother will be childless",
+        "means": "what his sword did to other mothers now comes on his own"
+      },
+      "refs": [
+        "1 Samuel 15:3"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Agag's cruelty had forfeited his life by the law of like for like. Robert Jamieson (Jamieson, Fausset and Brown) says he met a righteous retribution, in the way he had used on others. Adam Clarke calls his death the retribution of his cruelties.",
+      "limit": "Samuel was carrying out the LORD's command about Amalek, which Saul had not finished. This was not private revenge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 15:33",
+          "quote": "From these words of Samuel, it is very evident that Agag had carried on his wars with great cruelty, and had therefore forfeited his life according to the lex talionis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Samuel 15:33",
+          "quote": "This cruel tyrant met the retribution of a righteous Providence ... Samuel did it \"before the Lord\" in Gilgal, appointing that same mode of punishment (hitherto unknown in Israel) to be used towards him, which he had formerly used towards others.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 15:33",
+          "quote": "As thy sword hath made women childless - It appears that Agag had forfeited his life by his own personal transgressions, and that his death now was the retribution of his cruelties.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1704,6 +2503,162 @@
       ]
     },
     {
+      "id": "1-samuel-16-18-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "1 Samuel 16:18-19",
+      "strength": "widely agreed",
+      "short": "Saul sends for David, not knowing he is to be king",
+      "about": "A servant praises a son of Jesse who plays the harp, and Saul sends for him. The reader has just seen Samuel anoint this son, David, whom the LORD chose to be king (16:1, 16:12-13). Saul does not know it, nor, it seems, does the servant. The king calls to his court the man who will have his kingdom.",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "1 Samuel 16:18",
+        "words": "a son of Jesse of Bethlehem",
+        "means": "to Saul, a man to play the harp; the reader knows that he is the king the LORD has chosen"
+      },
+      "refs": [
+        "1 Samuel 15:28",
+        "1 Samuel 16:1",
+        "1 Samuel 16:12-13",
+        "1 Samuel 16:21"
+      ],
+      "evidence": "Matthew Henry says the servant little imagined that David was the man who should have the kingdom. Joseph Benson says Saul had no knowledge of David's anointing, or he would not have had him brought to court. C. F. Keil (Keil and Delitzsch) says David came to the court without Saul having any suspicion that God had chosen him to be king.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 16:14-23",
+          "quote": "One of his servants recommended David to him, as a fit person to be employed in the use of these means, little imagining that he was the man whom Samuel meant when he told Saul of a neighbour of his, better than he, who should have the kingdom",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 16:21",
+          "quote": "This sufficiently shows that Saul had no knowledge of the anointing of David, otherwise it cannot be supposed that he would have had him brought to his court.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 16:21-23",
+          "quote": "Thus David came to Saul's court, and that as his benefactor, without Saul having any suspicion of David's divine election to be king of Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-16-21-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Samuel 16:21",
+      "strength": "widely agreed",
+      "short": "David's post with Saul may be told ahead of its time",
+      "about": "Here Saul grows fond of David and makes him his armor-bearer, and only then comes the fight with Goliath. This can be read as told ahead of its time: the writer follows David's harp playing through to what came of it, then goes back to Goliath. The account is true, but it is told in another order.",
+      "refs": [
+        "1 Samuel 17:50",
+        "1 Samuel 17:55-58",
+        "1 Samuel 18:2"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Samuel 16:21",
+        "words": "David became his armor-bearer",
+        "means": "David's post with King Saul, which can be read as told early: it came after he had killed Goliath"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes): the words tell what David's first visit led to and are placed here for that, but came to pass only after his victory over Goliath. H. D. M. Spence (Ellicott), on 18:1: the mention of the post in chapter 16 considerably anticipated the course of events. E. W. Bullinger, under Hysterologia: 16:14-23 is a later fact brought forward, which really follows 18:9.",
+      "limit": "How much is told early is read in different ways: only David's post with Saul, or the whole account from verse 14 on, set after 18:9. The chapters can also be read in the order they stand, with David going home for a time before he meets Goliath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Samuel 16:21",
+          "quote": "The words here are the ultimate sequence of David's first visit to Saul, and of his skill in music, and are therefore placed here; but they did not really come to pass until after David's victory over Goliath",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 18:1",
+          "quote": "the affection of Saul for David was mentioned, where also the appointing of the young shepherd to a post about the king’s person is recorded. But this mention in 1Samuel 16 considerably anticipated the course of events. ... passed over, so to speak, the story of several years, in the course of which took place the single combat of David with the Philistine giant",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 16:14-23",
+          "at": "Hysterologia; or, the First, Last, p. 706",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/706/mode/1up",
+          "quote": "Here, four events in the history of Saul and David are transposed, by Hysterologia ... Then, in order to contrast the Spirit of the Lord departing from Saul, a later fact is brought forward here (chap. 16:14-23), which, in the history, really follows chap. 18:9.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-17-4-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "1 Samuel 17:4-7",
+      "strength": "some interpreters",
+      "short": "How strong Goliath was may be left to the reader",
+      "about": "These verses give Goliath's height, his bronze armor and his great spear, but do not say how strong he was. They can be read as leaving that to the reader, who is to conclude from the armor and weapons how great his strength must have been.",
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "1 Samuel 17:5",
+        "words": "weighing five thousand shekels",
+        "means": "part of the account of his armor and weapons, from which we are left to conclude how great his strength must have been"
+      },
+      "evidence": "E. W. Bullinger gives 1 Samuel 17:4-7 as an example of Syllogismus, or omission of the conclusion: Goliath's armour and weapons are described, and it is left for us to conclude how great his strength must have been.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 17:4-7",
+          "at": "Syllogismus; or, Omission of the Conclusion, pp. 165-166",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/165/mode/1up",
+          "quote": "The description of Goliath’s armour and weapons is given; and it is left for us to conclude how great his strength must have been.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-17-12-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 Samuel 17:12-15",
+      "strength": "some interpreters",
+      "short": "The sentence on David may start afresh in verse 15",
+      "about": "The account opens with David, then turns aside to his father Jesse and his older brothers. In the Hebrew the opening words can be read as left hanging: what David did is not told until verse 15, which starts afresh with him, going back and forth from Saul to tend his father's sheep.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 Samuel 17:12",
+        "words": "Now David was the son of a man named Jesse",
+        "means": "the opening about David, which can be read as left hanging while his father and brothers are described, until verse 15 starts afresh with him"
+      },
+      "original": {
+        "note": "In Hebrew no word stands for “was” here. The verse opens with David, son (ben) of that Ephrathite, and his own verb, going (halakh), comes only in verse 15.",
+        "strong": [
+          "H1121",
+          "H1980"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb and predicate do not follow till verse 15, so that the words stand here as an anacoluthon. He says verses 12 to 15 form one period expanded by parentheses, and that the writer started afresh with David in verse 15 and went on with what he had to say about him.",
+      "limit": "The BSB makes verse 12 a full sentence; the opening left hanging is seen in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 17:12-15",
+          "quote": "The verb and predicate do not follow till Sa1 17:15 ; so that the words occur here in the form of an anacolouthon. ... Sa1 17:12-15 form one period expanded by parentheses ... he started afresh with the subject ודוד in Sa1 17:15 , and proceeded with what he had to say concerning David",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-17-14-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1820,6 +2775,41 @@
       ]
     },
     {
+      "id": "1-samuel-17-37-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 Samuel 17:37",
+      "strength": "some interpreters",
+      "short": "“The hand of this Philistine” may mean his power",
+      "about": "David trusts the LORD, who saved him from the lion and the bear, to save him from the hand of this Philistine. “Hand” can be read as a fuller way of speaking that points to the man's power. The LORD who saved David from the power of the beasts would save him from Goliath's too.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "1 Samuel 17:37",
+        "words": "the hand",
+        "means": "the power of Goliath"
+      },
+      "original": {
+        "note": "In Hebrew one word, yad, “hand”, is used of the lion, the bear and the Philistine alike.",
+        "strong": [
+          "H3027"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm; or, Redundancy, among the uses of the Hebrew word for hand. He writes hand beside the paw of the lion and of the bear, and explains these and the hand of this Philistine as the power of the lion, and the bear, and Goliath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 17:37",
+          "at": "Pleonasm; or, Redundancy: Words, hand, p. 410",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/410/mode/1up",
+          "quote": "“The Lord that delivered me out of the paw (hand) of the lion, and out of the paw (hand) of the bear, he will deliver me out of the hand of this Philistine”: i.e., the power of the lion, and the bear, and Goliath.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The word is not empty: it may stand for the man's power. It can also be taken plainly, of the hand that would strike David."
+    },
+    {
       "id": "1-samuel-17-50-type",
       "kind": "figure",
       "form": "type",
@@ -1846,6 +2836,43 @@
           "on": "1 Samuel 17:48-58",
           "quote": "David's victory over Goliath was typical of the triumphs of the son of David over Satan and all the powers of darkness, whom he spoiled, and made a show of them openly ... and we through him are more than conquerors.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-18-5-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Samuel 18:5-6",
+      "strength": "commonly held",
+      "short": "The story may step back to the troops' homecoming",
+      "about": "Verse 5 sums up David's success and tells how Saul set him over the men of war. Verse 6 then tells of the troops coming home. This can be read as a step back in time: David's service went on long after that day, and on one reading he was given his post only after the women had sung.",
+      "refs": [
+        "1 Samuel 18:7"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Samuel 18:6",
+        "words": "As the troops were returning home",
+        "means": "can be read as a step back to the homecoming, which came before much of what verse 5 sums up"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): not all here is set in order of time; David's going out, told in verse 5, reached far beyond this war, and went on while Saul looked at him with jealous eyes; verse 6 then gives the other side. Matthew Poole: the women's song, though placed afterwards, was sung before David's advancement.",
+      "limit": "The homecoming can also be taken as the end of a later campaign, and then the two verses simply run in order.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 18:5-6",
+          "quote": "Thus far the events described in the two sections are arranged in their chronological order; but for all the rest the facts are arranged antithetically ... David's going out whithersoever Saul sent him ( Sa1 18:5 ) ... reached far beyond this war, and continued even while Saul was looking upon him with jealous eyes. ... He then proceeds in Sa1 18:6 to give the other side",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 18:6",
+          "quote": "this song, though placed afterwards, was sung before David’s advancement",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/18.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1922,6 +2949,56 @@
           "source": "keil-delitzsch",
           "on": "1 Samuel 19:15-17",
           "quote": "\"Behold, teraphim were (laid) in the bed.\" The verb can be naturally supplied from Sa1 19:13 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-20-3-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "1 Samuel 20:3",
+      "strength": "widely agreed",
+      "short": "David swears that his life is in danger",
+      "about": "Jonathan cannot believe that his father means to kill David (1 Samuel 20:2). So David answers with an oath: by the living God, and by Jonathan's own life, he is one step from death. The oath confirms what he says, because the matter is grave and his friend doubts it.",
+      "refs": [
+        "1 Samuel 20:2"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "1 Samuel 20:3",
+        "words": "As surely as the LORD lives and as you yourself live",
+        "means": "an oath by the living God that David's danger is real"
+      },
+      "evidence": "Joseph Benson: the matter being of great moment, and Jonathan doubting it, David confirms his word with an oath. Matthew Henry: David gives him the assurance of an oath about his own danger. Lord Arthur Hervey (Barnes' Notes): he met Jonathan's denial by repeating his statement and confirming it with an oath. C. F. Keil (Keil and Delitzsch): he replied with an oath, as surely as Jehovah lives.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Samuel 20:3",
+          "quote": "The matter being of great moment, and Jonathan doubting the truth of it, he confirms his word with an oath, which follows in the end of the verse.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 20:3",
+          "quote": "David therefore gives him the assurance of an oath concerning his own danger, swears the peace upon Saul, that he was in fear of his life by him: \"As the Lord liveth, than which nothing more sure in itself, and as thy soul liveth, than which nothing more certain to thee, whatever thou thinkest, there is but a step between me and death,\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Samuel 20:3",
+          "quote": "He met Jonathan's denial by repeating his statement and confirming it with an oath.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 20:3",
+          "quote": "He replied with an oath (\"he sware again,\" i.e., a second time) ... But truly, as surely as Jehovah liveth, and thy soul liveth, there is hardly a step (lit. about a step) between me and death.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -2048,6 +3125,43 @@
       ]
     },
     {
+      "id": "1-samuel-20-27-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "1 Samuel 20:27",
+      "strength": "commonly held",
+      "short": "Saul calls David “the son of Jesse” in scorn",
+      "about": "David's place at the king's table is empty for a second day, and Saul asks Jonathan why “the son of Jesse” has not come. David is Saul's own son-in-law, yet Saul names him only by his father. He says it in scorn, and may mean to point to David's humble birth.",
+      "refs": [
+        "1 Samuel 18:27"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "1 Samuel 20:27",
+        "words": "the son of Jesse",
+        "means": "David, Saul's own son-in-law, called in scorn only by his father's name"
+      },
+      "evidence": "Matthew Henry says David was Saul's own son by marriage, but Saul calls him the son of Jesse in disdain. Joseph Benson says Saul calls him so in contempt and scorn, to mark the meanness of his origin, and as not deigning to call him by his proper name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 20:27",
+          "quote": "Saul asked Jonathan, who he knew was his confidant, Wherefore cometh not the son of Jesse to meat? He was his own son by marriage, but he calls him in disdain, the son of Jesse.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 20:27",
+          "quote": "Wherefore cometh not the son of Jesse? So he calls him in contempt and scorn, to mark the meanness of his original, and as not deigning to call him by his proper name.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "“Son of Jesse” can also be a plain way of naming David, and the verse itself does not say in what tone Saul spoke."
+    },
+    {
       "id": "1-samuel-20-31-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -2091,6 +3205,82 @@
           "on": "1 Samuel 20:30-31",
           "quote": "\"Now send and fetch him to me, for he is a child of death,\" i.e., he has deserved to die, and shall be put to death.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-22-10-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Samuel 22:10",
+      "strength": "widely agreed",
+      "short": "Doeg adds a detail that chapter 21 did not tell",
+      "about": "Doeg tells Saul that Ahimelech inquired of the LORD for David. Chapter 21 tells of David's visit to Nob, and of the bread and the sword he was given, but says nothing of this. So it can be read as a further detail of that visit, told only when the matter comes before Saul.",
+      "refs": [
+        "1 Samuel 21:1-9"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Samuel 22:10",
+        "words": "inquired of the LORD for him",
+        "means": "a detail of David's visit to Nob that chapter 21 does not tell"
+      },
+      "evidence": "E. W. Bullinger lists 1 Samuel 22:9-16 under Hysteresis, or Subsequent Narration: supplementary details not recorded in chapter 21. C. F. Keil says chapter 21 makes no reference to Ahimelech's inquiring of God, though it certainly took place, as Ahimelech does not disclaim it. Adam Clarke says this circumstance is not related in the history, but is probably true.",
+      "limit": "Doeg speaks here as Ahimelech's accuser, and some hold that this part of his charge was not true.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 22:9-16",
+          "at": "Hysteresis; or, Subsequent Narration, p. 709",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/709/mode/1up",
+          "quote": "Certain supplementary details are given here which are not recorded in the account as narrated in chap. 21:1-9.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 22:9-10",
+          "quote": "Ahimelech had inquired of God for David, and given him food as well as Goliath's sword. For the fact itself, see Sa1 21:1-10 , where there is no reference indeed to his inquiring of God; though it certainly took place, as Ahimelech ( Sa1 22:15 ) does not disclaim it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 22:10",
+          "quote": "And he inquired of the Lord for him - This circumstance is not related in history; but it is probably true, as David would most naturally wish to know where to direct his steps in this very important crisis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-22-15-concession",
+      "kind": "figure",
+      "form": "concession",
+      "ref": "1 Samuel 22:15",
+      "strength": "some interpreters",
+      "short": "Ahimelech may own the deed but deny the plot",
+      "about": "Saul charges Ahimelech with conspiracy, since he had helped David and inquired of God for him. Ahimelech’s question can be read as granting the fact: he had often inquired of God for David, and did so now as innocently as ever. But he denies any plot against the king.",
+      "figure": {
+        "name": "Synchoresis",
+        "ref": "1 Samuel 22:15",
+        "words": "Was that day the first time I inquired of God for him?",
+        "means": "he owns that he inquired of God for David, as he had often done, but not as part of any plot against the king"
+      },
+      "refs": [
+        "1 Samuel 22:13"
+      ],
+      "evidence": "Matthew Henry says that Ahimelech owns the fact but denies that he did it as a traitor, with malice or with any design against the king. Ahimelech pleads that he had been used to inquire of God for David and did it now as innocently as ever, and he abhors the thought of a plot.",
+      "limit": "The question can also be read as a denial that he had inquired of God for David at all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 22:14-15",
+          "quote": "He owns the fact, but denies that he did it traitorously or maliciously, or with any design against the king. ... He pleads that he had been wont to enquire of God for him when he was sent by Saul upon any expedition, and did it now as innocently as ever he had done it. He protests his abhorrence of the thought of being in a plot against the king",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2269,6 +3459,43 @@
       ]
     },
     {
+      "id": "1-samuel-24-9-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "1 Samuel 24:9",
+      "strength": "commonly held",
+      "short": "David courteously lays the blame on Saul's advisers",
+      "about": "The fault was Saul's own, but here David does not say so to his face. He asks instead why Saul listens to men who accuse him, courteously laying the blame on the king's advisers. The wrong is still spoken of, but with modesty and respect.",
+      "refs": [
+        "1 Samuel 22:9-10"
+      ],
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "1 Samuel 24:9",
+        "words": "the words of men",
+        "means": "what Saul's advisers say, courteously given the blame in place of Saul himself"
+      },
+      "evidence": "Matthew Henry says it is respect due to kings, if they do amiss, to charge it on those about them: David had reason to think Saul persecuted him from his own envy and malice, yet he courteously supposes that others put him on to do it. Matthew Poole says David prudently and modestly moves the fault from Saul to his followers and evil counsellors.",
+      "limit": "This does not mean David made the accusers up: Doeg the Edomite had already informed on him to Saul (1 Samuel 22:9-10).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 24:9",
+          "quote": "It is a piece of respect due to crowned heads, if they do amiss, to charge it upon those about them, who either advised them to it or should have advised them against it. David had reason enough to think that Saul persecuted him purely from his own envy and malice, yet he courteously supposes that others put him on to do it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 24:9",
+          "quote": "He prudently and modestly translates the fault from Saul to his followers and evil counsellors.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/24.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-24-10-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2315,6 +3542,39 @@
           "on": "1 Samuel 24:10",
           "quote": "But mine eye spared thee. — The English Version supplies an obvious subject in “mine eye.” Clericus suggests more happily, “my soul,” or “my hand,” before “spared thee.”",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-24-11-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "1 Samuel 24:11",
+      "strength": "commonly held",
+      "short": "“My father”: David's plea to Saul, warm with feeling",
+      "about": "Saul has been hunting David to kill him, and David has spared Saul's life. Holding up the corner of Saul's robe, he calls him “my father”, words that may show reverence and affection for the king. The whole plea is warm with feeling: David wants Saul to see the wrong, and perhaps be reconciled.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "1 Samuel 24:11",
+        "words": "my father",
+        "means": "David's warm feeling toward Saul as he pleads with him to see the wrong"
+      },
+      "evidence": "Matthew Henry calls it a warm and pathetic speech, meant to show Saul the wrong he did and to persuade him to be reconciled, and notes that David calls him father. C. F. Keil (Keil and Delitzsch) says the words “My father, see” express the childlike reverence and affection David cherished towards the anointed of the Lord.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 24:9-15",
+          "quote": "We have here David's warm and pathetic speech to Saul, wherein he endeavours to convince him that he did him a great deal of wrong in persecuting him thus and to persuade him therefore to be reconciled. I. He calls him father",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 24:11",
+          "quote": "he then showed him the lappet of his coat which he had cut off, and said, \"My father, see.\" In these words there is an expression of the childlike reverence and affection which David cherished towards the anointed of the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2466,6 +3726,32 @@
       ]
     },
     {
+      "id": "1-samuel-25-3-description-of-character",
+      "kind": "figure",
+      "form": "description-of-character",
+      "ref": "1 Samuel 25:3",
+      "strength": "some interpreters",
+      "short": "What kind of man Nabal was, in a few words",
+      "about": "The verse tells what kind of man Nabal was. “Harsh” can be read of his manner, rude and ill-tempered, and “evil in his dealings” of his business, hard and oppressive. This is how God, who knows what everyone is, describes him.",
+      "figure": {
+        "name": "Characterismos",
+        "ref": "1 Samuel 25:3",
+        "words": "harsh and evil in his dealings",
+        "means": "Nabal's character: ill-tempered with people, and hard and oppressive in his business"
+      },
+      "evidence": "Matthew Henry, giving Nabal's character, says he had no sense of honour, being churlish, cross and ill-humoured, nor of honesty, being hard and oppressive and not caring what fraud and violence he used in getting and saving, and that this is the character given of him by the One who knows what every man is.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 25:3",
+          "quote": "His character. He had no sense either of honour or honesty; not of honour, for he was churlish, cross, and ill-humoured; not of honesty, for he was evil in his doings, hard and oppressive, and a man that cared not what fraud and violence he used in getting and saving, so he could but get and save. This is the character given of Nabal by him who knows what every man is.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-25-3-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -2572,6 +3858,126 @@
       ]
     },
     {
+      "id": "1-samuel-25-10-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "1 Samuel 25:10",
+      "strength": "widely agreed",
+      "short": "Nabal speaks of David as a nobody",
+      "about": "David's men had kept Nabal's flocks safe, and David sent to ask for what he could spare. Nabal answers, “Who is David? Who is this son of Jesse?” It is an insult, as if David were a nobody, and he goes on to hint that David is only a servant who has run away from his master.",
+      "refs": [
+        "1 Samuel 25:7-8",
+        "1 Samuel 25:16"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "1 Samuel 25:10",
+        "words": "Who is David? Who is this son of Jesse? Many servants these days are breaking away from their masters",
+        "means": "an insult: as if David were a man of no account, not worth Nabal's notice, and only one more servant who has run away from his master"
+      },
+      "evidence": "Matthew Henry says Nabal speaks scornfully of David as an insignificant man, not worth notice, and suggests that David is himself one of the servants who break from their masters. Adam Clarke calls the manner of the refusal highly insulting. H. D. M. Spence (Ellicott's Commentary) calls the words about servants who break away an evident insult.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 25:10",
+          "quote": "He speaks scornfully of David as an insignificant man, not worth taking notice of. ... he speaks of David as an inconsiderable man, obscure, and not to be regarded. ... There are many servants now-a-days (as if there had been none such in former days) that break every man from his master, suggesting that David was one of them himself",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 25:10",
+          "quote": "Who is David? - Nabal's answer shows the surliness of his disposition. It was unjust to refuse so reasonable a request; and the manner of the refusal was highly insulting.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 25:10",
+          "quote": "There be many servants now a days that break away. — This evident insult indicates that Nabal was of the faction of Saul at this time — was reckoned among those who hated David.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-25-22-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "1 Samuel 25:22",
+      "strength": "widely agreed",
+      "short": "A curse calling on God to punish binds David’s vow",
+      "about": "David binds his vow against Nabal’s men with a curse that calls down God’s punishment. On one reading it falls on David himself if he fails to act; on another, on his enemies. Later he blessed the LORD for sending Abigail, who kept him from bloodshed.",
+      "figure": {
+        "name": "Maledictio",
+        "ref": "1 Samuel 25:22",
+        "words": "May God punish David, and ever so severely",
+        "means": "a curse calling down God’s punishment, sworn to bind the vow against Nabal’s men"
+      },
+      "refs": [
+        "1 Samuel 25:32-34"
+      ],
+      "limit": "It may be that David spoke this way because he saw Nabal’s insult as an act against the LORD. The note does not say that his vow was right.",
+      "original": {
+        "note": "In Hebrew the curse names the enemies of David. One reading takes this as his way of meaning himself, since to curse himself outright might seem ominous.",
+        "strong": [
+          "H0341"
+        ]
+      },
+      "evidence": "Joseph Benson says that David wishes God would pour evil on David himself if he does not destroy Nabal and his males. H. D. M. Spence (Ellicott's Commentary) calls the words an unusual variation of the common imprecation, meaning David himself. C. F. Keil (Keil and Delitzsch) also calls them an imprecation, but on David's enemies, as David saw in Nabal's insult hostility to the Lord.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Samuel 25:22",
+          "quote": "That is, unto David himself. But because it might seem ominous to curse himself, therefore, instead of David, he mentions David's enemies ... The meaning seems to be, that he wishes God might bless his enemies, and pour evil upon himself, if he did not destroy Nabal and all the males of his family before the morning.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 25:22",
+          "quote": "This is an unusual variation of the common form of imprecation, “God do so to me and more also, if, &c, &c.” ... The words signify David himself.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 25:22",
+          "quote": "This oath, in which the punishment of God is not called down upon the swearer himself ... but upon the enemies of David ... The substance of this imprecation may be explained from the fact that David is so full of the consciousness of fighting and suffering for the cause of the kingdom of God, that he discerns in the insult heaped upon him by Nabal an act of hostility to the Lord",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-25-24-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "1 Samuel 25:24",
+      "strength": "some interpreters",
+      "short": "Abigail's plea may show her love for her husband",
+      "about": "David is on his way to destroy Nabal's household. Abigail, Nabal's wife, falls at David's feet and asks that the blame be hers alone, though the fault was Nabal's. Her words can be read as a moving plea, one that may show how strongly she loved her husband and cared for her family.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "1 Samuel 25:24",
+        "words": "may the blame be on me alone",
+        "means": "her love for her husband and her concern for her family, as she takes the blame"
+      },
+      "evidence": "Matthew Henry says nothing could be more moving than her speech, that every part of it is pathetically urged, and that in taking the blame on herself Abigail showed the sincerity and strength of her love for her husband and her concern for her family.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 25:24-31",
+          "quote": "nothing could be more fine nor more moving ... every thing is well placed and well expressed, most pertinently and pathetically urged ... She takes the blame of the ill-treatment of his messengers upon herself ... Abigail here discovered the sincerity and strength of her conjugal affection and concern for her family: whatever Nabal was, he was her husband.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-25-27-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -2613,6 +4019,82 @@
           "on": "1 Samuel 25:27",
           "quote": "Now this blessing That is, this present or gift. The same phrase is used, 1Sa 30:26; 2Ki 5:15. A present is termed a blessing, not only because the matter of it comes from God's blessing, but also because it is given with a blessing, or with a good will.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-25-31-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "1 Samuel 25:31",
+      "strength": "some interpreters",
+      "short": "“Needless bloodshed”, read as “innocent blood”",
+      "about": "Abigail tells David that, if he holds back, he will have no guilt over “needless bloodshed”. The Hebrew word means “without cause”, and such a word tells how a thing is done. Here it can be read as describing the blood itself: innocent blood.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "An adverb for an adjective",
+        "ref": "1 Samuel 25:31",
+        "words": "needless",
+        "means": "innocent, said of the blood that would be shed"
+      },
+      "original": {
+        "note": "In Hebrew the word is chinnam, “without cause”, which stands right after the word for blood.",
+        "strong": [
+          "H2600",
+          "H1818"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under his heading Adverb for Adjective, explains blood shed causelessly as innocent blood.",
+      "limit": "The word can also be taken with the act: blood shed without cause.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 25:31",
+          "at": "Antimereia of the Adverb, Adverb for Adjective, pp. 494-495",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/494/mode/1up",
+          "quote": "“That thou hast shed blood causelessly”: i.e., innocent blood.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-25-36-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "1 Samuel 25:36",
+      "strength": "commonly held",
+      "short": "Nabal feasts, not knowing how near ruin he came",
+      "about": "Nabal feasts like a king, in high spirits. The reader knows that David had set out with armed men, sworn to leave none of Nabal’s men alive by morning, and that Abigail’s coming stopped him (25:13, 25:22, 25:34). Nabal knows nothing of this until she tells him the next morning (25:37).",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "1 Samuel 25:36",
+        "words": "holding a feast fit for a king",
+        "means": "he feasts merrily, not knowing how near he was to ruin"
+      },
+      "refs": [
+        "1 Samuel 25:13",
+        "1 Samuel 25:22",
+        "1 Samuel 25:34",
+        "1 Samuel 25:37"
+      ],
+      "evidence": "Matthew Henry says Abigail found Nabal in the midst of his jollity, little thinking how near he was to ruin by one whom he had foolishly made his enemy. Robert Jamieson (Jamieson, Fausset and Brown), on the next verse, says he had unconsciously placed himself in a perilous situation, and probably fainted from horror at it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 25:36-44",
+          "quote": "she found him in the midst of his jollity, little thinking how near he was to ruin by one whom he had foolishly made his enemy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Samuel 25:37",
+          "quote": "He probably fainted from horror at the perilous situation in which he had unconsciously placed himself",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2741,6 +4223,44 @@
       ]
     },
     {
+      "id": "1-samuel-26-15-raillery",
+      "kind": "figure",
+      "form": "raillery",
+      "ref": "1 Samuel 26:15-16",
+      "strength": "commonly held",
+      "short": "David's taunt shows who truly guarded the king",
+      "about": "David taunts Abner, the commander who should have kept watch over Saul. The taunt strips away how things looked. Abner was meant to protect the king, yet he left him in danger. David was hunted as an enemy, yet he had the king's life in his hands and spared it. He was Saul's faithful defender.",
+      "refs": [
+        "1 Samuel 26:9",
+        "1 Samuel 26:12"
+      ],
+      "figure": {
+        "name": "Diasyrmos, or raillery",
+        "ref": "1 Samuel 26:15",
+        "words": "Why then did you not protect your lord the king",
+        "means": "a taunt that lays bare how things stood: Abner, set to guard the king, had left him exposed, and David was the one who kept him safe"
+      },
+      "evidence": "Matthew Henry says David reasons ironically with Abner and banters him keenly: who are the king's best friends now, those who left him exposed, or David, who protected him? C. F. Keil (Keil and Delitzsch) says David taunted Abner with careless watching, and meant these reproaches to show Saul that David defended his life more faithfully than his closest servants.",
+      "limit": "The deep sleep that fell on Abner and his men was from the LORD (verse 12). The verses do not name David's tone, and his words can also be heard as an earnest rebuke: he says that they all deserve to die (verse 16).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 26:15-16",
+          "quote": "He reasons ironically with Abner, and keenly banters him. ... Now see who are the king's best friends, you that neglected him and left him exposed or I that protected him when he was exposed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 26:15-16",
+          "quote": "David in return taunted Abner with having watched the king carelessly ... These reproaches that were cast at Abner were intended to show to Saul, who might at any rate possibly hear, and in fact did hear, that David was the most faithful defender of his life, more faithful than his closest and most zealous servants.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-26-16-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2773,6 +4293,77 @@
         }
       ],
       "limit": "The BSB does not repeat “look”. It asks where both the spear and the water jug are."
+    },
+    {
+      "id": "1-samuel-26-19-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "1 Samuel 26:19",
+      "strength": "commonly held",
+      "short": "David lays the blame on others, not on Saul",
+      "about": "Saul is hunting David. David names two that may have stirred the king up against him, the LORD or men, and says of the men, “may they be cursed.” So he lays the blame on evil men who stir Saul up, and not on Saul's own envy. He speaks with care to the king who seeks his life.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "1 Samuel 26:19",
+        "words": "if men have done it",
+        "means": "the blame is laid on evil men who stirred Saul up, not on Saul's own envy"
+      },
+      "refs": [
+        "1 Samuel 26:21"
+      ],
+      "evidence": "Matthew Henry says David was not willing to say, though it was very true, that Saul's own envy and malice moved him, and that he decently lays the blame on the evil counsellors who advised the king. Robert Jamieson (Jamieson, Fausset and Brown) points to David's prudence and meekness in tracing the king's enmity to malicious slanderers and not to the jealousy of Saul himself.",
+      "limit": "David says this with an “if”, and first names the LORD as the other possible cause. The note does not say that Saul was free of guilt: in verse 21 he says of himself, “I have sinned.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 26:19",
+          "quote": "David was not willing to say (though it was very true) that Saul's own envy and malice put him on to do it ... He decently lays the blame upon the evil counsellors who advised the king to that which was dishonourable and dishonest",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Samuel 26:19",
+          "quote": "The prudence, meekness, and address of David in ascribing the king's enmity to the instigations of some malicious traducers, and not to the jealousy of Saul himself, is worthy of notice.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-26-20-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "1 Samuel 26:20",
+      "strength": "commonly held",
+      "short": "With deep feeling David begs Saul for his life",
+      "about": "David has spared Saul a second time, and now he begs the king not to let his blood be shed. The words are full of feeling, for he is pleading for his life. The thought of dying “far from the presence of the LORD”, away from the land God loves, may be part of what moves him.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "1 Samuel 26:20",
+        "words": "do not let my blood fall to the ground",
+        "means": "David's strong feeling as he pleads with Saul for his life"
+      },
+      "evidence": "Matthew Henry says that in these words David pleads pathetically with Saul for his life. H. D. M. Spence (Ellicott) calls them a last prayer to Saul, touchingly inspired by the thought of a violent death far away from the land the LORD loves.",
+      "limit": "One reading takes the words about the LORD's presence to mean that He sees such a wrong and will avenge it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 26:20",
+          "quote": "\"Let not my blood fall to the earth, as thou threatenest, for it is before the face of the Lord, who will take cognizance of the wrong and avenge it.\" Thus pathetically does David plead with Saul for his life, and, in order to that, for his favourable opinion of him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 26:20",
+          "quote": "Let not such hard, cruel fate be mine — to die a violent death far away from the land which Jehovah loves ... It was the same thought which inspires so touchingly this last prayer he made to Saul",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "1-samuel-26-23-frame",
@@ -2811,6 +4402,156 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
           "quote": "Epanadiplosis; or, Encircling ... the same word is repeated both at the beginning and at the end of a sentence ... it marks what is said as being comprised in one complete circle, thus calling our attention to its solemnity ... Jehovah render to every man his righteousness ... I would not stretch forth mine hand against the anointed of Jehovah.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-28-2-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "1 Samuel 28:2",
+      "strength": "some interpreters",
+      "short": "“Your servant” can be read as David's own “I”",
+      "about": "Achish tells David that he must march with him to battle. David answers with “what your servant can do” and does not say I. A man speaking to someone above him could call himself his servant. His answer can be read as making no clear promise to fight against Israel.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "1 Samuel 28:2",
+        "words": "your servant",
+        "means": "David himself: an ordinary way to say I when speaking to a superior"
+      },
+      "refs": [
+        "1 Samuel 28:1"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the expression “thy servant” only the ordinary periphrasis for “I” in conversation with a superior, and says David's words held no distinct promise of faithful help in the war with the Israelites.",
+      "limit": "This was an ordinary way of speaking, so the words need not carry any special weight.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 28:1-2",
+          "quote": "The words \"what thy servant will do\" contained no distinct promise of faithful assistance in the war with the Israelites, as the expression \"thy servant\" is only the ordinary periphrasis for \"I\" in conversation with a superior.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-28-11-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "1 Samuel 28:11",
+      "strength": "commonly held",
+      "short": "Saul's longing for Samuel, heard in one request",
+      "about": "God no longer answers Saul, so he goes to a medium. Asked whom he wants, he names Samuel, the prophet who had once been his friend and counselor and is now dead. The short request can be heard as a cry of longing for him, and it may show how deep Saul's despair is.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "1 Samuel 28:11",
+        "words": "Bring up Samuel",
+        "means": "Saul's longing for Samuel, once his friend and counselor, and perhaps his deep despair"
+      },
+      "refs": [
+        "1 Samuel 28:3",
+        "1 Samuel 28:6",
+        "1 Samuel 28:15",
+        "Deuteronomy 18:10-12",
+        "1 Chronicles 10:13"
+      ],
+      "evidence": "H. D. M. Spence (Ellicott) says that in his deep despair Saul's mind turns to the friend and guide of his youth. Matthew Henry voices the request as a cry to have Samuel again, now that he is dead, and says he had formerly been Saul's faithful friend and counsellor.",
+      "limit": "This does not excuse what Saul did. The Law forbade seeking the dead, and Scripture names his consulting a medium when it tells why he died.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 28:11",
+          "quote": "He felt himself forsaken of God, and yet, in his deep despair, his mind turns to the friend and guide of his youth, from whom — long before that friend’s death — he had been so hopelessly estranged.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 28:11",
+          "quote": "Samuel had anointed him to the kingdom and had formerly been his faithful friend and counsellor, and therefore with him he wished to advise. ... But now that he is dead, \"O for Samuel again! By all means, bring me up Samuel.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-29-6-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "1 Samuel 29:6",
+      "strength": "some interpreters",
+      "short": "Achish puts David's dismissal on the leaders",
+      "about": "King Achish must send David away before the battle. He says he has found no fault in him, then adds, “But you have no favor in the sight of the leaders.” This can be read as laying all the blame for the dismissal on the Philistine leaders. In verse 9 he says that the commanders refuse David.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "1 Samuel 29:6",
+        "words": "you have no favor in the sight of the leaders",
+        "means": "the blame for sending David away is laid on the leaders"
+      },
+      "refs": [
+        "1 Samuel 29:4",
+        "1 Samuel 29:9"
+      ],
+      "evidence": "Matthew Henry says Achish lays all the blame of David's dismissal on the princes, who would by no means allow him to stay in the camp. He puts the king's meaning this way: the king loves David entirely, but the lords do not favor him, and they must not be crossed.",
+      "limit": "The note does not say that Achish was making an excuse. In verse 4 the commanders do demand that David be sent back.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 29:6",
+          "quote": "He lays all the blame of his dismission upon the princes, who would by no means suffer him to continue in the camp. \"The king loves thee entirely, and would venture his life in thy hand; but the lords favour thee not, and we must not disoblige them, nor can we oppose them; therefore return and go in peace.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-29-6-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "1 Samuel 29:6",
+      "strength": "widely agreed",
+      "short": "“March in and out”: all David's conduct",
+      "about": "Achish tells David it seems right that he should “march in and out with me in the army.” Going out and coming in are two opposite movements, and named together they mean all of David's conduct while he was with Achish. The king says he has found no fault in him.",
+      "figure": {
+        "name": "Merism",
+        "ref": "1 Samuel 29:6",
+        "words": "march in and out",
+        "means": "all of David's conduct while he was with Achish"
+      },
+      "original": {
+        "note": "In Hebrew Achish calls good David's “going out” (from yatsa) and his “coming in” (from bo) with him in the camp.",
+        "strong": [
+          "H3318",
+          "H0935"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) explains David's going out and coming in as all his conduct with Achish in the camp. Matthew Poole explains the same words as David's whole conversation with Achish, an old word for his way of life. Matthew Henry, putting the king's words into his own, says David's whole conduct has been good in his sight.",
+      "limit": "The words can also be taken more narrowly, of marching out with the army and back again, as the BSB has them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 29:6",
+          "quote": "good in my eyes (i.e., quite right in my estimation) are thy going out and coming in (i.e., all thy conduct) with me in the camp, for I have not found anything bad in thee",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 29:6",
+          "quote": "Thy going out and thy coming in with me, i.e. thy whole conversation with me",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/29.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 29:6",
+          "quote": "He gives him a testimonial of his good behaviour ... \"Thou hast been upright, and thy whole conduct has been good in my sight, and I have not found evil in thee.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2941,6 +4682,39 @@
           "quote": "For who will hearken unto you? No disinterested person, he tells them, would be of their opinion, if the matter were referred to them.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-30-27-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Samuel 30:27-31",
+      "strength": "some interpreters",
+      "short": "Bethel named first, Hebron named last",
+      "about": "David sends gifts to the places where he and his men had roamed. The order of the list can be read as chosen: Bethel, “house of God,” comes first for the sake of its name, and Hebron comes last, perhaps because the largest share was left for it.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Samuel 30:27",
+        "words": "Bethel",
+        "means": "named first, perhaps for the sake of its name, “house of God”"
+      },
+      "original": {
+        "note": "In Hebrew the name Bethel means “house of God.”",
+        "strong": [
+          "H1008"
+        ]
+      },
+      "evidence": "Matthew Henry says the first place named is Bethel, which signifies the house of God, first served for its name's sake; or perhaps it means not the city but the place where the ark was. He says David sent the first and best there, and that Hebron is named last, probably because what remained, the largest share, was sent there.",
+      "limit": "The verses give no reason for the order. Scholars differ on which town this Bethel was, and the name may mean not a town but the place where the ark was.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 30:27-31",
+          "quote": "The first place named is Bethel, which signifies the house of God; that place shall be first served for its name's sake; or perhaps it means not the city so called, but the place where the ark was, which was therefore the house of God. Thither David sent the first and best ... Hebron is named last ... probably because thither he sent the residuum, which was the largest share",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

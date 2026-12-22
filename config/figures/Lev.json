@@ -249,6 +249,48 @@
       ]
     },
     {
+      "id": "leviticus-1-12-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Leviticus 1:12",
+      "strength": "commonly held",
+      "short": "In Hebrew, “cut” also takes the head and the fat",
+      "about": "The animal is to be cut into pieces. In Hebrew that one verb, “cut”, also takes the head and the fat, though strictly it fits only the animal. A second verb close to it has to be understood: the animal is cut into its pieces, and its head and its fat are cut off.",
+      "figure": {
+        "name": "Zeugma, or unequal yoke",
+        "ref": "Leviticus 1:12",
+        "words": "the head and fat",
+        "means": "In Hebrew they hang on the verb “cut”, which strictly fits only the animal; a verb such as “sever” has to be understood for them"
+      },
+      "original": {
+        "note": "In Hebrew the one verb natach, “cut in pieces”, takes the animal first and then its head and its fat; the priest's arranging comes only after them.",
+        "strong": [
+          "H5408",
+          "H7218",
+          "H6309"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words on the head and the fat are connected by zeugma: cut it up according to its parts, and sever its head and its fat. C. D. Ginsburg (Ellicott's Commentary) says that, by a figure of speech not uncommon in Hebrew, one verb is connected with two nouns though it applies to only one, and a kindred verb has to be supplied for the second.",
+      "limit": "The BSB joins the head and the fat to what the priest arranges on the wood, so the figure shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 1:12",
+          "quote": "In Lev 1:12 ... is to be connected per zeugma with ... \"let him cut it up according to its parts, and (sever) its head and its fat.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 1:12",
+          "quote": "That is, “he shall cut it into its pieces, and sever or cut off its head and its fat.” By a figure of speech not uncommon in Hebrew, one verb is connected with two substantives, though it only applies to one of the two, and a kindred verb has to be supplied for the second substantive to obtain the proper sense.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "kind": "figure",
       "form": "type",
       "id": "leviticus-2-13-type",
@@ -420,6 +462,43 @@
           "source": "keil-delitzsch",
           "on": "Leviticus 5:15",
           "quote": "חטא with מן is constructio praegnans: to sin in anything by taking away from Jehovah that which belonged to Him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-5-19-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Leviticus 5:19",
+      "strength": "commonly held",
+      "short": "Why a sin done in ignorance needs an offering",
+      "about": "A man who broke a command without knowing it must still bring a ram as a guilt offering. This verse can be read as giving the reason: “he was certainly guilty before the LORD.” Not knowing of the sin does not clear him of it.",
+      "refs": [
+        "Leviticus 5:17",
+        "Leviticus 5:18"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Leviticus 5:19",
+        "words": "he was certainly guilty before the LORD",
+        "means": "can be read as the reason for the offering: he has sinned, and not knowing it does not clear him before God"
+      },
+      "evidence": "John Calvin says that after the command to offer a ram a reason is added, common to all such errors: those who offer the excuse of ignorance are not absolved before God, for a man is guilty before Him until he makes reconciliation. Adam Clarke says it is because he has sinned that he must bring a sacrifice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Leviticus 5:17-19",
+          "quote": "although he may pretend ignorance ... still he is guilty before God until he makes reconciliation. When therefore he again commands that a ram without blemish, and of full value should be offered, ... Immediately after he adds a reason common to all the other errors; as if he had said, that they are not absolved before God who offer the excuse of ignorance as a cover for their fault.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Leviticus 5:19",
+          "quote": "He hath certainly trespassed - And because he hath sinned, therefore he must bring a sacrifice. On no other ground shall he be accepted by the Lord.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -610,6 +689,40 @@
       ]
     },
     {
+      "id": "leviticus-7-35-concluding-summary",
+      "kind": "figure",
+      "form": "concluding-summary",
+      "ref": "Leviticus 7:35-38",
+      "strength": "commonly held",
+      "short": "The laws of the offerings are summed up",
+      "about": "Four verses close the laws of the offerings by summing them up. The first two gather up what the priests are given as their portion; the last two name the offerings in one list, from the burnt offering to the peace offering.",
+      "figure": {
+        "name": "Symperasma, or concluding summary",
+        "ref": "Leviticus 7:37",
+        "words": "the burnt offering, the grain offering, the sin offering, the guilt offering, the ordination offering, and the peace offering",
+        "means": "the whole law of the offerings, summed up in one short list"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown), at verse 35, says these verses are a general summing up of the laws on the privileges and duties of the priests. C. D. Ginsburg (Ellicott's Commentary) says verses 37 and 38 sum up the whole sacrificial law.",
+      "limit": "The summing up is read in two ways: as gathering up the laws on the priests' rights and duties, or, in the last two verses, as gathering up the whole law of sacrifice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Leviticus 7:35",
+          "quote": "These verses contain a general summing up of the laws which regulate the privileges and duties of the priests.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 7:37-38",
+          "quote": "This and the following verse sum up the whole sacrificial law",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "kind": "figure",
       "form": "type",
       "id": "leviticus-8-12-type",
@@ -664,6 +777,50 @@
           "source": "clarke",
           "on": "Exodus 29:7",
           "quote": "Hence the priest was anointed, to signify his being Divinely qualified for the due performance of his sacred functions. ... no person ever had the title mashiach, the anointed one, but Jesus the Christ ... Of him, Melchizedek, Abraham, Aaron, David, and others were illustrious types.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-9-22-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "Leviticus 9:22",
+      "strength": "widely agreed",
+      "short": "Aaron blesses the people with lifted hands",
+      "about": "When the offerings are made, Aaron lifts his hands toward the people and blesses them. This was part of a priest's work, no less than the sacrifices. The act may tell the people of God's fatherly favor, and the lifted hands may show where he looks for the blessing and how he longs for it for them.",
+      "refs": [
+        "Numbers 6:24-26"
+      ],
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "Leviticus 9:22",
+        "words": "lifted up his hands toward the people and blessed them",
+        "means": "the act of blessing itself, part of a priest's duty toward the people"
+      },
+      "evidence": "John Calvin says the priests' lifted hands testified of God's paternal favor. Joseph Benson says the posture showed whence Aaron expected the blessing and his hearty desire of it for them, a priestly act no less than sacrificing. Robert Jamieson (Jamieson, Fausset and Brown) calls the benediction a necessary part of the high priest's duty, its formula described in Numbers 6.",
+      "limit": "The words Aaron used are not given here. One view points to the blessing of Numbers 6:24-26, another thinks his words were like it but not the same.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Leviticus 9:22",
+          "quote": "The form of benediction ... at present let this one point suffice, that, when by the lifting up of their hands the priests testified of God’s paternal favor to the people, their commission was ratified and efficacious.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 9:22",
+          "quote": "By this posture he signified both whence he expected the blessing, and his hearty desire of it for them. And blessed them In some such manner as is related Num 6:24 , &c., though not in the same form, for it is not probable that he used it before God delivered it. And this was an act of his priestly office, no less than sacrificing.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Leviticus 9:22",
+          "quote": "The pronouncing of a benediction on the people assembled in the court was a necessary part of the high priest's duty, and the formula in which it was to be given is described (Num 6:23-27).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1184,6 +1341,56 @@
       ]
     },
     {
+      "id": "leviticus-16-21-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "Leviticus 16:21",
+      "strength": "widely agreed",
+      "short": "The goat sent off: a sign of sins taken away",
+      "about": "Aaron confesses Israel’s sins over the live goat, puts them on its head and has it sent out into the wilderness. The goat really went, and its going was a sign the people could see: their sins were taken right away. The next verse says it carries “all their iniquities into a solitary place.”",
+      "refs": [
+        "Leviticus 16:22"
+      ],
+      "figure": {
+        "name": "Symbol",
+        "ref": "Leviticus 16:21",
+        "words": "send it away into the wilderness",
+        "means": "the complete removal of the sins confessed over the goat"
+      },
+      "evidence": "Samuel Clark (Barnes' Notes) says the ceremony signified the complete removal of the sins confessed over the goat. C. F. Keil (Keil and Delitzsch) says the sins were symbolically laid on its head and that its being led away symbolized deliverance from sin. Matthew Henry says God let them see its sending away as that of their sins. Joseph Benson says it signified their removal far away.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Leviticus 16:22",
+          "quote": "It is evident that the one signification of the ceremony of this goat was the complete removal of the sins which were confessed over him. No symbol could so plainly set forth the completeness of Yahweh's acceptance of the penitent",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 16:21-22",
+          "quote": "the sins of the nation were confessed upon it with the laying on of hands, and thus symbolically laid upon its head, that it might bear them, and when sent into the desert carry them away thither. ... This complete deliverance from sin and its author was symbolized in the leading away of the goat, which had been laden with the sins, into the desert.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 16:21-22",
+          "quote": "God allowed them to make this construction of it, that the sending away of the goat was the sending away of their sins, by a free and full remission ... The losing of the goat was a sign to them that the sins of Israel should be sought for, and not found",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 16:21",
+          "quote": "Into the wilderness Which signified the removal of their sins far away both from the people, and out of God's sight.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-16-21-type",
       "kind": "figure",
       "form": "type",
@@ -1239,6 +1446,43 @@
           "on": "Leviticus 16:7-22",
           "quote": "he was prefigured by the two goats, which both made one offering ... that punishment was here transferred to the goat that bore their sins, with reference to which God is said to have laid upon our Lord Jesus (the substance of all these shadows) the iniquity of us all",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-16-33-concluding-summary",
+      "kind": "figure",
+      "form": "concluding-summary",
+      "ref": "Leviticus 16:33",
+      "strength": "commonly held",
+      "short": "The Day of Atonement summed up in one verse",
+      "about": "The chapter sets out the service of the Day of Atonement step by step. This verse then sums it up: atonement for the Most Holy Place, the tent and the altar, for the priests and for all the people. Each later high priest is to carry out the same service that Aaron did.",
+      "refs": [
+        "Leviticus 16:16-20",
+        "Leviticus 16:32"
+      ],
+      "figure": {
+        "name": "Symperasma, or concluding summary",
+        "ref": "Leviticus 16:33",
+        "words": "make atonement for the Most Holy Place, the Tent of Meeting, and the altar",
+        "means": "the start of a one-verse summary of what was done on the Day of Atonement"
+      },
+      "evidence": "Samuel Clark (Barnes' Notes) calls the verse a summary of what was done on the day of atonement. C. D. Ginsburg (Ellicott's Commentary) says Aaron's successor is to perform the service as the chapter details it, and that a summary of it is given here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Leviticus 16:33",
+          "quote": "A summary of what was done on the day of atonement.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 16:33",
+          "quote": "Like Aaron, the successor to the pontificate is to perform the service of expiation as detailed in this chapter, a summary of which is here given.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1438,6 +1682,83 @@
       ]
     },
     {
+      "id": "leviticus-18-2-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Leviticus 18:2-30",
+      "strength": "commonly held",
+      "short": "“I am the LORD your God” opens and closes the laws",
+      "about": "The LORD's commands in this chapter stand between the same words, “I am the LORD your God.” These words are set at the head and repeated at the very end. The repetition may add solemn weight to the commands between, and may remind Israel that keeping them is part of its covenant with Him.",
+      "lines": [
+        {
+          "ref": "Leviticus 18:2",
+          "words": "I am the LORD your God."
+        },
+        {
+          "ref": "Leviticus 18:30",
+          "words": "I am the LORD your God."
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says these words are placed at the head and repeated at the close, in verse 30, enforcing the command on the people as a covenant obligation. C. D. Ginsburg (Ellicott's Commentary) says this declaration introduced the group of laws, and its repetition at the end gives them peculiar solemnity.",
+      "limit": "The same words also come in verse 4, and the shorter “I am the LORD” in verses 5, 6 and 21, so they are not heard only at the two ends.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 18:1-4",
+          "quote": "By the words, \"I am Jehovah your God,\" which are placed at the head and repeated at the close ( Lev 18:30 ), the observance of the command is enforced upon the people as a covenant obligation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 18:30",
+          "quote": "I am the Lord your God. — This is the declaration with which this group of laws was introduced. Its repetition at the end imparts peculiar solemnity to these enactments.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-18-5-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Leviticus 18:5",
+      "refs": [
+        "Leviticus 18:3-4",
+        "Romans 10:5",
+        "Galatians 3:11-12"
+      ],
+      "strength": "commonly held",
+      "short": "God urges Israel to obey with a promise of life",
+      "about": "God tells Israel to keep His statutes and judgments, not the customs of Egypt and Canaan. He does more than command. He urges them with a promise: the man who does these things “will live by them.” The promise is a powerful reason to follow what God commands.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Leviticus 18:5",
+        "words": "will live by them",
+        "means": "the promise of life by which God urges the people to keep His commands"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) finds in verses 2 to 5 an exhortation to walk in God's judgments and ordinances, and says the command is urged upon the people most strongly by the promise that by observing them they should live. Joseph Benson says the promise is added as a powerful argument why they should follow God's commands rather than men's examples.",
+      "limit": "This does not mean that anyone is put right with God by keeping the law. Romans 10:5 and Galatians 3:12 quote this verse, and Galatians 3:11 says that “no one is justified before God by the law.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 18:2-5",
+          "quote": "an exhortation to walk in the judgments and ordinances of Jehovah ( Lev 18:2-5 ) ... the observance of the command is enforced upon the people as a covenant obligation, and urged upon them most strongly by the promise, that through the observance of the ordinances and judgments of Jehovah they should live",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 18:5",
+          "quote": "This is added as a powerful argument why they should follow God's commands rather than men's examples, because their life and happiness depended upon it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-18-25-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -1533,6 +1854,42 @@
       ]
     },
     {
+      "id": "leviticus-19-3-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Leviticus 19:3",
+      "strength": "commonly held",
+      "short": "The mother is named before the father",
+      "about": "Each person is to respect “his mother and father.” The mother is put first, which is not the usual order. On one reading this shows that the duty is owed equally to both. On another it is because the duty begins with the mother, and because she is the one toward whom it is most often neglected.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Leviticus 19:3",
+        "words": "mother and father",
+        "means": "the mother is put first, before the father"
+      },
+      "refs": [
+        "Exodus 20:12"
+      ],
+      "evidence": "Matthew Henry says the mother is put first, which is not usual, to show that the duty is equally owing to both. Matthew Poole says the mother is put first partly because the practice of this duty begins there, and partly because this duty is most commonly neglected to the mother.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Leviticus 19:3",
+          "quote": "The mother is put first, which is not usual, to show that the duty is equally owing to both; if the mother survive the father, still she must be reverenced and obeyed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Leviticus 19:3",
+          "quote": "The mother is put first, partly because the practice of this duty begins there ... and partly because this duty is most commonly neglected to the mother",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/leviticus/19.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-19-18-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -1604,6 +1961,36 @@
         }
       ],
       "limit": "This is one reading. The word can also be taken as it stands, of more than one praise given to the LORD."
+    },
+    {
+      "id": "leviticus-19-30-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Leviticus 19:30",
+      "strength": "some interpreters",
+      "short": "Back to the Sabbath and the sanctuary",
+      "about": "The laws just before this forbid sorcery, cutting the body for the dead and making a daughter a prostitute. Then the LORD speaks again of His Sabbaths, already named in verse 3, and of His sanctuary. On one reading He returns here to the chief point, two things that take in the true way of worship.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Leviticus 19:30",
+        "words": "keep My Sabbaths",
+        "means": "on this reading, a return to the chief point, the LORD's Sabbaths and His sanctuary"
+      },
+      "refs": [
+        "Leviticus 19:3",
+        "Leviticus 19:26-29"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the exhortation now returns to the chief point, the observance of the Lord's Sabbaths and reverence for His sanctuary, which embrace the true method of divine worship as laid down in the ritual commandments.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 19:30",
+          "quote": "The exhortation now returns to the chief point, the observance of the Lord's Sabbaths and reverence for His sanctuary, which embrace the true method of divine worship as laid down in the ritual commandments.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "leviticus-20-9-synecdoche",
@@ -1729,6 +2116,51 @@
           "on": "Leviticus 21:4",
           "quote": "But he shall not defile himself--\"for any other,\" as the sense may be fully expressed. ... The word rendered \"chief man\" signifies also \"a husband\"; and the sense according to others is, \"But he being a husband, shall not defile himself by the obsequies of a wife\" ( Eze 44:25 ).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-21-6-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Leviticus 21:6",
+      "strength": "widely agreed",
+      "short": "The offerings are called “the food of their God”",
+      "about": "The offerings burned on the altar are given a second name, “the food of their God”. The words can be read as picturing the altar as God's table, with the offerings as the food on it. That high service is why the priests must be holy.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Leviticus 21:6",
+        "words": "the food of their God",
+        "means": "the offerings, given up to God by fire as food for His table"
+      },
+      "refs": [
+        "Leviticus 3:11",
+        "Psalm 50:12"
+      ],
+      "limit": "The words do not mean that God needs to be fed. “If I were hungry, I would not tell you,” He says in Psalm 50:12, “for the world is Mine, and the fullness thereof.”",
+      "evidence": "C. F. Keil (Keil and Delitzsch), at Leviticus 3, says the sacrifices are described as the food of God: food Israel caused to ascend to God in fire. C. D. Ginsburg (Ellicott's Commentary) says the altar was the table, so the sacrifice burnt on it was called His food. Matthew Henry calls the offerings the provisions of God's house and table, an honor the priests must not stain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 3:11",
+          "quote": "the sacrifices generally are described as \"the food of God\" (\"the bread of their God,\" Lev 21:6 ... and Lev 22:25 ), as food, that is, which Israel produced and caused to ascend to its God in fire as a sweet smelling savour.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 21:6",
+          "quote": "Better, the offerings of the Lord made by fire, being the food of God. As the altar was the table, the sacrifice burnt on it was called His food.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 21:6",
+          "quote": "Because they offered the bread of their God, even the offerings of the Lord made by fire, which were the provisions of God's house and table. They are highly honoured, and therefore must not stain their honour by making themselves slaves to their passions",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2109,6 +2541,58 @@
       ]
     },
     {
+      "id": "leviticus-24-19-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Leviticus 24:19-20",
+      "strength": "widely agreed",
+      "short": "What he did to his neighbor is done to him",
+      "about": "If anyone injures his neighbor, the same must be done to him: “fracture for fracture, eye for eye, tooth for tooth.” Verse 19 gives the rule and verse 20 gives cases of it. The harm he did is the measure of what comes back on him.",
+      "refs": [
+        "Exodus 21:24",
+        "Deuteronomy 19:18-21"
+      ],
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Leviticus 24:19",
+        "words": "whatever he has done must be done to him",
+        "means": "the injury he caused is repaid to him in kind"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says punishment in the cases named, breach, eye and tooth, was by the jus talionis, the law of retaliation. John Calvin says one who has taken away a part of life is to suffer a similar privation. Matthew Henry says maimers were in like manner to be punished by that law. Adam Clarke calls verse 20 a repetition of the lex talionis.",
+      "limit": "The injured man was not to take revenge himself. The punishment was for judges to award (see Deuteronomy 19:18-21).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 24:19",
+          "quote": "\"Cause a blemish,\" i.e., inflict a bodily injury. This is still further defined in the cases mentioned (breach, eye, tooth), in which punishment was to be inflicted according to the jus talionis",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Leviticus 24:19",
+          "quote": "If, therefore, a person had injured a member of another, the law of retaliation is enacted ... If one killeth a man, let him die, and if one hath taken away a part of life, let him suffer a similar privation.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 24:19-20",
+          "quote": "That maimers should in like manner be punished by the law of retaliation ... Not that men might in these cases be their own avengers, but they might appeal to the civil magistrate, who should award suffering to the injurious and satisfaction to the injured as should be thought fit in proportion to the hurt done.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Leviticus 24:20",
+          "quote": "Breach for breach - This is a repetition of the lex talionis",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-25-4-type",
       "kind": "figure",
       "form": "type",
@@ -2278,6 +2762,43 @@
           "quote": "As the Israelites could only hold in slavery servants and maid-servants whom they had bought of foreign nations, or foreigners who had settled in the land, these they might leave as an inheritance to their children, and \"through them they might work,\" i.e., have slave-labour performed, but not through their brethren the children of Israel",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-1-rhyming-words",
+      "kind": "figure",
+      "form": "rhyming-words",
+      "ref": "Leviticus 26:1",
+      "strength": "some interpreters",
+      "short": "“Idols”, elilim, may play on Elohim, God",
+      "about": "God forbids His people to make idols, and closes with “I am the LORD your God.” The Hebrew for idols, elilim, is literally things of nought (in 1 Corinthians 8:4 an idol is “nothing at all”). It sounds like Elohim, God, and this may be a play on words that ties the two together for the ear.",
+      "figure": {
+        "name": "Paronomasia, or rhyming-words",
+        "ref": "Leviticus 26:1",
+        "words": "idols",
+        "means": "elilim, literally things of nought, which sounds like Elohim, God"
+      },
+      "refs": [
+        "1 Corinthians 8:4"
+      ],
+      "original": {
+        "note": "In Hebrew the word for idols is elilim, and “your God” at the end of the verse is Eloheikhem, a form of Elohim. Elilim and Elohim both begin with el and end with im.",
+        "strong": [
+          "H0457",
+          "H0430"
+        ]
+      },
+      "evidence": "Samuel Clark (Barnes' Notes) gives the word for idols as literally things of nought, says there appears to have been a play on its likeness in sound to Elohim, God, and points to 1 Corinthians 8:4.",
+      "limit": "The play is put as likely, not certain. It is in the Hebrew sounds only, and the BSB does not show it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Leviticus 26:1",
+          "quote": "Idols - literally, \"things of nought.\" Hebrew אלילים 'ĕlı̂ylı̂m. There appears to have been a play on the similarity in sound of this word to אלהים 'ĕlohı̂ym (God). Compare Co1 8:4",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2473,6 +2994,205 @@
       ]
     },
     {
+      "id": "leviticus-26-16-distribution",
+      "kind": "figure",
+      "form": "distribution",
+      "ref": "Leviticus 26:16-17",
+      "strength": "commonly held",
+      "short": "“Terror” can name the whole, then its parts follow",
+      "about": "God warns Israel what will come if they break His covenant. “Sudden terror” can be read as a general word for it all, and what follows as its parts: disease, seed sown in vain, defeat in war, and flight even when no one pursues.",
+      "refs": [
+        "Leviticus 26:14-15"
+      ],
+      "figure": {
+        "name": "Merismos, or distribution",
+        "ref": "Leviticus 26:16",
+        "words": "sudden terror",
+        "means": "a general word for the judgment, which the troubles named after it spell out"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls terror a general notion, afterwards particularized as diseases, sowing without enjoying the fruit, defeat in war and flight. C. D. Ginsburg (Ellicott's Commentary) takes it as terrible things, consisting of the two diseases named next.",
+      "limit": "One reading counts troubles from both verses as the parts, another only the two diseases. The list can also be read with terror as one trouble beside the others.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:16-17",
+          "quote": "He would appoint over them ... terror, - a general notion, which is afterwards particularized as consisting of diseases, sowing without enjoying the fruit, defeat in war, and flight before their enemies.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 26:16",
+          "quote": "God will visit them with terrible things, consisting of consumption and burning ague.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-18-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Leviticus 26:18",
+      "strength": "commonly held",
+      "short": "Heavier punishment if they still will not obey",
+      "about": "God warns Israel what will follow if the first troubles do not bring them back to Him. He threatens to punish them sevenfold, so that the judgments grow heavier as they stay stubborn. “Sevenfold” can be read as a way of saying far more, not as an exact count.",
+      "refs": [
+        "Leviticus 26:16-17"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Leviticus 26:18",
+        "words": "I will proceed to punish you sevenfold",
+        "means": "God's threat of heavier punishment if they do not repent when first corrected"
+      },
+      "evidence": "John Calvin says God threatens that, unless they repent under the lighter stroke, He will correct them with the rod, and that seven is used to amplify, not to count. Matthew Henry places the verse in a long roll of threatening: if the first signs of God's displeasure do not humble and reform them, the judgments will increase yet more.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Leviticus 26:18",
+          "quote": "He threatens, therefore, that unless they repent when smitten with the ferule, He will use the rod to correct them. When He says, “I will punish you seven times more,” He does not mean to define the number, but, according to the common phrase of Scripture, uses the number seven, by way of amplification.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 26:14-39",
+          "quote": "As they continued obstinate, the judgments should increase yet more upon them. If the first sensible tokens of God's displeasures do not attain their end, to humble and reform them, then ... I will punish you seven times more ... This long roll of threatening shows that evil pursues sinners.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as foretelling what was to come. They still rest on an “if”: the heavier punishment follows only if the people will not obey."
+    },
+    {
+      "id": "leviticus-26-29-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Leviticus 26:29",
+      "strength": "some interpreters",
+      "short": "The worst of the misery is told first",
+      "about": "God warns Israel what will come if it still will not obey Him. In this last warning, parents eating their own children is told first, before the judgments on idols, cities, land and people (verses 30-33). It may be put first to show how extreme the misery would be.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Leviticus 26:29",
+        "words": "eat the flesh of your own sons and daughters",
+        "means": "the extremity of the misery, told first, on this reading, before the judgment that would bring it about"
+      },
+      "refs": [
+        "Leviticus 26:27-28",
+        "Leviticus 26:30-33"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says eating the flesh of their own children is mentioned first, as indicating the extremity of the misery in which the people would perish, and that after this the judgment by which they would be brought to it is described in its four principal features.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:29-33",
+          "quote": "Eating the flesh of their own children is mentioned first, as indicating the extremity of the misery and wretchedness in which the people would perish; and after this, the judgment, by which the nation would be brought to this extremity, is more minutely described in its four principal features",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-30-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Leviticus 26:30",
+      "strength": "widely agreed",
+      "short": "God's scorn for the idols: “lifeless remains”",
+      "about": "God warns that if Israel will not obey Him, He will heap their dead “on the lifeless remains of your idols.” The images are scorned as broken, dead things, and the Hebrew word for them is itself a word of contempt. His judgment shows how worthless those gods are.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Leviticus 26:30",
+        "words": "the lifeless remains of your idols",
+        "means": "the idols, scorned as lifeless, broken and contemptible things"
+      },
+      "original": {
+        "note": "In Hebrew the word for “idols” here is gillulim, a contemptuous word. It has been explained as clods, from a word meaning to roll, and also as dung.",
+        "strong": [
+          "H1544"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew word, literally clods, a contemptuous expression for idols. C. D. Ginsburg (Ellicott's Commentary) says nothing could show greater contempt for the idols and their worshippers than this picture. Joseph Benson renders it dung-hill idols, and says the idols may be meant as lifeless and contemptible carcasses.",
+      "limit": "The “lifeless remains” can also be read simply as the broken pieces of the images, with the scorn in the Hebrew word for “idols.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:27-30",
+          "quote": "\"And I give your carcases upon the carcases of your idols.\" גּלּלים, lit., clods, from גּלל to roll, a contemptuous expression for idols. With the idols the idolaters also were to perish, and defile with their corpses the images, which had also become corpses as it were, through their overthrow and destruction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 26:30",
+          "quote": "By the destruction of these places of idolatrous worship, the Israelites would see how utterly worthless those deities were ... Nothing could show a greater contempt both for the idol-worshippers and the idols than the picture here given. ... their carcases will be mixed up with the shattered remains of their gods",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 26:30",
+          "quote": "your dung-hill idols, from גלל galal, dung. ... Or this word may be made use of to signify that their idols, how specious soever, or glorious in their eyes, were in truth but lifeless and contemptible carcasses, and should be so far from helping them, that they should be thrown down and broken with them",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-30-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Leviticus 26:30",
+      "strength": "widely agreed",
+      "short": "Broken idols are spoken of as dead bodies",
+      "about": "God warns that the bodies of those who worship idols will be heaped on what is left of the idols. The broken pieces of wood or stone are given a word that belongs to the dead. It may also show that the idols, however fine they looked, were lifeless things that could not help anyone.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Leviticus 26:30",
+        "words": "lifeless remains",
+        "means": "the broken idols, spoken of as if they were corpses"
+      },
+      "original": {
+        "note": "In Hebrew the same word, peger, a corpse, is used of the people's dead bodies and of the idols.",
+        "strong": [
+          "H6297"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Catachresis, or incongruity: carcase is moved from flesh and blood to the fragments of an idol. C. F. Keil (Keil and Delitzsch) says the overthrown images had become corpses, as it were. Matthew Poole says the idols are called carcasses either to signify that they were lifeless, or to show that they could not help and would be broken with the people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 26:30",
+          "at": "Catachresis: Of two words, where the meanings are remotely akin, p. 675",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/675/mode/1up",
+          "quote": "“I will cast your carcases upon the carcases of your idols.” Here the word “carcase” is changed from its strictly correct application to flesh and blood, and its use applied to the fragments of wood or stone of an idol.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:27-30",
+          "quote": "With the idols the idolaters also were to perish, and defile with their corpses the images, which had also become corpses as it were, through their overthrow and destruction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Leviticus 26:30",
+          "quote": "The carcasses of your idols; so he calls them, either to signify that their idols, how specious soever ... were in truth but lifeless and contemptible carcasses ... or to show that their idols should be so far from helping them, that they should be thrown down and broken with them",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/leviticus/26.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-26-31-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -2514,6 +3234,44 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "leviticus-26-33-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Leviticus 26:33",
+      "strength": "commonly held",
+      "short": "The threat of being scattered among the nations",
+      "about": "God threatens Israel with exile. If they go on rebelling in spite of every earlier punishment, He will scatter them among the nations with a drawn sword behind them, and their land will lie desolate. The threat is of a just judgment: it is for their sin that they would lose the land.",
+      "refs": [
+        "Leviticus 26:27-28",
+        "Leviticus 26:44"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Leviticus 26:33",
+        "words": "I will scatter you among the nations",
+        "means": "God's threat to drive His people out of their land if they keep rebelling against Him"
+      },
+      "evidence": "John Calvin says God threatens banishment as well as the desolation of the land. Matthew Henry lists the scattering among the temporal judgments threatened here, and says God would scatter them for their sin.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Leviticus 26:33",
+          "quote": "Afterwards He threatens banishment as well as the desolation of the land",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 26:14-39",
+          "quote": "This long roll of threatening shows that evil pursues sinners. We have here, (1.) Temporal judgments threatened. ... [5.] Captivity, or dispersion: I will scatter you among the heathen ... for their sin God would scatter them, so that they should be lost among the heathen",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as foretelling what was to come. God goes on to say that even then, in the land of their enemies, He will not reject them so as to destroy them and break His covenant with them (Leviticus 26:44)."
     },
     {
       "id": "leviticus-26-42-anthropopatheia",

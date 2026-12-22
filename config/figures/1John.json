@@ -160,6 +160,134 @@
       ]
     },
     {
+      "id": "1-john-1-1-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "1 John 1:1",
+      "strength": "widely agreed",
+      "short": "“Word of life”: the living or life-giving Word",
+      "about": "John says that what he heard, saw and touched “is the Word of life”. The name of a thing, life, can be read here as a describing word. On one reading it means the living Word; on another, the Word who gives life.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "1 John 1:1",
+        "words": "Word of life",
+        "means": "the living Word, or the Word who gives life"
+      },
+      "refs": [
+        "1 John 1:2",
+        "John 1:4"
+      ],
+      "original": {
+        "note": "In Greek the words are logos, “Word”, and zōē, “life”, joined as the English has them. The word for “living” is not used.",
+        "strong": [
+          "G3056",
+          "G2222"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under a noun used for an adjective: the living Word. John Calvin says “of life” is used for an adjective, life-giving, since in Him was life. Albert Barnes explains the Word of life as Him who is the living Word, the incarnate Son of God, and as the Word in which life resided, or which was the source and fountain of life.",
+      "limit": "The words can also be read as the Word who is Himself the life: the next verse says “this is the life that was revealed” (1 John 1:2). This note takes nothing away from that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:1",
+          "at": "Antimereia: a noun (joined to another) for an adjective, p. 502",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/502/mode/1up",
+          "quote": "“The Word of life”: i.e., the living Word. Accordingly, it is added in the next verse, “and the life (viz., of the Word) was manifested.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 1:1",
+          "quote": "The genitive here is used for an adjective, vivifying, or life-giving; for in him, as it is said in the first chapter of John’s Gospel, was life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 1:1",
+          "quote": "the Word of life, or him who is the living Word, the incarnate Son of God ... The phrase \"the Word of life,\" means the Word in which life resided, or which was the source and fountain of life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-1-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 John 1:1-3",
+      "strength": "some interpreters",
+      "short": "An opening broken off, then taken up again",
+      "about": "John begins with “That which was from the beginning” and what was heard, seen and touched. The sentence can be read as broken off by verse 2, which turns aside to the life that was revealed. Verse 3 takes it up again, repeating some of its words: “We proclaim to you what we have seen and heard.”",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 John 1:1",
+        "words": "That which was from the beginning",
+        "means": "the start of a sentence that is broken off by verse 2 and resumed in verse 3"
+      },
+      "original": {
+        "note": "In Greek, heorakamen (we have seen) and akekoamen (we have heard) stand in verse 1 and are repeated in verse 3, where apangellomen (we proclaim) follows them.",
+        "strong": [
+          "G3708",
+          "G0191",
+          "G0518"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the sentence begun in verse 1 is broken off by verse 2, which he calls parenthetic, and is resumed at verse 3 with the repetition of some words from verse 1.",
+      "limit": "The BSB rounds off verse 1 with “this is the Word of life”, so the break is plainer in the Greek than in its English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 1:1",
+          "quote": "The sentence begun in Jo1 1:1 is broken off by the parenthetic Jo1 1:2 , and is resumed at Jo1 1:3 with the repetition of some words from Jo1 1:1 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-3-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "1 John 1:3",
+      "strength": "commonly held",
+      "short": "John takes up again what he began in verse 1",
+      "about": "John begins with what he and others heard, saw and touched (verse 1), then turns aside in verse 2 to say that the life was revealed. With “what we have seen and heard” he can be read as coming back to his first words and finishing the thought: this is what he proclaims.",
+      "refs": [
+        "1 John 1:1",
+        "1 John 1:2"
+      ],
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "1 John 1:3",
+        "words": "what we have seen and heard",
+        "means": "John's first words taken up again from verse 1, after the aside of verse 2"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says these words are resumed from verse 1, where the sentence was left incomplete, being interrupted by the parenthesis of verse 2. J. A. Bengel (Gnomon) says of the hearing and the sight named in verse 1 that both are taken up again in verse 3.",
+      "limit": "Verse 1 stands here as a finished sentence. On this reading John leaves it unfinished until verse 3.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 1:3",
+          "quote": "That which we have seen and heard--resumed from Jo1 1:1, wherein the sentence, being interrupted by Jo1 1:2, parenthesis, was left incomplete.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 1:1",
+          "quote": "Hearing, the sense by which we receive instruction, is put in the first place, sight follows by gradation. Both are reassumed in 1 John 1:3, where I say may be understood.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-1-5-metaphor",
       "kind": "figure",
       "form": "metaphor",
@@ -204,6 +332,122 @@
           "on": "1 John 1:5",
           "quote": "What light is in the natural world, that God, the source of even material light, is in the spiritual, the fountain of wisdom, purity, beauty, joy, and glory. ... no ignorance, error, untruthfulness, sin, or death.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-5-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 John 1:5",
+      "strength": "widely agreed",
+      "short": "God is light, said again as “no darkness at all”",
+      "about": "John first says what is true: “God is light.” Then he says it again from the other side: “in Him there is no darkness at all.” The second half adds force to the first. It may also guard it, so that no one can mistake what John means about God.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "of Sentences, negatively",
+        "ref": "1 John 1:5",
+        "words": "no darkness at all",
+        "means": "the same truth as “God is light,” said again by denying its opposite, to make it stronger"
+      },
+      "evidence": "John Calvin says John commonly speaks this way, to amplify what he has affirmed by a contrary negation. Albert Barnes (Barnes' Notes) says John not only affirms a thing but guards it, so that no mistake could be made as to what he meant. E. W. Bullinger lists the verse where the sense is first put positively and then negatively, which greatly emphasizes the original statement.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 1:5",
+          "quote": "In him is no darkness at all. This mode of speaking is commonly used by John, to amplify what he has affirmed by a contrary negation. Then, the meaning is, that God is such a light, that no darkness belongs to him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 1:5",
+          "quote": "And in him is no darkness at all - This language is much in the manner of John, not only affirming that a thing is so, but guarding it so that no mistake could possibly be made as to what he meant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:5",
+          "at": "Pleonasm; or, Redundancy, pp. 418-419",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/418/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa . This of course greatly emphasizes the original statement, and calls very special attention to it. ... “God is light, and in Him is no darkness at all .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-7-double-metonymy",
+      "kind": "figure",
+      "form": "double-metonymy",
+      "ref": "1 John 1:7",
+      "strength": "commonly held",
+      "short": "“The blood” stands for all that Jesus’ death won",
+      "about": "John says the blood of Jesus cleanses us from all sin. “The blood” stands for His death, in which it was shed, and His death stands for the atonement it made, with all its merits. That is what cleanses those who walk in the light.",
+      "figure": {
+        "name": "Metalepsis",
+        "ref": "1 John 1:7",
+        "words": "the blood of Jesus",
+        "means": "His death, and by a second step the atonement His death made, with all its merits"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metalepsis, or double metonymy, and closes his remarks on the blood of Christ there by saying that blood is put for death, and death for the atonement made by it and all its infinite merits. Adam Clarke explains the blood of Jesus Christ here as the meritorious efficacy of His passion and death.",
+      "limit": "This does not make the blood less real. Jesus truly shed it, and the word takes in all that His death did for us.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:7",
+          "at": "Metalepsis; or, Double Metonymy, p. 611",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/611/mode/1up",
+          "quote": "“The blood of Jesus Christ his Son cleanseth us from all sin.” Here, when it is a question of “walking in the light,” the saved sinner is reminded of that which put him there ... We lose nothing of the facts, but gain immensely as to their meaning, when we understand that, by Metalepsis, “blood” is put for death, and “death” for the atonement made by it and all its infinite merits.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 1:7",
+          "quote": "The blood of Jesus Christ - The meritorious efficacy of his passion and death has purged our consciences from dead works, and cleanseth us",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-8-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 John 1:8",
+      "strength": "commonly held",
+      "short": "Self-deceived, said again: “the truth is not in us”",
+      "about": "John says that if we claim to have no sin, “we deceive ourselves.” Then he says it again in other words: “the truth is not in us.” Saying it a second time gives the first part more weight, and can make the warning against denying our sin stand out.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "of Sentences, negatively",
+        "ref": "1 John 1:8",
+        "words": "the truth is not in us",
+        "means": "the same point as “we deceive ourselves,” said again in other words to give it more weight"
+      },
+      "evidence": "John Calvin says that with these words John confirms the former sentence, in his usual manner, by repeating it in other words, though it is not a simple repetition. E. W. Bullinger lists the verse where the sense is first put positively and then negatively, or the other way round, which greatly emphasizes the original statement.",
+      "limit": "The second part can be more than a simple repeat: it can also say that those who glory in falsehood are deceived.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 1:8",
+          "quote": "When he adds, and the truth is not in us, he confirms, according to his usual manner, the former sentence by repeating it in other words; though it is not a simple repetition, (as elsewhere,) but he says that they are deceived who glory in falsehood.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:8",
+          "at": "Pleonasm; or, Redundancy, pp. 418-419",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/418/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa . This of course greatly emphasizes the original statement, and calls very special attention to it. ... “If we say that we have no sin, we deceive ourselves, and the truth is not in us .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -285,6 +529,80 @@
           "at": "Idioma; or, Idiom: Idiomatic usages of Verbs, pp. 821-822",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/821/mode/1up",
           "quote": "The Hebrews used active verbs to express the agent’s design or attempt to do anything, even though the thing was not actually done ... We have the same usage in the New Testament. ... “We make him ( i.e. , we attempt so far as in us lies to make him) a liar.” (See also chapter 5:10)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-1-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 John 2:1",
+      "strength": "widely agreed",
+      "short": "God’s mercy is no license to sin",
+      "about": "John has just written that God forgives those who confess their sins. Someone might take that as leave to sin, so he heads the thought off: he writes so that they will not sin. Then he adds that if anyone does sin, we have an advocate before the Father, Jesus Christ.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 John 2:1",
+        "words": "so that you will not sin",
+        "means": "the answer to anyone who thinks God’s mercy gives leave to sin"
+      },
+      "refs": [
+        "1 John 1:9"
+      ],
+      "evidence": "John Calvin says John anticipates an objection, lest any think he gave license to sin when he spoke of God’s mercy. J. A. Bengel says he fortifies their minds beforehand, lest they abuse what he said of reconciliation as a license for sinning. A. R. Fausset (Jamieson, Fausset and Brown) gives John’s purpose: not that they should abuse his words as a license to sin, but that they not sin at all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:1",
+          "quote": "he also anticipates an objection, lest any one should think that he gave license to sin when he spoke of God’s mercy, and shewed that it is presented to us all. ... To obviate these calumnies, the Apostle testifies first that the design of his doctrine was to keep men from sinning",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 2:1",
+          "quote": "He fortifies their minds beforehand, lest they should abuse his discourse concerning reconciliation to a license for sinning.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 2:1",
+          "quote": "My purpose in writing what I have just written is not that you should abuse them as giving a license to sin but, on the contrary, \"in order that ye may not sin at all\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "John does not voice the objection here. The words can also be read simply as his reason for writing."
+    },
+    {
+      "id": "1-john-2-2-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "1 John 2:2",
+      "strength": "some interpreters",
+      "short": "“Not only for ours”: John widens his words",
+      "about": "John says that Jesus “is the atoning sacrifice for our sins”. At once he adds, “not only for ours but also for the sins of the whole world”. This can be read as John bettering his first words by adding something larger: Christ is the sacrifice for Gentiles as well as Jews.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "part": "Partial or relative",
+        "ref": "1 John 2:2",
+        "words": "not only for ours",
+        "means": "“our sins” is said, then at once enlarged: Christ is the sacrifice for Gentiles as well as Jews, on this reading"
+      },
+      "evidence": "E. W. Bullinger, under Epanorthosis, or Correction, where it is partial or relative, says the figure comes in after “our sins”, pointing out that Christ was the propitiation for Gentiles as well as Jews, and so John adds the words about the whole world.",
+      "limit": "The first words are not taken back as untrue. They still stand, and the words that follow enlarge them. Christians differ on how “the whole world” is to be understood here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:2",
+          "at": "Epanorthosis; or, Correction: 2. Where it is Partial or Relative, p. 911",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/911/mode/1up",
+          "quote": "“And he is the propitiation for our sins: [then comes the Epanorthosis , pointing out that He was the Propitiation for Gentiles as well as Jews, so John adds], and not for our’s only, but also for the whole world. ”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -446,6 +764,33 @@
       ]
     },
     {
+      "id": "1-john-2-5-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "1 John 2:5",
+      "strength": "some interpreters",
+      "short": "Love for God, perhaps defined as keeping His word",
+      "about": "John says that in anyone who keeps His word the love of God has been truly perfected. This can be read as a definition: perfect love for God is the complete keeping of His word. On this reading His word asks for more than outward works: above all, that we love God with the whole heart.",
+      "figure": {
+        "name": "Horismos, or definition",
+        "ref": "1 John 2:5",
+        "words": "keeps His word, the love of God has been truly perfected",
+        "means": "perfect love for God is defined as the complete keeping of His word"
+      },
+      "evidence": "John Calvin says the apostle here defines what truly keeping God's law is, namely loving God. He gives the definition as this: perfect love of God is the complete keeping of His law. He adds that the law does not command outward works only, but especially love for God with the whole heart.",
+      "limit": "This takes “the love of God” as a person's love for God, not as God's love for that person. It does not claim that anyone loves God without fault.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:5",
+          "quote": "He now defines what a true keeping of God’s law is, even to love God. ... For the law, which is spiritual, does not command only external works, but enjoins this especially, to love God with the whole heart. ... the definition is, that the perfect love of God is the complete keeping of his law.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-9-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -482,6 +827,47 @@
           "on": "1 John 2:11",
           "quote": "He is like one who walks in the dark, and who sees no object distinctly. ... He wanders about not knowing what direction he shall take, or where the course which he is on will lead. The general meaning is, that he is ignorant of the whole nature of religion",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-12-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "1 John 2:12",
+      "strength": "widely agreed",
+      "short": "Why John writes to them: their sins are forgiven",
+      "about": "John tells his “little children” why he is writing to them: their sins have been forgiven through the name of Christ. The forgiveness they already have is the ground of what he asks of them. To know that God has forgiven us is a strong reason to live a holy life.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "1 John 2:12",
+        "words": "your sins have been forgiven through His name",
+        "means": "the reason John writes to them: God has forgiven their sins through Christ"
+      },
+      "evidence": "Albert Barnes says forgiveness is a reason why John wrote to them and laid these duties on them, and a strong reason why we should be holy. John Calvin says the Apostle takes it as the ground of his exhortation that God does not impute our sins to us. Joseph Benson calls it the reason John assigns for writing, and a strong reason not to love the world.",
+      "limit": "“Little children” can be read of the young in years or of all believers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 John 2:12",
+          "quote": "this is a reason why he wrote to them, and enjoined these things on them. The meaning seems to be, that the fact that our past sins are blotted out furnishes a strong reason why we should be holy. That reason is founded on the goodness of God in doing it, and on the obligation under which we are brought by the fact that God has had mercy on us.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 2:12",
+          "quote": "nothing is more suitable to stimulate men to fear God than when they are rightly taught what blessing Christ has brought to them ... For the Apostle takes this as the ground of his exhortation, that we know that God is so benevolent to us as not to impute to us our sins.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 2:12",
+          "quote": "the reason which St. John assigns for writing to those to whom he gives the latter appellation, namely, that their sins were forgiven them, through Christ, is applicable to the whole body of believers; and was a strong reason, for such of them as John addressed, not to love the world, &c.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -592,6 +978,39 @@
       ]
     },
     {
+      "id": "1-john-2-13-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 John 2:13-14",
+      "strength": "commonly held",
+      "short": "The same reason given twice, to press it home",
+      "about": "John gives the fathers one reason for writing, “you know Him who is from the beginning,” and in the next verse gives it again in the same words. He can be read as repeating it to give it more force, so that they would heed it the more.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "1 John 2:14",
+        "words": "you know Him who is from the beginning",
+        "means": "the reason already given in verse 13, said again to give it more force"
+      },
+      "evidence": "Albert Barnes (Barnes' Notes) says the reason given to the fathers is the same as in the verse before, and that it would seem John only meant to enforce it by repeating it. Joseph Benson says John repeats almost the same words in order that his readers might regard them the more.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 John 2:14",
+          "quote": "The reason assigned here for writing to fathers is the same which is given in the previous verse. It would seem that, in respect to them, the apostle regarded this as a sufficient reason for writing to them, and only meant to enforce it by repeating it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 2:14",
+          "quote": "He repeats almost the same words, in order that they might the more regard them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-15-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -680,6 +1099,33 @@
           "quote": "the desire of the eyes Those things, which, being seen by the eyes, are earnestly desired and sought after, and which they take pleasure in beholding, especially riches",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-16-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "1 John 2:16",
+      "strength": "some interpreters",
+      "short": "Three worldly desires, named inside the sentence",
+      "about": "The main sentence says that all that is in the world is not from the Father. Between its two parts John names the desires of the flesh, the desires of the eyes and the pride of life. These can be read as examples put in to explain what people who live for the world think about and pursue.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "1 John 2:16",
+        "words": "the desires of the flesh, the desires of the eyes, and the pride of life",
+        "means": "three examples put in to explain what people who live for the world think about and pursue"
+      },
+      "evidence": "John Calvin prefers the Greek writers who read the main sentence straight through and bring in the three desires as a parenthesis. He says John put them in by way of explanation, as examples, to show briefly what those who live for the world pursue and think about.",
+      "limit": "Whether the three make a full list of what is in the world is left open here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:16",
+          "quote": "Those Greek authors do better, who read these words together, “Whatever is in the world is not of God;” and then the three kinds of lusts they introduce parenthetically. For John, by way of explanation, inserted these three particulars as examples, that he might briefly shew what are the pursuits and thoughts of men who live for the world",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -790,6 +1236,36 @@
       ]
     },
     {
+      "id": "1-john-2-19-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 John 2:19",
+      "strength": "some interpreters",
+      "short": "Did the church produce these antichrists?",
+      "about": "The antichrists John warns of had once been among the believers, so it could look as if the church had produced them. John can be read as meeting that objection before it is raised. He grants that they went out from us, but says that they did not belong to us.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 John 2:19",
+        "words": "they did not belong to us",
+        "means": "can be read as the answer to the objection that the church seemed to have produced them"
+      },
+      "refs": [
+        "1 John 2:18"
+      ],
+      "evidence": "John Calvin says John anticipates another objection, that the church seemed to have produced these men and to have cherished them for a time in its bosom. John then confesses that they had gone out from the bosom of the church, but denies that they were ever of the church.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:19",
+          "quote": "He anticipates another objection, that the Church seemed to have produced these pests, and to have cherished them for a time in its bosom. ... He then confesses that they had gone out from the bosom of the Church; but he denies that they were ever of the Church.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The objection is not spoken in the passage. The words can also be read simply as John's next step, telling who these men were."
+    },
+    {
       "id": "1-john-2-19-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -872,6 +1348,55 @@
       ]
     },
     {
+      "id": "1-john-2-24-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "1 John 2:24",
+      "strength": "widely agreed",
+      "short": "“As for you”: the readers set first",
+      "about": "John begins, “As for you”. In his Greek “you” is moved to the head of the sentence, before the words about what they have heard. That puts the stress on the readers themselves. What they heard from the beginning is to remain in them. If it does, they will also remain in the Son and in the Father.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "1 John 2:24",
+        "words": "As for you",
+        "means": "“you” put first in the Greek, so that the stress falls on the readers themselves"
+      },
+      "original": {
+        "note": "In John's Greek hymeis (you) opens the sentence, ahead of the clause about what they heard.",
+        "strong": [
+          "G4771",
+          "G0191"
+        ]
+      },
+      "evidence": "J. A. Bengel says there is an antithesis in the pronoun, and therefore a transposition is used. A. R. Fausset (Jamieson, Fausset and Brown) says “ye” stands emphatically at the beginning of the sentence in the Greek. E. W. Bullinger lists the verse under Hyperbaton, or Transposition, with “Ye” first, and says the order makes us reflect on the words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "1 John 2:24",
+          "quote": "There is an antithesis in the pronoun: therefore a transposition is used, as in 1 John 2:27.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 2:24",
+          "quote": "ye--in the Greek standing emphatically at the beginning of the sentence.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:24",
+          "at": "Hyperbaton; or, Transposition, p. 698",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/698/mode/1up",
+          "quote": "Here again the peculiarity of the Hyperbaton attracts our attraction, and causes us to reflect on the words. “Ye, then, what ye heard from the beginning (or primitively), in you let it abide: if in you shall have abode what from the beginning ye heard, ye also, in the Son, and in the Father, shall abide.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-26-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -915,6 +1440,147 @@
           "source": "jfb",
           "on": "1 John 2:26",
           "quote": "seduce you--that is, are trying to seduce or lead you into error.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-26-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "1 John 2:26",
+      "strength": "some interpreters",
+      "short": "John may be picking up “I have written” again",
+      "about": "John told his readers “I have written to you” in verse 14, and spoke of his writing again in verse 21. After more about the antichrist he says it once more, and can be read as taking those words up again. “These things” may then be what he has said in verses 18 to 25.",
+      "refs": [
+        "1 John 2:14",
+        "1 John 2:18-25"
+      ],
+      "figure": {
+        "name": "Epanalepsis, or resumption",
+        "ref": "1 John 2:26",
+        "words": "I have written",
+        "means": "words from verses 14 and 21, taken up again after the verses between"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says “have I written” is resumed from verses 21 and 14, and takes “these things” to be verses 18 to 25.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:26",
+          "quote": "These things-- ( Jo1 2:18-25 ). have I written--resumed from Jo1 2:21 and Jo1 2:14 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read simply as looking back on verses 18 to 25, and not as going back to verses 14 and 21."
+    },
+    {
+      "id": "1-john-2-27-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "1 John 2:27",
+      "strength": "commonly held",
+      "short": "A fact becomes an appeal: “remain in Him”",
+      "about": "John first states a fact: the anointing they received from Christ “remains in you.” Then he turns it into an appeal: “so remain in Him as you have been taught.” The Spirit already stays with them and teaches them, so they are urged to stay in Christ, as the Spirit has taught them.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "1 John 2:27",
+        "words": "remain in Him",
+        "means": "an appeal to stay in Christ, built on the fact just stated: the anointing already remains in them"
+      },
+      "evidence": "John Calvin says John had said that the Spirit abode in them, and now exhorts them to abide in Christ, as the Spirit has taught them. J. A. Bengel says the statement that the anointing abides implies a very subtle exhortation, and that the last words, which he reads as a future, have the force of consolation and exhortation.",
+      "limit": "Greek copies and scholars differ here: some read the last words as a promise that the believers will remain in Him. Even so, the words can both comfort and urge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:27",
+          "quote": "He had said, that the Spirit abode in them; he now exhorts them to abide in the revelation made by him, and he specifies what revelation it was, “Abide,” he says, “in Christ, as the Spirit hath taught you.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 2:27",
+          "quote": "This indicative implies a very subtle exhortation ... This Future has the force of consolation and exhortation.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/2.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-27-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 John 2:27",
+      "strength": "some interpreters",
+      "short": "Begins with “you”, then turns to “the anointing”",
+      "about": "The verse opens with “And as for you”, setting John's readers apart from those who would deceive them. In Greek the sentence can then be read as changing course: it goes on about the anointing, and only then comes back to “you do not need anyone to teach you.” So “you” stands out.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 John 2:27",
+        "words": "And as for you",
+        "means": "“you” is put first, but the sentence goes on about the anointing and takes “you” up again at “you do not need”"
+      },
+      "refs": [
+        "1 John 2:26"
+      ],
+      "original": {
+        "note": "In Greek the verse opens with kai humeis (and you), but the first main verb, menei (remains), belongs to chrisma (anointing). The main verb that goes with “you” is echete (you have), in “you do not need”.",
+        "strong": [
+          "G4771",
+          "G5545",
+          "G3306",
+          "G2192"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the Greek has “And you”, contrasting the believing readers with the seducers. The words stand prominent, the construction of the sentence that follows is altered, and no verb agrees with them until the words “need not”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:27",
+          "quote": "But--Greek, \"And you (contrasting the believing readers with the seducers; the words 'and you' stand prominent, the construction of the sentence following being altered, and no verb agreeing with 'and you' until 'need not') . . . the anointing,\" &c.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The Greek opens with only “and you.” The BSB's “And as for you” smooths the turn, so the change of course is plainer in the Greek than in the English."
+    },
+    {
+      "id": "1-john-2-27-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "1 John 2:27",
+      "strength": "commonly held",
+      "short": "John comes back to the anointing of verse 20",
+      "about": "In verse 20 John told his readers, “You, however, have an anointing from the Holy One”. He then turned aside to speak of liars and deceivers. Here he takes up the anointing again and carries on from where he was: it remains in them and teaches them.",
+      "refs": [
+        "1 John 2:20",
+        "1 John 2:21-26"
+      ],
+      "figure": {
+        "name": "Epanalepsis, or resumption",
+        "ref": "1 John 2:27",
+        "words": "the anointing",
+        "means": "the word of verse 20, taken up again after the verses between"
+      },
+      "evidence": "J. A. Bengel says that John, having ended a kind of parenthesis, continues the 20th verse in the 27th. A. R. Fausset (Jamieson, Fausset and Brown) says the words about the anointing are resumed from verse 20, and that “and you” stands out, setting the believers against the seducers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "1 John 2:26",
+          "quote": "having as it were ended his parenthesis, he continues the 20th verse in the 27th.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 2:27",
+          "quote": "But--Greek, \"And you (contrasting the believing readers with the seducers; the words 'and you' stand prominent, the construction of the sentence following being altered, and no verb agreeing with 'and you' until 'need not') . . . the anointing,\" &c. (resumed from Jo1 2:20 ).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -965,6 +1631,68 @@
       ]
     },
     {
+      "id": "1-john-3-1-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "1 John 3:1",
+      "strength": "commonly held",
+      "short": "“Behold” calls us to look at the Father’s love",
+      "about": "John opens with “Behold”, calling us to look at the love the Father has given, that we should be called children of God, and to wonder at it. He holds it up as something wonderful, even if the world may see little there to admire.",
+      "figure": {
+        "name": "Asterismos",
+        "ref": "1 John 3:1",
+        "words": "Behold",
+        "means": "a call to look at the Father’s love as something wonderful"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the word calls attention, as to some wonderful exhibition, little as the world sees to admire. Adam Clarke says John does not attempt to describe this love, but calls on the world and the Church to behold it, contemplate it and wonder at it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 3:1",
+          "quote": "Behold--calling attention, as to some wonderful exhibition, little as the world sees to admire.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 3:1",
+          "quote": "The apostle himself, though evidently filled with God, and walking in the fullness of his light, does not attempt to describe it; he calls on the world and the Church to behold it, to look upon it, to contemplate it, and wonder at it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-1-judgment",
+      "kind": "figure",
+      "form": "judgment",
+      "ref": "1 John 3:1",
+      "strength": "some interpreters",
+      "short": "Perhaps an aside: “And that is what we are!”",
+      "about": "John tells his readers to look at the Father’s love, that we should be “called children of God”. The sentence could stand as it is, but he adds, “And that is what we are!” This can be read as a short aside of his own, looking back on what he has just said: we are not only called this, we are this.",
+      "figure": {
+        "name": "Epicrisis",
+        "ref": "1 John 3:1",
+        "words": "And that is what we are!",
+        "means": "a short comment of John’s own on the words before it: what we are called, we are"
+      },
+      "evidence": "E. W. Bullinger, under the heading Epicrisis; or, Judgment, says the best texts add these words after “sons of God”, and calls them a short parenthetical reflective comment.",
+      "limit": "The King James Version does not have these words; the Greek text behind the BSB does.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:1",
+          "at": "Epicrisis; or, Judgment, pp. 461-462",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/461/mode/1up",
+          "quote": "After the words “sons of God,” the best Texts with R.V. ... add καὶ ἐσμεν ( kai esmen ), and we are; or, and such we are . This is a short parenthetical reflective comment.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-3-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1004,6 +1732,54 @@
           "quote": "the world The carnal and worldly part of mankind; knoweth us not Is not acquainted with our true character, our principles and practices, our disposition and behaviour",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-4-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "1 John 3:4",
+      "strength": "widely agreed",
+      "short": "John defines sin: “sin is lawlessness”",
+      "about": "John first says that everyone who practices sin practices lawlessness, and then says in one short line what sin is: the breaking of God's law. The definition is also a warning. If sin is by its nature against God's law, no one should treat it as a slight thing.",
+      "figure": {
+        "name": "Horismos, or definition",
+        "ref": "1 John 3:4",
+        "words": "sin is lawlessness",
+        "means": "sin is defined as the breaking of God's law"
+      },
+      "original": {
+        "note": "In Greek both sin, hamartia, and lawlessness, anomia, have the word for “the” before them, which can show that each term may stand for the other.",
+        "strong": [
+          "G0266",
+          "G0458"
+        ]
+      },
+      "evidence": "Albert Barnes takes the verse both as a definition of the nature of sin and as an argument against committing it. John Calvin says the apostle defines sin as a transgression of God's law, to make sin hated. A. R. Fausset (Jamieson, Fausset and Brown) calls the words a definition of sin in general, and says the Greek article with both words implies that they are convertible terms.",
+      "limit": "John's main aim may be to keep his readers from sin, more than to define it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 John 3:4",
+          "quote": "The object of the apostle is not so much to define sin, as to deter from its commission by stating what is its essential nature - though he has in fact given the best definition of it that could be given. ... This important verse, therefore, may be considered in two aspects - as a definition of the nature of sin, and as an argument against indulgence in it, or against committing it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 3:4",
+          "quote": "This frivolous excuse the Apostle now dissipates, when he defines sin to be a transgression of the divine law; for his object was to produce hatred and horror as to sin. The word sin seems light to some; but iniquity or transgression of the law cannot appear to be so easily forgiven.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 3:4",
+          "quote": "sin is . . . transgression of . . . law--definition of sin in general. The Greek having the article to both, implies that they are convertible terms.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1275,6 +2051,116 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "1-john-3-15-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "1 John 3:15",
+      "strength": "some interpreters",
+      "short": "Hatred, perhaps defined here as what it is: murder",
+      "about": "John says that everyone who hates his brother is a murderer. This can be read as a plain definition and not an overstatement: hatred is given the name of murder, since the one who hates wishes the other to perish. On this reading what a person feels within must answer to God.",
+      "figure": {
+        "name": "Horismos, or definition",
+        "ref": "1 John 3:15",
+        "words": "Everyone who hates his brother is a murderer",
+        "means": "hatred of a brother is defined as murder"
+      },
+      "evidence": "John Calvin says the words are not hyperbole, because we wish the person we hate to perish. He says the apostle defines the thing simply as it is when he ascribes murder to hatred, and that the inward feeling comes to account before God.",
+      "limit": "The note does not claim that hating and killing are equal in guilt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 3:15",
+          "quote": "nor is what is said hyperbolical, for we wish him to perish whom we hate. ... Then the Apostle defines the thing simply as it is, when he ascribes murder to hatred. ... the external face of things engrosses our thoughts; but the inward feeling comes to an account before God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-16-example",
+      "kind": "figure",
+      "form": "example",
+      "ref": "1 John 3:16",
+      "strength": "widely agreed",
+      "short": "Jesus’ own death is the example of what love is",
+      "about": "John says how we know what love is, and points to an example: “Jesus laid down His life for us”. It is an example to follow, so he adds, “we ought to lay down our lives for our brothers.” True love is seen in what Jesus did, and it is ready to do the same for others.",
+      "figure": {
+        "name": "Exemplum, or example",
+        "ref": "1 John 3:16",
+        "words": "Jesus laid down His life for us",
+        "means": "the example of perfect love, set before us so that we follow it"
+      },
+      "evidence": "John Calvin says John sets the example of Christ before us as an instance of perfect love, and calls us to imitate Him. Albert Barnes (Barnes' Notes) says we see here a striking illustration of the nature of true love, and are bound to imitate the Saviour's example. A. R. Fausset (Jamieson, Fausset and Brown) says true love to the brethren is illustrated here by Christ's love to us.",
+      "limit": "The example is of love. The note does not say that our death could do what His did: only His death turns away God’s wrath and gives life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 3:16",
+          "quote": "As an instance of perfect love, he sets before us the example of Christ; for he, by not sparing his own life, testified how much he loved us. This then is the mark to which he bids them to advance. ... the Apostle recommends to us the imitation of him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 3:16",
+          "quote": "we know what true love is; we see a most affecting and striking illustration of its nature. ... The spirit which led the Saviour to sacrifice his life for the good of the church, should lead us to do the same thing for our brethren if circumstances should require it. ... the Saviour did it, and we are bound to imitate his example",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 3:16",
+          "quote": "What true love to the brethren is, illustrated by the love of Christ to us. ... Christ alone laid down His one life for us all; we ought to lay down our lives severally for the lives of the brethren",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 3:16",
+      "strength": "commonly held",
+      "short": "The Greek says “that one” and gives no name",
+      "about": "The BSB names Jesus here: “Jesus laid down His life for us.” John's Greek leaves the name out and says only “that one.” There can be no doubt who is meant, though He is not named.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 John 3:16",
+        "words": "Jesus",
+        "means": "the name is left out in the Greek, which says only “that one”; the Lord Jesus is meant"
+      },
+      "original": {
+        "note": "In John's Greek the word here is ekeinos, “that one.” The name Jesus is not in the verse.",
+        "strong": [
+          "G1565"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) says the only ellipsis here is in the definition of the subject: the Greek has that one, the Lord Jesus, about whose identity there can be no possible doubt. Albert Barnes (Barnes' Notes) says the Saviour is without doubt meant though His name is not mentioned, and that the New Testament several times calls Him simply he, as one well known.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:16",
+          "at": "The Ellipsis of Repetition, Complex: Where Sentences are involved, p. 129",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/129/mode/1up",
+          "quote": "The only Ellipsis here is in the definition of the subject “he.” It is ἐκεῖνος ( ekeinos ), that one , that blessed One, the Lord Jesus. All the more emphatic from its being presupposed that He is so wonderful that there can be no possible doubt as to His identity.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 3:16",
+          "quote": "There can be no doubt that the Saviour is here referred to, though his name is not mentioned particularly. There are several instances in the New Testament where he is mentioned under the general appellation \"he,\" as one who was well known, and about whom the writers were accustomed to speak.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The Greek does have a word here, “that one.” Only the name is left out."
     },
     {
       "id": "1-john-3-17-meiosis",
@@ -1624,6 +2510,49 @@
       ]
     },
     {
+      "id": "1-john-5-6-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "1 John 5:6",
+      "strength": "commonly held",
+      "short": "“The Spirit is the truth” can mean wholly true",
+      "about": "John says the Spirit testifies to Jesus “because the Spirit is the truth”. The name “truth” can be read in place of the word “true”. On one reading the Spirit is so true that He may be called truth itself; on another, His witness to Christ is true in every part.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "1 John 5:6",
+        "words": "the truth",
+        "means": "wholly true: the Spirit Himself on one reading, His witness to Christ on another"
+      },
+      "original": {
+        "note": "In Greek the word is alētheia, “truth”, the name of the thing, not the word for “true”.",
+        "strong": [
+          "G0225"
+        ]
+      },
+      "evidence": "E. W. Bullinger says the noun is used by the figure Antimereia for the adjective “true”: the Holy Spirit's witness concerning Christ is true in every place and in every particular. Albert Barnes says the Spirit is so eminently true that He may be called truth itself, as God is so eminently benevolent that He may be called love itself.",
+      "limit": "This is one reading of the wording. The verse still calls the Spirit Himself the truth, and this note takes nothing away from that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:6",
+          "at": "Antimereia: a noun for an adjective, p. 497",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/497/mode/1up",
+          "quote": "“Because the Spirit is truth.” Here the noun is rendered literally: but it is used by the figure Antimereia for the adjective true; and the meaning is that the witness of the Holy Spirit concerning Christ is true in every place and in every particular.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 5:6",
+          "quote": "Because the Spirit is truth - Is so eminently true that he may be called truth itself, as God is so eminently benevolent that he may be called love itself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-5-6-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -1749,6 +2678,33 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/103/mode/1up",
           "quote": "“And if we know that he hear us, whatsoever we ask [ according to his will ], we know that we have the petitions that we desired of him.” ... Here the words, “ according to His will ,” are to be supplied from the preceding verse.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-16-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "1 John 5:16",
+      "strength": "some interpreters",
+      "short": "A careful “I am not saying he should ask”",
+      "about": "John urges his readers to pray for a brother whose sin does not lead to death. Of the “sin that leads to death” he says only, “I am not saying he should ask regarding that sin.” This can be read as a delicate way of implying that it would not be proper to pray for such a sin to be forgiven.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "1 John 5:16",
+        "words": "I am not saying he should ask",
+        "means": "a delicate way of implying that it would not be proper to pray for the forgiveness of that sin"
+      },
+      "evidence": "Albert Barnes says it is implied in a most delicate way that it would not be proper to pray for the forgiveness of such a sin. He adds that John does not say a case would ever happen in which they would know certainly that it had been committed.",
+      "limit": "The words can also be taken plainly: John simply leaves that sin out of the prayer he has just urged. The verse does not name the sin, and it does not say that anyone would ever know for certain that it had been committed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 John 5:16",
+          "quote": "It is indeed implied in a most delicate way that it would not be proper to pray for the forgiveness of such a sin, but he does not say that a case would ever happen in which they would know certainly that the sin had been committed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

@@ -38,6 +38,49 @@
       ]
     },
     {
+      "id": "malachi-1-6-common-cause",
+      "kind": "figure",
+      "form": "common-cause",
+      "ref": "Malachi 1:6",
+      "strength": "widely agreed",
+      "short": "God asks the priests to judge by what they admit",
+      "about": "God starts from what the priests themselves would grant: a son honors his father, and a servant his master. Then He asks them: if He is their Father and Master, where are the honor and fear due to Him? They are left to measure themselves by a truth they already accept.",
+      "figure": {
+        "name": "Anacœnosis",
+        "ref": "Malachi 1:6",
+        "words": "if I am a father, where is My honor",
+        "means": "an appeal to what the hearers already admit, so that they measure their own conduct by it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Anacœnosis; or, Common Cause, an appeal to feelings or opinions that others share with us. E. B. Pusey (Barnes' Notes) says God appeals to the first feelings of the human heart and turns to them their own admission. C. F. Keil (Keil and Delitzsch) says it starts from a generally acknowledged truth by which priests and people ought to measure themselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Malachi 1:6",
+          "at": "Anacœnosis; or, Common Cause, p. 968",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/968/mode/1up",
+          "quote": "The figure is an appeal to the feelings or opinions of others, which they have in common with ourselves, and to which we submit the matter. ... “If then I be a father, where is mine honour? and if I be a master, where is my fear? saith the Lord of hosts unto you, O priests, that despise my name.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Malachi 1:6",
+          "quote": "God appeals to the first feelings of the human heart, the relation of parent and child, or, failing this, to the natural self-interest of those dependent on their fellow-men. ... \"Of course,\" the Jews would say, \"children honor parents, and slaves their masters, but what is that to us?\" God turns to them their own mental admission.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 1:6",
+          "quote": "In order to make an impression with his reproof, the prophet commences with a generally acknowledged truth, by which both priests and people could and ought to measure their attitude towards the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words are also a rebuke: the LORD says that these priests despise His name."
+    },
+    {
       "id": "malachi-1-6-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -97,6 +140,80 @@
           "on": "Malachi 1:8",
           "quote": "Both imply, alike, an utter unconsciousness on the part of the offerer, that it was evil: the one, in irony, that this was always their answer, \"there is nothing amiss;\" the other is an indignant question, \"is there indeed nought amiss?\" And this seems the most natural. The sacrifice of the \"blind\" and \"lame\" was expressly forbidden in the law",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-1-9-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Malachi 1:9",
+      "strength": "some interpreters",
+      "short": "“Ask now for God’s favor” may be a call to pray",
+      "about": "The priests have offered God blind and lame animals, and now they are told to ask for His favor. The words can be read as a real urging to pray for pardon. They may carry a warning too: if the priests go on like this, God will accept no offering from them.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Malachi 1:9",
+        "words": "ask now for God’s favor",
+        "means": "on this reading, an urging to the priests to pray for God's pardon"
+      },
+      "refs": [
+        "Malachi 1:8",
+        "Malachi 1:10"
+      ],
+      "evidence": "Adam Clarke says the prophet now exhorts the priests to pray to God that they may be pardoned, since God will accept no offering of theirs if this practice goes on.",
+      "limit": "The words are also read as irony: a challenge to try asking, though God will not accept them. On that reading they are not a call to repent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Malachi 1:9",
+          "quote": "And now he exhorts them to pray to God that they may be pardoned: for, if this practice be persisted in, God will not accept any offering made by them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-1-9-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Malachi 1:9",
+      "strength": "commonly held",
+      "short": "The prophet counts himself among the people",
+      "about": "Malachi tells the priests to ask for God's favor. Where the BSB asks “Will He be gracious?”, the Hebrew says what they are to ask: that God may be gracious “to us”, not “to you”. He has been rebuking the priests for God, yet with that word he counts himself among the people they are to pray for.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Malachi 1:9",
+        "words": "Will He be gracious?",
+        "means": "in Hebrew, that God would be gracious “to us”: the prophet includes himself with the people"
+      },
+      "refs": [
+        "Exodus 34:9"
+      ],
+      "original": {
+        "note": "In Hebrew the verb for being gracious, chanan, carries the ending for “us”: that He may be gracious to us.",
+        "strong": [
+          "H2603"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the ending of the Hebrew verb refers to the people, in whom the prophet includes himself. W. H. Lowe (Ellicott's Commentary), on the words “unto us”, says the prophet includes himself with the people, as Moses did in Exodus 34:9.",
+      "limit": "The figure is in the Hebrew; the BSB leaves “us” unsaid and gives the verse as the LORD's own words. The verse does not say that Malachi shared in the priests' sin, and the call to ask may be spoken in irony, since God would not accept what they offered.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 1:9",
+          "quote": "The suffix in יחנּנוּ refers to the people, in which the prophet includes himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Malachi 1:9",
+          "quote": "Unto us. — The prophet includes himself with the people, as Moses did ( Exo 34:9 ): “And pardon our iniquity and our sin;”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -232,6 +349,51 @@
       ]
     },
     {
+      "id": "malachi-1-11-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Malachi 1:11",
+      "strength": "widely agreed",
+      "short": "If God refuses them, who will honor His name?",
+      "about": "God has just told these priests He will accept no offering from them. They might think that He would then have no one to worship Him. He answers before they say so: “My name will be great among the nations,” with pure offerings in every place. Losing them will not leave Him without worshipers.",
+      "refs": [
+        "Malachi 1:10",
+        "Joshua 7:9"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Malachi 1:11",
+        "words": "For My name will be great among the nations",
+        "means": "the answer to the objection: God refuses these offerings, but the nations will honor His name and worship Him"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the prophet anticipates an objection the Jews might make, and points to Joshua 7:9, on what God will do for His great name. A. R. Fausset (Jamieson, Fausset and Brown) has God tell them not to think He will have no worshippers because He has not them. Joseph Benson says they may think God will have no offering, but in this they err greatly.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Malachi 1:11",
+          "quote": "The prophet anticipates an objection which the Jews might make to him. Jos 7:9 , \"what then will God do unto His great Name?\" Those by which He would replace them, would be more worthy of God in two ways: 1) in themselves, 2) in their universality.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Malachi 1:11",
+          "quote": "Do not think I shall have no worshippers because I have not you; for from the east to the west My name shall be great among the Gentiles",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Malachi 1:11",
+          "quote": "You may perhaps think, if I will not accept an offering from your hands, that I shall have none; but in this you err greatly; for know that my name shall be great, or highly reverenced, among all the nations of the earth, who will worship me, not as you do, as if it were a labour for which they ought to be paid; but with pure minds",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not state the objection itself. It can also be read simply as the next step: the nations will honor the name that these priests despise (Malachi 1:6)."
+    },
+    {
       "id": "malachi-2-3-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -315,6 +477,123 @@
       ]
     },
     {
+      "id": "malachi-2-7-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Malachi 2:7",
+      "strength": "commonly held",
+      "short": "Why Levi taught the truth: it was a priest’s duty",
+      "about": "The verse before says that true instruction was in Levi’s mouth. This verse gives the reason: a priest’s lips should preserve knowledge, and people should seek instruction from him, because he is the LORD’s messenger. Levi was doing what his office called for.",
+      "refs": [
+        "Malachi 2:6"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Malachi 2:7",
+        "words": "the lips of a priest should preserve knowledge",
+        "means": "the reason true instruction was in Levi’s mouth: this was a priest’s duty"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): in doing what verse 6 says, Levi did his duty as a priest, and so verse 7 opens with the word for. C. F. Keil (Keil and Delitzsch): Levi did no more than the standing and calling of a priest required, since a priest's lips should preserve knowledge and he is the LORD's messenger to the people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Malachi 2:7",
+          "quote": "In doing so ( Mal 2:6 ) he did his duty as a priest, \"for,\" &c.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:5-7",
+          "quote": "But Levi did nothing more than what the standing and vocation of the priest required. For the lips of the priest should preserve knowledge. ... for out of the mouth of the priest men seek tōrâh, law, i.e., instruction in the will of God, because he is a messenger of Jehovah to the people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-2-7-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Malachi 2:7",
+      "strength": "commonly held",
+      "short": "The priest is given a title of the angels",
+      "about": "People should seek teaching from the priest, “because he is the messenger of the LORD of Hosts.” In Hebrew the word for messenger is also the title of the angels, God's messengers from heaven. Given to the priest, it marks him as God's messenger to the people. It may show his work is akin to theirs.",
+      "refs": [
+        "Haggai 1:13",
+        "Malachi 2:8"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Malachi 2:7",
+        "words": "the messenger",
+        "means": "a title of the angels, given to the priest because he too is God's messenger to the people"
+      },
+      "original": {
+        "note": "In Hebrew the word for messenger here is malakh, the same word that names the angels.",
+        "strong": [
+          "H4397"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says malakh, the standing epithet for the angels as the heavenly messengers of God, is here applied to the priests, as in Haggai 1:13 to the prophet, since the priest is a messenger of Jehovah to the people. E. B. Pusey (Barnes' Notes) says Malachi gives the priest the title of the lowest order of the heavenly spirits, as having an office akin to theirs.",
+      "limit": "The title speaks of the priest's work, not of his nature: it does not make him an angel. The next verse says that these priests had left the way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:5-7",
+          "quote": "because he is a messenger of Jehovah to the people. מלאך, the standing epithet for the angels as the heavenly messengers of God, is here applied to the priests, as it is in Hag 1:13 to the prophet. Whilst the prophets were extraordinary messengers of God ... the priests, by virtue of their office, were so to speak the standing or ordinary messengers of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Malachi 2:7",
+          "quote": "For he is the messenger (or angel) of the Lord of hosts - Malachi gives to the priest the title which belongs to the lowest order of the heavenly spirits, as having an office akin to theirs; as Haggai does to the prophet",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-2-9-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Malachi 2:9",
+      "strength": "commonly held",
+      "short": "Priests who despised God are now despised",
+      "about": "The priests despised the LORD’s name and called His table contemptible. So He in turn makes them despised before all the people. The contempt they showed Him comes back on them, as a just judgment that answers to their sin.",
+      "refs": [
+        "Malachi 1:6-7"
+      ],
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Malachi 2:9",
+        "words": "I in turn have made you despised",
+        "means": "the contempt they showed God is cast back on them"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the priests called the Lord's table contemptible, so God would repay them measure for measure, casting back on them the contempt they cast on God and His law by wresting it out of respect to persons. Matthew Henry calls it a just judgment, produced by their sin and answering to it: they put dishonour on God, and He justly put dishonour on them.",
+      "limit": "This verse itself names two faults: they did not keep God's ways, and they showed partiality in matters of the law. Their contempt for God is told in Malachi 1:6-7, and it may also be seen in that partiality.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Malachi 2:9",
+          "quote": "They had said in their hearts Mal 1:7 , \"The table of the Lord is contemptible.\" So God would requite them \"measure for measure.\" ... That contempt which they cast upon God and His law, by wresting it out of respect to persons, ... will He cast back on them making them contemptible even in the eyes of those, from whom they thought by that means to find respect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Malachi 2:1-9",
+          "quote": "a just judgment of his upon them, and not only produced by their sin but answering to it; they put dishonour upon God, and made his table and the fruit thereof contemptible ... and therefore God justly put dishonour upon them and made them contemptible",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "malachi-2-10-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -348,6 +627,42 @@
           "retrieved": "2026-11-01"
         }
       ]
+    },
+    {
+      "id": "malachi-2-12-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Malachi 2:12",
+      "strength": "some interpreters",
+      "short": "“may the LORD cut off”: judgment put as a wish",
+      "about": "Judah has sinned by “marrying the daughter of a foreign god” (2:11). Malachi puts the punishment for it as a wish, “may the LORD cut off” the man who does this, instead of as a plain threat. The wish can be read as one that the Holy Spirit moved him to make.",
+      "refs": [
+        "Malachi 2:11"
+      ],
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Malachi 2:12",
+        "words": "may the LORD cut off",
+        "means": "a threat of punishment, said as a wish that God would carry it out"
+      },
+      "original": {
+        "note": "In Hebrew the verb, yakhret, is itself in the form of a wish: may He cut off.",
+        "strong": [
+          "H3772"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls this verse a threat of punishment that is expressed only in the form of a wish, and says the wish was created by the impulse of the Holy Spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:12",
+          "quote": "This threat of punishment ( Mal 2:12 ) is indeed only expressed in the form of a wish, but the wish has been created by the impulse of the Holy Spirit.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words have also been read as a plain statement of what the LORD will do. Either way they are a threat of punishment."
     },
     {
       "id": "malachi-2-12-proverb",
@@ -394,6 +709,64 @@
       ]
     },
     {
+      "id": "malachi-2-12-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Malachi 2:12",
+      "strength": "widely agreed",
+      "short": "“Awake and aware”: a pair that means the whole",
+      "about": "Malachi calls for God’s judgment on the man who marries a worshiper of a foreign god: may the LORD cut off everyone “awake and aware” from the tents of Jacob. In Hebrew this is a pair, one who is awake and one who answers. The two are named together to take in the whole of those who are meant.",
+      "figure": {
+        "name": "Merism",
+        "ref": "Malachi 2:12",
+        "words": "awake and aware",
+        "means": "the one who is awake and the one who answers, a pair that together takes in the whole"
+      },
+      "refs": [
+        "Malachi 2:11"
+      ],
+      "original": {
+        "note": "In Hebrew the pair is er, one who is awake, and oneh, one who answers.",
+        "strong": [
+          "H5782",
+          "H6030"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes): apparently a proverbial saying, two corresponding classes comprising the whole. C. F. Keil (Keil and Delitzsch): a proverbial description combining opposites, a custom for expressing totality. W. H. Lowe (Ellicott's Commentary): an exhaustive expression for all living persons, here all posterity. Joseph Benson: it seems to comprehend both the priest and the people.",
+      "limit": "Who is meant is disputed: on one reading all who would come after the man, on another those who start the sin and those who follow them in it, on another both the priest and the people, the one who teaches and the one who learns.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Malachi 2:12",
+          "quote": "literally \"The Lord cut off from the man that doeth this, watcher and answerer.\" A proverbial saying apparently, in which the two corresponding classes comprise the whole. ... Together, they express the two opposite classes, active and passive sin; those who originate the sin, and those who adopt or retain it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:12",
+          "quote": "the waking one ... and the answering one, a proverbial description of the wicked man formed by the combination of opposites (on the custom of expressing totality by opposites, see Dietrich, Abhandlung zur hebr. Gramm. p. 201ff.) ... May God not only cut off every descendant of such a sinner out of the houses of Israel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Malachi 2:12",
+          "quote": "watchman and answerer: i.e., the watchman who cried in the city, “Who comes there?” and him who answers, “Friend,” which is an exhaustive expression for all living persons, and so, in this context, “all posterity.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Malachi 2:12",
+          "quote": "The expression seems to comprehend both the priest and the people. The Hebrew is, he that wakes and he that answers. ... The meaning is, there shall be left neither any to teach nor any to learn.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "malachi-2-14-type",
       "kind": "figure",
       "form": "type",
@@ -420,6 +793,66 @@
           "on": "Malachi 2:15",
           "quote": "the marriage-covenant, which was a type of the covenant of grace, and the conjugal union, when thus preserved entire, of the mystical union between Christ and his church, in which he seeks and secures to himself a godly seed",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-2-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Malachi 2:14",
+      "strength": "widely agreed",
+      "short": "“Why?” leaves the rest of the question unsaid",
+      "about": "The people answer with a bare “Why?” The rest of their question is left out and is understood from the verse before, where the LORD “no longer regards your offerings”: why does He not accept them? The answer follows: they have broken faith with their wives.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of repeated words",
+        "ref": "Malachi 2:14",
+        "words": "Why",
+        "means": "the rest of the question is left out: why does God not regard our offerings?"
+      },
+      "original": {
+        "note": "In Hebrew, the whole question is two short words, al mah, “for what?”",
+        "strong": [
+          "H5921",
+          "H4100"
+        ]
+      },
+      "refs": [
+        "Malachi 2:13"
+      ],
+      "evidence": "E. W. Bullinger lists it where words are to be repeated from the preceding clause, and fills the question out from verse 13. C. F. Keil says they ask why God will no more accept their sacrifices. A. R. Fausset (Jamieson, Fausset and Brown) fills it out as why God rejects their offerings, and Joseph Benson as why He regards them not.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Malachi 2:14",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the preceding clause, p. 75",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/75/mode/1up",
+          "quote": "“Yet ye say, Wherefore?” i.e. , from verse 13, wherefore [ does He not regard our offering , etc.]?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:14",
+          "quote": "This sin also the persons addressed will not recognise. They inquire the reason why God will no more graciously accept their sacrifices, whereupon the prophet discloses their sin in the plainest terms.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Malachi 2:14",
+          "quote": "Wherefore?--Why does God reject our offerings?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Malachi 2:14",
+          "quote": "Ye will, perhaps, still inquire wherefore God regards not your offerings; if so, the answer is ready, namely, because the Lord hath been witness between thee and the wife of thy youth",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -588,6 +1021,75 @@
       ]
     },
     {
+      "id": "malachi-2-17-dialogismos",
+      "kind": "figure",
+      "form": "dialogismos",
+      "ref": "Malachi 2:17",
+      "strength": "widely agreed",
+      "short": "The people's complaint is put in their own mouths",
+      "about": "Malachi says the people have wearied the LORD with their words. When they ask how, he lets them be heard: evildoers please the LORD, or else, “Where is the God of justice?” They may have said it only in effect, or in their hearts, but it charges God with favoring the wicked or not judging them.",
+      "figure": {
+        "name": "Dialogismos",
+        "ref": "Malachi 2:17",
+        "words": "Where is the God of justice?",
+        "means": "the murmurers are heard speaking; they ask why God does not step in and judge the wicked"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) speaks of the persons introduced as speaking here, who ask why God does not step in as judge. A. R. Fausset (Jamieson, Fausset and Brown) says the skeptics of that day said this virtually. Matthew Henry hears them ask how they wearied God, and says they had said two things, at least in their hearts, thoughts being words to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:17",
+          "quote": "The persons who are introduced as speaking here ... This disposition vents itself in the words: Every one who does evil is good in the eyes of God, and Jehovah takes pleasure in the wicked. ... they inquire, Where is the God of judgment? ... why does He not interpose as judge, if He has no pleasure in the wicked?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Malachi 2:17",
+          "quote": "The Jewish skeptics of that day said virtually, God delighteth in evil-doers ... or (if not) Where (is the proof that He is) the God of judgment?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Malachi 2:17",
+          "quote": "see how impudently they ask, Wherein have we wearied him? ... But God has his proofs ready; two things they had said, at least in their hearts (and thoughts are words to God), with which they had wearied him:—1. They had denied him to be a holy God ... 2. They had denied him to be the righteous governor of the world.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-3-1-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Malachi 3:1",
+      "strength": "some interpreters",
+      "short": "“Behold”: a call to mark what God will do",
+      "about": "The people had asked, “Where is the God of justice?” (2:17). The LORD's answer opens with “Behold,” which can be read as a call to mark the great truths that follow: His messenger will be sent, and the Lord will come to His temple. It may also show that their unbelief will not stop Him.",
+      "refs": [
+        "Malachi 2:17"
+      ],
+      "figure": {
+        "name": "Asterismos, or indicating",
+        "ref": "Malachi 3:1",
+        "words": "Behold",
+        "means": "a call to give special attention to the great truths that follow"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the word calls especial attention to the momentous truths which follow, and answers the unbelieving question about the God of judgment: their unbelief will not prevent God from keeping His covenant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Malachi 3:1",
+          "quote": "Behold--Calling especial attention to the momentous truths which follow. Ye unbelievingly ask, Where is the God of judgment ... \"Behold,\" therefore, \"I send,\" &c. Your unbelief will not prevent My keeping My covenant, and bringing to pass in due time that which ye say will never be fulfilled.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "malachi-3-1-irony",
       "kind": "figure",
       "form": "irony",
@@ -620,6 +1122,43 @@
           "on": "Malachi 3:1",
           "quote": "hence the Prophet says ironically, and sharply too, that Christ was expected by the Jews, for they murmured, because God had too long deferred his coming ... Since then they thus pretended that they earnestly expected the coming of Christ, the Prophet upbraids them with this",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-3-1-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Malachi 3:1",
+      "strength": "commonly held",
+      "short": "A way to be prepared: an indirect rebuke",
+      "about": "The people had asked, “Where is the God of justice?” (2:17). God answers that He is coming, but that a messenger will first prepare the way. This can be read as an indirect rebuke: the way needed preparing because the people themselves were not ready for the Lord they were seeking.",
+      "refs": [
+        "Malachi 2:17"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Malachi 3:1",
+        "words": "prepare the way before Me",
+        "means": "an indirect rebuke: the people themselves were not ready for His coming"
+      },
+      "evidence": "John Calvin says that by promising a messenger to clear His way God indirectly reproved the Jews, who had thrown many hindrances in it. C. F. Keil (Keil and Delitzsch) says the announcement implied that the nation was not yet prepared to receive the Lord, and so had no ground for murmuring at the delay, but ought rather to murmur at its own sin.",
+      "limit": "The rebuke is implied, not spoken. The words themselves are a promise that the messenger will come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Malachi 3:1",
+          "quote": "By saying that he would send a messenger to clear his way, he indirectly reproved the Jews, by whom many hindrances were thrown as it were in the way",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 3:1",
+          "quote": "The announcement of this messenger therefore implied, that the nation in its existing moral condition was not yet prepared for the reception of the Lord, and therefore had no ground for murmuring at the delay of the manifestation of the divine glory, but ought rather to murmur at its own sin and estrangement from God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -770,6 +1309,42 @@
       ]
     },
     {
+      "id": "malachi-3-8-counter-question",
+      "kind": "figure",
+      "form": "counter-question",
+      "ref": "Malachi 3:8",
+      "refs": [
+        "Malachi 3:7"
+      ],
+      "strength": "commonly held",
+      "short": "God answers “How can we return?” with a question",
+      "about": "God has called His people to return, and they ask, “How can we return?” He answers their question with one of His own: “Will a man rob God?” Put this way, the answer may be meant to bring their sin home to their conscience.",
+      "figure": {
+        "name": "Anteisagoge",
+        "ref": "Malachi 3:8",
+        "words": "Will a man rob God?",
+        "means": "God's answer to their question, given as a question of His own"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says God answers question by question, and thereby drives it home to the sinner's soul and appeals to his conscience. Joseph Benson says that with “Will a man rob God?” God gives them an answer to their question in the verse before, about how they should return.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Malachi 3:8",
+          "quote": "God answers question by question, but thereby drives it home to the sinner's soul, and appeals to his conscience.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Malachi 3:8",
+          "quote": "Will a man rob God ... Here God gives them an answer to their question in the foregoing verse, Wherein shall we return; or, repent and amend?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "malachi-3-16-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -828,6 +1403,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "malachi-4-1-description-of-sayings",
+      "kind": "figure",
+      "form": "description-of-sayings",
+      "ref": "Malachi 4:1",
+      "strength": "commonly held",
+      "short": "“We call the arrogant blessed”: their words answered",
+      "about": "The people had said, “So now we call the arrogant blessed,” and that evildoers prosper (3:15). The LORD takes up both of their words and answers them: on the coming day all the arrogant and every evildoer will be stubble. Those whom they called blessed will be consumed by the fire.",
+      "refs": [
+        "Malachi 3:15"
+      ],
+      "figure": {
+        "name": "Mimesis, or description of sayings",
+        "ref": "Malachi 4:1",
+        "words": "all the arrogant and every evildoer",
+        "means": "the people whom the complainers had called blessed, named here in the complainers' own words"
+      },
+      "original": {
+        "note": "In Hebrew the people's words in 3:15 for the arrogant (zedim) and for evil (rishah) both come back here.",
+        "strong": [
+          "H2086",
+          "H7564"
+        ]
+      },
+      "evidence": "John Calvin says the prophet repeats their words, for they had said before that the proud were happy. C. F. Keil (Keil and Delitzsch) says both Hebrew names, the proud and the doer of wickedness, point back to 3:15: those whom the murmuring nation called blessed will be consumed by the fire.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Malachi 4:1",
+          "quote": "He says that all the proud and the workers of iniquity would be like stubble. He repeats their words, but somewhat ironically; for when they had said before that the proud were happy, they regarded themselves as being far from being such characters.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 4:1",
+          "quote": "זדים and עשׂה רשׁעה point back to Mal 3:15. Those who are called blessed by the murmuring nation will be consumed by the fire, as stubble is burned up, and indeed all who do wickedness, and therefore the murmurers themselves.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not mark these words as a quotation. They can also be read simply as the LORD's own words for the wicked."
     },
     {
       "id": "malachi-4-1-irony",
@@ -905,6 +1524,50 @@
           "on": "Malachi 4:1",
           "quote": "It shall leave them neither root nor branch A proverbial expression for utter destruction, and signifying, as applied to the unbelieving Jews, that both they and their families should be utterly destroyed.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-4-4-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Malachi 4:4",
+      "refs": [
+        "Deuteronomy 4:1"
+      ],
+      "strength": "commonly held",
+      "short": "The law of Moses: “statutes and ordinances”",
+      "about": "God tells His people, “Remember the law of My servant Moses,” and then adds, “the statutes and ordinances”. The added words explain the law by what it consists of: the commands God gave for all Israel. Moses used the same words when he urged Israel to keep the law.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Malachi 4:4",
+        "words": "the statutes and ordinances",
+        "means": "what the law of Moses consists of: the statutes and ordinances God commanded"
+      },
+      "original": {
+        "note": "In Hebrew the words for “statutes” and “ordinances” close the verse and have no “the”, so they can be read as saying what the law God commanded consists of.",
+        "strong": [
+          "H2706",
+          "H4941"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the statutes and rights an epexegetical definition: the law was commanded as these and consists of these. E. B. Pusey (Barnes' Notes) says the law consists in them, and that the phrase seems added as an explanation of the word law, naming its parts one by one. Both point to Moses' use of the words in Deuteronomy 4:1.",
+      "limit": "The note does not settle whether the two words name different kinds of command.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 4:4",
+          "quote": "The words chuqqı̄ı̄m ūmishpâtı̄m are an epexegetical definition belonging to אשׁר: \"which I commanded as statutes and rights,\" i.e., consisting of these; and they recall to mind Deu 4:1 and Deu 8:14 , where Moses urges upon the people the observance of the law",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Malachi 4:4",
+          "quote": "Better, \"statutes and judgments,\" i. e., consisting in them; it seems added as an explanation of the word, law, individualizing them. ... Moses exhorted to the keeping of the law, under these same words: Deu 4:1-2",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

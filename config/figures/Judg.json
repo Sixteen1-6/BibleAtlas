@@ -1,6 +1,79 @@
 {
   "notes": [
     {
+      "id": "judges-1-3-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Judges 1:3",
+      "strength": "some interpreters",
+      "short": "“Their brothers” may mark how near Simeon was",
+      "about": "Judah asks the Simeonites to join the fight, and the verse adds a describing word: they are “their brothers.” The word can be read as marking how near the two tribes stood: Simeon's inheritance lay within Judah's (Joshua 19:9), so it was tied more closely to Judah than any other tribe was.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Judges 1:3",
+        "words": "their brothers",
+        "means": "the Simeonites as the tribe nearest to Judah"
+      },
+      "refs": [
+        "Joshua 19:9"
+      ],
+      "evidence": "C. F. Keil calls the word an epithet applied to Simeon, not because Simeon and Judah were children of the same mother, Leah, but because Simeon's inheritance was within the territory of Judah, so that Simeon was more closely connected with Judah than any of the other tribes.",
+      "limit": "This is one reading of the word. It can also be taken from birth, since Judah and Simeon were sons of the same mother, Leah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 1:3",
+          "quote": "The epithet is applied to Simeon, not because Simeon and Judah, the sons of Jacob, were the children of the same mother, Leah ( Gen 29:33 , Gen 29:35 ), but because Simeon's inheritance was within the territory of Judah ( Jos 19:1 .), so that Simeon was more closely connected with Judah than any of the other tribes.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-1-7-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Judges 1:7",
+      "strength": "widely agreed",
+      "short": "Adoni-bezek is repaid in kind, and says so",
+      "about": "Adoni-bezek had cut off the thumbs and big toes of seventy kings. When Israel's men caught him, they did the same to him. He sees God's hand in it: “As I have done to them, so God has repaid me.” The judgment matched his own cruelty, and he owned it as God's justice.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Judges 1:7",
+        "words": "As I have done to them, so God has repaid me",
+        "means": "he had maimed captive kings, and now he is maimed in the same way"
+      },
+      "refs": [
+        "Judges 1:6"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Israel carried out the just judgment of retribution for the cruelties he had inflicted on his own captives, as he had to acknowledge. Adam Clarke says he is reduced to the state to which he had cruelly reduced others, an act of retributive justice. Matthew Henry says he was justly treated as he had treated others, a thumb for a thumb.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 1:6-7",
+          "quote": "so mutilated, by the cutting off of his thumbs and great toes, that he could neither carry arms nor flee ... the Israelites simply executed the just judgment of retribution, as Adoni-bezek was compelled to acknowledge, for the cruelties which he had inflicted upon captives taken by himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Judges 1:7",
+          "quote": "He now feels himself reduced to that state to which he had cruelly reduced others. Those acts in him were acts of tyrannous cruelty; the act towards him was an act of retributive justice.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 1:6-7",
+          "quote": "How justly he was treated as he had treated others. Thus the righteous God sometimes, in his providence, makes the punishment to answer the sin ... How honestly he owned the righteousness of God herein ... the Israelites maimed him (according to the law of retaliation, an eye for an eye, so a thumb for a thumb)",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-1-7-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -26,6 +99,37 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "judges-1-17-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Judges 1:17",
+      "strength": "some interpreters",
+      "short": "Back to Judah's war, now to help Simeon",
+      "about": "Verse 9 has Judah going down to fight the Canaanites. The next verses tell of Hebron and Debir, Caleb's daughter, and the Kenites. Here the story can be read as taking up again from verse 9, as Judah goes with Simeon and returns the help Simeon gave him.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Judges 1:17",
+        "words": "went with their brothers the Simeonites",
+        "means": "the account of the war is taken up again from verse 9, with Judah now helping Simeon in return"
+      },
+      "refs": [
+        "Judges 1:3",
+        "Judges 1:9-16"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the course of the narrative is here resumed from verse 9, with an account of Judah returning the services of Simeon (verse 3) by aiding in the war within the neighboring tribes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 1:17",
+          "quote": "The course of the narrative is here resumed from Jdg 1:9 , and an account given of Judah returning the services of Simeon ( Jdg 1:3 ), by aiding in the prosecution of the war within the neighboring tribes.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Verses 10 to 13 also tell of fighting, at Hebron and Debir, so verse 17 may simply be the next step in the story."
     },
     {
       "id": "judges-2-1-exchange-of-accidence",
@@ -334,6 +438,37 @@
       ]
     },
     {
+      "id": "judges-2-20-digression",
+      "kind": "figure",
+      "form": "digression",
+      "ref": "Judges 2:20-23",
+      "strength": "some interpreters",
+      "short": "The account may step aside to the nations left",
+      "about": "The account has told how Israel forsook the LORD and served Baal (2:13). Verse 20 takes up that thread, and what follows can be read as a step aside: it turns to the nations left in the land to test Israel. On this reading it closes at 3:7, with words like those of 2:13.",
+      "refs": [
+        "Judges 2:13",
+        "Judges 3:1-7"
+      ],
+      "figure": {
+        "name": "Parecbasis, or digression",
+        "ref": "Judges 2:21",
+        "words": "the nations Joshua left",
+        "means": "the account may be stepping aside here, from Israel's turning to Baal to the nations left in the land"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says verse 20 is connected with 2:13 and catches up the thread only to let it fall at once. All that follows, down to the end of 3:7, seems to him to be another digression, closing with words like those of 2:13.",
+      "limit": "This is one reading of how the account is ordered. The verses can also be read as simply going on with it, for they tell why those nations were not driven out at once (2:23).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 2:20",
+          "quote": "This verse is connected with Jdg 2:13. ... But Jdg 2:20 catches up the thread only to let it fall immediately. All that follows, down to the end of Jdg 3:7, seems to be another digression, closing with words like those of Jdg 2:13.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-2-22-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -523,6 +658,42 @@
       ]
     },
     {
+      "id": "judges-4-13-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Judges 4:13",
+      "strength": "commonly held",
+      "short": "Sisera marches to the very place God had named",
+      "about": "Sisera gathers his iron chariots at the River Kishon to fight Israel. He does not know what the reader has already heard: in verse 7 the LORD said that He would draw Sisera to this river and hand him over to Barak. The army he brings out to destroy Israel is coming to its own ruin.",
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Judges 4:13",
+        "words": "to the River Kishon",
+        "means": "the place where Sisera brings his army, not knowing that the LORD is drawing him there to be defeated"
+      },
+      "refs": [
+        "Judges 4:7"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Sisera himself chose the plain by the Kishon as the battlefield and was unconsciously drawn there for the ruin of his army. Matthew Henry says that when Sisera drew his forces together he meant to destroy Israel, but God gathered them for their own destruction.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 4:13",
+          "quote": "The plain on its bank was chosen as the battlefield by Sisera himself, who was unconsciously drawn thither for the ruin of his army.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 4:7",
+          "quote": "God drew them to him only that he might deliver them into his hand. When Sisera drew his forces together, he designed the destruction of Israel; but God gathered them as sheaves into the floor, for their own destruction",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-4-15-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -550,6 +721,69 @@
           "source": "keil-delitzsch",
           "on": "Judges 4:15",
           "quote": "the combination of this verb with the expression \"with the edge of the sword\" is to be taken as constructio praegnans, in the sense: Jehovah threw Sisera and his army into confusion, and, like a terrible champion fighting in front of Israel, smote him without quarter",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-2-exultation",
+      "kind": "figure",
+      "form": "exultation",
+      "ref": "Judges 5:2",
+      "strength": "commonly held",
+      "short": "“Bless the LORD”: a song calls others to glad praise",
+      "about": "The leaders led, and the people came forward willingly to fight. Deborah’s song does not merely report it. It opens by calling on others to bless the LORD for it, so that they join with her in glad praise and the honor goes to God.",
+      "figure": {
+        "name": "Pæanismos, or exultation",
+        "ref": "Judges 5:2",
+        "words": "bless the LORD",
+        "means": "a call to others to praise God because His people rose up willingly"
+      },
+      "refs": [
+        "Judges 5:1",
+        "Judges 5:3"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the song opens with a summons to praise the Lord for the willing and joyful rising up of His people. Matthew Henry says holy joy is the root of praise, that Deborah requires others to join with her in celebrating God’s praises, and that she begins with a general Hallelujah, the song being meant to give glory to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:2",
+          "quote": "The song itself opens with a summons to praise the Lord for the willing and joyful rising up of His people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 5:1-2",
+          "quote": "holy joy is the very soul and root of praise and thanksgiving. ... requires that in this poem they should join with her in celebrating God's praises and magnifying him. ... She begins with a general Hallelujah: Praise (or bless, for that is the word) you the Lord ... The design of the song is to give glory to God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-6-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Judges 5:6",
+      "strength": "some interpreters",
+      "short": "Empty highways: a land held by an enemy",
+      "about": "The song says the highways were deserted and travelers took the byways. The words can be read as a picture of a country occupied by an enemy, with Israel so weak and afraid that it could not use its main roads.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Judges 5:6",
+        "words": "the highways were deserted and the travelers took the byways",
+        "means": "a country occupied by an enemy, with Israel too weak and afraid to use the highways"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says the words tell of a state of weakness and fear, so that Israel could not frequent the highways, and calls the verse a graphic description of a country occupied by an enemy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 5:6",
+          "quote": "of a state of weakness and fear, so that Israel could not frequent the highways. It is a graphic description of a country occupied by an enemy.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -635,6 +869,94 @@
       ]
     },
     {
+      "id": "judges-5-10-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "Judges 5:10",
+      "strength": "widely agreed",
+      "short": "“You who ride white donkeys”: the great of the land",
+      "about": "Deborah's song calls on people to ponder what the LORD has done, but it names them by what they do and not by their rank. Those who ride white donkeys are the nobles and great people of the land. Describing them this way can make them stand out more than a plain title would.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "Judges 5:10",
+        "words": "You who ride white donkeys",
+        "means": "the great of the land, such as princes, nobles and magistrates"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Periphrasis, or circumlocution: the riders are princes, those who walk by the way merchants, and the description stresses the classes meant. Lord Arthur Hervey (Barnes' Notes) says the riders are nobles or magistrates; Joseph Benson, magistrates and nobles; C. F. Keil (Keil and Delitzsch), the upper classes generally, not merely the leaders.",
+      "limit": "Some take the riders as the leaders, others as the upper classes generally. Those who “travel the road” are read as merchants, or more widely as people on foot.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:10",
+          "at": "Periphrasis; or, Circumlocution, pp. 419-420",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/419/mode/1up",
+          "quote": "“Speak, ye that ride on white asses ( i.e. , princes), ye that sit in judgment ( i.e. , rulers), and walk by the way ( i.e. , merchants).” These periphrases mean simply, “Speak, ye princes, ye rulers, and ye merchants”; but their description, instead of their names, emphasizes the classes of persons so described.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Judges 5:10",
+          "quote": "Ye that ride on white donkeys ... - i. e. nobles or magistrates. Deborah appeals to the classes mentioned in Jdg 5:6-7 , to bear witness to the happy change that had followed the overthrow of Jabin.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 5:10",
+          "quote": "Ye that ride on white asses That is, magistrates and nobles, who used to do so ... And walk by the way The merchants, traffickers, and others, who could now travel safely about their business",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:10",
+          "quote": "Those who ride upon white, i.e., white-spotted asses, are the upper classes generally, and not merely the leaders ... those who walk on the way, i.e., travellers on foot, represent the middle and lower classes, who have to go about and attend to their affairs.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Judges 5:11",
+      "strength": "some interpreters",
+      "short": "The first sentence may be dropped for a new one",
+      "about": "In Hebrew the verse opens with the voices at the watering places and gives them no verb. One reading is that the sentence is dropped there. We expect to hear that God's praise sounds out from them, but a new sentence starts instead: there His righteous acts are retold.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Judges 5:11",
+        "words": "There they shall recount",
+        "means": "Here the sentence already begun is dropped, and the thought takes a different turn"
+      },
+      "refs": [
+        "Judges 5:10"
+      ],
+      "original": {
+        "note": "In Hebrew the verse begins with miqqol, from the voice of, and gives that clause no verb. The words sham yetannu, there they recount, do not carry it straight on.",
+        "strong": [
+          "H6963",
+          "H8033",
+          "H8567"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the first clause has no verb and must be taken as an anacoluthon: we should expect to hear that the praise of the Lord's acts sounds forth, but the construction begun is relinquished and a different turn is given to the thought.",
+      "limit": "The verse is hard. The word for the singers is also read as archers, and the BSB joins the opening words to verse 10, as what the travelers are to ponder, so its English has no such break.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:11",
+          "quote": "The first clause, which has no verb ... must be connected with the following clause, and taken as an anakolouthon ... we should expect the continuation \"there is heard,\" or \"there sounds forth the praise of the acts of the Lord.\" Instead of that, the construction that was commenced is relinquished at יתנּוּ שׁם, and a different turn is given to the thought.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-5-16-irony",
       "kind": "figure",
       "form": "irony",
@@ -661,6 +983,33 @@
           "quote": "The question, Why satest thou, or remainedst thou sitting between the hurdles? i.e., in the comfortable repose of a shepherd's life, is an utterance of amazement; and the irony is very apparent in the next clause, to hear the bleating of the flocks, i.e., the piping of the shepherds, instead of the blast of the war-trumpets.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-16-wondering",
+      "kind": "figure",
+      "form": "wondering",
+      "ref": "Judges 5:16",
+      "strength": "some interpreters",
+      "short": "Deborah's question can be read as amazement",
+      "about": "Deborah does not simply state that Reuben stayed away from the battle. She asks why the tribe sat among the sheepfolds. The question can be read as a cry of amazement that Reuben remained in the comfortable rest of a shepherd's life.",
+      "figure": {
+        "name": "Thaumasmos, or wondering",
+        "ref": "Judges 5:16",
+        "words": "Why did you sit among the sheepfolds",
+        "means": "amazement that Reuben stayed in the comfortable rest of a shepherd's life"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the question why Reuben remained sitting between the hurdles, in the comfortable repose of a shepherd's life, an utterance of amazement, and finds irony in the next clause, where the shepherds' piping is heard instead of the war trumpets.",
+      "limit": "The amazement is in the opening question, which can also be heard as a rebuke to Reuben for staying away. The next words, about the whistling for the flocks, can be read as irony.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:16",
+          "quote": "The question, Why satest thou, or remainedst thou sitting between the hurdles? i.e., in the comfortable repose of a shepherd's life, is an utterance of amazement; and the irony is very apparent in the next clause, to hear the bleating of the flocks, i.e., the piping of the shepherds, instead of the blast of the war-trumpets.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -735,6 +1084,212 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/523/mode/1up",
           "quote": "“O my soul, thou wilt tread down strength”: i.e. , tread thou down ... or, R.V. ... “march on.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-24-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "Judges 5:24",
+      "strength": "widely agreed",
+      "short": "Deborah blesses Jael after the curse on Meroz",
+      "about": "The song has just told of the curse on Meroz, which did not come to help the LORD. Now it turns to bless Jael, who struck down Sisera, Israel's enemy, though she was only a sojourner in Israel. A woman whose place was the tent is blessed above other women for the service she did there.",
+      "refs": [
+        "Judges 5:23",
+        "Judges 5:26"
+      ],
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "Judges 5:24",
+        "words": "Most blessed among women",
+        "means": "Deborah's blessing on Jael for striking down Sisera, set against the curse on Meroz"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says the blessing pronounced here stands in strong contrast with the curse of Meroz. Joseph Benson says the prophetess passes from that curse to the blessing of Jael, for her signal service in taking off Sisera, though she was only a sojourner in Israel. Matthew Henry says Jael in the tent wins as rich a blessing as Barak in the field.",
+      "limit": "This tells only that the song blesses Jael for the service she did Israel. It does not weigh every part of how she did it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 5:24",
+          "quote": "The blessing here pronounced is in strong contrast with the curse of Meroz.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 5:24",
+          "quote": "This is a beautiful and striking transition, whereby the prophetess passes from the curse pronounced by the command of the angel on the Merozites to the blessing of Jael, on whom she passes the finest encomium, because, though only a sojourner in Israel, she had done them most signal service in taking off Sisera, their most inveterate enemy.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 5:24",
+          "quote": "Blessed shall she be above women in the tent. Note, Those whose lot is cast in the tent, in a very low and narrow sphere of activity, if they serve God in that according to their capacity, shall in no wise lose their reward. Jael in the tent wins as rich a blessing as Barak in the field.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-25-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Judges 5:25",
+      "strength": "some interpreters",
+      "short": "Sisera asks for water: the scene in Jael's tent",
+      "about": "The song tells how Jael received Sisera. He asks for water, she gives him milk, and she brings him curds in a magnificent bowl. The lines can be read as a picture, drawn in words, of how he was treated in her tent.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Judges 5:25",
+        "words": "In a magnificent bowl she brought him curds",
+        "means": "a picture of how Sisera was treated in Jael's tent"
+      },
+      "refs": [
+        "Judges 5:24",
+        "Judges 5:26-27"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown), in his remark at verse 24, where the song turns to Jael, speaks of a most graphic picture of the treatment of Sisera in her tent.",
+      "limit": "The scene does not end with this verse. The next two verses go on to Sisera's death.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 5:24-27",
+          "quote": "is a most graphic picture of the treatment of Sisera in the tent of Jael.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-26-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Judges 5:26",
+      "strength": "commonly held",
+      "short": "Jael's blows, in words that sound alike",
+      "about": "Deborah's song is full of words, set close together, that begin with the same sound. Here four Hebrew verbs that sound much alike tell how Jael killed Sisera, and two of them, “crushed” and “shattered”, open the same way. Their sound can be heard as an echo of the hammer.",
+      "figure": {
+        "name": "Homœopropheron",
+        "ref": "Judges 5:26",
+        "words": "struck Sisera and crushed his skull; she shattered and pierced",
+        "means": "Jael's deed told in four Hebrew verbs that sound alike, which can echo the blows of the hammer"
+      },
+      "original": {
+        "note": "In Hebrew the four verbs are halmah (struck), machaqah (crushed), machatsah (shattered) and chalfah (pierced). The second and third both begin with macha-.",
+        "strong": [
+          "H1986",
+          "H4277",
+          "H4272",
+          "H2498"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Homœopropheron; or, Alliteration, says the song of Deborah abounds with examples, which add great fire, force and beauty to the original, and sets out this verse in English words that begin alike. F. W. Farrar (Ellicott's Commentary) calls the verbs of this verse alliterative and says the sound echoes the sense, recalling the crashing blows of the hammer.",
+      "limit": "The likeness of sound is in the Hebrew; the English words do not keep it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:1-31",
+          "at": "Homœopropheron; or, Alliteration, pp. 170-175",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/170/mode/1up",
+          "quote": "The song of Deborah ... abounds with examples of Homœopropheron, which add great fire and force and beauty to the original. ... With her left hand she takes the tent-peg, With her right the heavy hammer, She swings it over Sisera, smites his head, Crashes through and transfixes his temples",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 5:26",
+          "quote": "The Hebrew is onomatopoetic, i.e., the sound echoes the sense, recalling the smashing and crashing blows of the hammer. The repetition of these terrible alliterative verbs, “hammered,” “shattered,” “battered,” “transfixed,”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-26-description-of-actions",
+      "kind": "figure",
+      "form": "description-of-actions",
+      "ref": "Judges 5:26",
+      "strength": "widely agreed",
+      "short": "Jael's deed told in vivid detail",
+      "about": "Deborah sings how Jael reached for the tent peg and the hammer and killed Sisera. The deed is described in vivid detail, with four verbs in a row: struck, crushed, shattered, pierced. The words may be crowded together to show how bold and great the deed was.",
+      "figure": {
+        "name": "Pragmatographia",
+        "ref": "Judges 5:26",
+        "words": "struck Sisera and crushed his skull; she shattered and pierced his temple",
+        "means": "a graphic picture of Jael's deed, with four verbs crowded together"
+      },
+      "original": {
+        "note": "In Hebrew the second half of the verse crowds four verbs together: halam, to hammer; machaq, to smite in pieces; machats, to smite or dash in pieces; chalaph, to pierce.",
+        "strong": [
+          "H1986",
+          "H4277",
+          "H4272",
+          "H2498"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the passage a most graphic picture of the treatment of Sisera in Jael's tent. Matthew Henry says the death stroke is curiously described, and pictures Jael hammering Sisera. C. F. Keil (Keil and Delitzsch) says the words are crowded together to depict the boldness and greatness of the deed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 5:24-27",
+          "quote": "a most graphic picture of the treatment of Sisera in the tent of Jael.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 5:26-27",
+          "quote": "She proved his mortal enemy, gave him his death's stroke: it is curiously described ... How great does Jael look, hammering Sisera, as it is in the margin, mauling that proud man who had been so long the terror of the mighty",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:26",
+          "quote": "For the purpose of depicting the boldness and greatness of the deed, the words are crowded together in the second hemistich: הלם, to hammer, or smite with the hammer; מחק, ἁπ. λεγ., to smite in pieces, smite through; מחץ, to smite or dash in pieces; חלף, to pierce or bore through.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-27-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Judges 5:27",
+      "strength": "commonly held",
+      "short": "“At her feet he collapsed, he fell,” said twice",
+      "about": "Deborah's song tells of Sisera's fall, and lays the same phrase down a second time before the verse's last words, “there he fell dead.” The repeating can be read as Deborah dwelling on the end of Israel's enemy, in joy and in love for her people.",
+      "figure": {
+        "name": "Epibole, or overlaid repetition",
+        "ref": "Judges 5:27",
+        "words": "At her feet he collapsed, he fell",
+        "means": "the same phrase laid down twice; Deborah may be dwelling on the fall of Israel's enemy"
+      },
+      "evidence": "E. W. Bullinger gives the verse as an example of Epibole, or overlaid repetition, the same phrase laid on like courses of bricks. Joseph Benson says Deborah dwells on every circumstance and repeats them, as it were, to enjoy the thought of them the longer, and that the whole verse shows her joy and her love for her country and people.",
+      "limit": "The note claims only the repeated phrase; the missing “and” between the clauses is a separate figure.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:27",
+          "at": "Epibole; or, Overlaid Repetition, pp. 345-346",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/345/mode/1up",
+          "quote": "the same sentence or phrase is cast upon or laid upon (like layers or courses of bricks) several successive paragraphs. ... At her feet he bowed, he fell, he lay down: At her feet he bowed, he fell: where he bowed, there he fell down dead.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 5:27",
+          "quote": "The whole verse is greatly expressive of the joy of Deborah on this occasion, and shows, in a strong light, her love for her country and people. She dwells on every circumstance with seeming pleasure; she repeats them, as it were, to enjoy the idea and contemplation of them the longer.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -847,6 +1402,56 @@
       ]
     },
     {
+      "id": "judges-5-31-epiphonema",
+      "kind": "figure",
+      "form": "epiphonema",
+      "ref": "Judges 5:31",
+      "strength": "widely agreed",
+      "short": "“So may all Your enemies perish”: a closing cry",
+      "about": "Deborah ends her song with a cry to the LORD: “So may all Your enemies perish, O LORD!” The word “so” points back to Sisera and his warriors. She prays that all God's enemies will fall in the same way, and that those who love Him will shine like the sun.",
+      "figure": {
+        "name": "Epiphonema",
+        "ref": "Judges 5:31",
+        "words": "So may all Your enemies perish, O LORD!",
+        "means": "the cry that ends the song: a prayer that all God's enemies will fall just as Sisera and his warriors did"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epiphonema, an exclamation at the conclusion of a sentence. C. F. Keil (Keil and Delitzsch) says it forms the conclusion of the song, and that “so” means just as Sisera and his warriors. Matthew Henry says Deborah concludes with a prayer to God. Robert Jamieson (Jamieson, Fausset and Brown) says the ode concludes with a wish.",
+      "limit": "The wish goes on in the next line for those who love God, and a line of history follows the song. The prayer is against God's enemies as such; our own enemies are to be prayed for.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:31",
+          "at": "Epiphonema; or, Exclamation: Addition of Conclusion by way of Exclamation, p. 464",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/464/mode/1up",
+          "quote": "an exclamation at the conclusion of a sentence. ... “So let all thine enemies perish, O Lord.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:31",
+          "quote": "So shall all Thine enemies perish, O Jehovah! ... This forms the conclusion of the song. ... so, refers to the whole of the song: just in the same manner as Sisera and his warriors.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 5:31",
+          "quote": "She concludes all with a prayer to God, 1. For the destruction of all his foes: \"So, so shamefully, so miserably, let all thy enemies perish, O Lord ... Though our enemies are to be prayed for, God's enemies, as such, are to be prayed against",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Judges 5:31",
+          "quote": "The ode concludes with a wish in keeping with the pious and patriotic character of the prophetess.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-6-11-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -931,6 +1536,36 @@
       ]
     },
     {
+      "id": "judges-6-24-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Judges 6:24",
+      "strength": "some interpreters",
+      "short": "Gideon's altar may be told ahead of its time",
+      "about": "The verse says Gideon built an altar and called it The LORD Is Peace. That same night the LORD tells him to build an altar (Judges 6:26). The two may be one and the same. If so, verse 24 speaks of the altar as already built before the story comes to the command to build it.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Judges 6:24",
+        "words": "built an altar",
+        "means": "an altar that is likely the one commanded in verse 26, spoken of here ahead of time"
+      },
+      "refs": [
+        "Judges 6:25-26"
+      ],
+      "evidence": "Adam Clarke thinks it likely that this is the altar mentioned in Judges 6:26, and that it is spoken of here merely by anticipation.",
+      "limit": "This is one reading only. The verses can also be read as two altars: one built at once in memory of the LORD's words of peace, and another for the burnt offering.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 6:24",
+          "quote": "It is likely that this is the altar which is mentioned in Jdg 6:26 , and is spoken of here merely by anticipation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-6-25-type",
       "kind": "figure",
       "form": "type",
@@ -957,6 +1592,228 @@
           "source": "henry",
           "on": "Judges 6:25-27",
           "quote": "Sin, the cause, must be taken away, else how should the trouble, which was but the effect, come to an end? ... He that was to command the Israel of God must be subject to the God of Israel, without disputing, and, as a type of Christ, must first save his people from their sins, and then save them from their enemies.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-6-39-under-estimating",
+      "kind": "figure",
+      "form": "under-estimating",
+      "ref": "Judges 6:39",
+      "strength": "some interpreters",
+      "short": "An apology that may soften Gideon's bold request",
+      "about": "God has just given Gideon the sign he asked for with the fleece. Now he asks for “one more test”, but first he says “Do not be angry with me”. This can be read as a humble apology, since so bold a request could look like distrust of God. Abraham spoke in much the same way (Genesis 18:32).",
+      "refs": [
+        "Genesis 18:32"
+      ],
+      "figure": {
+        "name": "Hypotimesis",
+        "ref": "Judges 6:39",
+        "words": "Do not be angry with me",
+        "means": "a humble apology that softens Gideon's bold request for a second sign"
+      },
+      "evidence": "Matthew Henry says Gideon repeated his request for a second sign with a very humble apology, because it looked so like distrust of God and dissatisfaction with His assurances. He took the boldness to ask, yet with fear and trembling, and Abraham had given him an example of this.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 6:39",
+          "quote": "when he repeated his request for a second sign ... he did it with a very humble apology, deprecating God's displeasure, because it looked so like a peevish humoursome distrust of God and dissatisfaction with the many assurances he had already given him ... Though he took the boldness to ask another sign, yet he did it with such fear and trembling ... Abraham had given him an example of this",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-7-12-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Judges 7:12",
+      "strength": "some interpreters",
+      "short": "The enemy camp, settled in the valley like locusts",
+      "about": "Before Gideon hears the dream, the verse shows the camp he has come to: people settled in the valley like a swarm of locusts, and camels past counting. It can be read as a picture in words of a great camp at rest, with its camels lying all around.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Judges 7:12",
+        "words": "settled in the valley like a swarm of locusts",
+        "means": "the enemy's camp at rest in the valley, with countless camels stretched round about it"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the verse a most graphic description of an Arab encampment, and says the people lay wrapt in sleep, or resting from their day's plunder, while their innumerable camels were stretched round about them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 7:12",
+          "quote": "lay along in the valley like grasshoppers for multitude; and their camels were without number--a most graphic description of an Arab encampment. They lay wrapt in sleep, or resting from their day's plunder, while their innumerable camels were stretched round about them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-7-13-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Judges 7:13",
+      "strength": "some interpreters",
+      "short": "Back to Gideon, after a look at the enemy camp",
+      "about": "Verse 11 brings Gideon down to the camp. Verse 12 breaks off to say how many the enemy and their camels were. Here the story can be read as coming back to Gideon and moving on: he arrives just as a man is telling his friend a dream.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Judges 7:13",
+        "words": "as Gideon arrived",
+        "means": "the story, broken off in verse 12 to describe the enemy, is taken up again and carried on"
+      },
+      "refs": [
+        "Judges 7:11-12"
+      ],
+      "original": {
+        "note": "In Hebrew the first word of the verse is vayyavo, “and he came”. This word can be read as taking up the story again.",
+        "strong": [
+          "H0935"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that with the first word of this verse, the Hebrew for he came, the thread of the narrative, broken off by the clause in verse 12, is resumed and carried further.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 7:13",
+          "quote": "With the word ויּבא in Jdg 7:13 , the thread of the narrative, which was broken off by the circumstantial clause in Jdg 7:12 , is resumed and carried further.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-7-25-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Judges 7:25",
+      "strength": "widely agreed",
+      "short": "Gideon’s crossing of the Jordan is told only later",
+      "about": "Ephraim’s men bring the heads of Oreb and Zeeb to Gideon “on the other side of the Jordan”, yet his crossing is not told until Judges 8:4. In order of time he crossed first, and the heads were brought to him after. It may be told this way to keep all that concerns Ephraim together.",
+      "refs": [
+        "Judges 8:4"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Judges 7:25",
+        "words": "on the other side of the Jordan",
+        "means": "Gideon had already crossed the river, though the crossing is told later, in 8:4"
+      },
+      "evidence": "F. W. Farrar (Ellicott's Commentary) says this notice is given by anticipation, since the crossing is not mentioned till 8:4. C. F. Keil (Keil and Delitzsch) says Gideon was already east of the river, and that this is given before the crossing but came after it. Joseph Benson says Gideon had crossed before, told only at 8:4 so that what concerned the Ephraimites might be related together.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Judges 7:25",
+          "quote": "To Gideon on the other side Jordan. — i.e. , beyond the Jordan ... This notice is given by anticipation, for Gideon’s crossing the Jordan is not mentioned till Jdg 8:4 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 7:25",
+          "quote": "the statement here is not that the Ephraimites brought the heads from the other side to Gideon on the west of the river, but that they brought them to Gideon when he was in the land to the east of the Jordan. ... It is true, this is given before the account of Gideon's crossing over the Jordan ( Jdg 8:4 ), but in order of time it did not take place till afterwards",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 8:4",
+          "quote": "Or rather, had passed over, for he went over Jordan before Oreb and Zeeb were taken; but this is not mentioned till now, that what concerned the Ephraimites might be related all together, without interruption.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Word for word the Hebrew says “from beyond” the Jordan. So it can also be taken to mean that the heads were brought to Gideon from across the river, and then the verse would not show that he had crossed."
+    },
+    {
+      "id": "judges-8-6-mocking",
+      "kind": "figure",
+      "form": "mocking",
+      "ref": "Judges 8:6",
+      "strength": "widely agreed",
+      "short": "Succoth's leaders taunt Gideon, who asks for bread",
+      "about": "Gideon, still chasing Zebah and Zalmunna, asks bread for his exhausted men. The leaders of Succoth ask if those two kings are already in his hands. The question is a jeer: they do not believe he will win. Gideon later says that they taunted him with these words (Judges 8:15).",
+      "refs": [
+        "Judges 8:4-5",
+        "Judges 8:15"
+      ],
+      "figure": {
+        "name": "Chleuasmos, or mocking",
+        "ref": "Judges 8:6",
+        "words": "Are the hands of Zebah and Zalmunna already in your possession",
+        "means": "a taunt: Gideon has not taken these kings, and the leaders do not believe he will"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) finds in the reply a bitter taunt that Gideon was counting on a victory they believed he would not gain. Joseph Benson says they tauntingly told him he had not yet got these kings into his hands. Matthew Henry says they bantered him, very willing to believe the remaining forces of Midian would be too hard for him.",
+      "limit": "The reply may not have been scorn alone: the leaders may also have dreaded the vengeance of the Midianites, who lived near them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 8:6",
+          "quote": "It was insolent because it implied a bitter taunt that Gideon was counting with confidence on a victory which they believed he would not gain; and it was time-serving, because living in the near neighborhood of the Midianite sheiks, they dreaded the future vengeance of those roving chiefs.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 8:6",
+          "quote": "Art thou so foolish as to think with thy three hundred faint and weary soldiers to conquer and destroy fifteen thousand men? Thus they make light of the advantage he had gained, and tauntingly tell him, that he had not yet got these kings into his hands",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 8:6",
+          "quote": "they refused to answer the just demands of him whom God had raised up to save them, affronted him, bantered him, despised the success he had already been honoured with ... and were very willing to believe that the remaining forces of Midian ... would be too hard for him: Are the hands of Zebah and Zalmunna now in thy hand?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-8-21-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Judges 8:21",
+      "strength": "widely agreed",
+      "short": "Two kings pay with their lives for lives they took",
+      "about": "Zebah and Zalmunna had killed Gideon's brothers at Tabor. Gideon tells them that if they had let those men live, he would not kill them. Then he puts both kings to death. What they did to his brothers comes back on them: their own lives for the lives they took.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Judges 8:21",
+        "words": "killed Zebah and Zalmunna",
+        "means": "they had killed Gideon's brothers, and now they pay for it with their own lives"
+      },
+      "refs": [
+        "Judges 8:18-19"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Gideon repaid the kings according to their doings: they had put his brothers to death, and he made them atone with their own lives by strict jus talionis, the law of like for like. By that law, says F. W. Farrar (Ellicott's Commentary), Gideon would hold himself justified in killing them. Matthew Henry: he acts as avenger of blood, and their blood must be shed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 8:18-21",
+          "quote": "Gideon repaid the two kings of Midian, who had been taken prisoners, according to their doings ... these kings had put the brothers of Gideon to death, and apparently not in open fight; but they had murdered them in an unrighteous and cruel manner. And Gideon made them atone for this with their own lives, according to the strict jus talionis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 8:20",
+          "quote": "By the jus talionis. as well as by every other consideration of that time, Gideon, as the last survivor of all his kingly brothers, would hold himself justified in putting his captives to death.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 8:18-21",
+          "quote": "Being found guilty of this murder by their own confession, Gideon ... chooses rather to put on the character of an avenger of blood, as next of kin to the persons slain ... the voice of his brethren's blood cries, cries to him, now it is in the power of his hand to avenge it, and therefore there is no remedy—by him must their blood be shed",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -1016,6 +1873,80 @@
       ]
     },
     {
+      "id": "judges-9-8-fable",
+      "kind": "figure",
+      "form": "fable",
+      "ref": "Judges 9:8-15",
+      "refs": [
+        "Judges 9:16-20"
+      ],
+      "strength": "widely agreed",
+      "short": "Jotham's talking trees: a story with a lesson",
+      "about": "Jotham tells a made-up story in which trees talk and look for a king. The fruitful trees refuse, and the worthless thornbush accepts, with a threat of fire. The lesson can be read as a warning: worthless people are quick to take power, and they bring harm on the people they rule.",
+      "figure": {
+        "name": "Apologue",
+        "ref": "Judges 9:8",
+        "words": "They said to the olive tree",
+        "means": "trees talking like people, in a story made up to teach a lesson about giving power to a worthless man"
+      },
+      "evidence": "Adam Clarke, Joseph Benson and C. F. Keil (Keil and Delitzsch) call it a fable. Clarke's moral: weak, worthless and wicked men thrust themselves into power and bring ruin on themselves and their people. Benson: by the bramble Jotham shows the Shechemites what a worthless choice they had made. Keil: the briar is a simile for a worthless man, who can harm even the mightiest.",
+      "limit": "The trees talk only in Jotham's story. Jotham himself then applies it to Shechem and Abimelech (9:16-20).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 9:8-15",
+          "quote": "The condensed moral of the whole fable is this: Weak, worthless, and wicked men, will ever be foremost to thrust themselves into power; and, in the end, to bring ruin upon themselves, and on the unhappy people over whom they preside.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 9:8-15",
+          "quote": "By this fable Jotham signified to the Shechemites that the most worthy men in Israel, figured by the olive, the fig-tree, and the vine ... had not aimed at kingly dominion over them ... By the bramble, the most worthless of shrubs, accepting the offer of the trees to be their king ... he shows what a worthless choice they had made.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:8-15",
+          "quote": "he uttered aloud a fable of the trees which wanted to anoint a king over them ... The briar, which has nothing but thorns upon it ... is an admirable simile for a worthless man, who can do nothing but harm. ... The most insignificant and most worthless man can be the cause of harm to the mightiest and most distinguished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-15-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Judges 9:15",
+      "strength": "some interpreters",
+      "short": "“Fire” from a thornbush that fire soon burns up",
+      "about": "The thornbush threatens fire that will burn up cedars. This can be read as a strained use of words: a low thornbush cannot burn up others, for the smallest fire soon turns it to ash. The thornbush is Abimelech (verse 20), and its fire may stand for the ruin and bloodshed of his reign.",
+      "refs": [
+        "Judges 9:20"
+      ],
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Judges 9:15",
+        "words": "fire come out of the thornbush",
+        "means": "a strained picture of fire, which may stand for the desolation and blood of Abimelech's reign"
+      },
+      "evidence": "Adam Clarke calls the words a strong catachresis: the bramble is so far from being able to consume others that the smallest fire reduces it to ashes. He says Abimelech was the bramble and the cedars were the nobles and people of Israel, and that desolation and blood would mark the whole of his reign.",
+      "limit": "The picture can also be taken as a fitting one, since even a worthless thornbush can kindle a blaze that burns tall cedars to the ground.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 9:15",
+          "quote": "Let fire come out of the bramble - A strong catachresis. The bramble was ... so far from being able to consume others, that the smallest fire will reduce it to ashes ... Abimelech was the bramble; and the cedars of Lebanon, all the nobles and people of Israel. ... If, therefore, they took him for their king, they might rest assured that desolation and blood would mark the whole of his reign.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-9-15-irony",
       "kind": "figure",
       "form": "irony",
@@ -1049,6 +1980,371 @@
           "quote": "The mean leaves and bristling thorns of the rhamnus could afford no shadow to speak of, and even such as they could afford would be dangerous; but the fable is full of fine and biting irony.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-15-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Judges 9:15",
+      "refs": [
+        "Judges 9:16-20"
+      ],
+      "strength": "widely agreed",
+      "short": "The thornbush threatens the trees with fire",
+      "about": "In Jotham's story the thornbush offers the trees its shade, then threatens them: if they are not sincere, fire will come out of it and burn up the cedars. The threat can picture the cruel temper of Abimelech, the new king, who would destroy the people of Shechem if he found them unfaithful.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Judges 9:15",
+        "words": "may fire come out of the thornbush",
+        "means": "a threat to destroy the trees if they are not true to their new king"
+      },
+      "evidence": "Matthew Henry says the bramble threatens with as much confidence as he promises. F. W. Farrar (Ellicott's Commentary) says it has dangerous threats, to discourage any withdrawal of the offer, and thinks them the counterpart of threats used by Abimelech. Joseph Benson says the bramble's threat seems to show Abimelech's cruel temper: he would destroy the Shechemites if unfaithful.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 9:15",
+          "quote": "Yet he threatens with as much confidence as he promises: If you be not faithful, let fire come out of the bramble (a very unlikely thing to emit fire) and devour the cedars of Lebanon",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 9:15",
+          "quote": "The bramble is not only eager to be king, but has spiteful and dangerous threats — the counterpart of those, doubtless, which had been used by Abimelech — to discourage any withdrawal of the offer.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 9:15",
+          "quote": "the threat of the bramble seems to indicate the cruelty of Abimelech's temper, that he would destroy the Shechemites, if he found them unfaithful.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-19-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "Judges 9:19",
+      "strength": "some interpreters",
+      "short": "Jotham may be taking up his first words again",
+      "about": "Jotham began, “if you have acted faithfully and honestly in making Abimelech king.” Then he broke off to recall what his father did for them and how they killed his father's sons. This verse can be read as taking up those first words again, so that he can finish: then rejoice in Abimelech.",
+      "figure": {
+        "name": "Epanalepsis, or resumption",
+        "ref": "Judges 9:19",
+        "words": "if you have acted faithfully and honestly",
+        "means": "the opening words of verse 16, taken up again so that the sentence can be finished"
+      },
+      "refs": [
+        "Judges 9:16-18"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the first half of this long sentence is so extended by the explanations put in at verses 17 and 18 that its beginning in verse 16 is taken up again in verse 19, so that the conclusion can be attached.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:16-20",
+          "quote": "These verses form a long period, the first half of which is so extended by the insertion of parentheses introduced as explanations ( Jdg 9:17 , Jdg 9:18 ), that the commencement of it ( Jdg 9:16 ) is taken up again in Jdg 9:19 for the purpose of attaching the apodosis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-24-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Judges 9:24",
+      "strength": "some interpreters",
+      "short": "The sentence may turn to God as the avenger",
+      "about": "The verse says why God set Abimelech and Shechem at odds: to punish the murder of the seventy. In the Hebrew the sentence can be read as changing course. It starts with the crime, which is to come on them; then someone is to lay the blood on the guilty, and that someone would be God Himself.",
+      "refs": [
+        "Judges 9:23"
+      ],
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Judges 9:24",
+        "words": "their blood be avenged",
+        "means": "where the sentence may change course, from the crime that is to come to God, who lays the blood on the guilty"
+      },
+      "original": {
+        "note": "In Hebrew the crime (chamas) is what is to come (bo), but the next verb, to lay (sum), needs someone who lays the blood (dam).",
+        "strong": [
+          "H2555",
+          "H0935",
+          "H7760",
+          "H1818"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb to lay brings an anacoluthon into the construction: it presupposes God as its subject and the blood as its object, while the wickedness is the subject of the verb to come. He gives the sense as: that the wickedness might come, and that God might lay the blood on Abimelech and on the lords of Shechem.",
+      "limit": "The BSB smooths the sentence; the change of course is seen in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:24",
+          "quote": "The introduction of לשׂוּם, however, brings an anakolouthon into the construction, since the transitive שׂוּם presupposes Elohim as the subject and דּמם as the object, whereas the parallel חמס is the subject to the intransitive לבוא: that the wickedness might come, and that God might lay the blood not only upon Abimelech, the author of the crime, but also upon the lords of Shechem",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-28-animated-dialogue",
+      "kind": "figure",
+      "form": "animated-dialogue",
+      "ref": "Judges 9:28",
+      "refs": [
+        "Judges 8:35"
+      ],
+      "strength": "some interpreters",
+      "short": "Gaal may be answering his own two questions",
+      "about": "Gaal urges Shechem to revolt. He asks, “Who is Abimelech, and who is Shechem, that we should serve him?” This may be scorn for both, and he can be read as answering himself: Abimelech is the son of Jerubbaal (Gideon), and Zebul is his officer. So he argues that Shechem should not serve Abimelech.",
+      "figure": {
+        "name": "Dianœa, or animated dialogue",
+        "ref": "Judges 9:28",
+        "words": "Is he not the son of Jerubbaal, and is not Zebul his officer?",
+        "means": "Gaal's own answer to the two questions he has just asked"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Gaal is calling Shechem to revolt, that both his questions express disparagement and contempt, and that he answers them himself: Abimelech is contemptible to him as a son of Jerubbaal, and what he means by the question about Shechem may be gathered from the answer about Zebul.",
+      "limit": "These are Gaal's words, spoken to stir up a revolt. The note does not say that his scorn was right.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:28-29",
+          "quote": "At this feast Gaal called upon the Shechemites to revolt from Abimelech. ... in both instances it must be expressive of disparagement and contempt ... and (2) that Gaal answers his own questions. Abimelech was regarded by him as contemptible ... because he was a son of Jerubbaal ... So also the meaning of the question, Who is Shechem? may be gathered from the answer, \"and Zebul his officer.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-28-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Judges 9:28",
+      "strength": "widely agreed",
+      "short": "“Who is Abimelech”: a sneer, not a real question",
+      "about": "Gaal asks the people of Shechem, “Who is Abimelech, and who is Shechem, that we should serve him?” The question does not ask for facts. It scorns Abimelech as a man not worth serving. Gaal then holds it against him that he is the son of Jerubbaal, who had torn down Baal's altar.",
+      "refs": [
+        "Judges 6:32"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Judges 9:28",
+        "words": "Who is Abimelech",
+        "means": "a scornful question: Abimelech is contemptible and unworthy to rule them"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says “who is” must express disparagement and contempt both times. F. W. Farrar (Ellicott's Commentary) calls the question obviously contemptuous. Matthew Henry says Gaal speaks scornfully of Abimelech and of his father. Joseph Benson explains it: what is he but a man every way unworthy to govern you?",
+      "limit": "“Who is Shechem” is read in different ways: as scorn for the city too, or as a second, disdainful name for Abimelech himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:28-29",
+          "quote": "מי (who is?) in this double question cannot possibly be used in two different and altogether opposite senses ... but that in both instances it must be expressive of disparagement and contempt ... Abimelech was regarded by him as contemptible ... because he was a son of Jerubbaal, a son of the man who destroyed the altar of Baal",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 9:28",
+          "quote": "This is obviously contemptuous, like “Who is David? and who is the son of Jesse?” in 1Sa 25:10 ... the Baal-fighter’s son has no claim on Baal-worshippers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 9:22-49",
+          "quote": "They loved to hear that impudent upstart speak scornfully, (1.) Of Abimelech, though calling him in disdain Shechem, or a Shechemite, he reflected upon their own city. (2.) Of his good father likewise, Gideon: Is not he the son of Jerubbaal?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 9:28",
+          "quote": "What is he but a base-born person, a cruel tyrant, and one every way unworthy to govern you? ... Of Jerubbaal Of Gideon, a person famous only by his fierceness against that Baal which you justly honour and reverence, whose altar he overthrew",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-36-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Judges 9:36",
+      "strength": "widely agreed",
+      "short": "Gaal tells the very man who sent for the troops",
+      "about": "Gaal sees men coming and tells Zebul, who says they are only shadows. The reader has just been told what Gaal has not: Zebul had sent secretly to Abimelech and told him to lie in wait by night. Gaal is speaking to the very man who sent for these troops, and Zebul’s answer is meant to deceive him.",
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Judges 9:36",
+        "words": "people are coming down from the mountains",
+        "means": "Gaal tells this to Zebul, not knowing that Zebul himself had sent for these men"
+      },
+      "refs": [
+        "Judges 9:30-34"
+      ],
+      "evidence": "Matthew Henry says Gaal spoke to Zebul little thinking that he had sent for these forces and was now expecting them. Joseph Benson says Gaal supposed Abimelech to be far off, while Zebul hid his anger and pretended to go along with him. C. F. Keil (Keil and Delitzsch) says Zebul had called Abimelech to come by night, and answered Gaal so as to deceive him and make him feel quite secure.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 9:36",
+          "quote": "Gaal discovers them ... takes notice of their approach to Zebul that was standing with him, little thinking that he had sent for them and was now expecting them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 9:35-36",
+          "quote": "Gaal went out and stood To put his army in order, and to conduct them against Abimelech, whom he supposed to be at a great distance. He said to Zebul Who concealed the anger which he had conceived, ( Jdg 9:30 ,) and pretended compliance with him in this expedition, that he might draw him forth into the field",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:30-36",
+          "quote": "This rebellious speech of Gaal was reported to Abimelech by the town-prefect Zebul ... he called upon Abimelech to draw near, with the people that he had with him, during the night, and to lie in wait in the field ... Zebul replied, for the purpose of deceiving him and making him feel quite secure",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-38-raillery",
+      "kind": "figure",
+      "form": "raillery",
+      "ref": "Judges 9:38",
+      "strength": "commonly held",
+      "short": "Zebul throws Gaal's boast back in his face",
+      "about": "Gaal had scorned Abimelech and boasted that he would remove him (Judges 9:28-29). Now Abimelech's men are coming, and Zebul mocks Gaal with his own words and dares him to go out and fight. The taunt strips the boast bare, and may show that Gaal is now afraid.",
+      "refs": [
+        "Judges 9:28-29"
+      ],
+      "figure": {
+        "name": "Diasyrmos, or raillery",
+        "ref": "Judges 9:38",
+        "words": "Where is your gloating now?",
+        "means": "a taunt that throws Gaal's brags against Abimelech back at him"
+      },
+      "original": {
+        "note": "In Hebrew the question asks where Gaal's mouth (peh) is now: his mouth stands for his boasting.",
+        "strong": [
+          "H6310"
+        ]
+      },
+      "evidence": "Matthew Henry says Zebul bantered Gaal, upbraiding him with what he had said a day or two before in contempt of Abimelech, and dared him to go out and fight after his bravado. Matthew Poole explains the mouth as Gaal's brags, and gives the sense that he now betrays his fears and must show himself a man.",
+      "limit": "The question can also be heard as a protest against Gaal's past rashness rather than as mockery.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 9:38",
+          "quote": "then Zebul took another way to banter him, upbraiding him with what he had said but a day or two before, in contempt of Abimelech ... Gaal had, in a bravado, challenged Abimelech to increase his army and come out; but now Zebul, in Abimelech's name, challenges him: Go out, and fight with them, if thou darest.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Judges 9:38",
+          "quote": "Thy mouth, i.e. thy brags. Now thou betrayest thy fears; and therefore now show thyself a man, and fight valiantly for thyself and people.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/judges/9.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-45-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "Judges 9:45",
+      "strength": "widely agreed",
+      "short": "Salt on the ruins: a sign of lasting desolation",
+      "about": "Abimelech captures Shechem, kills its people, tears the city down and sows salt over it. The salt was a sign of what he wanted for the place: that it should lie desolate for good. His wish did not hold, for Shechem was later built up again.",
+      "figure": {
+        "name": "Symbol",
+        "ref": "Judges 9:45",
+        "words": "sowed it with salt",
+        "means": "the city was to lie desolate for good"
+      },
+      "refs": [
+        "1 Kings 12:25",
+        "Psalm 107:34"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls it a symbolical act: the city was to be a barren salt desert for ever. Lord Arthur Hervey (Barnes' Notes) says it expressed Abimelech's hatred, salt being the emblem of barrenness. Matthew Henry: a token of his desire for a perpetual desolation, though the city was rebuilt. Adam Clarke: an emblem of perpetuity, a token that he wished this desolation eternal.",
+      "limit": "The verse does not say what the salt meant. On one reading it stands for barren ground, as in Psalm 107:34, where fruitful land is turned to salt. On another it stands for what lasts, so that the ruin would never be forgotten.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:45",
+          "quote": "Strewing the ruined city with salt, which only occurs here, was a symbolical act, signifying that the city was to be turned for ever into a barren salt desert. Salt ground is a barren desert",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Judges 9:45",
+          "quote": "Sowed it with salt - Expressing by this action his hatred, and his wish, that when utterly destroyed as a city, it might not even be a fruitful field. Salt is the emblem of barrenness",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 9:45",
+          "quote": "in token of his desire that it might be a perpetual desolation, sowed it with salt, that it might remain a lasting monument of the punishment of perfidiousness. Yet Abimelech prevailed not to make its desolations perpetual; for it was afterwards rebuilt",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Judges 9:45",
+          "quote": "The salt was not designed to render it barren, as some have imagined ... but as salt is an emblem of incorruption and perpetuity, it was no doubt designed to perpetuate the memorial of this transaction, and as a token that he wished this desolation to be eternal.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-10-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Judges 10:11-12",
+      "strength": "some interpreters",
+      "short": "The LORD's list of rescues may change course",
+      "about": "The LORD reminds Israel of His grace: enemy after enemy He saved them from. In the Hebrew the sentence can be read as starting with a list of those He rescued them from, then leaving it to tell how other enemies oppressed them and they cried out. Only then comes the word that He saved them.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Judges 10:12",
+        "words": "Sidonians, Amalekites, and Maonites oppressed you",
+        "means": "the list of those God saved them from is dropped here, and the saving is told afterwards, at the end"
+      },
+      "original": {
+        "note": "In Hebrew the first four enemies each have “from” (min) before them, but no verb of saving yet. The Sidonians come in without it, among those who oppressed (lachats), and saved (yasha) stands in the last clause.",
+        "strong": [
+          "H4480",
+          "H3905",
+          "H3467"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Lord first reminded them of the manifestations of His grace, and that there is an anacoluthon in the words of God: the construction begun with from Egypt is dropped at the Sidonians in verse 12, and the verb for saving, which answers to the beginning, is brought up afterwards.",
+      "limit": "The BSB smooths the words into one question; the change of course is seen in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 10:11-12",
+          "quote": "the Lord first of all reminded them of the manifestations of His grace ... There is an anakolouthon in the words of God. The construction which is commenced with ממּצרים is dropped at וגו וצידונים in Jdg 10:12 ; and the verb הושׁעתּי, which answers to the beginning of the clause, is brought up afterwards in the form of an apodosis with אתכם ואושׁיעה.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1190,6 +2486,97 @@
       ]
     },
     {
+      "id": "judges-11-4-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Judges 11:4",
+      "strength": "commonly held",
+      "short": "Back to the war with Ammon, once we know Jephthah",
+      "about": "Judges 10:17 has the Ammonites camped in Gilead. The story then turns aside to tell who Jephthah was and how his brothers drove him out. Here it comes back to the war with Ammon, for which the elders of Gilead now go to get Jephthah.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Judges 11:4",
+        "words": "the Ammonites fought against Israel",
+        "means": "the account of the war with Ammon, left at Judges 10:17, is taken up again"
+      },
+      "refs": [
+        "Judges 10:17",
+        "Judges 11:1-3",
+        "Judges 11:5-6"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says that, having prepared the way by introducing Jephthah, the sacred historian here resumes the thread of his narrative from Judges 10:17. C. F. Keil (Keil and Delitzsch) says the account of the war mentioned in Judges 10:17 is resumed here, and its progress under Jephthah then more fully described.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 11:4",
+          "quote": "Having prepared the way by the introduction of Jephthah, the sacred historian here resumes the thread of his narrative from Jdg 10:17 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 11:4",
+          "quote": "In Jdg 11:4 the account of the war between the Ammonites and Israel, which is mentioned in Jdg 10:17 , is resumed, and its progress under Jephthah is then more fully described.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-11-17-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Judges 11:17",
+      "strength": "widely agreed",
+      "short": "Moab also refused Israel: a detail first told here",
+      "about": "Jephthah tells how Israel asked the king of Edom for passage and was refused, as Numbers 20:14-21 records. Then he adds what the books of Moses do not mention: Israel asked the king of Moab too, and he also said no. It is part of his proof that Israel took no land from Moab (Judges 11:15).",
+      "refs": [
+        "Numbers 20:14-21",
+        "Judges 11:15",
+        "Deuteronomy 2:9"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Judges 11:17",
+        "words": "They also sent messengers to the king of Moab",
+        "means": "a request to Moab that the books of Moses do not mention"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the embassy to Moab is not mentioned in the Pentateuch, as it had no direct bearing on Israel's further course. Lord Arthur Hervey (Barnes' Notes) says no mention is made of it there. F. W. Farrar (Ellicott's Commentary) says it is not recorded there. Joseph Benson says we do not read of it, but the command not to distress Moab probably hints at some refusal.",
+      "limit": "The two accounts agree. The books of Moses may pass over this message because it did not change the way Israel went. God's command not to harass the Moabites (Deuteronomy 2:9) may hint that Moab had refused Israel something.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 11:17",
+          "quote": "They also sent to the king of Moab, who sent back a similar refusal. The embassy to the king of Moab is not mentioned in the Pentateuch, as it had no direct bearing upon the further course of the Israelites",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Judges 11:17",
+          "quote": "No mention is made of this embassy to Moab in the Pentateuch.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 11:17",
+          "quote": "Unto the king of Moab. — This is not recorded in the Pentateuch, but the Israelites did not enter the territory of Moab",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 11:17",
+          "quote": "We do not read of such a message sent to the Moabites; but when the Israelites came from Ezion-geber into the wilderness of Moab, we find a command of God given to them not to distress the Moabites, nor contend with them in battle. This intimates there was some occasion for such a command, which was probably their refusing to grant them some common civility.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-11-34-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1224,6 +2611,63 @@
           "source": "ellicott",
           "on": "Judges 11:34",
           "quote": "The “beside her” is, literally, beside him; but this is only ... a Hebrew idiom, which is also found in Zec 8:10 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-12-4-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Judges 12:4",
+      "strength": "widely agreed",
+      "short": "“Fugitives”: Ephraim's scornful name for Gilead",
+      "about": "The men of Ephraim call the Gileadites “fugitives in Ephraim.” It is an insult: it treats them as runaways, the outcasts of their own people. The verse gives it as the reason Gilead struck Ephraim down. In the next verse it is Ephraim's men who are the fugitives.",
+      "refs": [
+        "Judges 12:5"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Judges 12:4",
+        "words": "fugitives",
+        "means": "runaways and outcasts, the refuse of their own people"
+      },
+      "original": {
+        "note": "In Hebrew the word for “fugitives” is palit, the same word used in the next verse for the men of Ephraim who fled.",
+        "strong": [
+          "H6412"
+        ]
+      },
+      "evidence": "Matthew Henry says it was said in scorn, and that the same Hebrew word is then used of Ephraim's men who fled. Robert Jamieson (Jamieson, Fausset and Brown) speaks of insulting sneers that they were outcasts. C. F. Keil (Keil and Delitzsch) calls it a contemptuous speech, though the words are obscure. Joseph Benson calls it a contemptuous expression, meant to provoke.",
+      "limit": "The wording is hard and its meaning not certain. The words can also be read as Gilead's own, said of Ephraim's fugitives.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 12:1-7",
+          "quote": "They said in scorn, \"You Gileadites that dwell here on the other side Jordan are but fugitives of Ephraim, the scum and dregs of the tribes of Joseph ... in the Hebrew the same word ... is used of the Ephraimites that escaped, or that fled, which they had used in scorn of the Gileadites, calling them fugitives.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Judges 12:4",
+          "quote": "The remonstrances of Jephthah, though reasonable and temperate, were not only ineffectual, but followed by insulting sneers that the Gileadites were reckoned both by the western Manassites and Ephraimites as outcasts--the scum and refuse of their common stock.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 12:4",
+          "quote": "The meaning of these obscure words is probably the following: Ye Gileadites are a mob gathered together from Ephraimites that have run away ... This contemptuous speech did not apply to the tribes of Reuben and Gad as such, but simply to the warriors whom Jephthah had gathered together out of Gilead.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 12:4",
+          "quote": "Ye Gileadites are fugitives of Ephraim A contemptuous expression, designed to provoke and kindle wrath. ... These they opprobriously call fugitives , that is, such as had deserted their brethren of Ephraim and Manasseh, planted themselves beyond Jordan, at a distance from their brethren",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -1353,6 +2797,51 @@
       ]
     },
     {
+      "id": "judges-13-16-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Judges 13:16",
+      "strength": "widely agreed",
+      "short": "Manoah does not know who his guest is",
+      "about": "Manoah offers his visitor a meal to show him respect. The reader has known since verse 3 that this is the angel of the LORD, but Manoah takes the visitor for a man, a prophet. Hiding it may have been a kindness, since he might have been too afraid to talk.",
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Judges 13:16",
+        "words": "Manoah did not know",
+        "means": "he takes the visitor for a man, while the reader knows it is the angel of the LORD"
+      },
+      "refs": [
+        "Judges 13:3",
+        "Judges 13:15",
+        "Judges 13:21"
+      ],
+      "evidence": "Joseph Benson says Manoah supposed the visitor to be a man and a prophet. Robert Jamieson (Jamieson, Fausset and Brown) says he imagined him to be not even an angel, but a prophet or merely human messenger. Matthew Henry says it was concealed from him in kindness that this was an angel, for had he known he would not have dared to talk with him as he did.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Judges 13:15-16",
+          "quote": "He supposed him to be a man and a prophet, to whom he would in this manner express his respect, as was usual to strangers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Judges 13:15-16",
+          "quote": "Manoah needed this instruction, for his purpose was to offer the prepared viands to him, not as the Lord, but as what he imagined him to be, not even an angel ( Jdg 13:16 ), but a prophet or merely human messenger.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 13:16",
+          "quote": "It was in kindness to him that while the angel was with him it was concealed from him that he was an angel; for, had he known it, it would have been such a terror to him that he durst not have conversed with him as he did",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-13-24-type",
       "kind": "figure",
       "form": "type",
@@ -1385,6 +2874,33 @@
           "on": "Judges 13:24-25",
           "quote": "His name, Samson, has been derived by some, from Shemesh, the sun ... A little sun, because the glory of, and a light to, his people Israel, a type of Christ, the Sun of righteousness.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-14-4-judgment",
+      "kind": "figure",
+      "form": "judgment",
+      "ref": "Judges 14:4",
+      "strength": "some interpreters",
+      "short": "The writer adds what Samson's parents did not know",
+      "about": "Samson's parents object to a Philistine wife. The writer of Judges then adds a remark: they did not know this was from the LORD. The remark can be read as showing what lay deeper: the LORD was seeking an occasion against the Philistines, and may have used this marriage plan to bring it about.",
+      "figure": {
+        "name": "Epicrisis",
+        "ref": "Judges 14:4",
+        "words": "this was from the LORD",
+        "means": "the LORD was behind the marriage plan, though Samson's parents did not know it"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the words the historian's remark on the resistance of Samson's parents. He says the Lord was about to destroy the Philistine power, and that the marriage scheme was doubtless suggested by the secret influence of the Spirit as the best way to bring this about.",
+      "limit": "The words about seeking an occasion can also be read of Samson. The BSB takes them of the LORD.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 14:4",
+          "quote": "the historian's remark in reference to the resistance of his parents: they \"knew not that it was of the Lord, that he sought an occasion against the Philistines\" ... The Lord, by a course of retributive proceedings, was about to destroy the Philistine power ... this marriage scheme was doubtless suggested by the secret influence of the Spirit as the best way of accomplishing the intended result.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1471,6 +2987,38 @@
       ]
     },
     {
+      "id": "judges-14-18-counter-question",
+      "kind": "figure",
+      "form": "counter-question",
+      "ref": "Judges 14:18",
+      "refs": [
+        "Judges 14:12-14"
+      ],
+      "strength": "some interpreters",
+      "short": "Samson's riddle is answered with a question",
+      "about": "Samson had set a riddle: “Out of the eater came something to eat, and out of the strong came something sweet” (14:14). The men of the city reply by asking: “What is sweeter than honey? And what is stronger than a lion?” It can be read as met by another question, with the answer inside it.",
+      "figure": {
+        "name": "Anteisagoge, or counter-question",
+        "ref": "Judges 14:18",
+        "words": "What is sweeter than honey? And what is stronger than a lion?",
+        "means": "the answer to Samson's riddle, given in the form of another question"
+      },
+      "evidence": "E. W. Bullinger, explaining Samson's riddle under the heading Ænigma; or, Dark Saying, says the answer is given in verse 18 in the form of another question, and there sends the reader to Anteisagoge, his name for a question answered by a question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 14:18",
+          "at": "Ænigma; or, Dark Saying, p. 773",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/773/mode/1up",
+          "quote": "The answer is given in verse 18, in the form of another question (See Anteisagoge) : “What is sweeter than honey? And what is stronger than a lion?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Samson's riddle asks to be solved (14:12-14), but it is worded as a statement and not as a question. The men's words can also be read simply as their answer to it."
+    },
+    {
       "id": "judges-14-18-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1495,6 +3043,50 @@
           "source": "keil-delitzsch",
           "on": "Judges 14:18-19",
           "quote": "But Samson saw through the whole thing, and replied, \"If ye had not ploughed with my heifer, ye had not hit upon (guessed) my riddle,\"-a proverbial saying, the meaning of which is perfectly clear. ... against his wife, who had betrayed his secret to her countrymen",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-15-9-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Judges 15:9",
+      "refs": [
+        "Judges 15:15-17"
+      ],
+      "strength": "commonly held",
+      "short": "Lehi is named here before Samson names it",
+      "about": "The Philistines deploy near Lehi. The name seems to be used here ahead of time: only in verse 17, after striking down a thousand men with a donkey's jawbone, does Samson name the place Ramath-lehi. The writer seems to call it already by the name his readers knew.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Judges 15:9",
+        "words": "Lehi",
+        "means": "a name the place seems to have received only later, from Samson's deed with the jawbone"
+      },
+      "original": {
+        "note": "In Hebrew the name Lehi is the word for a jaw, used of the donkey's jawbone in verses 15 to 17.",
+        "strong": [
+          "H3896",
+          "H3895"
+        ]
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says Lehi is so called by anticipation and points to verse 17. C. F. Keil (Keil and Delitzsch) gives the name as the word for a jaw, says Samson himself named the place, and says this seems to indicate that the name in verse 9 is used proleptically, the place first receiving it from his deed.",
+      "limit": "Verse 17 says that Samson named the place Ramath-lehi. That it was not called Lehi before that day is a reading; the verse does not say so.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 15:9",
+          "quote": "Lehi is so called by anticipation (see Jdg 15:17).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 15:9-17",
+          "quote": "Lechi (לחי, in pause לחי, i.e., a jaw), which ... received the name of Ramath-lechi from Samson himself ... This seems to indicate that the name Lechi in Jdg 15:9 is used proleptically, and that the place first received its name from this deed of Samson.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1634,6 +3226,49 @@
       ]
     },
     {
+      "id": "judges-16-23-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Judges 16:23",
+      "strength": "commonly held",
+      "short": "“They rejoiced”: in Hebrew, “and for joy”",
+      "about": "The Philistine lords gathered to offer a great sacrifice, and “rejoiced”. The Hebrew names a thing, joy, where we would expect an action: they came together for a sacrifice “and for joy”, that is, to rejoice.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for a verb",
+        "ref": "Judges 16:23",
+        "words": "rejoiced",
+        "means": "to rejoice, giving expression to their joy"
+      },
+      "original": {
+        "note": "In Hebrew the words are “and for joy”: simchah, “joy”, is the name of a thing and not a word for doing something.",
+        "strong": [
+          "H8057"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under his heading A Noun for a Verb, gives the words “to rejoice” literally as for a great rejoicing. C. F. Keil (Keil and Delitzsch) has “and for joy”, that is, to give expression to their joy, for a joyous festival.",
+      "limit": "The word can point to the rejoicing itself or to the joyful feast where it was shown.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 16:23",
+          "at": "Antimereia of the Noun, A Noun for a Verb, p. 496",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/496/mode/1up",
+          "quote": "“Then the lords of the Philistines gathered them together for to offer a great sacrifice unto Dagon their God, and to rejoice.” Lit., for a great rejoicing.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 16:23-24",
+          "quote": "\"And for joy,\" viz., to give expression to their joy, i.e., for a joyous festival.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-16-30-type",
       "kind": "figure",
       "form": "type",
@@ -1732,6 +3367,95 @@
       ]
     },
     {
+      "id": "judges-19-22-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Judges 19:22",
+      "strength": "widely agreed",
+      "short": "“Wicked men”: in Hebrew, “sons of worthlessness”",
+      "about": "The “wicked men” who surround the house are “sons of worthlessness” in the Hebrew. “Sons of” with the name of a quality tells what kind of men they are: worthless, wicked men.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "Judges 19:22",
+        "words": "wicked men",
+        "means": "worthless, wicked men"
+      },
+      "original": {
+        "note": "In Hebrew they are bene beliyaal, “sons of worthlessness”.",
+        "strong": [
+          "H1121",
+          "H1100"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under his heading A Noun (in regimen) for an Adjective, says that “son” with another noun tells a person's nature and character, as in “sons of Belial”, naughty men. F. W. Farrar (Ellicott's Commentary) explains “sons of worthlessness” as worthless fellows. C. F. Keil (Keil and Delitzsch) has worthless men, and takes the Hebrew words as one idea.",
+      "limit": "Some take the second Hebrew word, belial, as a name for the devil, and not as an ordinary word for worthlessness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 19:22",
+          "at": "Antimereia of the Noun, A Noun (in regimen) for an Adjective, pp. 503-504",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/503/mode/1up",
+          "quote": "The word “son,” when qualified by another noun, denotes the nature and character of the person or persons so named, and even their source and origin: e.g., “sons of Belial” (margin, naughty men).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 19:22",
+          "quote": "The word is not the name (as is supposed) of an evil spirit, but an ordinary noun, “sons of worthlessness,” i.e., “worthless fellows.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 19:22",
+          "quote": "some worthless men of the city surrounded the house ... because בליעל בני is regarded as one idea: people of worthless fellows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-19-29-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "Judges 19:29",
+      "strength": "commonly held",
+      "short": "Twelve pieces, to set the crime before all Israel",
+      "about": "The men of Gibeah had abused the Levite's concubine, and she died. He cut her body into twelve pieces and sent them through Israel. The act was a sign: it set the crime before the whole nation and called on the tribes to punish it. All who saw it said, “Think it over, take counsel, and speak up!”",
+      "figure": {
+        "name": "Symbol",
+        "ref": "Judges 19:29",
+        "words": "twelve pieces",
+        "means": "the crime done to her, set before the tribes so that they would punish it"
+      },
+      "refs": [
+        "Judges 19:30",
+        "Judges 20:5"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the sending of the pieces a symbolical act that placed the crime before the eyes of the whole nation, to summon it to punish the crime. Matthew Henry says one was sent to each tribe in the hope of moving some to join in punishing it, and that the Levite meant to represent the barbarous usage of his wife and to stir the tribes to his own passionate concern.",
+      "limit": "The verse tells what the Levite did. It does not say that he was right to do it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 19:29-30",
+          "quote": "Sending the dissected pieces of the corpse to the tribes was a symbolical act, by which the crime committed upon the murdered woman was placed before the eyes of the whole nation, to summon it to punish the crime",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 19:29",
+          "quote": "sending one to each tribe ... with the hope that some among them would be moved to join in punishing so great a villany ... the Levite designed hereby, not only to represent their barbarous usage of his wife ... but also to express his own passionate concern and thereby to excite the like in them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-20-1-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1760,6 +3484,68 @@
           "on": "Judges 20:1",
           "quote": "in the writer's time, from Dan to Beer-sheba was a proverbial expression for all Israel ... With the land of Gilead - Meaning all the trans-Jordanic tribes; mentioned particularly, both to show that the whole congregation of the children of Israel, in its widest meaning, took part in the council, and also because of Jabesh-Gilead",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-20-1-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Judges 20:1",
+      "strength": "commonly held",
+      "short": "“From Dan to Beersheba” means all Israel",
+      "about": "Dan lay in the north of the land and Beersheba in the south. To name the two is to name all Israel, and it was a common saying for the whole nation (as in 1 Samuel 3:20). Gilead, across the Jordan, is named as well, so that the tribes there are counted in.",
+      "refs": [
+        "1 Samuel 3:20"
+      ],
+      "figure": {
+        "name": "Merism",
+        "ref": "Judges 20:1",
+        "words": "from Dan to Beersheba",
+        "means": "all Israel, from the north of the land to the south"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) calls the phrase a proverbial expression for all Israel, with the land of Gilead meaning all the tribes across the Jordan. F. W. Farrar (Ellicott's Commentary) likens it to the saying that names John o' Groat's house and Land's End, the two ends of the land, for England and Scotland.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 20:1",
+          "quote": "in the writer's time, from Dan to Beer-sheba was a proverbial expression for all Israel ... With the land of Gilead - Meaning all the trans-Jordanic tribes; mentioned particularly, both to show that the whole congregation of the children of Israel, in its widest meaning, took part in the council",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 20:1",
+          "quote": "From Dan even to Beer-sheba. — This expression would be like “ from John o’ Groat’s house to Land’s End “for England and Scotland",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-20-7-common-cause",
+      "kind": "figure",
+      "form": "common-cause",
+      "ref": "Judges 20:7",
+      "strength": "some interpreters",
+      "short": "The Levite asks all Israel to judge the case",
+      "about": "The Levite has told the assembly about the crime at Gibeah. Now he puts the case to his hearers and asks for their verdict. He may also be leaning on what they share: they are “all you Israelites”, one people, likely to feel a wrong done among them.",
+      "figure": {
+        "name": "Anacœnosis, or common cause",
+        "ref": "Judges 20:7",
+        "words": "give your advice and verdict",
+        "means": "he asks his hearers, as members of one people, to judge what is to be done"
+      },
+      "evidence": "Matthew Henry says the Levite concludes with an appeal to the judgment of the court: they are of the same community, members of the same body, and therefore likely to feel its distempers, and so should give their advice and counsel on what is to be done.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 20:7",
+          "quote": "He concludes his declaration with an appeal to the judgment of the court ... you are of the same community, members of the same body, and therefore likely to feel from the distempers of it; you are children of Israel ... and therefore give your advice and counsel what is to be done.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1797,6 +3583,160 @@
           "quote": "Every one could sling stones at an hair breadth, and not miss; an hyperbolical expression, signifying that they could do this with great exactness. There are many parallel instances in historians of persons that could throw stones or shoot arrows with great certainty ... so as seldom or never to miss",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/judges/20.htm",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "judges-20-28-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Judges 20:28",
+      "strength": "widely agreed",
+      "short": "An early war, told near the end of Judges",
+      "about": "Israel's war with Benjamin is told near the end of Judges, after Samson's death. Yet the priest is Phinehas, Aaron's grandson, already grown in the days of Moses. So the war came long before Samson, probably not long after Joshua died. The account is true; it is only told out of its order in time.",
+      "refs": [
+        "Numbers 25:7",
+        "Judges 2:8",
+        "Judges 16:30"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Judges 20:28",
+        "words": "Phinehas son of Eleazar",
+        "means": "Aaron's grandson is still the priest, so this war came long before its place in the book"
+      },
+      "evidence": "Joseph Benson: Phinehas is named to show that the war came not in the order recorded, after Samson, but long before. E. W. Bullinger, under Hysterologia: it took place many years before, though recorded here, for Phinehas was high priest. F. W. Farrar (Ellicott): that he is still priest is a note of time, proving the story earlier than much already recorded.",
+      "limit": "The book gives no date for the war. Its time is worked out mainly from the priest's name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Judges 20:28",
+          "quote": "This is added to give us light respecting the time of this history, and to show, that this war did not take place in the order in which it is here recorded, after the death of Samson, but long before; probably not long after the death of Joshua.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 20:1-21:25",
+          "at": "Hysterologia; or, the First, Last, p. 706",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/706/mode/1up",
+          "quote": "These chapters describe the Benjamite war; which must have taken place many years before; indeed soon after Joshua’s death, though recorded here. For Phinehas, the grandson of Aaron, was high priest (chap. 20:28)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 20:28",
+          "quote": "The fact that the high priest is ... still the grandson of Aaron, who had shown such noble zeal in the desert ... an important note of time, and proves decisively that this narrative, like the last, is anterior to much that has been recorded",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-20-41-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Judges 20:41",
+      "strength": "some interpreters",
+      "short": "Israel turns: the battle story picks up again",
+      "about": "Verse 39 speaks of the men of Israel turning in the battle, then the story breaks off to tell how Benjamin struck some down, looked back and saw the city in smoke. Here the words about Israel turning come again, and the verse can be read as taking up the story where it was left.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Judges 20:41",
+        "words": "the men of Israel turned back on them",
+        "means": "the story, broken off in verse 39, is taken up again by repeating that the men of Israel turned"
+      },
+      "refs": [
+        "Judges 20:39-40"
+      ],
+      "original": {
+        "note": "In Hebrew the verb for “turned” is haphak, the same verb verse 39 uses of the men of Israel.",
+        "strong": [
+          "H2015"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that after the men of Israel turned in the battle there follows a long clause on what Benjamin had begun to do, and that in verse 41 the thread of the narrative, interrupted by that clause, is resumed by repeating that the men of Israel turned.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 20:39-41",
+          "quote": "\"And the men of Israel turned in the battle:\" that is to say, as is afterwards more fully explained in Jdg 20:39 , Jdg 20:40 , in the form of a long new circumstantial clause, whilst Benjamin had begun to smite ... In Jdg 20:41 , the thread of the narrative, which was interrupted by the long circumstantial clause, is again resumed by the repetition of \"and the men of Israel turned.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "In the BSB, verse 39 gives the turning as part of the plan agreed with the men in ambush, not as something already done. This reading takes it as what then happened."
+    },
+    {
+      "id": "judges-21-5-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Judges 21:5",
+      "strength": "some interpreters",
+      "short": "A solemn oath may explain Israel’s question",
+      "about": "The Israelites ask who, among all the tribes, did not come to the assembly before the LORD. The next words can be read as explaining this: by a solemn oath, anyone who failed to come up to Mizpah was to be put to death. On this reading all were bound to come when an important meeting was called.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Judges 21:5",
+        "words": "they had taken a solemn oath",
+        "means": "explains the question: the oath set death for anyone who did not come up to Mizpah"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words about the great oath are given in explanation of the question, who had not come up to the meeting of the tribes: whoever did not come was to be put to death. He learns from this added remark that all the members were bound by an oath to appear at important meetings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 21:5",
+          "quote": "\"Who is he who did not come up to the meeting of all the tribes of Israel, to Jehovah?\" In explanation of this question, it is observed ... \"For the great oath was uttered upon him that came not up to Jehovah to Mizpeh: he shall be put to death.\" We learn from this supplementary remark, that when important meetings of the congregation were called, all the members were bound by an oath to appear.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-21-19-description-of-place",
+      "kind": "figure",
+      "form": "description-of-place",
+      "ref": "Judges 21:19",
+      "strength": "widely agreed",
+      "short": "Just where Shiloh lies, told for the men of Benjamin",
+      "about": "The elders name the yearly feast at Shiloh, then say exactly where Shiloh lies, by the towns and the road near it. The detail serves the plan that follows, in which the men of Benjamin hide in the vineyards there and seize wives. It may also show how easily they could escape home by that road.",
+      "refs": [
+        "Judges 21:20-21"
+      ],
+      "figure": {
+        "name": "Topographia, or description of place",
+        "ref": "Judges 21:19",
+        "words": "north of Bethel east of the road that goes up from Bethel to Shechem, and south of Lebonah",
+        "means": "the exact site of Shiloh, described for the sake of what the men of Benjamin were to do there"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the exact site was described to direct the Benjamites. C. F. Keil (Keil and Delitzsch) says the minute description shows how the place suited the plan and an easy escape. Adam Clarke sees no reason for it unless the feast was in a rather different place that year, so that they needed full information to succeed.",
+      "limit": "Why the place is described so fully is explained in different ways: to guide the men, to show how well the place suited the plan, or perhaps because the feast was not in its usual spot that year.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Judges 21:19",
+          "quote": "The exact site of the place was described evidently for the direction of the Benjamites.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 21:19",
+          "quote": "The minute description of the situation of Shiloh ... serves to throw light upon the scene which follows, i.e., to show how the situation of Shiloh was peculiarly fitted for the carrying out of the advice given to the Benjaminites; since ... they could easily escape into their own land by the neighbouring high-road which led from Bethel to Shechem",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Judges 21:19",
+          "quote": "I can see no reason for this minute description, unless it intimates that this feast was to be held this year in rather a different place to that which was usual ... and it was necessary, in such a case, to give them the most circumstantial information, that they might succeed in their enterprise without being discovered.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

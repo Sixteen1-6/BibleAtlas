@@ -1,6 +1,90 @@
 {
   "notes": [
     {
+      "id": "ecclesiastes-1-1-many-names",
+      "kind": "figure",
+      "form": "many-names",
+      "ref": "Ecclesiastes 1:1",
+      "refs": [
+        "Proverbs 1:20-21"
+      ],
+      "strength": "widely agreed",
+      "short": "Solomon called “the Teacher”, not by his own name",
+      "about": "The son of David who was king in Jerusalem is Solomon, yet he is called “the Teacher”, a name for one who gathers people. On one reading the name points to Wisdom, who calls hearers together and speaks through him; on another, to the king himself, now a preacher, gathered back after going astray.",
+      "figure": {
+        "name": "Polyonymia, or many names",
+        "ref": "Ecclesiastes 1:1",
+        "words": "the Teacher",
+        "means": "another name for Solomon; it can point to Wisdom speaking through him, or to the king gathered back after going astray"
+      },
+      "original": {
+        "note": "In Hebrew the name is Qoheleth, from a word that means to gather, and it describes someone calling people together.",
+        "strong": [
+          "H6953"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it a symbolical name for Solomon and for heavenly Wisdom speaking through him. W. T. Bullock (Barnes' Notes) says it describes one calling an assembly and refers us to Wisdom personified in Proverbs. Matthew Henry says Solomon conceals his own name and calls himself the preacher, a soul gathered in after straying.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Ecclesiastes 1:1",
+          "quote": "the Preacher--and Convener of assemblies for the purpose. ... Koheleth in Hebrew, a symbolical name for Solomon, and of Heavenly Wisdom speaking through and identified with him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Ecclesiastes 1:1",
+          "quote": "describes a person in the act of calling together an assembly of people as if with the intention of addressing them. The word thus understood refers us to the action of Wisdom personified Pro 1:20 ; Pro 8:8 . In Proverbs and here, Solomon seems to support two characters, speaking sometimes in the third person as Wisdom instructing the assembled people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 1:1",
+          "quote": "he conceals his name Solomon, peaceable ... But he calls himself, 1. The preacher, which intimates his present character. He is Koheleth, which comes from a word which signifies to gather ... A penitent soul, or one gathered, one that had rambled and gone astray like a lost sheep, but was now reduced, gathered in from his wanderings",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-1-2-beginning-and-middle-repetition",
+      "kind": "figure",
+      "form": "beginning-and-middle-repetition",
+      "ref": "Ecclesiastes 1:2",
+      "strength": "commonly held",
+      "short": "The verse's first words come back in its middle",
+      "about": "The Teacher opens with “Futility of futilities,” and as soon as he is named he says it again, before he adds that everything is futile. Saying it twice may show that the matter is certain, and that he feels it deeply himself.",
+      "figure": {
+        "name": "Mesarchia",
+        "ref": "Ecclesiastes 1:2",
+        "words": "futility of futilities",
+        "means": "the words that open the verse, said again in the middle of it"
+      },
+      "evidence": "E. W. Bullinger sets the verse under Mesarchia; or, Beginning and Middle Repetition: the phrase opens the verse and comes again after the Preacher is named. Matthew Henry says the phrase is redoubled because the thing is certain and past dispute, and that this shows the wise man fully convinced of it and much affected with it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 1:2",
+          "at": "Mesarchia; or, Beginning and Middle Repetition, p. 260",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/260/mode/1up",
+          "quote": "“ Vanity of vanities , saith the Preacher, vanity of vanities , all is vanity.” This may be regarded also as combined with Epanadiplosis",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 1:1-3",
+          "quote": "vanity of vanities, the vainest vanity, vanity in the highest degree ... And this is redoubled, because the thing is certain and past dispute, it is vanity of vanities. This intimates that the wise man had his own heart fully convinced of and much affected with this truth",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-1-2-exclamation",
       "kind": "figure",
       "form": "exclamation",
@@ -394,6 +478,100 @@
       ]
     },
     {
+      "id": "ecclesiastes-2-2-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Ecclesiastes 2:2",
+      "strength": "some interpreters",
+      "short": "Laughter and pleasure may be spoken of with scorn",
+      "about": "The Teacher gives his verdict on laughter and pleasure. He can be heard as scorning them, as if they were two people: he calls the one folly, and asks of the other what it accomplishes, as if it were beneath his notice. On this reading he means pleasure without restraint, not sober enjoyment.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Ecclesiastes 2:2",
+        "words": "It is folly",
+        "means": "scorn for laughter without restraint, dismissed as folly"
+      },
+      "evidence": "Adam Clarke says Solomon brings in laughter and mirth as two persons and treats them in a contemptuous manner, telling the one to her face that she is mad and thinking the other beneath his notice. He says this is about intemperate pleasure, not a sober enjoyment of this world.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Ecclesiastes 2:2",
+          "quote": "Solomon does not speak here of a sober enjoyment of the things of this world, but of intemperate pleasure, whose two attendants, laughter and mirth are introduced ... as two persons; and the contemptuous manner wherewith he treats them has something remarkably striking. He tells the former to her face that she is mad; but as to the latter, he thinks her so much beneath his notice",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read without scorn: a sober verdict on laughter after the test in verse 1, and a plain question about what pleasure achieves."
+    },
+    {
+      "id": "ecclesiastes-2-12-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Ecclesiastes 2:12",
+      "strength": "some interpreters",
+      "short": "A question that can be read as set in",
+      "about": "The speaker turns to weigh wisdom against madness and folly. Then comes a question that can be read as set in: what more can the king's successor do? It may mean that no one who looks into this after him can find anything new. The next verse goes on with the weighing.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Ecclesiastes 2:12",
+        "words": "what more can the king’s successor do",
+        "means": "a remark set in, on this reading: whoever looks into this after him can find nothing new"
+      },
+      "refs": [
+        "Ecclesiastes 2:13"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the question parenthetical, and says that a future investigator can strike out nothing new, so as to draw a different conclusion from the one drawn here by comparing wisdom and madness.",
+      "limit": "The BSB prints no brackets here. Since it opens with “for”, the question can also be read simply as the next step in the sentence, giving the reason why the speaker turned to weigh these things.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Ecclesiastes 2:12",
+          "quote": "what can the man do . . . already done-- ( Ecc 1:9 ). Parenthetical. A future investigator can strike nothing out \"new,\" so as to draw a different conclusion from what I draw by comparing \"wisdom and madness.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-2-14-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Ecclesiastes 2:14",
+      "strength": "commonly held",
+      "short": "The wise man's sight may be why wisdom is better",
+      "about": "The verse before says that wisdom exceeds folly as light exceeds darkness. This verse can be read as the reason: the wise man has eyes in his head, while the fool walks in darkness. On this reading, a wise man is ready to see both the dangers to avoid and the gains to be made.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Ecclesiastes 2:14",
+        "words": "The wise man has eyes in his head",
+        "means": "read as the reason wisdom is better than folly: the wise man can see, while the fool walks in darkness"
+      },
+      "evidence": "Adam Clarke says that wisdom excels as far as light excels darkness, and that the writer at once adds the reasons. Matthew Henry says it is much better to have wisdom than to be without it, for the wise man's eyes are where they should be, ready to discover dangers and advantages, whereas the fool walks in darkness.",
+      "refs": [
+        "Ecclesiastes 2:13"
+      ],
+      "limit": "No word for “because” joins the two verses. The reason is only for wisdom being better than folly: this verse goes on to say that “one fate overcomes them both.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Ecclesiastes 2:13",
+          "quote": "yet I could easily perceive that wisdom excelled the others, as far as light excels darkness. And he immediately subjoins the reasons.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 2:12-16",
+          "quote": "it is much better to have them than to be without them, in respect of our present safety, comfort, and usefulness; for the wise man's eyes are in his head ... where they should be, ready to discover both the dangers that are to be avoided and the advantages that are to be improved ... whereas the fool walks in darkness",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-2-22-question",
       "kind": "figure",
       "form": "question",
@@ -422,6 +600,69 @@
           "quote": "\"evil,\" as regards the chief good, that one should have toiled so fruitlessly. ... Same sentiment as in Ecc 2:21, interrogatively.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-3-4-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Ecclesiastes 3:4",
+      "strength": "some interpreters",
+      "short": "Weeping is put first, then laughter",
+      "about": "Sorrow comes first in both lines: weeping before laughing, mourning before dancing. The order can be read as a lesson, that tears are sown first and joy is reaped after. Psalm 126:5 says it too: “Those who sow in tears will reap with shouts of joy.”",
+      "refs": [
+        "Ecclesiastes 3:2",
+        "Psalm 126:5"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Ecclesiastes 3:4",
+        "words": "a time to weep and a time to laugh",
+        "means": "sorrow put first, because we must sow in tears before we reap in joy"
+      },
+      "evidence": "Matthew Henry observes that the time of mourning and weeping is put first, before that of laughter and dancing, for we must first sow in tears and then reap in joy.",
+      "limit": "The reading is of this verse only. Other pairs in the list run the other way, such as birth before death (verse 2).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 3:4",
+          "quote": "Observe, The time of mourning and weeping is put first, before that of laughter and dancing, for we must first sow in tears and then reap in joy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-3-18-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Ecclesiastes 3:18",
+      "strength": "some interpreters",
+      "refs": [
+        "Ecclesiastes 3:19"
+      ],
+      "short": "“The sons of men” may put the weight on “men”",
+      "about": "“The sons of men” can be read as a fuller way of saying “men.” On this reading the added words put the weight on “men,” in contrast to the “beasts” at the end of the verse: it is men, even they, who are shown to be like beasts.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Ecclesiastes 3:18",
+        "words": "the sons of men",
+        "means": "men, with the weight on that word, in contrast to beasts"
+      },
+      "evidence": "E. W. Bullinger, under Pleonasm (the word “sons”), says the figure here shows that the emphasis is on men in contrast to beasts, and rewords the verse so that men, even they, are shown to be like beasts.",
+      "limit": "The next verse says how people are like the beasts: “As one dies, so dies the other.” The note does not claim that people are no more than animals.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 3:18",
+          "at": "Pleonasm; or, Redundancy: the word “sons”, p. 408",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/408/mode/1up",
+          "quote": "Here, the figure shows that the emphasis is on “men” in contrast to “beasts.” “Yet I said in my heart respecting MEN, God hath chosen them to show that they, even they, are like beasts.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -894,6 +1135,44 @@
       ]
     },
     {
+      "id": "ecclesiastes-7-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ecclesiastes 7:11",
+      "strength": "some interpreters",
+      "short": "“Is good” may be meant of the inheritance too",
+      "about": "The verse says that wisdom, “like an inheritance,” is good. In Hebrew the word “good” is said only once, of wisdom, and nothing more is said of the inheritance. The word can be read as meant a second time: wisdom is good, as an inheritance is good.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Ecclesiastes 7:11",
+        "words": "like an inheritance",
+        "means": "“is good” is left out and can be understood again: as an inheritance is good"
+      },
+      "original": {
+        "note": "In Hebrew the word for “good,” tovah, stands once, at the start of the verse, and is not said again after “an inheritance.” The word behind “like” is im, which also means “with.”",
+        "strong": [
+          "H2896",
+          "H5973",
+          "H5159"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause. He takes the Hebrew word for “with” in the sense of like or as, and translates so that “is good” is said of the inheritance as well as of wisdom.",
+      "limit": "This is one reading, and the BSB does not fill the gap. The Hebrew word behind “like” also means “with,” so the line can be read as saying that wisdom together with an inheritance is good.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 7:11-12",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 100",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/100/mode/1up",
+          "quote": "We must take עִם ( im ), with , in its idea of accompaniment, in common with, i.e., like or as ... and translate:- “Wisdom is good, as an inheritance is good , and more excellent to them that see the sun”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-7-12-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1008,6 +1287,36 @@
           "on": "Ecclesiastes 7:17",
           "quote": "over much wicked--so worded, to answer to \"righteous over much.\" For if not taken thus, it would seem to imply that we may be wicked a little. ... The precept is addressed to a sinner. Beware of aggravating thy sin, so as to make thy case desperate. ... By litotes it includes, \"Be not wicked at all.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-7-26-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "Ecclesiastes 7:26",
+      "strength": "some interpreters",
+      "short": "“More bitter than death” may voice his own sorrow",
+      "about": "The Teacher says he finds “more bitter than death” the woman who is a snare. Such strong words can be read as Solomon’s own sorrow over his sin in loving many foreign women (1 Kings 11:1): looking back, he feels how grievous it was.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "Ecclesiastes 7:26",
+        "words": "more bitter than death",
+        "means": "can be read as his deep grief at the memory of his own sin"
+      },
+      "refs": [
+        "1 Kings 11:1"
+      ],
+      "evidence": "Matthew Henry says that Solomon here most feelingly laments, in very pathetic expressions, his great sin of loving many strange women, and that he found the remembrance of it very grievous and was in agony at the thought of it.",
+      "limit": "The note does not take this as a judgment on all women: the verse speaks of “the woman who is a snare.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 7:23-29",
+          "quote": "that great sin which he himself had been guilty of, the loving of many strange women ... This is that which he here most feelingly laments, and in very pathetic expressions. [1.] He found the remembrance of the sin very grievous. ... what an agony was he in upon the thought of it ... I find it more bitter than death.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1226,6 +1535,77 @@
       ]
     },
     {
+      "id": "ecclesiastes-10-8-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Ecclesiastes 10:8",
+      "strength": "widely agreed",
+      "short": "The pit dug for another may catch the digger",
+      "about": "A man digs a pit and may fall into it himself. In Psalm 7:15-16 the same picture is used of a wicked man whose violence “falls on his own head.” Read that way here, the harm matches the deed: the hurt a man prepares for others may come back on him.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Ecclesiastes 10:8",
+        "words": "may fall into it",
+        "means": "the harm he prepared for others comes back on himself"
+      },
+      "refs": [
+        "Psalm 7:15-16"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says of unwise kings that the wrong done to others recoils on themselves: they fall into the pit they dug for others. Joseph Benson says those striving to injure others often bring mischief on their own heads. Matthew Henry says that he who digs a pit for another will most likely fall into it himself.",
+      "limit": "The verse says “may,” not that this always happens. It can also be read more simply, as advice to take care in risky work.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Ecclesiastes 10:8",
+          "quote": "The fatal results to kings of such an unwise policy; the wrong done to others recoils on themselves ... they fall into the pit which they dug for others",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ecclesiastes 10:8-9",
+          "quote": "those who are seeking and striving to injure others, often bring mischiefs thereby on their own heads; as he that digs a pit for another may, unawares, fall into it himself",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 10:4-11",
+          "quote": "He that digs a pit for another, it is ten to one but he falls into it himself, and his violent dealing returns upon his own head.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-10-14-vain-repetition",
+      "kind": "figure",
+      "form": "vain-repetition",
+      "ref": "Ecclesiastes 10:14",
+      "strength": "some interpreters",
+      "short": "The fool's many words can be one thing said again",
+      "about": "The fool “multiplies words.” That can be read as the same thing over and over: he runs on without knowing when to stop, and his last word may be only his first one again. He may be trying in vain to make up in number what his words lack in weight.",
+      "figure": {
+        "name": "Battologia, or vain repetition",
+        "ref": "Ecclesiastes 10:14",
+        "words": "multiplies words",
+        "means": "talk that can be the same thing over and over, the last word no different from the first"
+      },
+      "evidence": "Matthew Henry says the fool's talk is all the same over and over, that he runs on endlessly, and that his last word is but the same as the first. What his words lack in weight he tries in vain to make up in number, and they must be repeated because there is nothing else in them to make them regarded.",
+      "limit": "The empty repeating is the fool's, never Scripture's own. His many words can also be read as boasting about the future, which the verse goes on to say no one knows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 10:12-15",
+          "quote": "It is all the same over and over ... runs on endlessly and never knows when to leave off. He will have the last word, though it be but the same with that which was the first. What is wanting in the weight and strength of his words he endeavours in vain to make up in the number of them; and they must be repeated, because otherwise there is nothing in them to make them regarded.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-10-15-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1337,6 +1717,40 @@
       ]
     },
     {
+      "id": "ecclesiastes-11-1-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Ecclesiastes 11:1",
+      "strength": "commonly held",
+      "short": "“You will find it again”: the gift is not lost",
+      "about": "Giving to the poor can look like throwing bread on water, and the giver may think the gift is lost. The second half of the verse answers that thought before it is raised: “after many days you will find it again.” The return may be slow, but the gift is not wasted.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Ecclesiastes 11:1",
+        "words": "you will find it again",
+        "means": "the answer to the thought that what is given away is lost: it will come back"
+      },
+      "evidence": "Matthew Poole says the promise is added to prevent an objection: the gift is not lost, as covetous men or one's own corrupt heart may suggest. Matthew Henry grants that the gift may seem lost, never to be heard of again, and answers that it will be found after many days; the return may be slow, but it is sure.",
+      "limit": "The verse is read here as a call to give to the poor. Its second half can also be read simply as the reason to give: a promise that the gift will return.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Ecclesiastes 11:1",
+          "quote": "it shall not be lost, as covetous men, or thine own corrupt heart, may suggest ... This is added to prevent an objection, and to quicken us to the duty enjoined.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/ecclesiastes/11.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 11:1",
+          "quote": "Though thou cast it upon the waters, and it seem lost, thou thinkest thou hast given thy good word with it and art likely never to hear of it again, yet thou shalt find it after many days ... the return may be slow, but it is sure",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-11-2-numbers",
       "kind": "figure",
       "form": "numbers",
@@ -1419,6 +1833,56 @@
       ]
     },
     {
+      "id": "ecclesiastes-11-9-admission",
+      "kind": "figure",
+      "form": "admission",
+      "ref": "Ecclesiastes 11:9",
+      "strength": "widely agreed",
+      "short": "Go your own way, but know that God will judge",
+      "about": "The young man is given leave to follow his own heart and eyes, as if to say: go on, do it all. His way is granted for the moment so that the real point may be pressed: for all these things God will bring him to judgment. The leave is not approval; it is meant to make him think where that way ends.",
+      "figure": {
+        "name": "Epitrope, or admission",
+        "ref": "Ecclesiastes 11:9",
+        "words": "Walk in the ways of your heart",
+        "means": "go your own way if you will: a leave given for the moment, then checked by the judgment to come"
+      },
+      "evidence": "E. W. Bullinger thinks the verse almost too solemn to be irony and hears it say: do all this, but know that God will judge. Matthew Henry calls it an ironical concession to the pleasures of youth, checked and corrected by the judgment. Joseph Benson also calls it an ironical concession, with a reckoning to consider. Adam Clarke: go on, take your full swing, but God will judge.",
+      "limit": "Two of the writers hear irony in this leave; another thinks the words almost too solemn for irony. One takes “Rejoice” first as real leave to be glad in youth, within measure, and hears the admission only in following the heart’s own bent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 11:9",
+          "at": "Eironeia, or Irony: Divine Irony, p. 808",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/808/mode/1up",
+          "quote": "is generally considered to be Irony, but we can hardly so regard it. It is almost too solemn to be Irony. It says: Do it; do all this: “but know thou that for all these things God will bring thee into judgment.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 11:7-10",
+          "quote": "An ironical concession to the vanities and pleasures of youth: Rejoice, O young man! in thy youth. ... A powerful check given to these vanities and pleasures: ... This is a kolasterion—a corrective to the foregoing concession, and plucks in the reins he had laid on the neck of the young man's lust.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ecclesiastes 11:9",
+          "quote": "This is an ironical concession, like many which occur in the Scriptures ... Indulge thy humour. and take thy fill of delights. ... But know thou But in the midst of thy feasting, jollity, and mirth, consider thy reckoning, and whether thou dost not purchase thy delights at too high a price",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Ecclesiastes 11:9",
+          "quote": "It is in the order of a most gracious God, that the young should rejoice in their youth; but they should make such a moderate use of all their enjoyments, that they may not be confounded in the day of judgment. But, O young man, if thou wilt follow the propensities of thy own heart ... go on; take thy full swing; but take this with thee, that \"for all these things, God will judge thee;\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-11-9-irony",
       "kind": "figure",
       "form": "irony",
@@ -1459,6 +1923,56 @@
           "quote": "This is an ironical concession, like many which occur in the Scriptures ... But in the midst of thy feasting, jollity, and mirth, consider thy reckoning, and whether thou dost not purchase thy delights at too high a price",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-12-1-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "Ecclesiastes 12:1",
+      "strength": "widely agreed",
+      "short": "“The days of adversity” describe old age",
+      "about": "The Teacher tells the young to remember their Creator before “the days of adversity” come, the years “of which you will say” there is no pleasure in them. He means old age, but he does not call it by its name. He describes it by the troubles it brings.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "Ecclesiastes 12:1",
+        "words": "the days of adversity",
+        "means": "old age, described by the troubles it brings"
+      },
+      "evidence": "E. W. Bullinger, under Euphemismos, or Euphemy, finds in verses 1 to 7 a series of connected periphrases and euphemisms. Joseph Benson explains the evil days as the time of old age, burdensome and calamitous in itself. A. R. Fausset (Jamieson, Fausset and Brown) explains them as calamity and old age. Matthew Henry takes in sickness and death, and says that the days of old age too are evil days.",
+      "limit": "The days of adversity can also be read more widely, of other calamity, or of sickness and death, and not of old age alone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 12:1-7",
+          "at": "Euphemismos, or Euphemy, p. 687",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/687/mode/1up",
+          "quote": "We have a series of connected Periphrases and Euphemisms",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ecclesiastes 12:1",
+          "quote": "The time of old age, which is evil; that is, burdensome and calamitous in itself",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Ecclesiastes 12:1",
+          "quote": "the evil days come; namely, calamity and old age",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 12:1-7",
+          "quote": "The days of sickness and death are the days of evil ... Before old age comes, which, if death prevent not, will come, and they will be years of which we shall say, We have no pleasure in them ... more or less, the days of old age are and will be evil days and of little pleasure.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1566,6 +2080,41 @@
       ]
     },
     {
+      "id": "ecclesiastes-12-5-double-metonymy",
+      "kind": "figure",
+      "form": "double-metonymy",
+      "ref": "Ecclesiastes 12:5",
+      "strength": "some interpreters",
+      "short": "The caper berry may stand for the desire it woke",
+      "about": "In this picture of old age the caper berry shrivels. The berry may stand for something else in two steps: first for the seasoning made from it, then for the desire that seasoning woke. Read this way, desire fails in old age, and the things that used to stir it no longer work.",
+      "figure": {
+        "name": "Metalepsis, or double metonymy",
+        "ref": "Ecclesiastes 12:5",
+        "words": "the caper berry",
+        "means": "the seasoning made from the berry, and through it the appetite or desire the seasoning stirred"
+      },
+      "original": {
+        "note": "In Hebrew the berry is aviyonah, a name that can be traced to the verb avah, “to desire”.",
+        "strong": [
+          "H0035"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Metalepsis, or Double Metonymy, says the Hebrew name comes from a word meaning to desire, that the berry is put for the condiments made from it and the condiments for the desire they created, and that not only shall desire fail, but condiments and stimulants shall lose their usual effect.",
+      "limit": "This is one reading. The words can also be taken of the berry itself, eaten to wake the appetite, which no longer has any effect on a worn-out body.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 12:5",
+          "at": "Metalepsis, or Double Metonymy, pp. 609-610",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/609/mode/1up",
+          "quote": "Hence it was called אֲבִיּוֹנָה ( aveeyōnah ), desire or appetite , from אָבָה ( avah ), to desire . Here, then, we have first the plant or berry put for the condiments made from it, and then the condiments put for the desire they created. The meaning is that not only shall appetite or desire fail, but that condiments and stimulants shall be powerless to produce their usual effect.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-12-5-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -1638,6 +2187,82 @@
           "quote": "dust--the dust-formed body. spirit--surviving the body; implying its immortality",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-12-8-epiphonema",
+      "kind": "figure",
+      "form": "epiphonema",
+      "ref": "Ecclesiastes 12:8",
+      "strength": "commonly held",
+      "short": "The cry that opened the book returns as a close",
+      "about": "After the picture of old age and death, the Teacher cries out again that everything is futile. It is the same cry that began the book. On one reading it closes that picture; on another it comes near the end of the whole book, as the thing now proved.",
+      "figure": {
+        "name": "Epiphonema",
+        "ref": "Ecclesiastes 12:8",
+        "words": "Futility of futilities",
+        "means": "the cry that began the book, said again as the conclusion of what has gone before"
+      },
+      "refs": [
+        "Ecclesiastes 1:2",
+        "Ecclesiastes 12:13"
+      ],
+      "evidence": "Adam Clarke says the author concludes his description of old age and death with the same exclamation by which he began the book. Joseph Benson says the sentence with which he began the book is repeated here in the end of it, as what he had proved in all the foregoing discourse and what naturally followed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Ecclesiastes 12:8",
+          "quote": "This affecting and minute description of old age and death is concluded by the author with the same exclamation by which he began this book: O vanity of vanities, saith Koheleth, all is vanity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ecclesiastes 12:8",
+          "quote": "This sentence, wherewith he began this book, he here repeats in the end of it, as that which he had proved in all the foregoing discourse, and that which naturally followed",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Six more verses follow in the book, and verse 13 gives “the conclusion of the matter”: to fear God and keep His commandments."
+    },
+    {
+      "id": "ecclesiastes-12-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ecclesiastes 12:11",
+      "strength": "some interpreters",
+      "short": "“The words” may be meant of the masters too",
+      "about": "The words of the wise are like goads, and “the anthologies of the masters” are like nails driven firmly in. In Hebrew “words” is said only once, of the wise. On one reading it is meant again of the masters: their words too are like nails, teaching that is firmly settled.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Ecclesiastes 12:11",
+        "words": "the anthologies of the masters",
+        "means": "“the words” is left out and can be understood again: the words of the masters"
+      },
+      "original": {
+        "note": "In Hebrew the word for “words,” divrei, stands once, before “the wise,” and is not said again before the masters. The word the BSB renders “anthologies” is asuppot, “collections.”",
+        "strong": [
+          "H1697",
+          "H1167",
+          "H0627"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause. He puts “the words” in brackets before the masters of the assemblies, and takes these as leaders who put forward firmly established principles and settled teaching.",
+      "limit": "This is one reading. It takes the Hebrew word behind “anthologies” as gatherings of people, led by the masters; the BSB takes it as gathered sayings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 12:11",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 74",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/74/mode/1up",
+          "quote": "The structure shows us at once how the Ellipsis should be filled up. ... and as tent-pegs well fixed, ... are [ the words ] of the masters of the assemblies. ... we have the words of those who are the leaders of assemblies, propounding firmly established principles and settled teaching.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

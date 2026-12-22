@@ -2,7 +2,7 @@
   "_comment": [
     "The forms that figure, parallelism and contrast notes in config/figures/ may use. Shown only at Deep.",
     "label is the plain name a reader sees first; term is the usual name for the form; about says what it is in plain words.",
-    "defined, where present, is the form defined in the words of a book that defines it: source is an id in config/layer-sources.json (which says who wrote its words), quote its exact words, at where in the book, url the page they are on, read the edition or site the words were read from and retrieved the date (decision 10). Pages of Bullinger's Figures of Speech Used in the Bible (1898) are the printed pages of the archive.org scan figuresofspeechu00bull.",
+    "defined, where present, is the form defined in the words of a book that defines it: source is an id in config/layer-sources.json (which says who wrote its words), quote its exact words, at where in the book, on, for a set whose writers go book by book, the passage the words stand on, url the page they are on, read the edition or site the words were read from and retrieved the date (decision 10). Pages of Bullinger's Figures of Speech Used in the Bible (1898) are the printed pages of the archive.org scan figuresofspeechu00bull.",
     "quotable lists the cite-list ids whose words may be shown in a figure note: public-domain works whose words are their named writer's own, in a copy free to quote. Left out, per docs/local-work/2026-10-20/voices/VOICES-SHORTLIST.md as the founder approved it: Gill and Spurgeon (the only typed texts are editors' with rights reserved; Spurgeon waits for Project Gutenberg's proofread volumes, decision 8), the Geneva notes (no free-to-copy statement, and a modern editor's notes mixed in), the Companion Bible (its one typed copy has no license and garbles letters, and it was completed after Bullinger's death in 1913 by others, in parts not yet established), Henry's Concise and Wesley (abridgments, much of them in Henry's, Poole's or Bengel's words), the church fathers (a group, not one work) and the Pulpit Commentary (Bible Hub's text carries BibleSoft's copyright notice; it may be cited and linked, never quoted). Tropologia is left out too (2026-11-01): Book I is partly translated and compiled from other writers, and Books II and III hold other men's poems. The NET translators' notes are never shown. Works left out may still be linked from Layers.",
     "A cite or definition names no writer itself: the cite list in config/layer-sources.json says who wrote a source's words on each book, as it does for Layers (decision 10), so a work by several hands credits each book's own writer, two works by one writer count once toward a note's strength, and words whose writer is not named or is no longer cited are refused."
   ],
@@ -237,7 +237,16 @@
       "kind": "figure",
       "label": "A number, then one more",
       "term": "Numerical saying",
-      "about": "A number is named and then the next one up, to give the point more force."
+      "about": "A number is named and then the next one up, to give the point more force.",
+      "defined": {
+        "source": "jfb",
+        "quote": "The Hebrew idiom fixes on a certain number (here \"six\"), in order to call attention as to a thing of importance; then increases the force by adding, with a \"yea, nay seven,\" the next higher number",
+        "on": "Job 5:19",
+        "at": "on Job 5:19",
+        "url": "https://biblehub.com/commentaries/jfb/job/5.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "apostrophe",
@@ -828,7 +837,16 @@
       "kind": "figure",
       "label": "Two ends meaning everything",
       "term": "Merism",
-      "about": "Two opposite ends of something are named together to mean the whole of it, and all that lies between."
+      "about": "Two opposite ends of something are named together to mean the whole of it, and all that lies between.",
+      "defined": {
+        "source": "keil-delitzsch",
+        "quote": "Sitting down and rising up ... going out and coming in ... denote every kind of human activity.",
+        "on": "Isaiah 37:28",
+        "at": "on Isaiah 37:28",
+        "url": "https://biblehub.com/commentaries/kad/isaiah/37.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "overlaid-repetition",
@@ -974,8 +992,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "Affirmation becomes a Figure when it is used otherwise than in answer to a question; or, instead of a bare statement of the fact.",
-        "at": "Affirmatio; or, Affirmation, p. 961",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/961/mode/1up",
+        "at": "Affirmatio; or, Affirmation, p. 960",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/960/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -1004,8 +1022,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "This Figure is employed when the speaker uses animated questions and answers in developing an argument.",
-        "at": "Dianœa; or, Animated Dialogue, p. 960",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/960/mode/1up",
+        "at": "Dianœa; or, Animated Dialogue, p. 959",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/959/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -1169,8 +1187,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "The figure is so called, because a question is answered by asking another.",
-        "at": "Anteisagoge; or, Counter-Question, p. 965",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/965/mode/1up",
+        "at": "Anteisagoge; or, Counter-Question, p. 964",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/964/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -1184,8 +1202,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "when it is a denying of that which has not been affirmed: i.e., when, instead of merely making a statement, it is put in the form of a denial.",
-        "at": "Negatio; or, Negation, p. 962",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/962/mode/1up",
+        "at": "Negatio; or, Negation, p. 961",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/961/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -1255,14 +1273,32 @@
       "kind": "figure",
       "label": "The proud fall, the lowly rise",
       "term": "Reversal of fortune",
-      "about": "The proud or mighty are brought low, and the humble or lowly are lifted up."
+      "about": "The proud or mighty are brought low, and the humble or lowly are lifted up.",
+      "defined": {
+        "source": "barnes",
+        "quote": "it is a part of God's regular plan to abase the proud, to bring down the lofty, to raise up those that be bowed down",
+        "on": "Luke 14:11",
+        "at": "on Luke 14:11",
+        "url": "https://biblehub.com/commentaries/barnes/luke/14.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "picture-line-then-a-plain-line",
       "kind": "figure",
       "label": "A picture line and a plain line",
       "term": "Emblematic parallelism",
-      "about": "One line gives a picture and the other states plainly the truth it pictures."
+      "about": "One line gives a picture and the other states plainly the truth it pictures.",
+      "defined": {
+        "source": "keil-delitzsch",
+        "quote": "an emblematical proverb in which the first and second lines are related to each other as figure and its import",
+        "on": "Proverbs 11:22",
+        "at": "on Proverbs 11:22",
+        "url": "https://biblehub.com/commentaries/kad/proverbs/11.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "wondering",
@@ -1404,7 +1440,16 @@
       "kind": "figure",
       "label": "The judgment matches the deed",
       "term": "Measure for measure",
-      "about": "Someone is repaid in kind: what comes back on him matches what he has done."
+      "about": "Someone is repaid in kind: what comes back on him matches what he has done.",
+      "defined": {
+        "source": "barnes",
+        "quote": "God usually directs his punishment of individuals and of nations in the line of their offences, and thus his judgments become commonly a recompence in kind.",
+        "on": "Isaiah 34:10",
+        "at": "on Isaiah 34:10",
+        "url": "https://biblehub.com/commentaries/barnes/isaiah/34.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "judgment",
@@ -1816,7 +1861,15 @@
       "kind": "figure",
       "label": "Asking the hearers to judge",
       "term": "Anacœnosis, or common cause",
-      "about": "The speaker asks his hearers, even his opponents, what they think, as people who share an interest in the matter."
+      "about": "The speaker asks his hearers, even his opponents, what they think, as people who share an interest in the matter.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The figure is an appeal to the feelings or opinions of others, which they have in common with ourselves, and to which we submit the matter.",
+        "at": "Anacœnosis; or, Common Cause, p. 968",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/968/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "conciliation",
@@ -1842,8 +1895,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "This figure is used when we represent one or more persons as speaking about a thing, instead of saying it ourselves: Dialogue.",
-        "at": "Dialogismos; or, Dialogue, p. 959",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/959/mode/1up",
+        "at": "Dialogismos; or, Dialogue, p. 957",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/957/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -1887,8 +1940,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "The figure is so called because the words of a speaker are turned against himself in Retort.",
-        "at": "Antistrophe; or, Retort, p. 966",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/966/mode/1up",
+        "at": "Antistrophe; or, Retort, p. 965",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/965/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -1962,8 +2015,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "The Figure is so called because it is a transferring of blame from one person or thing to another.",
-        "at": "Metastasis; or, Counter-Blame, p. 968",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/968/mode/1up",
+        "at": "Metastasis; or, Counter-Blame, p. 967",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/967/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -2074,8 +2127,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "The figure is used when we retort upon another the very insinuation or accusation which he has made against us.",
-        "at": "Anticategoria; or, Tu Quoque, p. 967",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/967/mode/1up",
+        "at": "Anticategoria; or, Tu Quoque, p. 966",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/966/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -2164,8 +2217,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "The Figure is used when we surrender a point which we feel to be wrong, but we admit it for the sake of argument.",
-        "at": "Epitrope; or, Admission, p. 971",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/971/mode/1up",
+        "at": "Epitrope; or, Admission, p. 972",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/972/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -2280,7 +2333,16 @@
       "kind": "figure",
       "label": "A hymn or saying in a letter",
       "term": "Hymns and sayings in the letters",
-      "about": "Short, balanced lines or a set saying, often about Christ, stand out in a letter like a hymn or a saying of the faith."
+      "about": "Short, balanced lines or a set saying, often about Christ, stand out in a letter like a hymn or a saying of the faith.",
+      "defined": {
+        "source": "ellicott",
+        "quote": "some great truth which, in the Church of the first days, had already obtained among the congregations a broad, if not a universal currency, as one of the great watchwords of the faith. Now we find one of these taken apparently from a Christian hymn, now from one of the public prayers or thanksgivings.",
+        "on": "1 Timothy 4:9",
+        "at": "on 1 Timothy 4:9",
+        "url": "https://biblehub.com/commentaries/ellicott/1_timothy/4.htm",
+        "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "anticipation",
@@ -2317,7 +2379,15 @@
       "kind": "figure",
       "label": "A funeral song",
       "term": "Lament, or dirge",
-      "about": "A song of grief, like those sung over the dead, raised over a fallen or doomed city, land or ruler."
+      "about": "A song of grief, like those sung over the dead, raised over a fallen or doomed city, land or ruler.",
+      "defined": {
+        "source": "easton",
+        "quote": "an elegy or dirge. The first example of this form of poetry is the lament of David over Saul and Jonathan ... Prophecy sometimes took the form of a lament when it predicted calamity",
+        "at": "the entry \"Lamentation\"",
+        "url": "https://biblehub.com/topical/l/lamentation.htm",
+        "read": "CCEL's text of the dictionary, in the Bible Dictionary Dataset at github.com/neuu-org/bible-dictionary-dataset (commit b8e82aa)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "non-sequence",
@@ -2429,7 +2499,16 @@
       "kind": "figure",
       "label": "A taunt over an oppressor's fall",
       "term": "Taunt song",
-      "about": "A song or saying that mocks an oppressor over a downfall that has come or is still to come."
+      "about": "A song or saying that mocks an oppressor over a downfall that has come or is still to come.",
+      "defined": {
+        "source": "barnes",
+        "quote": "a satire, or a song of triumph over enemies ... a taunting speech, a song of triumph over the prostrate king of Babylon",
+        "on": "Isaiah 14:4",
+        "at": "on Isaiah 14:4",
+        "url": "https://biblehub.com/commentaries/barnes/isaiah/14.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "gradual-descent",
@@ -2511,7 +2590,16 @@
       "kind": "figure",
       "label": "God takes His people to court",
       "term": "Covenant lawsuit",
-      "about": "God brings a charge against His people as if in a court of law, for being unfaithful to Him."
+      "about": "God brings a charge against His people as if in a court of law, for being unfaithful to Him.",
+      "defined": {
+        "source": "clarke",
+        "quote": "what we should call a lawsuit, in which God is plaintiff, and the Israelites defendants. It is Jehovah versus Israel and Judah. But when has God a controversy with any land? - Answer. When there is no truth, nor mercy, nor knowledge of God in the land.",
+        "on": "Hosea 4:1",
+        "at": "on Hosea 4:1",
+        "url": "https://biblehub.com/commentaries/clarke/hosea/4.htm",
+        "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "woe-after-woe-each-naming-a-sin",
@@ -2649,8 +2737,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "This Figure is so named because it is an apparent or assumed refusal.",
-        "at": "Accismus; or, Apparent Refusal, p. 963",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/963/mode/1up",
+        "at": "Accismus; or, Apparent Refusal, p. 962",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/962/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -2750,14 +2838,30 @@
       "kind": "figure",
       "label": "One kind of word used as another",
       "term": "Antimereia, or exchange of parts of speech",
-      "about": "One kind of word is used in place of another, such as a verb for a noun, or a noun where a describing word would be."
+      "about": "One kind of word is used in place of another, such as a verb for a noun, or a noun where a describing word would be.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "It means that one part of speech is used instead of another:-as a noun for a verb or a verb for a noun, etc.",
+        "at": "Antimereia: or, Exchange of Parts of Speech, p. 491",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/491/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "exchange-of-cases",
       "kind": "figure",
       "label": "The first noun describes the second",
       "term": "Antiptosis, or exchange of cases",
-      "about": "One noun form is put for another, chiefly where the first of two nouns joined by \"of\" is meant to describe the second."
+      "about": "One noun form is put for another, chiefly where the first of two nouns joined by \"of\" is meant to describe the second.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The figure is so called, because one case is put instead of another case. ... in Antiptosis the governing noun becomes the adjective",
+        "at": "Antiptosis; or, Exchange of Cases, p. 507",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/507/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
     },
     {
       "id": "cause-shown",
@@ -2768,8 +2872,8 @@
       "defined": {
         "source": "bullinger-fos",
         "quote": "The figure is used when, either directly or indirectly, the speaker or writer renders a reason for what he thinks, says, or does.",
-        "at": "Ætiologia; or, Cause Shown, p. 964",
-        "url": "https://archive.org/details/figuresofspeechu00bull/page/964/mode/1up",
+        "at": "Ætiologia; or, Cause Shown, p. 963",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/963/mode/1up",
         "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
         "retrieved": "2026-11-29"
       }
@@ -2794,7 +2898,285 @@
       "kind": "figure",
       "label": "One tense or form for another",
       "term": "Heterosis",
-      "about": "One form of a word is put for another, such as one tense, person, number or gender for another, or active for passive."
+      "about": "One form of a word is put for another, such as one tense, person, number or gender for another, or active for passive.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "Exchange of one Voice, Mood, Tense, Person, Number, Degree, or Gender, for another",
+        "at": "Heterosis; or, Exchange of Accidence, p. 510",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/510/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
+    },
+    {
+      "id": "first-last",
+      "kind": "figure",
+      "label": "Events told out of order",
+      "term": "Hysterologia",
+      "about": "Connected events are told out of their usual order, so that what came first is put last.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "A figure by which that which is put last, ought, according to the usual order, to come first.",
+        "at": "Hysterologia; or, the First, Last, p. 705",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/705/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "politeness",
+      "kind": "figure",
+      "label": "Said with courtesy",
+      "term": "Asteismos, or politeness",
+      "about": "Seeming to keep something back, the speaker adds graceful words that make it known.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The figure is used when, by pretending to conceal something, the speaker adds some graceful language which discloses it.",
+        "at": "Asteismos; or, Politeness, p. 488",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/488/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "unequal-yoke",
+      "kind": "figure",
+      "label": "A word joined to more than it fits",
+      "term": "Zeugma, or unequal yoke",
+      "about": "One word, usually a verb, is joined to two or more things, though strictly it fits only one and the others need words of their own.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "This name is given to the figure, because one verb is yoked on to two subjects while grammatically it strictly refers only to one of them: The two subjects properly require two different verbs.",
+        "at": "Zeugma: or, Unequal Yoke, p. 131",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/131/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "double-metonymy",
+      "kind": "figure",
+      "label": "Named for another, in two steps",
+      "term": "Metalepsis, or double metonymy",
+      "about": "A word stands for one thing, which in turn stands for another, and the reader supplies the step not said.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "Two Metonymies, one contained in the other, but only one expressed",
+        "at": "Metalepsis; or, Double Metonymy, p. 609",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/609/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "exchange",
+      "kind": "figure",
+      "label": "An exchange in the grammar",
+      "term": "Enallage, or exchange",
+      "about": "One word or form is put for another, such as one kind of word, tense, person or number for another, but never one noun for another.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "Enallage is a figure of grammar; and consists of an exchange of words, or a substitution of one word for another.",
+        "at": "Enallage; or, Exchange, p. 490",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/490/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
+    },
+    {
+      "id": "like-endings",
+      "kind": "figure",
+      "label": "Words that rhyme in the original",
+      "term": "Homœoteleuton, or like endings",
+      "about": "In the original language, words that follow one another end with the same or like letters or syllables.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The Repetition of the same Letters or Syllables at the end of Successive Words",
+        "at": "Homœoteleuton; or, Like Endings, p. 176",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/176/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "opposite-name",
+      "kind": "figure",
+      "label": "Called by the opposite name",
+      "term": "Antiphrasis, or permutation",
+      "about": "A person or thing is called by a name that means the opposite of what it is, or of what the name first meant.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "A new and opposite Name for a thing after the original Meaning has ceased",
+        "at": "Antiphrasis; or, Permutation: i.e. , A New Name for the Old Thing, p. 691",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/691/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-14"
+      }
+    },
+    {
+      "id": "suspense",
+      "kind": "figure",
+      "label": "Keeping you in suspense",
+      "term": "Sustentatio, or suspense",
+      "about": "Point after point is added to the argument, so that its conclusion is kept waiting.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The figure is used when additions to the argument are made by which the conclusion is kept in suspense.",
+        "at": "Sustentatio; or, Suspense, p. 483",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/483/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "last-first",
+      "kind": "figure",
+      "label": "What should come second comes first",
+      "term": "Hysteron-Proteron",
+      "about": "Of two words or things, the one that would normally come second is put first.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "A figure in which the word that should be the latter of two words comes first.",
+        "at": "Hysteron-Proteron; or, Last-First, p. 703",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/703/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "like-sounding-inflections",
+      "kind": "figure",
+      "label": "Endings that sound nearly alike",
+      "term": "Paromœosis, or like-sounding inflections",
+      "about": "Words near each other are given endings nearly alike in sound, a likeness of sound that can stress the sense.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The Repetition of Inflections similar in Sound",
+        "at": "Paromœosis: or, Like-Sounding Inflections, p. 178",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/178/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "combination",
+      "kind": "figure",
+      "label": "Said once, understood twice",
+      "term": "Syllepsis, or combination",
+      "about": "A word used only once takes on two meanings at the same time, as though said again in the next clause in another sense.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "This name is given to the figure when only one word is used, and yet it takes on two meanings at the same time.",
+        "at": "Syllepsis; or, Combination, p. 296",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/296/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "like-inflections",
+      "kind": "figure",
+      "label": "Same grammatical endings",
+      "term": "Homœoptoton, or like inflections",
+      "about": "Nearby words end alike because they share the same grammatical ending, as of a verb or noun, a likeness that may be lost in translation.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The Repetition of Inflections",
+        "at": "Homœoptoton: or, Like Inflections, p. 177",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/177/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "three-for-one",
+      "kind": "figure",
+      "label": "Three words, one thing",
+      "term": "Hendiatris, or three for one",
+      "about": "Three nouns are used but one thing is meant, two of them standing as strong adjectives that describe the main one.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "Three words used, but one thing meant",
+        "at": "Hendiatris; or, Three for One, p. 673",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/673/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "arraignment",
+      "kind": "figure",
+      "label": "One word out of its usual place",
+      "term": "Anastrophe, or reversal",
+      "about": "One word is turned out of its usual place in the sentence, and so receives great emphasis.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "The figure is so-called because one word is turned, or turned back out of its proper or usual position in a sentence.",
+        "at": "Anastrophe; or, Arraignment, p. 699",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/699/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "mid-cut",
+      "kind": "figure",
+      "label": "A word split by another word",
+      "term": "Tmesis, or mid-cut",
+      "about": "A compound word or joined phrase is split, with one or more words set between its parts.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "It is a figure by which a compound word or connected phrase is separated, and the position of its syllables changed, by the intervention of one or more words.",
+        "at": "Tmesis; or, Mid-cut, p. 702",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/702/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-11-29"
+      }
+    },
+    {
+      "id": "rhyming-words",
+      "kind": "figure",
+      "label": "Words that sound alike",
+      "term": "Paronomasia, or rhyming-words",
+      "about": "Words that sound alike, though they differ in origin and meaning, are set close together in the Hebrew or Greek, so that the ear marks what is said.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "the point is that two (or more) words are different in origin and meaning, but are similar in sound or appearance.",
+        "at": "Paronomasia; or, Rhyming-Words, p. 307",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/307/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
+    },
+    {
+      "id": "derivation",
+      "kind": "figure",
+      "label": "Words from the same root",
+      "term": "Paregmenon, or derivation",
+      "about": "Words that come from the same root are set close together in the Hebrew or Greek, alike in sound but not the same in sense.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "In this figure the repeated words are derived from the same root.",
+        "at": "Paregmenon; or, Derivation, p. 304",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/304/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
+    },
+    {
+      "id": "foreign-rhyming-words",
+      "kind": "figure",
+      "label": "A sound-play behind the Greek",
+      "term": "Parechesis, or foreign rhyming-words",
+      "about": "Words in the Greek may stand for Hebrew or Aramaic words that sound alike in that tongue. It is a suggestion about what lies behind the text, not something the text shows.",
+      "defined": {
+        "source": "bullinger-fos",
+        "quote": "Parechesis is a Paronomasia , when the repeated words of similar sound are in another tongue .",
+        "at": "Parechesis; or, Foreign Paronomasia, p. 321",
+        "url": "https://archive.org/details/figuresofspeechu00bull/page/321/mode/1up",
+        "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+        "retrieved": "2026-12-22"
+      }
     }
   ],
   "quotable": [

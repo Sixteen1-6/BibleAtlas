@@ -1,6 +1,40 @@
 {
   "notes": [
     {
+      "id": "esther-1-3-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Esther 1:3-5",
+      "strength": "some interpreters",
+      "short": "Verse 5 may return to the feast of verse 3",
+      "about": "Verse 3 names the king’s feast, and verse 4 turns aside to the 180 days in which he showed his riches. Verse 5 goes on from those days and only then describes the feast. On this reading there is one feast, of seven days, and the break in the sentence is why some have seen a second one in verse 5.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Esther 1:5",
+        "words": "At the end of this time",
+        "means": "the words that go on from the 180 days of verse 4 and only then take up the feast of verse 3 again, on this reading"
+      },
+      "original": {
+        "note": "In Hebrew verse 4 hangs on verse 3 with be-har’oto, “when he showed,” and verse 5 goes on from it with u-vimlot, “and when” these days were full.",
+        "strong": [
+          "H7200",
+          "H4390"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the description of the feast does not follow until verse 5, where it is joined to the closing words of verse 4. He calls this link, following on the side clause of verse 4, an anacoluthon, and says it gave rise to the mistaken view that verse 5 speaks of a second banquet.",
+      "limit": "Others take verse 5 as a second feast, different from the one in verse 3. This translation begins new sentences at verses 4 and 5, so the break shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 1:3-5",
+          "quote": "the description of the banquet not following till Est 1:5 , where, however, it is joined to the concluding words of Est 1:4 ... The connection ... following upon the accessory clause, Est 1:4 , is anacoluthistic, and the anacoluthon has given rise to the misconception, by which Est 1:5 is understood to speak of a second banquet differing from the משׁתּה of Est 1:3",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "esther-1-13-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -104,6 +138,97 @@
           "source": "keil-delitzsch",
           "on": "Esther 2:3",
           "quote": "ונתון is the infin. abs., used instead of the verb. fin. to give prominence to the matter: let them appoint.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-3-9-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Esther 3:9",
+      "strength": "some interpreters",
+      "short": "Haman's silver may answer an unspoken objection",
+      "about": "Haman asks for a decree to destroy a whole people, and in the same breath offers the king a huge sum of silver. The offer can be read as meeting an objection the king might raise: that he would lose revenue if so many of his subjects were destroyed.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Esther 3:9",
+        "words": "ten thousand talents of silver",
+        "means": "an offer that may answer, in advance, the objection that the king would lose revenue"
+      },
+      "evidence": "Matthew Henry says Haman thought the sum would be a powerful inducement to the king to consent, and would obviate the strongest objection against him: that the government must lose revenue by the destruction of so many of its subjects. So great a sum, he hoped, would be equivalent for that.",
+      "limit": "Haman does not put the objection into words; it is read from his offer. His words can also be read simply as he says them: the silver is “to pay those who carry it out.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Esther 3:9",
+          "quote": "This, he thought, would be a powerful inducement to the king to consent, and would obviate the strongest objection against him, which was that the government must needs sustain loss in its revenues by the destruction of so many of its subjects; so great a sum, he hoped, would be equivalent for that.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-3-15-description-of-actions",
+      "kind": "figure",
+      "form": "description-of-actions",
+      "ref": "Esther 3:15",
+      "strength": "some interpreters",
+      "short": "The king drinks while the city is in confusion",
+      "about": "The order to destroy the Jews goes out, the king and Haman sit down to drink, and the city is in confusion. The verse can be seen as a picture drawn with one simple stroke: a ruler enjoying himself with his favorite while his cruelty was tearing apart the hearts and homes of thousands.",
+      "figure": {
+        "name": "Pragmatographia",
+        "ref": "Esther 3:15",
+        "words": "the king and Haman sat down to drink, but the city of Susa was in confusion",
+        "means": "a picture, drawn with one stroke, of a ruler at his pleasures while his cruelty tears apart the hearts and homes of thousands"
+      },
+      "refs": [
+        "Esther 3:13"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the completeness of the word-painting in this verse exquisite. He says the historian, by a simple stroke, has drawn a graphic picture of a despot at his pleasures with his favorite while his cruelties were rending the hearts and homes of thousands of his subjects.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Esther 3:15",
+          "quote": "The completeness of the word-painting in this verse is exquisite. The historian, by a simple stroke, has drawn a graphic picture of an Oriental despot, wallowing with his favorite in sensual enjoyments, while his tyrannical cruelties were rending the hearts and homes of thousands of his subjects.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-4-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Esther 4:11",
+      "strength": "some interpreters",
+      "short": "The person first, then one law for all",
+      "about": "In the Hebrew, Esther’s message names the person first, any man or woman, and says who is meant: one who goes in to the king without being called. Then the sentence changes course and the law becomes its subject: one and the same law for that person, death, unless the king holds out the scepter.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Esther 4:11",
+        "words": "one law applies",
+        "means": "where the sentence leaves the person it began with and states the law: one and the same for whoever comes unsummoned"
+      },
+      "original": {
+        "note": "In Hebrew the words for every man and woman come first and are left standing; two clauses with asher, “who,” follow, and then achat dato, one law concerning him.",
+        "strong": [
+          "H1881",
+          "H0259",
+          "H0834"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the man and woman stand first on their own, two relative clauses follow, and then comes a predicate that is an anacoluthon: one and the same law is for him, the one who appears unsummoned, namely to put him to death.",
+      "limit": "This translation puts the law before the person, so the change of course shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 4:11",
+          "quote": "with respect to every man or woman that shall come in unto the king, into the inner court, that is not called - one (the same) law (is) for him: to put (him) to death ... precede as nominativi absol.; these are followed by two relative clauses, which are succeeded by the anacoluthic predicate דּתו אחת: one and the same law is for him",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -230,6 +355,115 @@
       ]
     },
     {
+      "id": "esther-6-7-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Esther 6:7-9",
+      "strength": "some interpreters",
+      "short": "The man is named first, then left until verse 9",
+      "about": "Haman starts with the man, then leaves him to list what such an honor calls for: the king’s robe, the king’s horse, the crest and a noble prince. Only in verse 9 does he come back to the man, and by then he is the one to be robed. All that goes with the honor is listed beforehand.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Esther 6:9",
+        "words": "the man the king wants to honor",
+        "means": "the man named first in verse 7, taken up again only now, as the one to be robed"
+      },
+      "original": {
+        "note": "In Hebrew Haman opens with ish, “a man,” left standing on its own; verse 9 takes him up again as the one they are to clothe, et ha-ish, “the man.”",
+        "strong": [
+          "H0376",
+          "H3847"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the man stands first on his own in verse 7 and what is said of him does not follow until verse 9, where he is taken up again by an anacoluthon. The clauses between list beforehand all that belongs to such a mark of honor.",
+      "limit": "This translation opens with “For the man,” so he is left hanging less plainly than in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 6:7-9",
+          "quote": "אישׁ, Est 6:7 , precedes absolutely, and the predicate does not follow till והלבּישׁוּ, Est 6:9 , where the preceding subject is now by an anacoluthon taken up in the accusative (את־האישׁ). Several clauses are inserted between, for the purpose of enumerating beforehand all that appertains to such a token of honour: a royal garment, a royal steed, a crown on the head",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-6-11-proud-brought-low-the-lowly-lifted-up",
+      "kind": "figure",
+      "form": "proud-brought-low-the-lowly-lifted-up",
+      "ref": "Esther 6:11",
+      "strength": "widely agreed",
+      "short": "Proud Haman must honor the man he meant to hang",
+      "about": "Haman had come to ask the king to hang Mordecai, and thought the honors the king spoke of were for himself. Now he must robe Mordecai, lead him through the square and cry out his honor. The proud man is humbled before the man whose death he was seeking, and humble Mordecai is honored.",
+      "figure": {
+        "name": "Reversal of fortune",
+        "ref": "Esther 6:11",
+        "words": "arrayed Mordecai, and paraded him",
+        "means": "proud Haman must publicly honor the man whose death he was about to ask for"
+      },
+      "refs": [
+        "Esther 6:4",
+        "Esther 6:6"
+      ],
+      "evidence": "Matthew Henry says Mordecai rides in state through the city, proud Haman putting this honor on him and humble Mordecai accepting it. Adam Clarke calls it a mortifying reverse of human fortune. C. F. Keil (Keil and Delitzsch) says Haman could know no deeper mortification than to honor publicly the man whose execution he was about to propose, and that the insignificant Jew is now highly honored.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Esther 6:11",
+          "quote": "Mordecai is dressed up, and rides in state through the city, recognized as the king's favourite ... It is hard to say which of the two put a greater force upon himself, proud Haman in putting this honour upon Mordecai, or humble Mordecai in accepting it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Esther 6:10",
+          "quote": "O mortifying reverse of human fortune! How could Haman bear this?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 6:11-13",
+          "quote": "A deeper mortification he could not have experienced than that of being obliged, by the king's command, publicly to show the highest honour to the very individual whose execution he was just about to propose to him. ... now that the insignificant Jew has become, as by a miracle, a man highly honoured by the king",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-7-7-proud-brought-low-the-lowly-lifted-up",
+      "kind": "figure",
+      "form": "proud-brought-low-the-lowly-lifted-up",
+      "ref": "Esther 7:7",
+      "strength": "some interpreters",
+      "short": "Proud Haman begs the queen for his life",
+      "about": "Haman's plot would have destroyed Esther and her people. Now the king is in a fury, and this powerful man must beg her for his life. It can be read as God doing here what Mary later sings of: He looks on the humble state of His servant and scatters the proud (Luke 1:48, 51).",
+      "figure": {
+        "name": "Reversal of fortune",
+        "ref": "Esther 7:7",
+        "words": "beg Queen Esther for his life",
+        "means": "the proud man now pleads for his life with the queen who had been doomed to die"
+      },
+      "refs": [
+        "Esther 7:4",
+        "Luke 1:48",
+        "Luke 1:51"
+      ],
+      "evidence": "Matthew Henry sets the two side by side: how mean Haman looks, falling at Esther's feet to beg for his life, and how great Esther looks, who of late had been neglected and doomed to the slaughter. He says that God thus regarded the low estate of His handmaiden and scattered the proud.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Esther 7:7",
+          "quote": "How mean Haman looks, when he stands up first and then falls down at Esther's feet, to beg she would save his life and take all he had. ... How great Esther looks, who of late had been neglected and doomed to the slaughter ... Thus did God regard the low estate of his handmaiden and scatter the proud in the imagination of their hearts",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "esther-8-5-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -295,6 +529,43 @@
       ]
     },
     {
+      "id": "esther-8-6-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "Esther 8:6",
+      "refs": [
+        "Esther 7:10",
+        "Esther 8:3-5"
+      ],
+      "strength": "commonly held",
+      "short": "Esther cannot bear to see her people destroyed",
+      "about": "Haman is dead, but his order against the Jews still stands. Esther weeps at the king's feet, then asks him twice how she could bear to see it carried out. Her plea shows how deeply she feels for her people: to see them destroyed would be more than she could bear.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "Esther 8:6",
+        "words": "How could I bear to see the destruction of my kindred?",
+        "means": "Esther’s deep feeling for her people, whose ruin she could not bear to see"
+      },
+      "evidence": "Matthew Henry calls this a pathetic plea (one full of feeling), and says she speaks of her kindred with a very tender concern and mingled her tears with her words. Joseph Benson gives the sense of her question: her heart will sink under the sight, and she will never be able to survive it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Esther 8:3-6",
+          "quote": "She enforces her petition with a pathetic plea: \"For how can I endure to see the evil that shall come upon my people? ... how can I endure to see the destruction of my kindred, that are dear to me?\" Esther, a queen, owns her poor kindred, and speaks of them with a very tender concern. Now it was that she mingled her tears with her words",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Esther 8:6",
+          "quote": "For how can I endure to see the destruction of my kindred? My heart will sink under it, and I shall never be able to survive it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "esther-8-8-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -353,6 +624,72 @@
           "source": "keil-delitzsch",
           "on": "Esther 9:1",
           "quote": "נהפוך is infin. abs., used instead of the imperf. ... it is not a change of the day which is here spoken of, but a change of the hope of the enemies into its opposite; hence we must regard הוּא as neuter: it was changed, i.e., the contrary occurred.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-9-21-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "Esther 9:21-22",
+      "strength": "some interpreters",
+      "short": "The command may be taken up again after an aside",
+      "about": "Mordecai’s letter tells the Jews to keep two days every year. Before it says how, it recalls why: on those days they gained rest from their enemies, and their sorrow turned to joy. Then “these were to be days of feasting and joy” can be read as taking up the command again.",
+      "figure": {
+        "name": "Epanalepsis",
+        "ref": "Esther 9:22",
+        "words": "these were to be days",
+        "means": "the command to keep the two days, taken up again after the words about why"
+      },
+      "refs": [
+        "Esther 9:20"
+      ],
+      "original": {
+        "note": "In Hebrew the verb for keeping the days, asah, stands in verse 21 (osim) and comes again in verse 22 (la’asot).",
+        "strong": [
+          "H6213"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Hebrew words of verse 21 for keeping the days are, after long parentheses, taken up again in verse 22, that they should keep them as days of feasting and joy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 9:21-22",
+          "quote": "that they should keep the 14th day of the month Adar and the 15th day of the same yearly ... that they should keep them as days of feasting and joy ... יום עשׂה, to keep, to celebrate a day. The עשׂים להיות, Est 9:21 , is after long parentheses taken up again in אותם לעשׂות.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-9-24-summarising",
+      "kind": "figure",
+      "form": "summarising",
+      "ref": "Esther 9:24-25",
+      "strength": "some interpreters",
+      "short": "Haman's plot and fall retold in two verses",
+      "about": "The book has told at length how Haman plotted against the Jews, cast the lot and was hanged. Here the story is run through again in two verses. This can be read as a brief summing up, given to explain why the Jews keep this feast and why it is called Purim.",
+      "figure": {
+        "name": "Epitrochasmos, or summarising",
+        "ref": "Esther 9:24",
+        "words": "had plotted against the Jews",
+        "means": "the start of a brief retelling of the events that gave rise to the feast"
+      },
+      "refs": [
+        "Esther 3:6-7",
+        "Esther 7:10",
+        "Esther 9:26"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the reason the Jews agreed to keep the feast is given in Esther 9:24 and 9:25, and its name explained in 9:26, by a brief recapitulation of the events which gave rise to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 9:24-26",
+          "quote": "The reason of their so doing is given in Est 9:24 and Est 9:25 , and the name of this festival is explained, Est 9:26 , by a brief recapitulation of the events which gave rise to it.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

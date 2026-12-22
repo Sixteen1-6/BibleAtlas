@@ -73,6 +73,11 @@ export interface Extra<D> {
   /** The line for a verse, or null when this extra has nothing to say about it.
    * Called on every render: make it a lookup, and do the work in load(). */
   note(verse: VerseRef, data: D): NoteLine | null;
+  /** Optional: what the verse's panel will need, fetched quietly once its line
+   * has shown for a moment, so the panel opens at the tap: files under
+   * web/public/data/, and the panel's own code. Keep it to what this verse
+   * needs. Commentary is fetched only for a reader who has finished the notice. */
+  warm?(verse: VerseRef, data: D, a: Atlas): readonly (string | (() => Promise<unknown>))[];
   /** The one-tap depth view behind the note. */
   Panel: ComponentType<PanelProps<D>>;
   /** Optional: on wider screens, the panel reaches up over the map of links

@@ -1,6 +1,79 @@
 {
   "notes": [
     {
+      "id": "jonah-1-2-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Jonah 1:2",
+      "strength": "commonly held",
+      "short": "Nineveh is “great” in more than size",
+      "about": "God calls Nineveh a great city. The word can be read as telling more than how large it was: it may point to the city's power, or to its importance in God's eyes as the chief city of the Gentile world. At the end of the book God asks whether He should not care about it.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Jonah 1:2",
+        "words": "great",
+        "means": "describes Nineveh by more than its size: its power, or its importance in God's eyes"
+      },
+      "refs": [
+        "Jonah 3:3",
+        "Jonah 4:11"
+      ],
+      "evidence": "E. B. Pusey (Barnes' Notes) says God calls it that great city not in relation to its extent only, but its power. C. F. Keil (Keil and Delitzsch) says the epithet is not meant to point out its majestic size, but its importance in the eye of God and as the capital of the Gentile world.",
+      "limit": "The readings differ: one takes the word of the city's power as well as its extent, the other of its importance rather than its size. Jonah 3:3 also tells how large it was.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jonah 1:2",
+          "quote": "Nineveh could very justly be called the great city, Jonah does not apply this epithet to it with the intention of pointing out to his countrymen its majestic size, but ... with reference to the importance which Nineveh had, both in the eye of God, and with regard to the divine commission which he had received, as the capital of the Gentile world",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Jonah 1:2",
+          "quote": "God calls it \"that great city,\" not in relation to its extent only, but its power. A large weak city would not have been called a \"great city unto God\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jonah-1-2-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Jonah 1:2",
+      "strength": "some interpreters",
+      "short": "Why Jonah’s preaching is “against” Nineveh",
+      "about": "The LORD sends Jonah to Nineveh to “preach against it.” The next words can be read as explaining “against”: the city’s “wickedness has come up before Me.” On this reading they show that Jonah’s preaching was to be a threatening message.",
+      "refs": [
+        "Jonah 3:2"
+      ],
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Jonah 1:2",
+        "words": "its wickedness has come up before Me",
+        "means": "what shows that the preaching “against” the city was to be a threatening message"
+      },
+      "original": {
+        "note": "In Hebrew the word here is not the word for “to” that stands in the second call, in Jonah 3:2. It can be read in its proper sense, “against.”",
+        "strong": [
+          "H5921"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the word used here does not stand for the one in Jonah 3:2, but keeps its proper meaning, against. He says it marks the threatening nature of the preaching, as the explanatory clause which follows clearly shows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jonah 1:1-2",
+          "quote": "על does not stand for אל ( Jon 3:2 ), but retains its proper meaning, against, indicating the threatening nature of the preaching, as the explanatory clause which follows clearly shows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jonah-1-2-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -117,6 +190,43 @@
       ]
     },
     {
+      "id": "jonah-1-10-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Jonah 1:10",
+      "strength": "commonly held",
+      "short": "What Jonah told the sailors first is written last",
+      "about": "The sailors cry “What have you done?”, and only then do we read that Jonah had told them he was fleeing from the LORD. In time the telling came first, and it can be read as part of his answer in verse 9. It may be put last to explain why the men were so afraid.",
+      "refs": [
+        "Jonah 1:9"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Jonah 1:10",
+        "words": "because he had told them",
+        "means": "Jonah had owned his flight before they cried out; it may be added here to explain their fear"
+      },
+      "evidence": "John Calvin says not all is told in verse 9: Jonah himself had told them of his flight, and Hebrew writers often add last what was said first, which grammarians call last first. C. F. Keil (Keil and Delitzsch) says his statement is not given completely in verse 9, and the confession of his sin comes afterwards as a supplement, to give the reason for the sailors' great fear.",
+      "limit": "The verse does not say just when Jonah told them, only that he had already done so when they cried out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jonah 1:9-10",
+          "quote": "all things are not here in the first verse related; for shortly after, it follows, that the sailors knew of Jonah’s flight; and that he had himself told them ... it is a mode of speaking common among the Hebrews to add in the last place what had been first said; and grammarians say, that it is ὕστερον προτερον, (last first,)",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jonah 1:9-10",
+          "quote": "In Jon 1:9 Jonah's statement is not given completely; but the principal fact, viz., that he was a Hebrew and worshipped Jehovah, is followed immediately by the account of the impression which this acknowledgement made upon the heathen sailors; and the confession of his sin is mentioned afterwards as a supplement, to assign the reason for the great fear which came upon the sailors in consequence.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jonah-1-10-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -155,6 +265,36 @@
           "on": "Jonah 1:10",
           "quote": "Jonah, by saying here that they feared with great fear, means that they were so smitten, that they really perceived that the God of Israel was a righteous judge ... it was a great fear, which, as I have said, must be considered as serious dread, since the fear which the unbelieving have soon vanishes.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jonah-1-10-wondering",
+      "kind": "figure",
+      "form": "wondering",
+      "ref": "Jonah 1:10",
+      "strength": "some interpreters",
+      "short": "“What have you done?” can be heard as amazement",
+      "about": "The sailors have learned that Jonah worships the God who made the sea, and that he is running from Him. Their “What have you done?” can be heard as words of wonder: why had he not obeyed so great a God, and how did he think to escape the Creator's hand?",
+      "refs": [
+        "Jonah 1:9"
+      ],
+      "figure": {
+        "name": "Thaumasmos, or wondering",
+        "ref": "Jonah 1:10",
+        "words": "What have you done?",
+        "means": "amazement that Jonah had not obeyed so great a God and thought to escape His hand"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes): the sailors' words are words of amazement and wonder, asking why Jonah had not obeyed so great a God and how he thought to escape the hand of the Creator.",
+      "limit": "The words may also be a rebuke, or a question asked in fear: the same verse says that the men were “even more afraid”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Jonah 1:10",
+          "quote": "Why hast thou done this? - They are words of amazement and wonder. Why hast thou not obeyed so great a God, and how thoughtest thou to escape the hand of the Creator ?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -230,6 +370,126 @@
       ]
     },
     {
+      "id": "jonah-2-2-working-out",
+      "kind": "figure",
+      "form": "working-out",
+      "ref": "Jonah 2:2",
+      "strength": "widely agreed",
+      "short": "Jonah says twice that he cried and was heard",
+      "about": "From inside the fish, Jonah says twice that he cried out and God heard him. First he calls it his distress; then he says it was from the belly of Sheol, the world of the dead. Saying it again makes his danger plainer, and may also show how great the kindness of God was.",
+      "refs": [
+        "Jonah 2:1"
+      ],
+      "figure": {
+        "name": "Exergasia, or working out",
+        "ref": "Jonah 2:2",
+        "words": "From the belly of Sheol I called for help",
+        "means": "the cry from distress in the first line, said again more fully"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Exergasia: or, Working Out, with Jonah's affliction told twice and Jehovah's respect to him told twice. C. F. Keil (Keil and Delitzsch) says the second half defines the distress still more minutely. John Calvin says Jonah first mentioned distress, but here more clearly expresses how remarkable God's kindness had been.",
+      "limit": "On one reading the belly of Sheol is the fish's belly, which was like a grave; on another it is the danger of death he was in, and not the fish itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jonah 2:2",
+          "at": "Exergasia: or, Working Out, p. 400",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/400/mode/1up",
+          "quote": "a “I cried by reason of mine affliction unto the Lord, b and he heard me: a Out of the belly of hell (Sheol) cried I, b and thou heardest my voice.” ... Here, in a and a we have Jonah’s affliction: and in b and b Jehovah’s respect to him.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jonah 2:2",
+          "quote": "The distress is still more minutely defined in the second hemistich by the expression ... \"out of the womb of the nether world.\" ... This is not to be taken as referring to the belly of the shark, as Jerome supposes. The expression is a poetical figure used to denote the danger of death, from which there is apparently no escape",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Jonah 2:2",
+          "quote": "that he might amplify the grace of God, he says, from the bowels of the grave He mentioned distress (angustiam — straitness) in the first clause; but here he more clearly expresses how remarkable and extraordinary had been the kindness of God, that he came forth safe from the bowels of the fish, which were like the bowels of the grave.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jonah-2-3-working-out",
+      "kind": "figure",
+      "form": "working-out",
+      "ref": "Jonah 2:3",
+      "strength": "commonly held",
+      "short": "Cast into the deep, told again line by line",
+      "about": "Jonah tells where God cast him, and then tells the same danger again in closer detail: the deep, the heart of the seas, the current around him, the waves over him. On one reading the deep as a whole stands in the first and last lines, with the waters that make it up in the two between.",
+      "figure": {
+        "name": "Exergasia, or working out",
+        "ref": "Jonah 2:3",
+        "words": "into the heart of the seas",
+        "means": "the deep he was cast into, told again in closer detail"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Exergasia: or, Working Out, with the deep as a whole in the first and last lines and the waters which make it up in the two between. C. F. Keil (Keil and Delitzsch) calls the verse a more minute description of the peril of death, in which the deep is defined by the heart of the seas as the deepest abyss of the ocean.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jonah 2:3",
+          "at": "Exergasia: or, Working Out, p. 400",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/400/mode/1up",
+          "quote": "c For thou hadst cast me into the deep, d in the midst of the seas; d and the floods compassed me about: c all thy billows and thy waves passed over me.” ... In c and c we have the deep as a whole, and in d and d the waters which make it up.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jonah 2:3",
+          "quote": "The more minute description of the peril of death is attached by Vav consec., to express not sequence in time, but sequence of thought. ... Metsūlâh, the deep, is defined by \"the heart of the seas\" as the deepest abyss of the ocean.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The current and the waves can also be read as what came of being cast into the deep, and not simply as the same thing told again."
+    },
+    {
+      "id": "jonah-2-6-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Jonah 2:6",
+      "strength": "commonly held",
+      "short": "Jonah speaks of his rescue as if already done",
+      "about": "Jonah prays from inside the fish, yet he says that God raised his life from the pit. The words can be read as the language of faith: the rescue was still to come, but Jonah was so sure of the LORD his God that he spoke of it as if it were already done.",
+      "refs": [
+        "Jonah 2:1",
+        "Jonah 2:10"
+      ],
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Jonah 2:6",
+        "words": "You raised my life from the pit",
+        "means": "a rescue still to come, spoken of in faith as if it were already done"
+      },
+      "evidence": "Matthew Henry prefers to suppose Jonah said this in the fish's belly, as the language of his faith, speaking of his rescue with as much assurance as if it were done already. A. R. Fausset (Jamieson, Fausset and Brown) says Jonah expresses his sure hope of deliverance and speaks as if it were actually being accomplished.",
+      "limit": "The words can also be taken as thanks for a rescue already past: from drowning, when the fish took him in, or, as some think, from the fish itself, once he was on dry land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Jonah 2:1-9",
+          "quote": "Some think he said this when he was vomited up on dry ground; and then it is the language of thankfulness ... Or, rather, we may suppose it spoken while he was yet in the fish's belly, and then it is the language of his faith ... and he speaks of it with as much assurance as if it were done already",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Jonah 2:6",
+          "quote": "As in the previous clauses he expresses the hopelessness of his state, so in this, his sure hope of deliverance through Jehovah's infinite resources. \"Against hope he believes in hope,\" and speaks as if the deliverance were actually being accomplished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jonah-2-7-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -250,6 +510,99 @@
           "source": "clarke",
           "on": "Jonah 2:7",
           "quote": "My prayer came in unto thee - Here prayer is personified, and is represented as a messenger going from the distressed, and entering into the temple of God, and standing before him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jonah-2-9-epiphonema",
+      "kind": "figure",
+      "form": "epiphonema",
+      "ref": "Jonah 2:9",
+      "strength": "commonly held",
+      "short": "Jonah’s prayer closes with a cry: God saves",
+      "about": "Jonah prays from inside the fish. After his thanks and his vows he ends with one short cry: “Salvation is from the LORD!” It closes the prayer by owning God as the Savior of His people, the only One who can save.",
+      "figure": {
+        "name": "Epiphonema",
+        "ref": "Jonah 2:9",
+        "words": "Salvation is from the LORD",
+        "means": "the cry that ends the prayer: saving belongs to God, and only He can do it"
+      },
+      "evidence": "E. W. Bullinger lists the words under Epiphonema, an exclamation at the conclusion of a sentence. Matthew Henry says Jonah concludes with an acknowledgment of God as the Saviour of His people, who only can work salvation, be the danger ever so great.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jonah 2:9",
+          "at": "Epiphonema; or, Exclamation, p. 464",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/464/mode/1up",
+          "quote": "an exclamation at the conclusion of a sentence ... “Salvation is of the Lord.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Jonah 2:1-9",
+          "quote": "He concludes with an acknowledgment of God as the Saviour of his people: Salvation is of the Lord; it belongs to the Lord ... He only can work salvation, and he can do it be the danger and distress ever so great",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jonah-3-3-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Jonah 3:3",
+      "strength": "widely agreed",
+      "short": "“Exceedingly great”: in Hebrew, great to God",
+      "about": "Nineveh was “an exceedingly great city”. The Hebrew says that it was a city great to God. God's name does the work of a word like “exceedingly”, because in Hebrew speech great things were linked with Him. The wording tells how very great the city was.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "Jonah 3:3",
+        "words": "exceedingly great",
+        "means": "very great indeed; the Hebrew says great to God"
+      },
+      "original": {
+        "note": "In Hebrew the words are gedolah lelohim, word for word great to God.",
+        "strong": [
+          "H1419",
+          "H0430"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under a noun for an adjective: a city great to God, that is, an exceeding great city. Matthew Henry says that the phrase means exceedingly great, great things being named from God. Joseph Benson compares mountains of God, the same with great mountains. A. R. Fausset (Jamieson, Fausset and Brown) calls it an idiom: the Hebrew mind tied all greatness to God.",
+      "limit": "The same Hebrew words can also be read as saying that the city was great in God's own sight.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jonah 3:3",
+          "at": "Antimereia of the Noun: A Noun for an Adjective, pp. 503-504",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/503/mode/1up",
+          "quote": "“A city great to God”: i.e. , as in A.V. ... an exceeding great city.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Jonah 3:3",
+          "quote": "a city great to God, so the Hebrew phrase is, meaning no more than as we render it, exceedingly great; this honour that language does to the great God that great things derive their denomination from him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Jonah 3:3",
+          "quote": "Now Nineveh was an exceeding great city The Hebrew reads, A great city to God: so the mountains of God are the same with great mountains, Psa 36:6 , and the cedars of God are translated goodly cedars",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Jonah 3:3",
+          "quote": "Nineveh was an exceeding great city--literally, \"great to God,\" that is, before God. All greatness was in the Hebrew mind associated with GOD; hence arose the idiom",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -357,6 +710,37 @@
           "quote": "the expression is to be taken as including a part for the whole; for there is no perfect faith when men, being called to repentance, do suppliantly humble themselves before God; but yet it is a part of faith ... that the Ninevites believed God; for as they knew that God required the deserved punishment, they submitted to him, and, at the same time, solicited pardon",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "jonah-3-8-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Jonah 3:8",
+      "strength": "some interpreters",
+      "short": "The king urges every person to turn from evil",
+      "about": "The king has ordered fasting and sackcloth. Then he urges, “Let each one turn from his evil ways.” The appeal can be read as showing what the fast was for: to stir the people of Nineveh to fear God, and to bring about a change of heart and conduct in every one of them.",
+      "refs": [
+        "Jonah 3:7",
+        "Jonah 3:9"
+      ],
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Jonah 3:8",
+        "words": "Let each one turn from his evil ways",
+        "means": "the king’s appeal to each person to change his heart and conduct"
+      },
+      "evidence": "John Calvin says the king shows here for what purpose he had ordered the fasting: that the Ninevites might stir themselves to fear God, for he exhorts them to turn from their evil way, as though he told every one to change his disposition and conduct.",
+      "limit": "These words stand in the king's decree beside the orders to fast and to wear sackcloth (verses 7 and 8), so they can also be read as a plain command. They do not say that turning from evil earns mercy: the king leaves that with God and asks only, “Who knows?” (verse 9).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jonah 3:8",
+          "quote": "Here the heathen king shows for what purpose and with what design he had given orders respecting fasting and other things; it was done that the Ninevites might thus more effectually stimulate themselves to fear God; for he here exhorts them to turn from their evil way. ... it was as though he said, “Let every one of you change his disposition and his conduct; let us all become new creatures.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

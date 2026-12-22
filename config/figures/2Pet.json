@@ -118,6 +118,33 @@
       ]
     },
     {
+      "id": "2-peter-1-5-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "2 Peter 1:5-7",
+      "strength": "some interpreters",
+      "short": "Faith first, then each grace may lead to the next",
+      "about": "Peter begins with faith, adds virtue, then knowledge, and goes on to love in verse 7. The list can be read as set in order: faith leads, love closes the list, and each grace is a step to the one after it, which in turn makes it fuller.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "2 Peter 1:5",
+        "words": "to your faith virtue; and to virtue, knowledge",
+        "means": "the graces set in order, faith at the head and each one leading to the next"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says each grace becomes the stepping stone to the next, which in turn qualifies and completes the one before it, and that faith leads the band and love brings up the rear. He marks these words as taken from an earlier writer.",
+      "limit": "Not every reader finds a set order in the list; some take it only as a call to gain all these graces. The note does not claim that they must be gained one after another in time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Peter 1:5-7",
+          "quote": "Each grace being assumed, becomes the stepping stone to the succeeding grace: and the latter in turn qualifies and completes the former. Faith leads the band; love brings up the rear [BENGEL].",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-peter-1-5-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -154,6 +181,85 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "2-peter-1-10-last-first",
+      "kind": "figure",
+      "form": "last-first",
+      "ref": "2 Peter 1:10",
+      "strength": "commonly held",
+      "short": "“Calling” is named first, though it may come second",
+      "about": "Peter writes “calling and election”, yet God’s choosing can be seen as coming first, with His call following from it, so that the second is named first. One reason given is that we know His call before we know His choice; another is that the weightier word is kept for last.",
+      "figure": {
+        "name": "Hysteron-Proteron",
+        "ref": "2 Peter 1:10",
+        "words": "calling and election",
+        "means": "God’s call, which on this reading follows His choice, is named ahead of it"
+      },
+      "evidence": "John Calvin says Peter mentions calling first, though it is the last in order, because election has the greater weight and is rightly put after. A. R. Fausset (Jamieson, Fausset and Brown) says election goes before calling and is the main thing, and that calling is put first because we know God's calling before His election.",
+      "limit": "The two words can also be read as one and the same thing, or with the choosing following once the call is obeyed. Then nothing is turned round.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Peter 1:10",
+          "quote": "He mentions calling first, though the last in order. The reason is, because election is of greater weight or importance; and it is a right arrangement of a sentence to subjoin what preponderates.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 1:10",
+          "quote": "Peter subjoins election to calling, because the calling is the effect and proof of God's election, which goes before and is the main thing ... We know His calling before His election, thereby calling is put first.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-1-13-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "2 Peter 1:13",
+      "strength": "commonly held",
+      "short": "“In the tent of my body” means still alive",
+      "about": "Peter will go on reminding his readers as long as he is alive. He says it the long way round, as living “in the tent of my body.” A tent can suggest how short the soul's stay in the body is. In the next verse he speaks of his death in the same way: the tent “will soon be laid aside.”",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "2 Peter 1:13",
+        "words": "live in the tent of my body",
+        "means": "am alive"
+      },
+      "refs": [
+        "2 Peter 1:14"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Periphrasis, though strictly he calls it a euphemism: to be in this tabernacle means to be alive, and in verse 14 to put it off means to die. Albert Barnes explains the words as meaning as long as Peter lives, or is in the body, and says the body is called a tabernacle or tent because the soul resides in it for a little time.",
+      "limit": "More strictly, this may be called a euphemism: the longer wording is a pleasant way to speak of an unpleasant fact, that Peter must soon die, instead of saying it plainly.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 1:13",
+          "at": "Periphrasis; or, Circumlocution, pp. 422-423",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/422/mode/1up",
+          "quote": "“As long as I am in this tabernacle”: i.e., am alive. Verse 14, “Shortly I must put off this my tabernacle”: i.e., must die. This is strictly speaking Euphemy ... a pleasant periphrasis to describe an unpleasant fact, instead of naming it plainly.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Peter 1:13",
+          "quote": "As long as I am in this tabernacle - As long as I live; as long as I am in the body. The body is called a tabernacle, or tent, as that in which the soul resides for a little time.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "original": {
+        "note": "In Peter's Greek he speaks only of being in “this tent.” The BSB has “live” for “am,” and adds “of my body” to say what the tent is.",
+        "strong": [
+          "G4638"
+        ]
+      }
     },
     {
       "id": "2-peter-1-16-hendiadys",
@@ -232,6 +338,42 @@
           "quote": "“For he received from God the Father honour and glory ”: i.e. , honour, yes-and glorious honour too. Christ received this glorious honour, which was put upon Him, “on the holy mount” of transfiguration.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-1-19-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "2 Peter 1:19",
+      "strength": "commonly held",
+      "short": "The lamp and the dawn, read as a note put in",
+      "about": "The words about the lamp, the dawn and the morning star can be read as a note put in. Then “in your hearts” goes with paying attention: believers are to heed the word of the prophets in their hearts until Christ appears.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "2 Peter 1:19",
+        "words": "as to a lamp shining in a dark place, until the day dawns and the morning star rises",
+        "means": "a note put in: the word of the prophets is the light to heed in the heart until the day of Christ's appearing"
+      },
+      "evidence": "E. W. Bullinger puts the light, the dawn and the day-star in brackets and says it is clear there must be a parenthesis here: we are to heed the prophetic word in our hearts until Christ appears. A. R. Fausset (Jamieson, Fausset and Brown) calls best the punctuation that puts the same words in brackets, for what believers wait for is the day's visible showing at Christ's coming.",
+      "limit": "The BSB prints no brackets here. As it stands there, “in your hearts” goes with the rising of the morning star.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 1:19",
+          "at": "Parenthesis, p. 470",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/470/mode/1up",
+          "quote": "(as unto a light that shineth in a dark place, until the day dawn, and the day-star arise) in your hearts.” Here, it is clear that there must be a parenthesis ... the meaning cannot be that we are exhorted to take heed to the prophetic word until Christ is revealed in our hearts! No; but we are to take heed in our hearts to this prophetic word, until the fulfilment comes in the appearing of Christ",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 1:19",
+          "quote": "However, TREGELLES' punctuation is best, \"whereunto ye do well to take heed (as unto a light shining in a dark place, until the day have dawned and the morning star arisen) in your hearts.\" For the day has already dawned in the heart of believers; what they wait for is its visible manifestation at Christ's coming.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -320,6 +462,64 @@
           "quote": "men did not speak by their own suggestion, but as truth was brought to them by God. ... The idea is, that in what they spake they were \"carried along\" by an influence from above. They moved in the case only as they were moved; they spake only as the influence of the Holy Ghost was upon them. They were no more self-moved than a vessel at sea is that is impelled by the wind",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-2-1-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "2 Peter 2:1",
+      "strength": "widely agreed",
+      "short": "“Destructive heresies” are ones that end in ruin",
+      "about": "Peter warns that false teachers will secretly bring in “destructive heresies”. His Greek says “heresies of destruction”: the name of a thing, destruction, stands where a describing word would be. It tells what these heresies lead to.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "2 Peter 2:1",
+        "words": "destructive heresies",
+        "means": "heresies that lead to destruction"
+      },
+      "original": {
+        "note": "In Greek the words are haireseis apōleias, “heresies of destruction”. The second word is used again for the “swift destruction” at the end of the verse.",
+        "strong": [
+          "G0139",
+          "G0684"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under a noun used for an adjective: destructive heresies or sects. Adam Clarke gives heresies of destruction, which would lead a man to perdition; Albert Barnes, heresies that will be followed by destruction; A. R. Fausset (Jamieson, Fausset and Brown), literally “of destruction”, entailing destruction on all who follow them.",
+      "limit": "“Heresies” can mean false teachings or the parties formed around them. This note is only about what “destructive” adds.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 2:1",
+          "at": "Antimereia: a noun (joined to another) for an adjective, p. 502",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/502/mode/1up",
+          "quote": "“Heresies of perdition”: i.e., destructive heresies or sects.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "2 Peter 2:1",
+          "quote": "Heresies of destruction; such as, if followed, would lead a man to perdition.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Peter 2:1",
+          "quote": "\"Heresies of destruction;\" that is, heresies that will be followed by destruction. The Greek word which is rendered \"damnable,\" is the same which in the close of the verse is rendered \"destruction.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 2:1",
+          "quote": "literally, \"of destruction\"; entailing destruction ... on all who follow them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -503,6 +703,37 @@
       ]
     },
     {
+      "id": "2-peter-2-8-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "2 Peter 2:8",
+      "strength": "some interpreters",
+      "short": "Peter tells of Lot's grief, not told in Genesis",
+      "about": "Genesis tells how Lot lived in Sodom and was led out before it was destroyed. It does not mention how the city's sin troubled his soul. Writing long afterwards, Peter can be read as adding that part of the story: day after day, what Lot saw and heard there tormented his righteous soul.",
+      "refs": [
+        "Genesis 13:12-13",
+        "Genesis 19:15-25"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "2 Peter 2:8",
+        "words": "was tormented in his righteous soul",
+        "means": "Lot's constant distress at what he saw and heard in Sodom, which Genesis does not mention"
+      },
+      "evidence": "Albert Barnes says that the effect which seeing and hearing the wickedness of Sodom had on the mind of Lot is not mentioned in Genesis, that nothing is more probable than Peter's statement, and that it cannot be determined whether it was founded on tradition or was a suggestion of inspiration to Peter's mind.",
+      "limit": "Peter does not say how he knew this. It may have been handed down, or the Spirit may have made it known to him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Peter 2:8",
+          "quote": "Seeing their open acts of depravity, and hearing their vile conversation. The effect which this had on the mind of Lot is not mentioned in Genesis, but nothing is more probable than the statement here made by Peter. Whether this statement was founded on tradition, or whether it is a suggestion of inspiration to the mind of Peter, cannot be determined.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-peter-2-14-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -538,6 +769,47 @@
           "on": "2 Peter 2:14",
           "quote": "cursed children--rather as Greek, \"children of curse,\" that is, devoted to the curse.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-2-16-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "2 Peter 2:16",
+      "strength": "some interpreters",
+      "short": "“A man’s voice” can mean a human kind of voice",
+      "about": "A donkey that had no speech rebuked the prophet Balaam “with a man’s voice”. The name “man” can be read as telling what kind of voice it was: a human voice, not an animal’s.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "2 Peter 2:16",
+        "words": "a man’s voice",
+        "means": "a human being's voice, in contrast to an animal's"
+      },
+      "refs": [
+        "2 Peter 2:15",
+        "Numbers 22:28"
+      ],
+      "original": {
+        "note": "In Greek the words are anthrōpou, “of a man”, and phōnē, “voice”.",
+        "strong": [
+          "G0444",
+          "G5456"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under a noun used for an adjective: a human being's voice, in contrast to an animal's.",
+      "limit": "This is one reading; the words can also mean simply the voice a man has. It takes nothing from the miracle: “the LORD opened the donkey’s mouth” (Numbers 22:28).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Peter 2:16",
+          "at": "Antimereia: a noun (joined to another) for an adjective, p. 502",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/502/mode/1up",
+          "quote": "“With the voice of a man” ... i.e., a human being’s voice in contrast to animal.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -758,6 +1030,88 @@
           "source": "barnes",
           "on": "2 Peter 3:4",
           "quote": "This reference to the \"fathers,\" by such scoffers, was probably designed to be ironical and contemptuous. Perhaps the meaning may be thus expressed: \"Those old men, the prophets, indeed foretold this event. ... They looked out for the signs of the end of the world, and expected that that day was drawing near. But those good men have died. They lived to old age, and then died as others",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-peter-3-4-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "2 Peter 3:4",
+      "strength": "widely agreed",
+      "short": "Peter states the scoffers’ objection and meets it",
+      "about": "Scoffers will say that everything goes on as it always has, so Christ is not coming. Peter puts their objection into words beforehand, then answers it in the next verses: the world of that time already perished once, in the flood. The steady course of nature does not prove that they are right.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "2 Peter 3:4",
+        "words": "everything continues as it has from the beginning of creation",
+        "means": "the scoffers’ objection, stated here and answered in the next verses from the flood"
+      },
+      "refs": [
+        "2 Peter 3:3",
+        "2 Peter 3:5-7"
+      ],
+      "evidence": "Albert Barnes says their argument rests on the stability of the laws of nature, a specious and plausible objection the apostle proposes to meet in the next verses. A. R. Fausset (Jamieson, Fausset and Brown) finds in verse 5 a confutation of their objection: the flood came in spite of such reasonings. John Calvin says Peter confutes the scoff by this, that the world once perished by a deluge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Peter 3:4",
+          "quote": "The argument here - for it was doubtless designed to be an argument - is based on the stability of the laws of nature, and the uniformity of the course of events. ... The specious and plausible objection arising from this source, the apostle proposes to meet in the following verses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 3:5",
+          "quote": "A confutation of their objection, \"all things continue as they were FROM THE BEGINNING OF CREATION.\" ... But, replies Peter, the flood came in spite of their reasonings; so will the conflagration of the earth come in spite of the \"scoffers\" of the last days",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "2 Peter 3:5",
+          "quote": "By one argument only he confutes the scoff of the ungodly, even by this, that the world once perished by a deluge of waters, when yet it consisted of waters.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "These are the scoffers' own words, so they can also be read simply as their mocking, quoted and then answered."
+    },
+    {
+      "id": "2-peter-3-8-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "2 Peter 3:8",
+      "strength": "commonly held",
+      "short": "An answer to doubts about the long wait",
+      "about": "So much time has passed, say the scoffers, and nothing has changed. Peter gives believers a second answer to that objection: what seems a long time to us is brief with the Lord. So the delay does not mean that God has gone back on His promise.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "2 Peter 3:8",
+        "words": "a thousand years are like a day",
+        "means": "the answer to the objection: a wait that seems long to us is brief with God"
+      },
+      "refs": [
+        "2 Peter 3:4",
+        "2 Peter 3:9"
+      ],
+      "evidence": "Albert Barnes calls this the second consideration by which the apostle meets the scoffers’ objection that much time had passed: what may seem long to us is brief with God, nor does delay mean His purposes are abandoned. A. R. Fausset (Jamieson, Fausset and Brown) says Peter adds another refutation, more for believers: God’s delay is not owing to inability or fickleness, and none is long to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Peter 3:8",
+          "quote": "the second consideration by which the apostle meets the objection of scoffers ... The objection was, that much time ... had passed away ... that which may seem to be a long time to us is a brief period with God. ... we cannot therefore infer, because the execution of His purposes seems to be delayed, that they are abandoned.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Peter 3:8",
+          "quote": "Besides the refutation of them ( Pe2 3:5-7 ) drawn from the history of the deluge, here he adds another (addressed more to believers than to the mockers): God's delay in fulfilling His promise is not, like men's delays, owing to inability or fickleness in keeping His word ... No delay which occurs is long to God",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

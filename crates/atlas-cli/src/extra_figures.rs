@@ -193,6 +193,10 @@ struct Defined {
     #[serde(default)]
     work: Option<String>,
     quote: String,
+    /// The passage the words stand on, for a set whose writers go book by
+    /// book: it says who wrote them, as a cite's `on` does.
+    #[serde(default)]
+    on: Option<String>,
     at: String,
     /// The page the words are on.
     url: String,
@@ -503,7 +507,11 @@ impl<'a> Check<'a> {
         self.text(at, "defined at", &d.at, AT_MAX);
         self.read(at, &d.read, &d.retrieved);
         let s = self.source(at, &d.source)?;
-        let (mut x, _) = self.credit(at, s, None, d.work.as_deref(), Some(&d.url))?;
+        let on = match &d.on {
+            Some(r) => Some(self.range(at, r)?),
+            None => None,
+        };
+        let (mut x, _) = self.credit(at, s, on, d.work.as_deref(), Some(&d.url))?;
         x["quote"] = json!(d.quote);
         x["at"] = json!(Self::place(&x, &d.at));
         x["read"] = json!(d.read);

@@ -1,6 +1,135 @@
 {
   "notes": [
     {
+      "id": "1-chronicles-1-28-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Chronicles 1:28",
+      "strength": "commonly held",
+      "short": "Isaac is named before his older brother",
+      "about": "Ishmael was born before Isaac, yet here Isaac is named first. The order goes by standing, not by age. Isaac may stand first as the lawful heir, the son of Abraham's wife Sarah, or as the son God had promised.",
+      "refs": [
+        "Genesis 16:15-16",
+        "Genesis 17:19-21",
+        "Genesis 21:5"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Chronicles 1:28",
+        "words": "Isaac and Ishmael",
+        "means": "Isaac, the younger, is put first, as the heir or as the son of the promise"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says that Isaac, though younger than Ishmael, is placed first as the legitimate heir, since Sarah alone was Abraham's true wife. C. F. Keil (Keil and Delitzsch) says that Isaac comes first as the son of the promise.",
+      "limit": "Only the two names stand in this order. The lists that follow give Ishmael's family before Isaac's (1 Chronicles 1:29-34).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Chronicles 1:28",
+          "quote": "Isaac, though younger than Ishmael, is placed first, as the legitimate heir, since Sarah alone was Abraham's true wife",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 1:28",
+          "quote": "In Ch1 1:28 only Isaac and Ishmael are so called; Isaac first, as the son of the promise.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-2-3-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Chronicles 2:3",
+      "strength": "widely agreed",
+      "short": "Judah's family comes first in the list",
+      "about": "Judah stands fourth among the sons of Israel (1 Chronicles 2:1-2), yet his family is the first to be traced. The order goes by honour, not by birth. Judah was set over his brothers (Genesis 49:8), and the Messiah was to come from his tribe.",
+      "refs": [
+        "1 Chronicles 2:1-2",
+        "Genesis 49:8-10",
+        "1 Chronicles 5:1-2"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Chronicles 2:3",
+        "words": "The sons of Judah",
+        "means": "Judah's family is put first, for the honour given to his tribe, from which the Messiah was to come"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Judah's line is first because the firstborn's right had passed to him and the Messiah was to spring from his tribe. Joseph Benson says the dominion was his, and that the Messiah's descent is the chief reason. Matthew Henry says the tribe was most praised and most dignified, so its genealogy is first; Christ was to be its top branch.",
+      "limit": "It was the rule that came to Judah. The birthright itself went to Joseph's sons (1 Chronicles 5:1-2).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 2:3",
+          "quote": "His descendants are enumerated first, because the right and privileges of the primogeniture had been transferred to him ( Gen 49:8 ), and because from his tribe the Messiah was to spring.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Chronicles 2:3",
+          "quote": "He puts Judah first, because the best part of the right of the firstborn, namely, the dominion, was conferred on him, Gen 49:8 ... The chief reason, however, why the genealogy of Judah is set down first, is because the Messiah was to descend from him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Chronicles 2:1-17",
+          "quote": "That tribe was most praised, most increased, and most dignified, of any of the tribes, and therefore the genealogy of it is the first and largest of them all. In the account here given of the first branches of that illustrious tree, of which Christ was to be the top branch",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-3-1-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "1 Chronicles 3:1",
+      "strength": "widely agreed",
+      "short": "The list comes back to David's royal line",
+      "about": "The writer had traced Ram's family down to Jesse and his children (1 Chronicles 2:10-17), then turned aside to the families of Ram's brothers, Caleb and Jerahmeel (2:18-55). With “the sons of David” he comes back to Ram's line and follows it on through the royal house.",
+      "refs": [
+        "1 Chronicles 2:9-17",
+        "1 Chronicles 2:18-55"
+      ],
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "1 Chronicles 3:1",
+        "words": "the sons of David",
+        "means": "the list returns to Ram's line, which it had left at Jesse's family, and goes on with David's house"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the writer returns to the point at which he had left the posterity of Ram, and traces David's family, the royal house of Judah. C. F. Keil (Keil and Delitzsch) says Ram's genealogy, traced only to Jesse, is taken up again after Caleb's and Jerahmeel's families. C. J. Ball (Ellicott's Commentary) says the chapter resumes the line of Ram, suspended at 2:17.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Chronicles 3:1",
+          "quote": "The writer returns to the point at which he had left the posterity of Ram Ch1 2:9 , Ch1 2:15 , and traces out the family of David - the royal house of the tribe of Judah.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 3:1",
+          "quote": "After the enumeration of the chief families of the two sons of Hezron, Caleb and Jerahmeel, in 1 Chron 2:18-55, the genealogy of Ram the second son of Hezron, which in Ch1 2:10-17 was only traced down to Jesse, the father of the royal race of David, is in 1 Chron 3 again taken up and further followed out.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 3",
+          "quote": "1Chronicles 3 . resumes the genealogy of the Hezronite house of Ram, suspended at 1Ch 2:17 . (1) The nine sons of David ( 1Ch 3:1-9 ).",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-4-7-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -142,6 +271,112 @@
       ]
     },
     {
+      "id": "1-chronicles-5-17-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Chronicles 5:17",
+      "strength": "commonly held",
+      "short": "Judah's king is named first, out of honour",
+      "about": "The families of Gad were listed under two kings, Jotham of Judah and Jeroboam of Israel. Jeroboam's list was the earlier, yet Jotham is named first. The order goes by honour, not by time. It may be that Judah comes first because its kings were the rightful ones.",
+      "refs": [
+        "2 Kings 14:23-25",
+        "2 Kings 15:32"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Chronicles 5:17",
+        "words": "Jotham king of Judah",
+        "means": "Judah's king is put first as a mark of honour, though Jeroboam's list was made earlier"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Jotham came to the throne twenty-five years after Jeroboam's death, and his registration is mentioned first because Judah had the legitimate kingship. C. J. Ball (Ellicott's Commentary) says Jeroboam's was the earlier in time, but the king of Judah is named first for honour's sake.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 5:17",
+          "quote": "These two kings did not reign contemporaneously, for Jotham ascended the throne in Judah twenty-five years after the death of Jeroboam of Israel. Here, therefore, two different registrations must be referred to, and that carried on under Jotham is mentioned first, because Judah had the legitimate kingship.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 5:17",
+          "quote": "Clearly, therefore, more than one registration is the basis of the above statistics. That of Jeroboam was the earlier in point of time; but the chronicler names the king of Judah first honoris causa.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-6-33-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Chronicles 6:33-34",
+      "strength": "commonly held",
+      "short": "Heman is named first of the three choir leaders",
+      "about": "David's three leaders of song are set out with their families: Heman first, then Asaph at his right hand, then Ethan on the left. Heman may come first because the high priests came from his family, or because he stood in the centre and led all three choirs when they sang together.",
+      "refs": [
+        "1 Chronicles 6:39",
+        "1 Chronicles 6:44-45"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Chronicles 6:34",
+        "words": "Heman",
+        "means": "put first of the three, for his family's rank or for his place as leader of the whole choir"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says Asaph usually comes before Heman, but here Heman is placed first because his family, the Kohathites, had the highest priestly rank and furnished the high priests. C. F. Keil (Keil and Delitzsch) says he is named first as head of the choir in the centre, so that the conducting of the whole fell to him.",
+      "limit": "The two reasons differ: one looks to the rank of Heman's family, the other to his own place in the choir.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Chronicles 6:33",
+          "quote": "In general Asaph takes precedence of Heman and Jeduthun, but here Heman is placed first, because his family, that of the Kohathites, had the highest priestly rank, being the family which furnished the high priests",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 6:33-38",
+          "quote": "Heman is named first as being the head of the choir of singers who stood in the centre, while Asaph and his choir stood on his right hand, and on the left Ethan and his choir, so that when they sang in concert the conducting of the whole fell to Heman.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-6-50-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "1 Chronicles 6:50-53",
+      "strength": "some interpreters",
+      "short": "This list may lead on to the Levites’ towns",
+      "about": "After the work of the priests comes a list of Aaron’s line, already given near the start of the chapter. Placed here, the list can be read as a bridge, leading the reader from the priests’ service to the next subject, the towns given to the Levites, Aaron’s family first.",
+      "figure": {
+        "name": "Metabasis",
+        "ref": "1 Chronicles 6:50",
+        "words": "These were the descendants of Aaron",
+        "means": "the list of high priests that leads on to the list of the Levites’ towns"
+      },
+      "refs": [
+        "1 Chronicles 6:3-8",
+        "1 Chronicles 6:49",
+        "1 Chronicles 6:54"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the remarks on the service of the priests are followed by a catalogue of the high priests, and that this genealogy has been drawn in here to form a transition to the list of the cities of the Levites.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 6:50",
+          "quote": "The remarks as to the service of the priests are followed by a catalogue of the high priests ... This genealogy ... has been drawn in here to form a transition to the enumeration of the cities of the Levites",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-7-11-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -175,6 +410,106 @@
           "on": "1 Chronicles 7:10-11",
           "quote": "In Ch1 7:11 the expression is contracted, as often happens in formulae which frequently recur; and the meaning is, \"All these are sons of Jediael ... (registered) according to the heads of their fathers'-houses ... האבות ראשׁי is contracted from בּית־אבות ראשׁי ... and the ל before ראשׁי ... depends upon the התיחשׂם ( Ch1 7:9 ) to be supplied in thought.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-8-8-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 Chronicles 8:8-9",
+      "strength": "some interpreters",
+      "short": "After an aside, the sentence may start again",
+      "about": "The sentence sets out to tell of the sons Shaharaim had in Moab, then turns aside to say that he had divorced Hushim and Baara. It can be read as leaving its beginning behind there and starting again, now with his wife Hodesh. On that reading the sons born in Moab are hers; their names come next.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 Chronicles 8:9",
+        "words": "His sons by his wife Hodesh",
+        "means": "the sentence begun in the verse before is taken up again here, after the aside about the two wives"
+      },
+      "refs": [
+        "1 Chronicles 8:10"
+      ],
+      "original": {
+        "note": "In Hebrew the verb for fathering children comes straight after Shaharaim’s name (holid), and after the aside it is said again (vayyoled). Only then do the names of the sons follow.",
+        "strong": [
+          "H3205"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words about the wives Shaharaim had sent away a parenthesis, by which the beginning of the main sentence is lost sight of, so that its verb is taken up again. He reads on: there he begat with Hodesh his wife, Jobab and the rest.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 8:8-9",
+          "quote": "he begat \"in the country of Moab after he had sent them, Hushim and Baara his wives, away; ... there begat he with Hodesh his wife, Jobab,\" etc. ... By this parenthesis, the beginning of the main sentence has been lost sight of, and the הוליד is taken up again in ויּולד.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation makes verse 8 a full sentence and verse 9 a heading for the names, so the fresh start shows only in the Hebrew. The words can also be read simply as two statements, one after the other."
+    },
+    {
+      "id": "1-chronicles-9-1-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "1 Chronicles 9:1",
+      "strength": "some interpreters",
+      "short": "A look back at the family lists that may lead on",
+      "about": "This verse looks back over the family lists just given: all Israel was recorded in them. It then names Judah’s exile to Babylon and its cause. So it can be read as closing the genealogies and leading on to the next subject, the people who lived in the land and in Jerusalem.",
+      "figure": {
+        "name": "Metabasis",
+        "ref": "1 Chronicles 9:1",
+        "words": "So all Israel was recorded in the genealogies",
+        "means": "a look back at the family lists, before the list of those who lived in Jerusalem"
+      },
+      "refs": [
+        "1 Chronicles 9:2-3"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verse forms the transition from the genealogies to the list of the inhabitants of Jerusalem, and so is properly the conclusion of the genealogies. He takes the people listed next as those who lived there before Judah was led captive into Babylon.",
+      "limit": "Readers differ on the people listed next: on one reading they lived in the land before the exile, though the BSB calls them the first to resettle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 9:1",
+          "quote": "That Ch1 9:1 forms the transition from the genealogies to the enumeration of the inhabitants of Jerusalem, and so is properly the conclusion of the genealogies in 1 Chron 2-8, is so manifest ... the \"former inhabitants\" can only be those who dwelt in their possessions before Judah was led captive into Babylon.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-9-33-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "1 Chronicles 9:33",
+      "strength": "commonly held",
+      "short": "“Day and night”: serving continually",
+      "about": "The Levite musicians stayed in the temple chambers, free from other duties, because they were on duty “day and night”. The two halves of a day are named together to mean continually: they were given wholly to their service.",
+      "figure": {
+        "name": "Merism",
+        "ref": "1 Chronicles 9:33",
+        "words": "day and night",
+        "means": "perpetually, continually"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words are not to be pressed, but signify perpetually, continually: the singers were given wholly to their service. Matthew Poole explains them as continually, and particularly in the morning and evening.",
+      "limit": "The words need not mean every single hour. On one reading they point above all to the morning and the evening.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 9:33-34",
+          "quote": "in order that they may apply themselves wholly to their service, for they are wholly busied therewith day and night. Day and night is not to be pressed, but signifies perpetually, continually.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Chronicles 9:33",
+          "quote": "Day and night, i.e. continually, and particularly in the morning and evening",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_chronicles/9.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -333,6 +668,42 @@
       ]
     },
     {
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "checked": "2026-12-22",
+      "id": "1-chronicles-11-22-exchange-of-parts-of-speech",
+      "ref": "1 Chronicles 11:22",
+      "strength": "some interpreters",
+      "short": "“Champions”: can be read as “lions of God”",
+      "about": "Benaiah struck down two champions of Moab. The Hebrew word for them can be read as “lions of God”, with “of God” telling what kind of lions they are: great lions, that is, champions.",
+      "refs": [
+        "2 Samuel 23:20"
+      ],
+      "figure": {
+        "name": "Antimereia",
+        "ref": "1 Chronicles 11:22",
+        "words": "champions",
+        "means": "great lions, that is, champions"
+      },
+      "original": {
+        "note": "In Hebrew, the word is “ariel”, which can mean “lion of God”.",
+        "strong": [
+          "H0739"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) gives the words as literally lions of God, that is, great lions or champions.",
+      "limit": "The word can also be taken as a man's name, Ariel, so that the two men would be his sons.",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 11:22",
+          "quote": "slew two lionlike men of Moab--literally, \"lions of God,\" that is, great lions or champions.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-12-14-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -356,6 +727,36 @@
           "quote": "David, while at Ziklag, had not so large an amount of forces as to give to each of these the command of so many men. ... the import of the passage is, that one of the least could discomfit a hundred, and the greatest was worth a thousand ordinary men; a strong hyperbole to express their uncommon valor.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-12-32-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "1 Chronicles 12:32",
+      "strength": "some interpreters",
+      "short": "“Men who understood the times” can mean statesmen",
+      "about": "The chiefs of Issachar are described as “men who understood the times.” This can be read as a longer way of calling them statesmen, men who understood public affairs. Esther 1:13 speaks in the same way of a king's advisers, “the wise men who knew the times.”",
+      "refs": [
+        "Esther 1:13"
+      ],
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "1 Chronicles 12:32",
+        "words": "men who understood the times",
+        "means": "read as statesmen, men who understood public affairs"
+      },
+      "evidence": "Matthew Henry says that to know the times is the periphrasis of statesmen. He takes the times here as the political times: these men understood public affairs, the temper of the nation and the tendencies of the present events.",
+      "limit": "The writer cited first names two other readings, the natural times and the times of the solemn feasts, and then prefers this one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Chronicles 12:32",
+          "quote": "They understood the natural times ... Or the ceremonial times, the times appointed for the solemn feasts ... Or, rather, the political times; they understood public affairs, the temper of the nation, and the tendencies of the present events. It is the periphrasis of statesmen that they know the times",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -595,6 +996,70 @@
       ]
     },
     {
+      "id": "1-chronicles-16-8-exultation",
+      "kind": "figure",
+      "form": "exultation",
+      "ref": "1 Chronicles 16:8-10",
+      "strength": "some interpreters",
+      "short": "The song calls the people to give thanks and rejoice",
+      "about": "This song for the ark opens with a call to the people: give the LORD thanks, sing to Him, make known His deeds. Then it calls on them to be glad: “let the hearts of those who seek the LORD rejoice.” These opening verses can be read as a summons to praise Him and to seek His face.",
+      "figure": {
+        "name": "Pæanismos, or exultation",
+        "ref": "1 Chronicles 16:10",
+        "words": "let the hearts of those who seek the LORD rejoice",
+        "means": "a call to those who seek the LORD to be glad in Him"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the hymn begins with a summons to praise the Lord and to seek His face (16:8-11), and that the singer exhorts his people to remember the wondrous works of the Lord.",
+      "limit": "Verses 8 and 9 call for thanks, song and telling; the word “rejoice” itself comes in verse 10.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 16:8",
+          "quote": "Beginning with a summons to praise the Lord, and to seek His face ( Ch1 16:8-11 ), the singer exhorts his people to remember the wondrous works of the Lord",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-16-8-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "1 Chronicles 16:8-36",
+      "strength": "some interpreters",
+      "short": "“Give thanks” opens the song and returns at its end",
+      "about": "David's song of thanksgiving opens with the call “Give thanks to the LORD.” The same call comes back as the song draws to a close, before a last prayer and words that bless Him. It can be read as a frame around what lies between: His covenant, and the call to all the earth to praise Him.",
+      "lines": [
+        {
+          "ref": "1 Chronicles 16:8",
+          "words": "Give thanks to the LORD; call upon His name;",
+          "key": "Give thanks"
+        },
+        {
+          "ref": "1 Chronicles 16:34",
+          "words": "Give thanks to the LORD, for He is good;",
+          "key": "Give thanks"
+        },
+        {
+          "ref": "1 Chronicles 16:36",
+          "words": "Blessed be the LORD, the God of Israel, from everlasting to everlasting."
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) outlines the song: it begins with a summons to praise the Lord, then come the covenant with the patriarchs and the praise of all the world, and in conclusion there is again the summons to thankfulness, with a prayer and a doxology (16:34-36).",
+      "limit": "The words that repeat are “Give thanks to the LORD,” in 16:8 and 16:34. The last line praises Him in other words, and a prayer for rescue stands between (16:35).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 16:8-36",
+          "quote": "Beginning with a summons to praise the Lord ... the covenant which He made with the patriarchs ... all the world also are to praise Him as the only true and almighty God ... In conclusion, we have again the summons to thankfulness,combined with a prayer that God would further vouchsafe salvation; and a doxology rounds off the whole ( Ch1 16:34-36 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-16-11-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -636,6 +1101,42 @@
       ]
     },
     {
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "checked": "2026-12-22",
+      "id": "1-chronicles-16-36-exchange-of-parts-of-speech",
+      "ref": "1 Chronicles 16:36",
+      "strength": "some interpreters",
+      "short": "“Praising” read as words said: “Praise the LORD!”",
+      "about": "At the end of the song all the people say “Amen!” and “Praise the LORD!” After “Amen” the Hebrew has the word for the act of praising. It can be read as the name of a second thing the people said: not only “Amen” but also “Praise the LORD!”",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A verb for a noun",
+        "ref": "1 Chronicles 16:36",
+        "words": "Praise the LORD",
+        "means": "words that the people said, together with “Amen”"
+      },
+      "original": {
+        "note": "In Hebrew, after “Amen” comes a form of the word “to praise” that names the act, “praising”, and then “to the LORD”.",
+        "strong": [
+          "H1984"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, puts the verse under The Infinitive for a Noun, a form of the verb used in place of the name of a thing. He gives the words as be there praising Jehovah, and explains them as what the people said: Amen, and praise Jehovah.",
+      "limit": "The words can also be taken as telling what the people did after they said “Amen”: they praised the LORD.",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Chronicles 16:36",
+          "at": "Antimereia of the Verb: The Infinitive for a Noun, pp. 492-493",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/492/mode/1up",
+          "quote": "“And all the People said, ‘Amen,’ and be there praising Jehovah”: i.e. , and said, “Amen! and praise Jehovah!”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-16-40-type",
       "kind": "figure",
       "form": "type",
@@ -664,6 +1165,52 @@
           "on": "1 Chronicles 16:37-43",
           "quote": "at Gibeon were the altars where the priests attended, for their work was to sacrifice and burn incense, which they did continually, morning and evening ... These must be kept up because, however in their own nature they were inferior to the moral services of prayer and praise, yet, as they were types of the mediation of Christ ... the observance of them was of great consequence",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-17-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Chronicles 17:1",
+      "strength": "widely agreed",
+      "short": "Told right after the ark came, though years later",
+      "about": "David's wish to build a house for the ark is told right after the ark comes to Jerusalem, as one subject, though years must lie between. 2 Samuel 7:1 says the LORD “had given him rest from all his enemies”, so his greatest wars, told only after this (1 Chronicles 18), can be read as coming first.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Chronicles 17:1",
+        "words": "After David had settled into his palace",
+        "means": "a later time in David's reign, though it is told right after the moving of the ark"
+      },
+      "refs": [
+        "2 Samuel 7:1",
+        "1 Chronicles 16:1",
+        "1 Chronicles 18:1"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the order follows the link between the subjects, that years lay between the events, and that David's greatest wars are told only in the next chapter. Robert Jamieson (Jamieson, Fausset and Brown) dates it after all his wars, late in his reign: exact chronology is not followed. C. J. Ball (Ellicott's Commentary) says the events seem to belong to a later time.",
+      "limit": "How much later it came is read in more than one way: toward the end of David's reign, or at some time before Solomon was born. The wars are told with the words “Some time later” (1 Chronicles 18:1), so the chapters can also be read in the order they stand.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 17:1",
+          "quote": "The date was towards the latter end of David's reign, for it is expressly said in the former book to have been at the cessation of all his wars. But as to narrate the preparations for the removal of the ark and the erection of the temple was the principal object of the historian, the exact chronology is not followed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 17:1",
+          "quote": "this arrangement is adopted on account of the connection between the subjects, though the events must have been separated by a period of several years. ... the greatest of David's wars, those against the Philistines, Syrians, and Ammonites, are narrated only in the succeeding chapter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 17:1",
+          "quote": "In both texts the story of this chapter naturally follows that of the removal of the Ark, although the events themselves appear to belong to a later period of David’s reign, “when the Lord had given him rest round about from all his enemies” ( 2Sa 7:1 ; comp. 1Ch 17:8 ). 1Ch 17:11-14 indicate some time before the birth of Solomon, but the date cannot be more exactly determined.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -814,6 +1361,43 @@
           "on": "1 Chronicles 18:9-17",
           "quote": "When David reigned over all Israel he executed judgment and justice among all his people ... Herein he served the purposes of the kingdom of providence, and of that God who sits in the throne judging right; and he was an eminent type of the Messiah, the sceptre of whose kingdom is a right sceptre.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-19-6-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Chronicles 19:6",
+      "strength": "commonly held",
+      "short": "The price of the hired army, told only here",
+      "about": "The Ammonites hire an army against David. 2 Samuel 10:6 tells of the same hiring and gives the numbers of the soldiers, but not what was paid. This later account adds the price: “a thousand talents of silver”.",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Chronicles 19:6",
+        "words": "a thousand talents of silver",
+        "means": "the price of the hired army, a detail the account in Samuel does not give"
+      },
+      "refs": [
+        "2 Samuel 10:6"
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes) says of the thousand talents that the price is not given in Samuel. C. J. Ball (Ellicott's Commentary) says this detail is peculiar to the Chronicles.",
+      "limit": "Samuel does not give a different price; it only leaves the price out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Chronicles 19:6",
+          "quote": "A thousand talents of silver - The price is not given in Samuel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 19:6",
+          "quote": "A thousand talents of silver. — The talent was a weight, not a coin, coined money being unknown at that epoch. The sum specified amounts to £400,000. estimating the silver talent at £400. This detail is peculiar to the Chronicles.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1063,6 +1647,32 @@
       ]
     },
     {
+      "id": "1-chronicles-28-1-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Chronicles 28:1",
+      "strength": "some interpreters",
+      "short": "Israel's leaders can be read as listed by rank",
+      "about": "David calls the leaders of Israel together, and the verse names them group by group: heads of tribes, army leaders, the king's stewards, court officials and mighty men. The order can be read as going by rank, with “the leaders of the tribes” first as the highest.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Chronicles 28:1",
+        "words": "the leaders of the tribes",
+        "means": "named first in the list, as the highest in rank"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the leading men of the kingdom are enumerated in this verse according to their rank or degree of authority, and that the chiefs of the tribes are mentioned first as being the highest in rank.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 28:1",
+          "quote": "the leading men of the kingdom, who are enumerated in this verse according to their respective rank or degree of authority. princes of the tribes-- ( Ch1 27:16-22 ). Those patriarchal chiefs are mentioned first as being the highest in rank",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-28-3-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1205,6 +1815,43 @@
       ]
     },
     {
+      "id": "1-chronicles-28-15-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 Chronicles 28:15",
+      "strength": "some interpreters",
+      "short": "At the lampstands the list changes its wording",
+      "about": "David hands over his plans, listing what they are for: the courts, the rooms, the priests, the gold and silver articles. At the lampstands the Hebrew drops that way of speaking and names the weight itself. It can be read as the weight he had in mind for them, not as a gift of the metal.",
+      "refs": [
+        "1 Chronicles 28:11-14"
+      ],
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 Chronicles 28:15",
+        "words": "the weight of the gold lampstands",
+        "means": "the list leaves its earlier wording and names the weight itself, on one reading the weight David had in mind"
+      },
+      "original": {
+        "note": "In Hebrew verse 14 still runs like the lines before it, la-zahav, “for the gold,” by weight; verse 15 opens instead with u-mishqal, “and weight.”",
+        "strong": [
+          "H4948",
+          "H2091"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the construction used up to this point is dropped with this verse. The usual view, he says, supplies the verb “gave” from verse 11. He holds that David gives Solomon only a pattern for the vessels, not the metal, and so joins the verse on as what David had in mind as weight for the golden lampstands and their lamps.",
+      "limit": "This translation already has “the weight of” in verse 14, so the change shows only in the Hebrew. Others carry “gave” down from verse 11, so that David gave Solomon the weight for the lampstands.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 28:15",
+          "quote": "With Ch1 28:15 the construction hitherto employed is dropped. According to the usual supposition, the verb ויּתּן is to be supplied from Ch1 28:11 ... David here does not give Solomon the metal for the vessels, but ... only a תּבנית, pattern or model for them. ... to connect the verse thus: ... and (what he had in mind) as weight for the golden candlesticks and their lamps",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-28-17-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1267,6 +1914,43 @@
           "on": "1 Chronicles 28:11-21",
           "quote": "The gold for the altar of incense is particularly said to be refined gold ... purer than any of the rest; for that was typical of the intercession of Christ, than which nothing is more pure and perfect.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-28-20-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "1 Chronicles 28:20",
+      "strength": "commonly held",
+      "short": "David comes back to his charge to Solomon",
+      "about": "David had charged Solomon to serve God and build His house, ending “Be strong and do it” (1 Chronicles 28:9-10). Then he turned aside to hand over the plans for the temple (28:11-19). Here he comes back to that charge and brings it to its close.",
+      "refs": [
+        "1 Chronicles 28:9-10",
+        "1 Chronicles 28:11-19"
+      ],
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "1 Chronicles 28:20",
+        "words": "Be strong and courageous",
+        "means": "David takes up again the charge he had broken off to hand over the plans, and finishes it"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the address begun in 28:9 is resumed here and concluded in the same strain. C. J. Ball (Ellicott's Commentary) calls this the conclusion of the speech begun in 28:9-10, which was interrupted by the handing over of the plans and designs in 28:11-19.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 28:20",
+          "quote": "The address begun in Ch1 28:9 is resumed and concluded in the same strain.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 28:20",
+          "quote": "The conclusion of the speech begun in 1Ch 28:9-10 , and interrupted by the transfer of the plans and designs ( 1Ch 28:11-19 ).",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1345,6 +2029,39 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/213/mode/1up",
           "quote": "Here the greatness and the goodness of Jehovah is set forth in David’s Thanksgiving. ... Jehovah’s greatness “above all.” ... “Thine, O Lord, is the greatness ... and the power ... and the glory ... and the victory ... and the majesty",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-29-15-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "1 Chronicles 29:15",
+      "strength": "some interpreters",
+      "short": "“Without hope” may explain “like a shadow”",
+      "about": "David says our days on earth are like a shadow. The next words can be read as explaining the picture: life here is “without hope” because we cannot expect great things from it, or expect it to last long. On this reading, a life so short leaves no room to boast of our service to God.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "1 Chronicles 29:15",
+        "words": "without hope",
+        "means": "we cannot expect great things from life on earth, nor expect it to last long"
+      },
+      "original": {
+        "note": "In Hebrew the last word is miqveh, hope or expectation.",
+        "strong": [
+          "H4723"
+        ]
+      },
+      "evidence": "Matthew Henry says the words after the shadow explain it: there is no abiding, in Hebrew no expectation. He says we cannot expect any great matters from this life, nor any long continuance of it, and that this forbids us to boast of the service we do to God.",
+      "limit": "The words speak of our days on earth. The note does not say that David had no hope in God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Chronicles 29:15",
+          "quote": "their days on the earth are as a shadow, which intimates that our life is a vain life, a dark life, a transient life ... The next words explain it: There is no abiding, Heb. no expectation. We cannot expect any great matters from it, nor can we expect any long continuance of it. This is mentioned here as that which forbids us to boast of the service we do to God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

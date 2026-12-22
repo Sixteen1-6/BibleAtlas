@@ -17,7 +17,7 @@
 
 import type { ComponentType } from 'preact';
 import { readerHere } from './first-move';
-import { type Data, SOURCE, hits, load, nameFrom } from './notes/model';
+import { type Data, SOURCE, filesFor, hits, load, nameFrom } from './notes/model';
 import { type PanelProps, defineExtra } from './types';
 import { Waiting, lazyCode, useCode } from './lazy';
 
@@ -48,6 +48,7 @@ export default defineExtra<Data>({
     const many = h.own.length > 1 && first === h.own[0] && h.own.every((x) => x.from === first.from && x.to === first.to);
     return `${many ? 'Study notes' : 'A study note'} on ${nameFrom(d.a, verse, first.from, first.to)}`;
   },
+  warm: (verse, d) => [loadPanel, ...filesFor(d, verse)],
   Panel,
   commentary: true,
   closed(verse, d) {
