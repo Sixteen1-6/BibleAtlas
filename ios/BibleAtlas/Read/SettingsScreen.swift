@@ -1,6 +1,125 @@
 import SwiftUI
 
 struct SettingsScreen: View {
-    
-    var body: some View { Text("SettingsScreen") }
+    @Environment(\.dismiss) private var dismiss
+    @AppStorage(TextSize.key) private var step = TextSize.normal
+    @AppStorage(Appearance.key) private var appearance = Appearance.system
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section("Text size") {
+                    Text("The LORD is my shepherd; I shall not want.")
+                        .scripture().foregroundStyle(Color("Ink"))
+                        .fixedSize(horizontal: false, vertical: true)
+                    HStack(spacing: 14) {
+                        Text("A").font(.system(size: 15, design: .serif)).accessibilityHidden(true)
+                        Slider(value: Binding(get: { Double(step) }, set: { step = Int($0.rounded()) }), in: 0...Double(TextSize.steps.count - 1), step: 1)
+                            .accessibilityLabel("Text size")
+                            .accessibilityValue("\(step + 1) of \(TextSize.steps.count)")
+                        Text("A").font(.system(size: 26, design: .serif)).accessibilityHidden(true)
+                    }
+                    .foregroundStyle(Color("Muted"))
+                    .frame(minHeight: 44)
+                }
+                .listRowBackground(Color("Surface"))
+                Section("Appearance") {
+                    Picker("Appearance", selection: $appearance) {
+                        ForEach(Appearance.allCases, id: \.self) { Text($0.name) }
+                    }
+                    .pickerStyle(.segmented)
+                    .controlSize(.large)
+                    .frame(minHeight: 44)
+                }
+                .listRowBackground(Color("Surface"))
+                Section("How it works") {
+                    line("hand.tap", "Tap a verse to see the passages it is linked to, its themes, and its Hebrew or Greek words.")
+                    line("arrow.left.and.right", "Swipe left or right to turn the chapter. Tap the chapter’s name to go anywhere.")
+                    line("list.number", "Links come strongest first, ranked by the votes of readers at OpenBible.info.")
+                    line("wifi.slash", "All of this works with no connection. The full atlas, with notes and maps, needs one.")
+                }
+                .listRowBackground(Color("Surface"))
+                Section {
+                    NavigationLink("Sources") { SourcesPage() }.frame(minHeight: 32)
+                }
+                .listRowBackground(Color("Surface"))
+            }
+            .scrollContentBackground(.hidden)
+            .background(Color("Page"))
+            .navigationTitle("Settings")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }
+        .presentationDetents([.medium, .large])
+        .presentationDragIndicator(.visible)
+    }
+
+    private func line(_ icon: String, _ text: String) -> some View {
+        Label { Text(text).font(.subheadline).foregroundStyle(Color("Ink")) } icon: { Image(systemName: icon).foregroundStyle(Color.accentColor) }
+            .padding(.vertical, 2)
+    }
+}
+
+/// The works in this app (scripts/copy-data.sh), and what each is here for.
+/// The credits themselves are the build's own, from meta.json.
+enum UsedSources {
+    static let all: [(id: String, use: String)] = [
+        ("bsb", "The English text you read."),
+        ("bsb-usfm", "How the poetry is set in lines."),
+        ("openbible-xref", "The links between passages, and the votes that rank them."),
+        ("tahot", "The Hebrew and Aramaic words of the Old Testament."),
+        ("tagnt", "The Greek words of the New Testament."),
+        ("tbesh", "The short meanings of Hebrew and Aramaic words."),
+        ("tbesg", "The short meanings of Greek words."),
+        ("clear-align", "Which English words translate which original words."),
+        ("kjv", "Lets search find a verse by its King James wording."),
+        ("asv", "Lets search find a verse by its American Standard wording."),
+    ]
+
+    static func licensePage(_ license: String) -> URL? {
+        license.contains("CC BY 4.0") ? URL(string: "https://creativecommons.org/licenses/by/4.0/") : nil
+    }
+}
+
+private struct SourcesPage: View {
+    @Environment(AppModel.self) private var app
+
+    var body: some View {
+        List {
+            Section {
+                ForEach(UsedSources.all, id: \.id) { used in
+                    if let s = app.atlas.meta.sources.first(where: { $0.id == used.id }) { credit(s, used.use) }
+                }
+            } footer: {
+                Text("Bible Atlas puts these works in a form of its own and joins them verse by verse. Some parts are left out.")
+            }
+            .listRowBackground(Color("Surface"))
+        }
+        .scrollContentBackground(.hidden)
+        .background(Color("Page"))
+        .navigationTitle("Sources")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func page(_ name: String, _ url: URL) -> some View {
+        SwiftUI.Link(destination: url) { Text(name).frame(minHeight: 44).contentShape(Rectangle()) }
+    }
+
+    private func credit(_ s: SourceCredit, _ use: String) -> some View {
+        VStack(alignment: .leading, spacing: 5) {
+            Text(s.title).font(.body.weight(.semibold)).foregroundStyle(Color("Ink"))
+            Text(use).font(.subheadline).foregroundStyle(Color("Ink"))
+            Text(s.attribution).font(.footnote).foregroundStyle(Color("Muted"))
+            Text("License: \(s.license)").font(.footnote).foregroundStyle(Color("Muted"))
+            HStack(spacing: 20) {
+                if let url = URL(string: s.homepage) { page("Visit the source", url) }
+                if let url = UsedSources.licensePage(s.license) { page("Read the license", url) }
+            }
+            .font(.subheadline)
+            .foregroundStyle(Color("LinkBlue"))
+            // Two links in one row would both open at a tap anywhere on it.
+            .buttonStyle(.borderless)
+        }
+        .padding(.vertical, 4)
+    }
 }

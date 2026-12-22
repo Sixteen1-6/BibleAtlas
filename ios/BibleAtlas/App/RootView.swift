@@ -16,6 +16,12 @@ struct RootView: View {
                 }
             }
             .background(Color("Page").ignoresSafeArea())
+            // A zip or a recording opened from Files or Mail goes straight to the reader's own audio.
+            .onOpenURL { url in
+                guard url.isFileURL else { return }
+                player.adder?.add([url])
+                app.sheet = .ownAudio
+            }
             .sheet(item: $app.sheet) { sheet in
                 switch sheet {
                 case .books: BookPicker()
