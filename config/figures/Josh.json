@@ -991,6 +991,50 @@
       ]
     },
     {
+      "id": "joshua-10-9-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Joshua 10:9",
+      "strength": "commonly held",
+      "short": "How Joshua surprised them: a march all night",
+      "about": "Joshua caught the five kings' armies by surprise, and the verse explains how he did it: he had marched all night from Gilgal. In the Hebrew the surprise is told first, and the night march is then added to explain it.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Joshua 10:9",
+        "words": "marching all night from Gilgal",
+        "means": "how Joshua came on them so suddenly: by a forced march in a single night"
+      },
+      "refs": [
+        "Joshua 10:5"
+      ],
+      "original": {
+        "note": "In Hebrew the order is the other way round from the BSB: Joshua came to them suddenly (pitom), and then come the words that explain it, all the night (laylah) he went up (alah) from Gilgal.",
+        "strong": [
+          "H6597",
+          "H3915",
+          "H5927"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Joshua's sudden coming is explained in the clause that follows, where he covers the distance by a forced march in one night. Adam Clarke says Joshua did this by a forced march during the night, for he went up from Gilgal all night, and so fell unexpectedly on the kings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joshua 10:9",
+          "quote": "Joshua therefore came upon them suddenly--This is explained in the following clause, where he is described as having accomplished, by a forced march of picked men, in one night, a distance of twenty-six miles",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Joshua 10:9",
+          "quote": "Joshua - came unto them suddenly - This he did by a forced march during the night, for he went up from Gilgal all night; ... and, having fallen so unexpectedly on these confederate kings, they were immediately thrown into confusion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-10-12-type",
       "kind": "figure",
       "form": "type",
@@ -1477,6 +1521,68 @@
           "quote": "He touches also on the end and sum of the Law, love to God, and adherence to him, because outward worship would otherwise be of little value. He confirms the same thing by other words, by which sincerity is denoted, namely, serving the Lord with their whole heart and soul.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "joshua-23-2-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Joshua 23:2",
+      "strength": "widely agreed",
+      "short": "“All Israel”: that is, its elders and leaders",
+      "about": "Joshua summons “all Israel,” and the list that follows explains who is meant: “its elders, leaders, judges, and officers.” The summons went to the men who led and represented the people, not to every person in the land.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Joshua 23:2",
+        "words": "its elders, leaders, judges, and officers",
+        "means": "who is meant by “all Israel” here: the leaders who represented the people"
+      },
+      "original": {
+        "note": "In Hebrew the word “including” is not there, and no “and” comes before “its elders”: the list is set straight beside “all Israel,” the words it explains.",
+        "strong": [
+          "H3478",
+          "H2205"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the list further defines all Israel. John Calvin takes it as explanatory: the summons was specially to the heads. Joseph Benson: not all in person, but in their representatives. T. E. Espin (Barnes' Notes): all Israel as represented by its elders. Robert Jamieson (Jamieson, Fausset and Brown): it seems to restrict the words to officers and representatives.",
+      "limit": "The note does not say that others were kept away. On one reading anyone was free to come, but the summons went specially to the leaders.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 23:2",
+          "quote": "\"All Israel\" is still further defined by the apposition, \"its elders, and its heads, and its judges, and its officers.\" ... the term elders is the general term used to denote all the representatives of the people, who were divided into heads, judges, and officers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Joshua 23:2",
+          "quote": "From its being said that he invited all Israel, and its being immediately after added that he invited their elders, and heads, ... I understand the meaning to be that all were indeed permitted to come, but that the summons was addressed specially to the heads and prefects. And thus the last clause appears to me to be explanatory of the former.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Joshua 23:2",
+          "quote": "All Israel Not all the people in their own persons, but in their representatives, by their elders, heads, judges, and officers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Joshua 23:2",
+          "quote": "Omit \"and,\" which is not in the Hebrew. The meaning is that Joshua summoned to him all Israel as represented by its elders, etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Joshua 23:2",
+          "quote": "Joshua called for all Israel--The clause which follows seems to restrict this general expression as applicable only to the officers and representatives of the people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

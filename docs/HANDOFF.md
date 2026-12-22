@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 04:08 UTC, against `main` at `12eceb4` (the merge of #197, cited hand-off 29), with #198, #199 and #200 (cited hand-off 30, cited hand-off 31 and cited hand-off 32) open and this PR built on them. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 04:13 UTC, against `main` at `12eceb4` (the merge of #197, cited hand-off 29), with #198, #199, #200 and #201 (cited hand-off 30, cited hand-off 31, cited hand-off 32 and cited hand-off 33) open and this PR built on them. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,62 +18,62 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for the figure catalogue's cited hand-off 33 (from layers-figures-h33), or a later
-#   merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #200 (cited
-#   hand-off 32, from layers-figures-h32), #199 (cited hand-off 31, from layers-figures-h31) and #198 (cited
-#   hand-off 30, from layers-figures-h30), 12eceb4 (the merge of #197, cited hand-off 29), 7edf0e0 (#196, cited
-#   hand-off 28), b36411d (#195, bookends and refrains only where their words are), 78c377f (#194, cited hand-off
-#   27), 8074434 (#193, cited hand-off 26), 05b53ff (#192, cited hand-off 25), 7796d99 (#191, cited hand-off 24),
-#   f97db81 (#186, the read-only MCP server), 9be9077 (#190, cited hand-off 23), 652dd97 (#189, cited hand-off 22),
-#   1c2267a (#188, cited hand-off 21), f98eb36 (#187, cited hand-off 20), 512ce1b (#185, cited hand-off 19), 808fd72
-#   (#184, words-39), f476cb3 (#183, words-38), c3b4a7a (#180, words-37), b9dfc91 (#179, words-36), 7e1c020 (#178,
-#   words-46), 939dd12 (#177, cited hand-off 18), e7b9d42 (#176, words-40), 64bc538 (#175, words-44), 48720e9 (#174,
-#   words-43), 39e36fd (#173, words-42), d0e770d (#172, words-41), 95d2e18 (#171, cited hand-off 17), b26d6b5 (#170,
-#   cited hand-off 16), 9b6c375 (#169, words-35), e3ea845 (#168, words-34), dd11065 (#167, words-33), 68f5849 (#166,
-#   cited hand-off 15), 7635475 (#165, words-32), 11aeb1c (#163, cited hand-off 14), 644f391 (#161, words-31),
-#   44a4c21 (#160, cited hand-off 13), 5054a2a (#159, words-30), 59219a5 (#157, cited hand-off 12), 37a97cd (#156,
-#   cited hand-off 11), a8964bb (#155, cited hand-off 10), c2dd7c9 (the merge of #154, cited hand-off 9), 9f15046
-#   (#153, words-29), bb0c8ed (#152, the death of Moses told from Deuteronomy 34 on the Places map), d66e482 (#151,
-#   words-28), 1a578f2 (#150, cited hand-off 8), 36559d6 (#149, cited hand-off 7), 80ecca6 (#148, cited hand-off 6),
-#   4dd3cf7 (#147, cited hand-off 5), cf884b4 (#145, words, stories and tours on the side page, which adds the
-#   build's nouns), 2b221f9 (#146, words-27), d12f655 (#144, words-25), 2731669 (#143, words-23), 9ccb427 (#142,
-#   words-22), 2fe86b5 (#141, words-21) and 0918a17 (#140, words-26), then 4d2dc26 (#139, words-24), 97ecc7b (#138,
-#   people, places and themes on the side page) and a5a65d9 (#136, words-20). Earlier merges are listed in
-#   docs/handoff/section-0-to-2026-12.md
+#   expect the merge of the PR for the figure catalogue's cited hand-off 34 (from layers-figures-h34), or a later
+#   merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #201 (cited
+#   hand-off 33, from layers-figures-h33), #200 (cited hand-off 32, from layers-figures-h32), #199 (cited hand-off
+#   31, from layers-figures-h31) and #198 (cited hand-off 30, from layers-figures-h30), 12eceb4 (the merge of #197,
+#   cited hand-off 29), 7edf0e0 (#196, cited hand-off 28), b36411d (#195, bookends and refrains only where their
+#   words are), 78c377f (#194, cited hand-off 27), 8074434 (#193, cited hand-off 26), 05b53ff (#192, cited hand-off
+#   25), 7796d99 (#191, cited hand-off 24), f97db81 (#186, the read-only MCP server), 9be9077 (#190, cited hand-off
+#   23), 652dd97 (#189, cited hand-off 22), 1c2267a (#188, cited hand-off 21), f98eb36 (#187, cited hand-off 20),
+#   512ce1b (#185, cited hand-off 19), 808fd72 (#184, words-39), f476cb3 (#183, words-38), c3b4a7a (#180, words-37),
+#   b9dfc91 (#179, words-36), 7e1c020 (#178, words-46), 939dd12 (#177, cited hand-off 18), e7b9d42 (#176, words-40),
+#   64bc538 (#175, words-44), 48720e9 (#174, words-43), 39e36fd (#173, words-42), d0e770d (#172, words-41), 95d2e18
+#   (#171, cited hand-off 17), b26d6b5 (#170, cited hand-off 16), 9b6c375 (#169, words-35), e3ea845 (#168,
+#   words-34), dd11065 (#167, words-33), 68f5849 (#166, cited hand-off 15), 7635475 (#165, words-32), 11aeb1c (#163,
+#   cited hand-off 14), 644f391 (#161, words-31), 44a4c21 (#160, cited hand-off 13), 5054a2a (#159, words-30),
+#   59219a5 (#157, cited hand-off 12), 37a97cd (#156, cited hand-off 11), a8964bb (#155, cited hand-off 10), c2dd7c9
+#   (the merge of #154, cited hand-off 9), 9f15046 (#153, words-29), bb0c8ed (#152, the death of Moses told from
+#   Deuteronomy 34 on the Places map), d66e482 (#151, words-28), 1a578f2 (#150, cited hand-off 8), 36559d6 (#149,
+#   cited hand-off 7), 80ecca6 (#148, cited hand-off 6), 4dd3cf7 (#147, cited hand-off 5), cf884b4 (#145, words,
+#   stories and tours on the side page, which adds the build's nouns), 2b221f9 (#146, words-27), d12f655 (#144,
+#   words-25), 2731669 (#143, words-23), 9ccb427 (#142, words-22), 2fe86b5 (#141, words-21) and 0918a17 (#140,
+#   words-26), then 4d2dc26 (#139, words-24), 97ecc7b (#138, people, places and themes on the side page) and a5a65d9
+#   (#136, words-20). Earlier merges are listed in docs/handoff/section-0-to-2026-12.md
 gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   expect none, or the docs PR that rewrites this section until it merges, or the Layers session's next "seen in
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id that PR's Pages run prints (a local build of layers-figures-h33 with layers-figures-h32 on 12eceb4
-#   gave "1ce1ca75c763", "9607 checks passed"); before it, the ids the Pages runs of #200, #199, #198, #197, #196,
-#   #195, #194, #193, #192, #191, #186, #190, #189, #188, #187, #185, #184, #183, #180, #179, #178, #177, #176,
-#   #175, #174, #173, #172, #171, #170, #169, #168, #167, #166, #165, #163, #161, #160 and #159 print, where the
-#   merge after each did not cancel the run (local builds gave "52f5993e5185", "c8e8299c97c8", "ed55666dcc8b",
-#   "7a58d59c5513", "77e71255c623", "be836df0373b", "d06ecb085716", "0b98f52c7a48", "9ef7e967b6ad", "864f31b3fe37",
-#   "fb3d9c417f92", "67a47c8a8b4a", "5a40e26fbd72", "dde9910fdb2d", "70503bfb5a2d", "893db4a2f6ea", "4ecdf8048a57",
-#   "50d5a3cb39d0", "265ca1793836", "53181d5c69b1", "a922b90f6440", "5a27bc3653a5", "d2f12f133717", "7766f9b17abb",
-#   "0a2ada5ca8ec", "9505befb2fd4", "b465a64d7bc8", "5349f1365cd1", "64d7cb58859f", "061267730502", "5da8c86a6474",
-#   "541cc656dc30", "d8ed936459c0", "1603f496359c", "2c7597771466", "8966a7d13f91" and "46c9d05b6732"); before them,
-#   "654d01a85dd2" ("9578 checks passed"), which the run of #157 (50947237747) printed and which holds #155 and #156
-#   too, since the merge after each cancelled its run; before them, "a0b851f56169" ("9576 checks passed"), which the
-#   run of #154 (50944293694) printed, and "c83866c202c7", which the run of #153 (50943231523) printed and which
-#   holds #151 and #152 too, since the merge after each cancelled its run; before them, "f4482f0e3793" ("9574 checks
-#   passed"), which the run of #150 (50941149526) printed; before it, "865c114f3306", which the run of #149
-#   (50939445667) printed and which holds #148 too, since #148's run was cancelled by that merge; before it,
-#   "cb5a1d4b997d" ("9570 checks passed"), which the run of #147 (50936408084) printed, and "22f13ee0bd99", which
-#   the run of #145 (50934718688) printed and which holds words-27 too, since #146's run was cancelled by that
-#   merge; before them, "8e67671f2db1", which the Pages run of #144 (50932353364) printed; the runs of #141 to #143
-#   and #139 were cancelled by the merge after each, so their data went live with #144's and #140's; before them,
-#   "b82d38b2974d", which the Pages run of #140 (50930700938) printed, and "4c8a7ebe0132", which those of #136
-#   (46222878816), #137 (50394747206) and #138 (50927506760) printed, the last two being site code only. Earlier ids
-#   are in docs/handoff/section-0-to-2026-12.md
+#   expect the id that PR's Pages run prints (a local build of layers-figures-h34 with layers-figures-h33 on 12eceb4
+#   gave "b182afbe01cf", "9607 checks passed"); before it, the ids the Pages runs of #201, #200, #199, #198, #197,
+#   #196, #195, #194, #193, #192, #191, #186, #190, #189, #188, #187, #185, #184, #183, #180, #179, #178, #177,
+#   #176, #175, #174, #173, #172, #171, #170, #169, #168, #167, #166, #165, #163, #161, #160 and #159 print, where
+#   the merge after each did not cancel the run (local builds gave "1ce1ca75c763", "52f5993e5185", "c8e8299c97c8",
+#   "ed55666dcc8b", "7a58d59c5513", "77e71255c623", "be836df0373b", "d06ecb085716", "0b98f52c7a48", "9ef7e967b6ad",
+#   "864f31b3fe37", "fb3d9c417f92", "67a47c8a8b4a", "5a40e26fbd72", "dde9910fdb2d", "70503bfb5a2d", "893db4a2f6ea",
+#   "4ecdf8048a57", "50d5a3cb39d0", "265ca1793836", "53181d5c69b1", "a922b90f6440", "5a27bc3653a5", "d2f12f133717",
+#   "7766f9b17abb", "0a2ada5ca8ec", "9505befb2fd4", "b465a64d7bc8", "5349f1365cd1", "64d7cb58859f", "061267730502",
+#   "5da8c86a6474", "541cc656dc30", "d8ed936459c0", "1603f496359c", "2c7597771466", "8966a7d13f91" and
+#   "46c9d05b6732"); before them, "654d01a85dd2" ("9578 checks passed"), which the run of #157 (50947237747) printed
+#   and which holds #155 and #156 too, since the merge after each cancelled its run; before them, "a0b851f56169"
+#   ("9576 checks passed"), which the run of #154 (50944293694) printed, and "c83866c202c7", which the run of #153
+#   (50943231523) printed and which holds #151 and #152 too, since the merge after each cancelled its run; before
+#   them, "f4482f0e3793" ("9574 checks passed"), which the run of #150 (50941149526) printed; before it,
+#   "865c114f3306", which the run of #149 (50939445667) printed and which holds #148 too, since #148's run was
+#   cancelled by that merge; before it, "cb5a1d4b997d" ("9570 checks passed"), which the run of #147 (50936408084)
+#   printed, and "22f13ee0bd99", which the run of #145 (50934718688) printed and which holds words-27 too, since
+#   #146's run was cancelled by that merge; before them, "8e67671f2db1", which the Pages run of #144 (50932353364)
+#   printed; the runs of #141 to #143 and #139 were cancelled by the merge after each, so their data went live with
+#   #144's and #140's; before them, "b82d38b2974d", which the Pages run of #140 (50930700938) printed, and
+#   "4c8a7ebe0132", which those of #136 (46222878816), #137 (50394747206) and #138 (50927506760) printed, the last
+#   two being site code only. Earlier ids are in docs/handoff/section-0-to-2026-12.md
 #   (PowerShell: (Invoke-RestMethod https://everyversemap.com/data/meta.json).buildId)
 ```
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the figure catalogue's cited hand-off 33, `1ce1ca75c763` by a local build of `layers-figures-h33` with `layers-figures-h32` on `12eceb4`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the figure catalogue's cited hand-off 34, `b182afbe01cf` by a local build of `layers-figures-h34` with `layers-figures-h33` on `12eceb4`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -159,7 +159,7 @@ Terms used throughout:
 - **words-39** (a reason given with "for", "because", "therefore" or "in order to", Matthew 25 to Hebrews 8) keeps 935 of its 1,000 places: of the 935 that go in, 934 places where a reason is given and 1 question that tells. Two readers read the 1,000 (929 passed by both, 42 dropped by both), and a judge read the 29 at least one of them would keep or move (7 kept). A sample of 25 passed 24 of 25. The marks were cut to the reason word by a script before reading (`ctrim.py`). The 18 places that mark "For" in a verse that also has "because" were read again, and 5 now mark the "because". The one place the sample failed (Galatians 1:13, "For you have heard of my former way of life", which opens a story) is dropped, and the seven others that open with "For you know", "For I know" and the like were looked at again: each reads naturally as "because". This is the last file of the track. The record of words-45, which keeps none of its 320 places, comes in with it. A local build of `layers-seen-39` with `layers-seen-38` on `c3b4a7a` gave `893db4a2f6ea`, "9580 checks passed" ("19415 places checked, 19082 written").
 - **The track is read to the end:** words-01 to 46 are all read, and words-39 is the last to go in. words-45 (320 places) keeps none; its record is `docs/evidence/figures-seen/words-45.json`.
 
-**The figure catalogue's cited hand-offs, the Layers session's re-read of Wordplay's cited track: hand-offs 1 to 4 and the prose-verse parallels are live (PRs #125 and #128 to #131), hand-offs 5 to 32 followed (PRs #147 to #150, #154 to #157, #160, #163, #166, #170, #171, #177, #185, #187, #188, #189, #190, #191, #192, #193, #194, #196, #197, #198, #199 and #200), and hand-off 33 (this PR, from `layers-figures-h33`) goes in next.** Shubhanshu asked on 2026-11-07 for every figure of the catalogue and every instance, each cited to a Bible-believing writer. Wordplay writes the cited notes in plan order and hands each set over (the project's shared files, `bible-atlas/wordplay/every/hNN/`); the Layers session checks every note again and opens one PR per hand-off, in order. The account of hand-offs 1 to 4 is in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+**The figure catalogue's cited hand-offs, the Layers session's re-read of Wordplay's cited track: hand-offs 1 to 4 and the prose-verse parallels are live (PRs #125 and #128 to #131), hand-offs 5 to 33 followed (PRs #147 to #150, #154 to #157, #160, #163, #166, #170, #171, #177, #185, #187, #188, #189, #190, #191, #192, #193, #194, #196, #197, #198, #199, #200 and #201), and hand-off 34 (this PR, from `layers-figures-h34`) goes in next.** Shubhanshu asked on 2026-11-07 for every figure of the catalogue and every instance, each cited to a Bible-believing writer. Wordplay writes the cited notes in plan order and hands each set over (the project's shared files, `bible-atlas/wordplay/every/hNN/`); the Layers session checks every note again and opens one PR per hand-off, in order. The account of hand-offs 1 to 4 is in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 - **How a hand-off is read (from hand-off 5 on).** A script first checks that every quotation stands word for word in its pinned copy, that the strength is the number of distinct writers cited, the lengths, and that the marked words are the BSB's. Quotations read on a web page are looked up there again. Two readers then check each note on their own, one from the sources to the note and one from the note to the sources, with each writer's own words around the quotation in front of them, and a judge settles every fault either finds. The rulings are put in and the script is run again on the outcome.
 - **Hand-off 5** (one thing named for another, Isaiah to 1 Corinthians) handed over 200 notes. 3 were dropped because the BSB already says plainly what the figure stands for: Jeremiah 49:32, Ezekiel 20:25 and Matthew 13:22. 115 of the 197 kept notes changed: 35 quotations widened or cut to the words that carry the note, 6 cites dropped and 4 strengths lowered to the writers left, and the about of 70 notes, the figure of 54, the evidence of 50, the short label of 27 and the limit of 24 corrected, often because they gave as shared what one writer alone says, or marked more words than the figure is on. The changed quotation records are marked `rechecked` in `docs/evidence/figures-wordplay-every-h05-2026-12-21.json`. Figures now holds 1,507 notes (630 parallelism, 868 figure, 9 contrast; the new 197: 195 metonymy, a metaphor and a hendiadys; 116 widely agreed, 35 commonly held, 46 some interpreters), and the "Seen in the words" panel leaves out 121 of its places where a cited note has the same form (2 more). A local build of `layers-figures-h05` with `layers-seen-27` on `d12f655` gave `182675323bb5`, "9564 checks passed".
@@ -191,7 +191,8 @@ Terms used throughout:
 - **Hand-off 31** (one tense or form for another, part two, Mark to Revelation, with one note on Jonah) handed over 130 notes, and all 130 are kept. 69 changed: 3 quotations widened or cut to the words that carry the note, 2 cites dropped and 1 strength lowered to the writers left, and the figure of 38 notes, the limit of 29, the short label of 14, the about of 12, the word tags of 6 and the evidence of 5 corrected. Figures now holds 6,061 notes (794 parallelism, 5,232 figure, 35 contrast; the new 130: all on one tense or form for another (heterosis); 26 widely agreed, 41 commonly held, 63 some interpreters) in 83 files, and the "Seen in the words" panel leaves out 423 of its places where a cited note has the same form (423 before). A local build of `layers-figures-h31` with `layers-figures-h30` on `12eceb4` gave `c8e8299c97c8`, "9605 checks passed".
 - **Hand-off 32** (one kind of word used as another) handed over 256 notes, and 255 are kept and 1 dropped. 88 changed: 5 quotations widened or cut to the words that carry the note, 24 cites dropped and 18 strengths lowered to the writers left, and the limit of 41 notes, the evidence of 36, the about of 22, the word tags of 12, the short label of 9 and the figure of 6 corrected. Figures now holds 6,316 notes (794 parallelism, 5,487 figure, 35 contrast; the new 255: all on one kind of word used as another (antimereia); 67 widely agreed, 80 commonly held, 108 some interpreters) in 85 files, and the "Seen in the words" panel leaves out 423 of its places where a cited note has the same form (423 before). A local build of `layers-figures-h32` with `layers-figures-h31` on `12eceb4` gave `52f5993e5185`, "9607 checks passed".
 - **Hand-off 33** (giving the reason) handed over 195 notes, and all 195 are kept. 101 changed: 7 quotations widened or cut to the words that carry the note, 6 cites dropped and 6 strengths lowered to the writers left, and the about of 59 notes, the figure of 39, the short label of 30, the limit of 26, the evidence of 13 and the word tags of 5 corrected. Figures now holds 6,511 notes (794 parallelism, 5,682 figure, 35 contrast; the new 195: all on giving the reason (aetiologia, or cause shown); 91 widely agreed, 63 commonly held, 41 some interpreters) in 85 files, and the "Seen in the words" panel leaves out 456 of its places where a cited note has the same form (423 before). A local build of `layers-figures-h33` with `layers-figures-h32` on `12eceb4` gave `1ce1ca75c763`, "9607 checks passed".
-- **Next:** hand-offs 34 and 35 are being read again; Wordplay writes 36 and after.
+- **Hand-off 34** (explaining more fully) handed over 131 notes, and all 131 are kept. 54 changed: 32 cites set to the verses the writer comments on, 9 cites dropped and 9 strengths lowered to the writers left, and the about of 15 notes, the figure of 14, the evidence of 12, the limit of 11, the short label of 8 and the word tags of 2 corrected. Figures now holds 6,642 notes (794 parallelism, 5,813 figure, 35 contrast; the new 131: all on words that explain more fully what was just said (epexegesis); 12 widely agreed, 42 commonly held, 77 some interpreters) in 85 files, and the "Seen in the words" panel leaves out 456 of its places where a cited note has the same form (456 before). A local build of `layers-figures-h34` with `layers-figures-h33` on `12eceb4` gave `b182afbe01cf`, "9607 checks passed".
+- **Next:** hand-off 35 is being read again; Wordplay writes 36 and after.
 
 **Ask: one added answer, on God and the doctors (from `claude/ask-the-bible-u6macl`).** After the rounds ended, Shubhanshu asked on 2026-11-22 to add "To what extent should the saving of human life be attributed to divine intervention rather than medical expertise?" ("add that quesiton also"). No prepared answer asked who gets the credit for a recovery, so `config/questions.json` gains `god-or-doctors-saved-a-life`, "When a life is saved, is it God's doing or the doctors' skill?" (group God), with 13 phrasings, 12 signals and five Nave's subjects. Its chain is eight parts in the Bible's words, every one tied by the build: Deuteronomy 32:39, 2 Kings 20:5 and 20:7 (God's promise to heal Hezekiah, then the fig poultice), Isaiah 38:16 (Hezekiah's thanks), Luke 5:31, 2 Chronicles 16:12, Proverbs 21:31 and James 1:17. `config/ask-examples.json` gains its 38 examples, Shubhanshu's own wording first, and 18 more on a death despite every treatment for `why-does-god-heal-some-and-not-others` and the answers on the death of a spouse, child or parent, because such a message opened the new answer in testing. Measured blind on 60 never-seen messages by a separate writer who had not seen the examples (`eval/ask/sets/blind-doctors17-60.json`), `main`'s Ask files against the branch the same day, first 6 shown, every verse judged: of the 30 that ask it, 11 open it and 20 show its verses (0 and 5 on `main`), answered 14 to 26, answering verses 31 to 83, off 95 to 45 of 180; of the 30 near it (deaths despite treatment, whether to use doctors, thanks after good news, fear before surgery, miracles today, carers and survivors), none opens it, answered 26 to 25, off 24 to 20. On round 16's 5,446 seen messages, retraining the matcher moves the first 6 of 1,232 (442 of them only reorder): answered 758 to 750 (37 only on `main`, 29 only on the branch, within chance), off 32.1% to 32.5%. The record is in `eval/ask/` (r17 in its README; `sets/seen19-8613.txt` for any later blind set). `atlas build` gives `57d170654286` with `main` at `5cd1f07` merged in, `atlas verify` 9,478 checks, and the matcher finds its own question for 59,293 of 76,029 examples (78.0%).
 

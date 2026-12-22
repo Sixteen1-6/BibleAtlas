@@ -77,6 +77,40 @@
       ]
     },
     {
+      "id": "amos-1-3-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Amos 1:3",
+      "strength": "commonly held",
+      "short": "Many sins charged, then one of them named",
+      "about": "The LORD speaks of “three transgressions of Damascus, even four.” The end of the verse fills out that general charge by naming a sin: “they threshed Gilead with sledges of iron.” Many sins are charged, but only this cruelty is named.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Amos 1:3",
+        "words": "they threshed Gilead with sledges of iron",
+        "means": "the one sin named out of the many that Damascus is charged with"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the close of the verse contains the epexegesis of the first clause, and that only one especially grievous crime is mentioned, by way of example. Matthew Henry says these nations are charged in general with many transgressions, while one particular sin, the fourth, is alone specified: for Damascus, its barbarous use of the Gileadites.",
+      "limit": "On one reading the sin named is an example taken from many; on another it is the fourth sin, the only one the verse tells.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:3",
+          "quote": "as a rule, only one especially grievous crime is mentioned by way of example. ... Consequently the close of the verse contains the epexegesis of the first clause",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 1:3-15",
+          "quote": "they are charged in general with three transgressions, and with four, that is, with many transgressions ... the particular sin which is fastened upon as the fourth, and which alone is specified, is the sin of persecution ... The peculiar sin of Damascus was using the Gileadites barbarously: They threshed Gilead with threshing-instruments of iron",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-4-4-irony",
       "kind": "figure",
       "form": "irony",
@@ -1275,6 +1309,46 @@
           "on": "Amos 4:11",
           "quote": "And ye were as a firebrand plucked out of the burning Those that remained very narrowly escaped. A proverbial expression, used both by sacred and profane authors, to signify a narrow escape out of imminent danger.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-1-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Amos 5:1",
+      "strength": "commonly held",
+      "short": "“This word” is then named: a lamentation",
+      "about": "Israel is called to hear “this word.” The verse then says what kind of word it is: “this lamentation I take up against you.” What the prophet brings the house of Israel is a word of mourning.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Amos 5:1",
+        "words": "this lamentation",
+        "means": "what “this word” is: a word of mourning"
+      },
+      "original": {
+        "note": "In Hebrew the word for “lamentation” is the one for a mournful song, a dirge for someone who has died.",
+        "strong": [
+          "H7015"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the lamentation an explanatory apposition, as if to say: namely, a lamentation. He takes it as a mournful song, a dirge for one who is dead. John Calvin reads the verse with an exegetic particle, so that “this word” is even a lamentation, a word that will constrain them to mourn.",
+      "limit": "On one reading the lamentation is a funeral song over Israel; on another it is a word that will bring Israel itself to mourn.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:1",
+          "quote": "a mournful song, lit., a lamentation or dirge for one who is dead ... is an explanatory apposition: which I raise or commence as (or \"namely\") a lamentation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 5:1",
+          "quote": "I rather think that another sense is more suitable to this place, which becomes evident by putting in an exegetic particle, Hear ye then this word which I raise upon you, even a lamentation ... I raise upon you a word, which will constrain you to mourn and lament",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2541,6 +2615,40 @@
           "quote": "It is a famine, a scarcity, not of bread and water (which are the necessary support of the body, and the want of which is very grievous), but a much sorer judgment than that, even a famine of hearing the words of the Lord. ... But it is here a threatening that on the contrary they should have plenty enough of bread and water, and yet their teachers should be removed.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-14-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Amos 8:14",
+      "strength": "commonly held",
+      "short": "What it was to swear by Samaria’s guilt",
+      "about": "The verse speaks of those who “swear by the guilt of Samaria.” It then gives the oaths they used: by the god of Dan and by the way of Beersheba. The oaths fill out the first words: they show how these people swore, by idols and false worship.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Amos 8:14",
+        "words": "As surely as your god lives, O Dan",
+        "means": "the oath itself, which shows how they swore: by the idol at Dan"
+      },
+      "evidence": "John Calvin says the prophet explains himself by the words about Dan and Beersheba, two forms of an oath that show the character of the sin of Samaria. C. F. Keil (Keil and Delitzsch) says the second clause gives the manner of their swearing, namely by the life of the god at Dan, the golden calf there.",
+      "limit": "On one reading the oaths show what the guilt of Samaria was; on another that guilt is the golden calf at Bethel, and the oaths show the manner of the swearing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:14",
+          "quote": "And he afterwards explains himself by saying, Live does thy God, Dan; and, Live does the way of Beersheba: for we know that temples were raised both in Dan and in Beersheba. He then subjoins two forms of an oath, but for this end, — to show the character of the sin of Samaria, which he mentions.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:13-14",
+          "quote": "the second clause, in which the manner of their swearing is given, - namely, by the life of the god at Dan, that is to say, the golden calf that was there; so that the guilt of Samaria can only have been the golden calf at Bethel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
