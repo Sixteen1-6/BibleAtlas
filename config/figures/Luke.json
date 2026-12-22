@@ -969,6 +969,46 @@
       "limit": "This is one reading. The word can also be taken just as it stands: Joseph went to enroll himself."
     },
     {
+      "id": "luke-2-11-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "Luke 2:11",
+      "strength": "commonly held",
+      "short": "“The city of David” in place of “Bethlehem”",
+      "about": "The angel does not name the town to the shepherds. He calls it “the city of David”, and Luke has already said that this is Bethlehem (Luke 2:4). Saying it this way can point the shepherds to the prophecy that was now being fulfilled.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "Luke 2:11",
+        "words": "the city of David",
+        "means": "Bethlehem"
+      },
+      "refs": [
+        "Luke 2:4",
+        "2 Samuel 5:7"
+      ],
+      "evidence": "E. W. Bullinger lists the words under Periphrasis; or, Circumlocution, and explains them as Bethlehem. J. A. Bengel says that this periphrasis refers the shepherds to the prophecy, which was then being fulfilled.",
+      "limit": "Zion in Jerusalem is called by the same name (2 Samuel 5:7). Here Luke 2:4 shows that Bethlehem is meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 2:11",
+          "at": "Periphrasis; or, Circumlocution, pp. 421-422",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/421/mode/1up",
+          "quote": "“In the city of David”: i.e. , Bethlehem.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Luke 2:11",
+          "quote": "Δαυὶδ, David) This periphrasis refers the shepherds to the prophecy, which was then being fulfilled.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/luke/2.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-10-41-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -2508,6 +2548,50 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/760/mode/1up",
           "quote": "Parœmiœ which, though not quoted as such, were very probably already in use as proverbial expressions ... “Whatsoever ye would that men should do to you, do ye even so to them: for this is the Law and the Prophets” (Mat 7:12 ... Luk 6:31)",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-6-37-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Luke 6:37-38",
+      "strength": "widely agreed",
+      "short": "The measure you use is measured back to you",
+      "about": "What comes back matches what was done. Those who do not judge will not be judged, those who forgive will be forgiven, and to those who give it will be given. Jesus then says why: “For with the measure you use, it will be measured back to you.”",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Luke 6:38",
+        "words": "with the measure you use, it will be measured back to you",
+        "means": "each is dealt with as he has dealt with others"
+      },
+      "evidence": "Matthew Henry: we must expect to be dealt with as we deal with others, though the full and exact return is kept for another world. John Calvin: the Lord causes the kind to experience the same gentleness, while excessive severity against brethren provokes a similar judgment. Basil, in the Catena Aurea of Thomas Aquinas: each will receive reward or punishment by the same measure he metes.",
+      "limit": "The return is not always seen in this life. It may be kept in full for the world to come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 6:38",
+          "quote": "We must expect to be dealt with ourselves as we deal with others ... Those that deal hardly with others must acknowledge ... that God is righteous, if others deal hardly with them, and they may expect to be paid in their own coin ... Though Providence does not always go by this rule, because the full and exact retributions are reserved for another world",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 6:37-38",
+          "quote": "the Lord will cause him, who is indulgent, kind, and just to his brethren, to experience the same gentleness from others ... believers themselves ... are sometimes carried away by excessive severity against brethren ... and thus, by their own fault, provoke against themselves a similar judgment.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 6:37-38",
+          "at": "Basil, Homily on Psalm 61, in the Catena Aurea on Luke 6:37-38",
+          "url": "https://www.ecatholic2000.com/catena/untitled-67.shtml",
+          "quote": "For according to the same measure with which each one of you metes, that is, in doing good works or sinning, will he receive reward or punishment.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4392,6 +4476,57 @@
       ]
     },
     {
+      "id": "luke-10-37-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "Luke 10:37",
+      "strength": "widely agreed",
+      "short": "“The one who showed him mercy”: the Samaritan",
+      "about": "Jesus asks which of the three was a neighbor. The expert in the law does not say that it was the Samaritan. He says only, “The one who showed him mercy”. His prejudice kept him from the name, yet his roundabout answer still owns who the true neighbor was.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "Luke 10:37",
+        "words": "The one who showed him mercy",
+        "means": "the Samaritan, whom he will not name"
+      },
+      "refs": [
+        "Luke 10:33",
+        "Luke 10:36"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls the circumlocution significant, since “the Samaritan” would have sounded heretical. Adam Clarke and Albert Barnes say his prejudice would not permit him to name the Samaritan. Matthew Henry says he would not answer, as he ought to have done, that it was the Samaritan, but owned him a good neighbour.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 10:36-37",
+          "quote": "he does not answer, \"The Samaritan\"--that would have sounded heterodox, heretical--but \"He that showed mercy on him.\" It comes to the same thing, no doubt, but the circumlocution is significant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Luke 10:37",
+          "quote": "His prejudice would not permit him to name the Samaritan, yet his conscience obliged him to acknowledge that he was the only righteous person of the three.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 10:37",
+          "quote": "His \"Jewish\" prejudice would not permit him \"to name\" the Samaritan, but there was no impropriety, even in his view, in saying that the man who showed so much mercy was really the neighbor to the afflicted",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 10:36-37",
+          "quote": "To this the lawyer would not answer, as he ought to have done, \"Doubtless, the Samaritan was;\" but, \"He that showed mercy on him; doubtless, he was a good neighbour to him, and very neighbourly, and I cannot but say that it was a good work thus to save an honest Jew from perishing.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-11-2-redundancy",
       "kind": "figure",
       "form": "redundancy",
@@ -6165,6 +6300,49 @@
       ]
     },
     {
+      "id": "luke-13-34-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "Luke 13:34",
+      "strength": "widely agreed",
+      "short": "Jesus speaks of Jerusalem with deep feeling",
+      "about": "Jesus speaks of the city that kills the prophets, and His words are full of feeling. They can be read as grief over its sin and ruin, and as love as tender as a father's: He tells how often He has longed to gather its people, though they were unwilling.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "Luke 13:34",
+        "words": "how often I have longed to gather your children together",
+        "means": "strong feeling, which can be read as grief over the city and a love for its people as tender as a father's"
+      },
+      "evidence": "Matthew Henry says the wickedness of places that profess religion is grieving to the Lord Jesus, and that He speaks pathetically of the sin and ruin of the holy city. Bede, in the Catena Aurea of Thomas Aquinas, says He weeps over it with the affection of a father. Joseph Benson says He would have gathered its children with all the tenderness of paternal love.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 13:34-35",
+          "quote": "The wickedness of persons and places that more eminently than others profess religion and relation to God is in a particular manner provoking and grieving to the Lord Jesus. How pathetically does he speak of the sin and ruin of that holy city!",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 13:31-35",
+          "at": "Bede, in the Catena Aurea on Luke 13:31-35",
+          "url": "https://www.ecatholic2000.com/catena/untitled-74.shtml",
+          "quote": "In calling upon Jerusalem, He addresses not the stones and buildings of the city, but the dwellers therein, and He weeps over it with the affection of a father.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 13:34",
+          "quote": "How often would I have gathered thy children Unto myself, with all the tenderness of paternal love; as a hen her brood under her wings To cherish and defend them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-14-5-question",
       "kind": "figure",
       "form": "question",
@@ -7519,6 +7697,53 @@
       ]
     },
     {
+      "id": "luke-16-24-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Luke 16:24-25",
+      "strength": "widely agreed",
+      "short": "Refused mercy, as he had shown none",
+      "about": "In life the rich man had Lazarus lying at his gate, “longing to be fed with the crumbs” from his table. Now he begs that Lazarus may “dip the tip of his finger in water” to cool his tongue, and Abraham does not grant it. He who showed no mercy is refused even the smallest: he is repaid in kind.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Luke 16:24",
+        "words": "dip the tip of his finger in water",
+        "means": "the drop of water he begs for and is refused, answering the crumbs Lazarus had longed for at his gate"
+      },
+      "refs": [
+        "Luke 16:20-21"
+      ],
+      "evidence": "Matthew Henry says the rich man is justly paid in his own coin: he that denied a crumb is denied a drop. Gregory the Great (Catena Aurea) says he sought a drop of water who refused to give a crumb of bread. David Brown (Jamieson, Fausset and Brown) says he begs mercy who never showed any, through the very man he neglected, and is told that even the least easing of his torment is unreasonable.",
+      "limit": "The passage says Lazarus longed for the crumbs; it does not say outright that they were refused him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 16:24-25",
+          "quote": "He would not allow him one drop of water, to cool his tongue. ... See how justly this rich man is paid in his own coin. He that denied a crumb is denied a drop.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 16:22-26",
+          "at": "Gregory the Great, Homilies on the Gospels 40",
+          "url": "https://www.ecatholic2000.com/catena/untitled-77.shtml",
+          "quote": "For that rich man who would not give to the poor man even the scraps of his table, being in hell came to beg for even the least thing. For he sought for a drop of water, who refused to give a crumb of bread.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 16:24",
+          "quote": "mercy on me--who never showed any ... send Lazarus--the pining victim of his merciless neglect. ... that is the least conceivable and the most momentary abatement of his torment; that is all. But even this he is told is (1) unreasonable.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-16-25-irony",
       "kind": "figure",
       "form": "irony",
@@ -8549,6 +8774,46 @@
       ]
     },
     {
+      "id": "luke-19-41-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "Luke 19:41-42",
+      "strength": "widely agreed",
+      "short": "Jesus' deep sorrow over Jerusalem",
+      "about": "As Jesus comes near Jerusalem He weeps over it, and then says, “If only you had known on this day what would bring you peace!” His words are full of strong feeling. He grieves for the city because of the ruin that is coming on it, and there may be reproach mixed with His sorrow.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "Luke 19:42",
+        "words": "If only you had known",
+        "means": "a cry of strong feeling: deep sorrow for the city He has just wept over"
+      },
+      "evidence": "John Calvin calls the speech pathetic, the words of vehement passion, and finds two feelings mingled in it: Christ bewails the city's destruction and reproaches its people. E. H. Plumptre (Ellicott's Commentary) hears the strongest possible emotion and the deepest human sorrow. Albert Barnes says the sight of the city, and the evils coming on it, affected His heart, and He wept.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 19:42",
+          "quote": "The discourse is pathetic, and therefore abrupt; for we know that by those who are under the influence of vehement passion their feelings are not more than half-expressed. Besides, two feelings are here mingled; for not only does Christ bewail the destruction of the city, but he likewise reproaches the ungrateful people with the deepest guilt",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 19:42",
+          "quote": "speaks of the strongest possible emotion. The broken form of the sentence ... all point to the words as being the utterance of the deepest human sorrow that the Son of Man had known.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 19:41",
+          "quote": "Showing his compassion for the guilty city, and his strong sense of the evils that were about to come upon it. ... The view of the splendid capital ... affected his heart, and the triumphant King and Lord of Zion wept!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-19-42-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -9026,6 +9291,38 @@
           "quote": "The Heart is put for the whole man, in respect to his knowledge or affection ... “Take heed to yourselves, lest at any time your hearts ( i.e. , ye) be overcharged with surfeiting,” etc.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "luke-21-35-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "Luke 21:35",
+      "strength": "some interpreters",
+      "short": "Can be read as a longer way to say “everyone”",
+      "about": "Jesus warns that the day will come suddenly, and says on whom: “all who dwell on the face of all the earth.” The verse does not use the plain word “everyone,” and this can be read as a longer way of saying it.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "Luke 21:35",
+        "words": "all who dwell on the face of all the earth",
+        "means": "everyone"
+      },
+      "refs": [
+        "Luke 21:34"
+      ],
+      "evidence": "E. W. Bullinger lists the words under Periphrasis; or, Circumlocution, and gives their meaning as everyone.",
+      "limit": "Only the wording is the figure. The day itself, and the warning to be ready for it, are meant as they are said.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 21:35",
+          "at": "Periphrasis; or, Circumlocution, pp. 421-422",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/421/mode/1up",
+          "quote": "“All them that dwell on the face of the whole earth”: i.e., everyone.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
