@@ -130,13 +130,16 @@ def settle(c):
     hit = next((r['printed'] for r in bfpage.rows() if bfpage.grams(bfpage.words(c['quote'])) & bfpage.grams(bfpage.words(r['words']))
                 and isinstance(r.get('printed'), int) and not str(r.get('by', '')).startswith('live')), None) if not page else None
     got = prove(c['quote'])
-    if not page and not hit and not got.get('page') and not got.get('between'):
-        g = hand().get(f"{c['quote']} @ {c.get('on')}") or hand().get(c['quote'])
-        if g:  # words he quotes under two figures or verses: told apart by the heading or the verse, by hand
-            got = {'between': g['pages']} if len(set(g['pages'])) > 1 else {'page': g['pages'][0]}
     b = got.get('between') or [got.get('page')] * 2
     if hit and all(b) and not b[0] <= hit <= b[1]:
         hit = None  # the words searched were like these but from another page
+    if not page and not hit and not got.get('page'):
+        g = hand().get(f"{c['quote']} @ {c.get('on')}") or hand().get(c['quote'])
+        w = got.get('between')
+        # words he quotes under two figures or verses are told apart by the heading or the verse, by hand; or a wider
+        # range already found is made narrower by a page read by hand
+        if g and (not w or all(w) and w[0] <= g['pages'][0] and g['pages'][-1] <= w[1]):
+            got = {'between': g['pages']} if len(set(g['pages'])) > 1 else {'page': g['pages'][0]}
     if not page:
         page = hit or got.get('page')
         b = got.get('between') or [None, None]

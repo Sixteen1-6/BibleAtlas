@@ -23,7 +23,9 @@ ev = load(f"{out}/insert/{pack['evidence']}")['checked']
 date = pack['evidence'][-15:-5]
 lst = lambda c, f=str: ', '.join(f'{f(k)} {v}' for k, v in c.most_common())
 H = f'/mnt/project-files/bible-atlas/figures/every/work/handoff-{NUM}.jsonl'
-total = sum(1 for x in open(H) if x.strip())
+# a part that comes from no file of the catalogue (hand-off 50 and the left-over part) says itself where it comes from
+OWN = load(f'{HERE}/h{parts[0]}/readme-own.json') if os.path.exists(f'{HERE}/h{parts[0]}/readme-own.json') else {}
+total = OWN.get('total') or sum(1 for x in open(H) if x.strip())
 aside = []
 for p in dict.fromkeys([NUM] + parts):
     f = f'{HERE}/h{p}/skipped-bsb.json'
@@ -33,7 +35,8 @@ read = total - len(aside)
 # a set-aside entry of the later first passes says why: lost (the BSB put the figure into plain words) or passing (the writer only names the verse)
 K = C(x.get('verdict') or 'lost' for x in aside)
 WHY = [('lost', 'because the BSB has already put the figure into plain words'), ('passing', 'because the writer only names the verse while explaining another'),
-       ('joined', 'because the remark belongs to a verse that another candidate already stands on, so the two were joined')]
+       ('joined', 'because the remark belongs to a verse that another candidate already stands on, so the two were joined'),
+       ('told', 'because a live Layers note already tells the play'), ('no-play', 'because the words of the play are not both in the text, or the writer does not call them a play')]
 unknown = set(K) - {k for k, _ in WHY}
 assert not unknown, unknown
 parts_why = [f'{K[k]} {w}' for k, w in WHY if K[k]]
@@ -68,7 +71,7 @@ For the Layers thread, which owns `config/figures/` and `config/figure-forms.jso
 
 ## What it adds
 
-- {len(N)} new notes at Deep, from `work/handoff-{NUM}.jsonl` of the catalogue ({total} candidates): {lst(C(x['kind'] for x in N))}.
+- {len(N)} new notes at Deep, from {OWN.get('from') or f'`work/handoff-{NUM}.jsonl` of the catalogue ({total} candidates)'}: {lst(C(x['kind'] for x in N))}.
 - Forms: {lst(main_form)}. {'New forms: ' + ', '.join(f['id'] for f in pack['forms']) + '.' if pack['forms'] else 'No new forms.'} No note already on `main` changes.
 - Strength, counted from distinct writers as the build resolves them: {lst(C(x['strength'] for x in N))}.
 - Cites: {', '.join(f'{nm(k)} {v}' for k, v in C(c['source'] for x in N for c in x['cites']).most_common())}.
@@ -77,8 +80,8 @@ For the Layers thread, which owns `config/figures/` and `config/figure-forms.jso
 
 ## How it was checked
 
-1. First pass: {why}. They are listed with the reader's reason in `set-aside.json`, so they can be looked at again.
-2. A writer for each batch of 8 read the other {read} against the BSB verse, checked the quote, looked for more writers, and drafted {drafted} notes. The rest were dropped with a reason: the figure is not in the BSB's words, the writer names the verse only in passing, or a live note already says it.{extra}
+1. {OWN.get('first') or f"First pass: {why}. They are listed with the reader's reason in `set-aside.json`, so they can be looked at again."}
+2. {OWN.get('read') or f'''A writer for each batch of 8 read the other {read} against the BSB verse, checked the quote, looked for more writers, and drafted {drafted} notes. The rest were dropped with a reason: the figure is not in the BSB's words, the writer names the verse only in passing, or a live note already says it.'''}{extra}
 3. A skeptic for each batch re-read every quote in its source, every claim against the quotes, the BSB words in the `figure` field and the strength against the writer count: {kept} kept ({kept - same} corrected, {same} unchanged), {drafted - kept} dropped.
 4. The third reader was skipped, as for the hand-offs before, because Layers re-reads every note before merging.
 5. Assembly (`assemble_every.py`): {tot('dropped_cites')} cites dropped, {tot('held')} notes held, {tot('needs_writer')} left without a writer, {tot('duplicates')} duplicates of a live or earlier note skipped, {tot('renamed')} renamed because the id was taken{od}. Details are in `report.json`.

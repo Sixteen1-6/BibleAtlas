@@ -117,6 +117,9 @@ for b in batches:
     for n in notes:
         n = json.loads(json.dumps(n))
         n.pop('n', None)
+        if 'same_as' in FIXES.get(n['id'], {}):  # another hand-over already says this of the same words (fixes.json names it)
+            report['duplicates'].append({'batch': k, 'note': n['id'], 'same_as': FIXES[n['id']]['same_as']})
+            continue
         for path, value in FIXES.get(n['id'], {}).items():  # small corrections of wording the build refuses, by hand (fixes.json)
             at, keys = n, path.split('.')
             for key in keys[:-1]:
