@@ -102,6 +102,37 @@
       ]
     },
     {
+      "id": "malachi-1-9-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Malachi 1:9",
+      "strength": "some interpreters",
+      "short": "“Ask now for God’s favor” may be a call to pray",
+      "about": "The priests have offered God blind and lame animals, and now they are told to ask for His favor. The words can be read as a real urging to pray for pardon. They may carry a warning too: if the priests go on like this, God will accept no offering from them.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Malachi 1:9",
+        "words": "ask now for God’s favor",
+        "means": "on this reading, an urging to the priests to pray for God's pardon"
+      },
+      "refs": [
+        "Malachi 1:8",
+        "Malachi 1:10"
+      ],
+      "evidence": "Adam Clarke says the prophet now exhorts the priests to pray to God that they may be pardoned, since God will accept no offering of theirs if this practice goes on.",
+      "limit": "The words are also read as irony: a challenge to try asking, though God will not accept them. On that reading they are not a call to repent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Malachi 1:9",
+          "quote": "And now he exhorts them to pray to God that they may be pardoned: for, if this practice be persisted in, God will not accept any offering made by them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "malachi-1-9-irony",
       "kind": "figure",
       "form": "irony",
@@ -435,6 +466,43 @@
           "on": "Malachi 2:7",
           "quote": "For he is the messenger (or angel) of the Lord of hosts - Malachi gives to the priest the title which belongs to the lowest order of the heavenly spirits, as having an office akin to theirs; as Haggai does to the prophet",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-2-9-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Malachi 2:9",
+      "strength": "commonly held",
+      "short": "Priests who despised God are now despised",
+      "about": "The priests despised the LORD’s name and called His table contemptible. So He in turn makes them despised before all the people. The contempt they showed Him comes back on them, as a just judgment that answers to their sin.",
+      "refs": [
+        "Malachi 1:6-7"
+      ],
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Malachi 2:9",
+        "words": "I in turn have made you despised",
+        "means": "the contempt they showed God is cast back on them"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the priests called the Lord's table contemptible, so God would repay them measure for measure, casting back on them the contempt they cast on God and His law by wresting it out of respect to persons. Matthew Henry calls it a just judgment, produced by their sin and answering to it: they put dishonour on God, and He justly put dishonour on them.",
+      "limit": "This verse itself names two faults: they did not keep God's ways, and they showed partiality in matters of the law. Their contempt for God is told in Malachi 1:6-7, and it may also be seen in that partiality.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Malachi 2:9",
+          "quote": "They had said in their hearts Mal 1:7 , \"The table of the Lord is contemptible.\" So God would requite them \"measure for measure.\" ... That contempt which they cast upon God and His law, by wresting it out of respect to persons, ... will He cast back on them making them contemptible even in the eyes of those, from whom they thought by that means to find respect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Malachi 2:1-9",
+          "quote": "a just judgment of his upon them, and not only produced by their sin but answering to it; they put dishonour upon God, and made his table and the fruit thereof contemptible ... and therefore God justly put dishonour upon them and made them contemptible",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

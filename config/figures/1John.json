@@ -215,6 +215,44 @@
       ]
     },
     {
+      "id": "1-john-1-3-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "1 John 1:3",
+      "strength": "commonly held",
+      "short": "John takes up again what he began in verse 1",
+      "about": "John begins with what he and others heard, saw and touched (verse 1), then turns aside in verse 2 to say that the life was revealed. With “what we have seen and heard” he can be read as coming back to his first words and finishing the thought: this is what he proclaims.",
+      "refs": [
+        "1 John 1:1",
+        "1 John 1:2"
+      ],
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "1 John 1:3",
+        "words": "what we have seen and heard",
+        "means": "John's first words taken up again from verse 1, after the aside of verse 2"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says these words are resumed from verse 1, where the sentence was left incomplete, being interrupted by the parenthesis of verse 2. J. A. Bengel (Gnomon) says of the hearing and the sight named in verse 1 that both are taken up again in verse 3.",
+      "limit": "Verse 1 stands here as a finished sentence. On this reading John leaves it unfinished until verse 3.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 1:3",
+          "quote": "That which we have seen and heard--resumed from Jo1 1:1, wherein the sentence, being interrupted by Jo1 1:2, parenthesis, was left incomplete.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 1:1",
+          "quote": "Hearing, the sense by which we receive instruction, is put in the first place, sight follows by gradation. Both are reassumed in 1 John 1:3, where I say may be understood.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-1-5-metaphor",
       "kind": "figure",
       "form": "metaphor",
@@ -1199,6 +1237,40 @@
           "on": "1 John 2:26",
           "quote": "seduce you--that is, are trying to seduce or lead you into error.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-27-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "1 John 2:27",
+      "strength": "commonly held",
+      "short": "A fact becomes an appeal: “remain in Him”",
+      "about": "John first states a fact: the anointing they received from Christ “remains in you.” Then he turns it into an appeal: “so remain in Him as you have been taught.” The Spirit already stays with them and teaches them, so they are urged to stay in Christ, as the Spirit has taught them.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "1 John 2:27",
+        "words": "remain in Him",
+        "means": "an appeal to stay in Christ, built on the fact just stated: the anointing already remains in them"
+      },
+      "evidence": "John Calvin says John had said that the Spirit abode in them, and now exhorts them to abide in Christ, as the Spirit has taught them. J. A. Bengel says the statement that the anointing abides implies a very subtle exhortation, and that the last words, which he reads as a future, have the force of consolation and exhortation.",
+      "limit": "Greek copies and scholars differ here: some read the last words as a promise that the believers will remain in Him. Even so, the words can both comfort and urge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:27",
+          "quote": "He had said, that the Spirit abode in them; he now exhorts them to abide in the revelation made by him, and he specifies what revelation it was, “Abide,” he says, “in Christ, as the Spirit hath taught you.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 2:27",
+          "quote": "This indicative implies a very subtle exhortation ... This Future has the force of consolation and exhortation.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/2.htm",
           "retrieved": "2026-12-22"
         }
       ]

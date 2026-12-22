@@ -81,7 +81,8 @@ def unquoted(n):
     named = [n['ref']] + list(n.get('refs') or []) + [s['ref'] for s in n.get('sides') or []]
     T = []
     for r in named:
-        b, c, a, z = W.parse(r); T.append(' ' + bare(' '.join((W.verse(b, c, v) or ('',))[0] for v in range(a, z + 1))) + ' ')
+        b, c, a, z = W.parse(r) or (*W.parse(r + ':1')[:2], 1, 200)  # a bare chapter
+        T.append(' ' + bare(' '.join((W.verse(b, c, v) or ('',))[0] for v in range(a, z + 1))) + ' ')
     fg = n.get('figure') or {}
     F = [(k, n.get(k)) for k in ('short', 'about', 'evidence', 'limit')] + [('original note', (n.get('original') or {}).get('note')), ('figure means', fg.get('means'))]
     return [(k, q) for k, s in F if s for q in re.findall('[“"]([^”"]*)[”"]', s) if len(bare(q).split()) >= 4 and not any(' ' + bare(q) + ' ' in t for t in T)]
@@ -96,6 +97,7 @@ def main(hn, out, size=10, src=None):
     for g in sorted(glob.glob(f'{H}/h*/insert/notes.json')): forms.update((f['id'], f) for f in json.load(open(g)).get('forms') or [] if f['id'] not in forms)  # forms an earlier or this hand-off brings, not yet in the app
     ev = json.load(open(f'{src}/' + D['evidence']))['checked']
     rec = collections.defaultdict(list)
+    ev = [r for r in ev if 'note' in r]  # a new form's own definition has a record too
     for r in ev: rec[(r['note'], r['source'], r['on'])].append(r)
     notes = [(b, n) for b, ns in (D['files'].items() if isinstance(D['files'], dict) else D['files']) for n in ns]
     def key(n):

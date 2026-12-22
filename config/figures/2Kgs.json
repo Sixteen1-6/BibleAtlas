@@ -1,6 +1,37 @@
 {
   "notes": [
     {
+      "id": "2-kings-2-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 2:1",
+      "strength": "some interpreters",
+      "short": "Elijah taken up, perhaps told ahead of its time",
+      "about": "The chapter tells the last scene of Elijah's life, when the LORD took him up to heaven. It can be read as set here ahead of its place in time: in 2 Chronicles 21:12 a letter from Elijah comes to Jehoram of Judah, who succeeded his father in the fifth year of Joram of Israel (2 Kings 8:16).",
+      "refs": [
+        "2 Chronicles 21:12",
+        "2 Kings 8:16"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 2:1",
+        "words": "took Elijah up to heaven",
+        "means": "the last scene of Elijah's life, told here though it may have come several years later"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the events of the chapter are told out of their chronological order: Elijah was taken up after Jehoram became king in Judah, and the writer thought it best to put the final scene of his life here, though it came several years later.",
+      "limit": "Scripture does not give the year. The chapter can also be read as standing in its order in time, with the letter written before Elijah was taken up.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 2:1",
+          "quote": "The events of this chapter are related out of their chronological order. Elijah's translation did not take place until after the accession of Jehoram in Judah Ch2 21:12 ... The writer of Kings ... thought it best to insert at this point the final scene of Elijah's life, though it did not occur until several years later.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-2-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -89,6 +120,108 @@
           "on": "2 Kings 2:11",
           "quote": "Elijah the prophet ... was taken to heaven as the forerunner of Christ ... without tasting of death, to predict the ascension of our Lord, and to set it forth in Old Testament mode",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-2-12-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "2 Kings 2:12",
+      "strength": "widely agreed",
+      "short": "Elisha tears his clothes in grief for Elijah",
+      "about": "When Elisha sees Elijah no more, he takes hold of his own clothes and tears them in two. The torn clothes show how great his sorrow was. His cry, “My father, my father,” can be heard as the same grief: he had lost his spiritual father and was like a child left fatherless.",
+      "refs": [
+        "2 Kings 2:11"
+      ],
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "2 Kings 2:12",
+        "words": "tore them in two",
+        "means": "Elisha's deep sorrow at the loss of Elijah"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the torn clothes a proof of the greatness of his sorrow. Matthew Henry calls them a token of his sense of the loss, Robert Jamieson (Jamieson, Fausset and Brown) a token of his grief for his loss, and C. J. Ball (Ellicott) a token of extreme sorrow. Henry adds that he saw his condition as like a fatherless child's and lamented it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 2:12",
+          "quote": "he took hold of his clothes and rent them in two pieces, i.e., from the top to the bottom, as a proof of the greatness of his sorrow at his being taken away. He called Elijah ... \"my father,\" as his spiritual father, who had begotten him as his son through the word of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 2:9-12",
+          "quote": "Elisha pathetically laments the loss of that great prophet ... rent his own clothes, in token of the sense he had of his own and the public loss. ... My father, my father. He saw his own condition like that of a fatherless child thrown upon the world, and lamented it accordingly.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Kings 2:12",
+          "quote": "took hold of his own clothes and rent them--in token of his grief for his loss.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 2:12",
+          "quote": "Rent them in two pieces. — From top to bottom, in token of extreme sorrow.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-2-12-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "2 Kings 2:12",
+      "strength": "widely agreed",
+      "short": "“Chariots and horsemen”: Elijah, Israel's defense",
+      "about": "As Elijah is taken from him, Elisha cries, “the chariots and horsemen of Israel!” Kingdoms trusted in these for their defense. Here they can be read as Elijah himself, who had been a better defense to Israel than all its chariots and horsemen. King Jehoash later cries the same words over Elisha.",
+      "refs": [
+        "2 Kings 2:11",
+        "2 Kings 13:14"
+      ],
+      "figure": {
+        "name": "Symbol",
+        "ref": "2 Kings 2:12",
+        "words": "the chariots and horsemen of Israel",
+        "means": "the strong defense that Elijah had been to Israel through his ministry"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words a symbolical representation of the strong defence Elijah had been. Robert Jamieson (Jamieson, Fausset and Brown) and Joseph Benson explain them to mean that he did more for Israel than all its chariots. Benson adds that they allude to the chariots he had seen. Matthew Henry calls Elijah the public's best guard, better than chariot and horse.",
+      "limit": "The passage does not itself explain the cry, so this is a reading of it. The chariot and horses of fire in verse 11 were really seen, and the cry may also allude to them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 2:12",
+          "quote": "\"Chariot (war-chariot) and horsemen of Israel,\" on which the Israelitish kings based the might and security of their kingdom, are a symbolical representation of the strong defence which Elijah had been through his ministry to the kingdom of Israel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Kings 2:12",
+          "quote": "the chariot of Israel, and the horseman thereof--that is, that as earthly kingdoms are dependent for their defense and glory upon warlike preparations, there a single prophet had done more for the preservation and prosperity of Israel than all her chariots and horsemen.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Kings 2:12",
+          "quote": "The chariot, &c. Who, by thy example, and counsels, and prayers, and power with God, didst more for the defence and preservation of Israel than all their chariots and horses. The expression alludes to the form of chariots and horses which he had seen.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 2:9-12",
+          "quote": "The public had lost its best guard; he was the chariot of Israel, and the horsemen thereof. ... Elijah was to them, by his counsels, reproofs, and prayers, better than the strongest force of chariot and horse, and kept off the judgments of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -554,6 +687,51 @@
       ]
     },
     {
+      "id": "2-kings-4-28-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "2 Kings 4:28",
+      "strength": "widely agreed",
+      "short": "A mother's grief breaks out in her questions",
+      "about": "Her son has died, but the Shunammite does not say so. She asks Elisha, “Did I ask you for a son, my lord? Didn’t I say, ‘Do not deceive me?’” A mother's sorrow pours out in these questions, and they can be read as a grief too great to name its cause.",
+      "refs": [
+        "2 Kings 4:16",
+        "2 Kings 4:20"
+      ],
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "2 Kings 4:28",
+        "words": "Didn’t I say, ‘Do not deceive me?’",
+        "means": "a mother's deep sorrow for the son she has lost"
+      },
+      "evidence": "Matthew Henry says she came as one troubled and in grief and that her words were very pathetic. George Rawlinson (Barnes' Notes) says great grief shrinks from words: she cannot say her son is dead, but her reproach shows her loss. C. J. Ball (Ellicott) calls her words the spontaneous outflow of a mother's poignant sorrow; perhaps grief kept her from naming the cause directly.",
+      "limit": "One writer says her second question may be read either as a quarrel with the prophet for deceiving her or as a plea that he would raise the child to life again.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Kings 4:18-37",
+          "quote": "as one troubled and in grief, which she never showed till she came to him ... What she said was very pathetic. ... Did I not say, Do not deceive me? ... this reflection upon it may be considered either, [1.] As quarrelling with the prophet for deceiving her. ... Or, [2.] As pleading with the prophet for the raising of the child to life again",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Kings 4:28",
+          "quote": "Great grief shrinks from putting itself into words. The Shunammite cannot bring herself to say, \"My son is dead;\" but by reproaching the prophet with having \"deceived\" her, she sufficiently indicates her loss.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 4:28",
+          "quote": "her words are the spontaneous outflow of a mother’s poignant sorrow. Or, perhaps, we should understand that grief does not allow her to specify the cause directly; she leaves the prophet to infer that from her questions.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-4-29-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -717,6 +895,57 @@
           "on": "2 Kings 4:42-44",
           "quote": "In this respect the food, which was so blessed by the word of the Lord that a hundred men were satisfied by so small a quantity and left some over, forms a type of the miraculous feeding of the people by Christ",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-5-7-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "2 Kings 5:7",
+      "strength": "widely agreed",
+      "short": "The king tears his clothes in alarm",
+      "about": "A letter asks Israel's king to cure Naaman of leprosy. He tears his clothes and asks, “Am I God, killing and giving life, that this man expects me to cure a leper?” The torn clothes show his alarm. He suspected that the letter was only a pretext for a quarrel.",
+      "refs": [
+        "2 Kings 5:6"
+      ],
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "2 Kings 5:7",
+        "words": "he tore his clothes",
+        "means": "the king's alarm at the letter"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls it a burst of emotion, alarm and suspicion of a quarrel. C. F. Keil (Keil and Delitzsch) says he tore his clothes in alarm; George Rawlinson (Barnes' Notes), that the act showed alarm and terror as much as sorrow. Matthew Henry speaks of his alarm, but ties the torn clothes to an affront upon God that he saw in the letter.",
+      "limit": "The writers differ on one point: one says he tore his clothes because he saw in the letter an affront to God, another that it was not horror at supposed blasphemy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Kings 5:7",
+          "quote": "This explains Jehoram's burst of emotion--not horror at supposed blasphemy, but alarm and suspicion that this was merely made an occasion for a quarrel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 5:6-7",
+          "quote": "he rent his clothes in alarm, and exclaimed, \"Am I God, to be able to kill and make alive?\" i.e., am I omnipotent like God? ... There was no ground, therefore, for the suspicion which Joram expressed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Kings 5:7",
+          "quote": "He rent his clothes - The action indicated alarm and terror quite as much as sorrow",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 5:1-8",
+          "quote": "The alarm this gave to the king of Israel ... He apprehended there was in this letter, 1. A great affront upon God, and therefore he rent his clothes, according to the custom of the Jews when they heard or read that which they thought blasphemous; ... 2. A bad design upon himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -903,6 +1132,50 @@
       ]
     },
     {
+      "id": "2-kings-8-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 8:1-6",
+      "strength": "widely agreed",
+      "short": "The king's talk with Gehazi, perhaps told late",
+      "about": "The woman whose son Elisha restored to life asks for her land while the king is talking with Gehazi. But Gehazi became a leper when Naaman was healed (5:27). So these events can be read as coming before Naaman's healing, though they are told three chapters after it.",
+      "refs": [
+        "2 Kings 5:27"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 8:4",
+        "words": "the king had been speaking to Gehazi",
+        "means": "a talk that can be read as coming before Naaman's healing, though it is told after it"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the famine and the king's talk with Gehazi must have come before the events of 2 Kings 5, for a king would not talk so with a leper. C. F. Keil (Keil and Delitzsch) says this took place before Naaman was cured, since Gehazi was not yet a leper. C. J. Ball (Ellicott's Commentary) puts it before Naaman's healing for the same reason.",
+      "limit": "The text gives no dates. The king's talk with Gehazi can also be read as coming where it is told, after Naaman's healing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 8:1",
+          "quote": "The famine here recorded, and the conversation of the monarch with Gehazi, must have been anterior to the events related in 2 Kings 5 since we may be sure that a king of Israel would not have entered into familiar conversation with a confirmed leper. ... did not always arrange them chronologically.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 8:1",
+          "quote": "The seven years' famine occurred in the middle of Joram's reign, and the event related here took place before the curing of Naaman the Syrian (2 Kings 5), as is evident from the fact that Gehazi talked with the king ( Kg2 8:4 ), and therefore had not yet been punished with leprosy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 8:1",
+          "quote": "It was after the raising of the Shunammite’s son ( 2Ki 8:1 ), and before the healing of Naaman the Syrian, inasmuch as the king still talks with Gehazi ( 2Ki 8:5 ).",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-8-10-irony",
       "kind": "figure",
       "form": "irony",
@@ -975,6 +1248,74 @@
           "on": "2 Kings 8:13",
           "quote": "\"But, what! thy servant, this dog! that he should do this great work!\" Or, \"Can such a poor, worthless fellow ... perform such mighty actions? thou fillest me with surprise.\" And that this is the true sense, his immediate murder of his master on his return fully proves. ... as Mr. Patten observes ... His exclamation was not the result of horror ... but of the unexpected glimpse of a crown!",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-8-16-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "2 Kings 8:16",
+      "strength": "some interpreters",
+      "short": "Judah's story taken up again",
+      "about": "Judah's story was left at 1 Kings 22:50, where Jehoram follows his father Jehoshaphat, and the account went on with Israel's kings, Elijah and Elisha. Here it can be read as taking Judah's story up again with Jehoram, in a passage set like a parenthesis within the history of Israel.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "2 Kings 8:16",
+        "words": "Jehoram son of Jehoshaphat succeeded his father as king of Judah",
+        "means": "the history of the kingdom of Judah is taken up again from 1 Kings 22:50"
+      },
+      "refs": [
+        "1 Kings 22:50"
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes) calls the passage parenthetic and says it resumes the history of the kingdom of Judah from 1 Kings 22:50.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 8:16",
+          "quote": "The passage is parenthetic, resuming the history of the kingdom of Judah from Kg1 22:50 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-9-26-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "2 Kings 9:26",
+      "strength": "commonly held",
+      "short": "Repaid on the very field taken by bloodshed",
+      "about": "Ahab had “murdered a man and seized his land,” and the LORD said, “so will I repay you on this plot of ground.” When Jehu killed Ahab's son Joram, he had the body thrown on that same field. The punishment answers the sin: on ground gained by innocent blood, the king's own son lay dead.",
+      "refs": [
+        "1 Kings 21:19",
+        "1 Kings 21:29",
+        "2 Kings 9:24-25"
+      ],
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "2 Kings 9:26",
+        "words": "so will I repay you on this plot of ground",
+        "means": "Ahab gained Naboth's field by shedding innocent blood, and his son's dead body was thrown on that very field"
+      },
+      "evidence": "Matthew Henry says Providence sometimes makes the punishment answer to the sin as face answers to face in a glass: the ground Ahab gained at the expense of innocent blood became the theatre on which his son's dead body lay exposed. Joseph Benson says the same of that very piece of ground, and that the Lord is known by the judgments He executes.",
+      "limit": "The field was taken by Ahab, and the payment fell on his son. Because Ahab humbled himself, the LORD had said that He would bring the calamity “in the days of his son” instead.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Kings 9:21-26",
+          "quote": "The circumstances of events are sometimes so ordered by divine Providence as to make the punishment answer to the sin as face answers to face in a glass. ... that very piece of ground which he, with so much pride and pleasure, had made himself master of at the expense of the guilt of innocent blood, now became the theatre on which his son's dead body lay exposed a spectacle to the world.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Kings 9:26",
+          "quote": "That very piece of ground, which Ahab, with so much pride and pleasure, had made himself master of, at the expense of the guilt of innocent blood, now became the theatre on which his son's dead body lay unburied and exposed, a spectacle to the world, ... Thus the Lord is known by the judgments which he executeth.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1236,6 +1577,36 @@
       ]
     },
     {
+      "id": "2-kings-11-18-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 11:18",
+      "strength": "some interpreters",
+      "short": "Temple guards, perhaps told ahead of their time",
+      "about": "The people tear down the temple of Baal, and the verse adds that Jehoiada posted guards for the house of the LORD. This may have been done some time afterwards, as a result of the reform. The verse would then finish its subject first, before the king is brought to the palace (11:19).",
+      "refs": [
+        "2 Kings 11:19"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 11:18",
+        "words": "posted guards for the house of the LORD",
+        "means": "a step that may have been taken some time later, told here to finish the subject"
+      },
+      "evidence": "C. J. Ball (Ellicott's Commentary) says this sentence tells what was done some time afterwards, in consequence of the reformation, and so finishes the subject in hand at the expense of the strict order of time.",
+      "limit": "The verse gives no time. The guards can also be read as posted at once, before the king went to the palace.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "2 Kings 11:18",
+          "quote": "And the priest appointed officers over the house of the Lord. ... (The sentence tells us what was done some time afterwards, in consequence of the reformation; thus finishing the subject in hand at the expense of the strict order of time.)",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-13-14-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -1315,6 +1686,64 @@
           "quote": "Elisha put his hands upon the king's hands - A symbolic act, indicating that the successes, which the shooting typified, were to come, not from human skill, or strength, or daring, but from the presence and the power of God.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-13-16-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "2 Kings 13:16",
+      "strength": "widely agreed",
+      "short": "The prophet's hands on the king's: God's power",
+      "about": "King Jehoash puts his hand on the bow, and then “Elisha put his hands on the king's hands.” The prophet's hands can be read as a sign that the power to defeat Aram would come from God, and that the king could not count on his own strength.",
+      "refs": [
+        "2 Kings 13:17-19"
+      ],
+      "figure": {
+        "name": "Symbol",
+        "ref": "2 Kings 13:16",
+        "words": "his hands on the king’s hands",
+        "means": "the power for victory would come from God, not from the king's own strength"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) and Robert Jamieson (Jamieson, Fausset and Brown) say the hands showed that the power given to the bow-shot came from the Lord through the prophet. George Rawlinson (Barnes' Notes) calls it a symbolic act: success would come from God's power, not human strength. Matthew Henry and Joseph Benson say the king must look up to God for strength.",
+      "limit": "The passage does not itself explain the prophet's hands; this is how readers have understood them. The arrow shot to the east and the striking of the ground have their own meaning in verses 17 to 19.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 13:16",
+          "quote": "He then placed his hands upon the king's hands, as a sign that the power which was to be given to the bow-shot came from the Lord through the mediation of the prophet.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Kings 13:16",
+          "quote": "His laying his hands upon the king's hands was to represent the power imparted to the bow shot as coming from the Lord through the medium of the prophet.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Kings 13:16",
+          "quote": "Elisha put his hands upon the king's hands - A symbolic act, indicating that the successes, which the shooting typified, were to come, not from human skill, or strength, or daring, but from the presence and the power of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 13:16",
+          "quote": "Elisha put his hands upon the king's hands, to signify that in all his expeditions against the Syrians he must look up to God for direction and strength, must reckon his own hands not sufficient for him, but go on in a dependence upon divine aid.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Kings 13:16",
+          "quote": "Elisha put his hands upon the king's hands To signify to him, that in all his expeditions against the Syrians, he must look up to God for direction and strength; must reckon his own hands insufficient for him, and must go on in dependance on the divine aid.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1483,6 +1912,36 @@
           "source": "keil-delitzsch",
           "on": "2 Kings 14:14",
           "quote": "sons of the citizenships, i.e., hostages (obsides, Vulg.). He took hostages in return for the release of Amaziah, as pledges that he would keep the peace.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-15-32-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "2 Kings 15:32",
+      "strength": "some interpreters",
+      "short": "Back to Judah before Israel's end is told",
+      "about": "Judah's story was left at verse 7, where Azariah dies and his son Jotham follows him, and verses 8 to 31 tell of five kings of Israel. Here the writer can be read as taking up Judah's story again, before he goes back to Israel and finishes its history in chapter 17.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "2 Kings 15:32",
+        "words": "Jotham son of Uzziah became king of Judah",
+        "means": "the history of Judah is taken up again from verse 7"
+      },
+      "refs": [
+        "2 Kings 15:7",
+        "2 Kings 17:1"
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes) says the writer here resumes the history of Judah from 2 Kings 15:7, and will resume and conclude the history of Israel in 2 Kings 17.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 15:32",
+          "quote": "The writer here resumes the history of Judah from Kg2 15:7 , to resume and conclude the history of Israel in 2 Kings 17.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -2126,6 +2585,47 @@
       ]
     },
     {
+      "id": "2-kings-19-23-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "2 Kings 19:23",
+      "strength": "commonly held",
+      "short": "“Its farthest outposts” can mean Lebanon's top",
+      "about": "The king of Assyria boasts that he has climbed to “the remote peaks of Lebanon” and has reached “its farthest outposts.” In Hebrew these last words speak of the lodging place of its end. They can be read as a poet's longer way of naming the mountain's highest point.",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "2 Kings 19:23",
+        "words": "its farthest outposts",
+        "means": "read as the highest point of Lebanon"
+      },
+      "original": {
+        "note": "In Hebrew the words are malon, a lodging place, and qets, an end: the lodge of Lebanon's end.",
+        "strong": [
+          "H4411",
+          "H7093"
+        ]
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) gives the words literally as the lodge of Lebanon's end, and says they are either a real dwelling on the highest point of the range or a poetical periphrasis for the highest point itself. C. F. Keil (Keil and Delitzsch) says they are the loftiest point of Lebanon on which a man can rest, not a lodging built there.",
+      "limit": "One of the writers leaves it open that a real dwelling on the highest point is meant; the other says it is not a lodging built there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 19:23",
+          "quote": "The lodgings of his borders - literally, \"the lodge of its (Lebanon's) end;\" either an actual habitation situated on the highest point of the mountain-range, or a poetical periphrasis for the highest point itself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 19:23",
+          "quote": "קצּה מלון, for which Isaiah has the more usual קצּו מרום, \"the height of his end,\" is the loftiest point of Lebanon on which a man can rest, not a lodging built on the highest point of Lebanon",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-19-23-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -2303,6 +2803,57 @@
           "quote": "“In those days ( i.e. , the days of Sennacherib’s invasion) Hezekiah was sick unto death, and the prophet Isaiah came unto him.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-20-7-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 20:7",
+      "strength": "widely agreed",
+      "short": "Hezekiah's recovery, told before the sign",
+      "about": "The verse says at once that the figs were applied and that Hezekiah recovered. The next verses go back in time: before he was well, he had asked for a sign, and the LORD brought the shadow back ten steps (20:8-11). So the recovery is told first, and the sign that came before it is told after it.",
+      "refs": [
+        "2 Kings 20:8-11"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 20:7",
+        "words": "Hezekiah recovered",
+        "means": "his healing, told here ahead of the sign of the shadow, which came before it"
+      },
+      "evidence": "Matthew Poole says Hezekiah plainly asked for the sign before his recovery, though the recovery is mentioned first. C. F. Keil (Keil and Delitzsch) says what this verse tells follows 20:11 in the order of time, in all probability. George Rawlinson (Barnes' Notes) says he asked before the actual recovery. C. J. Ball (Ellicott's Commentary) says the result is mentioned here by anticipation.",
+      "limit": "Whether the figs were also applied only after the sign is less certain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "2 Kings 20:8",
+          "quote": "for it is evident this was said before his recovery, though his recovery be mentioned before it; such transpositions being frequent in Scripture",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/2_kings/20.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 20:7",
+          "quote": "In the order of time the contents of Kg2 20:7 follow Kg2 20:11 , since the prophet in all probability first of all disclosed the divine promise to the king, and then gave him the sign, and after that appointed the remedy and had it applied.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Kings 20:8",
+          "quote": "Previous to the actual recovery, Hezekiah, who at first may have felt himself no better, asked for a \"sign\" that he would indeed be restored to health.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 20:7",
+          "quote": "And he recovered. — Heb., lived. The result is mentioned here by natural anticipation.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

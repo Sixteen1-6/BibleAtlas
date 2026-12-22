@@ -511,6 +511,43 @@
       ]
     },
     {
+      "id": "2-chronicles-9-18-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "2 Chronicles 9:18",
+      "strength": "commonly held",
+      "short": "The golden footstool, told only here",
+      "about": "1 Kings 10:18-20 had already described Solomon's great throne, with its six steps and its lions. This later account describes it again and adds something Kings does not mention: “a footstool of gold” was attached to it.",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "2 Chronicles 9:18",
+        "words": "a footstool of gold",
+        "means": "a part of Solomon's throne that the account in Kings does not mention"
+      },
+      "refs": [
+        "1 Kings 10:18-20"
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes) says the footstool is not mentioned in Kings, and that it was an essential appendage to an Eastern throne, seen in Egyptian, Assyrian and Persian sculptures. Joseph Benson says it is not mentioned in the parallel passage in 1 Kings 10:18.",
+      "limit": "Kings does not say the throne had no footstool; it only leaves it unmentioned.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Chronicles 9:18",
+          "quote": "The footstool (not mentioned in Kings) was an essential appendage to an Oriental throne; it appears everywhere in the Egyptian, Assyrian, and Persian sculptures.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Chronicles 9:18",
+          "quote": "With a footstool of gold This is not mentioned in the parallel passage in 1Ki 10:18",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-chronicles-9-24-type",
       "kind": "figure",
       "form": "type",
@@ -538,6 +575,95 @@
           "on": "2 Chronicles 9:24",
           "quote": "All the kings of the earth brought him presents ... Herein he was a type of Christ, to whom, as soon as he was born, the wise men of the east brought presents, gold, frankincense, and myrrh ... and to whom all that are about him must bring presents",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-12-9-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "2 Chronicles 12:9",
+      "strength": "widely agreed",
+      "short": "The story goes back to Shishak’s attack",
+      "about": "In verse 5 the account of Shishak’s attack breaks off to tell of the prophet Shemaiah’s message, and of the leaders and the king humbling themselves. Here it goes back to the attack, saying again that Shishak attacked Jerusalem, and tells how he seized the treasures of the temple and the palace.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "2 Chronicles 12:9",
+        "words": "King Shishak of Egypt attacked Jerusalem",
+        "means": "back to the attack begun in verses 2 to 4, after the part about Shemaiah and the leaders"
+      },
+      "refs": [
+        "2 Chronicles 12:2-8"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the historian resumes his narrative of the attack after the parenthetical clause of verses 5 to 8. C. F. Keil (Keil and Delitzsch) says the account of the war is taken up again by repeating words of verse 4. C. J. Ball (Ellicott's commentary) says it is resumed after the parenthesis about Shemaiah by repeating verse 2.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Chronicles 12:9",
+          "quote": "After the parenthetical clause ( Ch2 12:5-8 ) describing the feelings and state of the beleaguered court, the historian resumes his narrative of the attack upon Jerusalem, and the consequent pillage both of the temple and the palace.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 12:9",
+          "quote": "the account of the war is taken up again and continued by the repetition of the words, \"Then marched Shishak ... against Jerusalem\" ( Ch2 12:4 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Chronicles 12:9",
+          "quote": "The narrative is resumed after the parenthesis relating to Shemaiah by repeating the statement of 2Ch 12:2 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-13-20-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Chronicles 13:20",
+      "strength": "widely agreed",
+      "short": "Jeroboam's death, told before its time",
+      "about": "Jeroboam outlived Abijah by about two years (1 Kings 14:20; 15:9), yet his death is told here, before Abijah's in 2 Chronicles 14:1. This may be because the account will not come back to him, and so follows his story to its end. His death is shown as the LORD's judgment on him.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Chronicles 13:20",
+        "words": "he died",
+        "means": "Jeroboam's death, which came about two years after Abijah's, though it is told first"
+      },
+      "refs": [
+        "1 Kings 14:20",
+        "1 Kings 15:9",
+        "2 Chronicles 14:1"
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes) says the death, a judgment for his sins, is out of place in time and told here to finish his history. Robert Jamieson (Jamieson, Fausset and Brown) calls it an anticipatory reference; he lived two years after Abijah. Adam Clarke says he did not die till two years after Abijah, and that Jeroboam seems to be meant.",
+      "limit": "The one who died can also be read as Abijah; this note takes him to be Jeroboam.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Chronicles 13:20",
+          "quote": "Jeroboam's death was a judgment upon him for his sins. Chronologically speaking, his death is here out of place, for he outlived Abijah at least two years (compare the marginal reference and Kg1 15:9 ); but the writer, not intending to recur to his history, is naturally led to carry it on to its termination.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Chronicles 13:20",
+          "quote": "He lived, indeed, two years after the death of Abijah ( Kg1 14:20 ; Kg1 15:9 ). But he had been threatened with great calamities upon himself and his house, and it is apparently to the execution of these threatenings, which issued in his death, that an anticipatory reference is here made.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "2 Chronicles 13:20",
+          "quote": "he did not die till two years after Abijah: see Kg1 14:20 ; Kg1 15:9 . It seems as if Jeroboam was meant, not Abijah.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -839,6 +965,76 @@
       ]
     },
     {
+      "id": "2-chronicles-22-9-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Chronicles 22:9",
+      "strength": "some interpreters",
+      "short": "Ahaziah's death may be told last, out of its order",
+      "about": "The killing of Ahaziah's brothers' sons is told first (verse 8), and his own death last. 2 Kings tells his death before that of his kinsmen, so his may have come first. On this reading the account is arranged by subject, and his death comes last to lead into what happened next in Judah.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Chronicles 22:9",
+        "words": "put to death",
+        "means": "Ahaziah's death, told last here, though it may have come before the deaths in verse 8"
+      },
+      "refs": [
+        "2 Chronicles 22:8",
+        "2 Chronicles 22:10",
+        "2 Kings 9:27",
+        "2 Kings 10:12-14"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that by 2 Kings 9 and 10 Ahaziah's death would seem to have come before that of his brothers' sons, but that this short account is arranged by subject and not by time, and tells his death last only to join it to the events that followed in Judah.",
+      "limit": "Which death came first is not certain; it is read from the order in which 2 Kings tells them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 22:9",
+          "quote": "first the slaughter of the brothers' sons, then that of Ahaziah is mentioned, while according to 2 Kings 9 and 10 the slaughter of Ahaziah would seem to have preceded ... the short account in the Chronicle is not arranged chronologically, but according to the subject, and the death of Ahaziah is mentioned last only in order that it might be connected with the further events which occurred in Judah",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-23-13-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "2 Chronicles 23:13",
+      "refs": [
+        "2 Chronicles 22:10",
+        "2 Kings 11:14"
+      ],
+      "strength": "commonly held",
+      "short": "Athaliah's cry can be heard as fear and anger",
+      "about": "Athaliah had set out to destroy all the royal heirs, yet here stands a king by his pillar with all the people rejoicing. She tears her clothes and screams “Treason, treason!” The torn clothes and the scream show strong feeling, which can be read as fear and anger as she grasps what has happened.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "2 Chronicles 23:13",
+        "words": "Treason, treason!",
+        "means": "a scream that can be read as fear and anger as she sees the new king"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the noise drew her attention or excited her fears, and that in a state of jealous suspicion and irritation she took in the scene and raised a shriek. Matthew Henry, on the same cry in 2 Kings 11, says she was in a transport of fear and indignation, and that seeing her power at an end made her tear her clothes like one distracted and cry out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Chronicles 23:12-13",
+          "quote": "The unusual commotion, ... drew her attention, or excited her fears. ... the very idea would keep her constantly in a state of jealous suspicion and irritation. In that state of mind, the wicked usurper, ... penetrating from a single glance the meaning of the whole scene, raised a shriek of \"Treason!\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 11:13-14",
+          "quote": "she was wretchedly infatuated by the transport both of fear and indignation she was in. ... and had reason to conclude her power at an end, which she knew was usurped; this made her rend her clothes, like one distracted, and cry, \"Treason! treason!",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-chronicles-24-9-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -1126,6 +1322,72 @@
       ]
     },
     {
+      "id": "2-chronicles-28-20-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "2 Chronicles 28:20",
+      "strength": "some interpreters",
+      "short": "Can be read as going back to Ahaz’s call for help",
+      "about": "In verse 16 King Ahaz sends to Assyria for help. The next verses turn to other troubles: raids on Judah by the Edomites and the Philistines. Here the account can be read as coming back to that call for help and its outcome: the king of Assyria came, but he afflicted Ahaz.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "2 Chronicles 28:20",
+        "words": "Tiglath-pileser king of Assyria came to Ahaz",
+        "means": "back to the help Ahaz sought from Assyria in verse 16, after the raids of the Edomites and Philistines"
+      },
+      "refs": [
+        "2 Chronicles 28:16-19"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that before the writer narrates the issue of the help sought from Assyria, he sets out in verses 17 to 19 the other afflictions Judah suffered from its enemies, and that after this episode he comes back to the help Ahaz sought of the Assyrians.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 28:16-21",
+          "quote": "before he narrates the issue of the help thus sought from the Assyrian world-power in Ch2 28:17-19 , he ranges all the other afflictions which Judah suffered by its enemies ... After this episode the narrator comes back upon the help which Ahaz sought of the Assyrians.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-29-11-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "2 Chronicles 29:11",
+      "refs": [
+        "2 Chronicles 29:1",
+        "2 Chronicles 29:4-5"
+      ],
+      "strength": "commonly held",
+      "short": "“My sons” can be heard as a father's moving plea",
+      "about": "Hezekiah came to the throne at twenty-five, yet he calls the priests and Levites “my sons” as he urges them not to neglect the LORD's service. His plea can be heard as full of feeling, like a father's to his children, and the name may show his tender love for them.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "2 Chronicles 29:11",
+        "words": "my sons",
+        "means": "a father’s moving plea, in a name that may also show the king’s tender love for those he urges on"
+      },
+      "evidence": "Matthew Henry calls Hezekiah’s exhortation to the Levites very pathetic (full of feeling), and says he called them his sons to remind them of the relation to himself, to serve with him as a son with the father. Joseph Benson says he calls them so, though many were older than he, because by his tender love and affection, as by his office, he was obliged to be a nursing father to them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Chronicles 29:5-11",
+          "quote": "Hezekiah's exhortation to the Levites is very pathetic. ... He called them Levites to remind them of their obligation to God, called them his sons to remind them of the relation to himself, that he expected that, as a son with the father, they should serve with him in the reformation of the land.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Chronicles 29:11",
+          "quote": "My sons So he calls them, though many of them were elder than himself, because he was by his tender love and affection, as he was by his office, obliged to be a nursing father to them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-chronicles-29-25-fuller-explaining",
       "kind": "figure",
       "form": "fuller-explaining",
@@ -1213,6 +1475,39 @@
           "quote": "To Ephraim and Manasseh. — That is, the northern kingdom. (Comp. 2Ch 30:10 .)",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-30-6-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "2 Chronicles 30:6-9",
+      "strength": "commonly held",
+      "short": "A moving plea for Israel to return to the LORD",
+      "about": "Hezekiah's letters urge the people of Israel to return to the LORD. Near the end they hold out a hope: if they do, their captive brothers and sons will find mercy and come home. The plea can be heard as full of feeling: a deep concern for God's honor and for the good of the neighboring kingdom.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "2 Chronicles 30:9",
+        "words": "your brothers and sons will receive mercy",
+        "means": "a moving plea that can be heard as the king’s deep concern for the people of Israel"
+      },
+      "evidence": "Matthew Henry finds in the letters a great concern for God’s honour and for the neighbouring kingdom, whose prosperity Hezekiah seems passionately to desire, and asks of the hope for the captives whether anything could be said more pathetically, more movingly. Joseph Benson likewise finds in the letters great concern for both, and what seems an earnest desire for that kingdom’s prosperity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Chronicles 30:6-9",
+          "quote": "Hezekiah discovers a great concern both for the honour of God and for the welfare of the neighbouring kingdom, the prosperity of which he seems passionately desirous of ... \"You may hope that he will turn again the captivity of your brethren that are carried away, and bring them back to their own land.\" Could any thing be expressed more pathetically, more movingly?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Chronicles 30:6",
+          "quote": "In these letters Hezekiah discovers great concern both for the honour of God and for the welfare of the neighbouring kingdom, the prosperity of which he seems earnestly to have desired",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1422,6 +1717,96 @@
           "on": "2 Chronicles 33:11",
           "quote": "The expression is figurative ... Manasseh is represented as an unmanageable beast, which the Assyrian generals took and subdued by a ring in the nose. The figurative expression is explained by the succeeding clause: they bound him with double chains.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-33-11-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "2 Chronicles 33:11-13",
+      "strength": "widely agreed",
+      "short": "Manasseh's turning back to God, told only here",
+      "about": "2 Kings 21 tells of Manasseh's sins and his death, but not of this. The later account adds that he was taken captive to Babylon, humbled himself and prayed, and that “the LORD received his plea and heard his petition” and brought him back to his kingdom.",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "2 Chronicles 33:12",
+        "words": "earnestly humbled himself",
+        "means": "Manasseh's repentance in his captivity, which the history in Kings does not mention"
+      },
+      "refs": [
+        "2 Kings 21:1-18"
+      ],
+      "evidence": "Matthew Henry says Manasseh's repentance is not so much as mentioned in Kings, yet is fully related here. George Rawlinson (Barnes' Notes, on 2 Kings 21:17) says his capture, repentance and return are recorded only in Chronicles. C. J. Ball (Ellicott's Commentary) says the section is peculiar to the Chronicle, and that his captivity and return have been proved perfectly possible.",
+      "limit": "Kings passes over these events; it does not deny them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Chronicles 33:11-20",
+          "quote": "here we have him by repentance undoing the evil that he himself had done. It is strange that this was not so much as mentioned in the book of Kings ... yet here it is fully related, and a memorable instance it is of the riches of God's pardoning mercy and the power of his renewing grace.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Kings 21:17",
+          "quote": "Among the most remarkable of the facts omitted are the capture of Manasseh by the king of Assyria, his removal to Babylon, his repentance there, his restoration to his kingdom, and his religious reforms upon his return to it. These are recorded only in Chronicles",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Chronicles 33:11-17",
+          "quote": "This section is peculiar to the Chronicle, and none has excited more scepticism among modern critics. The progress of cuneiform research, however, has proved the perfect possibility of the facts most disputed, viz., the captivity and subsequent restoration of Manasseh.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-34-3-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Chronicles 34:3-7",
+      "strength": "widely agreed",
+      "short": "Josiah's cleansing, told to its end all at once",
+      "about": "Josiah “began to cleanse” Judah and Jerusalem in the twelfth year of his reign. These verses tell the work through to its end at once, though it was not finished that year. Its close belongs to his eighteenth year, which the account reaches only in verse 8. So one subject is told whole.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Chronicles 34:5",
+        "words": "So he cleansed Judah and Jerusalem",
+        "means": "the cleansing told here as finished, though it was not all done in the twelfth year and its close belongs to the eighteenth"
+      },
+      "refs": [
+        "2 Chronicles 34:8",
+        "2 Chronicles 34:33",
+        "2 Kings 22:3"
+      ],
+      "evidence": "C. J. Ball (Ellicott's Commentary) says the writer carries the story to its close, though that belongs to the eighteenth year. Robert Jamieson (Jamieson, Fausset and Brown) says the exact order of time is not followed: the work ran from the twelfth year to the eighteenth. C. F. Keil (Keil and Delitzsch) says the subject is mentioned all at once, though not all was done in the twelfth year.",
+      "limit": "The account does not say the whole work was done in the twelfth year; it says only that it began then.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Chronicles 34:3",
+          "quote": "The exact chronological order is not followed either in Kings or Chronicles. But it is clearly recorded in both that the abolition of idolatry began in the twelfth and was completed in the eighteenth year of Josiah's reign.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 34:3",
+          "quote": "all that it seemed necessary to say on that subject being thus mentioned at once. For that all this was not accomplished in the twelfth year is clear from ... \"he commenced to cleanse,\" and is moreover attested by Ch2 34:33",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Chronicles 34:3",
+          "quote": "It is not said that the whole work was completed in the twelfth year; indeed, 2Ch 34:33 implies the contrary. But the writer having begun the story of the destruction of idolatrous objects, naturally continues it to its close, though that properly belongs to Josiah’s eighteenth year",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

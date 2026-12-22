@@ -490,6 +490,50 @@
       ]
     },
     {
+      "id": "hosea-2-1-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Hosea 2:1",
+      "strength": "widely agreed",
+      "short": "A promise of mercy that ends in a call",
+      "about": "God has promised to take back the people He had disowned. The promise ends not in one more statement but in a call: they are to call their brothers “My people” and their sisters “My loved one.” The call can be read as showing how sure the promise is, or as stirring them up to receive it together.",
+      "refs": [
+        "Hosea 1:9-11"
+      ],
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Hosea 2:1",
+        "words": "Say of your brothers",
+        "means": "a call to greet their brothers and sisters as God's own people, shown mercy again"
+      },
+      "evidence": "John Calvin says the prophet, having promised that God would take back those He had rejected, now exhorts the faithful to stir up one another to receive this favour. C. F. Keil (Keil and Delitzsch) says the promise closes with this summons to confirm how certain it is. E. B. Pusey (Barnes' Notes) says God commands the prophets and all who love Him to appeal to those who forget Him.",
+      "limit": "On one reading the faithful say this to one another. On another, the prophets and all who love God say it to those who forget Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 2:1",
+          "quote": "The Prophet having spoken of the people’s restoration, and promised that God would some time receive into favour those whom he had before rejected, now exhorts the faithful mutually to stir up one another to receive this favour.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 2:1",
+          "quote": "To confirm the certainty of this most joyful turn of events, the promise closes with the summons ... \"Say ye to your brethren: My people; and to your sisters, Favoured.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 2:1",
+          "quote": "God commands the prophets and all those who love Him, to appeal to those who forget Him, holding out to them the mercy in store for them also, if they will return to Him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-2-2-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -1382,6 +1426,48 @@
       ]
     },
     {
+      "id": "hosea-4-3-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Hosea 4:3",
+      "strength": "commonly held",
+      "short": "Beasts, then birds, and last of all the fish",
+      "about": "Because of the people’s sins the land mourns and its creatures waste away: beasts, then birds, and last the fish. The fish come last to show how far the ruin reaches, down to the waters. The order may also reverse that of Genesis, where people are given rule over fish, birds and land creatures.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Hosea 4:3",
+        "words": "even the fish of the sea",
+        "means": "named last, to show that the ruin reaches even the creatures of the waters"
+      },
+      "refs": [
+        "Genesis 1:28"
+      ],
+      "original": {
+        "note": "In Hebrew the fish are brought in with gam, “even”, a word that lays stress on them.",
+        "strong": [
+          "H1571"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the fish are mentioned last, with an emphasizing word, to show that the drought would dry up even lakes and other waters. E. B. Pusey (Barnes’ Notes) says the prophet probably alludes to man’s creation, in just the inverse order of Genesis 1:28, and that God will take away all, down to those least affected by any changes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 4:3",
+          "quote": "The fishes are mentioned last, and introduced with the emphasizing וגם, to show that the drought would prevail to such an extent, that even lakes and other waters would be dried up.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 4:3",
+          "quote": "the prophet probably alludes to the history of man's creation, when God gave him dominion \"over the fish of the sea, and over the fowl of the heaven, and over every living thing (chaiah)\" Gen 1:28 , in just the inverse order, in which he here declares that they shall be taken away. ... here God denounces that He will take away all, down to those which are least affected by any changes.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-4-3-menace",
       "kind": "figure",
       "form": "menace",
@@ -1516,6 +1602,54 @@
           "on": "Hosea 4:6",
           "quote": "I will also forget thy children ... I will not look upon them any longer as the seed of Abraham, and children of my covenant.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-4-6-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Hosea 4:6",
+      "strength": "widely agreed",
+      "short": "They rejected knowledge, so God rejects them",
+      "about": "Twice in this verse the sentence repeats the sin. They have rejected knowledge, so the LORD will reject them as His priests. They have forgotten the law of their God, so He will forget their children. God sets the sin and the punishment side by side, and what they did comes back on them justly.",
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Hosea 4:6",
+        "words": "I will also reject you",
+        "means": "God repays them in kind: they rejected knowledge, so He rejects them from being His priests"
+      },
+      "evidence": "Matthew Henry says the punishment answers to the sin, and God sets the one over against the other. E. B. Pusey (Barnes' Notes) says God retorts on them, as it were, their own acts. C. F. Keil (Keil and Delitzsch) says Israel rejected the knowledge and forgot the law, and so would be rejected and forgotten. John Calvin has God say that, as they rejected knowledge, He takes back the priesthood.",
+      "limit": "The writers differ on who is rejected as priests: some say the priests themselves, one says the whole nation, and one says both. The sentence reaches their children too: “I will also forget your children.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Hosea 4:6",
+          "quote": "And it is observable here how the punishment answers to the sin, and how, for the justifying of his own proceedings, God sets the one over-against the other. ... Both priests and people rejected knowledge; and justly therefore will God reject them. ... They forgot the law of God ... and therefore justly will God forget them and their children",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 4:6",
+          "quote": "Because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to Me - God marks the relation between the sin and the punishment, by retorting on them, as it were, their own acts ... So God repaid their contempt to them, and took away the office, which, by their sinful connivances, they had hoped to retain.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 4:6",
+          "quote": "It rejected the knowledge and forgot the law of its God, and would be rejected and forgotten by God in consequence. ... it is not the priests who are addressed ... but the whole nation of the ten tribes",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Hosea 4:6",
+          "quote": "as thou hast rejected knowledge, I will also take to myself the honor of the priesthood, which I previously conferred on thee. ... For ye have forgotten my law ... had you remembered the law, I would also have kept my covenant with you: but I will no more remember my covenant, for you have violated it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2038,6 +2172,39 @@
       ]
     },
     {
+      "id": "hosea-5-8-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Hosea 5:8",
+      "strength": "commonly held",
+      "short": "Judgment pictured as an alarm of war",
+      "about": "Hosea calls for the horn in Gibeah, the trumpet in Ramah and the battle cry in Beth-aven. It is a lively picture of the judgment he has announced. It may show that day as already come, or Hosea may speak as a herald who proclaims war, to rouse people whom warnings no longer moved.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Hosea 5:8",
+        "words": "Blow the ram’s horn",
+        "means": "the alarm of war, a lively picture of the judgment Hosea has announced"
+      },
+      "evidence": "E. B. Pusey (Barnes’ Notes) says the evil day already denounced is now vividly pictured, as actually come, with all in confusion and alarm. John Calvin says there is a certain lively representation in these words: the prophet takes the character of a herald, or brings in heralds, to proclaim war and rouse torpid men.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hosea 5:8",
+          "quote": "The evil day and destruction, denounced, is now vividly pictured, as actually come. All is in confusion, hurry, alarm, because the enemy was in the midst of them. The \"cornet,\" an instrument made of horn, was to be blown as the alarm, when the enemy was at hand.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Hosea 5:8",
+          "quote": "The Prophet speaks here more emphatically, and there is in these words a certain lively representation; for the Prophet assumes here the character of a herald, or he introduces heralds who declare and proclaim war. ... God then added visions, which more effectually roused torpid men. So also does Hosea in this place",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-5-10-simile",
       "kind": "figure",
       "form": "simile",
@@ -2369,6 +2536,33 @@
           "quote": "The LXX. render, Therefore I have mowed down their prophets; but this would destroy the parallelism, in which “prophets” correspond to “words of my mouth.” The sense is, I have slain them by the announcement of deserved doom.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-6-6-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Hosea 6:6",
+      "strength": "some interpreters",
+      "short": "Mercy is put first, then the knowledge of God",
+      "about": "God says that He desires mercy and the knowledge of God. Mercy can be read as our duty to other people, and the knowledge of God as our duty to Him. On this reading the duty to people is put first, not because it is the higher of the two, but in the order of our understanding.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Hosea 6:6",
+        "words": "mercy",
+        "means": "our duty to other people, put before our duty to God in the order of our understanding"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) takes mercy as the second table of the law, our duty to our fellow man, and the knowledge of God as the first table, our duty to God. He says the second table is put first, not as superior in dignity, for it is secondary, but in the order of our understanding.",
+      "limit": "The verse does not say first and second. The order is only the order in which the two are named.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hosea 6:6",
+          "quote": "\"Mercy\" refers to the second table of the law, our duty to our fellow man; \"the knowledge of God\" to the first table, our duty to God, including inward spiritual worship. The second table is put first, not as superior in dignity, for it is secondary, but in the order of our understanding.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3034,6 +3228,32 @@
           "source": "henry",
           "on": "Hosea 8:1-7",
           "quote": "The reproofs and threatenings here are introduced with an order to the prophet to set the trumpet to his mouth ... He must sound an alarm, must, in God's name, proclaim war with this rebellious nation. ... Here are general threatenings of wrath and ruin for their sin: The enemy shall come as an eagle against the house of the Lord",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-8-1-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Hosea 8:1",
+      "strength": "some interpreters",
+      "short": "The prophet pictured as a herald of war",
+      "about": "God tells the prophet to put the ram’s horn to his lips. The words can be read as a picture meant to move the people more powerfully: the prophet is shown as a herald who proclaims war, as though God Himself by this horn declared war on Israel.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Hosea 8:1",
+        "words": "Put the ram’s horn to your lips",
+        "means": "the prophet shown as a herald who proclaims war"
+      },
+      "evidence": "John Calvin names the figure here. He says that God clothes His prophets with various characters in order to affect the people more powerfully, and that the prophet is introduced here as a herald who proclaims war, as though God Himself by His trumpet declared war against Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 8:1",
+          "quote": "It is an exhibition, (hypotyposis;) for we know that God, in order to affect more powerfully the people, clothes his Prophets with various characters. The Prophet then is introduced here as a herald who proclaims war ... to show by the trumpet that war was nigh, as though God himself by his trumpet declared war against Israel",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -4622,6 +4842,33 @@
       ]
     },
     {
+      "id": "hosea-10-11-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Hosea 10:11",
+      "strength": "some interpreters",
+      "short": "Judah is named first, then Jacob",
+      "about": "The LORD sets out the field work: Judah will plow, and Jacob will break the hard ground. It can be read as putting Judah first because the promise was to him, in his forefather the patriarch and then in David. On that reading Jacob comes after him in the same service of God.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Hosea 10:11",
+        "words": "Judah",
+        "means": "placed first, before Jacob, perhaps because the promise was to him"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says that in the will of God Judah and Israel were to unite in His service, Judah first and Jacob after him. He says Judah is placed first because to him was the promise, in his forefather, the patriarch, and then in David.",
+      "limit": "The order meant is that of the last two names in the verse, Judah and then Jacob. Ephraim is named before both of them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hosea 10:11",
+          "quote": "In the will of God, Judah and Israel were to unite in His service, Judah first, Jacob, after him, breaking the clods, which would hinder the seed from shooting up. ... Judah is placed first, for to him was the promise in his forefather, the patriarch, and then in David.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-10-11-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -4743,6 +4990,50 @@
           "on": "Hosea 10:14",
           "quote": "The clause \"mother and children,\" etc., a proverbial expression denoting inhuman cruelty (see at Gen 32:12 ), does not merely refer to the conduct of Shalman in connection with Beth-arbel, possibly in the campaign mentioned in Kg2 17:3 , but is also intended to indicate the fate with which the whole of the kingdom of Israel was threatened.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-10-14-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Hosea 10:14",
+      "strength": "widely agreed",
+      "short": "The fall of Beth-arbel, told only here",
+      "about": "Hosea warns that Israel's fortresses will fall as Beth-arbel fell to Shalman, when mothers were killed with their children. That battle was well known in his day, but it is recorded nowhere else. We know of it only because he points to it here, in one line of warning.",
+      "refs": [
+        "2 Kings 17:3"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Hosea 10:14",
+        "words": "Shalman devastated Beth-arbel",
+        "means": "a slaughter well known in Hosea's day but recorded nowhere else"
+      },
+      "evidence": "Matthew Henry says this refers to an event that had lately happened and is not recorded elsewhere. A. R. Fausset (Jamieson, Fausset and Brown) says the battle was then well known, though not mentioned elsewhere. John Calvin says the prophet spoke of a slaughter well known in his day, of which no express mention is found.",
+      "limit": "Shalman may be Shalmaneser, the king of Assyria in 2 Kings 17:3, but this is not certain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Hosea 10:14",
+          "quote": "This refers to some event that had lately happened, not elsewhere recorded; and probably Shalman is the same with Shalmaneser king of Assyria, who had lately put some town, or castle, or house (Beth-arbel is the house of Arbel), under military execution",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hosea 10:14",
+          "quote": "God threatens Israel's fortresses with the same fate as Arbel suffered \"in the day (on the occasion) of the battle\" then well-known, though not mentioned elsewhere",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Hosea 10:14",
+          "quote": "it appears that the Prophet spake of some slaughter which was in his day well known. Then the report of it was common enough, whether it was a slaughter made by Shalmanezar, or any other, of which there is no express mention found.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4958,6 +5249,39 @@
           "on": "Hosea 11:1",
           "quote": "Israel is called God's son, and his firstborn ... and therein was an eminent figure of the Messiah, in whom all God's promises were fulfilled.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-11-3-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "Hosea 11:3",
+      "strength": "commonly held",
+      "short": "God tenderly recalls teaching Ephraim to walk",
+      "about": "God says He taught Ephraim (Israel) to walk and took them in His arms, as a nurse does with a small child, yet they never realized that it was He who healed them. The words can be read as full of feeling: God speaks with tender love of a people who did not see His care.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "Hosea 11:3",
+        "words": "taught Ephraim to walk, taking them in My arms",
+        "means": "God's love and tender care for His people, told as a nurse's care for a child learning to walk"
+      },
+      "evidence": "Adam Clarke says the words allude to a mother or nurse teaching a child to walk and holding it up, and calls the passage truly pathetic (that is, moving). E. B. Pusey (Barnes' Notes) says God took them up in His arms, as a nurse does a tired child, and that such was His love and tender care.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Hosea 11:3",
+          "quote": "An allusion to a mother or nurse teaching a child to walk, directing it how to lift and lay its feet, and supporting it in the meantime by the arms, that it may use its feet with the greater ease. This is a passage truly pathetic.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 11:3",
+          "quote": "God not only gently \"taught\" them \"to walk,\" but when they were wearied, \"He took them up in His arms,\" as a nurse doth a child when tired with its little attempts to walk. Such was the love and tender care of God, guiding and upholding Israel in His ways",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5273,6 +5597,59 @@
           "on": "Hosea 12:1-6",
           "quote": "He had power over the angel and prevailed, for he wept and made supplication. ... Prayers and tears are the weapons with which the saints have obtained the most glorious victories.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-12-4-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Hosea 12:4",
+      "strength": "widely agreed",
+      "short": "Hosea adds Jacob's tears to the story in Genesis",
+      "about": "Genesis tells how Jacob wrestled until daybreak and would not let go without a blessing. Hosea, writing long afterward, adds a detail that Genesis does not mention: “he wept.” The two accounts agree, and the added detail shows that Jacob pleaded for the blessing with tears.",
+      "refs": [
+        "Genesis 32:24-30"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Hosea 12:4",
+        "words": "he wept",
+        "means": "a detail of Jacob's wrestling with the angel that Genesis does not mention"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says Moses does not mention the weeping, and Hosea adds it in harmony with Moses. Adam Clarke says Jacob entreated with tears, a thing not mentioned in Genesis. John Calvin owns that Moses does not state it expressly. E. W. Bullinger lists Hosea 12:3-5 under Hysteresis, or subsequent narration, as giving further particulars that supplement Genesis.",
+      "limit": "On one reading the weeping may stand for the humility that the faithful bring before God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hosea 12:4",
+          "quote": "Jacob's weeping is not mentioned by Moses. Hosea then knew more than Moses related. ... Yet Hosea adds this, in harmony with Moses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Hosea 12:4",
+          "quote": "He entreated with tears that God would bless him; and he prevailed. The circumstance of his weeping is not mentioned in Genesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Hosea 12:4",
+          "quote": "It is not indeed said that Jacob wept; that is, it is not, I own, stated distinctly and expressly by Moses; but weeping may be taken for that humility which the faithful ever bring to the presence of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Hosea 12:3-5",
+          "at": "Hysteresis; or, Subsequent Narration, pp. 709-710",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/709/mode/1up",
+          "quote": "Hos 12:3-5 gives further particulars supplementing the history in Gen 32:24 , etc.; 28:12-19, and 35:9-15.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5899,6 +6276,56 @@
           "quote": "Then it is, I will redeem them from the power of the grave, I will redeem them from death; ... But the Prophet repeats the same thing in different words, and well known is this character of the Hebrew style. The grave then here differs not from death;",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-14-1-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Hosea 14:1",
+      "strength": "widely agreed",
+      "short": "“Return, O Israel”: warnings turn to a kind appeal",
+      "about": "Hosea has set out Israel's guilt and the ruin it will bring. Now he stops telling and starts pleading: “Return, O Israel, to the LORD your God.” The change shows God's kindness: even after such warnings He calls His people back, and holds out the hope of mercy to those who turn to Him.",
+      "refs": [
+        "Hosea 13:16"
+      ],
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Hosea 14:1",
+        "words": "Return, O Israel",
+        "means": "a kind appeal to repent and come back to God"
+      },
+      "evidence": "John Calvin says the prophet here exhorts Israel to repentance, still offers some hope of mercy, and kindly invites them. C. F. Keil (Keil and Delitzsch) says that after setting out guilt and punishment he ends with a call to conversion and a promise of grace. E. B. Pusey (Barnes' Notes) says God deigns to beseech them to return. Matthew Henry calls it a kind invitation to sinners to repent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 14:1",
+          "quote": "Here the Prophet exhorts the Israelites to repentance, and still propounds some hope of mercy. ... The Prophet now kindly invites them; for he could not succeed by severe words without mingling a hope of favour",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 14:1",
+          "quote": "After the prophet has set before the sinful nation in various ways its own guilt, and the punishment that awaits it, viz., the destruction of the kingdom, he concludes his addresses with a call to thorough conversion to the Lord, and the promise that the Lord will bestow His grace once more upon those who turn to Him",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 14:1",
+          "quote": "so now, after these manifold denunciations of their temporal destruction, God not only invites them to repentance, but foretells that they should be wholly converted. Every word is full of mercy. ... He deigns to beseech them to return",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Hosea 14:1",
+          "quote": "A kind invitation given to sinners to repent ... It is directed to Israel, God's professing people. They are called to return.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

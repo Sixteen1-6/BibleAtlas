@@ -200,6 +200,45 @@
       ]
     },
     {
+      "id": "exodus-2-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 2:1",
+      "strength": "commonly held",
+      "short": "A marriage likely made before Pharaoh's order",
+      "about": "The marriage of Moses' parents is told right after Pharaoh's order to throw the newborn boys into the Nile (Exodus 1:22), but it can be read as coming before that order. Moses' brother Aaron (Exodus 6:20) was three years older than Moses (Exodus 7:7) and seems to have been born before it.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 2:1",
+        "words": "married a daughter of Levi",
+        "means": "a marriage that seems to have been made before Pharaoh’s order, though it is told after it"
+      },
+      "refs": [
+        "Exodus 1:22",
+        "Exodus 6:20",
+        "Exodus 7:7"
+      ],
+      "evidence": "John Calvin says that by the figure hysteron proteron Moses now relates what had happened before, since the marriage was not likely made after the edict and Aaron was three years old when Moses was born. Robert Jamieson (Jamieson, Fausset and Brown) says the marriage took place, and Miriam and Aaron were born, some years before the edict.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 2:1",
+          "quote": "it would not be probable otherwise that this marriage was contracted after the passing of the edict. Aaron was three years old when Moses was born ... Therefore, if they were uterine brothers, there is no other explanation except to say that, by the figure called ὕστερον πρότερον, he now relates what had happened before.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 2:1",
+          "quote": "The marriage took place, and two children, Miriam and Aaron, were born some years before the infanticidal edict.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Exodus does not say when they married. The earlier time is worked out from the age of Aaron. The verse can also be read in plain order, as what came after Pharaoh's order."
+    },
+    {
       "id": "exodus-2-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -891,6 +930,36 @@
       ]
     },
     {
+      "id": "exodus-4-19-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 4:19",
+      "strength": "some interpreters",
+      "short": "May be an earlier word from the LORD, told late",
+      "about": "Moses has already asked Jethro to let him go (Exodus 4:18). Only now are we told what the LORD had said to him in Midian: the men who sought to kill him are dead. This can be read as an earlier word, left out before and set in here, to add that Moses had no need to fear them.",
+      "refs": [
+        "Exodus 4:18"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 4:19",
+        "words": "the LORD had said to Moses",
+        "means": "a word God may have given Moses earlier, left out before and set in here out of its place"
+      },
+      "evidence": "John Calvin knows that some join the verse to what follows, as if God spoke after Jethro gave leave. His own opinion is that something left out before is inserted here out of its place, and that Moses adds it to say the fear of danger was removed.",
+      "limit": "The Hebrew can also be read simply as “said”: a new word from the LORD, given after Jethro let Moses go.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 4:19",
+          "quote": "Some connect this sentence with what follows, as if God had spoken to his servant after permission to return had been given him by his father-in-law; but my opinion rather is, that what had before been omitted is here inserted out of its place. Such repetition is frequent in the Scriptures. Moses, therefore, adds to what he had already said, that the fear of danger was removed",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-4-20-epithet",
       "kind": "figure",
       "form": "epithet",
@@ -1418,6 +1487,101 @@
           "quote": "Here is line upon line, to assure them that they should be brought triumphantly out of Egypt ... I will bring you out. I will rid you. I will redeem you. ... Let man take the shame of his unbelief, which needs such repetitions; and let God have the glory of his condescending grace, which gives us such repeated assurances for our satisfaction.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "exodus-6-8-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Exodus 6:8",
+      "strength": "widely agreed",
+      "short": "God had sworn an oath to give the land",
+      "about": "God reminds Israel that He “swore” to give the land to Abraham, Isaac and Jacob. His word alone is sure, but He confirmed it with an oath so that His people could trust it more fully. People swear with God as their witness; God swears by Himself, since no one is greater (Hebrews 6:13-18).",
+      "refs": [
+        "Genesis 22:16",
+        "Hebrews 6:13-18"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Exodus 6:8",
+        "words": "I swore",
+        "means": "the oath by which God confirmed His promise of the land"
+      },
+      "original": {
+        "note": "In Hebrew, the words for “I swore” say that the LORD lifted up His hand. Lifting the hand was the sign of swearing an oath.",
+        "strong": [
+          "H5375",
+          "H3027"
+        ]
+      },
+      "evidence": "Adam Clarke says the lifted hand was the usual way of appealing to God, and so a form of swearing. C. F. Keil (Keil and Delitzsch) says it is the attitude of swearing, and that the words point back to Genesis 22:16. John Calvin says an oath ratified the promise so that they might trust it more fully; men so speak in God's sight, but God swears by Himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Exodus 6:8",
+          "quote": "I have lifted up my hand. The usual mode of making an appeal to God, and hence considered to be a form of swearing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 6:8",
+          "quote": "\"with regard to which I have lifted up My hand to give it\" ( Exo 6:8 ). Lifting up the hand (sc., towards heaven) is the attitude of swearing ( Deu 32:40 cf. Gen 14:22 ); and these words point back to Gen 22:16",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 6:8",
+          "quote": "the promise was ratified by the addition of an oath. ... that they might with fuller confidence be persuaded that nothing was promised them in vain. To lift up the hand, means to swear; a similitude taken from men, who, by this gesture, testify that they speak in the sight of God ... This is not applicable to God, who swears by Himself, because there is none greater to whom He may lift His hand",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-6-28-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Exodus 6:28-30",
+      "strength": "widely agreed",
+      "short": "The story picks up again after the family list",
+      "about": "The account of the LORD sending Moses to Pharaoh breaks off for a list of families (6:14-27) that leads to Moses and Aaron. Here it comes back. The LORD's command and Moses' answer are told again, so that the story can go on from where it stopped.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Exodus 6:28",
+        "words": "on the day that the LORD spoke to Moses in Egypt",
+        "means": "the account of the LORD sending Moses to Pharaoh is taken up again"
+      },
+      "refs": [
+        "Exodus 6:10-13",
+        "Exodus 6:14-27"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the thread of the history, broken off at 6:12, is resumed in these verses. George Rawlinson (Ellicott's Commentary) calls them a recapitulation made necessary by the long parenthesis of 6:14-27. Matthew Henry says Moses returns to his narrative, from which he had broken off somewhat abruptly, and repeats God's charge and his own objection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 6:28",
+          "quote": "In Exo 6:28-30 the thread of the history, which was broken off at Exo 6:12 , is again resumed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 6:28-30",
+          "quote": "These verses are most closely connected with Exodus 7 . They are a recapitulation of main points in Exodus 6 , rendered necessary by the long parenthesis ( Exo 6:14-27 ), and serve to unite Exodus 7 with the previous narrative.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 6:28-30",
+          "quote": "In the close of the chapter Moses returns to his narrative, from which he had broken off somewhat abruptly ... and repeats, 1. The charge God had given him to deliver his message to Pharaoh ... 2. His objection against it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2199,6 +2363,64 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "exodus-11-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 11:1-3",
+      "strength": "widely agreed",
+      "short": "May have been said before Moses warned Pharaoh",
+      "about": "The LORD's word about one more plague can be read as given before this meeting with Pharaoh (Exodus 10:24-29). It is told only now, in a pause between Moses' words “I will never see your face again” and the rest of his speech (11:4-8). Told here, it can explain why he spoke with such confidence.",
+      "refs": [
+        "Exodus 10:24-29",
+        "Exodus 11:4-8"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 11:1",
+        "words": "the LORD said to Moses",
+        "means": "a word God may have given Moses before this meeting with Pharaoh, told here partway through it"
+      },
+      "original": {
+        "note": "In Hebrew, “said” here can also be read as “had said”, of something already past.",
+        "strong": [
+          "H0559"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says it came before the last interview and is put here to explain Moses' confidence. George Rawlinson (Ellicott's Commentary) says the same. F. C. Cook (Barnes' Notes) says these verses recall a word given earlier. Robert Jamieson (Jamieson, Fausset and Brown) says a word already given in private is inserted here as a parenthesis.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 11:1-3",
+          "quote": "The announcement made by Jehovah to Moses, which is recorded here, occurred before the last interview between Moses and Pharaoh ( Exo 10:24-29 ); but it is introduced by the historian in this place, as serving to explain the confidence with which Moses answered Pharaoh ( Exo 10:29 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 11:1-3",
+          "quote": "Or \"the Lord had said.\" The first three verses of this chapter are parenthetical. Before Moses relates the last warning given to Pharaoh, he feels it right to recall to his readers' minds the revelation and command which had been previously given to him by the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 11:1-3",
+          "quote": "Rather, Now the Lord had said. The passage ( Exo 11:1-3 ) is parenthetic, and refers to a revelation made to Moses before his present interview with Pharaoh began. The insertion is needed in order to explain the confidence of Moses in regard to the last plague",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 11:2",
+          "quote": "These verses, describing the communication which had been made in private to Moses, are inserted here as a parenthesis",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "It can also be read in plain order, as what the LORD said next, after Moses' answer in Exodus 10:29."
     },
     {
       "id": "exodus-11-4-anthropopatheia",
@@ -3137,6 +3359,36 @@
       ]
     },
     {
+      "id": "exodus-13-19-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "Exodus 13:19",
+      "strength": "some interpreters",
+      "short": "Joseph's bones may be a sign of God's promise",
+      "about": "Moses carries Joseph's bones out of Egypt, as Israel had sworn to do. Joseph had told them, “God will surely attend to you.” His bones may have been a sign to the people that God would free them as He had promised, keeping their hope alive and giving them courage as they set out.",
+      "refs": [
+        "Joshua 24:32"
+      ],
+      "figure": {
+        "name": "Symbol",
+        "ref": "Exodus 13:19",
+        "words": "the bones of Joseph",
+        "means": "a sign of the deliverance that God had promised to His people"
+      },
+      "evidence": "John Calvin says it is probable that seeing the coffer daily kept the people's hope alive, as if Joseph even after death held up a sign of their deliverance. He adds that when Israel was led out, the bones of the twelve patriarchs were like standard-bearers going before the tribes to encourage their confidence.",
+      "limit": "The bones were truly carried, and were buried at Shechem in the land (Joshua 24:32). The verse itself gives the oath as the reason for taking them; it does not call them a sign.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 13:19",
+          "quote": "It is, therefore, probable that they were so deposited, that the hope of the people might be kept alive by seeing daily the urn or coffer which contained them, as if the holy man even after death uplifted from his tomb a sign of their deliverance ... the bones or ashes of the twelve Patriarchs were like so many standard-bearers, going before the several tribes to encourage their confidence",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-13-21-type",
       "kind": "figure",
       "form": "type",
@@ -3779,6 +4031,43 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/412/mode/1up",
           "quote": "The word “heart” is sometimes used pleonastically by Metonymy ... for the midst, when it does not mean literally the precise middle point. Exo 15:8. -“In the heart of the sea.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-15-8-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Exodus 15:8",
+      "strength": "commonly held",
+      "short": "The sea's waters stand like solid masses",
+      "about": "At the blast of God's breath the flowing waters of the sea stop and pile up. The song says the depths congealed, as if they had frozen where they were. The words can help us picture the sight: mountains of solid water standing in the middle of the sea.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Exodus 15:8",
+        "words": "the depths congealed in the heart of the sea",
+        "means": "the waves piled up and standing still like solid masses"
+      },
+      "refs": [
+        "Exodus 14:21-22"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls these words a poetical description of the piling up of the waves like solid masses. Joseph Benson says the depths stood still as if they had been frozen in the midst of the sea, so that the imagination figures to itself mountains of solid waters there.",
+      "limit": "The picture is of something that truly happened: in 14:21-22 the LORD drives back the sea, and Israel walks through on dry ground between walls of water.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 15:8",
+          "quote": "\"The waves congealed in the heart of the sea:\" a poetical description of the piling up of the waves like solid masses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Exodus 15:8",
+          "quote": "The depths were congealed Hardened, stood still as if they had been frozen in the heart , the midst, of the sea. So that here the imagination figures to itself mountains of solid waters in the very centre of the liquid element.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4469,6 +4758,43 @@
       ]
     },
     {
+      "id": "exodus-18-5-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 18:5",
+      "strength": "commonly held",
+      "short": "Jethro's visit may be told before its time",
+      "about": "Jethro finds Moses “encamped at the mountain of God”, yet we read of Israel reaching Sinai only in the next chapter (Exodus 19:1-2). So the visit can be read as told before its place in time: Jethro may have come later, after the LORD had given Israel His law at Sinai.",
+      "refs": [
+        "Exodus 19:1-2"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 18:5",
+        "words": "encamped at the mountain of God",
+        "means": "the camp at Sinai, reached only in Exodus 19, so the visit may be told before its place in time"
+      },
+      "evidence": "Matthew Poole says Jethro came not at this time but after the law was given at Mount Sinai, and that the history is transposed here, as often in Scripture. Adam Clarke says the event is out of its order in time and Jethro came only at the start of the second year, since by Exodus 19:1-2 Israel had not yet come to the mount of God.",
+      "limit": "This is not certain: the visit can also be read just where it stands, before Exodus 19.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Exodus 18:5",
+          "quote": "Jethro came, not at this time, but after the delivery of the law at Mount Sinai ... here is a transposal in this history, which is also frequent in other places of Holy Scripture.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/18.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Exodus 18:5",
+          "quote": "the fact related here is out of its due chronological order, and that Jethro did not come to Moses till the beginning of the second year of the exodus ... it is said that Jethro came to Moses while he was encamped at the mount of God. Now it appears, from Exo 19:1 , Exo 19:2 , that they were not yet come to Horeb, the mount of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-18-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4768,6 +5094,43 @@
           "source": "henry",
           "on": "Exodus 19:16-25",
           "quote": "The pulpit (or throne rather) was mount Sinai ... and made to quake greatly. ... Now it was that the mountains saw him, and trembled ... and were witnesses against a hard-hearted unmoved people, whom nothing would influence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-3-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Exodus 20:3",
+      "strength": "commonly held",
+      "short": "Duty to God is set before duty to others",
+      "about": "The Ten Commandments begin with serving God: no other gods, no idols, His name, His Sabbath. Only then, from “Honor your father and mother” on, do they turn to how people are to live with each other. The order may be seen as fitting, since we had a Maker to love before we had a neighbor to love.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Exodus 20:3",
+        "words": "no other gods before Me",
+        "means": "the first of the commands on serving God, which are set before those on living with others"
+      },
+      "refs": [
+        "Exodus 20:12"
+      ],
+      "evidence": "Matthew Henry says it was fit that the first four commandments, which concern our duty to God, should be put first, because man had a Maker to love before he had a neighbour to love. John Calvin says God instructs His people in the duties of charity after having laid down the rules of piety: first the rule of rightly serving God, and then how men ought to live with each other.",
+      "limit": "Some count the command to honor parents with the first group instead. The order of the commands is the same either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 20:3-11",
+          "quote": "The first four of the ten commandments, which concern our duty to God (commonly called the first table), we have in these verses. It was fit that those should be put first, because man had a Maker to love before he had a neighbour to love; and justice and charity are acceptable acts of obedience to God only when they flow from the principles of piety.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 20:12",
+          "quote": "to instruct His people separately in the duties of charity, after having laid down for them the rules of piety. For up to this point the rule of rightly serving God has been delivered, i.e., the First Table embraces a summary of piety; and now the Law will begin to show how men ought to live with each other",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -5261,6 +5624,96 @@
           "on": "Exodus 20:16",
           "quote": "inasmuch as עד, gned, properly means a witness, it may be literally translated, “Thou shalt not answer a false witness against thy neighbor,” but then the particle as must be supplied.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-21-12-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Exodus 21:12",
+      "strength": "commonly held",
+      "short": "The one who kills must himself die",
+      "about": "Whoever strikes a man and kills him “must surely be put to death.” What he did to another is done to him. The same rule was given to Noah: “Whoever sheds the blood of man, by man his blood will be shed” (Genesis 9:6). The punishment corresponds to the crime.",
+      "refs": [
+        "Genesis 9:6",
+        "Exodus 21:13"
+      ],
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Exodus 21:12",
+        "words": "put to death",
+        "means": "death for the one who has killed: the punishment corresponds to the crime"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says injury to life was to be followed by punishment corresponding to the crime, on the principle of retribution, a death-blow being punished with death. Matthew Henry says the murderer must be put to death according to the ancient law that the blood of one who sheds man's blood shall be shed by man.",
+      "limit": "The next verse sets apart the man who “did not lie in wait” for the other: God appoints a place where he may flee (Exodus 21:13).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 21:12",
+          "quote": "the infliction of injury upon this was not only prohibited, but to be followed by punishment corresponding to the crime. The principle of retribution, jus talionis, which is the only one that embodies the idea of justice, lies at the foundation of these threats. ... A death-blow was to be punished with death",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 21:12",
+          "quote": "the government must take care that the murderer be put to death, according to that ancient law ... Whoso sheddeth man's blood, by man shall his blood be shed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-21-24-judgment-matches-the-deed",
+      "kind": "figure",
+      "form": "judgment-matches-the-deed",
+      "ref": "Exodus 21:24",
+      "strength": "widely agreed",
+      "short": "“Eye for eye”: the penalty matches the harm",
+      "about": "When fighting men strike a pregnant woman and “a serious injury” results (21:22-23), the one to blame must give “eye for eye, tooth for tooth, hand for hand, foot for foot.” The harm he did is the measure of the penalty. The rule was for judges, not for private revenge.",
+      "refs": [
+        "Exodus 21:22-23",
+        "Matthew 5:38-39"
+      ],
+      "figure": {
+        "name": "Measure for measure",
+        "ref": "Exodus 21:24",
+        "words": "eye for eye",
+        "means": "a penalty that corresponds with the injury done"
+      },
+      "evidence": "John Calvin says a just proportion must be kept, so that the compensation corresponds with the injury. Adam Clarke calls it the law of like for like, awarded by the magistrate and not left to private revenge. Matthew Henry calls it the law of retaliation, weighed by the degree of the wrong. Samuel Clark (Barnes' Notes) calls it a maxim for the magistrate, rooted in a simple conception of justice.",
+      "limit": "Some read the rule as letting the loss be made good in money. Jesus quotes this rule and tells His hearers “not to resist an evil person” (Matthew 5:38-39).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 21:23-25",
+          "quote": "a just proportion is to be observed, and that the amount of punishment is to be equally regulated, whether as to a tooth, or an eye, or life itself, so that the compensation should correspond with the injury done ... he who has plucked out his brother’s eye, or cut off his hand, or broken his leg, should lose his own eye, or hand, or leg.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Exodus 21:24",
+          "quote": "Eye for eye - This is the earliest account we have of the lex talionis, or law of like for like ... Nothing, however, of this kind was left to private revenge; the magistrate awarded the punishment when the fact was proved",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 21:24",
+          "quote": "On this occasion comes in that general law of retaliation which our Saviour refers to ... Consideration must be had of the nature, quality, and degree of the wrong done, that reparation may be made to the party injured, and others deterred from doing the like; either an eye shall go for an eye, or the forfeited eye shall be redeemed by a sum of money.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 21:23-25",
+          "quote": "This law, \"the jus talionis,\" ... has its root in a simple conception of justice, and is found in the laws of many ancient nations. It serves in this place as a maxim for the magistrate in awarding the amount of compensation to be paid for the infliction of personal injury. The sum was to be as nearly as possible the worth in money of the power lost by the injured person.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5975,6 +6428,36 @@
           "on": "Exodus 25:8",
           "quote": "As typical; the holy places made with hands were the figures of the true ... The gospel church is the true tabernacle, which the Lord hath pitched, and not man ... The body of Christ, in and by which he made atonement, was the greater and more perfect tabernacle ... The Word was made flesh, and dwelt among us, as in a tabernacle",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-26-1-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Exodus 26:1",
+      "strength": "some interpreters",
+      "short": "The inner cloth of the tabernacle comes first",
+      "about": "The directions for the tabernacle itself start with its inner cloth, ten curtains of fine linen, before the goat hair curtains, the skins and the wooden frames. On one reading the inner cloth is named first because it was what made the dwelling a tent, the tabernacle.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Exodus 26:1",
+        "words": "ten curtains of finely spun linen",
+        "means": "the inner cloth, named first, on this reading, because it made the dwelling a tent"
+      },
+      "refs": [
+        "Exodus 26:7",
+        "Exodus 26:14-15"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the description commences with the tent-cloth, which made the framework into a dwelling, and that the inner lining is mentioned first because this made the dwelling into a tent, the tabernacle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 26:1-6",
+          "quote": "The description commences with the tapestry or tent-cloth (Exo 26:1-14), which made the framework (vv. 15-30) into a dwelling. The inner lining is mentioned first (Exo 26:1-6), because this made the dwelling into a tent (tabernacle).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6958,6 +7441,104 @@
       ]
     },
     {
+      "id": "exodus-32-20-sign-that-stands-for-a-truth",
+      "kind": "figure",
+      "form": "sign-that-stands-for-a-truth",
+      "ref": "Exodus 32:20",
+      "strength": "widely agreed",
+      "short": "Drinking the ground-up calf: their sin swallowed",
+      "about": "Moses burned the golden calf, ground it to powder, scattered it on the water and made Israel drink it. This really happened, and it can also be read as a sign: with the powder of the idol they had made, the people were made to swallow, as it were, their own sin.",
+      "refs": [
+        "Deuteronomy 9:21"
+      ],
+      "figure": {
+        "name": "Symbol",
+        "ref": "Exodus 32:20",
+        "words": "drink it",
+        "means": "the people swallowing their own sin"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the sin was poured as it were into their bowels, a symbolical sign that they would have to bear it and atone for it. Samuel Clark (Barnes' Notes) calls the act symbolic: they were made to swallow their own sin. George Rawlinson (Ellicott's Commentary) says they might seem to swallow it. Matthew Henry says it signified a curse that would enter into them.",
+      "limit": "The passage does not itself say what the drinking meant. The lesson is put in different ways: sin swallowed, sin they would have to bear, or a curse that would embitter all they enjoyed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 32:20",
+          "quote": "It was intended rather to set forth in a visible manner both the sin and its consequences. The sin was poured as it were into their bowels along with the water, as a symbolical sign that they would have to bear it and atone for it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 32:20",
+          "quote": "The act was symbolic, of course. The idol was brought to nothing and the people were made to swallow their own sin",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 32:20",
+          "quote": "had the powder sprinkled on the surface of the stream which supplied the camp with water, that so the people might seem, at any rate, to swallow their own sin.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 32:20",
+          "quote": "His mixing this powder with their drink signified to them that the curse they had thereby brought upon themselves would mingle itself with all their enjoyments, and embitter them; it would enter into their bowels like water, and like oil into their bones.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-32-31-pathos",
+      "kind": "figure",
+      "form": "pathos",
+      "ref": "Exodus 32:31-32",
+      "strength": "widely agreed",
+      "short": "Moses pleads out of deep love for a guilty people",
+      "about": "Moses goes back to the LORD with a cry over the people’s “great sin,” which may be heard as horror and grief. Then he asks to be blotted out of God’s book himself if they are not forgiven. His words show how strongly he feels for them: he would rather be cut off than see them lost.",
+      "figure": {
+        "name": "Pathopœia, or pathos",
+        "ref": "Exodus 32:32",
+        "words": "please blot me out",
+        "means": "Moses’ strong love for the people, ready to give himself for them"
+      },
+      "evidence": "Matthew Henry calls the address pathetic, that is, moving, full of horror at the sin and tender affection for the people. C. F. Keil (Keil and Delitzsch) calls Moses' words the strongest expression of self-sacrificing love. Robert Jamieson (Jamieson, Fausset and Brown) marks his warmth of affection. John Calvin says he pleads with extreme earnestness and in the vehemence of his feelings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 32:31-32",
+          "quote": "How pathetic his address was. ... He speaks as one overwhelmed with the horror of it: Oh! this people have sinned a great sin. ... now he tells God of it, by way of lamentation. ... I am content to perish with them ... Thus he expresses his tender affection for the people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 32:32",
+          "quote": "As a true mediator of his people, Moses was ready to stake his own life for the deliverance of the nation ... These words of Moses were the strongest expression of devoted, self-sacrificing love.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 32:32",
+          "quote": "What warmth of affection did he evince for his brethren! How fully was he animated with the true spirit of a patriot, when he professed his willingness to die for them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 32:32",
+          "quote": "he nevertheless implores for pardon; and this with extreme earnestness, which is the reason why his address is suddenly broken off, for the sentence is imperfect, as is often the case in pathetic appeals ... in the vehemence of his feelings he seems to burst forth into an exclamation ... his care for the people ... had absorbed, as it were, all his senses",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-32-32-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -7044,6 +7625,50 @@
         }
       ],
       "limit": "The verse does not say which day is meant. The next verse tells of a plague that the LORD sent on the people because of the calf."
+    },
+    {
+      "id": "exodus-33-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 33:1",
+      "strength": "commonly held",
+      "short": "May have been said before Moses' prayer",
+      "about": "The LORD sends Moses and the people on, but adds that He will not go with them (Exodus 33:3). This can be read as a message He had given before Moses asked Him to forgive them or blot him out of His book (32:32). Told here, after the prayer, it may show what moved Moses to pray so strongly.",
+      "refs": [
+        "Exodus 32:31-32",
+        "Exodus 33:3"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 33:1",
+        "words": "the LORD said to Moses",
+        "means": "a message that may have come before Moses' prayer in Exodus 32, but is told after it"
+      },
+      "original": {
+        "note": "In Hebrew, “said” here can also be read as “had said”, of something already past.",
+        "strong": [
+          "H1696"
+        ]
+      },
+      "evidence": "John Calvin reads the verb as “had said”, and says what is told here came before the prayer of Moses in order of time and gives the reason he prayed so strongly. Robert Jamieson (Jamieson, Fausset and Brown) also reads “had said”, and says this talk took place before the prayer at the end of the chapter before.",
+      "limit": "It can also be read in plain order, as what the LORD said next after that prayer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 33:1",
+          "quote": "I have used the pluperfect tense; for the reason is here given, whereby Moses was stirred up to such vehemence in prayer ... Wherefore, what is here related, preceded, in order of time, the prayer of Moses; for, being astonished at the sad and almost fatal message, he burst forth into that confused and wild request, that he might be blotted out of the book of life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 33:1",
+          "quote": "the Lord said--rather \"had\" said unto Moses. The conference detailed in this chapter must be considered as having occurred prior to the pathetic intercession of Moses, recorded at the close of the preceding chapter",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "exodus-33-3-cause-shown",
@@ -7263,6 +7888,49 @@
       ]
     },
     {
+      "id": "exodus-34-6-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Exodus 34:6-7",
+      "strength": "widely agreed",
+      "short": "The LORD puts His mercy first",
+      "about": "Passing before Moses, the LORD says who He is, and His mercy is put first. Only afterward does He say that He will not leave the guilty unpunished. In Exodus 20:5-6 the warning came first and mercy followed. Here mercy leads. This may show that God is love, while His justice still stands.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Exodus 34:6",
+        "words": "compassionate and gracious",
+        "means": "God's mercy, put first when He says who He is, before His justice"
+      },
+      "refs": [
+        "Exodus 20:5-6"
+      ],
+      "evidence": "Matthew Henry says mercy is put first, as the first wheel in God's good-will to fallen man. C. F. Keil (Keil and Delitzsch) says grace, mercy and goodness are placed in the front, where before the zeal that visits sin stood in the foreground. Samuel Clark (Barnes' Notes) says the truth appears in its essential order, God's justice being subordinated to, rather made a part of, His forgiving love.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 34:6",
+          "quote": "He is merciful. This bespeaks his tender compassion, like that of a father to his children. This is put first, because it is the first wheel in all the instances of God's good-will to fallen man, whose misery makes him an object of pity",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 34:6-7",
+          "quote": "whereas on that occasion the burning zeal of Jehovah which visits sin stood in the foreground, and mercy only followed afterwards, here grace, mercy, and goodness are placed in the front. ... to reveal the fact that in His inmost being God is love. But in order that grace may not be perverted by sinners into a ground of wantonness, justice is not wanting even here",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 34:6",
+          "quote": "in the former there is a transposition to serve the proper purpose of the commandments, and the justice stands before the love. ... But in this place the truth appears in its essential order; the retributive justice of Yahweh is subordinated to, rather it is made a part of, His forgiving Love",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-34-7-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -7421,6 +8089,37 @@
       ]
     },
     {
+      "id": "exodus-35-1-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Exodus 35:1",
+      "strength": "some interpreters",
+      "short": "Back to the making of the tabernacle",
+      "about": "The LORD's directions for the sanctuary ended at Exodus 31:18, and the golden calf and the renewed covenant came in between. On one reading the account is taken up again here, as Moses gathers all Israel to hear what the LORD has commanded, before the tabernacle is made.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Exodus 35:1",
+        "words": "the things that the LORD has commanded",
+        "means": "the account of making the sanctuary, taken up again after the golden calf"
+      },
+      "refs": [
+        "Exodus 31:18",
+        "Exodus 35:4-10"
+      ],
+      "evidence": "Samuel Clark (Barnes' Notes) says the narrative of what relates to the construction of the sanctuary is now resumed from Exodus 31:18.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Exodus 35:1",
+          "quote": "The narrative of what relates to the construction of the sanctuary is now resumed from Exo 31:18.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The first command Moses gives here is to keep the Sabbath (35:2-3). The gifts and the work for the tabernacle come after it, from 35:4 on."
+    },
+    {
       "id": "exodus-35-2-type",
       "kind": "figure",
       "form": "type",
@@ -7472,6 +8171,43 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "exodus-35-10-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Exodus 35:10",
+      "refs": [
+        "Exodus 35:5"
+      ],
+      "strength": "commonly held",
+      "short": "Moses appeals to the skilled to come and build",
+      "about": "Moses has asked all Israel for materials for the tabernacle. Now he appeals to those with skill: let them come and make what the LORD has commanded. The list of parts that follows his call may be meant to spur them on afresh to do what they had already been clearly taught.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Exodus 35:10",
+        "words": "Let every skilled craftsman among you come",
+        "means": "an appeal to those with skill to give their work, after the call to everyone to give materials"
+      },
+      "evidence": "John Calvin says that Moses, after commanding the people to supply the materials, now exhorts others to contribute their industry, and that this summary of the parts was needed to spur them on afresh to what they had been clearly taught. George Rawlinson (Ellicott's Commentary) says the first appeal is to all, for materials, and the second to some only, the wise-hearted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 35:10",
+          "quote": "after having commanded them severally of their private means to supply the materials, he now exhorts others to contribute their industry for shaping and joining them together. ... a kind of epitome of all those things, of which he before spoke more in full, since it was necessary to spur them on afresh to the performance of what they had been clearly instructed in.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 35:10-19",
+          "quote": "The first appeal is to all; all may contribute something towards the materials of the sacred structure. But the second appeal is to some only. The “wise-hearted” alone can take part in the actual construction",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read simply as a command: those with skill are to come and make what the LORD has commanded."
     },
     {
       "id": "exodus-36-8-type",

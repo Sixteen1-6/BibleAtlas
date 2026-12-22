@@ -121,6 +121,53 @@
       ]
     },
     {
+      "id": "1-thessalonians-2-5-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "1 Thessalonians 2:5",
+      "strength": "widely agreed",
+      "short": "Paul calls God to witness that he was sincere",
+      "about": "Paul says that he and his helpers never used flattery or any pretext for greed. The Thessalonians could judge for themselves whether he had flattered them, but hidden greed is known only to God. So he calls God Himself to witness that what he says is true.",
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "1 Thessalonians 2:5",
+        "words": "God is our witness",
+        "means": "a solemn appeal to God, who knows the secrets of the heart, that what Paul says is true"
+      },
+      "evidence": "Albert Barnes calls it a solemn appeal to God for the truth of what Paul had said. John Calvin says he calls God to witness because greed and ambition often lie concealed. A. J. Mason (Ellicott) says people could judge of flattery, but freedom from greedy designs was known to God alone. Joseph Benson says Paul calls men to witness an open fact, and God the heart's secret intentions.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Thessalonians 2:5",
+          "quote": "This is a solemn appeal to God for the truth of what he had said. He refers not only to their own observation, but he calls God himself to witness his sincerity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Thessalonians 2:5",
+          "quote": "As, however, the malice of men has so many winding retreats, that avarice and ambition frequently lie concealed, he on this account calls God to witness.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Thessalonians 2:5",
+          "quote": "the writers therefore call God Himself to witness. At the same time, the absence of flattering words was a thing of which human witnesses could judge; the freedom from covetous designs was known to God alone.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Thessalonians 2:5",
+          "quote": "The apostle calls men to witness an open fact; God, the secret intentions of the heart",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-2-11-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -466,6 +513,36 @@
       ]
     },
     {
+      "id": "1-thessalonians-3-4-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Thessalonians 3:4",
+      "strength": "some interpreters",
+      "short": "Paul's letter adds a warning not told in Acts 17",
+      "about": "Paul reminds the Thessalonians that while he was with them he kept warning them that persecution would come, and that it did. Acts 17 tells of that visit and of the uproar that drove him out, but does not mention the warning. The letter adds it to the story.",
+      "refs": [
+        "Acts 17:1-10"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Thessalonians 3:4",
+        "words": "we kept warning you that we would suffer persecution",
+        "means": "a warning Paul gave during his visit to Thessalonica, which the account in Acts 17 does not mention"
+      },
+      "evidence": "Albert Barnes says the history in Acts 17 does not mention that Paul foretold these trials, but that nothing is improbable in what he says here: he was with them long enough to speak on many subjects. Barnes takes it as coming to pass when Paul, Silas and Timothy were driven away.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Thessalonians 3:4",
+          "quote": "It is not mentioned in the history Acts 17 that Paul thus predicted that special trials would come upon them, but there is no improbability in what is here said. He was with them long enough to discourse to them on a great variety of topics ... Even as it came to pass, and ye know - When Paul, Silas, and Timothy were driven away",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The two accounts agree. This note does not say which was written first, Acts or this letter."
+    },
+    {
       "id": "1-thessalonians-3-5-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -577,6 +654,38 @@
           "at": "Ellipsis, The Omission of Other Connected Words, p. 25",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
           "quote": "“As ye have received of us how ye ought to walk and to please God, so ye would abound more and more [therein].” See also verse 10.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-4-5-circumlocution",
+      "kind": "figure",
+      "form": "circumlocution",
+      "ref": "1 Thessalonians 4:5",
+      "strength": "some interpreters",
+      "short": "The Gentiles described as not knowing God",
+      "about": "Paul speaks of the Gentiles as people “who do not know God.” The description can be read as saying much more than the bare word Gentiles would. He may be speaking of them in a like way in verse 13, as “the rest, who are without hope.”",
+      "figure": {
+        "name": "Periphrasis, or circumlocution",
+        "ref": "1 Thessalonians 4:5",
+        "words": "who do not know God",
+        "means": "the Gentiles, spoken of by a description that says more than their name"
+      },
+      "refs": [
+        "1 Thessalonians 4:13"
+      ],
+      "evidence": "E. W. Bullinger, under Periphrasis, counts three examples in this chapter, all used for the Gentiles, in verses 5, 12 and 13, and says the description is much more expressive than the mere mention of the word Gentiles.",
+      "limit": "In this verse Paul uses the plain name Gentiles too, and the description is added to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 4:1-18",
+          "at": "Periphrasis; or, Circumlocution, p. 422",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/422/mode/1up",
+          "quote": "In this chapter there are three examples of Periphrasis, all used for the Gentiles: - Verse 5, “which know not God.” Verse 12, “them that are without.” Verse 13, “others which have no hope.” The description, by which the Gentiles are thus spoken of, is so much more expressive than the mere mention of the word “Gentiles.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -894,6 +1003,59 @@
       ]
     },
     {
+      "id": "1-thessalonians-4-16-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "1 Thessalonians 4:16-17",
+      "strength": "widely agreed",
+      "short": "The Lord descends, the dead rise, then the living",
+      "about": "Paul sets out what will happen in its order. The Lord Himself descends from heaven, the dead in Christ are “the first to rise,” and after that the living are caught up together with them to meet Him. The order bears out verse 15: the living will not go ahead of believers who have died.",
+      "refs": [
+        "1 Thessalonians 4:15"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "1 Thessalonians 4:16",
+        "words": "the first to rise",
+        "means": "the dead in Christ are raised first, and only then are the living caught up"
+      },
+      "evidence": "E. W. Bullinger, under Protimesis, or description of order, finds here the order of events at the coming forth of Christ. Adam Clarke tells the reader to observe the order and numbers its steps. A. R. Fausset (Jamieson, Fausset and Brown) sets “first” against “then”. A. J. Mason (Ellicott's Commentary) says the rising of the dead comes first, and not till then are the living caught up.",
+      "limit": "“First” is explained here as before the living are caught up, not as before the rest of the dead. Christians differ on how this coming fits with the other events of the last days, and this note does not settle that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 4:15-17",
+          "at": "Protimesis; or, Description of Order, p. 458",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/458/mode/1up",
+          "quote": "Here, We have the order of events at the coming forth of Christ into the air to receive His people unto Himself ... the dead in Christ shall rise first: then , we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Thessalonians 4:16",
+          "quote": "Observe the order of this terribly glorious day: 1. Jesus, in all the dignity and splendor of his eternal majesty, shall descend from heaven ... 5. When the dead in Christ are raised ... then, 6. Those who are alive shall be changed, and made immortal. 7. These shall be caught up together with them to meet the Lord in the air.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Thessalonians 4:16",
+          "quote": "shall rise first--previously to the living being \"caught up.\" The \"first\" here has no reference to the first resurrection, as contrasted with that of \"the rest of the dead.\" ... it simply stands in opposition to \"then,\" Th1 4:17 . FIRST, \"the dead in Christ\" shall rise, THEN the living shall be caught up.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Thessalonians 4:16",
+          "quote": "A justification of the statement that we shall certainly not prevent the dead ... Rather, “the first thing will be the rising of the dead in Christ,” contrasted with what follows — “ then, and not till then, shall we be caught up.” The same order is carefully observed in 1Co 15:52 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-5-2-simile",
       "kind": "figure",
       "form": "simile",
@@ -1057,6 +1219,40 @@
         }
       ],
       "limit": "Readers explain the words in more than one way: as people given light, as people like the light in character, or as people closely bound to the light by nature."
+    },
+    {
+      "id": "1-thessalonians-5-14-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "1 Thessalonians 5:14",
+      "strength": "commonly held",
+      "short": "Paul urges his “brothers” to care for one another",
+      "about": "Paul puts these duties as an appeal to his “brothers”: he urges them to warn the unruly, encourage the fainthearted, help the weak and be patient with everyone. It can be read as spoken to the whole church, so that this care is the work of every believer and not of leaders alone.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "1 Thessalonians 5:14",
+        "words": "we urge you, brothers",
+        "means": "an appeal to the whole church, and not to its leaders only, to do these duties for one another"
+      },
+      "evidence": "Albert Barnes calls it an earnest entreaty, evidently addressed to the whole church and not to ministers only, since these duties belong to all Christians. A. R. Fausset (Jamieson, Fausset and Brown) says this exhortation applies to clergy and laity alike, though the duty is first that of the clergy.",
+      "limit": "One reading adds that these duties belong first to the leaders of the church.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Thessalonians 5:14",
+          "quote": "This earnest entreaty is evidently addressed to the whole church, and not to the ministers of the gospel only. The duties here enjoined are such as pertain to all Christians in their appropriate spheres, and should not be left to be performed by ministers only.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Thessalonians 5:14",
+          "quote": "This exhortation to ... comfort the feeble-minded ... applies to all clergy and laity alike, though primarily the duty of the clergy",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "1-thessalonians-5-14-no-ands",
