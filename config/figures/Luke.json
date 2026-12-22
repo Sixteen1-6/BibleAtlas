@@ -4437,6 +4437,40 @@
       ]
     },
     {
+      "id": "luke-14-35-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Luke 14:35",
+      "strength": "some interpreters",
+      "short": "“To hear, let him hear”: listen in earnest",
+      "about": "The saying uses one verb twice: whoever has ears “to hear” is told, “let him hear.” The second use presses the call home. Whoever's ears are opened should surely hear, and give what Jesus has said the most earnest attention.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "Luke 14:35",
+        "words": "to hear, let him hear",
+        "means": "whoever's ears are opened should surely hear, with the most earnest attention"
+      },
+      "original": {
+        "note": "In Luke's Greek the verb akouo, to hear, stands twice together in two forms: to hear, let him hear.",
+        "strong": [
+          "G0191"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton and points to his remark at Matthew 11:15, where he takes together the fourteen times this saying is used, this one among them. He says the real figure in each is the emphatic repetition of the verb, and that it means the one whose ears are opened should surely hear, or give the most earnest attention.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 11:15",
+          "at": "Polyptoton, or Many Inflections (verbs repeated in different moods and tenses), p. 269",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/269/mode/1up",
+          "quote": "On fourteen occasions in the New Testament does the Lord use this expression ... The real figure lies in the emphatic polyptoton in each case. ... He whose ears are opened, let him surely hear, or let him take heed to give the most earnest attention! ... The tower; the king and the salt: or, the great supper and its lessons (Luk 14:16-35 ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-15-2-irony",
       "kind": "figure",
       "form": "irony",
@@ -6355,6 +6389,62 @@
           "quote": "“Prepare us the Passover (i.e., the lamb), that we may eat.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "luke-22-15-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Luke 22:15",
+      "strength": "widely agreed",
+      "short": "“Eagerly desired”: a longing said twice over",
+      "about": "Behind “I have eagerly desired” stands one root used twice, a noun beside its own verb. Hebrew often speaks this way to show how strong a thing is. It tells how deeply Jesus longed to eat this Passover with His disciples before He suffered.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "Luke 22:15",
+        "words": "I have eagerly desired",
+        "means": "Jesus longed for this meal with His disciples most earnestly"
+      },
+      "original": {
+        "note": "In Luke's Greek the noun epithumia, desire, stands beside its own verb: with desire I have desired.",
+        "strong": [
+          "G1939",
+          "G1937"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, a verb with a noun of the same root. E. H. Plumptre (Ellicott's commentary) says the noun joined to its verb expresses intensity and is a characteristically Hebrew idiom. Albert Barnes calls it a Hebrew form of expression for desiring greatly, and Adam Clarke a Hebraism for desiring most earnestly.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 22:15",
+          "at": "Polyptoton, or Many Inflections (verbs with cognate noun), pp. 278-279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/278/mode/1up",
+          "quote": "“With desire I have desired to eat this passover with you.” Having translated the figure literally in the Text, the A.V. ... gives the English idiom in the margin ... I have heartily desired.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 22:15",
+          "quote": "The peculiar mode of expressing intensity by the use of a cognate noun with the verb of action, though found sometimes in other languages, is an idiom characteristically Hebrew",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 22:15",
+          "quote": "With desire I have desired - This is a Hebrew form of expression, and means \"I have greatly desired.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Luke 22:15",
+          "quote": "With desire I have desired - A Hebraism for, I have desired most earnestly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

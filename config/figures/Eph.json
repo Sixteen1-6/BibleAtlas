@@ -39,6 +39,50 @@
       ]
     },
     {
+      "id": "ephesians-1-3-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Ephesians 1:3",
+      "strength": "commonly held",
+      "short": "We bless God, who has blessed us",
+      "about": "One word runs through Paul's praise: God is blessed, He has blessed us, and what He gives is every spiritual blessing. The word does not mean the same both ways. When we bless God, we give Him thanks and praise; when He blesses us, He gives us real good.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with other parts of speech",
+        "ref": "Ephesians 1:3",
+        "words": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us",
+        "means": "one word for our praise to God and for the good He has given us"
+      },
+      "original": {
+        "note": "In Paul's Greek three words of one family stand close together: eulogētos (blessed), eulogēsas (has blessed) and eulogia (blessing).",
+        "strong": [
+          "G2128",
+          "G2127",
+          "G2129"
+        ]
+      },
+      "evidence": "Bullinger, in Figures of Speech, lists the verse under Polyptoton, and takes it up again to point out that blessed has two senses, since we do not bless God as He blesses us. Barry (Ellicott) says Paul sets the two against each other: our blessing God is only thanksgiving, while His blessing us is real and life-giving.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 1:3",
+          "at": "Ploce, or Word-Folding, p. 292",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/292/mode/1up",
+          "quote": "This is really Polyptoton. But here we repeat it in order to point out that the word “blessed” is used in two different senses. We do not bless God in the same way that He blesses us.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ephesians 1:3",
+          "quote": "The frequent phrase “Blessed be God” ... is here used with an unique antithesis. We can “bless” God only in thanksgiving of heart and voice ... God blesses us in real and life-giving “spiritual blessing,” i.e., blessing of the gift of the Spirit, for which we can return nothing except thanksgiving.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-1-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1184,6 +1228,43 @@
           "quote": "“Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance and supplication for all saints”: i.e. , praying with all prayer ... and supplication: i.e. , prayer, yes-with supplicating prayer too",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-6-18-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Ephesians 6:18",
+      "strength": "some interpreters",
+      "short": "“Pray” with “prayer”: a call to pray in earnest",
+      "about": "Believers are told to pray, and to do it “with every kind of prayer.” The verb is joined to its own noun, which makes it stronger. It can be read as a call to earnest prayer.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with a noun of the same root",
+        "ref": "Ephesians 6:18",
+        "words": "Pray in the Spirit at all times, with every kind of prayer",
+        "means": "pray earnestly"
+      },
+      "original": {
+        "note": "In Paul's Greek the verb proseuchomenoi, praying, stands with its own noun, proseuchē, prayer.",
+        "strong": [
+          "G4336",
+          "G4335"
+        ]
+      },
+      "evidence": "Bullinger, in Figures of Speech, lists the words under Polyptoton, among verbs joined with a noun of the same root, and explains them as praying earnestly.",
+      "limit": "The words can also be taken more simply, as the BSB has them: prayer of every kind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 6:18",
+          "at": "Polyptoton, or Many Inflections, p. 279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/279/mode/1up",
+          "quote": "“Praying always with all prayer,” i.e., earnestly praying.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

@@ -543,6 +543,41 @@
       ]
     },
     {
+      "id": "joshua-7-7-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Joshua 7:7",
+      "strength": "some interpreters",
+      "short": "“Why did You ever”: Joshua's question made strong",
+      "about": "Joshua asks the LORD why He did “ever bring this people across” the Jordan. Behind these words the verb for bringing across is said twice, one form right after the other. The repeat puts emphasis on the bringing across, in a question asked out of deep grief.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "Joshua 7:7",
+        "words": "ever bring this people across",
+        "means": "emphasis on the bringing across, the act Joshua asks about"
+      },
+      "original": {
+        "note": "In Hebrew the verb abar, here to bring across, is said twice in a row: You brought across, bringing across. The second, bare form is placed after the first for emphasis.",
+        "strong": [
+          "H5674"
+        ]
+      },
+      "evidence": "Keil (Keil and Delitzsch) says that the bare form of the verb, the infinitive, is placed after the main verb for the sake of emphasis.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 7:6-7",
+          "quote": "The inf. abs. העביר (with the unusual i in the final syllable) is placed for the sake of emphasis after the finite verb, as in Gen 46:4 , etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Joshua 7:6"
+      ]
+    },
+    {
       "id": "joshua-7-11-climbing",
       "kind": "parallelism",
       "form": "climbing",
@@ -1264,6 +1299,45 @@
           "quote": "The person, however, out of whose hand the Lord, in a., says he delivered the Israelites, is not Balaam, but Balak, mentioned in a. … Thus a. and a. refer to Balak; b. and b. to Balaam.",
           "read": "the 1825 printing, in the scan at archive.org/details/akeytobookpsalm00boysgoog",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "joshua-24-10-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Joshua 24:10",
+      "strength": "some interpreters",
+      "short": "“Again and again”: Balaam's blessing made strong",
+      "about": "Balak sent for Balaam to curse Israel, but “he blessed you again and again.” Behind these words the verb for bless is said twice. The doubling makes the blessing stronger: it can mean that he kept on blessing, that he surely blessed, or that he did nothing but bless.",
+      "refs": [
+        "Joshua 24:9"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with their Infinitives",
+        "ref": "Joshua 24:10",
+        "words": "he blessed you again and again",
+        "means": "he kept blessing, or surely blessed, or did nothing but bless, or blessed exceedingly"
+      },
+      "original": {
+        "note": "In Hebrew the verb barak, to bless, is said twice, in two forms: blessing, he blessed you.",
+        "strong": [
+          "H1288"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, a verb joined with another form of itself to add strength. He gives the literal words and says they can mean that Balaam kept blessing, surely blessed, did nothing but bless, or blessed exceedingly.",
+      "limit": "The doubled verb can be taken in more than one way, and the note does not choose between them. The BSB takes it as “again and again”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Joshua 24:10",
+          "at": "Polyptoton, Verbs with their Infinitives or Participles, p. 273",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/273/mode/1up",
+          "quote": "In this case a verb and its participle are used in combination in order to add an intensity to the sense ... Hebrew, blessing, he blessed you: i.e., he kept blessing you, or he surely blessed you, or he did nothing but bless you, or he blessed you exceedingly.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

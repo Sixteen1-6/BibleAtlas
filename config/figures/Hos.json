@@ -1411,6 +1411,51 @@
       ]
     },
     {
+      "id": "hosea-6-2-numbers",
+      "kind": "figure",
+      "form": "numbers",
+      "ref": "Hosea 6:2",
+      "strength": "widely agreed",
+      "short": "Two days, then the third: a very short time",
+      "about": "Hosea names two days and then the third. Many read the two numbers in a row as a way of saying soon: in a very short time God will revive the people He has wounded. On one reading, the count going up by one also makes the promise certain.",
+      "refs": [
+        "Hosea 6:1",
+        "1 Corinthians 15:4"
+      ],
+      "figure": {
+        "name": "Numerical saying",
+        "ref": "Hosea 6:2",
+        "words": "After two days He will revive us; on the third day",
+        "means": "in a very short time; one reading adds that it is sure to come"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): two and three days are very short, and two numbers in a row express certainty, as in the numerical sayings. A. R. Fausset (Jamieson, Fausset and Brown): two or three is used for a few days, a short period; in full accuracy the words fit only Messiah, raised on the third day. Joseph Benson: two or three means a small number, here a short space of time.",
+      "limit": "Many also see here a picture of Christ, who was raised on the third day (1 Corinthians 15:4). Some take the days as foretelling only that, and not as a short time; another reading hears in the two days a long wait.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 6:2",
+          "quote": "Two and three days are very short periods of time; and the linking together of two numbers following one upon the other, expresses the certainty of what is to take place within this space of time, just as in the so-called numerical sayings in Amo 1:3",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hosea 6:2",
+          "quote": "Primarily, in type, Israel's national revival, in a short period (\"two or three\" being used to denote a few days, Isa 17:6 ; Luk 13:32-33 ); antitypically the language is so framed as to refer in its full accuracy only to Messiah, the ideal Israel ... raised on the third day",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Hosea 6:2",
+          "quote": "Two, or three, in Scripture, denote a small number. ... Two or three for a few, Isa 17:6. Accordingly, here the expression signifies a short space of time.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-6-2-type",
       "kind": "figure",
       "form": "type",
@@ -2595,6 +2640,52 @@
       ]
     },
     {
+      "id": "hosea-10-1-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Hosea 10:1",
+      "strength": "commonly held",
+      "short": "More fruit, more altars: sin grew with the gifts",
+      "about": "The words come back in matching pairs: “increased” for the fruit and then for the altars, “better” for the land and then for the pillars. The echo shows what Israel did with plenty: the more God gave them, the more they gave to idols.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with other parts of speech",
+        "ref": "Hosea 10:1",
+        "words": "The more his fruit increased, the more he increased the altars. The better his land produced, the better he made the sacred pillars",
+        "means": "as God gave Israel more, Israel gave more to idols; plenty only led them astray"
+      },
+      "original": {
+        "note": "In Hebrew the words answer each other: “fruit” is said twice, “multitude” meets “multiplied,” and “good” meets “made good.”",
+        "strong": [
+          "H6529",
+          "H7230",
+          "H7235",
+          "H2896",
+          "H3190"
+        ]
+      },
+      "evidence": "E. W. Bullinger says fruit, multiply and good return in other forms, to draw our eyes to the fact that prosperity only led the people into idolatry. E. B. Pusey (Barnes' Notes) keeps the pairs, fruit multiplied and altars multiplied, land made good and images made goodly, and says the more God gave, the more they abused His gifts.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hosea 10:1",
+          "at": "Polyptoton, Verbs with other parts of speech, p. 280",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/280/mode/1up",
+          "quote": "Here, in the repetition of the various inflections of the words “fruit,” “multiply,” and “good,” ... our attention is arrested and drawn to the fact that prosperity only led the People astray into idolatry.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 10:1",
+          "quote": "\"as his fruit was multiplied, he multiplied altars; as his land was made good, they made goodly their images.\" The more of outward prosperity God bestowed upon them, the more they abused His gifts, referring them to their idols",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-10-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -2796,6 +2887,63 @@
           "on": "Hosea 10:14",
           "quote": "The clause \"mother and children,\" etc., a proverbial expression denoting inhuman cruelty (see at Gen 32:12 ), does not merely refer to the conduct of Shalman in connection with Beth-arbel, possibly in the campaign mentioned in Kg2 17:3 , but is also intended to indicate the fate with which the whole of the kingdom of Israel was threatened.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-10-15-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Hosea 10:15",
+      "strength": "widely agreed",
+      "short": "“Your great wickedness”: evil at its very worst",
+      "about": "The BSB says “your great wickedness.” In Hebrew one noun is said twice, the wickedness of your wickedness. Many read the doubled word as evil at its very worst. It is the reason the verse gives for the ruin that is coming.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated",
+        "ref": "Hosea 10:15",
+        "words": "your great wickedness",
+        "means": "extreme wickedness, the very worst of it"
+      },
+      "original": {
+        "note": "In Hebrew the noun is said twice: the wickedness of your wickedness.",
+        "strong": [
+          "H7451"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists it as Polyptoton, in Hebrew the evil of your evil. E. B. Pusey (Barnes' Notes): an essence of wickedness, malice within malice. C. F. Keil (Keil and Delitzsch): wickedness in its second potency, extreme wickedness. Matthew Henry: the evil of their evil, the sum and quintessence of their sin.",
+      "limit": "On another reading the word is simply said again, to press home that the people's own wickedness, and nothing else, is to blame.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hosea 10:15",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "The figure is here translated, and given in the margin “Hebrew, the evil of your evil.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 10:15",
+          "quote": "\"because of your great wickedness,\" literally, \"the wickedness of your wickedness.\" In their wickedness itself, there was an essence of wickedness, malice within malice.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 10:15",
+          "quote": "wickedness in its second potency, extreme wickedness",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Hosea 10:9-15",
+          "quote": "there was their great wickedness, the evil of their evil (so the word is), the sum and quintessence of their sin",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

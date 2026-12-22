@@ -267,6 +267,92 @@
       ]
     },
     {
+      "id": "2-kings-3-23-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Kings 3:23",
+      "strength": "some interpreters",
+      "short": "“Clashed swords”: one Hebrew verb, said twice",
+      "about": "The Moabites take red water for blood and cry that the allied kings “have clashed swords”. In Hebrew the verb is said twice, in two forms. The doubling adds weight to the cry, as if to say that this has surely happened.",
+      "refs": [
+        "2 Kings 3:22"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with their infinitives",
+        "ref": "2 Kings 3:23",
+        "words": "have clashed swords",
+        "means": "added weight on the verb: this has surely happened to the kings"
+      },
+      "original": {
+        "note": "In Hebrew the verb is said twice, in two forms: destroying they are destroyed.",
+        "strong": [
+          "H2717"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs doubled with their own infinitive. He gives the Hebrew word for word as the verb to destroy said twice, where the older English has that the kings are surely slain.",
+      "limit": "“Destroying” is one way to take the verb here. The BSB takes it of the kings fighting one another. The verb is doubled either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Kings 3:23",
+          "at": "Polyptoton, Verbs with their Infinitives or Participles, p. 273",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/273/mode/1up",
+          "quote": "“The kings are surely slain.” Hebrew, destroying they are destroyed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-4-13-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Kings 4:13",
+      "strength": "commonly held",
+      "short": "“All this trouble”: her care, said twice over",
+      "about": "Elisha sends word to the woman who fed and housed him: “you have gone to all this trouble for us.” In Hebrew the verb is joined with its own noun, so that she has cared for them with all this care. The doubling can show how very careful of them she had been.",
+      "refs": [
+        "2 Kings 4:8-10"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "2 Kings 4:13",
+        "words": "you have gone to all this trouble for us",
+        "means": "that she had been very careful indeed for Elisha and his servant"
+      },
+      "original": {
+        "note": "In Hebrew the verb and its noun share one root: trembled all this trembling. The root means to tremble, and here to take care.",
+        "strong": [
+          "H2729",
+          "H2731"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs joined with a noun of the same root, and takes it to mean that she was exceedingly careful. C. J. Ball (Ellicott) gives the same doubling word for word, with the verb and the noun both from the root to tremble.",
+      "limit": "Both writers give the doubled words. Only one goes on to say that they mean exceeding care.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Kings 4:13",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“Thou hast been careful for us with all this care ”: i.e., exceedingly careful.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 4:13",
+          "quote": "Thou hast been careful... with all this care. — Literally, trembled all this trembling.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-4-19-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -674,6 +760,42 @@
       ]
     },
     {
+      "id": "2-kings-13-14-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Kings 13:14",
+      "strength": "some interpreters",
+      "short": "Sick with his sickness: Elisha's last illness",
+      "about": "Elisha has “fallen sick with the illness from which he would die”. In Hebrew the verb and its noun share one root, so that he is sick with his sickness. The doubling can show how grave it was: he was so very sick that he died of it.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "2 Kings 13:14",
+        "words": "fallen sick with the illness",
+        "means": "that Elisha was so very sick that he died"
+      },
+      "original": {
+        "note": "In Hebrew the verb is joined with its own noun: “sick his sickness”.",
+        "strong": [
+          "H2470",
+          "H2483"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs joined with a noun of the same root, and takes it to mean that Elisha was exceedingly sick, so that he died.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Kings 13:14",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“Now Elisha was fallen sick of his sickness ”: i.e., was exceeding sick so that he died.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-13-15-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -989,6 +1111,42 @@
       ]
     },
     {
+      "id": "2-kings-19-7-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Kings 19:7",
+      "strength": "some interpreters",
+      "short": "“Hear a rumor”: in Hebrew, “hear a hearing”",
+      "about": "The LORD says that the king of Assyria “will hear a rumor” and go home. In Hebrew the verb and its noun share one root: he will hear a hearing. The doubling can mark the rumor as important news, weighty enough to upset the king's plans.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "2 Kings 19:7",
+        "words": "he will hear a rumor",
+        "means": "that he will hear important news, which will upset his plans"
+      },
+      "original": {
+        "note": "In Hebrew the verb is joined with its own noun: “hear a hearing”.",
+        "strong": [
+          "H8085",
+          "H8052"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs joined with a noun of the same root, and takes it to mean that the king will hear important news that upsets his plans.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Kings 19:7",
+          "at": "Polyptoton, Verbs with cognate noun, pp. 276-277",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“He shall hear a rumour,” lit., hear a hearing, ... i.e., he shall hear important news, something that will upset his plans.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-19-11-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -1293,6 +1451,41 @@
           "quote": "“In those days ( i.e. , the days of Sennacherib’s invasion) Hezekiah was sick unto death, and the prophet Isaiah came unto him.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-21-13-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Kings 21:13",
+      "strength": "some interpreters",
+      "short": "Wiped as one wipes a bowl: Jerusalem emptied out",
+      "about": "The LORD says He will wipe out Jerusalem as one wipes out a bowl, “wiping it and turning it upside down.” The one word “wipe” comes three times in a single sentence, in different forms, and this may stress how completely He would empty the city.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs repeated in different moods and tenses",
+        "ref": "2 Kings 21:13",
+        "words": "wipe out Jerusalem as one wipes out a bowl—wiping it",
+        "means": "how completely the LORD would empty Jerusalem"
+      },
+      "original": {
+        "note": "In Hebrew the verb is machah, to wipe, used three times in three forms: “I will wipe,” “one wipes,” “he wipes.”",
+        "strong": [
+          "H4229"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs repeated in different moods and tenses, and says the figure is used to stress the completeness with which the Lord would empty Jerusalem.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Kings 21:13",
+          "at": "Polyptoton, Verbs repeated in different moods and tenses, p. 268",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/268/mode/1up",
+          "quote": "“And I will wipe Jerusalem as a man wipeth a dish, wiping it and turning it upside down.” The figure is thus used to emphasise the completeness with which the Lord would empty Jerusalem.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

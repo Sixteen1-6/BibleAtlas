@@ -699,6 +699,42 @@
       ]
     },
     {
+      "id": "2-timothy-4-7-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Timothy 4:7",
+      "strength": "some interpreters",
+      "short": "“Fought the good fight”: one root as verb and noun",
+      "about": "Near the end of his life Paul says, “I have fought the good fight.” In Greek too the verb and the noun come from one root. Saying the word in two forms can be read as adding force: he has earnestly fought the good fight.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "a verb with its own noun",
+        "ref": "2 Timothy 4:7",
+        "words": "fought the good fight",
+        "means": "one root said as verb and as noun: it can mean that Paul has earnestly fought the good fight"
+      },
+      "original": {
+        "note": "In Paul's Greek the noun is agona, a contest or fight, and the verb is egonismai, I have fought, both from one root.",
+        "strong": [
+          "G0073",
+          "G0075"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs joined to their own noun. He sets out the Greek noun and verb, and explains the words as having earnestly fought the good fight.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Timothy 4:7",
+          "at": "Polyptoton, or Many Inflections, p. 279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/279/mode/1up",
+          "quote": "“I have fought a good fight ” (τὸν ἀγῶνα τὸν καλὸν ἠγώνισμαι, ton agōna ton kalon eegōnismai): i.e., I have earnestly fought the good fight.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-timothy-4-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -762,6 +798,56 @@
           "on": "2 Timothy 4:17",
           "quote": "But the expression may be understood proverbially, as denoting an escape from the greatest danger; in which sense it is used Psa 22:21 .",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-4-17-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "2 Timothy 4:17-18",
+      "strength": "widely agreed",
+      "short": "“I was delivered,” “will rescue me”: one Greek verb",
+      "about": "The BSB has “I was delivered” and then “the Lord will rescue me.” In Greek it is one verb, first in the past, then in the future. Saying it again in the new form ties Paul's hope to what he has known: the Lord who delivered him will deliver him still.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "one verb in different tenses",
+        "ref": "2 Timothy 4:17",
+        "words": "I was delivered",
+        "means": "the same Greek verb comes back in verse 18 as “will rescue”: the Lord who delivered Paul will deliver him again"
+      },
+      "original": {
+        "note": "In Paul's Greek the verb is rhuomai, to deliver, both times: errusthen, I was delivered, and then rhusetai, he will deliver.",
+        "strong": [
+          "G4506"
+        ]
+      },
+      "evidence": "Bullinger lists the two verses under Polyptoton, among verbs repeated in different moods and tenses. J. A. Bengel says hope here reasons from the past to the future: Paul has been delivered, and he will be delivered. Benjamin Andrews Atkinson, who wrote on 2 Timothy in Henry's Commentary, says Paul makes good use of his experience: he who delivered will yet deliver.",
+      "limit": "The second deliverance need not mean escape from death. The verse speaks of rescue “from every evil action” and of being brought safely into the Lord's heavenly kingdom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Timothy 4:17-18",
+          "at": "Polyptoton, or Many Inflections, pp. 271-272",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/271/mode/1up",
+          "quote": "“And I was delivered out of the mouth of the lion. And the Lord shall deliver me from every evil work.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "2 Timothy 4:18",
+          "quote": "Hope draws its conclusions from the past to the future. ... Does he live? He has been delivered. Shall he be beheaded? He will be delivered; the Lord being his deliverer.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/2_timothy/4.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Timothy 4:17-18",
+          "quote": "And the Lord shall deliver me from every evil work. See how Paul improved his experiences: \"He that delivered doth deliver, and we trust he will yet deliver, will deliver me from every evil work, from any ill done to me by others.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
