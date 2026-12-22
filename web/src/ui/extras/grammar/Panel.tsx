@@ -16,14 +16,14 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import { type Atlas, chapterRange, label, locate } from '../../../data/atlas';
-import { FLAG, type VerseRow, type WordRow, loadBook } from '../../../data/text';
+import { FLAG, type VerseRow, type WordRow, loadChapter } from '../../../data/text';
 import { Commentary, CommentaryFoot } from '../../commentary/Gate';
 import { retryFailed, useJson } from '../data';
 import { Lead, Passage, SourceNote, Unsure, openWord, refName, showSources, usePassage } from '../kit';
 import { openExtra } from '../open';
 import type { ChapterPanelProps, PanelProps, VerseRef } from '../types';
 import { type IndexFile as VoicesIndex, WORKS } from '../voices/model';
-import { type At, type BookFile, type CodesFile, type Data, type Note, type Point, SOURCE, type Term, bookFile, day, verbCode } from './model';
+import { type At, type BookFile, type CodesFile, type Data, type Note, type Point, SOURCE, type Term, bookFile, codesFile, day, verbCode } from './model';
 import { NotLoaded } from '../lazy';
 
 const WAIT = <p class="xt-lead xt-wait">…</p>;
@@ -184,7 +184,7 @@ export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
   const loc = locate(a, verse);
   const old = a.books[loc.book].testament === 'OT';
   const book = useJson<BookFile>(a, bookFile(a, loc.book));
-  const codes = useJson<CodesFile>(a, `extras/grammar/codes-${old ? 'h' : 'g'}.json`);
+  const codes = useJson<CodesFile>(a, codesFile(a, loc.book));
   const pts = book?.v[String(verse)] ?? [];
   const notes = book?.notes?.[String(verse)] ?? [];
   // Who wrote a work's notes on this book, where the work has several writers.
@@ -388,8 +388,8 @@ function useChapter(a: Atlas, book: number, chapter: number): VerseRow[] | null 
   const key = `${book}.${chapter}`;
   useEffect(() => {
     let live = true;
-    loadBook(a, book).then(
-      (t) => live && setGot({ key, rows: t.chapters[chapter - 1] ?? [] }),
+    loadChapter(a, book, chapter).then(
+      (t) => live && setGot({ key, rows: t.verses }),
       () => {},
     );
     return () => {

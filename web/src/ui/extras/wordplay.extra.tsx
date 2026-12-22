@@ -57,6 +57,7 @@ export default defineExtra<Data>({
   chapterNote(chapter, d) {
     return d.poems.get(chapterKey(chapter))?.line ?? null;
   },
+  warm: () => [loadPanels],
   Panel,
   ChapterPanel,
   // The notes on plays and names come from Layers of meaning; the alphabet

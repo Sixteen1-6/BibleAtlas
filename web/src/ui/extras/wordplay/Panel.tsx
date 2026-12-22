@@ -153,11 +153,11 @@ function PlayView({ a, play, here, rows, navigate }: { a: Atlas; play: Play; her
   const deep = levelAtLeast('deep');
   const L = a.lemmas;
   const unsure = play.layer.strength === 'some interpreters';
-  // The note's words come from layers.json, which loads with the panel.
-  const note = notes.value?.get(play.passage.id)?.layers[play.at];
+  // The note's words load with the panel.
+  const note = notes.value.get(play.passage.id)?.layers[play.at];
   useEffect(() => {
-    loadNotes(a).catch(() => {});
-  }, [a]);
+    loadNotes(a, play.passage).catch(() => {});
+  }, [a, play.passage]);
   const verses = sideBySide(play, here);
   return (
     <article class="x-wordplay-play">

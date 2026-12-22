@@ -11,9 +11,10 @@ import { join } from 'node:path';
 
 const OPEN = [
   /^(meta|lemmas|words|themes|shelf|tours)\.json$/,
-  /^atlas\.bin$/,
+  /^(atlas|start|roots|english)\.bin$/,
   /^bsb\.txt$/,
   /^search\/(kjv|asv)\.txt$/,
+  /^text\/[1-3]?[A-Za-z]+\/\d+\.json$/,
   /^(text|naves|extras\/parallels|extras\/peshitta)\/[1-3]?[A-Za-z]+\.json$/,
   // Nave's index of subjects, which the site's build keeps beside Ask's files.
   /^ask\/(index|topics\/\d+)\.json$/,

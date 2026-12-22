@@ -300,8 +300,8 @@ export function LayersCard({ a, v }: { a: Atlas; v: number }) {
   const [failed, setFailed] = useState(false);
   const wanted = !!mark && gate.open;
   useEffect(() => {
-    if (wanted) loadNotes(a).then(() => setFailed(false), () => setFailed(true));
-  }, [a, wanted]);
+    if (wanted) loadNotes(a, mark).then(() => setFailed(false), () => setFailed(true));
+  }, [a, wanted, mark?.id]);
   if (!mark) {
     const from = pointingAt(list, v);
     if (!from.length) return null;
@@ -323,7 +323,7 @@ export function LayersCard({ a, v }: { a: Atlas; v: number }) {
       </section>
     );
   }
-  const p = notes.value?.get(mark.id);
+  const p = notes.value.get(mark.id);
   if (!p) {
     return (
       <section class="layers" aria-label="Layers of meaning">
@@ -335,7 +335,7 @@ export function LayersCard({ a, v }: { a: Atlas; v: number }) {
           {failed && (
             <>
               {' '}
-              <button type="button" class="godeeper" onClick={() => loadNotes(a).then(() => setFailed(false), () => setFailed(true))}>
+              <button type="button" class="godeeper" onClick={() => loadNotes(a, mark).then(() => setFailed(false), () => setFailed(true))}>
                 Try again
               </button>
             </>

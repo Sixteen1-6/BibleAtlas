@@ -31,5 +31,6 @@ export default defineExtra<Data>({
   note(verse, d): NoteLine | null {
     return atlas ? lineAt(atlas, d, verse) : null;
   },
+  warm: () => ['extras/prophecies/notes.json'],
   Panel,
 });

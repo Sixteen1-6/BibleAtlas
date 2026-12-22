@@ -13,7 +13,7 @@
 
 import './hard-verses.css';
 import { readerHere } from './first-move';
-import { type Data, load } from './hard-verses/model';
+import { CARDS_FILE, type Data, load } from './hard-verses/model';
 import { type PanelProps, defineExtra } from './types';
 import { Waiting, lazyCode, useCode } from './lazy';
 
@@ -37,6 +37,7 @@ export default defineExtra<Data>({
   note(verse, d) {
     return d.lines.get(verse) ?? null;
   },
+  warm: () => [loadPanel, CARDS_FILE],
   Panel,
   commentary: true,
   closed(verse, d) {

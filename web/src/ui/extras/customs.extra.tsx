@@ -12,7 +12,7 @@
 
 import './customs.css';
 import type { ComponentType } from 'preact';
-import { type Data, SOURCE, load } from './customs/model';
+import { type Data, SOURCE, filesFor, load } from './customs/model';
 import { readerHere } from './first-move';
 import { refName } from './kit';
 import { type PanelProps, defineExtra } from './types';
@@ -55,6 +55,7 @@ export default defineExtra<Data>({
     if (shown === 0) return `${LEAD}: the customs behind this verse`;
     return line(shown);
   },
+  warm: (verse, d) => [loadPanel, ...filesFor(d, verse)],
   Panel,
   commentary: true,
   closed(verse, d, a) {

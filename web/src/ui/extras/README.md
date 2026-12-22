@@ -57,6 +57,7 @@ export default defineExtra<Data>({
   load(a) { ... }, //        Promise<Data>; runs once, the result is kept
   note(verse, data) { ... }, // the line, or null; runs on every render
   Panel, //                  the panel behind the line
+  // warm(verse, data, a) { ... },        optional: the files and code the panel will need, fetched just before the tap
   // chapterNote(chapter, data) { ... },  optional: a line under the chapter heading
   // ChapterPanel,                        optional: its panel
   // tall: true,                          optional: on wider screens the panel reaches up over the map of links
@@ -171,7 +172,8 @@ export default defineExtra<Data>({
 - `useJson<T>(a, 'extras/<id>/<name>.json')` is for a heavier file that only the panel needs. It returns `undefined` while loading and `null` if the load failed, and tries again by itself as `load()` does. Show nothing, or `…`, until it arrives. Where a panel cannot show anything without the file, show `<NotLoaded again={retryFailed} />` (from `./lazy` and `./data`) on `null`: one quiet line, "This could not load. Check your connection, then try again." Never write an error message of your own.
 - Load your panel's code with `lazyCode(() => import('./<id>/Panel'))` and `useCode` from `./lazy`, and render `<Waiting code={code} />` until it arrives, so a dropped download is tried again and a failure ends in the same "try again" line, never in `…` for ever.
 - Verses are numbers (`VerseRef`): 0 is Genesis 1:1 and 31101 is Revelation 22:21. These are the same numbers as `vz.index(book, chapter, verse)` in the build and as `S.selected`. Write verse numbers into your JSON in the build, so the web side does no parsing. `verseOf(a, 'Isa.40.3')` exists for the rare id that comes from somewhere else.
-- Keep `extras/<id>.json` small, under about 200 KB before compression, because it loads the first time a reader selects a verse. Put anything only the panel needs in separate files under `extras/<id>/`, and load those with `useJson`.
+- Keep `extras/<id>.json` small, under about 200 KB before compression, because it loads the first time a reader selects a verse. Put anything only the panel needs in separate files under `extras/<id>/`, and load those with `useJson`. Cut a file that grows with the Bible into one a chapter (`crates/atlas-cli/src/shards.rs`), so a verse never waits for a whole book.
+- Name what the panel will fetch in `warm()`: paths under `web/public/data/`, and the panel's code. It is fetched quietly a moment after the line shows, three at a time, so the panel opens at the tap. Never on a first visit before the reader moves, never with the browser's data saver on, and commentary only for a reader who has finished the notice.
 - Start `load()` with `await readerHere('<id>')` (from `first-move.ts`) unless the first screen needs your line. On a plain first visit the app selects a verse by itself; this waits for the reader's first tap, key or scroll, so that visit downloads nothing extra. A link to a verse, a chapter or your panel loads at once. Only `quotes` skips it, because the welcome card points to its line under Isaiah 53:5.
 
 ## 2. The data
@@ -186,7 +188,7 @@ export default defineExtra<Data>({
 
 ### The Rust module: `crates/atlas-cli/src/<mod>.rs`
 
-`build()` returns the files to write, and `run()` in `build.rs` writes them through its own `write()`. That way they are listed in `meta.json` with their checksums, `atlas verify` checks them, and they count towards the build id. `verify()` returns `(passed, what was checked)` pairs. This example reads a tab-separated file of reference pairs. Adapt the parsing to your source, and keep the two signatures.
+`build()` returns the files to write, and `run()` in `build.rs` writes them through its own `write()`. That way they are listed in `files.json` with their checksums, `atlas verify` checks them, and they count towards the build id. `verify()` returns `(passed, what was checked)` pairs. This example reads a tab-separated file of reference pairs. Adapt the parsing to your source, and keep the two signatures.
 
 ```rust
 //! Quotations: the Old Testament verses the New Testament quotes, from <source> (<license>).

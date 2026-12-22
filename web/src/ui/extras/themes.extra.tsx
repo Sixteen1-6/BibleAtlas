@@ -14,7 +14,7 @@
 
 import './themes.css';
 import { useEffect } from 'preact/hooks';
-import type { Atlas } from '../../data/atlas';
+import { type Atlas, needRoots } from '../../data/atlas';
 import { relatedThemes, themeIndex, themesThroughLinks, verseThemes } from '../../data/themes';
 import * as S from '../../state';
 import { openThemeFromVerse, themeLevel } from '../ThemeThread';
@@ -68,6 +68,7 @@ export default defineExtra<Data>({
   title: 'Themes',
   async load(a) {
     await readerHere('themes');
+    await needRoots(a);
     themeIndex(a);
     return { a };
   },

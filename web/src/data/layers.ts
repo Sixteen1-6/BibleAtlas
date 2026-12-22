@@ -5,7 +5,7 @@
 // (the Bible-believing sources the owner's rule allows); the rest are drafts.
 
 import { signal } from '@preact/signals';
-import { type Atlas, DATA_BASE } from './atlas';
+import { type Atlas, DATA_BASE, locate } from './atlas';
 import { fetchRetry } from './fetch';
 
 export type Strength = 'widely agreed' | 'commonly held' | 'some interpreters';
@@ -112,9 +112,10 @@ export interface PassageMark {
 /** Every layered passage, in reading order of the config. Empty until loaded. */
 export const passages = signal<PassageMark[]>([]);
 
-/** The whole notes (layers.json), by passage id, once a reader opens them. */
-export const notes = signal<Map<string, Passage> | null>(null);
-let notesLoad: Promise<Map<string, Passage>> | null = null;
+/** The whole notes, by passage id, as readers open them: a chapter's passages
+ * at a time (layers/<Book>.<chapter>.json). */
+export const notes = signal<ReadonlyMap<string, Passage>>(new Map());
+const notesLoads = new Map<string, Promise<void>>();
 
 async function fetchJson<T>(a: Atlas, file: string): Promise<T> {
   const r = await fetchRetry(`${DATA_BASE}${file}?${a.version}`);
@@ -124,13 +125,10 @@ async function fetchJson<T>(a: Atlas, file: string): Promise<T> {
 
 let indexLoad: Promise<PassageMark[]> | null = null;
 
-/** The index, fetched once; a data build before the index uses the whole file
- * as its own index, and one with no layers gives an empty list. */
+/** The index, fetched once; an empty list if it cannot be had. */
 export function loadIndex(a: Atlas): Promise<PassageMark[]> {
   if (!indexLoad) {
-    indexLoad = fetchJson<PassageMark[]>(a, 'layers-index.json')
-      .catch(async () => [...(await loadNotes(a)).values()] as PassageMark[])
-      .catch(() => [] as PassageMark[]);
+    indexLoad = fetchJson<PassageMark[]>(a, 'layers-index.json').catch(() => [] as PassageMark[]);
   }
   return indexLoad;
 }
@@ -139,17 +137,20 @@ export async function loadLayers(a: Atlas): Promise<void> {
   passages.value = await loadIndex(a);
 }
 
-/** The whole notes, fetched once, the first time a reader opens them. */
-export function loadNotes(a: Atlas): Promise<Map<string, Passage>> {
-  if (!notesLoad) {
-    notesLoad = fetchJson<Passage[]>(a, 'layers.json').then((list) => {
-      const m = new Map(list.map((p) => [p.id, p]));
-      notes.value = m;
-      return m;
+/** A passage's notes, with the others of its chapter, fetched once, the first
+ * time a reader opens them. */
+export function loadNotes(a: Atlas, p: PassageMark): Promise<void> {
+  const l = locate(a, p.v);
+  const file = `layers/${a.books[l.book].osis}.${l.chapter}.json`;
+  let going = notesLoads.get(file);
+  if (!going) {
+    going = fetchJson<Passage[]>(a, file).then((list) => {
+      notes.value = new Map([...notes.peek(), ...list.map((x) => [x.id, x] as const)]);
     });
-    notesLoad.catch(() => (notesLoad = null));
+    notesLoads.set(file, going);
+    going.catch(() => notesLoads.delete(file));
   }
-  return notesLoad;
+  return going;
 }
 
 export function passageAt<P extends PassageMark>(list: P[], v: number): P | null {

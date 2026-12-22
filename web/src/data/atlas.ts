@@ -1,8 +1,12 @@
 // Loads the build output and exposes it as typed-array views.
 //
-// atlas.bin is an `.atlas` container (see crates/atlas-core/src/container.rs):
-// every section is 8-byte aligned, so each one becomes a typed array view over
-// the fetched ArrayBuffer with no parsing and no copying.
+// The build's atlas.bin comes to the page in three parts, each fetched when it
+// is needed: start.bin (verses and links, for the first screen), roots.bin
+// (where every Hebrew and Greek root stands, for word studies and themes) and
+// english.bin (where every English word stands, for search). Each is packed to
+// compress well (crates/atlas-cli/src/packed.rs); unpacked, it is an `.atlas`
+// container (crates/atlas-core/src/container.rs) whose sections are 8-byte
+// aligned, so each becomes a typed array view with no parsing.
 
 import type { Relation } from './forms';
 import { fetchRetry } from './fetch';
@@ -27,7 +31,19 @@ export interface SourceMeta {
   repo: string;
   commit: string;
   note?: string | null;
-  files: { path: string; sha256: string; bytes: number }[];
+}
+
+export interface SourceFile {
+  path: string;
+  sha256: string;
+  bytes: number;
+}
+
+/** files.json: the checksums of the build's own files and of its sources'
+ * files (by source id), which only the Sources shelf and Deep show. */
+export interface FileList {
+  files: Record<string, { bytes: number; sha256: string }>;
+  sources: Record<string, SourceFile[]>;
 }
 
 export interface Meta {
@@ -41,7 +57,6 @@ export interface Meta {
   books: BookMeta[];
   sources: SourceMeta[];
   sections: { name: string; type: string; count: number }[];
-  files: Record<string, { bytes: number; sha256: string }>;
   /** Theme groups in display order (older builds have none). */
   themeGroups?: { id: string; name: string }[];
   /** Theme ids for the Themes panel's first screen, all shown at Simple. */
@@ -145,9 +160,11 @@ export interface Atlas {
   xInOff: Uint32Array;
   xInEdge: Uint32Array;
   bookFlow: Uint32Array;
+  /** Where each root stands. Empty until needRoots() has resolved. */
   lOff: Uint32Array;
   lVerse: Uint32Array;
   lPos: Uint16Array;
+  /** Where each of englishWords stands. All three empty until needEnglish() has resolved. */
   eOff: Uint32Array;
   eVerse: Uint32Array;
   lemmas: Lemmas;
@@ -199,26 +216,110 @@ async function getJson<T>(url: string): Promise<T> {
 
 export const DATA_BASE = `${import.meta.env.BASE_URL}data/`;
 
-export async function loadAtlas(onProgress?: (msg: string) => void): Promise<Atlas> {
-  onProgress?.('Reading the build manifest');
-  const meta = await getJson<Meta>(`${DATA_BASE}meta.json?t=${Date.now()}`);
-  const v = `v=${meta.buildId}`;
-  onProgress?.('Loading 344,000 cross-references');
-  const [bin, lemmas, englishWords, themes] = await Promise.all([
-    fetchRetry(`${DATA_BASE}atlas.bin?${v}`).then((r) => {
-      if (!r.ok) throw new Error(`atlas.bin: HTTP ${r.status}`);
-      return r.arrayBuffer();
-    }),
-    getJson<Lemmas>(`${DATA_BASE}lemmas.json?${v}`),
-    getJson<string[]>(`${DATA_BASE}words.json?${v}`),
-    getJson<Theme[]>(`${DATA_BASE}themes.json?${v}`),
-  ]);
-  const s = readContainer(bin);
-  const get = <T extends ArrayBufferView>(name: string) => {
-    const a = s.get(name);
-    if (!a) throw new Error(`atlas.bin has no section ${name}`);
+/** The plain container a packed part stands for (crates/atlas-cli/src/packed.rs). */
+export function unpack(part: ArrayBuffer): ArrayBuffer {
+  const p = new Uint8Array(part);
+  if (String.fromCharCode(p[0], p[1], p[2], p[3]) !== 'ATLP') throw new Error('not a packed part of the atlas');
+  const out = part.slice(0);
+  const dv = new DataView(out);
+  dv.setUint8(3, 83); // 'ATLS'
+  const n = dv.getUint32(8, true);
+  for (let i = 0; i < n; i++) {
+    const at = 16 + i * 32;
+    const size = CTORS[DT_BY_CODE[dv.getUint32(at + 16, true)]].BYTES_PER_ELEMENT;
+    const count = dv.getUint32(at + 20, true);
+    const offset = dv.getUint32(at + 24, true);
+    const rising = dv.getUint32(at + 28, true) === 2;
+    dv.setUint32(at + 28, 0, true);
+    // The first byte of every number comes first, then every second byte, and so on.
+    const [b0, b1, b2, b3] = [0, 1, 2, 3].map((k) => offset + k * count);
+    if (size === 2) {
+      const to = new Uint16Array(out, offset, count);
+      for (let j = 0; j < count; j++) to[j] = p[b0 + j] | (p[b1 + j] << 8);
+    } else if (size === 4) {
+      const to = new Uint32Array(out, offset, count);
+      let last = 0;
+      for (let j = 0; j < count; j++) {
+        const x = p[b0 + j] | (p[b1 + j] << 8) | (p[b2 + j] << 16) | (p[b3 + j] << 24);
+        // A rising list holds each number's difference from the one before.
+        to[j] = last = rising ? (last + x) | 0 : x;
+      }
+    }
+  }
+  return out;
+}
+
+/** A packed part's sections by name. */
+async function loadPart(name: string, version: string): Promise<<T extends ArrayBufferView>(section: string) => T> {
+  const r = await fetchRetry(`${DATA_BASE}${name}?${version}`);
+  if (!r.ok) throw new Error(`${name}: HTTP ${r.status}`);
+  const s = readContainer(unpack(await r.arrayBuffer()));
+  return <T extends ArrayBufferView>(section: string) => {
+    const a = s.get(section);
+    if (!a) throw new Error(`${name} has no section ${section}`);
     return a as T;
   };
+}
+
+/** Runs `load` once per atlas, and again only after a failure. */
+function once(load: (a: Atlas) => Promise<void>): (a: Atlas) => Promise<void> {
+  const going = new WeakMap<Atlas, Promise<void>>();
+  return (a) => {
+    let p = going.get(a);
+    if (!p) {
+      p = load(a);
+      going.set(a, p);
+      p.catch(() => going.delete(a));
+    }
+    return p;
+  };
+}
+
+/** Fills in lOff, lVerse and lPos: await it before reading them. */
+export const needRoots = once(async (a) => {
+  const get = await loadPart('roots.bin', a.version);
+  Object.assign(a, { lOff: get('l_off'), lVerse: get('l_verse'), lPos: get('l_pos') });
+});
+
+/** Fills in englishWords, eOff and eVerse: await it before reading them. */
+export const needEnglish = once(async (a) => {
+  const [get, englishWords] = await Promise.all([loadPart('english.bin', a.version), getJson<string[]>(`${DATA_BASE}words.json?${a.version}`)]);
+  Object.assign(a, { englishWords, eOff: get('e_off'), eVerse: get('e_verse') });
+});
+
+const lists = new WeakMap<Atlas, Promise<FileList>>();
+
+/** The build's checksums, fetched the first time something shows one. */
+export function loadFiles(a: Atlas): Promise<FileList> {
+  let p = lists.get(a);
+  if (!p) {
+    p = getJson<FileList>(`${DATA_BASE}files.json?${a.version}`);
+    lists.set(a, p);
+    p.catch(() => lists.delete(a));
+  }
+  return p;
+}
+
+/** The page asks for meta.json before its script has arrived (vite.config.ts,
+ * earlyLoads). Used once; if it failed, it is asked for again here. */
+async function loadMeta(): Promise<Meta> {
+  const early = (globalThis as { atlasMeta?: Promise<Meta | null> }).atlasMeta;
+  delete (globalThis as { atlasMeta?: unknown }).atlasMeta;
+  return (await early?.catch(() => null)) ?? getJson<Meta>(`${DATA_BASE}meta.json?t=${Date.now()}`);
+}
+
+/** The atlas, whole; or, for a page that opens before it needs everything,
+ * without the parts turned off here, which needRoots() and needEnglish() bring. */
+export async function loadAtlas(onProgress?: (msg: string) => void, { roots = true, english = true } = {}): Promise<Atlas> {
+  onProgress?.('Reading the build manifest');
+  const meta = await loadMeta();
+  const v = `v=${meta.buildId}`;
+  onProgress?.('Loading 344,000 cross-references');
+  const [get, lemmas, themes] = await Promise.all([
+    loadPart('start.bin', v),
+    getJson<Lemmas>(`${DATA_BASE}lemmas.json?${v}`),
+    getJson<Theme[]>(`${DATA_BASE}themes.json?${v}`),
+  ]);
   const xOff = get<Uint32Array>('x_off');
   const n = xOff.length - 1;
   const xSrc = new Uint32Array(xOff[n]);
@@ -231,7 +332,7 @@ export async function loadAtlas(onProgress?: (msg: string) => void): Promise<Atl
   const cursor = xInOff.slice(0, n);
   const xInEdge = new Uint32Array(xDst.length);
   for (let e = 0; e < xDst.length; e++) xInEdge[cursor[xDst[e]]++] = e;
-  return {
+  const a: Atlas = {
     xInOff,
     xInEdge,
     meta,
@@ -248,16 +349,19 @@ export async function loadAtlas(onProgress?: (msg: string) => void): Promise<Atl
     xVotes: get('x_votes'),
     xSrc,
     bookFlow: get('b_flow'),
-    lOff: get('l_off'),
-    lVerse: get('l_verse'),
-    lPos: get('l_pos'),
-    eOff: get('e_off'),
-    eVerse: get('e_verse'),
+    // All zeros: until needRoots() resolves, every root stands nowhere.
+    lOff: new Uint32Array(lemmas.key.length + 1),
+    lVerse: new Uint32Array(0),
+    lPos: new Uint16Array(0),
+    eOff: new Uint32Array(1),
+    eVerse: new Uint32Array(0),
     lemmas,
-    englishWords,
+    englishWords: [],
     themes,
     version: v,
   };
+  await Promise.all([roots && needRoots(a), english && needEnglish(a)]);
+  return a;
 }
 
 // ---------------------------------------------------------------- references
