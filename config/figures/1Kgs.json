@@ -667,6 +667,44 @@
       ]
     },
     {
+      "id": "1-kings-18-17-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "1 Kings 18:17",
+      "strength": "some interpreters",
+      "short": "Side by side: Ahab's greeting and Obadiah's",
+      "about": "Ahab's greeting of Elijah is set beside Obadiah's. Obadiah, who greatly feared the LORD, fell facedown and called Elijah his lord; Ahab, who sold himself to do evil, met him as the troubler of Israel. The way each man greeted the prophet showed what he was.",
+      "refs": [
+        "1 Kings 18:3",
+        "1 Kings 21:25"
+      ],
+      "sides": [
+        {
+          "who": "Ahab",
+          "label": "Calls Elijah the troubler of Israel",
+          "ref": "1 Kings 18:17",
+          "words": "Is that you, O troubler of Israel?"
+        },
+        {
+          "who": "Obadiah",
+          "label": "Bows down and calls him lord",
+          "ref": "1 Kings 18:7",
+          "words": "Is it you, my lord Elijah?"
+        }
+      ],
+      "evidence": "Matthew Henry sets the coarse greeting with which Ahab met Elijah beside the one with which Obadiah saluted him: Obadiah feared God greatly, Ahab had sold himself to work wickedness, and each showed his character by the way he addressed the prophet.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Kings 18:17",
+          "quote": "It was a very coarse compliment with which he accosted him at the first word: Art thou he that troubleth Israel? ... How unlike was this to that with which his servant Obadiah saluted him ... Art thou that my lord Elijah? Obadiah feared God greatly; Ahab had sold himself to work wickedness; and both discovered their character by the manner of their address to the prophet.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "1-kings-19-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -753,6 +791,50 @@
           "quote": "for God, who seeth in secret, and knew all that were His, knew that there were seven thousand persons who had not done homage (literally, \"kissed the hand\") to Baal.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-19-19-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "1 Kings 19:19",
+      "strength": "commonly held",
+      "short": "Side by side: Elisha the farmer, Elijah the wanderer",
+      "about": "Elisha is set beside Elijah. Elisha is found at work on the land, plowing with twelve teams of oxen. Elijah, from among the settlers of Gilead, lived by a brook and spent a night in a cave. The two differ in home and background, and Elisha's quiet call may also stand against Elijah's sudden coming.",
+      "refs": [
+        "1 Kings 19:9"
+      ],
+      "sides": [
+        {
+          "who": "Elisha",
+          "label": "A farmer at the plow, called quietly",
+          "ref": "1 Kings 19:19-21",
+          "words": "He was plowing with twelve teams of oxen"
+        },
+        {
+          "who": "Elijah",
+          "label": "Appears suddenly, lives apart",
+          "ref": "1 Kings 17:1-6",
+          "words": "Now Elijah the Tishbite, who was among the settlers of Gilead"
+        }
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes): Elisha's plowing marks him as a man of peace, a strong contrast to the stern, rugged Gileadite, who seems to have no settled home and is content for months to dwell in a cavern. Alfred Barry (Ellicott's Commentary): the contrast between the prophets shows in their home and origin, and Elisha's quiet call stands against Elijah's sudden, mysterious appearance.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 19:19",
+          "quote": "Elisha's occupation is an indication of his character. He is emphatically a man of peace. ... He thus presents a strong contrast to the stern, harsh, rugged Gileadite, who is almost half an Arab, who seems to have no settled home, no quiet family circle, who avoids the haunts of men, and is content for months to dwell in a cavern instead of under a roof.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 19:19",
+          "quote": "The character and mission of Elisha will appear hereafter: but the contrast between the prophets is marked in the difference of their home and origin; even the quiet simplicity of Elisha’s call stands contrasted with the sudden, mysterious appearance of Elijah.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

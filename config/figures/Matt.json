@@ -2141,6 +2141,32 @@
       ]
     },
     {
+      "id": "matthew-9-33-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Matthew 9:33-34",
+      "strength": "some interpreters",
+      "short": "The crowds marvel; the Pharisees slander",
+      "about": "Matthew sets two answers to one healing side by side. The crowds were amazed and said nothing like it had ever been seen in Israel, but the Pharisees said He drove out demons by the prince of demons. The people's wonder owned God's glory, and beside it the slander may look all the more mad.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Matthew 9:34",
+        "words": "But the Pharisees said, “It is by the prince of demons that He drives out demons.”",
+        "means": "the Pharisees' slander, set against the crowds' amazed praise of the same healing in the verse before"
+      },
+      "evidence": "John Calvin bids the reader observe the contrast between the people's applause and the Pharisees' blasphemy: the people's words confess a sense of God's glory, which makes it the more evident that those who ventured, as it were, to curse God to His face were utterly mad.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 9:34",
+          "quote": "We ought to observe the contrast between the applause of the people and the blasphemy of those men. The saying of the people, that nothing like it ever happened in Israel, is a confession arising from a sense of the divine glory: which makes it the more evident, that those persons were utterly mad who ventured, as it were, to curse God to his face.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-10-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -5652,6 +5678,55 @@
       ]
     },
     {
+      "id": "matthew-26-75-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Matthew 26:75",
+      "strength": "widely agreed",
+      "short": "Side by side: Peter weeps, Judas despairs",
+      "about": "Peter and Judas both fell that night: Judas betrayed Jesus, and Peter denied Him three times. Peter went out and wept bitterly; Judas was filled with remorse, threw the silver into the temple and hanged himself. Peter repented, but Judas' remorse ended in despair.",
+      "sides": [
+        {
+          "who": "Peter",
+          "label": "Denies Him, then weeps bitterly",
+          "ref": "Matthew 26:75",
+          "words": "And he went outside and wept bitterly."
+        },
+        {
+          "who": "Judas",
+          "label": "Filled with remorse, hangs himself",
+          "ref": "Matthew 27:3-5",
+          "words": "he was filled with remorse"
+        }
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown), after Peter's bitter weeping: how different from what followed Judas' act, for the two men's hearts toward the Saviour differed from the first. Matthew Henry: Judas repented, but not like Peter, who believed and was pardoned; Judas despaired. E. H. Plumptre (Ellicott's Commentary): Judas felt regret, without the tears of Peter's repentance.",
+      "limit": "Peter's denial is not excused. The contrast lies in what each man did after he fell, and in the heart behind it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "John 18:27",
+          "quote": "And Peter went out and wept bitterly. ... How different from the sequel of Judas' act! Doubtless the hearts of the two men towards the Saviour were perfectly different from the first; ... while Peter's denial was but a momentary obscuration of the heavenly light and love to his Master which ruled his life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 27:1-10",
+          "quote": "See here how Judas repented: not like Peter, who repented, believed, and was pardoned: no, he repented, despaired, and was ruined. ... As in the story of Peter we behold the goodness of God, and the triumphs of Christ's grace in the conversion of some sinners; so in the story of Judas we behold the severity of God, and the triumphs of Christ's power and justice in the confusion of other sinners.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 27:3",
+          "quote": "Repented himself. — The Greek word is not that commonly used for “repentance,” as involving a change of mind and heart, but is rather “ regret,” a simple change of feeling. ... There is something terribly suggestive in the fact that here there were no tears as there had been in Peter’s repentance.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-27-4-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -5697,6 +5772,67 @@
           "on": "Matthew 27:4",
           "quote": "Innocent blood - Αιμα αθωον, a Hebraism, for an innocent man.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-27-17-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Matthew 27:17",
+      "strength": "widely agreed",
+      "short": "Side by side: Barabbas or Jesus",
+      "about": "Pilate sets Jesus beside Barabbas, a notorious prisoner, hoping the crowd will choose Jesus, for he knew Jesus had been handed over out of envy. Persuaded by the chief priests and elders, the crowd asks for Barabbas. The guilty man goes free; the innocent one is handed over to be crucified.",
+      "refs": [
+        "Matthew 27:20-26"
+      ],
+      "sides": [
+        {
+          "who": "Jesus",
+          "label": "Called Christ, handed over out of envy",
+          "ref": "Matthew 27:17-18",
+          "words": "Jesus who is called Christ"
+        },
+        {
+          "who": "Barabbas",
+          "label": "A notorious prisoner, set free",
+          "ref": "Matthew 27:16",
+          "words": "a notorious prisoner named Barabbas"
+        }
+      ],
+      "evidence": "John Calvin: Pilate chose a very wicked man so that, by contrast with him, Christ might be set free. Albert Barnes: Pilate expected the people to prefer Jesus to an odious robber and murderer. Thomas Aquinas' Catena Aurea gives Chrysostom: a convicted murderer is put in comparison with Christ. Matthew Henry: Barabbas, guilty of treason, murder and felony, was put in competition with Jesus.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 27:15",
+          "quote": "There can be no doubt that Pilate, in order to prevail upon them through shame, selected a very wicked man, by contrast with whom Christ might be set free; and the very atrocity of the crime of which Barabbas was guilty ought justly to have made the resentment of the people to fall on him, that by comparison with him, at least, Christ might be released.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 27:17",
+          "quote": "Pilate was satisfied of the innocence of Jesus ... He therefore attempted in this manner to rescue him from the hands of the priests, and expected that the people would prefer Him to an odious and infamous robber and murderer.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 27:15-26",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-34.shtml",
+          "quote": "And he sought to rescue Christ by means of this practice, that the Jews might not have the shadow of an excuse left them. A convicted murderer is put in comparison with Christ, Barabbas, whom he calls not merely a robber, but a notable one, that is, renowned for crime.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 27:11-25",
+          "quote": "The prisoner put in competition with our Lord Jesus was Barabbas ... Treason, murder, and felony, are the three most enormous crimes that are usually punished by the sword of justice; and Barabbas was guilty of all three",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
       ]

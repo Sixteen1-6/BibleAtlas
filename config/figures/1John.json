@@ -45,6 +45,36 @@
       ]
     },
     {
+      "id": "1-john-2-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 John 2:2",
+      "strength": "some interpreters",
+      "short": "“The whole world”: people in every part of it",
+      "about": "Christ is the atoning sacrifice for our sins, and not only for “ours” but for those of “the whole world.” The world, a place, can be read as named for the people in all its parts: for all people, without distinction.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole: the world for people in all its parts",
+        "ref": "1 John 2:2",
+        "words": "the whole world",
+        "means": "people in all parts of the world, all without distinction"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Whole, where the world is put for persons in all parts of it: for all people, without distinction. He also points the reader to Metonymy of the Subject.",
+      "limit": "The note claims only that the world is named for people in all its parts. It does not settle whether the words take in every person without exception.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:2",
+          "at": "Synecdoche of the Whole: the world for persons in all parts of it, p. 638",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/638/mode/1up",
+          "quote": "“Not for ours only, but also for the whole world”: i.e., for all people; without distinction. See Metonymy of the Subject.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-12-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -249,6 +279,43 @@
       ]
     },
     {
+      "id": "1-john-2-18-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 John 2:18",
+      "strength": "commonly held",
+      "short": "“The last hour”: an hour put for a whole season",
+      "about": "John tells the children “it is the last hour,” and says it twice. An hour, a small part of time, is put for a whole season. It may be the last time before Christ is revealed, a time that may run on through many years.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: an hour put for a season",
+        "ref": "1 John 2:18",
+        "words": "Children, it is the last hour",
+        "means": "a special time or season, not one hour of a day; it may be the last time before Christ is revealed"
+      },
+      "evidence": "Bullinger lists the verse, where hour comes twice, under Synecdoche of the Part, where hour is put for a special time or season. Calvin takes the last hour as the last time, in which all is completed and nothing remains but Christ's revealing; so long a time, he says, seems a moment beside the eternity of God's kingdom.",
+      "limit": "The note claims only that an hour is put for a longer season. It does not settle which season is meant or how long it lasts.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:18",
+          "at": "Synecdoche of the Part: hour put for a season, p. 656",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/656/mode/1up",
+          "quote": "Hour is put for a special time or season ... 1Jn 2:18, twice",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 2:18",
+          "quote": "It is the last time, or hour. ... And doubtless, if the eternity of God’s kingdom be borne in mind, so long a time will appear to us as a moment. We must understand the design of the Apostle, that he calls that the last time, during which all things shall be so completed, that nothing will remain except the last revelation of Christ.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-john-3-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -292,6 +359,32 @@
       ]
     },
     {
+      "id": "1-john-3-10-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 John 3:10",
+      "strength": "some interpreters",
+      "short": "Love for a brother may stand for all righteousness",
+      "about": "John says anyone who does not practice righteousness is not of God, “nor is anyone who does not love his brother.” Brotherly love, one part of righteousness, can be read as named here for the whole of it. On that reading, love for God still comes first, and love for others depends on it.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "1 John 3:10",
+        "words": "love his brother",
+        "means": "the whole of righteousness, of which love for others is one part"
+      },
+      "evidence": "Calvin says the clause on not loving a brother is added in place of an explanation, and that the whole of righteousness is included in brotherly love: love of God holds first place, love toward men depends on it, and each is often taken in under the other, as a part for the whole.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 3:10",
+          "quote": "Neither he who loveth not his brother. ... Hence this clause is added instead of an explanation. But I have already stated the reason why the whole of righteousness is included in brotherly love. The love of God holds, indeed, the first place; but as on it depends love towards men, it is often, as a part for the whole, comprehended under it, and also the latter under the former.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-john-4-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -322,6 +415,56 @@
           "quote": "Do not be forward to believe every teacher to be a man sent of God. As in those early times every teacher professed to be inspired by the Spirit of God, because all the prophets had come thus accredited, the term spirit was used to express the man who pretended to be and teach under the Spirit's influence.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-4-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 John 4:2",
+      "strength": "widely agreed",
+      "short": "“In the flesh”: His whole, true human nature",
+      "about": "A spirit is from God if it confesses that Jesus Christ “has come in the flesh.” Flesh, one part of a man, is put for the whole man: He became truly man, with a real human nature, and not a man in appearance only.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: flesh for the whole, true humanity of Christ",
+        "ref": "1 John 4:2",
+        "words": "in the flesh",
+        "means": "in a whole and real human nature: truly a man, not in appearance only"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where flesh is put for the whole and true humanity of Christ: in His real human nature. Calvin says that by putting on flesh He became a real man of our nature; Barnes, that He assumed human nature and was really a man; Benson, that He had a real human nature.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 4:2",
+          "at": "Synecdoche of the Part: flesh for the true humanity of Christ, p. 643",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/643/mode/1up",
+          "quote": "“Every spirit that confesseth that Jesus Christ is come in the flesh (i.e., in His real human nature) is of God.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 4:2",
+          "quote": "By saying that he came in the flesh, he means that by putting on flesh, he became a real man, of the same nature with us, that he might become our brother, except that he was free from every sin and corruption.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 4:2",
+          "quote": "The point of the remark made by the apostle is, that the acknowledgment was to be that Christ assumed human nature; that he was really a man as he appeared to be: or that there was a real incarnation, in opposition to the opinion that he came in appearance only, or that he merely seemed to be a man, and to suffer and die.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 4:2",
+          "quote": "The clause imports, 2d, That this great personage, the Messiah, the Son of God, had really come in the flesh, and had a real human nature, in opposition to a sect which arose very early in the Christian Church, called the Docetæ, who would not allow that Christ had a real body",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

@@ -212,6 +212,48 @@
       ]
     },
     {
+      "id": "revelation-6-7-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Revelation 6:7",
+      "strength": "some interpreters",
+      "short": "“Come!” can be read as a command to go out",
+      "about": "As the Lamb opens the fourth seal, a living creature calls “Come!” and the fourth rider appears. On one reading the call is a command to the rider: the word for coming is used in its wider sense of going, so it sends him out, as at each earlier seal.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: to come used of going",
+        "ref": "Revelation 6:7",
+        "words": "Come",
+        "means": "“Go!”: a command to the rider, the word for coming used in its wider sense of going"
+      },
+      "original": {
+        "note": "In John's Greek the word is erchou, from erchomai, a verb used of going as well as of coming.",
+        "strong": [
+          "G2064"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Synecdoche of the Species, where the verb to come is used of going as well. With the words and see left out, as the critical texts have it, he takes the call as a command to the horsemen, meaning Go, and says the same holds at each of the four seals.",
+      "limit": "Interpreters differ on whom the call is to: the rider, John, or Christ. Some who take it as said to the rider read it as a summons to come onto the scene, not to go.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 6:7",
+          "at": "Synecdoche of the Species: to come used of going, p. 634",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/634/mode/1up",
+          "quote": "Rev 6:1; Rev 6:3; Rev 6:5; Rev 6:7. -In these verses, the verb “and see” goes out, according to the R.V. ... and all the Critical Texts. In this case the verb “come” is used in the sense of “go,” as a command from the throne to the horsemen ... So in each of the other cases.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "refs": [
+        "Revelation 6:1",
+        "Revelation 6:3",
+        "Revelation 6:5",
+        "Revelation 6:8"
+      ]
+    },
+    {
       "id": "revelation-10-8-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -364,6 +406,49 @@
           "quote": "Because it was an irrecoverable ruin. This enemy should never molest them any more, and of this they were assured by a remarkable token ... An angel from heaven took up a stone like a great millstone, and cast it into the sea",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "revelation-20-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Revelation 20:4",
+      "strength": "commonly held",
+      "short": "“The souls” can stand for the persons themselves",
+      "about": "John saw “the souls of those who had been beheaded”. Some read “souls” as a part put for the whole: John saw the martyrs themselves, the persons who had been put to death, who then came to life and reigned with Christ.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: the soul for the whole person",
+        "ref": "Revelation 20:4",
+        "words": "the souls",
+        "means": "the persons themselves: the martyrs who had been put to death"
+      },
+      "original": {
+        "note": "In John's Greek the word is psuche, soul, a word often put for the whole person.",
+        "strong": [
+          "G5590"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Synecdoche of the Part, where the soul is put for the whole person, and says John saw the dead persons, who could not reign till they were made alive. Joseph Benson explains the souls as the persons of them that were beheaded.",
+      "limit": "Others take “souls” in its strict sense: the martyrs’ spirits apart from their bodies, as John first saw them before they came to life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 20:4",
+          "at": "Synecdoche of the Part: the soul put for the whole person, p. 640",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/640/mode/1up",
+          "quote": "“the souls of them that were slain or beheaded”: i.e. , the persons. John saw the dead persons. They could not reign till they were made alive, hence in 20:4, we read that “they lived.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Revelation 20:4",
+          "quote": "And I saw the souls That is, the persons; of them that were beheaded",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     }
