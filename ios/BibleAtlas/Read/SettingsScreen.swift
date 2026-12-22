@@ -34,10 +34,14 @@ struct SettingsScreen: View {
                 } header: { head("Appearance") }
                 .listRowBackground(Color("Surface"))
                 Section {
-                    line("hand.tap", "Tap a verse to see the passages it is linked to, its themes, and its Hebrew or Greek words.")
+                    DepthSwitch()
+                } header: { head("How deep to go") }
+                .listRowBackground(Color("Surface"))
+                Section {
+                    line("hand.tap", "Tap a verse, and the bar below is about that verse: its links, its places and more. Tap it again to let it go.")
                     line("arrow.left.and.right", "Swipe left or right to turn the chapter. Tap the chapter’s name to go anywhere.")
-                    line("list.number", "Links come strongest first, ranked by the votes of readers at OpenBible.info.")
-                    line("wifi.slash", "All of this works with no connection. Notes and maps need one.")
+                    line("list.number", "Links are ranked by the votes of readers at OpenBible.info, and the strongest are lit first.")
+                    line("wifi.slash", "All of this works with no connection. Only the pages of the website need one.")
                 } header: { head("How it works") }
                 .listRowBackground(Color("Surface"))
                 Section {
@@ -86,10 +90,25 @@ enum UsedSources {
         ("clear-align", "Which English words translate which original words. Used on everyversemap.com."),
         ("kjv", "Lets search find a verse by its King James wording."),
         ("asv", "Lets search find a verse by its American Standard wording."),
+        ("openbible-geo", "Where the places of a verse are, and the stops of the journeys. Which stops make up a journey is this app’s own choice, each checked against its verse."),
+        ("openbible-shapes", "The outlines of its regions."),
+        ("natural-earth", "The land and water of the places map."),
+        ("catena-aurea", "The Church Fathers on the Gospels, among the Christian writers at Deep."),
+        ("luther-galatians", "Martin Luther on Galatians."),
+        ("luther-genesis", "Martin Luther on Genesis 1 to 4."),
+        ("luther-genesis-2", "Martin Luther on Genesis 4 to 9."),
+        ("calvin-commentaries", "John Calvin on the New Testament."),
+        ("henry-complete", "Matthew Henry, and the ministers who finished his commentary."),
+        ("henry-concise", "Matthew Henry, shortened."),
+        ("wesley-notes", "John Wesley’s notes."),
+        ("barnes-nt", "Albert Barnes on the New Testament."),
+        ("kd-commentary", "C. F. Keil and Franz Delitzsch on the Old Testament."),
+        ("jfb-commentary", "Robert Jamieson, A. R. Fausset and David Brown on the whole Bible."),
     ]
 
     static func licensePage(_ license: String) -> URL? {
-        license.contains("CC BY 4.0") ? URL(string: "https://creativecommons.org/licenses/by/4.0/") : nil
+        if license.contains("CC BY-SA 4.0") { return URL(string: "https://creativecommons.org/licenses/by-sa/4.0/") }
+        return license.contains("CC BY 4.0") ? URL(string: "https://creativecommons.org/licenses/by/4.0/") : nil
     }
 }
 

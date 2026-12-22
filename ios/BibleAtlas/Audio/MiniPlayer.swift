@@ -52,11 +52,6 @@ struct MiniPlayer: View {
             .padding(.vertical, 5)
             .background(Color("SurfaceRaised"))
             .overlay(alignment: .top) { MiniLine() }
-            // The page goes along with the reading, if it was on that chapter.
-            .onChange(of: player.now) { old, new in
-                guard let old, let new, app.place == old else { return }
-                app.follow(to: new)
-            }
         }
     }
 }

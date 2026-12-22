@@ -7,7 +7,6 @@ final class AppModel {
     enum Sheet: Identifiable, Equatable {
         case books
         case search
-        case verse(Int)
         case ownAudio
         case player
         case settings
@@ -15,7 +14,6 @@ final class AppModel {
             switch self {
             case .books: "books"
             case .search: "search"
-            case .verse: "verse"
             case .ownAudio: "ownAudio"
             case .player: "player"
             case .settings: "settings"
@@ -30,6 +28,7 @@ final class AppModel {
             guard place != oldValue else { return }
             left = Spot(place: oldValue, verse: verseOnPage(oldValue))
             top = nil
+            reading = nil
             // Two chapters on, the reader has settled in: the way back goes.
             if let landed, place != landed, atlas.chapter(landed, step: 1) != place, atlas.chapter(landed, step: -1) != place { trail = [] }
             // Already there by another way.
@@ -37,7 +36,25 @@ final class AppModel {
             if let d = try? JSONEncoder().encode(place) { defaults.set(d, forKey: "place") }
         }
     }
-    var sheet: Sheet?
+    var sheet: Sheet? {
+        didSet { if sheet == .books { focus = nil } }
+    }
+    /// The verse the reader tapped: it stays lit, and the bar is about it.
+    private(set) var focus: Int?
+    /// What the focused verse is open to.
+    var tab = VerseTab.read
+    /// How deep the reader has asked to go. Kept between visits.
+    var depth: Depth {
+        didSet {
+            defaults.set(depth.rawValue, forKey: Depth.key)
+            if depth < oldValue { asked = [] }
+        }
+    }
+    /// Deeper parts of the verse in focus that were asked for by name. They are open
+    /// on this verse only: the level itself changes nowhere but at its own switch.
+    private(set) var asked: Set<VerseTab> = []
+    /// Counts the taps on the key that is already lit: its screen goes back to its start.
+    private(set) var again = 0
     /// A verse the page should bring into view, once: the reader clears it.
     private(set) var arrival: Arrival?
     /// Where the reader was before following a link or a search, the last one last.
@@ -50,16 +67,34 @@ final class AppModel {
     }
 
     /// A chapter, and the verse at the top of the page unless that is its start.
-    struct Spot: Equatable {
+    struct Spot: Equatable, Codable {
         let place: Place
         let verse: Int?
+        /// The verse that was in focus there, and what it was open to.
+        var focus: Int?
+        var tab = VerseTab.read
+        var asked: Set<VerseTab> = []
     }
 
+    /// Where on a verse's screens the reader was when a verse was followed from them.
+    struct Stay {
+        /// The link that was lit, and whether every link was.
+        var link: Int?, everyLink = false
+        var journey: String?, stop = 0
+        var writer: Int?
+        /// The word or theme that was open, and the row of its list that was followed.
+        var step: VerseStep?, row: Int?
+    }
+
+    /// By verse: its screens take it up again on the way back.
+    @ObservationIgnored var stays: [Int: Stay] = [:]
     /// The first verse in view on the page. Nothing is drawn from it.
     @ObservationIgnored var top: Int?
     @ObservationIgnored private var left: Spot?
     /// The chapter the last link or search led to.
     @ObservationIgnored private var landed: Place?
+    /// Where the reading aloud has gone on to while the page held still under a verse.
+    @ObservationIgnored private var reading: Place?
     @ObservationIgnored private let defaults: UserDefaults
 
     init(atlas: Atlas, defaults: UserDefaults = .standard) {
@@ -68,26 +103,97 @@ final class AppModel {
         let saved = defaults.data(forKey: "place").flatMap { try? JSONDecoder().decode(Place.self, from: $0) }
         // A first visit opens on John 1, as the site does not hide where to start.
         let john = Place(book: atlas.books.firstIndex { $0.osis == "John" } ?? 0, chapter: 1)
+        depth = defaults.string(forKey: Depth.key).flatMap(Depth.init) ?? .simple
         place = saved.flatMap { atlas.isPlace($0) ? $0 : nil } ?? john
         // Open at the line where the reader stopped.
         if let v = defaults.object(forKey: "top") as? Int, atlas.verses(in: place).dropFirst().contains(v) {
             arrival = Arrival(verse: v, quiet: true)
             top = v
         }
+        // The phone closes apps by itself: a verse that was lit still is, and leads back.
+        if let kept = defaults.data(forKey: "verse").flatMap({ try? JSONDecoder().decode(Kept.self, from: $0) }), kept.here.place == place,
+           ([kept.here] + kept.trail).allSatisfy({ s in atlas.isPlace(s.place) && s.focus.map { atlas.verses(in: s.place).contains($0) } != false && s.verse.map { atlas.verses(in: s.place).contains($0) } != false }) {
+            focus = kept.here.focus
+            asked = kept.here.asked
+            tab = shows(kept.here.tab) ? kept.here.tab : .read
+            trail = kept.trail
+            landed = kept.landed
+        }
+        #if DEBUG
+        // To open at a verse for a look: -debugVerse 26136 -debugTab links
+        if let v = defaults.string(forKey: "debugVerse").flatMap(Int.init), v < atlas.n {
+            place = atlas.place(of: v)
+            arrival = Arrival(verse: v)
+            focus = v
+            trail = []
+            tab = defaults.string(forKey: "debugTab").flatMap(VerseTab.init) ?? .read
+            asked = [tab]
+        }
+        #endif
     }
 
     /// The verse at the top of the page, or nil at the chapter's start.
     private func verseOnPage(_ p: Place) -> Int? { top.flatMap { atlas.verses(in: p).dropFirst().contains($0) ? $0 : nil } }
 
-    /// Remember the line, for the next time the app opens.
-    func keepTop() { defaults.set(verseOnPage(place), forKey: "top") }
+    private struct Kept: Codable {
+        let here: Spot
+        let trail: [Spot]
+        let landed: Place?
+    }
+
+    /// Remember the line, the verse in focus and the way back, for the next time the app opens.
+    func keep() {
+        defaults.set(verseOnPage(place), forKey: "top")
+        let here = Spot(place: place, verse: nil, focus: focus, tab: tab, asked: asked)
+        defaults.set(focus == nil && trail.isEmpty ? nil : try? JSONEncoder().encode(Kept(here: here, trail: trail, landed: landed)), forKey: "verse")
+    }
+
+    // MARK: The verse in focus
+
+    /// A tap on a verse of the page. A second one lets it go.
+    func tap(_ v: Int) {
+        if focus == v { return closeVerse() }
+        tab = .read
+        asked = []
+        focus = v
+    }
+
+    func closeVerse() {
+        focus = nil
+        tab = .read
+        asked = []
+        // The reading had gone on, and the page would have gone with it.
+        if let reading { swiped(to: reading) }
+    }
+
+    /// Whether a part of the verse in focus is open to the reader: by the level, or asked for by name.
+    func shows(_ t: VerseTab) -> Bool { depth >= t.depth || asked.contains(t) }
+
+    /// Go to a part of the verse, or back to its start when it is already open.
+    func go(_ t: VerseTab) {
+        if t == tab { again += 1 }
+        if !shows(t) { asked.insert(t) }
+        tab = t
+    }
+
+    // MARK: Going places
 
     func open(_ p: Place) { show(p, nil) }
 
-    /// Close what is open and show this verse in its chapter.
+    /// Close what is open and show this verse in its chapter. From another verse's
+    /// screens the reader is still looking at verses, so this one is then in focus.
     func open(verse v: Int) {
-        remember(leavingFor: atlas.place(of: v))
-        show(atlas.place(of: v), Arrival(verse: v))
+        remember(leavingFor: atlas.place(of: v), verse: v)
+        show(atlas.place(of: v), Arrival(verse: v), focus: focus == nil ? nil : v)
+    }
+
+    /// The same from a row in the list of a word or a theme, which the way back then opens at.
+    func open(verse v: Int, from step: VerseStep, row: Int) {
+        if let focus, focus != v {
+            stays[focus, default: .init()].step = step
+            stays[focus]?.row = row
+        }
+        open(verse: v)
     }
 
     /// The same for a whole chapter that was searched for.
@@ -96,18 +202,22 @@ final class AppModel {
         show(p, nil)
     }
 
-    private func show(_ p: Place, _ a: Arrival?) {
+    private func show(_ p: Place, _ a: Arrival?, focus v: Int? = nil, tab t: VerseTab = .read, asked names: Set<VerseTab> = []) {
         guard atlas.isPlace(p) else { return }
+        focus = v
+        asked = names
+        tab = shows(t) ? t : .read
         place = p
         arrival = a
         if let a { top = a.verse }
         sheet = nil
-        keepTop()
+        keep()
     }
 
-    private func remember(leavingFor p: Place) {
-        guard p != place else { return }
-        trail = trail.suffix(9) + [Spot(place: place, verse: verseOnPage(place))]
+    private func remember(leavingFor p: Place, verse v: Int? = nil) {
+        // In the same chapter only a verse in focus is worth a way back: its links are.
+        guard p != place || (focus != nil && focus != v) else { return }
+        trail = trail.suffix(9) + [Spot(place: place, verse: verseOnPage(place), focus: focus, tab: tab, asked: asked)]
         landed = p
     }
 
@@ -115,7 +225,7 @@ final class AppModel {
     func goBack() {
         guard let s = trail.popLast() else { return }
         landed = s.place
-        show(s.place, s.verse.map { Arrival(verse: $0, quiet: true) })
+        show(s.place, s.verse.map { Arrival(verse: $0, quiet: true) }, focus: s.focus, tab: s.tab, asked: s.asked)
     }
 
     func turn(_ step: Int) {
@@ -126,11 +236,21 @@ final class AppModel {
         AccessibilityNotification.Announcement(atlas.title(p)).post()
     }
 
-    /// The page went on by itself, or by a swipe.
-    func follow(to p: Place) {
+    /// The reading aloud went on to another chapter, or stopped. The page goes with it
+    /// if it was on the chapter being read. A reader who is looking into a verse stays
+    /// with it, and the page catches up when they let it go.
+    func follow(from old: Place?, to p: Place?) {
+        guard let old, let p else { return reading = nil }
+        guard old == place || old == reading else { return }
+        if focus == nil { swiped(to: p) } else { reading = p }
+    }
+
+    func swiped(to p: Place) {
+        reading = nil
+        closeVerse()
         arrival = nil
         place = p
-        keepTop()
+        keep()
     }
 
     func arrived(at a: Arrival) { if arrival == a { arrival = nil } }

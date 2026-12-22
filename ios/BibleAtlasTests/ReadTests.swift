@@ -225,13 +225,207 @@ final class ReadTests: XCTestCase {
         XCTAssertNil(app.arrival)
         app.turn(-1)
         XCTAssertEqual(app.arrival, .init(verse: v, quiet: true))
-        app.keepTop()
+        app.keep()
         XCTAssertEqual(model(a, d).arrival, .init(verse: v, quiet: true))
         app.top = verse("John.3.1", a)
-        app.keepTop()
+        app.keep()
         XCTAssertNil(model(a, d).arrival, "a chapter's start is its title")
         app.turn(1)
         XCTAssertNil(model(a, d).arrival)
+    }
+
+    // MARK: A verse in focus
+
+    @MainActor func testATapPutsAVerseInFocus() async throws {
+        let a = try await atlas()
+        let app = model(a, fresh())
+        let v = verse("John.3.16", a)
+        app.open(a.place(of: v))
+        XCTAssertNil(app.focus)
+        app.tap(v)
+        XCTAssertEqual(app.focus, v)
+        XCTAssertEqual(app.tab, .read)
+        app.tap(v + 1)
+        XCTAssertEqual(app.focus, v + 1, "another verse takes over")
+        app.tap(v + 1)
+        XCTAssertNil(app.focus, "the same one lets go")
+
+        app.tap(v)
+        app.go(.links)
+        app.turn(1)
+        XCTAssertNil(app.focus)
+        XCTAssertEqual(app.tab, .read)
+        app.tap(verse("John.4.2", a))
+        app.sheet = .books
+        XCTAssertNil(app.focus)
+        app.sheet = nil
+        app.tap(verse("John.4.2", a))
+        app.swiped(to: a.place(of: v))
+        XCTAssertNil(app.focus)
+    }
+
+    @MainActor func testALinkFromAVerseIsInFocusAndLeadsBack() async throws {
+        let a = try await atlas()
+        let app = model(a, fresh())
+        let v = verse("John.3.16", a), there = verse("Gen.22.12", a), near = verse("John.3.15", a)
+        app.open(verse: v)
+        XCTAssertNil(app.focus, "a verse that was searched for is only shown")
+        app.tap(v)
+        app.go(.links)
+        app.open(verse: there)
+        XCTAssertEqual(app.focus, there)
+        XCTAssertEqual(app.tab, .read)
+        app.goBack()
+        XCTAssertEqual(app.focus, v)
+        XCTAssertEqual(app.tab, .links, "back to the links it was followed from")
+        app.open(verse: near)
+        XCTAssertEqual(app.focus, near)
+        XCTAssertEqual(app.trail.last?.focus, v, "a link in the same chapter leads back too")
+        app.goBack()
+        XCTAssertEqual(app.focus, v)
+    }
+
+    @MainActor func testReadingAloudDoesNotTakeAVerseAway() async throws {
+        let a = try await atlas()
+        let app = model(a, fresh())
+        let v = verse("John.3.16", a)
+        let three = a.place(of: v), four = a.chapter(three, step: 1)!, five = a.chapter(four, step: 1)!, six = a.chapter(five, step: 1)!
+        app.open(three)
+        app.tap(v)
+        app.follow(from: three, to: four)
+        app.follow(from: four, to: five)
+        XCTAssertEqual(app.place, three)
+        XCTAssertEqual(app.focus, v)
+        app.closeVerse()
+        XCTAssertEqual(app.place, five, "the page catches up when the verse is let go")
+        app.follow(from: five, to: six)
+        XCTAssertEqual(app.place, six, "and goes on with the reading")
+
+        // A reader on another chapter is left alone, and so is one after the reading stopped.
+        app.open(three)
+        app.follow(from: six, to: a.chapter(six, step: 1))
+        XCTAssertEqual(app.place, three)
+        app.tap(v)
+        app.follow(from: three, to: four)
+        app.follow(from: four, to: nil)
+        app.tap(v)
+        XCTAssertNil(app.focus)
+        XCTAssertEqual(app.place, three)
+    }
+
+    @MainActor func testAskingForOneDeeperPartLeavesTheLevelAlone() async throws {
+        let a = try await atlas(), d = fresh()
+        let app = model(a, d)
+        let v = verse("John.3.16", a)
+        app.tap(v)
+        XCTAssertFalse(app.shows(.words) || app.shows(.writers))
+        app.go(.words)
+        app.go(.writers)
+        XCTAssertEqual(app.tab, .writers)
+        XCTAssertEqual(app.depth, .simple)
+        XCTAssertTrue(app.shows(.words) && app.shows(.writers), "both stay in the bar of this verse")
+        // A verse a writer named, and back to him.
+        app.open(verse: verse("Gen.22.12", a))
+        XCTAssertFalse(app.shows(.writers), "not on another verse")
+        app.goBack()
+        XCTAssertEqual(app.tab, .writers)
+        app.tap(v + 1)
+        XCTAssertFalse(app.shows(.words))
+        XCTAssertEqual(model(a, d).depth, .simple)
+
+        // The level itself is kept, and a way back never opens what it has since put away.
+        app.depth = .deep
+        XCTAssertEqual(model(a, d).depth, .deep)
+        app.go(.writers)
+        app.open(verse: verse("Gen.22.12", a))
+        app.depth = .simple
+        app.goBack()
+        XCTAssertEqual(app.tab, .read)
+    }
+
+    @MainActor func testTheLitKeyGoesBackToTheStart() async throws {
+        let a = try await atlas()
+        let app = model(a, fresh())
+        app.tap(verse("John.3.16", a))
+        app.go(.more)
+        let before = app.again
+        app.go(.more)
+        XCTAssertEqual(app.again, before + 1)
+        app.go(.links)
+        XCTAssertEqual(app.again, before + 1)
+    }
+
+    @MainActor func testAVerseFromAThemeLeadsBackToItsRow() async throws {
+        let a = try await atlas()
+        let app = model(a, fresh())
+        let v = verse("John.3.16", a), there = verse("Ps.136.1", a)
+        app.open(a.place(of: v))
+        app.tap(v)
+        app.go(.more)
+        app.open(verse: there, from: .theme(3), row: ~there)
+        XCTAssertEqual(app.focus, there, "the bar is about the verse that is shown")
+        XCTAssertEqual(app.tab, .read)
+        app.goBack()
+        XCTAssertEqual(app.focus, v)
+        XCTAssertEqual(app.tab, .more)
+        XCTAssertEqual(app.stays[v]?.step, .theme(3))
+        XCTAssertEqual(app.stays[v]?.row, ~there)
+    }
+
+    @MainActor func testTheVerseAndTheWayBackAreKeptBetweenVisits() async throws {
+        let a = try await atlas(), d = fresh()
+        let app = model(a, d)
+        let v = verse("John.3.16", a), there = verse("Rom.5.8", a)
+        app.open(a.place(of: v))
+        app.tap(v)
+        app.go(.links)
+        app.open(verse: there)
+        app.keep()
+        let next = model(a, d)
+        XCTAssertEqual(next.place, a.place(of: there))
+        XCTAssertEqual(next.focus, there)
+        XCTAssertEqual(next.trail, app.trail)
+        next.goBack()
+        XCTAssertEqual(next.focus, v)
+        XCTAssertEqual(next.tab, .links)
+        next.go(.words)
+        next.keep()
+        XCTAssertEqual(model(a, d).tab, .words)
+        next.closeVerse()
+        next.keep()
+        XCTAssertNil(model(a, d).focus)
+        XCTAssertTrue(model(a, d).trail.isEmpty)
+        // Something that is not a verse of its chapter is not taken up.
+        d.set(try JSONEncoder().encode(["here": ["place": ["book": 42, "chapter": 3]]]), forKey: "verse")
+        XCTAssertNil(model(a, d).focus)
+    }
+
+    func testTheVerseBarHoldsOnlyWhatIsThere() async throws {
+        let a = try await atlas()
+        let john = verse("John.3.16", a), none = verse("Matt.17.21", a)
+        func open(_ d: Depth) -> [VerseTab] { VerseItems.order.filter { d >= $0.depth } }
+        let full = VerseCounts(verse: john, links: 23, places: true, words: true, writers: 7)
+        XCTAssertEqual(VerseItems(full, tabs: open(.simple)).tabs, [.read, .links, .places, .more])
+        XCTAssertEqual(VerseItems(full, tabs: open(.study)).tabs, [.read, .links, .places, .words, .more])
+        XCTAssertEqual(VerseItems(full, tabs: open(.deep)).tabs, [.read, .links, .places, .writers, .words, .more])
+        XCTAssertEqual(VerseItems(VerseCounts(verse: none), tabs: open(.deep)).tabs, [.read, .more])
+
+        let counts = await VerseCounts.of(john, tabs: open(.study), in: a)
+        XCTAssertEqual(counts.links, a.links(of: john).count)
+        XCTAssertTrue(counts.words)
+        XCTAssertEqual(counts.writers, 0, "not looked up above its level")
+        let left = await VerseCounts.of(none, tabs: open(.deep), in: a)
+        XCTAssertFalse(left.has(.links) || left.has(.words))
+
+        // Something slow: every key has its place at once and none moves after.
+        var waiting = VerseItems(waitingFor: john, tabs: open(.deep))
+        let tabs = waiting.tabs
+        XCTAssertFalse(waiting.isReady(.links))
+        XCTAssertTrue(waiting.isReady(.read))
+        waiting.counts = VerseCounts(verse: john, links: 23)
+        XCTAssertEqual(waiting.tabs, tabs)
+        XCTAssertTrue(waiting.isReady(.links))
+        XCTAssertFalse(waiting.isReady(.places))
     }
 
     func testLanguagesInPlainWords() async throws {

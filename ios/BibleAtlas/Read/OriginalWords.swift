@@ -123,8 +123,6 @@ struct OriginalWordsPage: View {
             .padding(.bottom, 24)
         }
         .background(Color("Surface"))
-        .navigationTitle("Original words")
-        .navigationBarTitleDisplayMode(.inline)
         .task { words = await OriginalWords.of(verse, in: app.atlas) }
     }
 
@@ -164,34 +162,26 @@ struct WordPage: View {
 
     var body: some View {
         let l = app.atlas.lemmas
-        ScrollView {
-            LazyVStack(alignment: .leading, spacing: 0) {
-                Text(l.word[root]).font(.largeTitle).fontDesign(.serif).foregroundStyle(Color("Ink"))
-                    .accessibilityAddTraits(.isHeader)
-                Text([OriginalWords.aloud(l.translit[root]), app.atlas.language(ofRoot: root)].filter { !$0.isEmpty }.joined(separator: " · "))
-                    .font(.subheadline).foregroundStyle(Color("Muted"))
-                    .padding(.top, 2)
-                Text(OriginalWords.meaning(root, app.atlas)).font(.title3).foregroundStyle(Color("Ink"))
-                    .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 10)
-                if !verses.isEmpty {
-                    Heading(OriginalWords.tally(times: app.atlas.times(ofRoot: root), verses: verses.count, others: others)).padding(.top, 20)
-                    if others > 0 {
-                        Text("The same word is used \(others == 1 ? "once more" : "\(others.formatted()) more times") in another sense, or for another person or place.")
-                            .font(.footnote).foregroundStyle(Color("Muted"))
-                            .fixedSize(horizontal: false, vertical: true)
-                            .padding(.top, 2)
-                    }
-                    ForEach(verses, id: \.self) { PassageRow(verse: $0) }
+        PassageList(title: "Word", more: "More on this word", address: app.atlas.address(root: root), ready: !verses.isEmpty) {
+            Text(l.word[root]).font(.largeTitle).fontDesign(.serif).foregroundStyle(Color("Ink"))
+                .accessibilityAddTraits(.isHeader)
+            Text([OriginalWords.aloud(l.translit[root]), app.atlas.language(ofRoot: root)].filter { !$0.isEmpty }.joined(separator: " · "))
+                .font(.subheadline).foregroundStyle(Color("Muted"))
+                .padding(.top, 2)
+            Text(OriginalWords.meaning(root, app.atlas)).font(.title3).foregroundStyle(Color("Ink"))
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 10)
+            if !verses.isEmpty {
+                Heading(OriginalWords.tally(times: app.atlas.times(ofRoot: root), verses: verses.count, others: others)).padding(.top, 20)
+                if others > 0 {
+                    Text("The same word is used \(others == 1 ? "once more" : "\(others.formatted()) more times") in another sense, or for another person or place.")
+                        .font(.footnote).foregroundStyle(Color("Muted"))
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 2)
                 }
+                ForEach(verses, id: \.self) { PassageRow(verse: $0, step: .word(root)) }
             }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 24)
         }
-        .background(Color("Surface"))
-        .safeAreaInset(edge: .bottom, spacing: 0) { SiteBar(name: "More on this word", address: app.atlas.address(root: root)) }
-        .navigationTitle("Word")
-        .navigationBarTitleDisplayMode(.inline)
         .task {
             let atlas = app.atlas, root = root
             (verses, others) = await Task.detached(priority: .userInitiated) { (atlas.verses(withRoot: root), atlas.timesInOtherSenses(ofRoot: root)) }.value

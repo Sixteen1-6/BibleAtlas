@@ -4,39 +4,24 @@
 import SwiftUI
 import WebKit
 
-/// The way to the site from a word or a theme, along the bottom as on a verse.
+/// Along the foot of a word or a theme: the way back, and the way to the site.
 struct SiteBar: View {
     let name: String
     let address: URL
     @State private var open = false
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        SiteKey(name: name) { open = true }
-            .padding(.horizontal, 20)
-            .padding(.vertical, 8)
-            .background { Color("Surface").ignoresSafeArea() }
-            .overlay(alignment: .top) { Color("Hairline").frame(height: 1) }
-            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-            .sheet(isPresented: $open) { FullAtlas(name: name, address: address) }
-    }
-}
-
-struct SiteKey: View {
-    let name: String
-    let act: () -> Void
-
-    var body: some View {
-        Button(action: act) {
-            Text(name)
-                .font(.body.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.7)
-                .foregroundStyle(Color.accentColor)
-                .padding(.horizontal, 12)
-                .frame(maxWidth: .infinity, minHeight: 48)
-                .background(Capsule().fill(Color("SurfaceRaised")))
-                .overlay(Capsule().strokeBorder(Color("Hairline")))
-                .contentShape(Capsule())
+        HStack(spacing: 8) {
+            Button("Back") { dismiss() }.buttonStyle(BigKey())
+            Button { open = true } label: { Text(name).frame(maxWidth: .infinity) }.buttonStyle(BigKey())
         }
-        .buttonStyle(.plain)
+        .padding(.horizontal, 20)
+        .padding(.vertical, 8)
+        .background { Color("Surface").ignoresSafeArea() }
+        .overlay(alignment: .top) { Color("Hairline").frame(height: 1) }
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+        .sheet(isPresented: $open) { FullAtlas(name: name, address: address) }
     }
 }
 

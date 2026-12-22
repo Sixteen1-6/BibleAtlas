@@ -17,6 +17,22 @@ final class PageLight {
     /// Until when the reader's own scrolling is left alone.
     @ObservationIgnored var freeUntil = Date.distantPast
     @ObservationIgnored var fade: Task<Void, Never>?
+    /// Where the verse in focus is on the screen, and what of the page the bars leave clear.
+    @ObservationIgnored var focused = CGRect.null
+    @ObservationIgnored var clear = CGRect.null
+    /// Where the reader left the page: its first verse, and whether the one in focus was in view.
+    /// The phone turning on its side moves both, so they are only taken when it is still.
+    @ObservationIgnored var rest: (top: Int, lit: Bool)?
+    /// The phone was turned and nothing has moved the page since: `rest` stands, even where
+    /// the end of a chapter keeps its verse from the top.
+    @ObservationIgnored var held = false
+    /// From an arrival until the page is touched. The rows above were never drawn, and when
+    /// VoiceOver has them measured the page can lose its place: it is put back, once.
+    @ObservationIgnored var guarded = false
+    @ObservationIgnored var measured = Date.distantPast
+    @ObservationIgnored var settling: Task<Void, Never>?
+    /// While the page is put back after a turn of the phone.
+    @ObservationIgnored var turning: Task<Void, Never>?
 }
 
 /// The books last on the page, at hand without waiting, so that turning a
@@ -70,13 +86,18 @@ struct ChapterPage: View {
             }
             .onScrollTargetVisibilityChange(idType: Int.self, threshold: 0.9) { seen in
                 light.inView = seen
-                if let first = seen.min() {
-                    light.top = first
-                    if app.place == place { app.top = first }
-                }
+                if light.turning == nil { settle() }
+            }
+            .onScrollGeometryChange(for: Extent.self) { Extent(y: $0.contentOffset.y, height: $0.contentSize.height, room: $0.containerSize.height) } action: { old, new in
+                if old.height != new.height { light.measured = .now }
+                guard light.guarded, abs(new.y - old.y) > new.room, light.measured > .now - 0.1 else { return }
+                light.guarded = false
+                turned(proxy, UnitPoint(x: 0.5, y: 0.2))
             }
             .onScrollPhaseChange { was, phase in
-                if phase == .idle, app.place == place { app.keepTop() }
+                if phase != .idle { light.guarded = false }
+                if phase == .interacting || phase == .animating, light.turning == nil { light.held = false }
+                if phase == .idle, app.place == place { app.keep() }
                 // The wait is counted from when the finger and the page have come to rest.
                 if phase == .interacting || phase == .decelerating {
                     light.freeUntil = .distantFuture
@@ -84,7 +105,7 @@ struct ChapterPage: View {
                     light.freeUntil = .now + 8
                 }
             }
-            .background { Guide(place: place, range: range, light: light, ready: rows != nil || plain, proxy: proxy) { heard = $0 } }
+            .background { Guide(place: place, range: range, light: light, ready: rows != nil || plain, proxy: proxy) { heard = $0 } rested: { settle() } turned: { turned(proxy, $0) } }
         }
         .background(Color("Page"))
         .task {
@@ -95,6 +116,47 @@ struct ChapterPage: View {
             for step in [1, -1] {
                 if let next = atlas.chapter(place, step: step), next.book != place.book { _ = try? await Self.load(next.book, atlas) }
             }
+        }
+    }
+
+    private struct Extent: Equatable {
+        let y: CGFloat, height: CGFloat, room: CGFloat
+    }
+
+    private func settle() {
+        guard let first = light.held ? light.rest?.top : light.inView.min() else { return }
+        light.top = first
+        if app.place == place { app.top = first }
+        light.settling?.cancel()
+        light.settling = Task {
+            try? await Task.sleep(for: .milliseconds(250))
+            if !Task.isCancelled, !light.held { light.rest = (first, app.focus.map(light.inView.contains) ?? false) }
+        }
+    }
+
+    /// The phone was turned, or unfolded: every line is set anew, and the page would be
+    /// somewhere else. It goes back to the verse in focus, else to the one at its top.
+    private func turned(_ proxy: ScrollViewProxy, _ spot: UnitPoint) {
+        light.settling?.cancel()
+        guard let rest = light.rest, app.arrival == nil else { return }
+        let lit = rest.lit ? app.focus : nil
+        // At its start the page stays there, under its title.
+        guard lit != nil || rest.top != atlas.verses(in: place).lowerBound else { return }
+        light.held = true
+        light.turning?.cancel()
+        light.turning = Task {
+            for wait in [0, 60, 200, 300] {
+                try? await Task.sleep(for: .milliseconds(wait))
+                if Task.isCancelled { return }
+                // A finger on the page has it.
+                if light.freeUntil == .distantFuture { light.held = false; break }
+                proxy.scrollTo(lit ?? rest.top, anchor: lit == nil ? .top : spot)
+            }
+            try? await Task.sleep(for: .milliseconds(60))
+            if Task.isCancelled { return }
+            light.turning = nil
+            settle()
+            if app.place == place { app.keep() }
         }
     }
 
@@ -125,7 +187,7 @@ private struct ChapterHead: View {
                 Text("Berean Standard Bible").font(.footnote).foregroundStyle(Color("Muted"))
                 // Nothing else on the page says so. Gone for good once one was tapped.
                 if hint {
-                    Text("Tap a verse to see what it is linked to.").font(.subheadline).foregroundStyle(Color("Muted")).padding(.top, 8)
+                    Text("Tap a verse for its links, its places and more.").font(.subheadline).foregroundStyle(Color("Muted")).padding(.top, 8)
                 }
             }
             if !isLargeType { Spacer(minLength: 0) }
@@ -197,15 +259,17 @@ struct VerseRow: View {
         .background { VerseGlow(verse: verse, light: light) }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Verse \(number). \(english.isEmpty ? omittedVerse : english)")
-        .accessibilityHint("Opens its links, themes and original words")
+        .accessibilityHint("Shows its links, places and more along the bottom")
         .accessibilityAddTraits(.isButton)
+        .modifier(InFocus(verse: verse))
         .accessibilityAction(.default, open)
     }
 
     static let tapped = "tappedVerse"
 
     private func open() {
-        app.sheet = .verse(verse)
+        app.tap(verse)
+        if app.focus == verse { AccessibilityNotification.Announcement("Links and more are along the bottom").post() }
         if !UserDefaults.standard.bool(forKey: Self.tapped) { UserDefaults.standard.set(true, forKey: Self.tapped) }
     }
 
@@ -225,6 +289,13 @@ struct VerseRow: View {
             VerseLines(lines: setLines(english, lines))
         }
     }
+}
+
+/// Says that a verse is the one in focus. By itself, so that a tap draws no words again.
+private struct InFocus: ViewModifier {
+    let verse: Int
+    @Environment(AppModel.self) private var app
+    func body(content: Content) -> some View { content.accessibilityAddTraits(app.focus == verse ? .isSelected : []) }
 }
 
 /// Poetry in the BSB's own lines: one set a step in, a refrain such as "Selah"
@@ -257,12 +328,19 @@ private struct VerseGlow: View {
     @Environment(\.accessibilityReduceMotion) private var still
 
     var body: some View {
-        let lit = light.arrived == verse || light.said == verse || app.sheet == .verse(verse)
+        let focused = app.focus == verse
+        let lit = light.arrived == verse || light.said == verse || focused
         RoundedRectangle(cornerRadius: 10)
             .fill(Color("AccentSoft"))
             .padding(.horizontal, -10)
             .opacity(lit ? 1 : 0)
-            .animation(still ? nil : .easeInOut(duration: 0.35), value: lit)
+            .animation(still ? nil : .easeInOut(duration: focused ? 0.15 : 0.35), value: lit)
+            .background {
+                // Only the one in focus is followed as the page scrolls.
+                if focused {
+                    Color.clear.onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { light.focused = $0 }
+                }
+            }
     }
 }
 
@@ -275,6 +353,9 @@ private struct Guide: View {
     let ready: Bool
     let proxy: ScrollViewProxy
     let focus: (Int) -> Void
+    let rested: () -> Void
+    /// The page has another width.
+    let turned: (UnitPoint) -> Void
     @Environment(AppModel.self) private var app
     @Environment(Player.self) private var player
     @Environment(\.accessibilityReduceMotion) private var still
@@ -304,6 +385,17 @@ private struct Guide: View {
             .onChange(of: Arrival(at: arrival, ready: ready), initial: true) { _, now in
                 if now.ready, let a = now.at { arrive(a) }
             }
+            // The scroll view's own frame ends where the bars begin.
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { old, new in
+                light.clear = new
+                if !old.isEmpty, !new.isEmpty, old.width != new.width { turned(spot(0.2)) }
+            }
+            .onChange(of: app.focus) { _, v in
+                light.focused = .null
+                light.held = false
+                rested()
+                if let v, range.contains(v) { uncover(v) }
+            }
             // A page swiped to may have been in place, and scrolled, before.
             .onChange(of: app.place == place) { _, here in
                 if here, let top = light.top { app.top = top }
@@ -317,6 +409,8 @@ private struct Guide: View {
     private func arrive(_ a: AppModel.Arrival) {
         let v = a.verse
         light.freeUntil = .now + 8
+        light.held = false
+        light.guarded = false
         light.fade?.cancel()
         light.arrived = a.quiet ? nil : v
         light.fade = Task {
@@ -329,13 +423,31 @@ private struct Guide: View {
                 proxy.scrollTo(v, anchor: a.quiet ? .top : spot(0.2))
             }
             app.arrived(at: a)
+            light.guarded = true
             focus(v)
             try? await Task.sleep(for: .seconds(2.6))
             if !Task.isCancelled { light.arrived = nil }
         }
     }
 
+    /// Move the page only if the bar, or the top of the screen, hides part of the verse.
+    private func uncover(_ v: Int) {
+        Task {
+            // Once the verse's bar is in, and its row above it.
+            try? await Task.sleep(for: .milliseconds(350))
+            guard app.focus == v, app.arrival == nil, !light.clear.isNull else { return }
+            let row = light.focused, clear = light.clear
+            // Too far off to be drawn: the way back to a verse the page had left.
+            if row.isNull { return proxy.scrollTo(v, anchor: spot(0.2)) }
+            guard row.maxY > clear.maxY || row.minY < clear.minY else { return }
+            let anchor: UnitPoint = row.height > clear.height * 0.9 || row.minY < clear.minY ? .top : UnitPoint(x: 0.5, y: 0.97)
+            withAnimation(still ? nil : .easeInOut(duration: 0.3)) { proxy.scrollTo(v, anchor: anchor) }
+        }
+    }
+
     private func follow(_ v: Int) {
+        // The page holds still under a verse the reader is looking into.
+        guard app.focus == nil else { return }
         guard Date.now >= light.freeUntil else { return }
         // A chapter that has only just come up starts with its title in view.
         if v == range.lowerBound, light.inView.isEmpty { return }

@@ -1,121 +1,111 @@
-// A verse and what it is joined to. Every step inside keeps a way back.
+// The steps inside a verse's screens: a word or a theme, and the verses that hold it.
 
 import SwiftUI
 
 enum VerseStep: Hashable {
-    case verse(Int)
     case theme(Int)
-    case words(Int)
     case word(Int)
 }
 
-struct VerseSheet: View {
+/// A verse's screen with steps inside it. The way back is at the foot of each, and
+/// the key that is lit in the bar goes back to the start.
+struct VerseSteps<Start: View>: View {
     let verse: Int
+    let tab: VerseTab
+    @ViewBuilder let start: Start
     @Environment(AppModel.self) private var app
     @State private var path: [VerseStep] = []
 
     var body: some View {
-        NavigationStack(path: $path) {
-            VersePage(verse: verse, isFirst: true)
-                .toolbar { done }
-                .navigationDestination(for: VerseStep.self) { step in
-                    Group {
-                        switch step {
-                        case .verse(let v): VersePage(verse: v, isFirst: false)
-                        case .theme(let j): ThemePage(theme: j)
-                        case .words(let v): OriginalWordsPage(verse: v)
-                        case .word(let r): WordPage(root: r)
+        GeometryReader { g in
+            let end = AboveBar(end: g.frame(in: .global).maxY)
+            NavigationStack(path: $path) {
+                start
+                    .modifier(end)
+                    .toolbar(.hidden, for: .navigationBar)
+                    .navigationDestination(for: VerseStep.self) { step in
+                        Group {
+                            switch step {
+                            case .theme(let j): ThemePage(theme: j)
+                            case .word(let r): WordPage(root: r)
+                            }
                         }
+                        .modifier(end)
                     }
-                    .toolbar { done }
-                }
+            }
         }
-        // Another verse in the same sheet starts over.
-        .onChange(of: verse) { path = [] }
-        .id(verse)
-        .presentationDetents([.medium, .large])
-        // A drag moves the list; the handle makes the sheet taller.
-        .presentationContentInteraction(.scrolls)
-        .presentationDragIndicator(.visible)
-        .presentationBackground(Color("Surface"))
-    }
-
-    /// With the phone on its side there is no handle and nothing outside to tap.
-    private var done: some ToolbarContent {
-        ToolbarItem(placement: .confirmationAction) { Button("Done") { app.sheet = nil } }
+        .onChange(of: app.again) { if app.tab == tab { path = [] } }
+        // Back from a verse that was followed from a list: the list is open where it was.
+        .onAppear {
+            guard let step = app.stays[verse]?.step, app.tab == tab else { return }
+            app.stays[verse]?.step = nil
+            withTransaction(\.disablesAnimations, true) { path = [step] }
+        }
     }
 }
 
-private struct VersePage: View {
-    let verse: Int
-    /// The verse that was tapped on the page, which needs no way to its chapter.
-    let isFirst: Bool
-    @Environment(AppModel.self) private var app
-    @State private var facts: VerseFacts?
-    @State private var words: [OriginalWord] = []
-    @State private var lines: [PoetryLine] = []
-    @State private var all = false
-    @State private var atlasOpen = false
+/// A stack reaches under the bar and tells its pages of the phone's own edge only, so
+/// each finds for itself how much of it the bar covers.
+private struct AboveBar: ViewModifier {
+    /// Where the bar begins.
+    let end: CGFloat
+    @State private var foot: CGFloat = 0
 
-    /// How many links show before the rest are asked for, as on the site.
-    private static let few = 5
-    private var atlas: Atlas { app.atlas }
+    func body(content: Content) -> some View {
+        content
+            .safeAreaPadding(.bottom, max(0, foot - end))
+            .background { Color.clear.onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).maxY } action: { foot = $0 } }
+    }
+}
+
+/// What a word or a theme is, over the verses that hold it.
+struct PassageList<Content: View>: View {
+    let title: String
+    /// The name and the address of the site's own page on it.
+    let more: String, address: URL
+    /// Whether every row is there to be gone back to.
+    let ready: Bool
+    @ViewBuilder let content: Content
+    @Environment(AppModel.self) private var app
 
     var body: some View {
-        ScrollView {
-            LazyVStack(alignment: .leading, spacing: 0) {
-                let text = atlas.bsb[verse]
-                Group {
-                    if lines.first?.kind != .title {
-                        Text(text.isEmpty ? omittedVerse : text)
-                            .scripture(scale: 0.95)
-                            .foregroundStyle(Color(text.isEmpty ? "Muted" : "Ink"))
-                    } else {
-                        // Set apart as on the page, so that a psalm's title does not read as its first words.
-                        VerseLines(lines: setLines(text, lines), scale: 0.95)
+        ScrollViewReader { proxy in
+            ScrollView {
+                LazyVStack(alignment: .leading, spacing: 0) { content }
+                    .padding(.horizontal, 20)
+                    .padding(.bottom, 24)
+            }
+            .onChange(of: ready, initial: true) {
+                guard ready, let v = app.focus, let row = app.stays[v]?.row else { return }
+                app.stays[v]?.row = nil
+                Task {
+                    // The heights above are guesses until they are drawn, so it goes there more than once.
+                    for wait in [0, 60, 200] {
+                        try? await Task.sleep(for: .milliseconds(wait))
+                        proxy.scrollTo(row, anchor: .center)
                     }
-                }
-                    .textSelection(.enabled)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 4)
-                    .padding(.bottom, 12)
-                if !isFirst {
-                    Button { app.open(verse: verse) } label: {
-                        Label("Read it in \(atlas.title(atlas.place(of: verse)))", systemImage: "book")
-                            .font(.body.weight(.medium)).foregroundStyle(Color("LinkBlue"))
-                    }
-                    .buttonStyle(RowStyle())
-                }
-                if let facts {
-                    if !facts.themes.isEmpty { themes(facts.themes) }
-                    if !words.isEmpty { originalWords }
-                    if !facts.links.isEmpty { links(facts.links) }
                 }
             }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 20)
         }
         .background(Color("Surface"))
-        .safeAreaInset(edge: .bottom, spacing: 0) { actions }
-        .navigationTitle(atlas.label(verse))
+        .safeAreaInset(edge: .bottom, spacing: 0) { SiteBar(name: more, address: address) }
+        .navigationTitle(title)
         .navigationBarTitleDisplayMode(.inline)
-        .task(id: verse) {
-            async let found = VerseFacts.of(verse, in: atlas)
-            let p = atlas.place(of: verse)
-            lines = (try? await TextStore.shared.book(atlas.books[p.book].osis))?.chapters[p.chapter - 1][atlas.number(of: verse) - 1].lines ?? []
-            words = await OriginalWords.of(verse, in: atlas)
-            facts = await found
-        }
-        .sheet(isPresented: $atlasOpen) { FullAtlas(name: "Notes and maps", address: atlas.address(verse)) }
     }
+}
 
-    private func themes(_ list: [Int]) -> some View {
+/// A verse's themes, each a key to the verses that share it.
+struct ThemeKeys: View {
+    let themes: [Int]
+    @Environment(AppModel.self) private var app
+
+    var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Heading("Themes")
             Flow(spacing: 8) {
-                ForEach(list, id: \.self) { j in
+                ForEach(themes, id: \.self) { j in
                     NavigationLink(value: VerseStep.theme(j)) {
-                        Text(atlas.themes[j].name)
+                        Text(app.atlas.themes[j].name)
                             .font(.subheadline.weight(.medium))
                             .foregroundStyle(Color("Ink"))
                             .padding(.horizontal, 14)
@@ -127,63 +117,10 @@ private struct VersePage: View {
                 }
             }
         }
-        .padding(.bottom, 10)
-    }
-
-    private var originalWords: some View {
-        NavigationLink(value: VerseStep.words(verse)) {
-            HStack {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Original words").font(.body.weight(.medium)).foregroundStyle(Color("Ink"))
-                    Text("The \(OriginalWords.language(words, atlas, verse)), word by word").font(.footnote).foregroundStyle(Color("Muted"))
-                }
-                Spacer()
-                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Color("Muted"))
-            }
-            .padding(.vertical, 8)
-        }
-        .buttonStyle(RowStyle())
-        .overlay(alignment: .top) { Color("Hairline").frame(height: 1) }
-        .overlay(alignment: .bottom) { Color("Hairline").frame(height: 1) }
-        .accessibilityElement(children: .combine)
-    }
-
-    @ViewBuilder private func links(_ list: [Link]) -> some View {
-        Heading("Linked passages").padding(.top, 14)
-        Text("Chosen by readers of the Bible, strongest first.").font(.footnote).foregroundStyle(Color("Muted")).padding(.top, 2)
-        ForEach(all ? list : Array(list.prefix(Self.few))) { l in
-            PassageRow(verse: l.verse, span: l.span)
-        }
-        if !all, list.count > Self.few {
-            Button { all = true } label: {
-                Text("Show all \(list.count.formatted())").font(.body.weight(.medium)).foregroundStyle(Color("LinkBlue"))
-            }
-            .buttonStyle(RowStyle())
-        }
-    }
-
-    private var actions: some View {
-        HStack(spacing: 4) {
-            SiteKey(name: "Notes and maps") { atlasOpen = true }
-            .accessibilityHint("Study notes, places and more on this verse, from everyversemap.com")
-            if !atlas.bsb[verse].isEmpty {
-                CopyKey(text: atlas.quotation(verse))
-                ShareLink(item: atlas.quotation(verse)) {
-                    Image(systemName: "square.and.arrow.up").font(.title3).frame(width: 48, height: 48).contentShape(Rectangle())
-                }
-                .accessibilityLabel("Share")
-            }
-        }
-        .padding(.leading, 20)
-        .padding(.trailing, 12)
-        .padding(.vertical, 8)
-        .background { Color("Surface").ignoresSafeArea() }
-        .overlay(alignment: .top) { Color("Hairline").frame(height: 1) }
-        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
     }
 }
 
-private struct CopyKey: View {
+struct CopyKey: View {
     let text: String
     @State private var copied = 0
     @State private var done = false
@@ -218,17 +155,20 @@ struct Heading: View {
     }
 }
 
-/// A passage with its words; a tap opens it in the sheet.
+/// A verse in the list of a word or a theme. A tap opens it on its page, where the bar
+/// is about it, and the way back leads to this row.
 struct PassageRow: View {
     let verse: Int
-    var span = 1
+    let step: VerseStep
+    /// Its name in the list, when that is not the verse itself.
+    var row: Int?
     @Environment(AppModel.self) private var app
 
     var body: some View {
-        NavigationLink(value: VerseStep.verse(verse)) {
+        Button { app.open(verse: verse, from: step, row: row ?? verse) } label: {
             VStack(alignment: .leading, spacing: 4) {
-                Text(app.atlas.label(verse, span: span)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
-                Text(app.atlas.words(verse, span: span))
+                Text(app.atlas.label(verse)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
+                Text(app.atlas.words(verse))
                     .scripture(scale: 0.85).foregroundStyle(Color("Ink"))
                     // A psalm's title comes before its first verse, and can fill four lines alone.
                     .lineLimit(app.atlas.startsPsalm(verse) ? 8 : 4)
