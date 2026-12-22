@@ -72,6 +72,39 @@
       "limit": "The BSB does not show the gap. Its one “they” covers both parts: “they looked healthier and better nourished”."
     },
     {
+      "id": "daniel-2-4-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Daniel 2:4",
+      "strength": "some interpreters",
+      "short": "One verb for the language and the words spoken",
+      "about": "The astrologers speak “in Aramaic”, and their words follow at once. The Hebrew verb is “spoke”, which fits the language, though “said” is the usual word before a quotation. The one verb can be read as serving both. From here the words themselves are set down in Aramaic.",
+      "figure": {
+        "name": "Zeugma, or unequal yoke",
+        "ref": "Daniel 2:4",
+        "words": "answered",
+        "means": "“spoke”, which fits “in Aramaic”; the words quoted would usually follow “said”"
+      },
+      "original": {
+        "note": "In Hebrew the verb is vayedabberu, “and they spoke”, where vayomeru, “and they said”, usually stands before a quotation; aramit is “in Aramaic”.",
+        "strong": [
+          "H1696",
+          "H0762"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb for speaking stands here in place of the verb for saying, which as a rule comes before a quotation, because the word Aramaic is added, and that the words which follow are joined to it by zeugma. He adds that the remark refers to the following words being recorded in Aramaic.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 2:4",
+          "quote": "וידבּרוּ for ויּאמרוּ, which as a rule stands before a quotation, is occasioned by the addition of ארמית, and the words which follow are zeugmatically joined to it. ... The remark refers to the circumstance that the following words are recorded in the Aramaic",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-2-16-non-sequence",
       "kind": "figure",
       "form": "non-sequence",
@@ -725,6 +758,41 @@
       ]
     },
     {
+      "id": "daniel-2-48-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Daniel 2:48",
+      "strength": "some interpreters",
+      "short": "One verb may give Daniel two high posts",
+      "about": "The king makes Daniel “ruler over the entire province of Babylon” and chief over its wise men. In Aramaic the one verb means to give rule, which fits the province. The second post can be read as hanging on the same verb, though strictly it needs “made him” supplied before it.",
+      "figure": {
+        "name": "Zeugma, or unequal yoke",
+        "ref": "Daniel 2:48",
+        "words": "made him ruler",
+        "means": "in Aramaic a verb for giving rule, which fits the province; for the second post “made him” can be read as supplied"
+      },
+      "original": {
+        "note": "In Aramaic the verb is hashleteh, he made him ruler; rav signin, chief of the prefects, follows with no verb of its own.",
+        "strong": [
+          "H7981",
+          "H7229",
+          "H5460"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb made Daniel a man of power, ruler over the province of Babylon, and that the words for the second post depend on that verb by zeugma, so that “made him” is to be supplied: president over all the wise men.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 2:48",
+          "quote": "השׁלטהּ, he made him a man of power, ruler over the province of Babylon, i.e., vicegerent, governor of this province. ... The following סגנין ורב depends zeugmatically, however, on השׁלטהּ: and (made him) president over all the wise men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB's “made him” fits both posts, so the English does not show the figure. It lies in the Aramaic verb."
+    },
+    {
       "id": "daniel-3-5-type",
       "kind": "figure",
       "form": "type",
@@ -865,6 +933,52 @@
           "on": "Daniel 3:25",
           "quote": "בר אלהין bar elahin signifies a son of the gods, that is, a Divine person or angel; and so the king calls him in Dan 3:28 : \"God hath sent his Angel, and delivered his servants.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-3-25-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Daniel 3:25",
+      "refs": [
+        "Daniel 3:28",
+        "Exodus 14:19",
+        "Isaiah 63:9"
+      ],
+      "strength": "widely agreed",
+      "short": "The king does not know whom he sees in the fire",
+      "about": "Nebuchadnezzar says the fourth man looks like “a son of the gods”, and means one sent by the gods. The reader has been told of the angel of God who went with Israel and saved them (Exodus 14:19; Isaiah 63:9), and may see the same one here. The king says more than he understands.",
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Daniel 3:25",
+        "words": "a son of the gods",
+        "means": "to the king, one sent by the gods; to the reader, it may be the angel of God who had been with Israel"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): the king utters divine truths unconsciously, meaning one sent by the gods; really it was the messenger of the covenant. Joseph Benson: he can scarcely have known him as the Son of God, yet very probably he was. H. Deane (Ellicott's Commentary): a heathen king speaks; the Angel who was with Israel in the wilderness watched over the people in Babylon.",
+      "limit": "Some see Christ here, before He became man; others, an angel and no more. The king himself soon says that God sent His angel (Daniel 3:28).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Daniel 3:25",
+          "quote": "Unconsciously, like Saul, Caiaphas ( Joh 11:49-52 ), and Pilate, he is made to utter divine truths. ... thus the expression he meant: one sprung from and sent by the gods. Really it was the \"messenger of the covenant,\" who herein gave a prelude to His incarnation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 3:24-25",
+          "quote": "though we can scarce suppose Nebuchadnezzar to have called or known this person to have been the Son of God, the promised Redeemer; yet it is extremely probable ... that he was indeed the Son of God, who often appeared in our nature, in a human form, before he assumed that nature for our salvation; the great angel, or messenger of the covenant",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Daniel 3:25",
+          "quote": "These words, let us remember, are uttered by a heathen king ... Probably Nebuchadnezzar thought that He stood to Jehovah in the same relation that he himself did to Merodach. ... We have no means of ascertaining anything further, and must be content with knowing that the same “Angel of God’s presence” who was with Israel in the wilderness watched over the people in Babylon.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3904,6 +4018,40 @@
           "on": "Daniel 12:1",
           "quote": "But the angel restricts what he had said generally by way of correction. Many professed to belong to the people of God, and every one naturally sprung from the stock of Israel boasted of being the, offspring of divine seed. ... This clause does not mean all Israel after “the flesh,” ... but such as God esteems to be real Israelites according to gratuitous election alone.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-1-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "Daniel 12:1",
+      "strength": "commonly held",
+      "short": "“Your people” means those written in the book",
+      "about": "The angel promises that “your people” will be delivered, and at once says who they are: everyone whose name is found written in the book. The added words fix the name on the true members of God's people. They may be meant to shut out many who only claimed to be His.",
+      "figure": {
+        "name": "Horismos, or definition",
+        "ref": "Daniel 12:1",
+        "words": "everyone whose name is found written in the book",
+        "means": "who “your people” are: the true members of God’s people"
+      },
+      "evidence": "John Calvin says that at the close of the verse the angel gives a definition of the Church, since many professed to be God’s people who were not really so, and restricts his words by a limiting phrase. C. F. Keil (Keil and Delitzsch) says the salvation promised to the people is more particularly defined by these added words: all whom God has ordained to life, the genuine members of His people.",
+      "limit": "Some take the book here to be the list of those whom God will keep alive through that time of distress, not the book of eternal life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 12:1",
+          "quote": "At the close of the verse, the angel presents us with a definition of the Church, as many professed to be God’s people who were not really so. ... As all wished promiscuously to belong to God’s people, the angel restricts his expression by a limiting phrase, all people, says he, who were found written in the book",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 12:1-2",
+          "quote": "The promised salvation of the people (ימּלט) is more particularly defined by the addition to עמך: \"every one who shall be found written in the book,\" sc. of life (see above, p. 813); thus every one whom God has ordained to life, all the genuine members of the people of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

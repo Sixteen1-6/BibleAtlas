@@ -3328,6 +3328,41 @@
       ]
     },
     {
+      "id": "job-10-12-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Job 10:12",
+      "strength": "some interpreters",
+      "short": "One verb may do two jobs: life and loving devotion",
+      "about": "Job tells God, “You have granted me life and loving devotion.” In Hebrew one verb, “done,” goes with both. Strictly it may fit only the loving devotion; life may need its own, “given.” The line can be read in full like this: God gave Job life, and kept it going amid constant proofs of His favor.",
+      "figure": {
+        "name": "Zeugma",
+        "ref": "Job 10:12",
+        "words": "granted me life and loving devotion",
+        "means": "God gave Job life, and sustained that life amid constant proofs of His favor"
+      },
+      "original": {
+        "note": "In Hebrew the one verb is asah, to do or make, and it stands with both words: life and loving devotion You have done with me.",
+        "strong": [
+          "H6213",
+          "H2416",
+          "H2617"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) calls the expression zeugmatic and gives its full sense: God has given Job life, and sustained that life amidst constant proofs of favour. He calls the lines a grateful retrospect, interspersed with painful reflections.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 10:12",
+          "quote": "The expression \"Life and favour (this combination does not occur elsewhere) hast Thou done to me\" is zeugmatic: He has given him life, and sustained that life amidst constant proofs of favour ... This grateful retrospect is interspersed with painful reflections",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB's “granted” goes easily with both words, so the English does not show the figure. The Hebrew verb can also be taken to fit both."
+    },
+    {
       "id": "job-10-21-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -5165,6 +5200,35 @@
       ]
     },
     {
+      "id": "job-18-2-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Job 18:2-4",
+      "strength": "some interpreters",
+      "short": "Bildad may serve Satan’s design without knowing it",
+      "about": "Bildad answers Job with bitter words. The reader has been told that Satan, by God’s leave, struck Job, sure that he would curse God (Job 2:5-7). Bildad shows no sign of knowing this. His harsh speech can be read as adding to Job’s pain, and so serving Satan’s design without his thinking of it.",
+      "refs": [
+        "Job 2:5-7"
+      ],
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Job 18:4",
+        "words": "You who tear yourself in anger",
+        "means": "a bitter word that may add to Job’s affliction and so, unknown to Bildad, serve Satan’s design"
+      },
+      "evidence": "Matthew Henry says Bildad shoots bitter words like arrows against Job, little thinking that, though he was a wise and good man, he was here serving Satan's design in adding to Job's affliction. Among the charges Henry then lists is that of outrageous passion: that Job tears himself in his anger.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Job 18:1-4",
+          "quote": "Bildad here shoots his arrows, even bitter words, against poor Job, little thinking that, though he was a wise and good man, in this instance he was serving Satan's design in adding to Job's affliction. ... He charges him with idle endless talk ... With outrageous passion: He teareth himself in his anger",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-18-3-same",
       "kind": "parallelism",
       "form": "same",
@@ -6758,6 +6822,56 @@
           "source": "keil-delitzsch",
           "on": "Job 22:24-25",
           "quote": "When Job thus casts from him temporal things ... then God himself will be his imperishable treasure ... will be to him instead of it בּצרים, gold as from the mine, in rich abundance. This is what the contrast of the plur. (בצרך without Jod plur. is a false reading) with the sing. implies",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-22-30-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Job 22:30",
+      "strength": "widely agreed",
+      "short": "Eliphaz foretells his own rescue without knowing it",
+      "about": "Eliphaz tells Job that if he returns to God, even a guilty man will be rescued through him. He does not know that he is describing himself. A reader who knows the end of the book does: God is angry with Eliphaz and his two friends, and accepts Job’s prayer for them (Job 42:7-9).",
+      "refs": [
+        "Job 42:7-9"
+      ],
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Job 22:30",
+        "words": "rescuing him through the cleanness of your hands",
+        "means": "what came true for Eliphaz himself, when he and his friends were spared through Job’s prayer"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it irony: Eliphaz unconsciously says what happened at last. Stanley Leathes (Ellicott) says his last word has the significance of a prophecy, for he was pardoned through Job's intercession. Albert Barnes says he did not think of his own case; Franz Delitzsch, that he spoke prophetically, though unconsciously, and would need Job's intercession.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Job 22:30",
+          "quote": "The irony is strikingly exhibited in Eliphaz unconsciously uttering words which exactly answer to what happened at last: he and the other two were \"delivered\" by God accepting the intercession of Job for them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Job 22:30",
+          "quote": "It is remarkable that this, which is the last word of Eliphaz, has in it the significance of a prophecy, for it is exactly thus that the history of Job closes; and Eliphaz himself exemplified his own promise in being indebted to Job for the act of intercession by which he was pardoned, together with his friends",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 22:30",
+          "quote": "The sentiment, also, had a beautiful illustration, though one which Eliphaz did not here think of, in his own case and that of his friends, where this very Job, to whom he was giving this counsel, was directed to intercede for them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 22:30",
+          "quote": "Eliphaz, although unconsciously, in these last words expresses prophetically what will be fulfilled in the issue of the history in Job himself. ... He who now ... preaches penitence to Job ... will be one of the first who need Job's intercession as the servant of God, and whom he is able mediatorially to rescue by the purity of his hands.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

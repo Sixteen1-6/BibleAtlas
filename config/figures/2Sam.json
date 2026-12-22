@@ -1732,6 +1732,40 @@
       ]
     },
     {
+      "id": "2-samuel-9-12-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "2 Samuel 9:12-13",
+      "strength": "some interpreters",
+      "short": "Mephibosheth's name ends one verse, starts the next",
+      "about": "Verse 12 ends by saying that all of Ziba's house served Mephibosheth, and verse 13 opens with his name again: he himself lived in Jerusalem and ate at the king's table. Set last and then first, the name can be read as the word to notice.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "2 Samuel 9:13",
+        "words": "Mephibosheth",
+        "means": "the name that closes verse 12, repeated at the start of this verse, which can be read as stressing it"
+      },
+      "original": {
+        "note": "In Hebrew his name is the very last word of verse 12 and the very first word of verse 13.",
+        "strong": [
+          "H4648"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech Used in the Bible) gives these verses under Anadiplosis, or Like Sentence Endings and Beginnings, with the name closing one sentence and opening the next: all in Ziba's house were servants to Mephibosheth, and so Mephibosheth dwelt in Jerusalem.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 9:12-13",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, pp. 252-253",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/252/mode/1up",
+          "quote": "“All that dwelt in the house of Ziba were servants unto Mephibosheth. So Mephibosheth dwelt in Jerusalem.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-10-2-subsequent-narration",
       "kind": "figure",
       "form": "subsequent-narration",
@@ -1972,6 +2006,87 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/522/mode/1up",
           "quote": "“She will (i.e., did) eat of his own meat, and will drink (i.e., drank) of his own cup, and will lie (i.e., lay) in his bosom, and so she became unto him as a daughter.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-12-3-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "2 Samuel 12:3-4",
+      "strength": "commonly held",
+      "short": "Tender details of the lamb, told to stir pity",
+      "about": "Nathan does not only say a lamb was taken. He tells how the poor man raised it with his children, let it share his food and cup and sleep in his arms, and how the rich man spared his own flocks. Such details can stir pity for the one and anger at the other, and in verse 5 David burned with anger.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "2 Samuel 12:3",
+        "words": "it slept in his arms and was like a daughter to him",
+        "means": "a tender detail of how the lamb was loved, told to stir pity for the poor man"
+      },
+      "refs": [
+        "2 Samuel 12:5"
+      ],
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says the circumstances of the story are contrived to heighten David's pity for the oppressed and his indignation against the oppressor. Robert Jamieson (Jamieson, Fausset and Brown) calls this parable of a pet lamb exquisitely pathetic, and says the king's sympathies had been deeply enlisted and his indignation aroused.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Samuel 12:1",
+          "quote": "The circumstances of the story are exquisitely contrived to heighten the pity of David for the oppressed, and his indignation against the oppressor",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Samuel 12:1-5",
+          "quote": "This exquisitely pathetic parable was founded on a common custom of pastoral people who have pet lambs, which they bring up with their children, and which they address in terms of endearment. ... The sympathies of the king had been deeply enlisted, his indignation aroused",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-12-5-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "2 Samuel 12:5",
+      "strength": "widely agreed",
+      "short": "David condemns a man, not knowing it is himself",
+      "about": "David takes Nathan's story for a real case and says that the rich man deserves to die. The reader has been told in 11:27 that what David did was evil in the LORD's sight, and in 12:1 that the LORD sent Nathan. David does not see that he has judged himself until he hears, “You are that man!”",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "2 Samuel 12:5",
+        "words": "the man who did this deserves to die",
+        "means": "David's sentence on the rich man, which is a sentence on himself, though he does not know it"
+      },
+      "refs": [
+        "2 Samuel 11:27",
+        "2 Samuel 12:1",
+        "2 Samuel 12:7"
+      ],
+      "evidence": "Adam Clarke says the parable was made so that David would unwittingly pass sentence on himself. Matthew Henry says it drew from David a sentence against himself, since he took it for a real case. C. F. Keil (Keil and Delitzsch) says David could not suspect that it referred to him, and so Nathan's words came with all the greater shock.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "2 Samuel 12:1",
+          "quote": "There is nothing in this parable that requires illustration; its bent is evident; and it was construed to make David, unwittingly, pass sentence on himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Samuel 12:1-14",
+          "quote": "By this parable he drew from David a sentence against himself. For David supposing it to be a case in fact, and not doubting the truth of it when he had it from Nathan himself, gave judgment immediately against the offender",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 12:7-8",
+          "quote": "The parable was so selected that David could not suspect that it had reference to him ... With all the greater shock therefore did the words of the prophet, \"Thou art the man,\" come upon the king.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3022,6 +3137,40 @@
           "on": "2 Samuel 19:7",
           "quote": "He confirms his threat with the most solemn oath. If thou go not forth, &c. If thou do not instantly quit thy apartment, appear in public, and treat thy people as they deserve; there will not tarry one with thee this night, &c. Thy subjects will desert thee as one man.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-19-10-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "2 Samuel 19:10-11",
+      "strength": "some interpreters",
+      "short": "“King” ends one verse and begins the next",
+      "about": "The tribes ask why no one speaks of restoring the king. The next verse opens with the same word: the king, David, sends to the priests about his return. Set last and then first, the word “king” can be read as stressed, an emphasis that is easily lost in English.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "2 Samuel 19:10",
+        "words": "the king",
+        "means": "the word that closes this verse and opens the next, which can be read as stressing “king”"
+      },
+      "original": {
+        "note": "In Hebrew verse 10 ends with “the king” (hammelek), and verse 11 begins with “and the king” (vehammelek), before David's name.",
+        "strong": [
+          "H4428"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech Used in the Bible) gives these verses under Anadiplosis, or Like Sentence Endings and Beginnings: the people speak of bringing back the King, and the King David sent to Zadok. He says this emphasis on the word king is lost in the English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 19:10-11",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, p. 253",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/253/mode/1up",
+          "quote": "“Now, therefore, why speak ye not a word of bringing back the King? And the King David sent to Zadok,” etc. This emphasis on the word king is lost in the English.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

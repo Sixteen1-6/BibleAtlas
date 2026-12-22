@@ -1,6 +1,49 @@
 {
   "notes": [
     {
+      "id": "2-chronicles-2-4-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "2 Chronicles 2:4",
+      "strength": "commonly held",
+      "short": "One Hebrew verb, “burning”, serves three things",
+      "about": "Solomon names what the house is for: incense, showbread and burnt offerings. In the Hebrew only one verb, “burning”, is written, and all three hang on it. The bread was to be set out before the LORD, so a verb of its own can be understood; the BSB supplies “displaying” and “making”.",
+      "refs": [
+        "Exodus 25:30"
+      ],
+      "figure": {
+        "name": "Zeugma, or unequal yoke",
+        "ref": "2 Chronicles 2:4",
+        "words": "burning",
+        "means": "in the Hebrew this one verb also takes in the showbread and the burnt offerings, which can be read as needing verbs of their own"
+      },
+      "original": {
+        "note": "In Hebrew the verb הקטיר (haqtir, “to make smoke”) stands once, before the incense. The showbread and the burnt offerings follow with no verb of their own.",
+        "strong": [
+          "H6999"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the clauses after the incense are joined by zeugma to the verb for burning, and that verbs for them are to be supplied: to spread the bread and to offer burnt offerings. C. J. Ball (Ellicott's Commentary) says that in the Hebrew these are loosely connected with the verb rendered to burn, as part of its object, and renders it “offering” for all three.",
+      "limit": "The BSB fills in the missing verbs, so the figure is seen only in the Hebrew. The one Hebrew verb can also be read more broadly, as “offering”, so that it takes in all three.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 2:4",
+          "quote": "The clauses which follow are to be connected by zeugma with להקטיר, i.e., the verbs corresponding to the objects are to be supplied from הקטיר: \"and to spread the continual spreading of bread\" ( Exo 25:30 ), and to offer burnt-offerings, as is prescribed in Num 28 and 29.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Chronicles 2:4",
+          "quote": "In the Hebrew this is loosely connected with the verb rendered to burn, as part of its object: for offering before him incense of spices and a continual pile (of shewbread) and burnt offerings.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-chronicles-2-6-synecdoche",
       "kind": "figure",
       "form": "synecdoche",

@@ -1,6 +1,36 @@
 {
   "notes": [
     {
+      "id": "romans-1-3-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "Romans 1:3",
+      "strength": "some interpreters",
+      "short": "Words that can be read as defining the gospel",
+      "about": "Paul has just named “the gospel of God” (verse 1). The words “regarding His Son” can be read as his definition of it, saying in brief what the gospel holds. On this reading the whole gospel is contained in Christ, so to step away from Him is to step away from the gospel.",
+      "refs": [
+        "Romans 1:1"
+      ],
+      "figure": {
+        "name": "Horismos, or definition",
+        "ref": "Romans 1:3",
+        "words": "regarding His Son",
+        "means": "what may be a brief definition of the gospel: all of it is contained in Christ, God's Son"
+      },
+      "evidence": "John Calvin says that by the words about God's own Son we are taught that the whole gospel is included in Christ, so that whoever removes one step from Christ withdraws himself from the gospel. He calls it a definition of the gospel, by which Paul expresses what is summarily comprehended in it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 1:3",
+          "quote": "Concerning his own Son, etc. — This is a remarkable passage, by which we are taught that the whole gospel is included in Christ, so that if any removes one step from Christ, he withdraws himself from the gospel. ... It is then a definition of the gospel, by which Paul expresses what is summarily comprehended in it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read simply as saying whom the gospel is about, not as a full definition of it."
+    },
+    {
       "id": "romans-1-3-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -2520,6 +2550,33 @@
       ]
     },
     {
+      "id": "romans-3-26-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "Romans 3:26",
+      "strength": "some interpreters",
+      "short": "A line that may define God's righteousness",
+      "about": "Paul says God has now shown His righteousness. The end of the verse can be read as defining that righteousness in two parts: God Himself is just, and He does not keep His riches to Himself but gives righteousness to people. He acted “to justify the one who has faith in Jesus.”",
+      "figure": {
+        "name": "Horismos, or definition",
+        "ref": "Romans 3:26",
+        "words": "to be just and to justify",
+        "means": "what may be the two parts of God's righteousness: He is just Himself, and He gives righteousness to people by faith in Christ"
+      },
+      "evidence": "John Calvin calls these words a definition of the righteousness that was revealed when Christ was given. He says it consists of two parts: the first is that God is just, and the other is the communication of righteousness, since God does not keep His riches laid up in Himself but pours them forth upon men, justifying us by faith in Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 3:26",
+          "quote": "This is a definition of that righteousness which ... was revealed when Christ was given ... it consists of two parts — The first is, that God is just ... the other part refers to the communication of righteousness; for God by no means keeps his riches laid up in himself, but pours them forth upon men. Then the righteousness of God shines in us, whenever he justifies us by faith in Christ",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read simply as God's purpose in what He did (“so as to be just and to justify”), not as a definition."
+    },
+    {
       "id": "romans-3-26-paradox",
       "kind": "figure",
       "form": "paradox",
@@ -3040,6 +3097,51 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "romans-4-17-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Romans 4:17",
+      "strength": "widely agreed",
+      "short": "God's word to Abraham, put in as proof",
+      "about": "Verse 16 ends, “He is the father of us all,” and the thought goes on in this verse: he is our father “in the presence of God.” Between the two Paul puts in what God said to Abraham in Genesis 17:5, which backs up calling him the father of us all.",
+      "refs": [
+        "Romans 4:16",
+        "Genesis 17:5"
+      ],
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Romans 4:17",
+        "words": "I have made you a father of many nations",
+        "means": "God's own words to Abraham, put in to support calling him the father of us all"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the words are quoted to justify calling Abraham the father of us all, and are to be viewed as a parenthesis. John Calvin says Paul meant to prove that the Gentiles share this grace, and puts the testimony of Moses in a parenthesis. W. Sanday (Ellicott's commentary) connects what follows closely with the words before the parenthesis.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 4:17",
+          "quote": "This is quoted to justify his calling Abraham the \"father of us all,\" and is to be viewed as a parenthesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 4:16-17",
+          "quote": "he meant to prove, that the Gentiles were become partakers of this grace, ... for he is said to have been made the father, not of one nation, but of many nations ... Let the testimony of Moses be included in a parenthesis, that this clause, “Who is the father of us all,” may be connected with the other, “before God,” etc.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 4:17",
+          "quote": "These words are to be connected closely with those which precede the parenthesis: “Who stands as the father of us all in the presence of that God in whom he believed.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB prints no brackets here. After the quotation it begins a new sentence and fills in “He is our father”; in Paul's Greek, “in the presence of” follows the quotation at once."
     },
     {
       "id": "romans-4-18-inflections",
@@ -3863,6 +3965,58 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "romans-5-13-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Romans 5:13-17",
+      "strength": "widely agreed",
+      "short": "Five verses put in before the comparison is finished",
+      "about": "Verse 12 begins to compare Adam with Christ (“just as sin entered the world through one man”), but the comparison is completed only in verse 18. The verses between are put in to explain: there was sin even before the law was given, and the cases of Adam and of Christ are not alike in everything.",
+      "refs": [
+        "Romans 5:12",
+        "Romans 5:18"
+      ],
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Romans 5:13",
+        "words": "sin was in the world before the law was given",
+        "means": "the start of the explanation put in between the two halves of the comparison"
+      },
+      "evidence": "Albert Barnes calls verses 13 to 17 a parenthesis thrown in to make explanations and to show how the cases of Adam and Christ differed. David Brown (Jamieson, Fausset and Brown) calls the five verses a digression to illustrate verse 12, and Joseph Benson a parenthesis. John Calvin says the parenthesis at verse 13 anticipates an objection: whether there was any sin before the law.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 5:13-17",
+          "quote": "But the other part of the comparison's deferred to Rom 5:18 . ... The passage in Rom 5:13-17 is therefore to be regarded as a parenthesis thrown in for the purpose of making explanations, and to show how the cases of Adam and of Christ differed from each other.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 5:12-18",
+          "quote": "instead of this, we have a digression, extending to five verses, to illustrate the important statement of Rom 5:12 ; and it is only at Rom 5:18 that the comparison is resumed and finished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 5:12-18",
+          "quote": "Here the apostle compares Christ and Adam together again, as he began to do Rom 5:12 , with which this verse seems to be connected, (all the intermediate verses coming in as a parenthesis,) and he makes the comparison full in both members; which there, by reason of intervening matter, was left off imperfect.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 5:13",
+          "quote": "This parenthesis anticipates an objection: for as there seems to be no transgression without the law, it might have been doubted whether there were before the law any sin: that there was after the law admitted of no doubt.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB prints no brackets here, and its verse 12 can be read as whole in itself, for “just as” is answered there by “so also death was passed on to all men.”"
     },
     {
       "id": "romans-5-14-idiom",
@@ -5342,6 +5496,32 @@
           "quote": "unto sanctification [holiness], an antithesis to; ... of which you are ashamed",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/romans/6.htm",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "romans-7-1-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Romans 7:1",
+      "strength": "some interpreters",
+      "short": "An aside: Paul's readers know the law",
+      "about": "Paul asks whether his readers do not know that the law rules a man only while he lives. The words he puts in, “for I am speaking to those who know the law,” can be read as saying the same as the question: he is sure they know the law too well to doubt this.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Romans 7:1",
+        "words": "for I am speaking to those who know the law",
+        "means": "an aside, which can mean that Paul is sure his readers know the law too well to doubt what he says"
+      },
+      "evidence": "John Calvin calls these words a parenthesis and takes them in the same sense as the question, as though Paul had said he knew they were not so unskilful in the law as to entertain any doubt on the subject.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 7:1",
+          "quote": "(For to those who know the law I speak.) This parenthesis is to be taken in the same sense with the question, as though he had said — that he knew that they were not so unskilful in the law as to entertain any doubt on the subject.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -6839,6 +7019,40 @@
       ]
     },
     {
+      "id": "romans-8-17-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "Romans 8:17",
+      "strength": "some interpreters",
+      "short": "“Heirs” ends one statement and begins the next",
+      "about": "Paul says that God's children are heirs, and his next word is the same word again: “heirs of God and co-heirs with Christ.” Said again at once, “heirs” can be read as the word to weigh, and what follows tells whose heirs they are, and with whom.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "Romans 8:17",
+        "words": "heirs: heirs",
+        "means": "the word that ends one statement begins the next, marking it as the most important word"
+      },
+      "original": {
+        "note": "In Paul's Greek the two words stand side by side: klēronomoi, klēronomoi, heirs, heirs.",
+        "strong": [
+          "G2818"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse, with its repeated heirs, under Anadiplosis, and says that words so repeated are emphasized as the most important in the sentence, which we are to mark and consider.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 8:17",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, pp. 254-255",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/254/mode/1up",
+          "quote": "The words so repeated are thus emphasised as being the most important words in the sentence, which we are to mark and consider in translation and exposition. ... Rom 8:17. -“If children, then heirs: heirs of God, etc.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-8-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -7671,6 +7885,63 @@
           "source": "benson",
           "on": "Romans 9:1-2",
           "quote": "he does not here mention the cause of his grief and anguish, but it is evident from the first verse that the cause was their obduracy, and rejection as a nation, and the many miseries which he foresaw to be coming upon them. By thus declaring his sorrow for the unbelieving Jews",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-9-3-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Romans 9:3",
+      "strength": "widely agreed",
+      "short": "“I could wish”: Paul's love put as a wish",
+      "about": "Paul's love for his own people comes out as a wish, not as a plain statement. He could wish himself cursed and cut off from Christ, if that would save them. It could not be, yet the wish shows how strong his love for them was.",
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Romans 9:3",
+        "words": "I could wish",
+        "means": "Paul's strong love for his people, put as a wish instead of a plain statement"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Euche, a statement put as a prayer from excited feeling. John Calvin says Paul burst into this extreme wish from ardent love; Albert Barnes, that he could desire it if possible, so strong was his love; David Brown (Jamieson, Fausset and Brown), that he expresses his feeling passionately; W. Sanday (Ellicott's Commentary), that the wish was for the impossible.",
+      "limit": "Some read the words as what Paul used to wish before he believed. The writers also differ on what he could wish to bear: one says eternal death, another the bitterest evils, but not being lost forever.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 9:3",
+          "at": "Euche; or, Prayer, p. 920",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/920/mode/1up",
+          "quote": "This figure is a change by which a statement is expressed as a prayer, instead of as a matter of fact. ... Its use arises from and betokens an excited Condition of feeling. ... See Deu 28:67. Isa 64:1-2 (63:19; 64:1). Act 26:29. Rom 9:3.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 9:3",
+          "quote": "there is another word added, anathema, which proves that he speaks not only of temporal but of eternal death ... It was then a proof of the most ardent love, that Paul hesitated not to wish for himself that condemnation which he saw impending over the Jews, in order that he might deliver them. ... his mind being overwhelmed, he burst forth into this extreme wish",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 9:3",
+          "quote": "I could desire; that is, if the thing were possible. ... his present love for them was so strong, that he would, if practicable, save them from the threatened ruin and apostasy. ... he would be willing to suffer the bitterest evils ... This does not mean that Paul would be willing to be damned forever.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 9:3",
+          "quote": "To explain away the wish here expressed, as too strong for any Christian to utter or conceive, some have rendered the opening words, \"I did wish,\" referring it to his former unenlightened state; a sense of the words too tame to be endured ... expressing passionately how he felt his whole being swallowed up in the salvation of his people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 9:3",
+          "quote": "The wish, of course, related to what was really impossible. Still it is a nobly generous impulse",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -8835,6 +9106,40 @@
       ]
     },
     {
+      "id": "romans-10-17-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "Romans 10:17",
+      "strength": "some interpreters",
+      "short": "“Hearing” ends one statement and begins the next",
+      "about": "Paul says that “faith comes by hearing, and hearing by the word of Christ.” The word that closes the first statement opens the second. Said again at once, “hearing” can be read as the word to weigh: faith comes by it, and it comes by the word of Christ.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "Romans 10:17",
+        "words": "hearing, and hearing",
+        "means": "the word that ends one statement begins the next, marking it as the most important word"
+      },
+      "original": {
+        "note": "In Paul's Greek the same word, akoē, hearing, stands in both places.",
+        "strong": [
+          "G0189"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse, with its repeated hearing, under Anadiplosis, and says that words so repeated are emphasized as the most important in the sentence, which we are to mark and consider.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 10:17",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, pp. 254-255",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/254/mode/1up",
+          "quote": "The words so repeated are thus emphasised as being the most important words in the sentence, which we are to mark and consider in translation and exposition. ... Rom 10:17. -“So then, faith cometh by hearing, and hearing by the word of God.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-10-18-prolepsis",
       "kind": "figure",
       "form": "prolepsis",
@@ -9578,6 +9883,44 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/903/mode/1up",
           "quote": "He turns and addresses “ you Gentiles ” in the midst of his revelation concerning the past and future of Israel.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-11-13-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Romans 11:13",
+      "refs": [
+        "Romans 11:12",
+        "Romans 11:14-15"
+      ],
+      "strength": "commonly held",
+      "short": "An aside: Paul on his ministry to the Gentiles",
+      "about": "Paul is telling the Gentiles what Israel's fall and return mean for the world. Here he puts in a word about himself: he is their apostle, and he honors that ministry, hoping (verse 14) to stir his own people and save some of them. Verse 15 then goes back to Israel's rejection and acceptance.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Romans 11:13",
+        "words": "Inasmuch as I am the apostle to the Gentiles, I magnify my ministry",
+        "means": "an aside about Paul's own ministry, put into what he is saying to the Gentiles"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the clause beginning with inasmuch should be read as a parenthesis. Adam Clarke says this verse and the next should be read in a parenthesis, and that Paul dwells on the Gentiles' privileges to stir up his countrymen and save some of them.",
+      "limit": "The BSB prints no brackets here. The writers differ on how far the aside runs: one speaks of the words from “Inasmuch” on, the other of this whole verse and the next.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 11:13",
+          "quote": "The clause beginning with \"inasmuch\" should be read as a parenthesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 11:13-14",
+          "quote": "This and the following verse should be read in a parenthesis. ... he dwells particularly on the greatness of those privileges which the Gentiles had now received, that he might stir up the minds of his countrymen to emulation, and might be the means of saving some of them, as he states in the following verse.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -11278,6 +11621,36 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "romans-15-4-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Romans 15:4",
+      "refs": [
+        "Romans 15:3"
+      ],
+      "strength": "some interpreters",
+      "short": "Can be read as an aside on why Scripture was written",
+      "about": "Paul has just used a line from the Psalms to teach believers not to please themselves. This verse can be read as an aside: prompted by that one line, he turns from his main argument to say that all the Old Testament was written to teach us. Verse 5 then goes on to pray for harmony among them.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Romans 15:4",
+        "words": "everything that was written in the past was written for our instruction",
+        "means": "an aside, prompted by the psalm just quoted, on how all the Old Testament teaches Christians"
+      },
+      "evidence": "Albert Barnes says this is a general observation, prompted by the particular case Paul had just named; that he turned aside from his direct argument to say that all the Old Testament was suited to express Christian duties and doctrine; and that the verse should be read as a parenthesis.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 15:4",
+          "quote": "This is a \"general\" observation which struck the mind of the apostle, from the particular case which he had just specified. He had just made use of a striking passage in the Psalms ... \"all\" the Old Testament was admirably adapted to express Christian duties and doctrine, and he therefore turned aside from his direct argument to express this sentiment. It should be read as a parenthesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB prints no brackets here. The verse begins with “For,” so it can also be read as Paul's reason for quoting the psalm."
     },
     {
       "id": "romans-15-12-antithesis",

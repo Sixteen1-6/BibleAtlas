@@ -1384,6 +1384,44 @@
       ]
     },
     {
+      "id": "numbers-12-3-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Numbers 12:3",
+      "strength": "commonly held",
+      "short": "An aside: why Moses did not defend himself",
+      "about": "Miriam and Aaron have spoken against Moses, and the LORD has heard it (12:2). Before He calls them out (12:4), a sentence is put in about Moses: he was the humblest man on earth. It explains why Moses did nothing to defend himself, and why the LORD took up his cause without any complaint from him.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Numbers 12:3",
+        "words": "a very humble man",
+        "means": "the reason Moses did not defend himself, so that the LORD took up his cause without any complaint from him"
+      },
+      "refs": [
+        "Numbers 12:2",
+        "Numbers 12:4"
+      ],
+      "evidence": "John Calvin says this parenthesis is inserted so that we may see God was not moved by any complaint of Moses. T. E. Espin and J. F. Thrupp (Barnes' Notes) say the words are inserted to explain why Moses took no steps to vindicate himself and why the Lord so promptly intervened.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 12:3",
+          "quote": "This parenthesis is inserted, in order that we might perceive that God was not moved by any complaint of Moses, to be so greatly wroth with Aaron and Miriam.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Numbers 12:3",
+          "quote": "The words are inserted to explain how it was that Moses took no steps to vindicate himself, and why consequently the Lord so promptly intervened.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB prints no brackets here. It gives the verse as a plain sentence of its own."
+    },
+    {
       "id": "numbers-12-7-description-of-order",
       "kind": "figure",
       "form": "description-of-order",
@@ -4883,6 +4921,40 @@
           "at": "Epanadiplosis, or Encircling, pp. 245, 246",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
           "quote": "The Latins called it INCLUSIO, inclusion: either because the first word of the sentence is included at the end, or because of the importance of the matter which is thus included between the two words. ... And Jair, the son of Manasseh, went and took the small towns thereof, and called them Havoth-Jair.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-33-3-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "Numbers 33:3-4",
+      "strength": "some interpreters",
+      "short": "In Hebrew, “the Egyptians” is said twice running",
+      "about": "Israel marches out in full view of all the Egyptians. In Hebrew the next verse opens with the same word: the Egyptians were burying their firstborn. Said twice running, the word can be read as the one to notice. Those who watched Israel go were the people whose firstborn the LORD had struck down.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "Numbers 33:3",
+        "words": "the Egyptians",
+        "means": "the last word of this verse, said again in Hebrew as the first word of the next"
+      },
+      "original": {
+        "note": "In Hebrew verse 3 ends with mitsrayim, “the Egyptians”, and verse 4 begins with the same word, u-mitsrayim, “and the Egyptians”. The BSB runs the two verses together and says “who” there.",
+        "strong": [
+          "H4713"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verses under Anadiplosis; or, Like Sentence Endings and Beginnings, and quotes them with the Egyptians at the end of one sentence and again at the beginning of the next.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 33:3-4",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, p. 252",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/252/mode/1up",
+          "quote": "Israel went out with an high hand in the sight of all the Egyptians. For the Egyptians buried all their firstborn, etc.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }

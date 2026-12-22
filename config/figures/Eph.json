@@ -2442,6 +2442,36 @@
       ]
     },
     {
+      "id": "ephesians-4-31-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Ephesians 4:31",
+      "strength": "some interpreters",
+      "short": "One “Get rid of” for every sin named",
+      "about": "One command, “Get rid of”, covers bitterness, rage, anger, outcry, slander and malice. It can be read as not fitting each of them equally. On this reading the weight falls on the sins themselves, on what believers are not to be, more than on the act of giving them up.",
+      "figure": {
+        "name": "Zeugma",
+        "part": "Joint-Yoke",
+        "ref": "Ephesians 4:31",
+        "words": "Get rid of",
+        "means": "one command joined to every sin named, which on this reading does not fit each equally"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Synezeugmenon, or Joint-Yoke: the one verb is used of all these subjects, though it does not apply equally to each. He says the thing we are not to be is what is important, rather than the act of giving it up.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 4:31",
+          "at": "Synezeugmenon; or, Joint-Yoke, p. 136",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/136/mode/1up",
+          "quote": "Here the one verb “put away,” αἴρω ( airō ), is used of all these various subjects, though it does not apply equally to each ... It is the thing we are not to be, that is important, rather than the act of giving it up.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading of the verb. “Get rid of” can also be taken to fit every sin named here alike."
+    },
+    {
       "id": "ephesians-4-32-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -2654,6 +2684,44 @@
       ]
     },
     {
+      "id": "ephesians-5-9-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Ephesians 5:9",
+      "strength": "commonly held",
+      "short": "“The fruit of the light”: a note on how to walk",
+      "about": "Paul has just told his readers to walk as children of light. He then puts in a note to explain it: “the fruit of the light consists in all goodness, righteousness, and truth.” It points out how children of light are to walk. Verse 10 goes on: “Test and prove what pleases the Lord.”",
+      "refs": [
+        "Ephesians 5:8",
+        "Ephesians 5:10"
+      ],
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Ephesians 5:9",
+        "words": "all goodness, righteousness, and truth",
+        "means": "a note put in to show the way in which children of light are to walk"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the verse parenthetic and explains walking as children of light as walking in all good works and words. John Calvin says this parenthesis is put in to point out the road in which the children of light ought to walk, giving a few parts of a holy life by way of example.",
+      "limit": "The BSB prints no brackets here. On one reading the list is not complete: it gives a few parts of a holy life by way of example.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Ephesians 5:9",
+          "quote": "This verse is parenthetic. Walk as children of light, that is, in all good works and words",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Ephesians 5:9",
+          "quote": "This parenthesis is introduced, to point out the road in which the children of light ought to walk. A complete description is not given, but a few parts of a holy and pious life are introduced by way of example.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-5-9-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2796,6 +2864,43 @@
           "retrieved": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "ephesians-5-17-definition",
+      "kind": "figure",
+      "form": "definition",
+      "ref": "Ephesians 5:17",
+      "strength": "commonly held",
+      "short": "Being wise: “understand what the Lord’s will is”",
+      "about": "Paul has told his readers to walk “not as unwise but as wise.” Here he says what being wise is. In place of being foolish, they are to “understand what the Lord’s will is.” On one reading, this is to know His purpose for us and for the world, and so the true purpose of our life.",
+      "refs": [
+        "Ephesians 5:15"
+      ],
+      "figure": {
+        "name": "Horismos",
+        "ref": "Ephesians 5:17",
+        "words": "understand what the Lord’s will is",
+        "means": "what it is to be wise: to understand the will of the Lord"
+      },
+      "evidence": "John Calvin says Paul defines wisdom here as understanding what the will of the Lord is. Alfred Barry (Ellicott's Commentary) says Paul adds the explanation that to be wise is to understand the Lord's will: to know His purpose towards us and the world, and so the true purpose of our life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Ephesians 5:17",
+          "quote": "And observe, that Paul defines wisdom to be, understanding what the will of the Lord is",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ephesians 5:17",
+          "quote": "By it St. Paul emphasises his previous warning; then he adds the explanation that to be “wise” is to “understand what the will of the Lord is” — to know His purpose towards us and towards the world, and so to know the true purpose of our life.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words are first of all a command, and the verse does not itself say that it is defining a word. “Wise” stands in 5:15, not here."
     },
     {
       "id": "ephesians-5-18-metonymy",
