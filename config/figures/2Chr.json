@@ -50,6 +50,35 @@
       ]
     },
     {
+      "id": "2-chronicles-2-9-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "2 Chronicles 2:9",
+      "strength": "some interpreters",
+      "short": "“Great and wonderful”: wonderfully great",
+      "about": "Solomon asks the king of Tyre for timber, because the temple he is building will be great and wonderful. The two words joined by “and” can be read as one idea: the second tells how great the temple will be, wonderfully great.",
+      "figure": {
+        "name": "Hendiadys",
+        "ref": "2 Chronicles 2:9",
+        "words": "great and wonderful",
+        "means": "one idea: great, and wonderfully great"
+      },
+      "evidence": "Bullinger lists the verse under Hendiadys, where two words are used and one thing is meant. He says that the King James Version sees the figure when it puts wonderful great, and he gives the exact sense as great, and wonderfully great too.",
+      "limit": "The words can also be read simply as two things said of the temple: that it will be great, and that it will be wonderful.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Chronicles 2:9",
+          "at": "Hendiadys, or Two for One: Nouns, p. 660",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/660/mode/1up",
+          "quote": "Here, the A.V. ... sees the figure, and translates it accordingly: “shall be wonderful great.” The exact sense, however, is “shall be great, yes-and wonderfully great too.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "2-chronicles-16-9-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -99,6 +128,50 @@
           "quote": "i.e., for Jahve, who looks forth over all the earth, uses every opportunity wonderfully to succour those who are piously devoted to Him.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-16-14-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "2 Chronicles 16:14",
+      "strength": "commonly held",
+      "short": "Spices and perfumes: spices of many kinds",
+      "about": "King Asa is laid on a bier full of spices and various blended perfumes. The two things joined by “and” can be read as one: spices of many kinds, blended together.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "2 Chronicles 16:14",
+        "words": "spices and various blended perfumes",
+        "means": "one thing: sweet spices of many kinds, blended together"
+      },
+      "original": {
+        "note": "In Hebrew the words are “spices and kinds”: besamim, then the plural of zan, a kind or sort.",
+        "strong": [
+          "H1314",
+          "H2177"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Hendiadys: sweet odours, and those of all manner of kinds. C. F. Keil (Keil and Delitzsch) explains the Hebrew as spices, and those of various kinds, mixed and prepared as an ointment.",
+      "limit": "In English the words can sound like two things, spices and perfumes. Read this way, the perfumes are the same spices, blended.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Chronicles 16:14",
+          "at": "Hendiadys, or Two for One: Nouns, p. 660",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/660/mode/1up",
+          "quote": "“ Sweet odours and divers kinds”: i.e. , sweet odours, yes-and of all manner of kinds.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 16:14",
+          "quote": "And they laid him upon the bed, which had been filled with spices ... and those of various kinds, mixed for an anointing mixture, prepared. ... זנים from זן, kind, species",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -184,6 +257,43 @@
           "on": "2 Chronicles 28:9",
           "quote": "An unbounded rage, which cries to God for vengeance against such bloody men.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-28-10-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "2 Chronicles 28:10",
+      "strength": "commonly held",
+      "short": "Oded's question means: you are guilty too",
+      "about": "Israel's army plans to make slaves of its captives from Judah. The prophet Oded asks the men if they are not guilty before the LORD too. He is not asking to find out. The question says that they surely are, so that they will let the captives go.",
+      "refs": [
+        "2 Chronicles 28:9",
+        "2 Chronicles 28:11"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "2 Chronicles 28:10",
+        "words": "But are you not also guilty before the LORD your God?",
+        "means": "you too are surely guilty before the LORD"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the question is a lively way of expressing assurance about something not at all doubtful: they too have burdened themselves with many sins against the LORD. Matthew Henry says Oded appeals to their own consciences: they are not innocent themselves, but are guilty before God too.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Chronicles 28:10",
+          "quote": "Have you, to regard only you, not also burdened yourselves with many sins against the Lord? The question הלא, is a lively way of expressing assurance as to a matter which is not at all doubtful.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "2 Chronicles 28:6-15",
+          "quote": "He appeals to their own consciences, and to the notorious evidence of the thing. \"Though you are now made the instruments of correcting Judah for sin, yet do not think that you are therefore innocent yourselves; no, you also are guilty before God.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
         }
       ]

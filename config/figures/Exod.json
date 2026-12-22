@@ -72,6 +72,50 @@
       ]
     },
     {
+      "id": "exodus-3-11-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Exodus 3:11",
+      "strength": "widely agreed",
+      "short": "“Who am I” means: I am not fit for this",
+      "about": "Moses is not asking God to tell him who he is. The question is his answer to God's call: he is not fit to face Pharaoh or to bring Israel out of Egypt. God meets that doubt with a promise: “I will surely be with you.”",
+      "refs": [
+        "Exodus 3:10",
+        "Exodus 3:12"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Exodus 3:11",
+        "words": "Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?",
+        "means": "I am not fit to go to Pharaoh or to bring Israel out of Egypt"
+      },
+      "evidence": "John Calvin says Moses answers that he is not sufficient for the task. Matthew Henry says he pleads his own insufficiency, as unworthy of the honor and not equal to the task. George Rawlinson (Ellicott's Commentary) says God replies to what Moses meant, not to what he said: that he was unfit for the mission.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 3:11",
+          "quote": "conscious of his own weakness, he answers that he is not sufficient for it, and therefore refuses the commission. ... This, then, seems to be the excuse of modesty and humility",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 3:11-15",
+          "quote": "He objects his own insufficiency for the service he was called to ... Who am I? He thinks himself unworthy of the honour, and not par negotio—equal to the task.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 3:12",
+          "quote": "An answer addressed not to the thing said, but to the thing meant. Moses meant to urge that he was unfit for the mission. God’s reply is, “Not unfit, since I will be with thee.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-3-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -104,6 +148,39 @@
           "quote": "With the same object he affirms that the whole country flows “with milk and honey,” lest its barrenness should alarm them, because famine had driven their fathers out from thence. ... they need not fear want, because God will abundantly supply them with food, as if the whole of that land were filled with rivers of milk and honey.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-4-14-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Exodus 4:14",
+      "strength": "some interpreters",
+      "short": "A question that means: yes, you have Aaron",
+      "about": "The LORD is not asking for information. The question expects a firm yes: Moses does have a brother who can speak for him. Moses had pleaded that he was “slow of speech and tongue.” Of Aaron the LORD says, “I know that he can speak well.”",
+      "refs": [
+        "Exodus 4:10",
+        "Exodus 4:16"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Negative Affirmation",
+        "ref": "Exodus 4:14",
+        "words": "Is not Aaron the Levite your brother?",
+        "means": "yes, Aaron is your brother, and the LORD knows that he can speak well"
+      },
+      "evidence": "Bullinger lists the words under Erotesis in Negative Affirmation, where the question is put with a not and the answer must be a very emphatic yes. He takes the next words into the question and explains it as God saying that He knows Aaron is eloquent.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 4:14",
+          "at": "Erotesis, In Negative Affirmation, p. 947",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/947/mode/1up",
+          "quote": "Where the question is put in the negative form, and the answer must be in the affirmative, and very emphatically so ... “Is not Aaron the Levite thy brother, whom I know to be eloquent?” (Exo 4:14 ): i.e. , I know that he is so.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -1972,6 +2049,38 @@
           "quote": "The name of Jehovah was in this angel (Exo 23:21), that is to say, Jehovah revealed Himself in him; ... This angel was not a created spirit, therefore, but the manifestation of Jehovah Himself, who went before them in the pillar of cloud and fire, to guide and to defend them",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-28-2-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Exodus 28:2",
+      "strength": "some interpreters",
+      "short": "“Glory and splendor”: one glorious honor",
+      "about": "Aaron's holy garments are made “to give him glory and splendor.” The two words can be read as one idea: a glorious honor for the man set apart as priest. The old Greek translation has here the same pair Peter uses of Jesus, who “received honor and glory from God the Father.”",
+      "refs": [
+        "2 Peter 1:17"
+      ],
+      "figure": {
+        "name": "Hendiadys",
+        "ref": "Exodus 28:2",
+        "words": "glory and splendor",
+        "means": "one thing, not two: a glorious honor given to Aaron as priest"
+      },
+      "evidence": "Bullinger, under Hendiadys, reads honor and glory at 2 Peter 1:17 as one glorious honor. He then says that the same two words, which he gives in Greek, stand here for Aaron's garments, and gives them the same sense. The Greek pair is that of the Septuagint.",
+      "limit": "This is one reading. The two words can also be taken as two separate things, glory and splendor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 28:2",
+          "at": "Hendiadys, or Two for One: Nouns, p. 670",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/670/mode/1up",
+          "quote": "“For he received from God the Father honour and glory”: i.e. , honour, yes-and glorious honour too. ... when Aaron was consecrated to his priestly office ... “thou (Moses) shalt make holy garments for Aaron thy brother, for glory and for beauty.” Here are the same two words, τιμὴ καὶ δόξα ( timee kai doxa ), for honour, yes-and for glorious honour too!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

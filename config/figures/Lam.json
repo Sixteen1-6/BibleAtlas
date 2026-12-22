@@ -50,6 +50,50 @@
       ]
     },
     {
+      "id": "lamentations-1-1-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Lamentations 1:1",
+      "strength": "commonly held",
+      "short": "“How lonely lies the city”: a cry over Jerusalem",
+      "about": "The book opens with a cry, not a calm report: “How lonely lies the city, once so full of people!” Grief and astonishment break out together. God had chosen Jerusalem as His dwelling place, and hardly anyone could have believed that it would ever lie empty.",
+      "refs": [
+        "Lamentations 2:1",
+        "Lamentations 4:1"
+      ],
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Lamentations 1:1",
+        "words": "How lonely lies the city, once so full of people!",
+        "means": "grief and astonishment at Jerusalem's fall, breaking out in a cry"
+      },
+      "original": {
+        "note": "In Hebrew the first word is ekhah, how, a cry of sorrow that also opens Lamentations 2 and 4.",
+        "strong": [
+          "H0349"
+        ]
+      },
+      "evidence": "Calvin says the prophet, filled with amazement, exclaimed “How!” because no one could have thought such a thing would happen. Keil (Keil and Delitzsch) calls the first word an expression of complaint mingled with astonishment.",
+      "limit": "Some take the words as a question asked in pity, or as asking what has brought the city to this.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 1:1",
+          "quote": "The Prophet could not sufficiently express the greatness of the calamity, except by expressing his astonishment. ... It was not, then, without reason that the Prophet exclaimed, How! for no one could have ever thought that such a thing would have happened",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:1",
+          "quote": "איכה is here, as in Lam 2:1 ; Lam 4:1-2 , an expression of complaint mingled with astonishment; so in Jer 48:17 ; Isa 1:21 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -543,6 +587,53 @@
       ]
     },
     {
+      "id": "lamentations-2-20-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Lamentations 2:20",
+      "strength": "widely agreed",
+      "short": "Two questions that cry out over the siege",
+      "about": "Jerusalem asks God whether such things should ever be. The questions are a cry of grief, for it had already happened: starving mothers had eaten their own children, and priests and prophets had been killed in God's house. The horror is laid before Him as a plea for mercy.",
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "Lamentation",
+        "ref": "Lamentations 2:20",
+        "words": "Should women eat their offspring, the infants they have nurtured? Should priests and prophets be killed in the sanctuary of the Lord?",
+        "means": "such things should never happen, yet they have, and the city begs God to look and have mercy"
+      },
+      "refs": [
+        "Lamentations 4:10",
+        "Leviticus 26:29"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Erotesis, questions asked in lamentation. C. F. Keil (Keil and Delitzsch) says it only asks whether such a thing could happen, while implying that it already has, and that God cannot stay inactive at it. John Calvin says the prophet names these horrors to seek God's pardon, and takes the first question to mean that it was by no means right.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:20",
+          "at": "Erotesis, in Lamentation, p. 955",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/955/mode/1up",
+          "quote": "16. In Lamentation ... “Shall the women eat their fruit, and children of a span long? Shall the priest and the prophet be slain in the sanctuary of the Lord?” (Lam 2:20 ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:20",
+          "quote": "In view of such inhuman cruelties and such desecration of His sanctuary, God cannot remain inactive. ... It is merely asked whether something could happen in a certain way, while it is implied that it has actually occurred already.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:20",
+          "quote": "He now mentions some things calculated to produce horror, and thus to obtain pardon from God, Should women eat their own fruit? ... He then says, that it was by no means right, that mothers should eat their own children",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -707,6 +798,58 @@
           "quote": "The Morning is put for a more lengthened period or continuous time ... The Lord’s mercies and compassions are “new every morning”: i.e. , always and continually new.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-37-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Lamentations 3:37",
+      "strength": "widely agreed",
+      "short": "A question whose answer is: no one",
+      "about": "The question expects the answer “no one.” Nothing happens on earth that the Lord has not appointed, and no one can carry out a plan against His will. Its wording may echo what is said of God in the Psalms: “He spoke, and it came to be.”",
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Lamentations 3:37",
+        "words": "Who has spoken and it came to pass, unless the Lord has ordained it?",
+        "means": "no one can make a thing happen by his word unless the Lord has appointed it"
+      },
+      "refs": [
+        "Psalm 33:9",
+        "Lamentations 3:38"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says it is an answer in question form, modelled on Psalm 33:9, and means that nothing takes place that the Lord has not appointed. Matthew Henry and Joseph Benson draw the same truth: men can do nothing apart from God's counsel and providence. John Calvin takes it as a sharp rebuke, asked as of a thing absurd, of those who think God does not govern the world.",
+      "limit": "One cited writer hears it as a rebuke of people who say that things happen without God's command. The point is the same, that nothing is outside His rule. He adds that this does not make God the author of evil.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:37-39",
+          "quote": "Lam 3:37 brings the answer to this question in a lively manner, and likewise in an interrogative form ... The form of the expression is an imitation of Psa 33:9 . ... The meaning is as follows: Nothing takes place on the earth which the Lord has not appointed; no man can give and execute a command against the will of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:37",
+          "quote": "He checks such madness by a sharp rebuke — for the question implies an astonishment, as though the Prophet had said, that it was like a prodigy to find men who imagined that God ... exercised no care over the world ... the Prophet asks as of a thing absurd and extremely disgraceful. ... Thus we see that God is not the author of evils, though nothing happens but by his nod and through his will",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 3:37-41",
+          "quote": "This is here laid down as a great truth ... whatever men's actions are, it is God that overrules them: Who is he that saith, and it cometh to pass (that designs a thing and bring his designs to effect), if the Lord commandeth it not? Men can do nothing but according to the counsel of God, nor have any power or success but what is given them from above.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 3:37-38",
+          "quote": "Or who designs a thing, and brings his designs to effect, when the Lord is against him? ... The sum is: Nothing comes to pass in the world but by the disposal of the divine providence, which is directed by infinite wisdom, justice, and goodness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

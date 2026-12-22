@@ -3,7 +3,7 @@
 For each note: its fields with lengths, its form with Bullinger's definition, the BSB verses, and each cite with the writer
 the cite list names, whether the quotation stands word for word in the pinned copy, and the copy's own words around it.
 Prints every mechanical problem: a quotation not found, a strength that is not the writers' count, a length, an em dash,
-marked words that are not the BSB's. Writes OUTDIR/batches/NN.txt (SIZE notes each) and OUTDIR/index.json."""
+marked words that are not the BSB's, quoted words that are in no verse the note names. Writes OUTDIR/batches/NN.txt (SIZE notes each) and OUTDIR/index.json."""
 import collections, difflib, glob, hashlib, html, json, os, re, sqlite3, sys, unicodedata
 C = os.environ.get('CITED_DIR', 'cited')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'figures-seen'))
@@ -72,6 +72,20 @@ def window(t, a, z, before=650, after=450):
     if len(q) > 1600: q = q[:900] + ' [...] ' + q[-600:]
     return ('…' if a > before else '') + s + ' >>>' + q + '<<< ' + e
 
+def bare(s):
+    """letters and digits only, as the build's normalize() compares words"""
+    return ' '.join(''.join(ch.lower() if ch.isalnum() else ' ' if ch.isspace() or ch in '\u2014\u2013' else '' for ch in s).split())
+
+def unquoted(n):
+    """words a note quotes (four or more) that are not the BSB's in any verse the note names, as the build checks them"""
+    named = [n['ref']] + list(n.get('refs') or []) + [s['ref'] for s in n.get('sides') or []]
+    T = []
+    for r in named:
+        b, c, a, z = W.parse(r); T.append(' ' + bare(' '.join((W.verse(b, c, v) or ('',))[0] for v in range(a, z + 1))) + ' ')
+    fg = n.get('figure') or {}
+    F = [(k, n.get(k)) for k in ('short', 'about', 'evidence', 'limit')] + [('original note', (n.get('original') or {}).get('note')), ('figure means', fg.get('means'))]
+    return [(k, q) for k, s in F if s for q in re.findall('[“"]([^”"]*)[”"]', s) if len(bare(q).split()) >= 4 and not any(' ' + bare(q) + ' ' in t for t in T)]
+
 def main(hn, out, size=10, src=None):
     """src: the folder that holds notes.json, when it is not the hand-off's own insert folder"""
     src = src or f'{H}/{hn}/insert'
@@ -99,6 +113,7 @@ def main(hn, out, size=10, src=None):
                 if '—' in n[k]: P(f'{k} em dash')
         for k in ('refs', 'lines', 'pairs', 'figure', 'sides', 'original'):
             if n.get(k): o.append(f'{k}: {json.dumps(n[k], ensure_ascii=False)}')
+        for k, q in unquoted(n): P(f'{k} quotes words not in the BSB of the verses it names: {q!r}')
         fg = n.get('figure')
         if fg:
             fb, fc, f1, f2 = W.parse(fg['ref'])

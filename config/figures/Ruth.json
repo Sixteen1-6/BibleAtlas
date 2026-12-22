@@ -1,6 +1,80 @@
 {
   "notes": [
     {
+      "id": "ruth-3-1-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Ruth 3:1",
+      "strength": "commonly held",
+      "short": "Naomi's question means she surely will",
+      "about": "Naomi asks, but she is not in doubt about the answer. The question means yes, most certainly: it is her duty to seek a resting place for Ruth. Earlier she had prayed that the LORD would give each of her daughters-in-law rest in the home of a new husband (1:9).",
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "Negative Affirmation",
+        "ref": "Ruth 3:1",
+        "words": "should I not seek a resting place for you",
+        "means": "I certainly should: it is my duty to seek a resting place for you"
+      },
+      "refs": [
+        "Ruth 1:9"
+      ],
+      "original": {
+        "note": "In Hebrew the question opens with ha-lo, “is it not”, which here marks something as admitted or certain.",
+        "strong": [
+          "H3808"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Erotesis among questions put in the negative, whose answer must be a very emphatic yes. C. F. Keil (Keil and Delitzsch) says the Hebrew question expresses general admission or undoubted certainty, and that Naomi means it is her duty to seek rest for Ruth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ruth 3:1",
+          "at": "Erotesis, In Negative Affirmation, p. 947",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/947/mode/1up",
+          "quote": "Where the question is put in the negative form, and the answer must be in the affirmative, and very emphatically so ... “Shall I not seek rest for thee?” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Ruth 3:1",
+          "quote": "the word הלא is here, as usual, an expression of general admission or of undoubted certainty, in the sense of \"Is it not true, I seek for thee? it is my duty to seek for thee.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ruth-3-9-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "Ruth 3:9",
+      "strength": "some interpreters",
+      "short": "Ruth gently asks Boaz to marry her",
+      "about": "Ruth does not say outright that she wants Boaz to marry her. She asks him to spread the corner of his garment over her, for he is a kinsman-redeemer. This can be read as a gentle way of asking him to take her as his wife.",
+      "figure": {
+        "name": "Euphemism",
+        "ref": "Ruth 3:9",
+        "words": "Spread the corner of your garment over me",
+        "means": "take me as your wife"
+      },
+      "evidence": "E. W. Bullinger lists Ruth's request under Euphemismos, where a pleasant expression is used in place of a harsh one, and explains it as asking Boaz to receive her in marriage.",
+      "limit": "This is one reading. The words can also be taken simply as a picture of marriage, not as a softer way of speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ruth 3:9",
+          "at": "Euphemismos, or Euphemy, p. 685",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/685/mode/1up",
+          "quote": "“Spread … thy skirt over thine handmaid”: i.e. , receive me in the way of marriage.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "ruth-4-10-synecdoche",
       "kind": "figure",
       "form": "synecdoche",

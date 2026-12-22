@@ -1,6 +1,43 @@
 {
   "notes": [
     {
+      "id": "1-thessalonians-2-12-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "1 Thessalonians 2:12",
+      "strength": "commonly held",
+      "short": "“Kingdom and glory”: one glorious kingdom",
+      "about": "Paul says God calls believers “into His own kingdom and glory.” The two words joined by “and” can be read as one thing: God's own glorious kingdom. Read this way, the weight may fall on how glorious it is.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "1 Thessalonians 2:12",
+        "words": "kingdom and glory",
+        "means": "one thing: God's own glorious kingdom"
+      },
+      "evidence": "Bullinger lists the verse under Hendiadys and reads the words as God's glorious kingdom, with the emphasis on glorious. Clarke says the words may be a hendiadys and mean his glorious kingdom, though he first explains them one at a time.",
+      "limit": "The words can also be taken as two things: the kingdom as the church now on earth, and the glory as what follows hereafter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 2:12",
+          "at": "Hendiadys, or Two for One: Nouns, p. 668",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/668/mode/1up",
+          "quote": "his kingdom, yes-his glorious kingdom too; or, his glorious kingdom, with emphasis on the word “glorious.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Thessalonians 2:12",
+          "quote": "His Church here, for that is the kingdom of God among men; and his glory hereafter, for that is the state to which the dispensations of grace in his Church lead. The words, how ever, may be a hendiadys, and signify his glorious kingdom.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-4-7-contraries",
       "kind": "figure",
       "form": "contraries",
@@ -48,6 +85,49 @@
           "source": "calvin",
           "on": "1 Thessalonians 4:11",
           "quote": "For nothing is more unseemly than a man that is idle and good for nothing, who profits neither himself nor others, and seems born only to eat and drink. Farther, this labor or system of working extends far, for what he says as to hands is by way of synecdoche; but there can be no doubt that he includes every useful employment of human life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-4-13-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "1 Thessalonians 4:13",
+      "strength": "commonly held",
+      "short": "“Sleep”: a gentle word for dying",
+      "about": "Paul writes to believers who mourn, and speaks of their dead as people asleep. The gentle word may soften the bitterness of death, since sleep is very different from destruction. The dead in Christ will rise (verse 16), so Christians need not grieve as others do who have no hope.",
+      "figure": {
+        "name": "Euphemism",
+        "ref": "1 Thessalonians 4:13",
+        "words": "sleep",
+        "means": "have died: death spoken of gently, as sleep"
+      },
+      "refs": [
+        "1 Thessalonians 4:16"
+      ],
+      "original": {
+        "note": "In Paul's Greek the word is a form of koimaō, to fall asleep: those who are sleeping. The BSB adds “in death” to make the sense plain.",
+        "strong": [
+          "G2837"
+        ]
+      },
+      "evidence": "A. J. Mason (Ellicott) says the image of sleep is drawn from how death looks and is used as a euphemism for it. Calvin says Scripture commonly speaks of the dead as asleep, a term that softens the bitterness of death, since sleep is very different from destruction.",
+      "limit": "The gentle word does not teach that the soul sleeps between death and the resurrection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "1 Thessalonians 4:13",
+          "quote": "The image of sleep is a mere metaphor, drawn from the outward phenomena of death, and is used as an euphemism for death; therefore no doctrine can be deduced with precision from it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Thessalonians 4:13",
+          "quote": "He speaks of the dead as asleep, agreeably to the common practice of Scripture — a term by which the bitterness of death is mitigated, for there is a great difference between sleep and destruction",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
         }

@@ -57,6 +57,53 @@
       ]
     },
     {
+      "id": "romans-1-5-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Romans 1:5",
+      "strength": "widely agreed",
+      "short": "“Grace and apostleship”: the grace to be an apostle",
+      "about": "Paul names two things, “grace and apostleship”, but they can be read as one gift: the grace of being an apostle. So read, he holds the office by God's favor, not by his own worth. Later he writes of “the grace God has given me” to be a minister of Christ to the Gentiles (Romans 15:15-16).",
+      "refs": [
+        "Romans 15:15-16"
+      ],
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "Romans 1:5",
+        "words": "grace and apostleship",
+        "means": "one gift: the grace, or favor, of being made an apostle"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hendiadys and reads it as grace that is apostolic grace. John Calvin calls it a form of speech that means the favor of the apostleship, given wholly by divine favor and not for Paul's worthiness. Adam Clarke says the two words probably mean the same as the apostolical office, and points to Romans 15:15 for this use of grace.",
+      "limit": "Several other writers take the words as two gifts: God's grace to Paul himself, and then the office of an apostle.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 1:5",
+          "at": "Hendiadys, or Two for One: Nouns, p. 666",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/666/mode/1up",
+          "quote": "“By whom we have received grace and apostleship ”: i.e. , grace, yes-and apostolic grace too.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 1:5",
+          "quote": "By mentioning grace and apostleship apart, he adopts a form of speech, which must be understood as meaning, gratuitous apostleship or the favor of the apostleship; by which he means, that it was wholly through divine favor, not through his own worthiness, that he had been chosen for so high an office.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 1:5",
+          "quote": "Probably χαριν και αποστολην, grace and apostleship, mean the same as χαριν της αποστολης, the apostolical office; for so the word χαρις means in Rom 12:3 ; Rom 15:15",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "romans-1-7-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -626,6 +673,100 @@
           "quote": "A “Restest in the law, B and makest thy boast of God, C and knowest His will, D and approvest ... E being instructed out of the law; A ... a guide of the blind, B a light of them which are in darkness, C an instructor of the foolish, D a teacher of babes, E which hast ... In the first series, we have what the Jew considers as to himself. In the second series, how he uses it in relation to others.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-2-27-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Romans 2:27",
+      "strength": "commonly held",
+      "short": "“Written code and circumcision”: an outward rite",
+      "about": "The words name two things, but they can be read as one: literal circumcision, the outward rite alone. A man could bear that mark and still break the law. Verse 29 sets against it the circumcision that is “a matter of the heart, by the Spirit, not by the written code.”",
+      "refs": [
+        "Romans 2:29"
+      ],
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "Romans 2:27",
+        "words": "written code and circumcision",
+        "means": "one thing: literal circumcision, the outward rite itself"
+      },
+      "original": {
+        "note": "In Paul's Greek “written code” is a single word, gramma, which means letter. Letter and circumcision together can mean circumcision to the letter, or literal circumcision.",
+        "strong": [
+          "G1121",
+          "G4061"
+        ]
+      },
+      "evidence": "E. W. Bullinger notes the figure Hendiadys here and translates the two nouns as literal circumcision. John Calvin says the construction means a literal circumcision, and that those who had this outward rite still neglected the spiritual worship of God.",
+      "limit": "Others take the words as two things the man has: the written law and the mark of circumcision.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 2:27",
+          "at": "Ellipsis: The Omission of Other Connected Words, p. 23",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/23/mode/1up",
+          "quote": "Here we have, first, to note the figure of Hendiadys ... “letter and circumcision” and translate it literal circumcision",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 2:27",
+          "quote": "By the letter and circumcision, etc. A construction which means a literal circumcision. He does not mean that they violated the law, because they had the literal circumcision; but because they continued, though they had the outward rite, to neglect the spiritual worship of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-3-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Romans 3:3",
+      "strength": "widely agreed",
+      "short": "Can unbelief undo God's faithfulness? No",
+      "about": "Paul asks if the lack of faith of some could nullify God's faithfulness. He asks it not to learn the answer but to make his point, for the answer is no. The next verse says so: “Certainly not! Let God be true and every man a liar.” God keeps His promises even when some do not believe.",
+      "refs": [
+        "Romans 3:4"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "In Affirmative Negation",
+        "ref": "Romans 3:3",
+        "words": "Will their lack of faith nullify God’s faithfulness?",
+        "means": "No: the unbelief of some cannot undo God's faithfulness to His promises"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Erotesis in affirmative negation, a question whose unspoken answer is an emphatic no. W. Sanday (Ellicott's Commentary) answers that the unbelief of some has no power to shake God's eternal promises. John Calvin says Paul asks this to meet an objection, and answers that God's truth cannot lose its stability through man's wickedness.",
+      "limit": "Some hear the question as the objection of a Jew, which Paul then answers in verse 4.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:3",
+          "at": "Erotesis, In Affirmative Negation, pp. 949-950",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/950/mode/1up",
+          "quote": "where the question is put in the affirmative, and the answer to be supplied by the mind is a very emphatic negative. ... “What if some did not believe? Shall their unbelief make the faith of God without effect?” (Rom 3:3 ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 3:3",
+          "quote": "If some rejected the faith, shall their rejection make void or defeat the faithfulness of God? ... But granting that there were some who did not believe this fact would have no power to shake the eternal promises of God.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 3:3",
+          "quote": "he now, anticipating an objection, again asks what opinion was to be formed of it. ... To this he answers, that it cannot be that the truth of God should lose its stability through man’s wickedness.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -1614,6 +1755,53 @@
       ]
     },
     {
+      "id": "romans-7-24-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Romans 7:24",
+      "strength": "widely agreed",
+      "short": "A question that is really a cry for rescue",
+      "about": "Paul asks who will rescue him, but not because he is unsure who the rescuer is. The question is the cry of someone worn down by the fight with sin and longing to be set free. It leads straight into the thanks of the next verse: “Thanks be to God, through Jesus Christ our Lord!”",
+      "refs": [
+        "Romans 7:25"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "In Wishes",
+        "ref": "Romans 7:24",
+        "words": "Who will rescue me from this body of death?",
+        "means": "a longing to be set free, not a doubt about who can do it"
+      },
+      "evidence": "E. W. Bullinger lists the question under Erotesis, In Wishes. John Calvin says Paul does not ask as one in doubt, but as one panting for help. David Brown (Jamieson, Fausset and Brown) says the question does not mean he did not know the way of relief; it only prepares for the thanks that follow.",
+      "limit": "The writers cited here hear a believer speaking. Others think Paul gives voice to a man still under the law, before he knew Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 7:24",
+          "at": "Erotesis, In Wishes, p. 952",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/952/mode/1up",
+          "quote": "In Wishes ... “Who shall deliver me from this body of death?” ... By these figures is this height of Christian experience emphasised",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 7:24",
+          "quote": "But he asks not by whom he was to be delivered, as one in doubt, like unbelievers, who understand not that there is but one real deliverer: but it is the voice of one panting and almost fainting, because he does not find immediate help, as he longs for.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 7:24",
+          "quote": "Nor does the question imply ignorance of the way of relief at the time referred to. It was designed only to prepare the way for that outburst of thankfulness for the divinely provided remedy which immediately follows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "romans-8-2-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2180,6 +2368,54 @@
       ]
     },
     {
+      "id": "romans-10-6-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Romans 10:6",
+      "strength": "widely agreed",
+      "short": "A question that voices a doubting heart",
+      "about": "“Who will ascend into heaven?” is not a real search for someone to make the climb. It gives voice to a heart that doubts salvation can be had. The righteousness that comes by faith says not to ask it, for the answer is close at hand: “The word is near you.”",
+      "refs": [
+        "Romans 10:7-8",
+        "Deuteronomy 30:12-14"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "In Doubts",
+        "ref": "Romans 10:6",
+        "words": "Who will ascend into heaven?",
+        "means": "the doubt of a heart that asks whether salvation can be had"
+      },
+      "evidence": "E. W. Bullinger lists the question under Erotesis, In Doubts, and says these doubts are removed only by a righteousness God gives. John Calvin says the words amount to doubting whether eternal life remains for us, a doubt faith takes away. David Brown (Jamieson, Fausset and Brown) hears a person sighing that his case is hopeless.",
+      "limit": "The writers describe the doubt in different ways: despair of ever being made right with God, or doubt whether the life of heaven is really ours.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 10:6-7",
+          "at": "Erotesis, In Doubts, p. 953",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/953/mode/1up",
+          "quote": "“But the righteousness which is of faith, speaketh on this wise, Say not in thine heart, Who shall ascend into heaven?” ... These doubts, raised by self-righteousness, are seen to be removed only by the imputation of a Divine righteousness.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 10:6",
+          "quote": "The import then of the words, Who shall ascend into heaven? is the same, as though you should say, “Who knows whether the inheritance of eternal and celestial life remains for us?” ... He teaches us, that doubt on those two points is removed by the righteousness of faith",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 10:6",
+          "quote": "Ye have not to sigh over the impossibility of attaining to justification; as if one should say, oh! if I could but get someone to mount up to heaven and fetch me down Christ, there might be some hope, but since that cannot be, mine is a desperate case.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "romans-10-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2220,6 +2456,50 @@
           "quote": "Their arrival or approach. The persons of such are meant, though their feet be named, because they carried them up and down to do this work.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/romans/10.htm",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "romans-10-18-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Romans 10:18",
+      "strength": "widely agreed",
+      "short": "A question that means: they surely have heard",
+      "about": "Paul asks whether they did not hear, not because he is unsure but to say strongly that they did. No one can plead that the message never came. He gives the answer himself, “Indeed they did,” and adds words from Psalm 19 about a voice that has gone out into all the earth.",
+      "refs": [
+        "Psalm 19:4"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Romans 10:18",
+        "words": "did they not hear?",
+        "means": "they have heard, and cannot say the message never reached them"
+      },
+      "evidence": "Albert Barnes says a question is often, as here, an emphatic way of affirming, and that Paul strongly affirms they had heard. J. A. Bengel takes it to mean that no one can say they were unable to hear. Joseph Benson restates it: they did not disbelieve for want of hearing, for they have heard.",
+      "limit": "Interpreters differ on whether “they” means the Gentiles or the people of Israel. Some hear in the question an excuse that might be made for Israel, which Paul raises himself and then answers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 10:18",
+          "quote": "Have they not heard? - A question is often, as it is here, an emphatic way of affirming a thing. The apostle means to affirm strongly that they had heard.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "bengel",
+          "on": "Romans 10:18",
+          "quote": "You cannot say, can you, that the faculty of hearing was wanting in them, since faith comes only by hearing?",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/romans/10.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 10:18-21",
+          "quote": "As if he had said, Their unbelief was not owing to the want of hearing. For they have heard",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -2273,6 +2553,57 @@
       ],
       "refs": [
         "Deuteronomy 32:21"
+      ]
+    },
+    {
+      "id": "romans-10-19-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Romans 10:19",
+      "strength": "widely agreed",
+      "short": "A question that means: Israel could have known",
+      "about": "Paul asks whether Israel did not understand, not to find out but to say that Israel had every chance to know. As proof he points to Moses, who had long before told Israel that God would make them jealous by a people who were “not a nation.” So they cannot plead that no one told them.",
+      "refs": [
+        "Deuteronomy 32:21"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Romans 10:19",
+        "words": "did Israel not understand?",
+        "means": "Israel had every chance to know, for Moses had already told them"
+      },
+      "evidence": "Albert Barnes calls the question an emphatic way of affirming that Israel did know. J. A. Bengel gives its meaning: Israel could and should have known, but did not wish to. W. Sanday (Ellicott's Commentary) answers it, yes, certainly, for Moses had warned them. Joseph Benson says they might have known it even from Moses and Isaiah.",
+      "limit": "The writers differ on what Israel could have known: that the gospel would go out to the Gentiles, or the righteousness of God. Another reading hears an opponent's objection in the question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 10:19",
+          "quote": "Is it not recorded in their books, etc. that they had full opportunity to be acquainted with this truth? This question is an emphatic way of affirming that they did know.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "bengel",
+          "on": "Romans 10:19",
+          "quote": "The meaning is, that Israel could and should have known the righteousness of God, but did not wish to know it",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/romans/10.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 10:19",
+          "quote": "Did not Israel know that the preaching of the gospel would be thus universal, and pass over from them to the Gentiles? Yes, certainly, for Moses had warned them of this.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 10:18-21",
+          "quote": "They might have known it even from Moses and Isaiah, that many of the Gentiles would be received, and many of the Jews rejected.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
       ]
     },
     {
