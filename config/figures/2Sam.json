@@ -645,6 +645,41 @@
       ]
     },
     {
+      "id": "2-samuel-4-7-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "2 Samuel 4:7",
+      "strength": "some interpreters",
+      "short": "Back into the house, to finish the story",
+      "about": "Verse 6 explains how the two men got in, as if to get wheat, and killed Ish-bosheth. Here their entering is told again. It can be read as the story being taken up after that explanation, so that the writer can go on to say how they took the king's head and traveled all night.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "2 Samuel 4:7",
+        "words": "They had entered the house",
+        "means": "the coming into the house, told again to take up the thread of the story"
+      },
+      "refs": [
+        "2 Samuel 4:5-6"
+      ],
+      "original": {
+        "note": "In Hebrew this verse opens with vayyavo'u, “and they came,” the same word that tells of the men's arrival in verse 5.",
+        "strong": [
+          "H0935"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the thread of the narrative was broken by the explanatory remarks in verse 6 and is resumed here by repeating the words about their coming in, so as to add how the affair went on: they cut off his head and took it by the way of the Arabah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 4:7",
+          "quote": "As the thread of the narrative was broken by the explanatory remarks in Sa2 4:6 , it is resumed here by the repetition of the words וגו ויּבאוּ ... for the purpose of attaching the account of the further progress of the affair, viz., that they cut off his head, took it and went by the way of the Arabah",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-5-5-type",
       "kind": "figure",
       "form": "type",
@@ -2174,6 +2209,32 @@
         }
       ],
       "limit": "The BSB fills in the word “shekels”, here and in Genesis 37:28."
+    },
+    {
+      "id": "2-samuel-18-19-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "2 Samuel 18:19-27",
+      "strength": "some interpreters",
+      "short": "Eager runners, and a king waiting at the gate",
+      "about": "Ahimaaz begs to run with the news, is refused, asks again and outruns the other man. At the gate David waits while the watchman calls out each runner he sees. The telling can be read as a graphic picture of the messengers' eagerness and the excitement of those who wait.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "2 Samuel 18:19",
+        "words": "Please let me run",
+        "means": "the messenger's eagerness to carry the news"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the alacrity of the messengers, as well as the eager excitement of the expectants, is graphically described.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Samuel 18:19-27",
+          "quote": "Yet the alacrity of the messengers, as well as the eager excitement of the expectants, is graphically described.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "2-samuel-18-23-exchange-of-accidence",

@@ -1422,6 +1422,50 @@
       ]
     },
     {
+      "id": "exodus-6-28-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Exodus 6:28-30",
+      "strength": "widely agreed",
+      "short": "The story picks up again after the family list",
+      "about": "The account of the LORD sending Moses to Pharaoh breaks off for a list of families (6:14-27) that leads to Moses and Aaron. Here it comes back. The LORD's command and Moses' answer are told again, so that the story can go on from where it stopped.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Exodus 6:28",
+        "words": "on the day that the LORD spoke to Moses in Egypt",
+        "means": "the account of the LORD sending Moses to Pharaoh is taken up again"
+      },
+      "refs": [
+        "Exodus 6:10-13",
+        "Exodus 6:14-27"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the thread of the history, broken off at 6:12, is resumed in these verses. George Rawlinson (Ellicott's Commentary) calls them a recapitulation made necessary by the long parenthesis of 6:14-27. Matthew Henry says Moses returns to his narrative, from which he had broken off somewhat abruptly, and repeats God's charge and his own objection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 6:28",
+          "quote": "In Exo 6:28-30 the thread of the history, which was broken off at Exo 6:12 , is again resumed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 6:28-30",
+          "quote": "These verses are most closely connected with Exodus 7 . They are a recapitulation of main points in Exodus 6 , rendered necessary by the long parenthesis ( Exo 6:14-27 ), and serve to unite Exodus 7 with the previous narrative.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 6:28-30",
+          "quote": "In the close of the chapter Moses returns to his narrative, from which he had broken off somewhat abruptly ... and repeats, 1. The charge God had given him to deliver his message to Pharaoh ... 2. His objection against it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-8-9-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -3784,6 +3828,43 @@
       ]
     },
     {
+      "id": "exodus-15-8-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Exodus 15:8",
+      "strength": "commonly held",
+      "short": "The sea's waters stand like solid masses",
+      "about": "At the blast of God's breath the flowing waters of the sea stop and pile up. The song says the depths congealed, as if they had frozen where they were. The words can help us picture the sight: mountains of solid water standing in the middle of the sea.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Exodus 15:8",
+        "words": "the depths congealed in the heart of the sea",
+        "means": "the waves piled up and standing still like solid masses"
+      },
+      "refs": [
+        "Exodus 14:21-22"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls these words a poetical description of the piling up of the waves like solid masses. Joseph Benson says the depths stood still as if they had been frozen in the midst of the sea, so that the imagination figures to itself mountains of solid waters there.",
+      "limit": "The picture is of something that truly happened: in 14:21-22 the LORD drives back the sea, and Israel walks through on dry ground between walls of water.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 15:8",
+          "quote": "\"The waves congealed in the heart of the sea:\" a poetical description of the piling up of the waves like solid masses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Exodus 15:8",
+          "quote": "The depths were congealed Hardened, stood still as if they had been frozen in the heart , the midst, of the sea. So that here the imagination figures to itself mountains of solid waters in the very centre of the liquid element.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-16-6-same",
       "kind": "parallelism",
       "form": "same",
@@ -4768,6 +4849,43 @@
           "source": "henry",
           "on": "Exodus 19:16-25",
           "quote": "The pulpit (or throne rather) was mount Sinai ... and made to quake greatly. ... Now it was that the mountains saw him, and trembled ... and were witnesses against a hard-hearted unmoved people, whom nothing would influence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-3-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Exodus 20:3",
+      "strength": "commonly held",
+      "short": "Duty to God is set before duty to others",
+      "about": "The Ten Commandments begin with serving God: no other gods, no idols, His name, His Sabbath. Only then, from “Honor your father and mother” on, do they turn to how people are to live with each other. The order may be seen as fitting, since we had a Maker to love before we had a neighbor to love.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Exodus 20:3",
+        "words": "no other gods before Me",
+        "means": "the first of the commands on serving God, which are set before those on living with others"
+      },
+      "refs": [
+        "Exodus 20:12"
+      ],
+      "evidence": "Matthew Henry says it was fit that the first four commandments, which concern our duty to God, should be put first, because man had a Maker to love before he had a neighbour to love. John Calvin says God instructs His people in the duties of charity after having laid down the rules of piety: first the rule of rightly serving God, and then how men ought to live with each other.",
+      "limit": "Some count the command to honor parents with the first group instead. The order of the commands is the same either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 20:3-11",
+          "quote": "The first four of the ten commandments, which concern our duty to God (commonly called the first table), we have in these verses. It was fit that those should be put first, because man had a Maker to love before he had a neighbour to love; and justice and charity are acceptable acts of obedience to God only when they flow from the principles of piety.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 20:12",
+          "quote": "to instruct His people separately in the duties of charity, after having laid down for them the rules of piety. For up to this point the rule of rightly serving God has been delivered, i.e., the First Table embraces a summary of piety; and now the Law will begin to show how men ought to live with each other",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -5975,6 +6093,36 @@
           "on": "Exodus 25:8",
           "quote": "As typical; the holy places made with hands were the figures of the true ... The gospel church is the true tabernacle, which the Lord hath pitched, and not man ... The body of Christ, in and by which he made atonement, was the greater and more perfect tabernacle ... The Word was made flesh, and dwelt among us, as in a tabernacle",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-26-1-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Exodus 26:1",
+      "strength": "some interpreters",
+      "short": "The inner cloth of the tabernacle comes first",
+      "about": "The directions for the tabernacle itself start with its inner cloth, ten curtains of fine linen, before the goat hair curtains, the skins and the wooden frames. On one reading the inner cloth is named first because it was what made the dwelling a tent, the tabernacle.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Exodus 26:1",
+        "words": "ten curtains of finely spun linen",
+        "means": "the inner cloth, named first, on this reading, because it made the dwelling a tent"
+      },
+      "refs": [
+        "Exodus 26:7",
+        "Exodus 26:14-15"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the description commences with the tent-cloth, which made the framework into a dwelling, and that the inner lining is mentioned first because this made the dwelling into a tent, the tabernacle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 26:1-6",
+          "quote": "The description commences with the tapestry or tent-cloth (Exo 26:1-14), which made the framework (vv. 15-30) into a dwelling. The inner lining is mentioned first (Exo 26:1-6), because this made the dwelling into a tent (tabernacle).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7263,6 +7411,49 @@
       ]
     },
     {
+      "id": "exodus-34-6-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Exodus 34:6-7",
+      "strength": "widely agreed",
+      "short": "The LORD puts His mercy first",
+      "about": "Passing before Moses, the LORD says who He is, and His mercy is put first. Only afterward does He say that He will not leave the guilty unpunished. In Exodus 20:5-6 the warning came first and mercy followed. Here mercy leads. This may show that God is love, while His justice still stands.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Exodus 34:6",
+        "words": "compassionate and gracious",
+        "means": "God's mercy, put first when He says who He is, before His justice"
+      },
+      "refs": [
+        "Exodus 20:5-6"
+      ],
+      "evidence": "Matthew Henry says mercy is put first, as the first wheel in God's good-will to fallen man. C. F. Keil (Keil and Delitzsch) says grace, mercy and goodness are placed in the front, where before the zeal that visits sin stood in the foreground. Samuel Clark (Barnes' Notes) says the truth appears in its essential order, God's justice being subordinated to, rather made a part of, His forgiving love.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 34:6",
+          "quote": "He is merciful. This bespeaks his tender compassion, like that of a father to his children. This is put first, because it is the first wheel in all the instances of God's good-will to fallen man, whose misery makes him an object of pity",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 34:6-7",
+          "quote": "whereas on that occasion the burning zeal of Jehovah which visits sin stood in the foreground, and mercy only followed afterwards, here grace, mercy, and goodness are placed in the front. ... to reveal the fact that in His inmost being God is love. But in order that grace may not be perverted by sinners into a ground of wantonness, justice is not wanting even here",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 34:6",
+          "quote": "in the former there is a transposition to serve the proper purpose of the commandments, and the justice stands before the love. ... But in this place the truth appears in its essential order; the retributive justice of Yahweh is subordinated to, rather it is made a part of, His forgiving Love",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-34-7-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -7419,6 +7610,37 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "exodus-35-1-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Exodus 35:1",
+      "strength": "some interpreters",
+      "short": "Back to the making of the tabernacle",
+      "about": "The LORD's directions for the sanctuary ended at Exodus 31:18, and the golden calf and the renewed covenant came in between. On one reading the account is taken up again here, as Moses gathers all Israel to hear what the LORD has commanded, before the tabernacle is made.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Exodus 35:1",
+        "words": "the things that the LORD has commanded",
+        "means": "the account of making the sanctuary, taken up again after the golden calf"
+      },
+      "refs": [
+        "Exodus 31:18",
+        "Exodus 35:4-10"
+      ],
+      "evidence": "Samuel Clark (Barnes' Notes) says the narrative of what relates to the construction of the sanctuary is now resumed from Exodus 31:18.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Exodus 35:1",
+          "quote": "The narrative of what relates to the construction of the sanctuary is now resumed from Exo 31:18.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The first command Moses gives here is to keep the Sabbath (35:2-3). The gifts and the work for the tabernacle come after it, from 35:4 on."
     },
     {
       "id": "exodus-35-2-type",

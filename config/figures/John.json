@@ -748,6 +748,43 @@
       ]
     },
     {
+      "id": "john-1-16-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "John 1:16",
+      "strength": "commonly held",
+      "short": "Back to the One “full of grace and truth”",
+      "about": "John has said that the Word is “full of grace and truth” (1:14), then turns aside to give John the Baptist's testimony (1:15). With “His fullness” he comes back to that thought and carries it on: out of what Christ is full of, we have all received.",
+      "refs": [
+        "John 1:14-15"
+      ],
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "John 1:16",
+        "words": "His fullness",
+        "means": "he comes back to what he said of Christ in verse 14, that He is full of grace and truth"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the verse resumes the thread of John 1:14. Albert Barnes says these are the words of the evangelist, not of John the Baptist, and continue what he was saying in John 1:14, verse 15 being thrown in as a parenthesis.",
+      "limit": "This takes verse 16 as the Gospel writer's own words, not as more of the Baptist's testimony.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "John 1:16",
+          "quote": "of his fulness--of \"grace and truth,\" resuming the thread of Joh 1:14 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 1:16",
+          "quote": "In Joh 1:14 the evangelist has said that Christ was \"full of grace and truth.\" Of that \"fullness\" he now says that all the disciples had received ... These are undoubtedly not the words of John the Baptist, but of the evangelist John, the writer of this gospel. They are a continuation of what he was saying in Joh 1:14 , Joh 1:15 being evidently thrown in as a parenthesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-16-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -10404,6 +10441,44 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/822/mode/1up",
           "quote": "“None of you asketh me whither goest thou”: i.e., none of you knoweth or hath discovered; for Peter had asked that question in 13:36. Lit., None is enquiring.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-16-9-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "John 16:9",
+      "strength": "commonly held",
+      "short": "Sin put first: “they do not believe in Me”",
+      "about": "The Spirit will convict the world about sin, righteousness and judgment (16:8). Jesus takes sin first, and names it: not believing in Him. On one reading it stands first as the chief sin people are guilty of; on another, because the Spirit's teaching begins by showing people their sin.",
+      "refs": [
+        "John 16:8",
+        "John 16:10-11"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "John 16:9",
+        "words": "sin",
+        "means": "the first of the three things the Spirit will convince the world of, before righteousness and judgment"
+      },
+      "evidence": "Albert Barnes says sin is the first thing specified of which the world would be convinced, and that rejecting the Lord Jesus is placed first and deemed the sin of chief magnitude. John Calvin says the judgment of the Spirit commences with the demonstration of sin, since spiritual instruction begins with this, that men born in sin have nothing in them but what leads to sin.",
+      "limit": "The verse itself does not say why sin comes first.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 16:9",
+          "quote": "The first thing specified of which the world would be convinced is sin. ... the particular sin of which men are here said to be convinced is that of rejecting the Lord Jesus. This is placed first, and is deemed the sin of chief magnitude, as it is the principal one of which men are guilty.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 16:9",
+          "quote": "First, it ought to be observed, that the judgment of the Spirit commences with the demonstration of sin; for the commencement of spiritual instruction is, that men born in sin have nothing in them but what leads to sin",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
