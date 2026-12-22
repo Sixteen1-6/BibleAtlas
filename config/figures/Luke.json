@@ -1,6 +1,57 @@
 {
   "notes": [
     {
+      "id": "luke-1-1-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 1:1-3",
+      "strength": "widely agreed",
+      "short": "Why Luke wrote: many others had written before him",
+      "about": "Luke opens his Gospel with his reason for writing it: “Many have undertaken to compose an account” of these things. That might sound like a reason not to write. But Luke has looked into everything with care from the beginning, and so he sets out to give Theophilus an orderly account.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 1:1",
+        "words": "Many have undertaken to compose an account",
+        "means": "Luke's reason for writing an account of his own: many others had already set out to give one"
+      },
+      "evidence": "Eusebius, in the Catena Aurea of Thomas Aquinas: Luke tells us the reason of his writing, that many others had rashly given accounts of what he knew more certainly. John Calvin: he assigns a reason which one would think ought to have dissuaded him. Matthew Henry lists the many narratives among the things he considered. Joseph Benson: earlier histories were defective, so Luke gave a fuller one.",
+      "limit": "The writers differ on the earlier accounts: one calls them rash, others only find them wanting, and one says that many of their authors meant well and did well. Luke himself does not name them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 1:1-4",
+          "at": "Eusebius, Ecclesiastical History",
+          "url": "https://www.ecatholic2000.com/catena/untitled-62.shtml",
+          "quote": "St. Luke at the commencement of his Gospel has told us the reason of his writing, which was, that many others had rashly taken upon themselves to give accounts of those things of which he had a more certain knowledge.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 1:1",
+          "quote": "He assigns a reason for writing which, one would think, ought rather to have dissuaded him from writing. ... though he deals gently with those who had written before him, he does not altogether approve of their labors.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 1:1-4",
+          "quote": "Why St. Luke wrote this gospel. ... he was made to consider, ... 3. That there were many who had undertaken to publish narratives of the life of Christ, many well-meaning people, who designed well, and did well ... Others' services to Christ must not be reckoned to supersede ours, but rather to quicken them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 1:1-2",
+          "quote": "But histories thus drawn up ... must needs have been defective both in their matter and manner. Wherefore, Luke, having attained a thorough knowledge of our Lord's history from the very beginning, thought fit to give a more full, regular, and connected account of it than had hitherto appeared, as he signifies in the next verse.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-1-17-hendiadys",
       "kind": "figure",
       "form": "hendiadys",
@@ -72,6 +123,59 @@
           "retrieved": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "luke-1-18-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 1:18",
+      "strength": "widely agreed",
+      "short": "Too old for a son: why Zechariah doubts",
+      "about": "Zechariah asks the angel, “How can I be sure of this?”, and then gives the reason for his doubt: he and his wife are old. He looks at their age and the ordinary course of nature, and makes too little of God's power. The angel tells him that he did not believe, and so will be silent until it happens.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 1:18",
+        "words": "I am an old man, and my wife is well along in years",
+        "means": "his reason for doubting the promise of a son: he and his wife are too old"
+      },
+      "refs": [
+        "Luke 1:13",
+        "Luke 1:20"
+      ],
+      "evidence": "John Chrysostom, in the Catena Aurea of Thomas Aquinas: Zechariah adds the reason of his doubting, his old age. Matthew Henry: he cannot believe he shall have this child, for he and his wife are old; he considered their bodies too much and staggered at the promise. John Calvin: he brings forward his old age as an objection; stopping at the course of nature, he ascribed too little to God's power.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 1:18-22",
+          "at": "Chrysostom, Homilies on the Incomprehensible Nature of God 2",
+          "url": "https://www.ecatholic2000.com/catena/untitled-62.shtml",
+          "quote": "And he adds the reason of his doubting; For I am an old man. An unseasonable time of life, an ill-suited nature; the planter infirm, the soil barren.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 1:5-25",
+          "quote": "yet he cannot believe that he shall have this child of promise: \"For I am an old man, and my wife hath not only been all her days barren, but is now well stricken in years ... considering his own body and his wife's too much, unlike a son of Abraham, he staggered at the promise",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 1:18",
+          "quote": "He brings forward his old age as an objection. ... The reason why Zacharias doubted was, that, stopping at the ordinary course of nature, he ascribed less than he ought to have done to the power of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "original": {
+        "note": "In Luke's Greek the word gar, “for”, stands in “I am an old man” and marks these words as the reason. The BSB leaves it out.",
+        "strong": [
+          "G1063"
+        ]
+      }
     },
     {
       "id": "luke-1-18-contrast",
@@ -536,6 +640,59 @@
       "limit": "This is one reading. The word in Luke's Greek can also be taken just as it stands: her spirit rejoiced, as a thing already done."
     },
     {
+      "id": "luke-1-48-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 1:48",
+      "strength": "widely agreed",
+      "short": "Why Mary rejoices: God looked on her with favor",
+      "about": "Mary has just said that her soul magnifies the Lord and her spirit rejoices in God. Now she gives the reason: He “has looked with favor on the humble state of His servant.” Her joy rests on what God in His kindness has done for her in her low state.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 1:48",
+        "words": "He has looked with favor on the humble state of His servant",
+        "means": "the reason for Mary's praise and joy: God looked on her with kindness in her low state"
+      },
+      "refs": [
+        "Luke 1:46-47"
+      ],
+      "evidence": "John Calvin: she explains the reason for her joy in God, that out of free grace He had looked upon her. Matthew Henry: just causes are assigned for her joy, the kind things He had done for her. Joseph Benson: her reason to rejoice was that He had regarded her low estate. Isidore, in the Catena Aurea of Thomas Aquinas: she gives the reason why she magnifies God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 1:48",
+          "quote": "She explains the reason why the joy of her heart was founded in God to be, that out of free grace he had looked upon her. By calling herself low she disclaims all merit, and ascribes to the undeserved goodness of God every occasion of boasting.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 1:39-56",
+          "quote": "Here are just causes assigned for this joy and praise. ... Her spirit rejoiced in the Lord, because of the kind things he had done for her: his condescension and compassion to her. He has regarded the low estate of his handmaiden; that is, he has looked upon her with pity",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 1:46-48",
+          "quote": "And certainly she had the same reason to rejoice in God her Saviour that we have: because he had regarded the low estate of his handmaid In like manner as he regarded our low estate; and vouchsafed to come and save her and us",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 1:48",
+          "at": "Greek Expositor (Isidore), Catena Aurea on Luke 1:48",
+          "url": "https://www.ecatholic2000.com/catena/untitled-62.shtml",
+          "quote": "She gives the reason why it becomes her to magnify God and to rejoice in Him, saying, For he hath regarded the lowliness of his handmaiden",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-1-51-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -656,6 +813,60 @@
           "on": "Luke 1:69",
           "quote": "A horn is a symbol of strength. The figure is taken from the fact that in horned animals the strength lies in the \"horn.\" ... this \"strength,\" or this mighty Redeemer, was able to save. It is possible that this whole figure may be taken from the Jewish \"altar.\" On each of the four corners of the altar there was an eminence or small projection called a \"horn.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-1-72-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 1:72",
+      "strength": "widely agreed",
+      "short": "Why God saves: the mercy He promised the fathers",
+      "about": "Zechariah has blessed God for “salvation from our enemies”. Here he gives the reason why God saves His people: “to show mercy to our fathers and to remember His holy covenant.” Salvation comes from God's own mercy, and from the promise He made and has not forgotten.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 1:72",
+        "words": "to show mercy to our fathers and to remember His holy covenant",
+        "means": "the reason God saves His people: His own mercy, and the covenant He made with their fathers"
+      },
+      "refs": [
+        "Luke 1:71",
+        "Luke 1:73"
+      ],
+      "evidence": "John Calvin: he assigns the reason why God saved His people: mindful of His promise, He displayed His mercy. Joseph Benson: he speaks so because our salvation has its origin in the divine mercy. Matthew Henry: nothing in it is owing to our merit, but all to God's mercy, with an eye to His covenant. Bede, in the Catena Aurea of Thomas Aquinas: to fulfil the covenant with Abraham He will deliver us.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 1:72",
+          "quote": "Zacharias again points out the fountain from which redemption flowed, the mercy and gracious covenant of God. He assigns the reason why God was pleased to save his people. It was because, being mindful of his promise, he displayed his mercy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 1:71-75",
+          "quote": "To perform the mercy Thus he speaks because our redemption and salvation have their origin in the divine mercy, that is, in his compassion for us in our fallen state, and in his free, gratuitous grace, and goodness toward us.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 1:67-80",
+          "quote": "That which was promised to the fathers, and is performed to us, is mercy, pure mercy; nothing in it is owing to our merit (we deserve wrath and the curse), but all to the mercy of God ... God herein had an eye to his covenant, his holy covenant",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 1:72-74",
+          "at": "Bede, Catena Aurea on Luke 1:72-74",
+          "url": "https://www.ecatholic2000.com/catena/untitled-62.shtml",
+          "quote": "he now says, that the same Lord to fulfil the covenant He made with Abraham will deliver us",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3243,6 +3454,35 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/52/mode/1up",
           "quote": "There is something wanting here, which may be thus supplied:-“We have no more than five loaves and two fishes; [therefore we are not able to give to them to eat] except we should go and buy meat for all this people.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-9-24-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 9:24",
+      "strength": "some interpreters",
+      "short": "Read as the reason to deny self: he “will lose it”",
+      "about": "Jesus has just said that whoever wants to come after Him must deny himself and take up his cross daily. This verse can be read as the reason for that command: to make self the main aim of life is the sure way to lose it, and to give self up for Jesus' sake is the way to true life.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 9:24",
+        "words": "whoever wants to save his life will lose it",
+        "means": "the reason to deny self: to make self the main aim of life is the sure way to ruin"
+      },
+      "refs": [
+        "Luke 9:23"
+      ],
+      "evidence": "Alexander Maclaren says that this verse grounds the great requirement of the verse before it, to deny self, on a broad principle: to make self the main object of life is the sure way to ruin oneself, and to slay self is the road to true life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "maclaren",
+          "on": "Luke 9:18-27",
+          "quote": "grounds this great requirement on the broad principle that to make self the main object of life is the sure way to ruin oneself, and that to slay self is the road to true life.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/luke/9.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6170,6 +6410,39 @@
       ]
     },
     {
+      "id": "luke-15-16-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 15:16",
+      "strength": "some interpreters",
+      "short": "“no one would give him a thing”, read as the reason",
+      "about": "The younger son has spent everything and is so hungry that he longs for the pods the pigs eat. The words that follow can be read as the reason he was driven to this: “no one would give him a thing.” On this reading no one pitied him in his poverty, because he had thrown away all that he had.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 15:16",
+        "words": "no one would give him a thing",
+        "means": "on one reading, the reason he was driven to pigs' food: no one pitied his poverty"
+      },
+      "original": {
+        "note": "In Luke's Greek the word the BSB gives here as “but” is kai, the common word for “and”. On this reading it means “because”.",
+        "strong": [
+          "G2532"
+        ]
+      },
+      "evidence": "John Calvin: the young man was compelled by necessity to turn to husks. The reason is added, that no one gave to him, for in his opinion the word and here must mean because. He refers it not to the husks but to this, that no one pitied the poverty of a man who had thrown away all his property.",
+      "limit": "The words can also be read of the pods themselves: he longed even for these, and no one gave him any.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 15:16",
+          "quote": "compelled by necessity to betake himself with appetite to husks The reason is added, because no man gave to him; for the copulative conjunction and (καὶ) must, in my opinion, signify because, and what is here said does not refer to husks ... but ... that no man pitied his poverty; for prodigals who throw away the whole of their property are persons whom no man thinks himself bound to relieve",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-15-18-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -6551,6 +6824,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "luke-16-13-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Luke 16:13",
+      "strength": "commonly held",
+      "short": "Why no one can serve two masters",
+      "about": "Jesus says, “No servant can serve two masters,” and then gives the reason in two forms: he will hate the one and love the other, or be devoted to the one and despise the other. The verse ends by naming the two masters, God and money.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Luke 16:13",
+        "words": "he will hate the one and love the other",
+        "means": "the reason a servant cannot serve two masters: he will love one of them and turn from the other"
+      },
+      "evidence": "Ambrose, in the Catena Aurea of Thomas Aquinas: the Lord assigns a reason in the words on hating the one and loving the other. E. W. Bullinger, under Hermeneia; or, Interpretation: the two masters are God and Mammon, and a two-fold reason is given.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 16:8-13",
+          "at": "Ambrose, Catena Aurea on Luke 16:8-13",
+          "url": "https://www.ecatholic2000.com/catena/untitled-77.shtml",
+          "quote": "He assigns a reason, thus saying, For either he will hate the one, and love the other; or else he will hold to the one, and despise the other.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 16:13",
+          "at": "Hermeneia; or, Interpretation, pp. 402-403",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/402/mode/1up",
+          "quote": "B a For either he will hate the one, b and love the other ... Here A interprets A, showing that the two masters meant are God and Mammon; while, in B and B, the two-fold reason is given in the form of an Epanodos",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "original": {
+        "note": "In Luke's Greek the word gar, “for”, stands next to “either” and marks what follows as the reason. The BSB leaves it out.",
+        "strong": [
+          "G1063"
+        ]
+      }
     },
     {
       "id": "luke-16-19-contrast",
