@@ -669,6 +669,42 @@
       ]
     },
     {
+      "id": "galatians-2-14-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Galatians 2:14",
+      "strength": "some interpreters",
+      "short": "What was past may be told as if happening now",
+      "about": "Paul tells how he saw that Cephas and others were not walking in line with the truth of the gospel. It was past when he wrote, but his own wording speaks of it as happening now. This can be read as the present put for the past.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Present for past",
+        "ref": "Galatians 2:14",
+        "words": "were not walking",
+        "means": "spoken of as happening now, though it was already past"
+      },
+      "original": {
+        "note": "In Paul's Greek the wording is that they are not walking in line with the gospel, where the English has “were.”",
+        "strong": [
+          "G3716"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under his heading The Present for the Past, and explains that they “do” not walk uprightly means that they “did” not.",
+      "limit": "This is also a usual Greek way of telling what someone saw, so the wording need not add a special point.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 2:14",
+          "at": "Heterosis of the Tenses, The Present for the Past, p. 521",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/521/mode/1up",
+          "quote": "“But when I saw that they do (i.e., did) not walk uprightly.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "galatians-2-16-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -1220,6 +1256,95 @@
           "on": "Galatians 4:3",
           "quote": "Different opinions have been held as to the reason why the Jewish institutions are here called \"the elements of the world.\" ... It is probable that there is allusion to the Jewish manner of speaking, so common in the Scriptures, where this world is opposed to the kingdom of God, and where it is spoken of as transient and worthless compared with the future glory.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "galatians-4-7-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Galatians 4:7",
+      "strength": "widely agreed",
+      "short": "Paul turns from all of them to each one",
+      "about": "In verse 6 Paul speaks to all the Galatian believers: “you are sons.” In verse 7 he speaks as if to one person, who is no longer a slave but a son. The change brings the truth home to each reader.",
+      "refs": [
+        "Galatians 4:6"
+      ],
+      "figure": {
+        "name": "Heterosis",
+        "part": "Change from many to one",
+        "ref": "Galatians 4:7",
+        "words": "you are no longer",
+        "means": "“you” said as to one person, to bring the truth home to each of the readers"
+      },
+      "original": {
+        "note": "In Paul's Greek “you are” in this verse is said to one person, while “you are” in verse 6 is said to many.",
+        "strong": [
+          "G1510"
+        ]
+      },
+      "evidence": "W. Sanday (Ellicott's Commentary) says the singular is used to individualise the expression and bring it home to each of the readers. A. R. Fausset (Jamieson, Fausset and Brown) says “thou” individualizes and applies the truth to each. E. W. Bullinger, under Transition or Change from the Singular to the Plural, lists Galatians 4:6-8 among sudden changes that call attention to the truth taught.",
+      "limit": "This is a sudden change from many to one, rather than one form standing in the place of another.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 4:6-8",
+          "at": "Heterosis of Number, Transition or Change from the Singular to the Plural, pp. 532-533",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/532/mode/1up",
+          "quote": "it is not so much that one number or person is exchanged for another as that there is a sudden change from one to the other, calling our attention to the truth taught by this change. ... “Because ye are sons, God hath sent forth the spirit of His Son into your hearts … Wherefore thou art no more a servant, but a son",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Galatians 4:7",
+          "quote": "Thou. — The singular is used in order to individualise the expression and bring it home pointedly to each of the readers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Galatians 4:7",
+          "quote": "thou--individualizing and applying the truth to each.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "galatians-4-9-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Galatians 4:9",
+      "strength": "some interpreters",
+      "short": "“Known by God” read as taught by God",
+      "about": "Paul says the Galatians know God, and then adds, “or rather are known by God.” On one reading, being known by God here means being made to know Him, or being taught by Him.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "“Known” for “made to know”",
+        "ref": "Galatians 4:9",
+        "words": "known by God",
+        "means": "made to know, or taught by God"
+      },
+      "original": {
+        "note": "In Paul's Greek the same word stands behind “know” and “are known.” Taken as it stands, “are known” says that God knows them; on this reading it says that God made them know Him.",
+        "strong": [
+          "G1097"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under his heading Intransitive for Transitive, a word for being or doing put for a word for causing it, and explains being known of God as being made to know, or being instructed by God.",
+      "limit": "This is only one reading. Others take the words as they stand: God Himself knew the Galatians, loved them and accepted them as His own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 4:9",
+          "at": "Heterosis, Intransitive for Transitive, p. 512",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/512/mode/1up",
+          "quote": "“But now after that ye have known God, or rather are known of God”: i.e., been made to know, or been instructed by God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2218,6 +2343,62 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/164/mode/1up",
           "quote": "“They which do such things, shall not inherit the kingdom of God”: i.e., they shall not only not inherit the kingdom, but shall be cast out into outer darkness and destroyed without remedy.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "galatians-6-1-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Galatians 6:1",
+      "strength": "widely agreed",
+      "short": "“Yourself,” not “yourselves”: each one is warned",
+      "about": "Paul tells all who are spiritual to restore the one who has sinned. Then he changes from many to one: he says “yourself,” where “yourselves” would fit all of them. The change turns the warning to each one of them personally.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "“Yourself” for “yourselves”",
+        "ref": "Galatians 6:1",
+        "words": "yourself",
+        "means": "“yourself” in place of “yourselves,” so that each one takes the warning to himself"
+      },
+      "original": {
+        "note": "In Paul's Greek “you who are spiritual” is said to many, but “yourself” is said to one.",
+        "strong": [
+          "G4771"
+        ]
+      },
+      "evidence": "E. W. Bullinger says “thyself” stands instead of “yourselves,” to stress that each is in the same danger. John Calvin says Paul passes from the plural to the singular to address each person individually. Joseph Benson explains the change as telling each to take heed to himself. A. R. Fausset (Jamieson, Fausset and Brown) says each individual should take the warning to himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 6:1",
+          "at": "Heterosis of Person and Number, The Second Person for the Third, p. 524",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/524/mode/1up",
+          "quote": "considering thyself (instead of yourselves).” This is in order to emphasize the fact that those who are thus addressed stand each in the same individual danger.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Galatians 6:1",
+          "quote": "It is not without reason that the apostle passes from the plural to the singular number. He gives weight to his admonition, when he addresses each person individually, and bids him look carefully into himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Galatians 6:1",
+          "quote": "Considering thyself The plural is beautifully changed into the singular. As if he had said, Let each take heed to himself",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Galatians 6:1",
+          "quote": "considering thyself--Transition from the plural to the singular. When congregations are addressed collectively, each individual should take home the monition to himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
