@@ -3,8 +3,9 @@
 // moves back and forth between two threads, or mirrors itself A B B' A'), or
 // sets two people side by side across chapters or books.
 //
-// The line, under every verse of the structure (or of a foil's two sides), is
-// its own short line:
+// The line, under the verses its parts' words are in (bookends show at the two
+// ends, not on every verse between) or a foil's two sides, is its own short
+// line:
 //   "Psalm 8 opens and closes with the same words"
 //   "Saul falling and David rising, across two books"
 // The panel draws the parts as arcs on the small night sky, lists them as a

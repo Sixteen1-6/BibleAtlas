@@ -130,6 +130,14 @@ const CREDITS: [&str; 15] = [
     "anthropic",
     "openai",
 ];
+/// Whether a built note shows on verse `i` of its range: parallel lines only on
+/// the verses their lines are in, so bookends and refrains do not show on every
+/// verse between; a figure or a contrast on its whole range. The site's
+/// `figures/model.ts` keeps the same rule.
+fn sits_on(x: &Value, i: u32) -> bool {
+    x["kind"] != "parallelism" || x["lines"].as_array().is_some_and(|ls| ls.iter().any(|l| l["v"].as_u64() == Some(u64::from(i))))
+}
+
 /// The role of a cite-list work that reads the text, as against a word book.
 pub(crate) const INTERPRETER: &str = "interpreter";
 /// Writers whose names a note's own words may not carry, beyond the names on
@@ -1007,7 +1015,7 @@ pub fn build(root: &Path, src: &Sources) -> Result<Vec<(String, Vec<u8>)>, Strin
                 o.remove("bit");
             }
             let (v, end) = (x["v"].as_u64().unwrap_or(0) as u32, x["end"].as_u64().unwrap_or(0) as u32);
-            for i in v..=end {
+            for i in (v..=end).filter(|&i| sits_on(&x, i)) {
                 has[i as usize] |= bit;
             }
             counts[bit.trailing_zeros() as usize] += 1;
@@ -1126,7 +1134,9 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
                 prev = v;
                 if let (Some(bit), true) = (bit, end < u64::from(n)) {
                     for i in v..=end {
-                        seen[i as usize] |= bit;
+                        if sits_on(x, i as u32) {
+                            seen[i as usize] |= bit;
+                        }
                         cited.insert((i, x["form"].as_str().unwrap_or("").to_string()));
                     }
                 }
