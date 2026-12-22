@@ -313,6 +313,103 @@
       ]
     },
     {
+      "id": "hosea-2-10-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Hosea 2:10",
+      "strength": "widely agreed",
+      "short": "Idols spoken of as lovers who look on",
+      "about": "Israel is spoken of as a wife, and the false gods she ran to as her lovers. God will lay her shame bare before them, as if idols could see, and they can do nothing to save her from His hand.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Hosea 2:10",
+        "words": "in the sight of her lovers",
+        "means": "before the false gods Israel turned to, spoken of as if they could see"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): the lovers are the idols, personified as if they could see, who can give her no help. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary): the idol-gods she has courted shall see her prostration and their own helplessness. John Calvin: God addresses the people as a wife, and the lovers before whom He shames her are false gods.",
+      "limit": "The lovers have also been read as the Assyrians and the Egyptians.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hosea 2:10",
+          "quote": "laying aside the figure, \"I will expose her in her state, bereft of every necessary, before her lovers,\" that is, the idols (personified, as if they could see), who, nevertheless, can give her no help.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hosea 2:9-10",
+          "quote": "This He will tear away, and the idol-gods whom she has courted shall see her prostration, and their own helplessness to deliver or relieve.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Hosea 2:10",
+          "quote": "The Prophet, no doubt, speaks of false gods ... for I cannot be persuaded to explain this either of the Assyrians or of the Egyptians. ... (for he addresses the people under the character of a wife;) ... “Thy idols,” he says, “shall remain, and yet thou shalt fall: for I will before thy lovers uncover thy baseness, and not one of them shall deliver thee from my hand.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-2-12-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Hosea 2:12",
+      "strength": "widely agreed",
+      "short": "Israel spoken of as a woman paid by her lovers",
+      "about": "Israel is spoken of as a woman who sells herself, and the false gods it served as her lovers. She thinks her vines and fig trees are the pay they gave her. The picture can show how foul it was to desert God.",
+      "figure": {
+        "name": "Personification",
+        "part": "A whole people or state as a woman",
+        "ref": "Hosea 2:12",
+        "words": "the wages paid by her lovers",
+        "means": "the good things of the land, which Israel took for a reward from the false gods it served"
+      },
+      "original": {
+        "note": "In Hebrew the word for wages here is etnah, used of the pay given to a prostitute.",
+        "strong": [
+          "H0866"
+        ]
+      },
+      "evidence": "E. W. Bullinger: in this chapter idolatrous Israel is spoken of as an adulterous woman. John Calvin: the people are brought in as a harlot, thinking their blessings a reward for serving false gods. E. B. Pusey (Barnes' Notes): the word for her hire continues the likeness that sets forth the foulness of deserting God. C. F. Keil (Keil and Delitzsch): it signifies the wages of prostitution.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hosea 2",
+          "at": "Prosopopoeia: a whole people or state as a woman, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Idolatrous Israel is spoken of, and to, as an adulterous woman ... Hos 2:1-23",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Hosea 2:12",
+          "quote": "the Israelites falsely thought, that it was a reward paid them for their superstitions, while they worshipped false gods. ... Hence the Prophet here introduces the people of Israel under the character of a harlot; These are my reward, or, These things are my reward, which to me have my lovers given.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 2:12",
+          "quote": "Of which she said, these are my rewards - Literally \"my hire.\" It is the special word, used of the payment to the adulteress, or degraded woman, and so continues the likeness, by which he had set forth the foulness of her desertion of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 2:12",
+          "quote": "of which she said, They are lovers' wages to me, which my lovers gave me ... because Israel regarded them as a present from its idols. ... signifies the wages of prostitution",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-2-13-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -626,6 +723,59 @@
           "quote": "I will hear the heavens - The visible heavens, the atmosphere, where vapours are collected. The clouds, when they wish to deposit their fertilizing showers upon the earth. They shall hear the earth - When it seems to supplicate for rain.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "hosea-2-22-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Hosea 2:22",
+      "refs": [
+        "Hosea 2:21"
+      ],
+      "strength": "widely agreed",
+      "short": "The earth answers the grain, the wine and the oil",
+      "about": "The earth and its crops are spoken of as persons who ask and answer. The grain, wine and oil seem to beg the earth to bring them forth, and it does; then they in turn answer the need of Jezreel, God's people. The LORD stands behind it all, for He answers first (verse 21).",
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Hosea 2:22",
+        "words": "the earth will respond to the grain",
+        "means": "the earth brings forth the grain, wine and oil, as one person answers another who asks"
+      },
+      "evidence": "Adam Clarke: a series of prosopopoeias, corn, wine, oil and earth all represented as intelligent beings speaking to each other. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary): a sublime personification, the products of the soil pleading with the earth. A. R. Fausset (Jamieson, Fausset and Brown) and E. W. Bullinger name the figure too: the crops beg, or cry out to, the earth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Hosea 2:22",
+          "quote": "Then the corn, wine, and olive, implore the earth to put forth its vegetative energy. 6. The earth answers; and corn, wine, and oil are produced. ... Here is a series of prosopopoeias together. Corn, wine, oil, the earth, the clouds and their contents, the heavens, sun, moon, etc., are all represented as intelligent beings, speaking to and influencing each other.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hosea 2:21-23",
+          "quote": "A sublime personification! Heaven pleads with Jehovah, the earth pleads with heaven, and the products of the soil plead with the earth. To all these prayers an answer is vouchsafed. ... And these last, in their turn, answer the wants of Jezreel",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hosea 2:21-22",
+          "quote": "heavens . . . hear the earth--personification. ... and again, that the earth would hearken to the corn, wine, and oil, begging it to bring them forth; and these again would hear Jezreel, that is, would fulfil Israel's prayers for a supply of them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Hosea 2:21-22",
+          "at": "Climax, or Gradation, p. 257",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/257/mode/1up",
+          "quote": "the corn and wine and oil; and these, by the beautiful figure of Prosopopœia … are represented as hearing, and in their turn, crying out to the Earth to bring them forth: the Earth, in its turn, is represented as hearing them",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -996,6 +1146,58 @@
           "quote": "Benjamin is here to be taken, by a figure of speech, for the whole of Israel, because he was a brother of Joseph by the same mother: the tribe of Benjamin is therefore everywhere joined with Ephraim. It is at the same time certain, that the Prophet confines not here his address to one tribe, but includes, under one tribe or one part, the whole kingdom of Israel.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hosea-5-10-simile",
+      "kind": "figure",
+      "form": "simile",
+      "ref": "Hosea 5:10",
+      "strength": "widely agreed",
+      "short": "Judah's leaders are like movers of boundary stones",
+      "about": "Judah's leaders are likened to people who move boundary stones, the markers that let each man keep his own land. God's law put a curse on that sin (Deuteronomy 27:17). The likeness shows leaders who had broken through the limits God Himself had fixed, in His worship and in what is right.",
+      "refs": [
+        "Deuteronomy 19:14",
+        "Deuteronomy 27:17"
+      ],
+      "figure": {
+        "name": "Simile",
+        "ref": "Hosea 5:10",
+        "words": "like those who move boundary stones",
+        "means": "leaders who set aside the limits God's law had fixed, in His worship and in right dealing"
+      },
+      "evidence": "Calvin calls it a most fit similitude: the boundaries are God's lawful worship and all He had commanded. Matthew Henry: God's law was a fence, and they broke through it. Keil (Keil and Delitzsch): they removed the boundaries of right God had set, by idolatry. Fausset (Jamieson, Fausset and Brown): proverbial for setting aside the laws that keep men to their duty.",
+      "limit": "One writer adds that the words may instead be taken of the princes' seizing what belonged to their own people. They can also be read plainly, as saying that the princes really did move such stones.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 5:10",
+          "quote": "he uses a most fit similitude. ... by the metaphor of boundaries in fields, the Prophet refers to the whole political order. ... the Prophet gives here metaphorically the name of boundaries to the lawful worship of God, and to whatever he had enjoined on the people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Hosea 5:8-15",
+          "quote": "They are like those that remove the bound, or the ancient land-marks. God has given them his law, to be a fence about his own property; but they have sacrilegiously broken through it, and set it aside",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 5:9-10",
+          "quote": "The princes of Judah have become boundary-removers ... by removing the boundaries of right which had been determined by God ... by participating in the guilt of Ephraim, i.e., by idolatry",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hosea 5:10",
+          "quote": "Proverbial for the rash setting aside of the ancestral laws by which men are kept to their duty.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
