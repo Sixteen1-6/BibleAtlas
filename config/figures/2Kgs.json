@@ -174,6 +174,47 @@
       "limit": "The words can also be taken just as they stand, as Elisha telling them to send the men."
     },
     {
+      "id": "2-kings-2-23-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "2 Kings 2:23",
+      "strength": "widely agreed",
+      "short": "“Baldhead”: a name of scorn for God's prophet",
+      "about": "The boys do not call Elisha by his name. They shout a describing word at him instead: “baldhead.” It was a name of scorn, and it was aimed at him as the LORD's prophet.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "2 Kings 2:23",
+        "words": "baldhead! Go up, you baldhead",
+        "means": "a name of scorn, thrown at the LORD's prophet"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the word an epithet of contempt in the East, given even to a man with a bushy head of hair. C. F. Keil says it was used as a term of scorn, for a natural defect, and insulted the prophet of the Lord. Matthew Henry calls it a taunt that reproached a natural infirmity and was meant to abuse Elisha's character as a prophet.",
+      "limit": "The word may not prove that Elisha was bald. One cited writer says the name was given even to a man with a full head of hair; the others take it as a natural defect he had.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Kings 2:23",
+          "quote": "bald head--an epithet of contempt in the East, applied to a person even with a bushy head of hair.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 2:23-24",
+          "quote": "bald-head (with a bald place at the back of the head), was used as a term of scorn ... It was rather as a natural defect ... these boys knew Elisha, and in his person insulted the prophet of the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 2:23",
+          "quote": "they had this particular taunt for him, Go up, thou bald head, go up, thou bald head. It is a wicked thing to reproach persons for their natural infirmities or deformities ... It was his character as a prophet that they designed to abuse.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-2-23-irony",
       "kind": "figure",
       "form": "irony",
@@ -1058,6 +1099,42 @@
       ]
     },
     {
+      "id": "2-kings-10-29-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "2 Kings 10:29",
+      "strength": "some interpreters",
+      "short": "The golden calves may explain Jeroboam’s “sins”",
+      "about": "Jehu did not turn away from “the sins that Jeroboam son of Nebat had caused Israel to commit”. The words after the dash can be read as explaining them: the golden calves at Bethel and Dan, an idolatrous way to worship the LORD. Jehu ended Baal worship (verse 28) but let this remain.",
+      "refs": [
+        "2 Kings 10:28"
+      ],
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "2 Kings 10:29",
+        "words": "the worship of the golden calves at Bethel and Dan",
+        "means": "which sins of Jeroboam are meant: an idolatrous worship of the LORD"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words about the golden calves a supplementary and explanatory apposition to the sins of Jeroboam. He explains them as the idolatrous worship of Jehovah, which Jehu allowed to remain though he exterminated the worship of Baal.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 10:28-29",
+          "quote": "Jehu exterminated the worship of Baal from Israel; but the sins of Jeroboam, the golden calves at Bethel and Dan, that is to say, the idolatrous worship of Jehovah, he allowed to remain. \"The golden calves, etc.:\" this is a supplementary and explanatory apposition to \"the sins of Jeroboam.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew only the golden calves (egel, calf, and zahav, gold) at Bethel and Dan are set beside the sins. The BSB fills in “the worship of”.",
+        "strong": [
+          "H5695",
+          "H2091"
+        ]
+      }
+    },
+    {
       "id": "2-kings-11-2-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1088,6 +1165,39 @@
           "source": "keil-delitzsch",
           "on": "2 Kings 11:2",
           "quote": "they (Jehosheba and the nurse) concealed him ... The masculine is used in the place of the feminine, as is frequently the case.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-11-7-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "2 Kings 11:7",
+      "strength": "some interpreters",
+      "short": "“Off duty” may explain “the two divisions”",
+      "about": "Jehoiada orders “the two divisions” to guard the house of the LORD for the king. The words that follow can be read as explaining which men he means: those who “go off duty on the Sabbath”. The men whose turn of duty was over are the ones given this guard.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "2 Kings 11:7",
+        "words": "go off duty on the Sabbath",
+        "means": "which two divisions are meant: all who are relieved from duty on the Sabbath"
+      },
+      "original": {
+        "note": "In Hebrew the two divisions are named first, and the explanation is set beside them: “all” (kol) who “go out” (yatsa) on the Sabbath.",
+        "strong": [
+          "H3605",
+          "H3318"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew words for all who go out on the Sabbath an explanatory apposition to the two parts of the men. He says they mean those who are relieved from duty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 11:7",
+          "quote": "In Kg2 11:7 ... is an explanatory apposition to ... \"and the two parts in (of) you,\" namely, all who go out on the Sabbath, i.e., are relieved from duty.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1602,6 +1712,40 @@
       ]
     },
     {
+      "id": "2-kings-18-19-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "2 Kings 18:19",
+      "strength": "commonly held",
+      "short": "“Great”: a king set far above other kings",
+      "about": "The Rabshakeh gives his master a title that Assyria's kings took for themselves: “the great king.” The added word “great” marks how far he stood above the many lesser kings who ruled under him.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "2 Kings 18:19",
+        "words": "great",
+        "means": "far above the many lesser kings who ruled under him"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) calls “great” a distinctive epithet that marked emphatically the vast difference between the numerous vassal monarchs and the suzerain of whom they held their crowns. C. F. Keil says the Assyrian, Babylonian and Persian kings all assumed the title because kings of conquered lands were subject to them as vassals.",
+      "limit": "This is what the Rabshakeh calls his own master. It is not the Bible's praise of him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 18:19",
+          "quote": "The great king - This title of the monarchs of Assyria is found in use as early as 1120 B.C. Like the title, \"king of kings,\" the distinctive epithet \"great\" served to mark emphatically the vast difference between the numerous vassal monarchs and the suzerain of whom they held their crowns.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 18:19",
+          "quote": "\"The great king:\" the Assyrian, Babylonian, and Persian kings all assumed this title (cf. Eze 26:7 ; Dan 2:37 ), because kings of conquered lands were subject to them as vassals",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
       "checked": "2026-12-22",
@@ -1753,6 +1897,50 @@
       ]
     },
     {
+      "id": "2-kings-19-11-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "2 Kings 19:11",
+      "refs": [
+        "2 Kings 19:9-10",
+        "2 Kings 19:14"
+      ],
+      "strength": "widely agreed",
+      "short": "Other lands' ruin, told to frighten Hezekiah",
+      "about": "The king of Assyria reminds Hezekiah how Assyria's kings destroyed other countries, and asks if he will be spared. The boast works as a threat, meant to frighten Hezekiah into giving up Jerusalem. Hezekiah takes the letter to the house of the LORD instead (verse 14).",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "2 Kings 19:11",
+        "words": "devoting them to destruction",
+        "means": "the ruin of other countries, held up to terrify Hezekiah into surrender"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls this a menacing letter, sent to force the surrender of the capital and listing conquered places to terrify Hezekiah. Matthew Henry says that to terrify him the king magnifies his achievements, and boasts first of the lands he had conquered. Joseph Benson thinks the message was probably meant to terrify Hezekiah and the people to compliance.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Kings 19:9-13",
+          "quote": "to send a menacing letter to Hezekiah, in order that he might force the king of Judah to an immediate surrender of his capital. This letter ... contained a larger enumeration of conquered places, with the view of terrifying Hezekiah and showing him the utter hopelessness of all attempts at resistance.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 19:8-19",
+          "quote": "To terrify Hezekiah, and drive him from his anchor, he magnifies himself and his own achievements. See how proudly he boasts, 1. Of the lands he had conquered ... All lands, and destroyed utterly!",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Kings 19:9",
+          "quote": "It is probable the king of Assyria thought by this message to terrify Hezekiah and the people to compliance",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-19-11-question",
       "kind": "figure",
       "form": "question",
@@ -1839,6 +2027,57 @@
           "on": "2 Kings 19:21",
           "quote": "are addressed to the great Assyrian monarch himself, and are God's reply to his proud boastings.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-19-21-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "2 Kings 19:21",
+      "strength": "widely agreed",
+      "short": "“Virgin”: Zion, a city the enemy cannot take",
+      "about": "The LORD's word against the king of Assyria calls Zion the “Virgin Daughter.” The added word “Virgin” says that the city is safe from the enemy who threatens her: he cannot take her. Later in the same message the LORD says that He will defend the city.",
+      "refs": [
+        "2 Kings 19:34"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "2 Kings 19:21",
+        "words": "Virgin",
+        "means": "kept safe: a city the enemy cannot take"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) calls “virgin” a remarkable epithet, probably given because Zion had remained inviolable since David. C. F. Keil: a city the Assyrians cannot conquer. C. J. Ball (Ellicott's Commentary): the inviolable security of the citadel of Jehovah. Joseph Benson: she was pure in good measure from idolatry, and God would defend her as parents do their virgin daughters.",
+      "limit": "The cited writers give more than one reason for the word. One thinks it was probably used because no enemy had entered Zion since David's time; another adds that she had been kept in good measure from idols.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 19:21",
+          "quote": "The virgin, the daughter of Zion ... is given the remarkable epithet \"virgin,\" which is not applied to her sister; probably because the true Zion, the city of David, had remained inviolable from David's time, having never been entered by an enemy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 19:21",
+          "quote": "Zion is called a \"virgin\" as being an inviolable city to the Assyrians, i.e., one which they cannot conquer.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 19:21",
+          "quote": "The term Virgin naturally denotes the inviolable security of the citadel of Jehovah.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Kings 19:21",
+          "quote": "Zion or Jerusalem is termed a virgin, because she was pure in good measure from that gross idolatry wherewith other people were defiled ... and to signify that God would defend her ... with no less care than parents do their virgin daughters",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1964,6 +2203,47 @@
       ]
     },
     {
+      "id": "2-kings-19-24-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "2 Kings 19:24",
+      "strength": "commonly held",
+      "short": "The king may boast of plans as if already done",
+      "about": "The king of Assyria boasts, “I have dug wells and drunk foreign waters.” This can be read of what he still meant to do: march through the dry desert and conquer Egypt. On this reading he speaks of it as already done, as a thing beyond all doubt.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "2 Kings 19:24",
+        "words": "I have dug wells and drunk foreign waters",
+        "means": "what the king of Assyria still meant to do on his way into Egypt, spoken of as already done"
+      },
+      "original": {
+        "note": "In Hebrew, the words for dug and drunk are in a form usually used for what is already done.",
+        "strong": [
+          "H6979",
+          "H8354"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) refers the verse to the intended conquest of Egypt, and says the Hebrew perfects represent the thing as already done, as open to no doubt whatever. C. J. Ball (Ellicott's Commentary) says that, as the style is poetical, it would perhaps be correct to take the perfects in a future sense, of digging and drinking in the desert between Egypt and Palestine.",
+      "limit": "The words may also take in what the Assyrian had really done in other dry lands, or tell what he does as a habit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 19:24",
+          "quote": "refers to the intended conquest of Egypt. ... By the perfects the thing is represented as already done, as exposed to no doubt whatever; we must bear in mind, however, that ... the expression is couched in such general terms, that we may also assume that it includes what the Assyrian had really effected in his expeditions through similar regions.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 19:24",
+          "quote": "As the style is poetical, perhaps it would be correct to take the perfects ... in a future sense: “I — I will ascend lofty mountains... I will dig and drink strange waters” the latter in the arid desert that lies between Egypt and Palestine ... Otherwise, both perfects and imperfects may mark what is habitual",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-19-24-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -2057,6 +2337,41 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/268/mode/1up",
           "quote": "“And I will wipe Jerusalem as a man wipeth a dish, wiping it and turning it upside down.” The figure is thus used to emphasise the completeness with which the Lord would empty Jerusalem.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-22-16-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "2 Kings 22:16",
+      "strength": "some interpreters",
+      "short": "The book’s words may explain the “calamity”",
+      "about": "The LORD says He is about to bring calamity on Jerusalem and its people. The words that follow can be read as explaining what that calamity is: “all the words of the book” that Josiah has read, that is, the punishments with which the book of the law threatens rebels and idolaters.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "2 Kings 22:16",
+        "words": "all the words of the book",
+        "means": "what the calamity is: all the punishments with which the book of the law threatens rebels and idolaters"
+      },
+      "original": {
+        "note": "In Hebrew no word for “according to” stands here. The phrase “all the words of the book” (kol divre hassepher) can be taken as set beside the word for calamity, raah, to explain it.",
+        "strong": [
+          "H7451",
+          "H1697",
+          "H5612"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Lord would bring on Jerusalem and its people all the punishments with which the book of the law threatens the rebellious and idolaters. He calls the Hebrew for all the words of the book an explanatory apposition to the word for evil, that is, words set beside it to explain it.",
+      "limit": "The BSB takes the phrase a little differently: the calamity comes “according to all the words of the book” rather than being those words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 22:16",
+          "quote": "that the Lord would bring upon Jerusalem and its inhabitants all the punishments with which the rebellious and idolaters are threatened in the book of the law ... In Kg2 22:16 , הסּפר כּל־דּברי is an explanatory apposition to רעה.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2184,6 +2499,33 @@
           "on": "2 Kings 23:29",
           "quote": "When he had seen him, i.e. when he fought with him, or in the first onset. Thus fighting is called a looking in the face",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/2_kings/23.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-24-1-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "2 Kings 24:1",
+      "strength": "some interpreters",
+      "short": "Nebuchadnezzar may be called king ahead of time",
+      "about": "Nebuchadnezzar is called king of Babylon as he comes against Jehoiakim. On this reading his father was still alive and he did not yet have the throne, but he marched against Judah with a king’s authority. So the verse can be giving him ahead of time the title he was still to receive.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "2 Kings 24:1",
+        "words": "king of Babylon",
+        "means": "the title Nebuchadnezzar was still to receive, given to him before he was king"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that Nebuchadnezzar conquered Judah even before his father's death. He sees no conflict between a report that he was not yet king and the Bible's calling him king proleptically, because he marched against Judah with kingly authority.",
+      "limit": "This takes the invasion to have come before his father died. If it came later, he was already king.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 24:1",
+          "quote": "even before his father's death Nebuchadnezzar had not only smitten the Egyptians, but had also conquered Judah ... And there is no discrepancy between the statement of Berosus, that Nebuchadnezzar was not yet king, and the fact that in the biblical books he is called king proleptically, because he marched against Judah with kingly authority.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

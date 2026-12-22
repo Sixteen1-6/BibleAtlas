@@ -1,6 +1,39 @@
 {
   "notes": [
     {
+      "id": "1-corinthians-1-2-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "1 Corinthians 1:2",
+      "strength": "commonly held",
+      "short": "Two phrases that describe the church's people",
+      "about": "Paul writes to “the church of God in Corinth” and adds two describing phrases: its people are sanctified in Christ Jesus and called to be holy. These are not a second group of people. The phrases describe those who make up the church, and can be read as showing who truly belongs to it.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "1 Corinthians 1:2",
+        "words": "sanctified in Christ Jesus and called to be holy",
+        "means": "describe the people who make up the church"
+      },
+      "evidence": "John Calvin calls the two phrases epithets, by which Paul points out what sort of persons ought to be reckoned among the true members of the Church. T. Teignmouth Shore (Ellicott's Commentary) says the sanctified are not another class of persons: the words describe those who compose the Church, who are further described as called to be saints.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 1:2",
+          "quote": "Sanctified in Christ Jesus, called to be saints He makes mention of the blessings with which God had adorned them ... Meanwhile, by these two epithets, he points out what sort of persons ought to be reckoned among the true members of the Church, and who they are that belong of right to her communion.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 1:2",
+          "quote": "Them that are sanctified in Christ Jesus. — This is not another class of persons, but a description of those who compose “the Church” — who are further described as “called to be saints”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-1-2-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -206,6 +239,37 @@
       ]
     },
     {
+      "id": "1-corinthians-1-17-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 1:17",
+      "strength": "some interpreters",
+      "short": "Paul may foresee a charge of neglecting baptism",
+      "about": "Paul has just said that he baptized only a few in Corinth. Since Christ told His apostles to baptize as well as teach, someone might say Paul had not done his duty. His words can be read as answering this before it is said: the main work Christ gave him was to preach the gospel.",
+      "refs": [
+        "1 Corinthians 1:14-16",
+        "Matthew 28:19-20"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 1:17",
+        "words": "to preach the gospel",
+        "means": "may answer the charge of a duty left undone: teaching, not baptizing, was the chief part of his office"
+      },
+      "evidence": "John Calvin says Paul anticipates an objection that might be brought against him, that he had not discharged his duty, since Christ commands His apostles to baptize as well as teach. He says Paul replies that baptizing was not the principal department of his office, for the duty of teaching had been principally enjoined upon him.",
+      "limit": "This does not say that Paul was forbidden to baptize or that baptism matters little: he did baptize some in Corinth (1 Corinthians 1:14-16). The words can also be read simply as his reason for baptizing so few there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 1:17",
+          "quote": "He anticipates an objection that might, perhaps, be brought against him — that he had not discharged his duty, inasmuch as Christ commands his Apostles to baptize as well as teach. Accordingly he replies, that this was not the principal department of his office, for the duty of teaching had been principally enjoined upon him as that to which he should apply himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-1-21-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -252,6 +316,42 @@
           "quote": "He makes a concession when he calls the gospel the foolishness of preaching, having that appearance in the view of those foolish sages (μωροσόφοις) who, intoxicated with false confidence, fear not to subject God’s sacred truth to their senseless criticism.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-1-21-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "1 Corinthians 1:21-22",
+      "strength": "commonly held",
+      "short": "Why the preaching of Christ seemed foolishness",
+      "about": "God was pleased to save believers “through the foolishness of what was preached.” Paul then explains how it came to be counted foolishness: “Jews demand signs and Greeks search for wisdom.” One looked for signs and the other for wisdom, but what he preached was Christ crucified (1:23).",
+      "refs": [
+        "1 Corinthians 1:23"
+      ],
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "1 Corinthians 1:22",
+        "words": "Jews demand signs and Greeks search for wisdom",
+        "means": "how the preaching of Christ crucified came to be counted foolishness"
+      },
+      "evidence": "John Calvin says this explains the statement before it, showing in what respects the preaching of the gospel is accounted foolishness, though Paul also goes a step farther; in Christ crucified there appears at first view nothing but weakness and folly. A. R. Fausset (Jamieson, Fausset and Brown) says the verse illustrates how the preaching of Christ crucified came to be deemed foolishness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 1:22",
+          "quote": "This is explanatory of the preceding statement — showing in what respects the preaching of the gospel is accounted foolishness At the same time he does not simply explain, but even goes a step farther ... We, on the other hand, preach Christ crucified, wherein there appears at first view nothing but weakness and folly.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Corinthians 1:22",
+          "quote": "This verse illustrates how the \"preaching\" of Christ crucified came to be deemed \"foolishness\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1424,6 +1524,42 @@
       ]
     },
     {
+      "id": "1-corinthians-3-1-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 3:1-3",
+      "strength": "commonly held",
+      "short": "Paul says why he taught them only the basics",
+      "about": "Paul has just said that the spiritual man judges all things. Yet he had taught the Corinthians only the first things of the faith, and they could hold that against him. He meets the objection with the reason: they were not ready for more, because they were “still worldly”.",
+      "refs": [
+        "1 Corinthians 2:15"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 3:1",
+        "words": "I could not address you as spiritual",
+        "means": "the reason he had taught them only the first things of the faith: they were not ready for more"
+      },
+      "evidence": "Albert Barnes says the verse is designed to meet an implied objection, that Paul had confined himself to the more elementary parts of religion, and that he now states the reason. T. Teignmouth Shore (Ellicott's Commentary) says Paul shows that the fault they find with him for not giving them more advanced teaching really lies at their own door.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 3:1",
+          "quote": "This is designed to meet an implied objection. ... they would recollect that he ... had confined himself to the more elementary parts of religion when he came among them. ... He now states the reason why he had not done it. ... It was, that they were carnal, and not qualified to understand the deep mysteries of the gospel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 3:2-3",
+          "quote": "It is for this absence of growth — for their continuing up to this time in the same condition — that the Apostle reproaches them; and he shows that the fault which they find with him for not having given them more advanced teaching really lies at their own door.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-3-2-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1820,6 +1956,37 @@
           "source": "barnes",
           "on": "1 Corinthians 3:17",
           "quote": "The Greek word is the same in both parts of the sentence. ... This is presented in the form of an adage or proverb. And the truth here stated is based on the fact that the temple of God was inviolable. ... The figurative sense is, \"If any man by his doctrines or precepts shall pursue such a course as tends to destroy the church, God shall severely punish him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-3-21-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Corinthians 3:21",
+      "strength": "some interpreters",
+      "short": "“stop boasting in men” can be read as a rebuke",
+      "about": "Some at Corinth were forming parties behind different leaders. Paul's words “stop boasting in men” can be read as a rebuke of this. The reason follows at once: all things are theirs, so they should not divide into parties under one leader or another.",
+      "refs": [
+        "1 Corinthians 3:4",
+        "1 Corinthians 3:22"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "1 Corinthians 3:21",
+        "words": "stop boasting in men",
+        "means": "a rebuke of believers for forming parties behind different leaders"
+      },
+      "evidence": "Albert Barnes says that ranging under different leaders, as the Jews did, and boasting of whom one followed, as the Greeks did, began to show itself in the Christian church, and that Paul here rebukes and opposes it. He calls the next words a reason why they should not range themselves in parties under different leaders.",
+      "limit": "The words are also a plain command, the conclusion of what Paul has just said. On this reading the rebuke is heard in the command.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 3:21",
+          "quote": "It was common among the Jews to range themselves under different leaders ... and for the Greeks, also, to boast themselves to be the followers of Pythagoras ... The same thing began to be manifest in the Christian church; and Paul here rebukes and opposes it. For all things are yours - This is a reason why they should not range themselves in parties or factions under different leaders.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -2547,6 +2714,44 @@
       ]
     },
     {
+      "id": "1-corinthians-6-4-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Corinthians 6:4",
+      "strength": "commonly held",
+      "short": "A question that can be read as a rebuke",
+      "about": "Believers at Corinth were taking everyday disputes to judges who were not believers. Paul asks if they appoint as judges people of no standing in the church. That can be read as meaning those same judges, so that the question rebukes what they were doing. He adds, “I say this to your shame.”",
+      "refs": [
+        "1 Corinthians 6:1",
+        "1 Corinthians 6:5-6"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "1 Corinthians 6:4",
+        "words": "do you appoint as judges those of no standing in the church?",
+        "means": "a rebuke for taking their disputes to judges who were not believers"
+      },
+      "evidence": "Albert Barnes thinks the words are probably a question about pagan magistrates, and says it is designed as a severe reproof for what they had been accustomed to do. Simon Browne (Matthew Henry's Commentary) says Paul reproves them for going to law before heathen judges, and thinks the question about those judges is perhaps the most proper reading here.",
+      "limit": "The Greek verb can also be read as a command to set the least esteemed to judge. Read that way, it may be irony that still shames them, or plain advice rather than a rebuke.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 6:4",
+          "quote": "may be either in the imperative mood ... or it may be regarded as in the indicative, and to be rendered interrogatively, \"Do ye set or appoint them to judge who are of little repute for their wisdom and equity?\" that is, pagan magistrates. The latter is probably the correct rendering ... It is designed, therefore, as a severe reproof for what they had been accustomed to do",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 6:1-8",
+          "quote": "Here the apostle reproves them for going to law with one another before heathen judges for little matters ... Must you, about the affairs of this life, set those to judge who are of no esteem in the church?\" (so some read, and perhaps most properly ... \"Must those be called in to judge in your controversies of whom you ought to entertain so low an opinion? Is this not shameful?\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-6-5-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -2618,6 +2823,51 @@
           "source": "calvin",
           "on": "1 Corinthians 6:7",
           "quote": "What Paul, then, condemns in the Corinthians is this — that they harassed one another with law-suits. He states the reason of it — that they were not prepared to bear injuries patiently. ... the reason why Paul condemns law-suits is, that we ought to suffer injuries with patience. ... Paul does not condemn law-suits on the ground of its being a wrong thing in itself",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-6-7-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Corinthians 6:7",
+      "strength": "widely agreed",
+      "short": "Paul rebukes believers for suing one another",
+      "about": "Paul has blamed the Corinthians for taking each other before unbelieving judges. Now he rebukes them for the lawsuits themselves. That they have them at all, he says, means they are defeated already, and he asks why they would not rather be wronged or cheated.",
+      "refs": [
+        "1 Corinthians 6:1",
+        "1 Corinthians 6:6"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "1 Corinthians 6:7",
+        "words": "you are thoroughly defeated already",
+        "means": "a rebuke of believers for going to law with one another"
+      },
+      "evidence": "John Calvin calls this the second part of the reproof, now on the ground of their going to law with each other. T. Teignmouth Shore (Ellicott's Commentary) says Paul goes one step farther and condemns the spirit of litigation itself. Simon Browne (Matthew Henry's Commentary) says Paul blames them that they did not suffer wrong rather than go to law.",
+      "limit": "The rebuke need not forbid every use of a court. On one reading believers may still seek their rights in a moderate and loving way. Another takes the rebuke to be about lawsuits over small matters.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 6:7",
+          "quote": "Here we have the second part of the reproof, which contains a general doctrine; for he now reproves them, not on the ground of their exposing the gospel to derision and disgrace, but on the ground of their going to law with each other. ... Christians are not prohibited from prosecuting their rights moderately, and without any breach of love.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 6:7",
+          "quote": "The Apostle in this verse goes one step farther, and condemns the Corinthians, not only on the ground of the tribunals to which they resorted being heathen, but further condemns the spirit of litigation itself.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 6:1-8",
+          "quote": "Here the apostle reproves them for going to law with one another before heathen judges for little matters; and therein blames all vexatious law-suits. ... the apostle blames them that they did not suffer wrong rather than go to law",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -2983,6 +3233,51 @@
       ]
     },
     {
+      "id": "1-corinthians-7-14-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 7:14",
+      "strength": "widely agreed",
+      "short": "Paul answers a fear about an unbelieving spouse",
+      "about": "Paul has told believers not to divorce an unbelieving husband or wife who is willing to stay. A believer might fear being defiled by so close a tie. Paul meets that fear: the unbeliever does not defile the believer, but “is sanctified” through the believer, so the two may stay together.",
+      "refs": [
+        "1 Corinthians 7:12-13",
+        "1 Corinthians 7:16"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 7:14",
+        "words": "is sanctified through his believing wife",
+        "means": "the answer to the fear that living with an unbelieving husband or wife defiles a Christian: it does not"
+      },
+      "evidence": "Albert Barnes says the object of the statement seems to be to meet an objection, that a believer would be polluted by such a connection. John Calvin says Paul obviates an objection that might make believers anxious, and that we must not fear contagion. T. Teignmouth Shore (Ellicott's Commentary) says any scruple that union with an unbeliever would be defiling is here removed.",
+      "limit": "“Sanctified” does not mean here that the unbelieving husband or wife is already saved: verse 16 still asks whether he or she will be. The note does not settle in what sense the children are holy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 7:14",
+          "quote": "And the object of this statement seems to be, to meet an objection which might exist in the mind, and which might, perhaps, be urged by some. ... Shall I not be polluted by such a connection? ... To this the apostle replies ... The connection produces a species of sanctification, or diffuses a kind of holiness over the unbelieving party by the believing party",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 7:14",
+          "quote": "He obviates an objection, which might occasion anxiety to believers. ... it seems impossible that a believing husband should live with an ungodly wife, or the converse of this, without being polluted by so close a connection. Paul therefore declares here, that marriage is, nevertheless, sacred and pure, and that we must not be apprehensive of contagion",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 7:14",
+          "quote": "Any scruple which a Christian might have felt as to whether matrimonial union with an unbeliever would be defiling is here removed ... the purity of the believing partner in this union, being a lawful one, as it were, entirely overweighs the impurity of the unbeliever",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-7-15-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -3303,6 +3598,36 @@
       ]
     },
     {
+      "id": "1-corinthians-7-25-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 7:25",
+      "strength": "some interpreters",
+      "short": "“No command”: Paul may be meeting an objection",
+      "about": "Paul says openly that he has “no command from the Lord” about the unmarried. This can be read as meeting an objection before anyone makes it: that no express command says who should marry and who should not. He grants this, then gives his judgment as one whom the Lord's mercy has made trustworthy.",
+      "refs": [
+        "1 Corinthians 7:40"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 7:25",
+        "words": "I have no command from the Lord",
+        "means": "can be read as granting, before anyone objects, that no express command says who should marry and who should not"
+      },
+      "evidence": "John Calvin says that, in the way of anticipating an objection, Paul acknowledges he has no express precept in the law pointing out who ought to marry and who not, and that he then secures authority for his decision, so that no one may think himself at liberty to reject it.",
+      "limit": "Paul does not voice the objection, so the words can also be read simply as a plain statement. They do not make his judgment only a man's opinion: in verse 40 he says, “I think that I too have the Spirit of God.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 7:25",
+          "quote": "in the way of anticipating an objection, he acknowledges that he has no express precept in the law, pointing out who ought to marry, and who not ... He secures authority for his decision, that no one may think himself at liberty to reject it, if he chooses.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-7-40-irony",
       "kind": "figure",
       "form": "irony",
@@ -3415,6 +3740,71 @@
           "source": "henry",
           "on": "1 Corinthians 8:4-6",
           "quote": "we know that an idol is nothing in the world; or, there is no idol in the world; or, an idol can do nothing in the world: for the form of expression in the original is elliptical. The meaning in the general is, that heathen idols have no divinity in them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-8-8-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 8:8-9",
+      "strength": "commonly held",
+      "short": "Paul may voice their argument, then answer it",
+      "about": "The words “food does not bring us closer to God” can be read as the argument of those who ate food offered to idols: eating makes no one better or worse, so it hardly matters. Paul grants that this is true, then answers in the next verse: their freedom must not make the weak stumble.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 8:8",
+        "words": "food does not bring us closer to God",
+        "means": "can be read as the argument of those who ate food offered to idols, which Paul grants and then answers"
+      },
+      "evidence": "Albert Barnes takes the verse as the view presented by those in Corinth who argued for eating meat offered to idols, and says the apostle replies to this argument in what follows. John Calvin says it was, or may have been, another of their pretexts, brought forward in the person of others, and that Paul admits it is true but answers that our liberty must not injure our neighbors.",
+      "limit": "The verse does not say whose argument this is, and it can also be read as Paul's own statement. Either way he agrees with it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 8:8",
+          "quote": "This is to be regarded as the view presented by the Corinthian Christians, or by the advocates for partaking of the meat offered in sacrifice to idols. ... To this argument the apostle replies ... that, although this might be true in itself, yet it might be the occasion of leading others into sin",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 8:8",
+          "quote": "This was, or may have been, another pretext made use of by the Corinthians ... Paul answers: “We must at the same time take care that our liberty does not do injury to our neighbors.” ... While he brings this forward in the person of others by anthypophora, he at the same time admits that it is true",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-8-10-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Corinthians 8:10",
+      "strength": "some interpreters",
+      "short": "“will he not be encouraged” can be read as a rebuke",
+      "about": "A well informed believer eats in an idol's temple, and someone with a weak conscience sees it. Paul asks if that will not encourage him to eat what was offered to idols. The question can be read as a rebuke of those whose example emboldened others to act against their own conscience.",
+      "refs": [
+        "1 Corinthians 8:9",
+        "1 Corinthians 10:20-21"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "1 Corinthians 8:10",
+        "words": "will he not be encouraged",
+        "means": "a rebuke of believers whose example emboldened others to act against their own conscience"
+      },
+      "evidence": "John Calvin says that he who sees them is confirmed by their example to venture on the same thing, and that Paul reproves them because they emboldened the ignorant to hurry on, contrary to conscience, to attempt what they did not think it lawful for them to do.",
+      "limit": "Paul has just told them to be careful, so the question can also be heard simply as a warning. On this reading the rebuke is for the harm done to others. Paul warns against sharing in idol feasts later in the letter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 8:10",
+          "quote": "he who seeth thee, though he is not endowed with knowledge, is notwithstanding confirmed by thine example to venture upon the same thing ... For he reproves them, as I have said, because they emboldened the ignorant to hurry on, contrary to conscience, to attempt what they did not think it lawful for them to do.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -4302,6 +4692,50 @@
       ]
     },
     {
+      "id": "1-corinthians-10-4-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "1 Corinthians 10:4",
+      "strength": "widely agreed",
+      "short": "“Spiritual” tells us that the rock was a sign",
+      "about": "Paul adds the word “spiritual” to the rock that gave Israel water in the desert. The added word tells us that the rock was more than a source of water: it was a sign of spiritual things. Paul goes on to say what it pointed to: “that rock was Christ”.",
+      "refs": [
+        "Exodus 17:6"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "1 Corinthians 10:4",
+        "words": "spiritual rock",
+        "means": "tells the reader that the rock was a sign of spiritual things"
+      },
+      "evidence": "John Calvin says the epithet is applied to the rock simply that we may know it was a token of a spiritual mystery. Simon Browne (Matthew Henry's Commentary) says it is called a spiritual rock because it typified spiritual things. Albert Barnes says it is called spiritual not from anything special in the rock, but as the source of supernatural mercies and the emblem of spiritual ones.",
+      "limit": "The words can also be read of Christ Himself, who went with Israel, rather than of the rock that Moses struck.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 10:4",
+          "quote": "the rock is spoken of as spiritual ... that epithet is applied to it simply that we may know that it was a token of a spiritual mystery.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 10:1-5",
+          "quote": "Now all the Jews did eat of this meat, and drink of this rock, called here a spiritual rock, because it typified spiritual things.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 10:4",
+          "quote": "The Rock here is called \"spiritual,\" not from anything special in the nature of the rock, but because it was the source to them of supernatural mercies, and became thus the emblem and demonstration of the divine favor, and of spiritual mercies conferred upon them by God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-10-6-type",
       "kind": "figure",
       "form": "type",
@@ -4348,6 +4782,33 @@
           "source": "calvin",
           "on": "1 Corinthians 10:11",
           "quote": "all these things happened to the Israelites, that they might be types to us — that is, examples ... by these examples, like so many pictures, we are instructed what judgments of God are impending over idolaters, fornicators, and other contemners of God. ... For that people was a figure of the Christian Church, in such a manner as to be at the same time a true Church.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-10-11-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "1 Corinthians 10:11",
+      "strength": "some interpreters",
+      "short": "Israel's story was written down to warn us",
+      "about": "What befell Israel in the wilderness “happened to them as examples.” The next words can be read as explaining this: these things “were written down as warnings for us.” So read, the record was made, not for the people it tells of, but for those who came after them.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "1 Corinthians 10:11",
+        "words": "were written down as warnings for us",
+        "means": "in what way they are examples: the record was made for us, to warn us"
+      },
+      "evidence": "John Calvin says this second clause is explanatory of the former, since it was of no importance to the Israelites, but to us exclusively, that these things should be committed to record. He adds that it does not follow that these were not true chastisements from God, suited for their correction at that time.",
+      "limit": "This does not mean that the punishments were not real correction from God for Israel at the time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 10:11",
+          "quote": "They are written for our admonition This second clause is explanatory of the former; for it was of no importance to the Israelites, but to us exclusively, that these things should be committed to record. It does not, however, follow from this, that these inflictions were not true chastisements from God, suited for their correction at that time",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -4583,6 +5044,50 @@
       ]
     },
     {
+      "id": "1-corinthians-10-19-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 10:19-20",
+      "strength": "widely agreed",
+      "short": "Paul asks the question his words might raise",
+      "about": "Paul warns against sharing in idol sacrifices by pointing to the Lord's Supper and Israel's altar. Someone might conclude that he now takes an idol to be a real god. He asks that question himself and answers “No” in the next verse: the danger is that the sacrifices “are offered to demons”.",
+      "refs": [
+        "1 Corinthians 8:4",
+        "1 Corinthians 10:16-18"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 10:19",
+        "words": "that an idol is anything",
+        "means": "the wrong conclusion someone might draw from what Paul has said, which he raises himself and then denies"
+      },
+      "evidence": "John Calvin says it might be objected that Paul thinks idols are something, and that he answers by pointing to the intention of those who sacrifice. A. R. Fausset (Jamieson, Fausset and Brown) says the verse guards against the inference that an idol is really a god. T. Teignmouth Shore (Ellicott's Commentary) says it might have been argued that Paul admitted idols to be as real as Israel's God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 10:19",
+          "quote": "Now it might readily be objected — “What comparison is there between the living God and idols? ... Do you think that idols are anything, or can do anything?” He answers, that he does not look to the idols themselves; but rather has in view the intention of those who sacrifice to idols. ... He confesses, therefore, that an idol is nothing.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Corinthians 10:19",
+          "quote": "The inference might be drawn from the analogies of the Lord's Supper and Jewish sacrifices, that an idol is really what the heathen thought it to be, a god, and that in eating idol-meats they had fellowship with the god. This verse guards against such an inference",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 10:19",
+          "quote": "What say I then? — It might have been argued from the preceding verse that the Apostle admitted the heathen offerings and the idols to which they were offered to be as real as were the offerings and Being to whom the altar was erected by Israel, whereas in 1Co 8:4 he had asserted the contrary.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-10-20-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -4703,6 +5208,37 @@
           "on": "1 Corinthians 10:24",
           "quote": "Let no man, therefore, seek his own Advantage or pleasure; but every man another's wealth Or weal",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-10-30-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Corinthians 10:30",
+      "strength": "some interpreters",
+      "short": "“why am I denounced” can be read as a rebuke",
+      "about": "Paul asks why he should be denounced over food he gives thanks for. On one reading the question means, why act so that the freedom God gives is counted against me as a fault? It then rebukes those who needlessly use their freedom in ways that give offense and hurt weak consciences.",
+      "refs": [
+        "1 Corinthians 10:28-29",
+        "1 Corinthians 10:32"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "1 Corinthians 10:30",
+        "words": "why am I denounced",
+        "means": "a rebuke of those who needlessly give offense and hurt weak consciences"
+      },
+      "evidence": "John Calvin takes the question to mean, since all things are lawful for me by God's kindness, why should I act so that it is reckoned to me as a vice? He says Paul here reproves the forwardness of those who of their own accord give occasion of offense and hurt weak consciences, when neither necessity nor expediency calls for it.",
+      "limit": "The question can also be read as a defense of the believer who gives thanks, whom no one has a right to condemn, or as the complaint of someone who objects to the limit Paul has just set.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 10:30",
+          "quote": "“As it is owing to the kindness of God that all things are lawful for me, why should I act in such a manner, that it should be reckoned to my account as a vice?” ... Paul here reproves the forwardness of those, who of their own accord give occasion of offense, and hurt weak consciences, when neither necessity or expediency calls for it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6089,6 +6625,37 @@
       ]
     },
     {
+      "id": "1-corinthians-14-1-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 14:1",
+      "strength": "some interpreters",
+      "short": "Paul may show that love does not set gifts aside",
+      "about": "Paul has just called love the greatest, and said that with great gifts but no love he would be nothing. The Corinthians might object that despising God's gifts would wrong Him. The words “eagerly desire spiritual gifts” can be read as answering that beforehand: he is not drawing them from the gifts.",
+      "refs": [
+        "1 Corinthians 13:2",
+        "1 Corinthians 13:13"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 14:1",
+        "words": "eagerly desire spiritual gifts",
+        "means": "can be read as answering those who might object that they would wrong God by despising His gifts"
+      },
+      "evidence": "John Calvin says that, lest the Corinthians should object that they wronged God if they despised His gifts, the Apostle anticipates this objection by declaring that it was not his design to draw them away from those gifts, and that he commends the pursuit of them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 14:1",
+          "quote": "Lest the Corinthians should object that they wronged God, if they despised his gifts, the Apostle anticipates this objection by declaring, that it was not his design to draw them away even from those gifts that they had abused — nay rather he commends the pursuit of them, and wishes them to have a place in the Church.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Paul does not voice the objection himself. The words can also be read simply as his next command, after the call to pursue love."
+    },
+    {
       "id": "1-corinthians-14-2-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -6287,6 +6854,81 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "1-corinthians-14-20-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 14:20",
+      "strength": "commonly held",
+      "short": "Paul guards his words about being like children",
+      "about": "Paul tells the Corinthians to stop thinking like children, then guards that rebuke. On one reading, they might reply that being like children is praised elsewhere; on another, he might seem to speak lightly of children. So he adds that where evil is concerned they should be like infants.",
+      "refs": [
+        "Matthew 18:3-4"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 14:20",
+        "words": "In regard to evil be infants",
+        "means": "answers beforehand what his rebuke might raise: in one thing it is good to be like children"
+      },
+      "evidence": "John Calvin says that, lest the Corinthians reply that to be spiritually children is elsewhere commended, Paul anticipates this objection and exhorts them to be children in malice but not in understanding. Albert Barnes says that, as if his rebuke would appear to be speaking lightly of children, Paul adds that in another respect it would be well to be like them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 14:20",
+          "quote": "lest the Corinthians should say in reply, that to be spiritually children, is elsewhere commended ... Paul anticipates this objection, and exhorts them, indeed, to be children in malice, but to beware of being children in understanding",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 14:20",
+          "quote": "He had just told them that in one respect they ought not to be children. Yet, as if this would appear to be speaking lightly of children - and Paul would not speak lightly of anyone, even of a child - he adds, that in \"another\" respect it would be well to be like them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-14-21-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "1 Corinthians 14:21",
+      "refs": [
+        "Isaiah 28:11",
+        "Deuteronomy 28:49",
+        "1 Corinthians 14:39"
+      ],
+      "strength": "commonly held",
+      "short": "God threatens to speak in a language not their own",
+      "about": "Paul quotes Isaiah, where God says He will speak to the people of that day through foreign tongues. This can be read as a threat: to be left to speech they cannot follow is a mark of God's judgment. On this reading, Paul shows how wrong it is to be eager for what God threatens as a punishment.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "1 Corinthians 14:21",
+        "words": "By strange tongues and foreign lips I will speak to this people",
+        "means": "a threat of punishment: the people will be spoken to in speech that they do not understand"
+      },
+      "evidence": "Simon Browne, in Matthew Henry's commentary, says the passages Paul is thought to refer to are given by way of threatening, and calls tongues, as the Corinthians used them, a token of judgment from God. John Calvin says the Corinthians eagerly desire what the Lord threatens to send as the severest punishment, and that Paul grounds this on Isaiah.",
+      "limit": "The strange speech can be read as other languages, or as God's own word, which the people no longer understood. The note does not call the gift of tongues itself a punishment. Paul tells the church not to forbid it (1 Corinthians 14:39).",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Corinthians 14:21",
+          "quote": "Tongues, as the Corinthians used them, were rather a token of judgment from God ... To both these passages, it is thought, the apostle refers. Both are delivered by way of threatening ... The meaning in this view is that it is an evidence that a people are abandoned of God when he gives them up to this sort of instruction, to the discipline of those who speak in another language.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 14:20",
+          "quote": "the Corinthians are so infatuated, that they ... eagerly desire, as though it were a singular benefit, what the Lord threatens that he will send, when he designs to inflict upon his people the severest punishment. ... this statement is grounded on the testimony of Isaiah, which he immediately afterwards subjoins.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22"
     },
     {
       "id": "1-corinthians-14-22-words-left-out",
@@ -6572,6 +7214,44 @@
           "source": "calvin",
           "on": "1 Corinthians 14:33",
           "quote": "For God is not of confusion. We must understand the word Author, or some term of that kind.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-14-35-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 14:35",
+      "strength": "commonly held",
+      "short": "How then may women learn? Paul answers: at home",
+      "about": "Paul has said that women are to be silent in the churches (14:34). That might seem to leave them no way to ask and learn. He meets the thought before anyone raises it: if they wish to inquire about something, they may, but by asking at home and not in the assembly.",
+      "refs": [
+        "1 Corinthians 14:34",
+        "1 Corinthians 11:5"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 Corinthians 14:35",
+        "words": "they are to ask their own husbands at home",
+        "means": "the answer to the objection Paul foresees: women may still ask and learn, but at home and not in the assembly"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls this the anticipation of an objection: women may say, may we not ask a question publicly so as to learn, and Paul replies that they should ask at home. John Calvin says that Paul, so as not to seem to shut women out from opportunities of learning, desires them to inquire in private.",
+      "limit": "This note is only about how Paul meets the objection. It does not settle how his rule fits with the women who pray and prophesy in 1 Corinthians 11:5.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Corinthians 14:35",
+          "quote": "Anticipation of an objection. Women may say, \"But if we do not understand something, may we not 'ask' a question publicly so as to 'learn'? Nay, replies Paul, if you want information, 'ask' not in public, but 'at home'; ask not other men, but 'your own particular (so the Greek) husbands.'\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 14:35",
+          "quote": "That he may not seem, by this means, to shut out women from opportunities of learning, he desires them, if they are in doubt as to anything, to inquire in private, that they may not stir up any disputation in public.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -6993,6 +7673,39 @@
       ]
     },
     {
+      "id": "1-corinthians-15-27-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "1 Corinthians 15:27",
+      "refs": [
+        "Psalm 8:6",
+        "1 Corinthians 15:25-26",
+        "Ephesians 1:22",
+        "Hebrews 2:8"
+      ],
+      "strength": "some interpreters",
+      "short": "“Has put” may speak of the future as already done",
+      "about": "Paul quotes the psalm: God “has put” everything under Christ's feet. Yet death, the last enemy, is still to be destroyed (verse 26). The words can be read as speaking of what is to come as if it were done, because what God has said is that sure.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "1 Corinthians 15:27",
+        "words": "has put",
+        "means": "what God has said He will do, spoken of as already done because it is so sure"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) takes “all things” to include death. He says the words are “hath put” because what God has said is the same as if it were already done, so sure is it.",
+      "limit": "The words can also be taken as already true: Paul says elsewhere that God “put everything under His feet” (Ephesians 1:22). The note does not deny that Christ reigns now. Paul says He must reign until all His enemies are under His feet (verse 25).",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Corinthians 15:27",
+          "quote": "all things--including death ... It is said, \"hath put,\" for what God has said is the same as if it were already done, so sure is it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
       "id": "1-corinthians-15-28-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -7197,6 +7910,42 @@
       ]
     },
     {
+      "id": "1-corinthians-15-42-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "1 Corinthians 15:42",
+      "strength": "commonly held",
+      "short": "How the dead will rise: never to decay again",
+      "about": "After his pictures of seed, flesh and stars (15:36-41), Paul says, “So will it be with the resurrection of the dead.” He then spells out what he means: “What is sown is perishable; it is raised imperishable.” The body that now decays will be raised never to decay again.",
+      "refs": [
+        "1 Corinthians 15:36-41"
+      ],
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "1 Corinthians 15:42",
+        "words": "What is sown is perishable; it is raised imperishable",
+        "means": "how the raised body will differ from the body now: it will never decay"
+      },
+      "evidence": "John Calvin says that Paul, so that no doubt may remain, explains himself by unfolding the difference between the present condition and that after the resurrection. Simon Browne (Matthew Henry's Commentary) says Paul now speaks directly to the point, the resurrection of the dead, and specifies some particulars: the first is that it is sown in corruption and raised in incorruption.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 15:42-43",
+          "quote": "It is sown in corruption That there may be no doubt remaining, Paul explains himself, by unfolding the difference between their present condition, and that which will be after the resurrection. ... he says, that our body is now, indeed, subject to mortality and ignominy, but will then be glorious and incorruptible.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 15:42",
+          "quote": "To speak directly to the point: So also, says he, is the resurrection of the dead ... But he specifies some particulars: as, (1.) It is sown in corruption, it is raised in incorruption. ... when we rise, they will be out of the power of the grave, and never more be liable to corruption.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-15-42-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -7280,6 +8029,43 @@
           "on": "1 Corinthians 15:48",
           "quote": "As is the earthy The first Adam after his fall; such are they also that are earthy ... And as is the heavenly Man, Christ, at present; such are Or rather, shall be; they that are heavenly",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-15-50-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "1 Corinthians 15:50",
+      "strength": "commonly held",
+      "short": "Paul now says plainly what he has meant",
+      "about": "“Now I declare to you” opens a plainer word on what Paul has said. Believers will “bear the likeness of the heavenly man” (verse 49), and this can be read as telling what that means for the body: as it is now, open to decay, it cannot enter God's kingdom, so it must be made new.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "1 Corinthians 15:50",
+        "words": "cannot inherit the kingdom of God",
+        "means": "the plainer statement: our bodies as they are now cannot enter, so they must be changed"
+      },
+      "refs": [
+        "1 Corinthians 15:49"
+      ],
+      "evidence": "John Calvin says the opening clause shows that what follows explains the statement before it: bearing the image of the heavenly Adam means that our bodies must be renewed. Albert Barnes takes Paul to give here the substance of all he has said, to prevent any mistake about the bodies that will be raised: all, dead and living, must be changed before they can be prepared for heaven.",
+      "limit": "What is made plain is read in two ways: the promise of verse 49 just before it, or all that the chapter has said of the body.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 15:50",
+          "quote": "This clause intimates, that what follows is explanatory of the foregoing statement. “What I have said as to bearing the image of the heavenly Adam means this — that we must be renewed in respect of our bodies, inasmuch as our bodies, being liable to corruption, cannot inherit God’s incorruptible kingdom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 15:50",
+          "quote": "I do it as containing the substance of all that I have said. I do it in order to prevent all mistake in regard to the nature of the bodies which shall be raised up. ... This affirmation is made respecting all the dead and all the living, that there must be a material and important change in regard to them before they can be prepared for heaven.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7539,6 +8325,42 @@
           "source": "henry",
           "on": "1 Corinthians 15:51-58",
           "quote": "And upon this destruction of death will they break out into a song of triumph. 1. They will glory over death as a vanquished enemy, and insult this great and terrible destroyer",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-15-56-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "1 Corinthians 15:56",
+      "strength": "commonly held",
+      "short": "Paul explains what death's “sting” is: sin",
+      "about": "Verse 55 asks, “Where, O Death, is your sting?” Here Paul explains what that sting is: sin. Death came by sin, and it is sin that gives death its power to hurt.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "1 Corinthians 15:56",
+        "words": "The sting of death is sin",
+        "means": "explains the sting named in verse 55: sin, which gives death its power to hurt"
+      },
+      "refs": [
+        "1 Corinthians 15:55"
+      ],
+      "evidence": "Adam Clarke says the apostle explains himself particularly here: sin brought death in and armed it with all its destroying force. Simon Browne (Matthew Henry's commentary) takes the sting as death's power to hurt, and says the words give the account of where it came from: sin alone gives death's dart its venom, and is the parent of death.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 Corinthians 15:56",
+          "quote": "The apostle explains himself particularly here: death could not have entered into the world if sin had not entered first; it was sin that not only introduced death, but has armed him with all his destroying force; the goad or dagger of death is sin; by this both body and soul are slain.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 15:55-56",
+          "quote": "O death! where is thy sting? Where is now thy sting, thy power to hurt? ... In the account given whence death had its power to hurt: The sting of death is sin. This gives venom to his dart: this alone puts it into the power of death to hurt and kill. ... Note, Sin is the parent of death, and gives it all its hurtful power.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }

@@ -60,6 +60,36 @@
       ]
     },
     {
+      "id": "joel-1-2-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Joel 1:2",
+      "strength": "some interpreters",
+      "short": "May be a rebuke for ignoring so rare a judgment",
+      "about": "Joel asks whether anything like the locusts of verse 4 ever happened in the people's days or their fathers' days. The question can be read as a rebuke. So rare a judgment should have woken them, yet they paid no attention to it.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Joel 1:2",
+        "words": "Has anything like this ever happened in your days",
+        "means": "a rebuke: the people neglected a judgment of God so rare that it should have woken them"
+      },
+      "refs": [
+        "Joel 1:4"
+      ],
+      "evidence": "John Calvin says the prophet here reproves the hardness of the people. With the question whether such a thing had happened in their days he reproves their dullness, since they neglected a judgment of God which from its very rareness ought to have awakened their minds. Some, he says, think a future punishment is meant; he does not.",
+      "limit": "The words can also be taken as a plain question that shows how rare the plague was. Some take the locusts as a judgment still to come; the rebuke rests on reading them as one already sent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 1:2",
+          "quote": "Some think that a future punishment is denounced; but ... on the contrary, he reproves here the hardness of the people ... This dullness the Prophet now reproves, Has such a thing, he says, “happened in your days, or in the days of your fathers? ... ye neglect this judgment of God, which from its very rareness ought to have awakened your minds.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joel-1-3-climbing",
       "kind": "parallelism",
       "form": "climbing",
@@ -177,6 +207,42 @@
       ]
     },
     {
+      "id": "joel-1-4-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Joel 1:4",
+      "strength": "some interpreters",
+      "short": "Locusts may be named for the way they eat",
+      "about": "Joel names the locusts four ways. One is their common name. The other three can be read as descriptions of that same locust by the way it eats: the gnawer, the licker, the devourer. So the names themselves tell of the eating, as swarm after swarm eats what the last one left.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Joel 1:4",
+        "words": "devouring",
+        "means": "the gnawer, as the Hebrew name can be read: the locust described by the way it eats"
+      },
+      "original": {
+        "note": "In Hebrew the devouring locust is gazam, the gnawer; the young locust is yeleq, the licker; the destroying locust is chasil, the devourer. The swarming locust is arbeh, the common name, from a word for being many.",
+        "strong": [
+          "H1501",
+          "H0697",
+          "H3218",
+          "H2625"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls gnawer, licker and devourer simply poetical epithets applied to the arbeh, the common name of the locust, from a word for being many. He says one swarm after another has invaded the land and completely devoured its fruit.",
+      "limit": "This does not settle whether one kind of locust or several kinds are meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joel 1:4",
+          "quote": "'Arbeh, from râbhâh, to be many, is the common name of the locust ... Haggâzâm the gnawer, hayyeleq the licker, hechâsı̄l the devourer, are therefore simply poetical epithets applied to the 'arbeh ... The thought is rather this: one swarm of locusts after another has invaded the land, and completely devoured its fruit.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joel-1-4-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -253,6 +319,33 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/863/mode/1up",
           "quote": "“A nation is come up upon my land … whose teeth are the teeth of a lion, and he hath the cheek teeth of a great lion.” So verse 4. Animals are represented as doing what the hostile nation had done.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joel-1-7-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Joel 1:7",
+      "strength": "some interpreters",
+      "short": "“My grapevine”: a reproach, on one reading",
+      "about": "The LORD calls the ruined vine and fig tree His own. On one reading this is a reproach to the people of Judah: everything in their land was His, and He used to defend them, so no enemy would have spoiled them if they had not lost His protection through their own fault.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Joel 1:7",
+        "words": "My grapevine",
+        "means": "God's own vine lies ruined: a reproach to the people, who brought it on through their own fault"
+      },
+      "evidence": "John Calvin says God calls everything on earth His own here, and so reproaches the Jews of Joel's day for having brought themselves to such wretchedness through their own fault, since no enemy would have spoiled them had God, their usual defender, not first rejected them.",
+      "limit": "The reproach is heard in the word “My”; the verse does not say it outright.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 1:7",
+          "quote": "he calls everything on earth his own, as he calls the whole race of Abraham his children: and he thus reproaches the Jews for having reduced themselves to such wretchedness through their own fault; for they would have never been spoiled by their enemies, had not God, who was wont to defend then, previously rejected them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -435,6 +528,33 @@
       ]
     },
     {
+      "id": "joel-1-16-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Joel 1:16",
+      "strength": "some interpreters",
+      "short": "Gone “before our very eyes”: can be a rebuke",
+      "about": "Joel asks whether the food has not been cut off in plain sight, and gladness from the house of God. On one reading the question rebukes the people of Judah: want had reached even the temple, and that should have grieved them, yet they were slow to see that God's hand was against them.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Joel 1:16",
+        "words": "before our very eyes",
+        "means": "the loss was in plain sight, yet the people were slow to see God's hand in it"
+      },
+      "evidence": "John Calvin says the prophet reproaches the Jews of Joel's day for being so slow to consider that God's hand was against them, and chides them because they did not perceive things set before their eyes, when they ought to have been distressed that want had reached the temple.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 1:16",
+          "quote": "he reproaches the Jews for being so slow to consider that the hand of God was against them. ... Here he chides the madness of the Jews, that they perceived not things set before their eyes. ... they surely ought to have felt distressed, when want reached the temple.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be heard as a lament: Joel says “our very eyes” and “our God,” as one who shares the loss."
+    },
+    {
       "id": "joel-1-17-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -556,6 +676,78 @@
           "on": "Joel 1:19-20",
           "quote": "Even the cattle and wild beasts utter their complaints, and express their want of food by the mournful noise which they make, as it were beseeching thee to have pity on them and relieve their wants.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joel-2-1-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Joel 2:1",
+      "strength": "some interpreters",
+      "short": "“The Day of the LORD is coming”: read as a threat",
+      "about": "Joel has the alarm sounded in Zion and says that the Day of the LORD is coming and is near. This can be read as a threat, added to stir the people up, so that they do not wait until God strikes but seek His pardon now.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Joel 2:1",
+        "words": "the Day of the LORD is coming",
+        "means": "a threat of God’s judgment, near at hand, spoken to stir up the people"
+      },
+      "evidence": "John Calvin says the prophet now adds threatening to stir up the minds of the people, with the words that the day of the Lord is coming and near. He takes from them that we are not to wait until God strikes, but are to ask for pardon at once when He warns us.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 2:1",
+          "quote": "The Prophet now adds threatening, that he might stir up the minds of the people: For coming, he says, is the day of Jehovah for nigh it is. By these words he first intimates that we are not to wait until God strikes us ... When God then warns us of his displeasure, we ought instantly to solicit pardon",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The words can also be taken plainly, as a warning that the day is near, given with the alarm sounded in Zion."
+    },
+    {
+      "id": "joel-2-2-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Joel 2:2",
+      "strength": "commonly held",
+      "short": "Four words for one darkness, heaped together",
+      "about": "Joel calls the Day of the LORD a day of darkness, gloom, clouds and blackness. The four words say much the same thing. Heaped together, they can deepen the picture of the disaster, and they show the day as one of judgment.",
+      "refs": [
+        "Joel 2:1"
+      ],
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Joel 2:2",
+        "words": "darkness and gloom, a day of clouds and blackness",
+        "means": "four words for one idea, darkness, used together to picture a day of calamity and judgment"
+      },
+      "original": {
+        "note": "In Hebrew the four are choshekh (darkness), afelah (gloom), anan (cloud) and arafel (thick darkness): four different words, one after another, for the same idea.",
+        "strong": [
+          "H2822",
+          "H0653",
+          "H6051",
+          "H6205"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls darkness, gloominess, clouds and thick darkness an accumulation of synonyms, meant to intensify the picture of calamity. C. F. Keil (Keil and Delitzsch) says that four words expressing the idea of darkness describe the day of the Lord as one when judgment is made manifest.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joel 2:2",
+          "quote": "darkness . . . gloominess . . . clouds . . . thick darkness--accumulation of synonyms, to intensify the picture of calamity",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Joel 2:2-3",
+          "quote": "With four words, expressing the idea of darkness and obscurity, the day of Jehovah is described as a day of the manifestation of judgment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -687,6 +879,33 @@
           "quote": "The Prophet speaks here more hyperbolically ... not that the heavens would fear the Assyrians; but the Prophet intimates that such would be the vengeance, that it would terrify the whole world; and this he intimates, that the Jews might cease to expect any subterfuges, for they flattered themselves, as though they could fly on the clouds, or could find for themselves some hiding-places",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "joel-2-11-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Joel 2:11",
+      "strength": "some interpreters",
+      "short": "May answer an objection: our neighbors can resist",
+      "about": "Joel's hearers might object that the peoples around them could gather force enough to stop the invader. The verse can be read as answering this before it is said: the LORD Himself raises His voice before this army and leads it. They would have to face not one nation only, but God Himself.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Joel 2:11",
+        "words": "The LORD raises His voice in the presence of His army",
+        "means": "can answer the objection that neighboring peoples could resist the invader: God Himself leads this army"
+      },
+      "evidence": "John Calvin says the prophet seems in this verse to anticipate whatever objection men might bring, such as that the Assyrians have neighbors able to oppose them, and answers it by saying that God would be the leader of His army. The Jews would then contend not with one nation only but also with God.",
+      "limit": "The verse does not state the objection or name the invader. On this reading the army is that of the Assyrians.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 2:11",
+          "quote": "The Prophet seems in this verse to anticipate whatever objection men might adduce. ... if the Assyrians are at this day formidable, they have yet neighbors who can gather a force sufficient easily to oppose them ... the Prophet shortly anticipates it by saying, that God would be the leader of his army ... the Jews would not have a contest with one nation only, but also with God himself",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1570,6 +1789,47 @@
       ]
     },
     {
+      "id": "joel-3-13-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Joel 3:13",
+      "strength": "widely agreed",
+      "short": "The full winepress, then what it means",
+      "about": "The verse speaks in pictures: a winepress that is full and vats that overflow. Then it says plainly what they mean: “their wickedness is great.” The nations are ripe for God’s judgment.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Joel 3:13",
+        "words": "their wickedness is great",
+        "means": "the plain meaning of the full winepress and the overflowing vats"
+      },
+      "evidence": "John Calvin says the prophet uses metaphors, then says without a figure what they mean, that their wickedness had multiplied. Joseph Benson says the full press and overflowing vats are explained at once: their wickedness has come to its full measure. C. F. Keil (Keil and Delitzsch) calls these words the explanatory clause, which shows the vats to be the great mass of men ripe for judgment.",
+      "limit": "On one reading the overflowing vats are the wickedness itself, grown to its full measure; on another they are the great crowd of people who are ripe for judgment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 3:13",
+          "quote": "He uses metaphorical words, but he afterwards expresses without a figure what he means and says, that their wickedness had multiplied ... Full, he says, are the presses and the vats overflow; and at last he expresses what they mean, — that their wickedness had multiplied, that is, that it was overflowing.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Joel 3:13",
+          "quote": "for the press is full; the fats overflow That is, as it is immediately explained, their wickedness is great It is come to its full measure. And as the grapes in the press are trodden, so the enemies of God's people are to be trodden in the wine-press of his displeasure.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Joel 3:13",
+          "quote": "here it is figuratively employed to denote the great mass of men who are ripe for the judgment, as the explanatory clause, for \"their wicked (deed) is much,\" or \"their wickedness is great,\" which recals Gen 6:5 , clearly shows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joel-3-13-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1650,6 +1910,42 @@
           "source": "barnes",
           "on": "Joel 3:14",
           "quote": "The prophet continues, as in amazement at the great throng assembling upon one another, \"multitudes, multitudes, in the valley of decision,\" as though, whichever way he looked, there were yet more of these \"tumultuous masses,\" so that there was nothing beside them. It was one living, surging, boiling, sea: throngs upon throngs, mere throngs!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joel-3-19-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Joel 3:19",
+      "strength": "commonly held",
+      "short": "Egypt and Edom threatened with desolation",
+      "about": "Joel says that Egypt will become desolate and Edom a desert wasteland, because of the violence done to the people of Judah. The words are a threat against them: God Himself will avenge the innocent blood they shed.",
+      "refs": [
+        "Joel 3:21"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Joel 3:19",
+        "words": "Egypt will become desolate, and Edom a desert wasteland",
+        "means": "the vengeance God threatens for the wrongs done to Judah"
+      },
+      "evidence": "John Calvin says the prophet threatens the Egyptians with vengeance; he prefers to take the blood as shed in Judea, and says God declares that He would avenge the wrongs done by the Egyptians and the Edomites. E. B. Pusey (Barnes' Notes) says Joel's brief words express an abiding condition of Egypt, and that when he threatened it in this way there were no human signs of its decay.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 3:19",
+          "quote": "As, then, the Egyptians had been so inhuman towards the distressed, the Prophet threatens them with vengeance. But I prefer to view what is said as having been done in Judea ... Forasmuch then as the Egyptians and Idumeans thus treated the Jews ... it is no wonder that God declares, that he would be the avenger of these wrongs.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Joel 3:19",
+          "quote": "Brief as Joel's words are, they express distinctly an abiding condition of Egypt. ... Yet when Joel thus threatened Egypt, there were no human symptoms of its decay",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

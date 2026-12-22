@@ -264,6 +264,86 @@
       ]
     },
     {
+      "id": "1-john-1-5-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 John 1:5",
+      "strength": "widely agreed",
+      "short": "God is light, said again as “no darkness at all”",
+      "about": "John first says what is true: “God is light.” Then he says it again from the other side: “in Him there is no darkness at all.” The second half adds force to the first. It may also guard it, so that no one can mistake what John means about God.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "of Sentences, negatively",
+        "ref": "1 John 1:5",
+        "words": "no darkness at all",
+        "means": "the same truth as “God is light,” said again by denying its opposite, to make it stronger"
+      },
+      "evidence": "John Calvin says John commonly speaks this way, to amplify what he has affirmed by a contrary negation. Albert Barnes (Barnes' Notes) says John not only affirms a thing but guards it, so that no mistake could be made as to what he meant. E. W. Bullinger lists the verse where the sense is first put positively and then negatively, which greatly emphasizes the original statement.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 1:5",
+          "quote": "In him is no darkness at all. This mode of speaking is commonly used by John, to amplify what he has affirmed by a contrary negation. Then, the meaning is, that God is such a light, that no darkness belongs to him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 1:5",
+          "quote": "And in him is no darkness at all - This language is much in the manner of John, not only affirming that a thing is so, but guarding it so that no mistake could possibly be made as to what he meant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:5",
+          "at": "Pleonasm; or, Redundancy, pp. 418-419",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/418/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa . This of course greatly emphasizes the original statement, and calls very special attention to it. ... “God is light, and in Him is no darkness at all .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-8-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 John 1:8",
+      "strength": "commonly held",
+      "short": "Self-deceived, said again: “the truth is not in us”",
+      "about": "John says that if we claim to have no sin, “we deceive ourselves.” Then he says it again in other words: “the truth is not in us.” Saying it a second time gives the first part more weight, and can make the warning against denying our sin stand out.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "of Sentences, negatively",
+        "ref": "1 John 1:8",
+        "words": "the truth is not in us",
+        "means": "the same point as “we deceive ourselves,” said again in other words to give it more weight"
+      },
+      "evidence": "John Calvin says that with these words John confirms the former sentence, in his usual manner, by repeating it in other words, though it is not a simple repetition. E. W. Bullinger lists the verse where the sense is first put positively and then negatively, or the other way round, which greatly emphasizes the original statement.",
+      "limit": "The second part can be more than a simple repeat: it can also say that those who glory in falsehood are deceived.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 1:8",
+          "quote": "When he adds, and the truth is not in us, he confirms, according to his usual manner, the former sentence by repeating it in other words; though it is not a simple repetition, (as elsewhere,) but he says that they are deceived who glory in falsehood.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:8",
+          "at": "Pleonasm; or, Redundancy, pp. 418-419",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/418/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa . This of course greatly emphasizes the original statement, and calls very special attention to it. ... “If we say that we have no sin, we deceive ourselves, and the truth is not in us .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-1-8-climbing",
       "kind": "parallelism",
       "form": "climbing",
@@ -344,6 +424,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "1-john-2-1-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 John 2:1",
+      "strength": "widely agreed",
+      "short": "God’s mercy is no license to sin",
+      "about": "John has just written that God forgives those who confess their sins. Someone might take that as leave to sin, so he heads the thought off: he writes so that they will not sin. Then he adds that if anyone does sin, we have an advocate before the Father, Jesus Christ.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 John 2:1",
+        "words": "so that you will not sin",
+        "means": "the answer to anyone who thinks God’s mercy gives leave to sin"
+      },
+      "refs": [
+        "1 John 1:9"
+      ],
+      "evidence": "John Calvin says John anticipates an objection, lest any think he gave license to sin when he spoke of God’s mercy. J. A. Bengel says he fortifies their minds beforehand, lest they abuse what he said of reconciliation as a license for sinning. A. R. Fausset (Jamieson, Fausset and Brown) gives John’s purpose: not that they should abuse his words as a license to sin, but that they not sin at all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:1",
+          "quote": "he also anticipates an objection, lest any one should think that he gave license to sin when he spoke of God’s mercy, and shewed that it is presented to us all. ... To obviate these calumnies, the Apostle testifies first that the design of his doctrine was to keep men from sinning",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 2:1",
+          "quote": "He fortifies their minds beforehand, lest they should abuse his discourse concerning reconciliation to a license for sinning.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 2:1",
+          "quote": "My purpose in writing what I have just written is not that you should abuse them as giving a license to sin but, on the contrary, \"in order that ye may not sin at all\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "John does not voice the objection here. The words can also be read simply as his reason for writing."
     },
     {
       "id": "1-john-2-2-metonymy",
@@ -688,6 +812,39 @@
       ]
     },
     {
+      "id": "1-john-2-13-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 John 2:13-14",
+      "strength": "commonly held",
+      "short": "The same reason given twice, to press it home",
+      "about": "John gives the fathers one reason for writing, “you know Him who is from the beginning,” and in the next verse gives it again in the same words. He can be read as repeating it to give it more force, so that they would heed it the more.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "1 John 2:14",
+        "words": "you know Him who is from the beginning",
+        "means": "the reason already given in verse 13, said again to give it more force"
+      },
+      "evidence": "Albert Barnes (Barnes' Notes) says the reason given to the fathers is the same as in the verse before, and that it would seem John only meant to enforce it by repeating it. Joseph Benson says John repeats almost the same words in order that his readers might regard them the more.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 John 2:14",
+          "quote": "The reason assigned here for writing to fathers is the same which is given in the previous verse. It would seem that, in respect to them, the apostle regarded this as a sufficient reason for writing to them, and only meant to enforce it by repeating it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 2:14",
+          "quote": "He repeats almost the same words, in order that they might the more regard them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-15-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -884,6 +1041,36 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "1-john-2-19-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 John 2:19",
+      "strength": "some interpreters",
+      "short": "Did the church produce these antichrists?",
+      "about": "The antichrists John warns of had once been among the believers, so it could look as if the church had produced them. John can be read as meeting that objection before it is raised. He grants that they went out from us, but says that they did not belong to us.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "1 John 2:19",
+        "words": "they did not belong to us",
+        "means": "can be read as the answer to the objection that the church seemed to have produced them"
+      },
+      "refs": [
+        "1 John 2:18"
+      ],
+      "evidence": "John Calvin says John anticipates another objection, that the church seemed to have produced these men and to have cherished them for a time in its bosom. John then confesses that they had gone out from the bosom of the church, but denies that they were ever of the church.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:19",
+          "quote": "He anticipates another objection, that the Church seemed to have produced these pests, and to have cherished them for a time in its bosom. ... He then confesses that they had gone out from the bosom of the Church; but he denies that they were ever of the Church.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The objection is not spoken in the passage. The words can also be read simply as John's next step, telling who these men were."
     },
     {
       "id": "1-john-2-19-words-left-out",

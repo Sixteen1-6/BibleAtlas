@@ -403,6 +403,33 @@
       ]
     },
     {
+      "id": "lamentations-1-7-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Lamentations 1:7",
+      "strength": "some interpreters",
+      "short": "May rebuke valuing God's gifts only once lost",
+      "about": "In her affliction Jerusalem remembers the treasures she once had. This can be read as the prophet's rebuke of her people: while they had these blessings they did not see how good their state was, and they knew it only when all had been taken from them.",
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "Lamentations 1:7",
+        "words": "Jerusalem remembers all the treasures",
+        "means": "the rebuke: they did not know how good their state was until they had lost it"
+      },
+      "evidence": "John Calvin says that Jeremiah here reproves the stupidity of the people, who did not know how desirable their state was until they were deprived and plundered of all their blessings; while Jerusalem stood high, she did not consider God's indulgence towards her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 1:7",
+          "quote": "As long, then, as she stood in her high place of honor, she did not consider God’s indulgence towards her ... Then, in a word, Jeremiah here reproves the stupidity of the people, who did not know how desirable was their state, until they were deprived and plundered of all their blessings.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse can also be taken simply as a lament: it tells what Jerusalem remembers and what she suffered, and does not itself say that her people had failed to value what they had."
+    },
+    {
       "id": "lamentations-1-8-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -744,6 +771,39 @@
           "on": "Lamentations 1:20",
           "quote": "By death , in this clause, the pestilence is meant, as in Jer 15:2 , where see the note: death acting, as it were, in propria persona , in its own proper person, and not by the instrumentality of another, as when a person is slain by the sword.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-21-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Lamentations 1:21",
+      "strength": "some interpreters",
+      "short": "A day to come may be spoken of as already here",
+      "about": "Jerusalem looks for the day God has announced, when her enemies will become like her. The BSB gives the words as a prayer, but the Hebrew can be read as saying that God has brought the day. On one reading this coming day of judgment is so certain that it is spoken of as if it had already come.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Lamentations 1:21",
+        "words": "May You bring the day",
+        "means": "the coming day of judgment on the nations, spoken of in the Hebrew as if God had already brought it"
+      },
+      "original": {
+        "note": "In Hebrew the verb is in the form often used for things already done: “You have brought” the day.",
+        "strong": [
+          "H0935"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the form of the Hebrew verb shows that what is expected is regarded as so certain to happen that it is represented as if it had already taken place. He takes the day as the day of judgment on the nations, when the enemies become like Jerusalem.",
+      "limit": "The words can also be read as a prayer, as in the BSB, or as speaking of the day of trouble already brought on Jerusalem. Scholars differ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:21",
+          "quote": "The use of the perfect shows that the occurrence expected is regarded as so certain to happen, that it is represented as if it had already taken place. ... we take the clause now before us to mean, \"Thou bringest on the day which Thou hast proclaimed (announced),\" i.e., the day of judgment on the nations, Jer 25, \"so that they become like me,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1362,6 +1422,36 @@
       ]
     },
     {
+      "id": "lamentations-2-14-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Lamentations 2:14",
+      "strength": "some interpreters",
+      "short": "“Your prophets”: may rebuke the people as well",
+      "about": "The lament tells Jerusalem that her prophets' visions were empty and deceptive and did not expose her guilt. This can be read as the prophet's rebuke of the people as well: they wanted to be deceived, looked for teachers who would flatter them, and so were misled through their own fault.",
+      "refs": [
+        "Jeremiah 5:31"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Lamentations 2:14",
+        "words": "your prophets",
+        "means": "the flattering teachers the people had sought for themselves, and are here rebuked for"
+      },
+      "evidence": "John Calvin says Jeremiah here reproves the Jews because they willfully sought to be deceived and looked for flatterers as teachers; the false prophets did deceive them, but this happened through their own fault.",
+      "limit": "The verse itself speaks only of what the prophets did. That the people wanted such prophets is said more openly in Jeremiah 5:31: “My people love it so”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:14",
+          "quote": "Now, then, Jeremiah reproves them for such wantonness, even because they willfully sought to be deceived, and with avidity cast themselves into snares, by seeking for themselves flatterers as teachers. ... he says that the Jews had indeed been deceived by the false prophets; but this had happened through their own fault",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-16-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -1429,6 +1519,36 @@
           "on": "Lamentations 2:16",
           "quote": "opened . . . mouth--as ravening, roaring wild beasts ( Job 16:9-10 ; Psa 22:13 ). Herein Jerusalem was a type of Messiah.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-17-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Lamentations 2:17",
+      "strength": "some interpreters",
+      "short": "“Without pity”: may rebuke the people's great sin",
+      "about": "The lament tells Jerusalem that the LORD did what He had decreed long before, and overthrew her without pity. This can be read as the prophet rebuking the people, not charging God with being too harsh: from so heavy a punishment they were to see how great their sin had been.",
+      "refs": [
+        "Lamentations 2:14"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Lamentations 2:17",
+        "words": "without pity",
+        "means": "a rebuke to the people: from so heavy a punishment they were to see how great their sin had been"
+      },
+      "evidence": "John Calvin says the prophet does not here charge God with too much rigor but reproves the Jews, so that from the grievousness of their punishment they might know how intolerable their iniquity had been, for God does not act unjustly.",
+      "limit": "The verse is part of a lament, and by itself it can be read simply as grief at what the LORD has done. It does not name the people's sin; verse 14 speaks of their guilt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:17",
+          "quote": "He does not here charge God with too much rigor, but rather he reproves the Jews, so that from the grievousness of their punishment they might know how intolerable had been their iniquity. He would then have them to judge of their sins by their punishment, for God does not act unjustly towards men.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1559,6 +1679,32 @@
           "quote": "As the wall and rampart are said to lament, ( Lam 2:8 ,) because their ruins were objects of lamentation; so here the ruined wall, including the ruined city and its inhabitants, is called upon, by a beautiful prosopopœia, to mourn and weep over the desolations of that place which God had chosen for his peculiar residence",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-18-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Lamentations 2:18-19",
+      "strength": "some interpreters",
+      "short": "The call to weep may be a call to pour out the heart",
+      "about": "Verse 18 calls for tears like a river, day and night. Verse 19 can be read as explaining that call: not simply to cry, but to pour out the heart “in the presence of the Lord”. On this reading the prophet tells of the people's troubles so that numb hearts may look up to God and examine their lives.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Lamentations 2:19",
+        "words": "Pour out your heart like water in the presence of the Lord",
+        "means": "explains the call to weep: not simply to cry, but to pour out the heart before God"
+      },
+      "evidence": "John Calvin says the prophet now explains himself more clearly: he spoke of the people's calamities only so that those who were almost senseless might begin to raise their eyes to God and examine their life. He would have them not simply cry, but pour out their hearts like water before the face of Jehovah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:19",
+          "quote": "The Prophet now explains himself more clearly, and confirms ... that he mentioned not the calamities of the people except for this end, that those who were almost stupid might begin to raise up their eyes to God, and also to examine their life ... he would have the Jews not simply to cry, but after having exhorted them to pour out their hearts like waters, he adds, before the face of Jehovah.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1943,6 +2089,32 @@
       ]
     },
     {
+      "id": "lamentations-3-17-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Lamentations 3:17",
+      "strength": "some interpreters",
+      "short": "Lost peace may be explained: all good forgotten",
+      "about": "The speaker says his soul has been deprived of peace, then that he has forgotten what prosperity is. The second line can be read as explaining the first: to be without peace is to have nothing good left. On this reading the forgetting is complete, for a reason to rejoice would not be forgotten.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Lamentations 3:17",
+        "words": "I have forgotten what prosperity is",
+        "means": "explains the lost peace of the line before: nothing good is left to him"
+      },
+      "evidence": "John Calvin says that by his soul being remote from peace the prophet means that no good remained, and that he explains himself by another clause, that he had forgotten every good. The forgetting is to be taken as real and entire, since any reason for rejoicing would not have been forgotten.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:17",
+          "quote": "By saying that his soul was remote from peace, he means that no good remained ... And he explains himself by another clause, that, he had forgotten every good; and this forgetfulness ought to be understood, so to speak, as real or entire; for if there had been any reason for rejoicing, it would not have been forgotten",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-22-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -2066,6 +2238,39 @@
       ]
     },
     {
+      "id": "lamentations-3-26-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Lamentations 3:26",
+      "strength": "some interpreters",
+      "short": "“Quietly” may explain what waiting for God is",
+      "about": "The verse says it is good to wait for the salvation of the LORD, and it adds that the waiting is quiet. The added word can be read as making the first one clearer: to wait for God in this way is to bear the troubles allotted to us with a calm and resigned mind.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Lamentations 3:26",
+        "words": "quietly",
+        "means": "explains the waiting: bearing the troubles allotted to us with a calm and resigned mind"
+      },
+      "original": {
+        "note": "In Hebrew two words stand side by side: yachil, to wait, and dumam, in silence. The second is the one read as explaining the first.",
+        "strong": [
+          "H3175",
+          "H1748"
+        ]
+      },
+      "evidence": "John Calvin says the prophet, to express his mind more clearly, first says that he will wait, or hope, and in the second clause explains himself still more clearly by saying that he will be silent, which here means to bear the troubles allotted to us with a calm and resigned mind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:26",
+          "quote": "to express more clearly his mind, he first says, He will wait, or hope. ... But in the second clause he explains himself still more clearly by saying, and will be silent ... here it signifies no other thing than to bear the troubles allotted to us, with a calm and resigned mind.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-28-climbing",
       "kind": "parallelism",
       "form": "climbing",
@@ -2148,6 +2353,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "lamentations-3-34-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Lamentations 3:34-36",
+      "strength": "commonly held",
+      "short": "Answering the charge that God goes along with wrong",
+      "about": "Prisoners are crushed and people are denied justice, and the sufferers could say that God goes along with it. That charge is met here. On one reading the answer is “of these the Lord does not approve”; on another, these lines repeat the charge that He does not see, and verses 37 and 38 answer it.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Lamentations 3:36",
+        "words": "of these the Lord does not approve",
+        "means": "on one reading, the answer to the charge that God goes along with the wrongs done to His people"
+      },
+      "refs": [
+        "Lamentations 3:37",
+        "Lamentations 3:38"
+      ],
+      "original": {
+        "note": "In Hebrew the verb is raah, to see: the Lord does not “see” these wrongs, which can mean that He does not look on them with approval.",
+        "strong": [
+          "H7200"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says Jeremiah anticipates and answers the objection that the Jews were crushed by God's connivance: God does not approve of such acts. John Calvin says the prophet refers to impious words, or to what almost all believed, that these things were done by God's connivance because He did not see them, and that the reproof now follows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Lamentations 3:34-36",
+          "quote": "Jeremiah here anticipates and answers the objections which the Jews might start, that it was by His connivance they were \"crushed under the feet\" of those who \"turned aside the right of a man.\" God approves (literally, \"seeth,\" Hab 1:13 ; so \"behold,\" \"look on,\" that is, look on with approval) not of such unrighteous acts",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:34-36",
+          "quote": "The Prophet, then, refers to such impious words, or if they dared not to express in language what they thought, he refers to what was believed almost by all, ... that all those things were done by the connivance of God. ... because God did not see, or did not regard these things. Now follows the reproof of this delirious impiety",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read simply as going on from verse 33: God does not willingly afflict, and He does not approve of such wrongs."
     },
     {
       "id": "lamentations-3-36-understatement",
@@ -2393,6 +2642,43 @@
       ]
     },
     {
+      "id": "lamentations-3-58-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Lamentations 3:58",
+      "strength": "some interpreters",
+      "short": "“You redeem my life”: faith may see it as done",
+      "about": "The speaker says that the Lord redeems his life, yet in the next verse he is still asking for help: “vindicate my cause!” On one reading the rescue has not come yet, and faith already looks on it as done.",
+      "refs": [
+        "Lamentations 3:59"
+      ],
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Lamentations 3:58",
+        "words": "You redeem my life",
+        "means": "a rescue still prayed for, which faith views as already accomplished"
+      },
+      "original": {
+        "note": "In Hebrew the verbs for defend and redeem are in the form often used for things already done.",
+        "strong": [
+          "H7378",
+          "H1350"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says of verses 55 to 66 that the interchange of perfect verbs with requests shows the deliverance is not an accomplished fact but the object of an assured faith, and that in this prayer the speaker entreats the Lord for it and in the spirit of faith views it as already accomplished.",
+      "limit": "The verse can also be read of rescues God had already given, so this is one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:55-66",
+          "quote": "the interchange of the perfects with imperatives of itself shows that the deliverance of which he there speaks is not an accomplished or bygone fact, but rather the object of that assured faith which contemplates the non-existent as existent. ... the prayer, Lam 3:55-66 , in which he entreats the Lord for deliverance, and in the spirit of faith views this deliverance as already accomplished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-58-same",
       "kind": "parallelism",
       "form": "same",
@@ -2544,6 +2830,33 @@
       ]
     },
     {
+      "id": "lamentations-4-1-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Lamentations 4:1-2",
+      "strength": "some interpreters",
+      "short": "The dull gold may be the people of Zion",
+      "about": "Verse 1 gives a picture: gold grown dull and gems scattered in the streets. Verse 2 can be read as explaining it: the gold and the gems are the people of Zion, once worth their weight in pure gold, now valued as jars of clay. On this reading the lament is over the fearful change in their fate.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Lamentations 4:2",
+        "words": "the precious sons of Zion",
+        "means": "says who the dull gold and scattered gems of verse 1 are: the citizens of Zion"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the two verses lament not the ruin of the sanctuary but, as verse 2 plainly declares, the fearful change in the fate of Zion's citizens. The gold and precious stones of verse 1 are figurative, and verse 2 applies the figure to the sons of Zion.",
+      "limit": "Verse 1 is also read as a lament over the temple itself, laid waste.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 4:1-2",
+          "quote": "not a complaint regarding the desolation of the sanctuary ... but, as is unmistakeably declared in Lam 4:2 , a lamentation over the fearful change that has taken place in the fate of the citizens of Zion. What is stated in Lam 4:1 regarding the gold and the precious stones must be understood figuratively ... In Lam 4:2 follows the application of the figure to the sons (i.e., the citizens) of Zion",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-4-2-type",
       "kind": "figure",
       "form": "type",
@@ -2638,6 +2951,36 @@
           "quote": "To express and contrast the dignity and indignity of the sons of Zion.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-4-15-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Lamentations 4:15-16",
+      "strength": "some interpreters",
+      "short": "“Scattered them” may explain why they wandered",
+      "about": "Verse 15 says they fled and wandered, and that the nations would not let them stay. Verse 16 can be read as explaining their exile by giving the reason for it: the LORD Himself had scattered them. It was God who had banished them.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Lamentations 4:16",
+        "words": "The presence of the LORD has scattered them",
+        "means": "explains the wandering of verse 15: God Himself had banished them"
+      },
+      "refs": [
+        "Deuteronomy 30:4"
+      ],
+      "evidence": "John Calvin says the prophet explains himself by saying that they had been scattered from the face of Jehovah: he had said that they fled into foreign lands, and now gives the reason, that God had banished them. He adds that God's promise of their return was certain and clear.",
+      "limit": "This does not mean that God would never bring His people back. His promise to gather them, even from the farthest horizon, still stood.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 4:16",
+          "quote": "He explains himself by saying, that they had been scattered from the face of Jehovah. He had said, that they had fled into foreign lands, and that they believed their exile to be perpetual; he now assigns the reason that God had thus banished them. ... though the promise of God as to their return was certain and clear",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2970,6 +3313,39 @@
           "on": "Lamentations 4:22",
           "quote": "He will visit, which is, indeed, in the past tense, he hath visited, but he speaks of what was future. According to the usual manner of the prophets, in order to confirm the prediction, he speaks of the event as already past, He has visited the iniquity of the daughter of Edom",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-5-1-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Lamentations 5:1",
+      "strength": "commonly held",
+      "short": "The trouble to be remembered: “our disgrace”",
+      "about": "The people ask the LORD to remember what has happened to them, and do not yet say what it is. The second line explains it more fully: it is their disgrace, and they ask Him to look and see it. Naming the disgrace may be meant to move God the more.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Lamentations 5:1",
+        "words": "Look and see our disgrace",
+        "means": "explains the line before: what has happened to the people is their disgrace"
+      },
+      "evidence": "John Calvin says the prophet first asks God to remember what has happened, and in the second part explains himself, asking Him to look on their reproach, which is named so that the indignity might move God the more. C. F. Keil (Keil and Delitzsch) says the first words are more fully explained in the second member.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 5:1",
+          "quote": "He says first, Remember what has happened to us; and then in the second part he explains himself, Look and see our reproach ... There is mention especially made of reproach, that the indignity might move God the more",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 5:1",
+          "quote": "The words, \"Remember, O Lord, what hath happened (i.e., befallen) us,\" are more fully explained in the second member, \"Look and behold our disgrace.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

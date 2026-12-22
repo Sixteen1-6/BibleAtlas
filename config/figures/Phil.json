@@ -113,6 +113,64 @@
       ]
     },
     {
+      "id": "philippians-1-23-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Philippians 1:23",
+      "strength": "widely agreed",
+      "short": "“Far better” is “much more better” in Greek",
+      "about": "Paul desires to depart and be with Christ, and calls that far better. In Greek he piles up three words, much more better, where a single comparison could have said it. The doubled comparison is very emphatic: to be with Christ is better by far.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Philippians 1:23",
+        "words": "far better indeed",
+        "means": "in Greek, much more better: a doubled comparison, and a very emphatic one"
+      },
+      "original": {
+        "note": "In Paul’s Greek the three words are pollō (much), mallon (more) and kreisson (better).",
+        "strong": [
+          "G4183",
+          "G3123",
+          "G2908"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under Pleonasm and gives them one by one: much, more, better. Adam Clarke renders them much more better and calls them very emphatic. A. R. Fausset (Jamieson, Fausset and Brown) calls them a double comparative, and Alfred Barry (Ellicott’s Commentary) an emphatic double comparative.",
+      "limit": "On one reading, what is far better is the return of Christ, set against both living and dying. On another, it is departing and being with Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 1:23",
+          "at": "Pleonasm: Sentences, Affirmatively, pp. 415-416",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/415/mode/1up",
+          "quote": "“Which is far better.” Here, the return of Christ is declared to be πολλῶ (pollō), much; μᾶλλον (mallon), more; κρεῖσσον (kreisson), better, than either living or dying",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Philippians 1:23",
+          "quote": "Which is far better - Πολλῳ - μαλλον κρεισσον· Multo magis melior, Vulgate; much more better. The reader will at once see that the words are very emphatic.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Philippians 1:23",
+          "quote": "as the Greek, more forcibly, \"by far the more preferable\"; a double comparative.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Philippians 1:23",
+          "quote": "The original here is an emphatic double comparative, “far, far better.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-1-27-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1077,6 +1135,39 @@
       ]
     },
     {
+      "id": "philippians-3-20-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Philippians 3:20",
+      "strength": "commonly held",
+      "short": "“A Savior”: the character in which Jesus will come",
+      "about": "Before he names the Lord Jesus Christ, Paul calls Him “a Savior.” The title tells in what character believers await Him: He comes to save. The title can also be read as suiting the rest of the verse: our citizenship is in heaven, and our hope of salvation comes from there.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Philippians 3:20",
+        "words": "a Savior",
+        "means": "the Lord Jesus is awaited as the One who saves"
+      },
+      "evidence": "John Calvin calls “Savior” an epithet suited to the connection of the passage: Christ will come from heaven as a Savior, and our minds are said to be in heaven because the hope of salvation comes from there alone. A. R. Fausset (Jamieson, Fausset and Brown) says we wait for the Lord Jesus in the capacity of a Saviour.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 3:20",
+          "quote": "Christ will come to us from heaven as a Savior. Hence it were unbefitting that we should be taken up with this earth . This epithet, Savior, is suited to the connection of the passage; for we are said to be in heaven in respect of our minds on this account, that it is from that source alone that the hope of salvation beams forth upon us.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Philippians 3:20",
+          "quote": "look for the Saviour, the Lord Jesus Christ--\"We wait for ... the Lord Jesus as a (that is, in the capacity of a) Saviour\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-3-21-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -1121,6 +1212,40 @@
       ]
     },
     {
+      "id": "philippians-4-1-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Philippians 4:1",
+      "strength": "commonly held",
+      "short": "Loving names heaped on the church at Philippi",
+      "about": "Paul calls the believers at Philippi loved, longed for, his joy and his crown, and at the end “beloved” again. Name upon name of affection shows how dear they are to him. The names may also help to win their hearts for his call to stand firm in the Lord.",
+      "figure": {
+        "name": "Synonymia",
+        "ref": "Philippians 4:1",
+        "words": "whom I love and long for, my joy and crown",
+        "means": "names of endearment, which show Paul's sincere and tender affection for them"
+      },
+      "evidence": "Albert Barnes says the accumulation of epithets of endearment in this verse shows Paul's tender regard for them and expresses his earnest solicitude for their welfare. John Calvin says Paul works his way into their affections by endearing appellations, which come from sincere affection and not from flattery.",
+      "limit": "The names are not exact equals in meaning. What they share is affection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Philippians 4:1",
+          "quote": "The accumulation of epithets of endearment in this verse shows his tender regard for them, and is expressive of his earnest solicitude for their welfare, and his deep conviction of their danger.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Philippians 4:1",
+          "quote": "He also insinuates himself into their affections by endearing appellations, which at the same time are not dictated by flattery, but by sincere affection. He calls them his joy and crown",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-4-5-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -1159,6 +1284,63 @@
           "on": "Philippians 4:5",
           "quote": "The word επιεικες is of very extensive signification; it means the same as επιεικεια, mildness, patience, yieldingness, gentleness, clemency, moderation, unwillingness to litigate or contend",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-5-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Philippians 4:5",
+      "strength": "some interpreters",
+      "short": "“The Lord is near” may answer a fear of being harmed",
+      "about": "Paul asks for a gentleness that all can see. Someone may object that the wicked only grow bolder when they meet gentle people. “The Lord is near” can be read as the answer: the Lord is at hand to help His own, and His power can overcome those who would harm them.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Philippians 4:5",
+        "words": "The Lord is near",
+        "means": "may answer the fear that gentleness invites harm: the Lord is at hand to help His own"
+      },
+      "refs": [
+        "Psalm 145:18"
+      ],
+      "evidence": "John Calvin says that here we have an anticipation, by which Paul obviates an objection: the more ready we are to endure, the bolder the wicked grow to injure us. Paul replies that the Lord is at hand, whose power can overcome their audacity, and who is prepared to give help to His own people.",
+      "limit": "The words can also be read of the Lord's coming. This note takes them of His help close at hand, as in Psalm 145:18.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 4:5",
+          "quote": "Here we have an anticipation, by which he obviates an objection that might be brought forward. ... the more they see us prepared for enduring, are the more emboldened to inflict injuries ... He replies, I say, that the Lord is at hand, whose power can overcome their audacity ... he is prepared to give help to his own people, in which sense it is made use of here",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-9-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Philippians 4:9",
+      "strength": "some interpreters",
+      "short": "Three kindred words for what Paul taught them",
+      "about": "Paul speaks of what they learned, received and heard from him, three close words for his teaching. The piling up of terms can be read as showing how diligently he pressed these things on them. Then he points to what they saw in his life, and tells them to practice it all.",
+      "figure": {
+        "name": "Synonymia",
+        "ref": "Philippians 4:9",
+        "words": "learned or received or heard",
+        "means": "Paul's teaching, named in three ways, which can be read as showing how diligently he pressed it on them"
+      },
+      "evidence": "John Calvin says that by this accumulation of terms Paul intimates that he was assiduous in inculcating these things, and he puts Paul's sense in three kindred words of his own: my doctrine, my instruction, my discourse among you.",
+      "limit": "This is one reading. Each of the three words can also be given its own sense.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 4:9",
+          "quote": "What things ye have learned, and received, and heard ... By this accumulation of terms he intimates, that he was assiduous in inculcating these things. “This was my doctrine — my instruction — my discourse among you.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

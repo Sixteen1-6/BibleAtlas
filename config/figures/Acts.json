@@ -840,6 +840,36 @@
       ]
     },
     {
+      "id": "acts-2-30-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Acts 2:30",
+      "strength": "some interpreters",
+      "short": "Can be read as answering how David could know",
+      "about": "Peter has just used David’s words to speak of the risen Christ. Someone could ask how David was able to foretell a thing that was unknown. On this reading Peter answers before they ask: David “was a prophet,” and he “knew that God had promised him on oath” an heir for his throne.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Acts 2:30",
+        "words": "he was a prophet and knew that God had promised him",
+        "means": "the answer to how David could foretell what was unknown: he had a prophet’s revelation, and a special promise from God"
+      },
+      "refs": [
+        "Acts 2:25-31"
+      ],
+      "evidence": "John Calvin says Peter meant to prevent, that is to forestall, the objection of how David had such skill to foretell a thing which was unknown, and that he therefore says David knew Christ both by prophetical revelation and by singular promise.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Acts 2:30",
+          "quote": "first he meant to prevent the contrary objection, whence David had such skill to foretell a thing which was unknown. Therefore he saith, That he knew Christ, both by prophetical revelation, and also by singular promise.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not state the question. The words can also be read simply as Peter's next step: David died, but as a prophet he spoke of the Christ (Acts 2:29-31)."
+    },
+    {
       "id": "acts-2-39-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -954,6 +984,50 @@
           "on": "Acts 2:46",
           "quote": "For whereas some do think that in this place, by breaking of bread is meant the Holy Supper, it seemeth to me that Luke meant no such thing. He signifieth, therefore, unto us, that they used to eat together, and that thriftily.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-3-6-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Acts 3:6",
+      "strength": "widely agreed",
+      "short": "“of Nazareth” was a name spoken in scorn",
+      "about": "Jesus was called “of Nazareth” in contempt. When Peter uses the title here, it can say more than which Jesus he means: the One whom people despised is the One by whose power the lame man is told to get up and walk.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Acts 3:6",
+        "words": "of Nazareth",
+        "means": "the title given to Jesus in contempt, used here of the One whose power heals"
+      },
+      "refs": [
+        "Acts 22:8"
+      ],
+      "evidence": "John Calvin calls it an epithet, or title, used of Christ in contempt, and thinks Peter meant to say that this despised Jesus was still the promised Messiah with all power given to Him. Matthew Henry calls it a name of reproach, and says that in that name wonders will be seen. Joseph Benson explains the words as the power of Him who is called this in contempt.",
+      "limit": "The words can also be read as a plain name, telling which Jesus is meant. They were not always spoken in scorn: Jesus uses them of Himself in Acts 22:8.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Acts 3:6",
+          "quote": "But why doth he give Christ this epithet, or title, of Nazareth? ... Forasmuch as Christ was thus called in contempt, Peter meant of set purpose to express that that Jesus of Nazareth whom they had crucified, and whose name was despised ... was nevertheless the Messias promised of God, and that all power was given unto him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 3:1-11",
+          "quote": "He calls Christ Jesus of Nazareth, which was a name of reproach, to intimate that the indignities done him on earth served but as a foil to his glories now that he was in heaven. \"Give him what name you will, call him if you will in scorn Jesus of Nazareth, in that name you shall see wonders done",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 3:6",
+          "quote": "In the name of Jesus Christ of Nazareth That is, by the power of him who, in contempt, is called, Jesus of Nazareth; rise up and walk Be immediately and perfectly healed of thy malady.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1169,6 +1243,48 @@
           "quote": "And his name He himself, his power and love",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "acts-3-19-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Acts 3:19-20",
+      "strength": "commonly held",
+      "short": "“The presence of the Lord”: the Lord Himself",
+      "about": "Peter calls the people to repent, so that “times of refreshing may come from the presence of the Lord.” In Luke's Greek it is from the face of the Lord, which may follow a Hebrew way of speaking. It can be read as a fuller way to say from the Lord Himself, the author of the refreshing.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "Certain idiomatic words: faces",
+        "ref": "Acts 3:20",
+        "words": "the presence of the Lord",
+        "means": "the Lord Himself, the author of the refreshing"
+      },
+      "original": {
+        "note": "In Luke's Greek, the phrase is apo prosopou tou kuriou, literally from the face of the Lord. The word prosopon means face.",
+        "strong": [
+          "G4383"
+        ]
+      },
+      "evidence": "Albert Barnes gives the Greek as from the face of the Lord, says the expression means that God was its author, and explains it as from the Lord himself. E. W. Bullinger lists the verse under Pleonasm, with the word faces, and says that the New Testament has the same Hebrew idiom in Greek words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Acts 3:19",
+          "quote": "From the presence of the Lord - Greek: \"From the face of the Lord.\" The expression means that God was \"its author.\" From the face of the Lord means \"from the Lord himself:\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 3:19",
+          "at": "Pleonasm; or, Redundancy: Words, 1. Faces, p. 407",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/407/mode/1up",
+          "quote": "In the N.T., though we have Greek words, we have the same Hebrew idiom. ... “That so there may come ... times of refreshing from the presence (face) of the Lord.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2967,6 +3083,62 @@
       ]
     },
     {
+      "id": "acts-8-26-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Acts 8:26",
+      "strength": "widely agreed",
+      "short": "“desert” can mark an unlikely road for a preacher",
+      "about": "Philip is sent from his work in a city to a “desert road.” On one reading the added word says more than which way to go: this was an unpromising place to be sent, and going there took faith. On another reading “desert” describes old Gaza, which had been laid waste.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Acts 8:26",
+        "words": "desert",
+        "means": "an unpromising place to be sent; or, on another reading, old Gaza laid waste"
+      },
+      "refs": [
+        "Acts 8:5"
+      ],
+      "original": {
+        "note": "In Greek the words stand as a short sentence of their own, “this is desert,” so they can be said of the road or of the city.",
+        "strong": [
+          "G2048"
+        ]
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) takes it of the way, and says such a road could not but stagger Philip’s faith. E. H. Plumptre (Ellicott) says he was to go in faith to a less promising route, and Matthew Henry that there was small probability of finding work there. John Calvin calls it an epitheton, added because Alexander laid waste the old Gaza.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Acts 8:26",
+          "quote": "which is desert--that is, the way; not Gaza itself ... To go from a city, where his hands had been full of work, so far away on a desert road, could not but be staggering to the faith of Philip, especially as he was kept in ignorance of the object of the journey.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 8:26",
+          "quote": "Literally, as in a separate sentence, This (or It ) is desert. There is nothing to show whether this was intended to appear as part of the angel’s bidding ... nor whether the pronoun refers to the “way” or to the “city.” ... On the former hypothesis, it points to a less frequented route ... He was to go in faith to the less frequented, less promising route from Jerusalem to Gaza",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 8:26-40",
+          "quote": "He would never have thought of going thither, into a desert, into a common road through the desert; small probability of finding work there! Yet thither he is sent ... Sometimes God opens a door of opportunity to his ministers in places very unlikely.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 8:26",
+          "quote": "The epitheton waste is added for this cause, because Alexander of Macedonia laid waste that old Gaza.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-8-32-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -4647,6 +4819,48 @@
       ]
     },
     {
+      "id": "acts-15-8-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Acts 15:8",
+      "strength": "commonly held",
+      "short": "Peter calls God the One “who knows the heart”",
+      "about": "Peter does not say only “God.” He adds “who knows the heart,” words that describe God as the One who sees what is in people. They can be read as giving weight to his point: God knows every heart and judges no one wrongly, so when He gave these Gentiles the Holy Spirit, He did what was right.",
+      "refs": [
+        "Acts 1:24"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Acts 15:8",
+        "words": "who knows the heart",
+        "means": "God knows what is in every person’s heart"
+      },
+      "original": {
+        "note": "In Greek, “who knows the heart” is one word, kardiognōstēs. In the New Testament it is found only here and in Acts 1:24.",
+        "strong": [
+          "G2589"
+        ]
+      },
+      "evidence": "Adam Clarke calls the words an epithet of the Divine Being, found elsewhere in the New Testament only in Acts 1:24. He says One who knows all hearts and their secrets can make no improper judgment of anyone, and so what He had done was right. E. H. Plumptre (Ellicott's Commentary) notes that the epithet recurs here, as characteristic of Peter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Acts 15:8",
+          "quote": "We had this epithet of the Divine Being once before; see Act 1:24 , and the note there: it occurs no where else in the New Testament. ... as he can make no improper judgment of any who knows all hearts and their secrets, therefore what he had done was right",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 15:8",
+          "quote": "God which knoweth the hearts. ... We note the recurrence of the epithet as characteristic of St. Peter.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-15-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4904,6 +5118,35 @@
           "quote": "He shook his raiment - This was an action similar to that of shaking the dust of the feet ... St. Paul's act on this occasion seems to have been the same with this of Nehemiah, and with the same signification; and it is likely that he was led by a Divine impulse to do it - thus signifying the shaking and emptying out of this disobedient people",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "acts-18-9-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Acts 18:9",
+      "strength": "some interpreters",
+      "short": "“Do not be silent” may stress “keep on speaking”",
+      "about": "The Lord tells Paul not to be afraid but to “keep on speaking”, and then adds, “do not be silent.” The added words can be read as the same command put the other way round. Saying it both ways may stress it strongly and draw special attention to it.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "Of sentences: negatively",
+        "ref": "Acts 18:9",
+        "words": "do not be silent",
+        "means": "the command to keep on speaking, put again the other way round, which may stress it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm, among sentences where the sense is put first positively and then negatively, or the reverse. He says that this greatly emphasizes the original statement and calls very special attention to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 18:9",
+          "at": "Pleonasm; or, Redundancy: Sentences, 2. Negatively, pp. 417-418",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/417/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “Be not afraid, but speak, and hold not thy peace.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5780,6 +6023,52 @@
           "on": "Acts 23:3",
           "quote": "instead of acting according to the law, commandest me to be smitten contrary to the law ... As if he had said: \"Thinkest thou that God will suffer such an insult on his laws, on justice, and on humanity, to pass unpunished?\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-23-3-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Acts 23:3",
+      "strength": "widely agreed",
+      "short": "“Whitewashed wall” describes a hypocrite",
+      "about": "Paul calls the high priest who had him struck a “whitewashed wall.” White covering makes a wall look different from what it is, so the name describes a hypocrite: he sits to judge by the law, yet breaks the law by his order. Jesus used a like picture of the Pharisees (Matthew 23:27).",
+      "refs": [
+        "Matthew 23:27",
+        "Acts 23:2",
+        "Acts 23:5"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Acts 23:3",
+        "words": "whitewashed wall",
+        "means": "a hypocrite: fair on the outside, but not what he appears to be"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) takes the words to mean a hypocrite, and calls them an epithet that correctly describes the man. Albert Barnes says a whited wall appears different from what it is, and so aptly describes the hypocrite, who sat to do justice and broke the Law. Joseph Benson explains it as fair outside and full of dirt inside, and says he might well be so termed.",
+      "limit": "The words are taken as a true description of the man. One view is that they still should not have been said to a judge. When Paul was told who he was, he quoted the command not to speak evil of a ruler (Acts 23:5).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Acts 23:3",
+          "quote": "thou whited wall--that is, hypocrite ( Mat 23:27 ). This epithet, however correctly describing the man, must not be defended as addressed to a judge",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 23:3",
+          "quote": "meaning thou hypocrite. His hypocrisy consisted in the fact that while he pretended to sit there to do justice, he commanded the accused to be smitten in direct violation of the Law ... A whited wall is a wall or enclosure that is covered with lime or gypsum, and that thus appears to be different from what it is, and thus aptly describes the hypocrite.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 23:3",
+          "quote": "thou whited wall Fair without; full of dirt and rubbish within. And he might well be so termed, not only as he committed this outrage while gravely sitting on the tribunal of justice",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

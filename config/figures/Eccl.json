@@ -463,6 +463,38 @@
       ]
     },
     {
+      "id": "ecclesiastes-3-18-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Ecclesiastes 3:18",
+      "strength": "some interpreters",
+      "refs": [
+        "Ecclesiastes 3:19"
+      ],
+      "short": "“The sons of men” may put the weight on “men”",
+      "about": "“The sons of men” can be read as a fuller way of saying “men.” On this reading the added words put the weight on “men,” in contrast to the “beasts” at the end of the verse: it is men, even they, who are shown to be like beasts.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Ecclesiastes 3:18",
+        "words": "the sons of men",
+        "means": "men, with the weight on that word, in contrast to beasts"
+      },
+      "evidence": "E. W. Bullinger, under Pleonasm (the word “sons”), says the figure here shows that the emphasis is on men in contrast to beasts, and rewords the verse so that men, even they, are shown to be like beasts.",
+      "limit": "The next verse says how people are like the beasts: “As one dies, so dies the other.” The note does not claim that people are no more than animals.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 3:18",
+          "at": "Pleonasm; or, Redundancy: the word “sons”, p. 408",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/408/mode/1up",
+          "quote": "Here, the figure shows that the emphasis is on “men” in contrast to “beasts.” “Yet I said in my heart respecting MEN, God hath chosen them to show that they, even they, are like beasts.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-3-21-question",
       "kind": "figure",
       "form": "question",
@@ -1370,6 +1402,40 @@
           "quote": "Ecc 11:2 shows that charity is here inculcated. bread--bread corn. ... waters--image from the custom of sowing seed by casting it from boats into the overflowing waters of the Nile, or in any marshy ground. When the waters receded, the grain in the alluvial soil sprang up",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-11-1-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Ecclesiastes 11:1",
+      "strength": "commonly held",
+      "short": "“You will find it again”: the gift is not lost",
+      "about": "Giving to the poor can look like throwing bread on water, and the giver may think the gift is lost. The second half of the verse answers that thought before it is raised: “after many days you will find it again.” The return may be slow, but the gift is not wasted.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Ecclesiastes 11:1",
+        "words": "you will find it again",
+        "means": "the answer to the thought that what is given away is lost: it will come back"
+      },
+      "evidence": "Matthew Poole says the promise is added to prevent an objection: the gift is not lost, as covetous men or one's own corrupt heart may suggest. Matthew Henry grants that the gift may seem lost, never to be heard of again, and answers that it will be found after many days; the return may be slow, but it is sure.",
+      "limit": "The verse is read here as a call to give to the poor. Its second half can also be read simply as the reason to give: a promise that the gift will return.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Ecclesiastes 11:1",
+          "quote": "it shall not be lost, as covetous men, or thine own corrupt heart, may suggest ... This is added to prevent an objection, and to quicken us to the duty enjoined.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/ecclesiastes/11.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 11:1",
+          "quote": "Though thou cast it upon the waters, and it seem lost, thou thinkest thou hast given thy good word with it and art likely never to hear of it again, yet thou shalt find it after many days ... the return may be slow, but it is sure",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

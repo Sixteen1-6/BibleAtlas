@@ -58,6 +58,43 @@
       ]
     },
     {
+      "id": "zechariah-1-5-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Zechariah 1:5-6",
+      "strength": "commonly held",
+      "short": "The prophets died, but God's words did not",
+      "about": "God has just warned the people not to be like their fathers. They might object that the fathers and the prophets died long ago, so old warnings have no force now. The questions grant the deaths, and verse 6 answers: God's words did not die, for they came true against the fathers.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Zechariah 1:5",
+        "words": "And the prophets, do they live forever?",
+        "means": "grants the objection that the prophets too are dead, before verse 6 answers it"
+      },
+      "refs": [
+        "Zechariah 1:4"
+      ],
+      "evidence": "C. F. Keil says the two questions anticipate the objection that the fathers and earlier prophets died long ago, so an allusion to such things could have no force; Zechariah answers that the prophets' words were fulfilled in the fathers. A. R. Fausset (Jamieson, Fausset and Brown) says the fathers' fate ought to warn; the people may say the prophets too are dead, but God's words do not die.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 1:5",
+          "quote": "The two questions ... are intended to anticipate the objection which the people might have raised ... that not only the fathers, but also the earlier prophets, had died long ago; and therefore an allusion to things that had long since passed by could have no force ... Zechariah neutralizes this objection by saying: ... the words of the earlier prophets were fulfilled in the case of the fathers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Zechariah 1:5",
+          "quote": "Your fathers have perished, as was foretold; and their fate ought to warn you. But you may say, The prophets too are dead. I grant it, but still My words do not die: though dead, their prophetical words from Me, fulfilled against your fathers, are not dead with them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The passage does not say that anyone raised this objection. On one reading it is only that the prophets too are dead, and the question about the fathers is a plain warning: they perished, as had been foretold."
+    },
+    {
       "id": "zechariah-1-12-type",
       "kind": "figure",
       "form": "type",
@@ -257,6 +294,40 @@
       ]
     },
     {
+      "id": "zechariah-2-10-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Zechariah 2:10",
+      "strength": "some interpreters",
+      "short": "“Among you”: in Hebrew, in the midst of you",
+      "about": "The LORD promises Zion that He is coming to dwell with her. Word for word in Hebrew, He will dwell in the midst of you. The word for “midst” can be read as an added word that fills out the promise: He will dwell in Zion herself.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Zechariah 2:10",
+        "words": "among you",
+        "means": "in you; word for word in Hebrew, in the midst of you"
+      },
+      "original": {
+        "note": "In Hebrew the promise uses the word tavekh, midst: in the midst of you.",
+        "strong": [
+          "H8432"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Pleonasm, among uses of the Hebrew words for midst, and explains in the midst of thee as in thee.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zechariah 2:10-11",
+          "at": "Pleonasm; or, Redundancy: Words, midst, p. 412",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/412/mode/1up",
+          "quote": "“In the midst of thee”: i.e. , in thee.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-2-12-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -421,6 +492,47 @@
           "quote": "to judge the house of God ... the right administration of the service in the holy place and the holy of holies. This limitation is obvious from the parallel clause, to keep the courts, in which the care of the ordinary performance of worship in the courts, and the keeping of everything of an idolatrous nature from the house of God, are transferred to him.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-3-8-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 3:8",
+      "strength": "widely agreed",
+      "short": "What Joshua and his companions are “a sign” of",
+      "about": "The LORD says that Joshua the high priest and his companions “are indeed a sign.” The next words tell what they are a sign of: “I am going to bring My servant, the Branch.” The Branch is the Messiah, so these men point ahead to Him.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 3:8",
+        "words": "I am going to bring My servant, the Branch",
+        "means": "explains the sign: these men point ahead to the coming of the Messiah"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says this clause is explanatory of the words he renders men of miracle. Joseph Benson says it points out the person of whom Joshua was to be a figure, the Messiah. Adam Clarke says the office and ministration of these men prefigured the Lord Jesus Christ, and therefore the promise of the Branch is immediately added.",
+      "limit": "On one reading these men are a sign by their office and service. On another it is by the grace God has shown them, which points to a greater pardon still to come. Some take only Joshua as a figure of the Messiah, and his companions as signs of others.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 3:8",
+          "quote": "This miracle of grace which has been wrought for them, points beyond itself to an incomparably greater and better act of the sin-absolving grace of God, which is still in the future. This is the way in which the next clause, \"for I bring my servant Zemach,\" which is explanatory of 'anshē mōphēth (men of miracle), attaches itself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Zechariah 3:8",
+          "quote": "The next clause points out the person, of whom Joshua was to be a figure; as the verse following does those of whom his companions were to be representatives, or signs. For behold, I will bring forth my servant the BRANCH Namely, the Messiah",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Zechariah 3:8",
+          "quote": "figurative men, men whose office and ministration prefigured the Lord Jesus Christ; and therefore it is immediately added, \"I will bring forth my servant The Branch.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -902,6 +1014,35 @@
       ]
     },
     {
+      "id": "zechariah-5-4-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 5:4",
+      "strength": "some interpreters",
+      "short": "The curse destroys the house, timbers and stones",
+      "about": "The curse God sends out will stay in the house of the thief and of the one who swears falsely, and destroy it. In Hebrew there is no “down to”: the timbers and stones are simply added after “it.” They can be read as explaining “it”: the house itself is consumed, along with the sinner.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 5:4",
+        "words": "its timbers and stones",
+        "means": "what is destroyed, spelled out: the house, both its timbers and its stones"
+      },
+      "refs": [
+        "Zechariah 5:3"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the thing destroyed is the house, including those who live in it, and that the nouns which follow, its beams and its stones, stand in explanatory apposition to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 5:4",
+          "quote": "destroying both the house and sinners therein, so that beams and stones will be consumed (cf. Kg1 18:38 ). ... refers to the house, of course including the inhabitants. The following nouns introduced with ואת are in explanatory apposition: both its beams and its stones.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-5-7-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -1053,6 +1194,49 @@
           "source": "barnes",
           "on": "Zechariah 5:11",
           "quote": "that first attempt to array a world-empire against God ... And so it is the apter symbol of the antitheist or anti-Christian world, which by violence, art, falsehood, sophistry, wars against the truth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-6-3-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Zechariah 6:3",
+      "strength": "commonly held",
+      "short": "“Strong” for horses sent out to patrol the earth",
+      "about": "Zechariah sees four teams of horses and adds that they are strong. In verse 7 the strong horses go out to patrol the earth, so the word can be read as suiting that task. On one reading it marks the dappled horses, to show that the judgments they stand for will pass over the earth in full force.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Zechariah 6:3",
+        "words": "strong",
+        "means": "describes the horses whose part is to patrol the earth; on one reading, judgments passing over it in full force"
+      },
+      "refs": [
+        "Zechariah 6:7"
+      ],
+      "original": {
+        "note": "In Hebrew the word is amutsim, strong. Verse 7 uses the same word for the horses that patrol the earth.",
+        "strong": [
+          "H0554"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) reads the word as strong or fleet, an epithet of the horses whose part it was to walk to and fro through the earth; the Septuagint and Chaldee refer it to color. C. F. Keil says the mission goes to the powerful ones, as the speckled horses are also called, to indicate that their judgments will pass over the earth in all their force.",
+      "limit": "One reading gives the word to the dappled horses alone, not to all four teams. Some old translations take the Hebrew word as a color, not as strength.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Zechariah 6:3",
+          "quote": "bay--rather, \"strong\" or \"fleet\"; so Vulgate [GESENIUS]. The horses have this epithet, whose part it was to \"walk to and fro through the earth\" ( Zac 6:7 ). However, the Septuagint and Chaldee agree with English Version in referring the Hebrew to color, not strength.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 6:1-8",
+          "quote": "This mission is not received by the red horses, but by the powerful ones, as the speckled horses are also called in the vision, to indicate that the manifold judgments indicated by the speckled horses will pass over the earth in all their force.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1566,6 +1750,40 @@
       ]
     },
     {
+      "id": "zechariah-9-1-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 9:1",
+      "strength": "commonly held",
+      "short": "“Men” may mean all the tribes of Israel",
+      "about": "The verse speaks of “the eyes of men and of all the tribes of Israel” being upon the LORD. The second phrase can be read as explaining the first: the “men” are the whole people of Israel, who look to God for help.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 9:1",
+        "words": "all the tribes of Israel",
+        "means": "who the “men” are on this reading: the whole people of Israel"
+      },
+      "evidence": "John Calvin says the eye of man means the same as the eye of the whole people, and that the tribes of Israel are added by way of explanation. Matthew Henry would read the words as even of all the tribes of Israel, and takes them of the people of God, who look up to Him in faith and prayer.",
+      "limit": "Others take “men” to be all mankind, with Israel named beside them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Zechariah 9:1",
+          "quote": "Some understand by “man” all mortals, but of this I approve not ... Then the eye of man signifies the same as the eye of the whole people ... But he afterwards adds, by way of explanation, and of all the tribes of Israel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Zechariah 9:1-8",
+          "quote": "the eyes of man, as of all the tribes of Israel (or rather, even of all the tribes of Israel), are towards the Lord, because the people of God by faith and prayer look up to him for succour and relief",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-9-1-type",
       "kind": "figure",
       "form": "type",
@@ -1619,6 +1837,42 @@
           "on": "Zechariah 9:2",
           "quote": "She is very wise. It is spoken ironically; she thinks herself very wise, and able to outwit even the wisdom of God. It is granted that her king is a great politician, and that her statesmen are so ... Ezek. xxviii. 3 ... But with all their wit and policy they shall not be able to evade the judgments of God when they come with commission",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-9-2-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 9:2-3",
+      "strength": "commonly held",
+      "short": "What Tyre’s shrewdness was",
+      "about": "Tyre and Sidon are called “very shrewd”. The next verse shows what Tyre’s shrewdness was: she built herself a fortress and heaped up silver and gold like the dust and dirt of the streets. That wisdom could not save her: the Lord would cast her wealth into the sea, and fire would consume her.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 9:3",
+        "words": "built herself a fortress; she has heaped up silver",
+        "means": "what Tyre’s shrewdness was: building a stronghold and heaping up riches"
+      },
+      "refs": [
+        "Zechariah 9:4"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says verse 3 shows wherein her wisdom consisted, namely in building a stronghold and heaping up gold and silver, and that with all her wisdom she cannot avert her doom. C. F. Keil (Keil and Delitzsch) says Tyre showed its wisdom in building a fortress and heaping up silver and gold, and that this wisdom would be of no help to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Zechariah 9:2",
+          "quote": "very wise--in her own eyes. Referring to Tyre: Zac 9:3 shows wherein her wisdom consisted, namely, in building a stronghold, and heaping up gold and silver ... With all her wisdom she cannot avert her doom.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 9:2-4",
+          "quote": "This city showed its wisdom in the fact that it built itself a fortress, and heaped up silver and gold like dust and dirt of the streets. ... but the wisdom through which Tyre had acquired such might and such riches (cf. Eze 28:4-5 ) would be of no help to it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1777,6 +2031,40 @@
       ]
     },
     {
+      "id": "zechariah-9-8-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 9:8",
+      "strength": "commonly held",
+      "short": "Which army God guards His house from",
+      "about": "God promises to camp around His house “because of an army”. The next words explain which army is meant: “those who march to and fro”, troops that pass through and come back again. God Himself will guard His house from them.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 9:8",
+        "words": "those who march to and fro",
+        "means": "which army it is: one that passes through and comes back"
+      },
+      "evidence": "E. B. Pusey (Barnes’ Notes) says the words about him who passes by and him who returns are added in explanation of the army, and applies them to Alexander, who went to Egypt and came back. C. F. Keil (Keil and Delitzsch) says the going through and returning defines the hostile troop more precisely, as an army marching to and fro.",
+      "limit": "One reading applies the words to Alexander the Great, who passed by with his army on the way to Egypt and returned; others take them more generally.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Zechariah 9:8",
+          "quote": "because of the army \"Because,\" it is added in explanation, \"of him that passeth by and of him that returneth;\" Alexander, who passed by with his army, on his way to Egypt, and \"returned,\" having founded Alexandria.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 9:8-10",
+          "quote": "\"on account of (against) a hostile troop,\" protecting His house from them. ... מצּבה is more precisely defined by מעבר וּמשּׁב, as going through and returning, i.e., as an army marching to and fro (cf. Zac 7:14 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-9-8-type",
       "kind": "figure",
       "form": "type",
@@ -1879,6 +2167,44 @@
           "source": "keil-delitzsch",
           "on": "Zechariah 9:9",
           "quote": "בּן־אתנות, i.e., a foal, such as asses are accustomed to bear (עתנות is the plural of the species, as in כּפיר אריות, Jdg 14:5 ; שׂעיר העזּים, Gen 37:31 ; Lev 4:23 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-9-9-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 9:9",
+      "strength": "some interpreters",
+      "short": "The donkey and the colt may be one animal",
+      "about": "Zion’s King comes humble and riding on a donkey. The words “on a colt, the foal of a donkey” can be read as explaining what kind of donkey it is: a young animal, not yet ridden. On this reading the young colt is a sign of how lowly the King comes.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 9:9",
+        "words": "on a colt, the foal of a donkey",
+        "means": "what kind of donkey the King rides: a young one, not yet ridden"
+      },
+      "refs": [
+        "Matthew 21:5",
+        "Matthew 21:7"
+      ],
+      "original": {
+        "note": "In Hebrew the colt is joined on with an “and”, which here can mean “that is”: on a donkey, that is, on a colt.",
+        "strong": [
+          "H2543",
+          "H5895"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew “and” before the colt epexegetical, describing the ass as a young animal, not yet ridden, and says the phrase about the foal brings out its youth still more strongly. He takes the riding on the foal as an emblem of lowliness.",
+      "limit": "Some hold that two animals are meant, since a donkey and her colt were both brought to Jesus.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 9:8-10",
+          "quote": "The ו before על עיר is epexegetical ( Sa1 17:40 ), describing the ass as a young animal, not yet ridden ... The youthfulness of the animal is brought out still more strongly by the expression added to עיר ... the riding of the King of Zion upon the foal of an ass is an emblem, not of peace, but of lowliness",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -2085,6 +2411,32 @@
       ]
     },
     {
+      "id": "zechariah-9-13-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Zechariah 9:13",
+      "strength": "some interpreters",
+      "short": "The bow and arrow may be put in plain words next",
+      "about": "God says He will bend Judah as His bow and fit it with Ephraim. The next words can be read as saying plainly what that picture means: He will rouse the sons of Zion against the sons of Greece. His people are tools in His hand, and their victories come from Him.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Zechariah 9:13",
+        "words": "I will rouse your sons, O Zion, against the sons of Greece",
+        "means": "what the bow and arrow picture: God stirs up His people against the Greeks"
+      },
+      "evidence": "Matthew Henry says Judah and Ephraim are no more than God’s bow and arrows, tools in His hands, so they must not think they succeed by their own bow, and that the following words explain this: God has raised up and animated the sons of Zion against the sons of Greece.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Zechariah 9:12-17",
+          "quote": "let them not think that they gain their successes by their own bow, for they themselves are no more than God's bow and his arrows, tools in his hands ... The following words explain this: I have raised up and animated thy sons, O Zion! against thy sons, O Greece!",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-9-13-type",
       "kind": "figure",
       "form": "type",
@@ -2110,6 +2462,53 @@
           "on": "Zechariah 9:12-17",
           "quote": "God here promises to the Jews victory, plenty, and joy, in their own land, which yet should be but a type and shadow of more glorious victories, riches, and joys, in the kingdom of Christ. ... partly in the wonderful successes which the Jews had ... in the time of the Maccabees ... and perfectly in the glorious victories gained by the cross of Christ ... over Satan and all the powers of darkness",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-9-16-simile",
+      "kind": "figure",
+      "form": "simile",
+      "ref": "Zechariah 9:16",
+      "strength": "widely agreed",
+      "short": "God's saved people shine like jewels in a crown",
+      "about": "On the day the LORD saves His people, they are compared to jewels in a crown, sparkling over His land. The picture shows them as precious, and honored where all the world can see.",
+      "figure": {
+        "name": "Simile",
+        "ref": "Zechariah 9:16",
+        "words": "like jewels in a crown",
+        "means": "God's people, precious and honored for all to see"
+      },
+      "original": {
+        "note": "In Hebrew they are simply called stones of a crown (avnei nezer), with no word for “like”.",
+        "strong": [
+          "H0068",
+          "H5145"
+        ]
+      },
+      "evidence": "C. F. Keil says the Israelites are crown-stones, whom Jehovah will make a praise and glory for all nations; the figure denotes the highest glory Israel can attain. E. B. Pusey (Barnes' Notes) says they shall be precious stones, raised aloft so that all can see. Joseph Benson says they are precious in God's sight, and that God will make known to the world how dear they are to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 9:16",
+          "quote": "they (the Israelites) are crown-stones, namely as the chosen people, which Jehovah will make a praise and glory for all nations ... the figure of precious stones, which sparkle upon the land, denotes the highest possible glory to which Israel can attain.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Zechariah 9:16",
+          "quote": "They shall be as the stones of a crown - While God's enemies shall be trampled under foot, as a common thing which has failed its end, these shall be precious stones; a consecrated diadem of king or priest, \"raised aloft,\" so that all can see.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Zechariah 9:16",
+          "quote": "They shall be as the stones of a crown Precious in his sight; lifted up as an ensign , or trophy, upon his land In other words, God shall make it known to the world how dear they are to him",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2506,6 +2905,43 @@
           "quote": "The prophet here is made a type of Christ, as the prophet Isaiah sometimes was ... A sign of it given ... in token of this, that he would be no longer a shepherd to them ... The breaking of this staff signified the breaking of God's covenant which he had made with all the people",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-11-6-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Zechariah 11:6",
+      "refs": [
+        "Zechariah 11:5"
+      ],
+      "strength": "commonly held",
+      "short": "The LORD threatens to hand the people over",
+      "about": "The flock's own shepherds have no compassion on it. Now the LORD threatens the people of the land: He too will have none. He will cause them to fall into the hands of neighbor and king, and will not deliver them. On one reading it is the LORD as Messiah who speaks the threat.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Zechariah 11:6",
+        "words": "fall into the hands of his neighbor and his king",
+        "means": "the threat that God will give them up to oppressors"
+      },
+      "evidence": "Matthew Henry says God here threatens to deliver them into the hand of oppressors, each into his neighbor's hand, and not to deliver them out of their hands. A. R. Fausset (Jamieson, Fausset and Brown) says the speaker is Jehovah-Messiah, and that it is He who threatens to inflict the punishments of this verse.",
+      "limit": "Some read “the land” as the whole earth, and take the judgment to fall on the nations.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Zechariah 11:4-14",
+          "quote": "God here threatens them, 1. That he will deliver them into the hand of oppressors, every one into his neighbour's hand, so that they shall use one another barbarously. ... 2. That he will not deliver them out of their hands",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Zechariah 11:4",
+          "quote": "Jehovah-Messiah is the speaker. It is He who threatens to inflict the punishments ( Zac 11:6 , Zac 11:8 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

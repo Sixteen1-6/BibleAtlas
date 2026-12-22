@@ -1,6 +1,58 @@
 {
   "notes": [
     {
+      "id": "joshua-1-1-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Joshua 1:1",
+      "strength": "widely agreed",
+      "short": "“His servant” is a title of honor for Moses",
+      "about": "The verse does not only name Moses. It adds “His servant,” meaning the LORD's servant. This is a title of honor, and it gives weight to what Moses taught, because he made known God's will in God's name. The LORD Himself had called him “My servant Moses” (Numbers 12:7-8).",
+      "refs": [
+        "Numbers 12:7-8",
+        "Deuteronomy 34:5"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Joshua 1:1",
+        "words": "His servant",
+        "means": "a title of honor and authority for Moses, who made known God's will in God's name"
+      },
+      "original": {
+        "note": "In Hebrew the words are “the servant of the LORD,” the same title Moses has in Deuteronomy 34:5.",
+        "strong": [
+          "H5650",
+          "H3068"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls it a standing epithet applied to Moses as an honorable title, founded on Numbers 12:7-8. Robert Jamieson (Jamieson, Fausset and Brown) calls it his official title, as one with a special mission to make known God's will, and says it gave him honor and authority. Joseph Benson says it reflects honor on him and gives authority to his laws and writings.",
+      "limit": "The title may also guard against thinking too highly of Moses: he was the LORD's servant, not the LORD Himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 1:1",
+          "quote": "\"Servant of Jehovah\" is a standing epithet applied to Moses as an honourable title, and founded upon Num 12:7-8",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Joshua 1:1",
+          "quote": "the servant of the Lord--This was the official title of Moses as invested with a special mission to make known the will of God; and it conferred great honor and authority.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Joshua 1:1",
+          "quote": "This title is given to Moses here, and Jos 1:2 , as also Deu 34:5 , and is repeated, not without cause, to reflect honour upon him, to give authority to his laws and writings, in publishing whereof he acted as God's servant, in his name: and that the Israelites might not think of Moses above what was meet, remembering that he was not the Lord himself, but only the Lord's servant",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-1-1-type",
       "kind": "figure",
       "form": "type",
@@ -47,6 +99,47 @@
           "on": "Joshua 1:1",
           "quote": "Jehoshua or Joshua (that is, \"God's salvation\") was significant of the services he was to render, and typified those of a greater Saviour",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joshua-1-2-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Joshua 1:2",
+      "strength": "widely agreed",
+      "short": "“My servant” marks the work God gave Moses to do",
+      "about": "The LORD names Moses and adds “My servant.” The words point to the great work God gave him: God led His people and carried out His purposes through Moses, who served God in it and not himself. Here they may also strengthen the authority of Joshua, who now takes over that work in his place.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Joshua 1:2",
+        "words": "My servant",
+        "means": "the man God used to lead His people and carry out His purposes"
+      },
+      "evidence": "John Calvin says the epithet of servant has respect to Moses' government of the people, and that God uses it to strengthen the authority of Joshua, put in his place. Adam Clarke says it signifies God's prime minister, by whom He gave His orders and accomplished His purposes. Matthew Henry says Moses was called to extraordinary work and served not himself but God who employed him.",
+      "limit": "On one reading the words look here to Moses' leadership, not to the giving of the Law.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joshua 1:2",
+          "quote": "The epithet or surname of servant applied to Moses, has respect to his government of the people and his exploits ... The allusion here is not to the Law but to the leadership, which had passed to Joshua by the decease of Moses, and God thus acknowledges his servant, not so much with the view of praising him, as of strengthening the authority of Joshua, who had been substituted in his place.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Joshua 1:2",
+          "quote": "The word, servant, as applied both to Moses and Joshua, is to be understood in a very peculiar sense. It signifies God's prime minister, the person by whom he issued his orders, and by whom he accomplished all his purposes and designs.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Joshua 1:1-9",
+          "quote": "The consideration upon which he was called to the government: Moses my servant is dead ... Moses was called to extraordinary work, was a steward in God's house, and in the discharge of the trusts reposed in him he served not himself but God who employed him; he was faithful as a servant",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -339,6 +432,63 @@
           "on": "Joshua 4:18",
           "quote": "the soles of their feet \"tore themselves loose upon the dry ground\" (נתּקוּ אל החרבה, constructio praegnans, for they tore themselves loose from the soft soil of the river, and trode upon the dry or firm ground), the waters of the Jordan returned again to their place",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joshua-4-19-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Joshua 4:19",
+      "strength": "widely agreed",
+      "short": "“Gilgal”: a name the place did not have yet",
+      "about": "Israel comes up from the Jordan and camps at “Gilgal”. The place did not have that name yet. It was given afterwards, when the men had been circumcised and the LORD said He had rolled away the reproach of Egypt (Joshua 5:9). The writer already uses this later name, the one his readers knew.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Joshua 4:19",
+        "words": "Gilgal",
+        "means": "the place that was afterwards called Gilgal, given its later name ahead of time"
+      },
+      "refs": [
+        "Joshua 5:8-9"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown), T. E. Espin (Barnes' Notes), Adam Clarke and John Calvin say Gilgal is named here by anticipation, and C. F. Keil (Keil and Delitzsch) says it is called so proleptically. Clarke says the place was afterwards called Gilgal, and Calvin that Joshua gave the new name on the renewal of circumcision.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joshua 4:19",
+          "quote": "and encamped in Gilgal--The name is here given by anticipation (see on Jos 5:9 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Joshua 4:19",
+          "quote": "Gilgal, mentioned here by anticipation (compare Jos 5:9 )",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Joshua 4:19",
+          "quote": "Encamped in Gilgal - That is, in the place that was afterwards called Gilgal, see Jos 5:9 ; for here the name is given it by anticipation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 4:19-20",
+          "quote": "The place of encampment is called Gilgal proleptically in Jos 4:19 and Jos 4:20 (see at Jos 5:9 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Joshua 4:19",
+          "quote": "But the name of Gilgal is given to the first station by anticipation, for this new name was afterwards given to it by Joshua on the renewal of circumcision",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -991,6 +1141,50 @@
       ]
     },
     {
+      "id": "joshua-10-9-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Joshua 10:9",
+      "strength": "commonly held",
+      "short": "How Joshua surprised them: a march all night",
+      "about": "Joshua caught the five kings' armies by surprise, and the verse explains how he did it: he had marched all night from Gilgal. In the Hebrew the surprise is told first, and the night march is then added to explain it.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Joshua 10:9",
+        "words": "marching all night from Gilgal",
+        "means": "how Joshua came on them so suddenly: by a forced march in a single night"
+      },
+      "refs": [
+        "Joshua 10:5"
+      ],
+      "original": {
+        "note": "In Hebrew the order is the other way round from the BSB: Joshua came to them suddenly (pitom), and then come the words that explain it, all the night (laylah) he went up (alah) from Gilgal.",
+        "strong": [
+          "H6597",
+          "H3915",
+          "H5927"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Joshua's sudden coming is explained in the clause that follows, where he covers the distance by a forced march in one night. Adam Clarke says Joshua did this by a forced march during the night, for he went up from Gilgal all night, and so fell unexpectedly on the kings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joshua 10:9",
+          "quote": "Joshua therefore came upon them suddenly--This is explained in the following clause, where he is described as having accomplished, by a forced march of picked men, in one night, a distance of twenty-six miles",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Joshua 10:9",
+          "quote": "Joshua - came unto them suddenly - This he did by a forced march during the night, for he went up from Gilgal all night; ... and, having fallen so unexpectedly on these confederate kings, they were immediately thrown into confusion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-10-12-type",
       "kind": "figure",
       "form": "type",
@@ -1230,6 +1424,39 @@
       ]
     },
     {
+      "id": "joshua-13-8-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Joshua 13:8",
+      "strength": "some interpreters",
+      "short": "Moses gave it, said twice: it may confirm the gift",
+      "about": "The verse says that Moses had given these tribes their land, and then that he had assigned it to them. The second clause seems only to say the first again, but it can be read as confirming the gift: what Moses, the servant of the LORD, gave them, they are to keep in peace.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Joshua 13:8",
+        "words": "just as Moses the servant of the LORD had assigned to them",
+        "means": "the gift named a second time to confirm it, so that the tribes may hold the land undisturbed"
+      },
+      "original": {
+        "note": "In Hebrew both clauses have the same word, nathan, “gave.” The BSB has “given” in the first and “assigned” in the second.",
+        "strong": [
+          "H5414"
+        ]
+      },
+      "evidence": "John Calvin says that, though the words which Moses gave them, as Moses gave them, seem a tautology, nothing in them is superfluous: the second clause confirms the gift, as if God were ratifying what was done and bidding that the tribes remain tranquil in possession of the land.",
+      "limit": "The second clause is not idle repeating. It can also be taken to add something of its own: that the tribes received the land in the way Moses had ordered, with nothing changed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joshua 13:8",
+          "quote": "Though there is a seeming tautology in the words, Which Moses gave them, as Moses gave them, there is nothing superfluous, because in the second clause the donation is confirmed; as if God were ordering that which was done to be ratified, or saying, in other words, As Moses gave them that land, so let them remain tranquil in the possession of it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-13-33-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1391,6 +1618,117 @@
       ]
     },
     {
+      "id": "joshua-17-11-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Joshua 17:11",
+      "strength": "some interpreters",
+      "short": "Manasseh's cities here may be told ahead of time",
+      "about": "Manasseh is said to have been given cities inside the lands of Issachar and Asher. But the portions of those two tribes were not yet known: their lots come out later in the book (Joshua 19:17, 24). So the verse can be read as telling ahead of time something that had not yet taken place.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Joshua 17:11",
+        "words": "Within Issachar and Asher, Manasseh was assigned",
+        "means": "a grant of cities inside portions that were as yet unknown, told before it had taken place"
+      },
+      "refs": [
+        "Joshua 19:17",
+        "Joshua 19:24"
+      ],
+      "evidence": "John Calvin asks how cities were granted to Manasseh in Asher and Issachar when the portions of both were as yet unknown. He answers that what had not yet taken place is related here by way of anticipation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joshua 17:11",
+          "quote": "How were cities granted to them in the tribe of Asher and Issachar, when the portions of both were as yet unknown? Here, therefore, that which had not yet taken place is related by way of anticipation.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The verse itself does not say when the cities were assigned, and it can also be read as a plain record of what Manasseh was given."
+    },
+    {
+      "id": "joshua-17-15-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Joshua 17:15",
+      "strength": "commonly held",
+      "short": "Hills called by the name of their new owners",
+      "about": "Joshua speaks of “the hill country of Ephraim” while the land is still being shared out. The tribe of Ephraim, whose name the hills bear, had only just received its portion (Joshua 16:4-5). So the name can be read as used ahead of time.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Joshua 17:15",
+        "words": "the hill country of Ephraim",
+        "means": "hills called by the name of the tribe of Ephraim ahead of time"
+      },
+      "refs": [
+        "Joshua 16:4-5"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says mount Ephraim is called so here by anticipation. C. F. Keil (Keil and Delitzsch) says the name is used in a certain sense proleptically, for the mountain which received its name from the tribe of Ephraim, to which it had only just been allotted.",
+      "limit": "The hills had already been given to Ephraim, so the name is early only in a certain sense.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joshua 17:15",
+          "quote": "mount Ephraim--called so here by anticipation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 17:15",
+          "quote": "The name \"mountain of Ephraim\" is used here in a certain sense proleptically, to signify the mountain which received its name from the tribe of Ephraim, to which it had only just been allotted.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joshua-17-15-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Joshua 17:15",
+      "strength": "widely agreed",
+      "short": "“If you have so many people”: Joshua's rebuke",
+      "about": "The sons of Joseph complain that one portion is too little for so many people. Joshua does not give way to them. He turns their own words back on them: if they are so many, let them go and clear the forest. He rebukes them for complaining when they ought to be winning the land already given to them.",
+      "refs": [
+        "Joshua 17:14"
+      ],
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Joshua 17:15",
+        "words": "If you have so many people",
+        "means": "their own words turned back on them as a rebuke: if they are so many, let them act and win the land"
+      },
+      "evidence": "T. E. Espin (Barnes' Notes) says Joshua reproves his kinsmen and calls on them to make good their great words by deeds of valor. Robert Jamieson (Jamieson, Fausset and Brown) says he turned their arguments against them and so rebuked their unbelief and cowardice. John Calvin says he refutes their plea and turns their charge back on them: if so many, why not make an inroad on the enemy?",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Joshua 17:15",
+          "quote": "Joshua was himself of the tribe of Ephraim, but far from supporting the demands of his kinsmen he reproves them, and calls upon them to make good their great words by corresponding deeds of valor.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Joshua 17:15-18",
+          "quote": "Knowing their character, he treated them accordingly, and sarcastically turned all their arguments against themselves. Thus he rebuked their unbelief and cowardice.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Joshua 17:15",
+          "quote": "Joshua, accordingly, in a single sentence, refutes and disposes of their plea, and retorts upon them a charge by which they were trying to throw obloquy upon him. If your resources and your numbers are so great, why, he asks, do you not make an inroad on the enemy, whose country has been given to you?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-20-6-type",
       "kind": "figure",
       "form": "type",
@@ -1444,6 +1782,40 @@
       ]
     },
     {
+      "id": "joshua-22-2-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Joshua 22:2-5",
+      "strength": "commonly held",
+      "short": "“The commandment and the law”: a charge said in full",
+      "about": "Joshua praises the eastern tribes for doing all they were commanded, then charges them to keep “the commandment and the law,” which can be taken as two words for one thing. So full a way of speaking may show how much he thought faithful keeping of God's law meant to them and to the nation.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Joshua 22:5",
+        "words": "the commandment and the law",
+        "means": "two words for one thing, the law given through Moses, in a charge that stresses keeping it"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the redundancy of the language in 22:2-5 remarkable, and says it shows how important Joshua judged steadfast observance of the divine law to be to personal happiness and national prosperity. Matthew Poole says the commandment and the law are two words expressing the same thing, the law of commandments delivered by Moses.",
+      "limit": "The two words can also be taken apart, the commandment as the moral commands and the law as the rites of worship.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joshua 22:2-5",
+          "quote": "The redundancy of the language is remarkable [ Jos 22:2-5 ]. It shows how important, in the judgment of the venerable leader, a steadfast observance of the divine law was to personal happiness, as well as national prosperity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Joshua 22:5",
+          "quote": "The commandment and the law; two words expressing the same thing, the law of commandments delivered by Moses.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/joshua/22.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-22-5-same",
       "kind": "parallelism",
       "form": "same",
@@ -1477,6 +1849,68 @@
           "quote": "He touches also on the end and sum of the Law, love to God, and adherence to him, because outward worship would otherwise be of little value. He confirms the same thing by other words, by which sincerity is denoted, namely, serving the Lord with their whole heart and soul.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "joshua-23-2-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Joshua 23:2",
+      "strength": "widely agreed",
+      "short": "“All Israel”: that is, its elders and leaders",
+      "about": "Joshua summons “all Israel,” and the list that follows explains who is meant: “its elders, leaders, judges, and officers.” The summons went to the men who led and represented the people, not to every person in the land.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Joshua 23:2",
+        "words": "its elders, leaders, judges, and officers",
+        "means": "who is meant by “all Israel” here: the leaders who represented the people"
+      },
+      "original": {
+        "note": "In Hebrew the word “including” is not there, and no “and” comes before “its elders”: the list is set straight beside “all Israel,” the words it explains.",
+        "strong": [
+          "H3478",
+          "H2205"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the list further defines all Israel. John Calvin takes it as explanatory: the summons was specially to the heads. Joseph Benson: not all in person, but in their representatives. T. E. Espin (Barnes' Notes): all Israel as represented by its elders. Robert Jamieson (Jamieson, Fausset and Brown): it seems to restrict the words to officers and representatives.",
+      "limit": "The note does not say that others were kept away. On one reading anyone was free to come, but the summons went specially to the leaders.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 23:2",
+          "quote": "\"All Israel\" is still further defined by the apposition, \"its elders, and its heads, and its judges, and its officers.\" ... the term elders is the general term used to denote all the representatives of the people, who were divided into heads, judges, and officers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Joshua 23:2",
+          "quote": "From its being said that he invited all Israel, and its being immediately after added that he invited their elders, and heads, ... I understand the meaning to be that all were indeed permitted to come, but that the summons was addressed specially to the heads and prefects. And thus the last clause appears to me to be explanatory of the former.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Joshua 23:2",
+          "quote": "All Israel Not all the people in their own persons, but in their representatives, by their elders, heads, judges, and officers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Joshua 23:2",
+          "quote": "Omit \"and,\" which is not in the Hebrew. The meaning is that Joshua summoned to him all Israel as represented by its elders, etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Joshua 23:2",
+          "quote": "Joshua called for all Israel--The clause which follows seems to restrict this general expression as applicable only to the officers and representatives of the people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

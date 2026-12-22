@@ -59,6 +59,61 @@
       ]
     },
     {
+      "id": "matthew-1-6-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Matthew 1:6",
+      "strength": "widely agreed",
+      "short": "Only David is called “the king” in this list",
+      "about": "Many kings stand in this list of Jesus' ancestors, but Matthew gives the title to one alone: “David the king.” The added words set him apart as the king to whom God promised a lasting throne. They point on to the Messiah, who was to have the throne of David.",
+      "refs": [
+        "2 Samuel 7:16",
+        "Luke 1:32"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Matthew 1:6",
+        "words": "the king",
+        "means": "sets David apart from the other kings in the list, as the one whose throne the Messiah was to have"
+      },
+      "evidence": "Remigius, in Thomas Aquinas' Catena Aurea, asks why this epithet is given to David alone: he was the first king in Judah's tribe. John Calvin says it is his alone since in him God showed a type of the Messiah and promised a lasting throne. Matthew Henry says the Messiah's kingdom was promised to him. David Brown (Jamieson, Fausset and Brown) says the Messiah's throne took its name from him.",
+      "limit": "The reasons given are not all the same. One is simply that David was the first king from the tribe of Judah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 1:3-6",
+          "at": "Remigius",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.i.html",
+          "quote": "It is asked, why this epithet King is thus given by the holy Evangelist to David alone? Because he was the first king in the tribe of Judah.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 1:6",
+          "quote": "In this genealogy, the designation of King is bestowed on David alone, because in his person God exhibited a type of the future leader of his people, the Messiah. ... the lawful possession of the office is supposed to have commenced with David, more especially in reference to the covenant of God, who promised that “his throne should be established for ever,”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 1:1-17",
+          "quote": "Though divers kings are here named, yet none is expressly called a king but David ... because with him the covenant of royalty was made, and to him the promise of the kingdom of the Messiah was given, who is therefore said to inherit the throne of his father David",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 1:3-6",
+          "quote": "emphatically styled \"David the king,\" as not only the first of that royal line from which Messiah was to descend, but the one king of all that line from which the throne that Messiah was to occupy took its name--\"the throne of David.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-1-20-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -93,6 +148,41 @@
           "at": "Heterosis of Gender, the Neuter for the Masculine or Feminine, p. 534",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/534/mode/1up",
           "quote": "The Neuter for the Masculine or Feminine ... “For that (neut.) which is conceived (or begotten) in her.” So Luk 1:35 : “that holy thing.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-1-21-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Matthew 1:21",
+      "strength": "some interpreters",
+      "short": "“The name” can point to the child Himself",
+      "about": "The angel tells Joseph what to call the child. The command would be complete as “call Him Jesus,” but Matthew's Greek says to call His name Jesus. The added word “name” can be read as pointing to the One who is named: the holy child Himself.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Matthew 1:21",
+        "words": "the name",
+        "means": "the child Himself, that holy One"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are kaleseis to onoma autou: Joseph is to call His name Jesus, not only to call Him Jesus.",
+        "strong": [
+          "G2564",
+          "G3686"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm, among certain idiomatic words, at the word “name”: to call His name Jesus is to call Him, that holy one Himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 1:21",
+          "at": "Pleonasm; or, Redundancy: Certain idiomatic words, name, p. 410",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/410/mode/1up",
+          "quote": "“Thou shalt call his name JESUS”: i.e., shall call Him that holy one Himself.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -406,6 +496,54 @@
       ]
     },
     {
+      "id": "matthew-2-17-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Matthew 2:17-18",
+      "strength": "widely agreed",
+      "short": "Could the Savior come amid grief? Scripture answers",
+      "about": "Herod has had the little boys of Bethlehem killed, and a reader may be shaken. Can this be the Savior, if His coming brings such grief? Matthew meets the doubt with Jeremiah's words, now fulfilled. In Jeremiah hope follows this weeping at once: “your children will return to their own land.”",
+      "refs": [
+        "Matthew 2:16",
+        "Jeremiah 31:15-17"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Matthew 2:17",
+        "words": "what was spoken through the prophet Jeremiah was fulfilled",
+        "means": "the answer to the doubt this grief may raise, given by pointing to what the prophet Jeremiah had already said"
+      },
+      "evidence": "Matthew Henry says quoting this prophecy might obviate an objection against Christ: so it was foretold, and joy follows. John Calvin says Matthew meant to meet a prejudice: as Jeremiah promises a restoration, so the massacre would not prevent the Redeemer. Chrysostom, in Thomas Aquinas' Catena Aurea, says he soothes the reader: it was not because God could not hinder it, but as foretold.",
+      "limit": "The verses do not state the doubt, and can be read simply as prophecy fulfilled. One reading puts the doubt another way: could God not stop this, or did He not know of it? One finds the answer in the grief being foretold, another in the restoration Jeremiah goes on to promise, another in both.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Matthew 2:16-18",
+          "quote": "The quoting of this prophecy might serve to obviate an objection which some would make against Christ, upon this sad providence. \"Can the Messiah, who is to be the Consolation of Israel, be introduced with all this lamentation?\" Yes, for so it was foretold, and the scripture must be accomplished. ... the bitter weeping in Ramah was but a prologue to the greatest joy",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 2:18",
+          "quote": "He intended thus to meet a prejudice which might disturb and shake pious minds. It might be supposed, that no salvation could be expected from him ... But as Jeremiah promises a restoration, where a nation has been cut off, down to their little children, so Matthew reminds his readers, that this massacre would not prevent Christ from appearing shortly afterwards as the Redeemer of the whole nation",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 2:17-18",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.ii.html",
+          "quote": "The Evangelist by this history of so bloody a massacre, having filled the reader with horror, now again sooths his feelings, shewing that these things were not done because God could not hinder, or knew not of them; but as the Prophet had foretold.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-2-18-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -677,6 +815,59 @@
           "quote": "astonished at such a spectacle ... \"What can have brought you hither?\" John more than suspected it was not so much their own spiritual anxieties as the popularity of his movement that had drawn them thither.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "matthew-3-9-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Matthew 3:9",
+      "strength": "widely agreed",
+      "short": "John answers “We have Abraham” before they say it",
+      "about": "John has told the Pharisees and Sadducees to bear the fruit of repentance. He knows the excuse they will make: “We have Abraham as our father.” He says it for them and then answers it. God can raise up children for Abraham from stones, so their descent will not shelter them from His wrath.",
+      "refs": [
+        "Matthew 3:7-8"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "part": "Aperta, the objection stated and answered",
+        "ref": "Matthew 3:9",
+        "words": "We have Abraham as our father",
+        "means": "the excuse John expects from his hearers, stated for them so that he can answer it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Prolepsis, Aperta, where the objection is stated and the answer given. Matthew Henry says ministers should meet and anticipate such thoughts, and John shows this one groundless. John Calvin says he bars them from this empty remedy and refutes the error. Joseph Benson says he tells them not to obstruct his call with the thought that Abraham's children are safe.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 3:9",
+          "at": "Prolepsis (Occupatio); or, Anticipation: Aperta, p. 981",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/981/mode/1up",
+          "quote": "This use of the figure is so called, because not only is the objection anticipated; but it is stated, and the answer also is given. ... “Think not to say within yourselves, We have Abraham to our father: for I say unto you, that God is able even of these stones to raise up children unto Abraham.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 3:7-12",
+          "quote": "There is a great deal which carnal hearts are apt to say within themselves, to put by the convincing, commanding power of the word of God, which ministers should labour to meet with and anticipate ... Now John shows them, 1. What their pretence was ... 2. How foolish and groundless this pretence was",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 3:9",
+          "quote": "“Now that I have sharply upbraided you, do not, as persons of your stamp are wont to do endeavor to find a remedy in an empty and deceitful title.” ... This error, of relying too much on the promise of God, John exposes and refutes, by saying that, though God passes by them, he will not want a Church.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 3:9",
+          "quote": "begin not to obstruct the efficacy of the admonition with those thoughts which are so common among you, that you are secure from wrath by being the children of Abraham. ... Thus the Baptist took from those presumptuous men the ground of their confidence, by affirming that God could perform his promises to Abraham, though the whole Jewish nation should be rejected by him",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1420,6 +1611,36 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/835/mode/1up",
           "quote": "Prepositions are used in the New Testament not according to the Greek idiom, but to the Hebrew. ... the Hebrew ב ( beth ) means primarily in ; but it also frequently means by (with reference to the instrument used) ... and with . ... For example:- ... Mat 3:11 . -John said, “I indeed baptize you with water.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-3-11-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Matthew 3:11",
+      "strength": "some interpreters",
+      "short": "Why did John baptize? He may be answering that",
+      "about": "To bring in a new washing was no light matter, and people might ask why John did it. His words can be read as answering that before it is asked. He gives only the outward sign, “with water.” This takes nothing from the power and glory of the One who comes after him.",
+      "refs": [
+        "John 1:25-26"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Matthew 3:11",
+        "words": "I baptize you with water",
+        "means": "on this reading, John's answer to the question: he serves only the outward sign, and the power and glory are Christ's"
+      },
+      "evidence": "John Calvin says John appears to anticipate an objection: what was the design of the baptism he had taken upon himself? He replies that he did not act without authority, but that his office, as minister of an outward symbol, takes nothing away from the power and glory of Christ.",
+      "limit": "Matthew does not record the question here. In John 1:25 it is put to John openly. The words can also be read simply as John setting himself below the One who comes after him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 3:11",
+          "quote": "He appears to anticipate an objection ... What was the design of the Baptism which he had taken upon himself? For it was no light matter to introduce any innovation whatever into the Church of God ... He replies, that he did not proceed to do this without authority; but that his office, as minister of an outward symbol, takes nothing away from the power and glory of Christ.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3010,6 +3231,43 @@
           "quote": "Daily bread , it must be observed, according to the Hebrew idiom, signifies the whole provision of the table, see Gen 18:5 ; and here it includes raiment also, and every thing necessary to life.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-13-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Matthew 6:13",
+      "strength": "some interpreters",
+      "short": "“The evil one” may tell what the way of sin brings",
+      "about": "Jesus teaches us to ask for deliverance from “the evil one”, a name that describes Satan (Matthew 13:19). It may come from a word for toil, sorrow and misery: the drudgery found in the way of sin, the sorrow that goes with it, and the misery in which it ends.",
+      "refs": [
+        "Matthew 13:19",
+        "Matthew 13:38"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Matthew 6:13",
+        "words": "the evil one",
+        "means": "Satan; the name may point to the drudgery, sorrow and misery found in the way of sin"
+      },
+      "original": {
+        "note": "In Matthew's Greek the name is ponēros, evil or wicked. It can be traced to ponos: toil, sorrow, misery.",
+        "strong": [
+          "G4190"
+        ]
+      },
+      "evidence": "Adam Clarke says Satan is expressly called the wicked one. He says this epithet comes from a Greek word for labor, sorrow and misery, because of the drudgery in the way of sin, the sorrow that accompanies it, and the misery in which it ends.",
+      "limit": "The Greek can also be read as evil in general, not the evil one. The note follows the BSB's wording.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Matthew 6:13",
+          "quote": "Satan is expressly called ο πονηρος, the wicked one. ... This epithet of Satan comes from πονος, labor, sorrow, misery, because of the drudgery which is found in the way of sin, the sorrow that accompanies the commission of it, and the misery which is entailed upon it, and in which it ends.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5566,6 +5824,33 @@
       ]
     },
     {
+      "id": "matthew-9-35-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Matthew 9:35",
+      "strength": "some interpreters",
+      "short": "May show the works told are not all Jesus did",
+      "about": "Matthew has just told several healings one by one. A reader might take those for all that Jesus did. This verse can be read as heading off that thought: Jesus went through “all the towns and villages”, constantly teaching, preaching and healing, and not all of it is told in detail.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Matthew 9:35",
+        "words": "all the towns and villages",
+        "means": "can be read as heading off the thought that the works told were all Jesus did: His whole ministry is not told in detail"
+      },
+      "evidence": "John Calvin says this statement is made by way of anticipating an objection. It is intended, he says, to inform us that the whole ministry of Christ is not minutely described, for He was constantly employed in proclaiming the doctrine of salvation and confirming it by miracles.",
+      "limit": "Matthew does not state the objection, and the writer cited does not spell it out. This is one reading of why he adds the verse. It can also be read simply as a summary of Jesus' work.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 9:35",
+          "quote": "This statement is made by way of anticipating an objection, and is intended to inform us that the whole ministry of Christ is not minutely described: for he was constantly employed in the discharge of his office; that is, in proclaiming the doctrine of salvation, and in confirming it by the addition of miracles.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-9-36-simile",
       "kind": "figure",
       "form": "simile",
@@ -5669,6 +5954,43 @@
       ]
     },
     {
+      "id": "matthew-10-10-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Matthew 10:10",
+      "strength": "commonly held",
+      "short": "Go with no supplies? He answers before they object",
+      "about": "Jesus tells the Twelve to take no bag, second tunic, sandals or staff. They might object that this is too harsh, or that it makes beggars of them. He answers before they can say so: “the worker is worthy of his provisions.” Their food is due to them.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Matthew 10:10",
+        "words": "the worker is worthy of his provisions",
+        "means": "the answer to the objection they might make to traveling with no provisions: their food is due to them"
+      },
+      "evidence": "John Calvin says Christ anticipates an objection that might be made, that it seems a harsh condition to travel without any provisions, and tells them they have no reason to dread hunger. Chrysostom, in the Catena Aurea of Thomas Aquinas, says that so the apostles might not cry that He bids them live as beggars, and be ashamed, He shows that this is their due.",
+      "limit": "The objection is not stated in the verse. On one reading it is the fear of hunger, on another the shame of living like beggars.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 10:10",
+          "quote": "Christ anticipates an objection that might be made: for it might appear to be a harsh condition to travel through the whole of Judea without any provisions. Accordingly, Christ tells them, that they have no reason to dread that they will suffer hunger; because, wherever they come, they will at least be worthy of their food",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 10:9-10",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-17.shtml",
+          "quote": "Also that the Apostles might not cry, He bids us lead the life of beggars, and should be ashamed thereat, He shews that this is their due, calling them labourers, and that which is given their hire.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-10-10-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -5710,6 +6032,42 @@
       ]
     },
     {
+      "id": "matthew-10-14-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Matthew 10:14",
+      "refs": [
+        "Matthew 10:15"
+      ],
+      "strength": "commonly held",
+      "short": "Dust shaken off: a threat to those who refuse",
+      "about": "Jesus tells the apostles what to do where their message is refused: shake the dust of the place off their feet as they leave. The act carries a threat. It declares God's wrath on those who despise the gospel, and the next verse names the day of judgment.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Matthew 10:14",
+        "words": "shake the dust off your feet",
+        "means": "an act that declares God's wrath on those who refuse the gospel"
+      },
+      "evidence": "John Calvin calls this an awful threatening of punishment against those who despise the gospel, and says the apostles are to proclaim the vengeance the Lord threatens. Matthew Henry says they must shake off the dust as a denunciation of wrath, to signify that God would shake such people off.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 10:14",
+          "quote": "This awful threatening of punishment against the despisers of the gospel was intended to animate his disciples ... Shake off the dust As the Lord here recommends the doctrine of the gospel, that all may receive it with reverence, and terrifies rebels by threatening severe punishment, so he enjoins the apostles to proclaim the vengeance which he threatens.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 10:5-15",
+          "quote": "At their departure they must shake off the dust of their feet ... As a denunciation of wrath against them. It was to signify, that they were base and vile as dust, and that God would shake them off.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-10-16-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -5732,6 +6090,46 @@
           "on": "Matthew 10:16",
           "quote": "This is a proverbial saying ... There is a beauty in this saying which is seldom observed. The serpent is represented as prudent to excess, being full of cunning ... and the dove is simple, even to stupidity ... but Jesus Christ corrects here the cunning of the serpent, by the simplicity of the dove; and the too great simplicity of the dove, by the cunning of the serpent.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-10-23-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Matthew 10:23",
+      "strength": "commonly held",
+      "short": "An answer to the fear that no town will be safe",
+      "about": "Jesus has said everyone will hate them. Here He meets a fear they might have: what if every town drives them out? On one reading the answer is to go on to the next town and not despair. On another it is the promise: “you will not reach all the towns of Israel before the Son of Man comes.”",
+      "refs": [
+        "Matthew 10:22"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Matthew 10:23",
+        "words": "flee to the next",
+        "means": "on one reading, the answer to the fear of being hated everywhere: they are not to despair, but to try another town"
+      },
+      "evidence": "John Calvin says He anticipates an objection: if we must meet the resentments of the whole world, what will be the end of it? Christ warns them not to despair, but to try another place. Chrysostom, in the Catena Aurea of Thomas Aquinas, says the closing words remove a fear: what if we flee, and they cast us out again from there?",
+      "limit": "The verse does not state the fear, and can be read simply as a command and a promise. The two readings find the answer in different parts of the verse. The note does not settle which coming of the Son of Man is meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 10:23",
+          "quote": "He anticipates an objection that might arise. If we must encounter the resentments of the whole world, what shall be the end of all this? Though it may not be safe for them to remain in any place, yet Christ warns them not to despair, but, on the contrary, when they have been driven from one place, to try whether their labors in some other place may be of any avail.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 10:23",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-17.shtml",
+          "quote": "But that they should not say, What then if we fly from persecution, and again they cast us out thence whither we have fled? To remove this fear, He says, Verily I say unto you, ye shall not have completed, &c.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6032,6 +6430,53 @@
           "on": "Matthew 10:39",
           "quote": "he that thinks he had found it when he has saved it, and kept it, by denying Christ, shall lose it in an eternal death; but he that loseth his life for Christ's sake, that will part with it rather than deny Christ, shall find it, to his unspeakable advantage, an eternal life.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-10-42-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Matthew 10:42",
+      "strength": "widely agreed",
+      "short": "“Little ones”: His disciples, small to the world",
+      "about": "Jesus calls His disciples “these little ones”. The words describe them as the world sees them: small and thought little of. Yet whoever gives one of them even a cup of cold water, because he is a disciple, will never lose his reward.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Matthew 10:42",
+        "words": "little ones",
+        "means": "His disciples, of little account in the eyes of the world"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls it a beautiful epithet for their lowliness in spirit and littleness in the world's eyes. Albert Barnes says it denotes their want of wealth, rank and learning. John Calvin says it is given to all His disciples, whom the pride of the world tramples under foot. Adam Clarke says it means His apparently mean and generally despised disciples.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Matthew 10:42",
+          "quote": "one of these little ones--Beautiful epithet! ... The reference is to their lowliness in spirit, their littleness in the eyes of an undiscerning world, while high in Heaven's esteem.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 10:42",
+          "quote": "By \"these little ones\" are clearly meant his disciples. They are called \"little ones\" to denote their want of wealth, rank, learning, and whatever the world calls \"great.\" They were \"little\" in the estimation of the world and in their own estimation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 10:41-42",
+          "quote": "He gives the name of little ones not only to those who occupy the lowest place, or are held in least estimation in the Church, but to all his disciples, whom the pride of the world tramples under foot.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 10:42",
+          "quote": "Little ones - My apparently mean and generally despised disciples.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7087,6 +7532,46 @@
       ]
     },
     {
+      "id": "matthew-12-34-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Matthew 12:34",
+      "strength": "commonly held",
+      "short": "Jesus rebukes the Pharisees: “You brood of vipers”",
+      "about": "The Pharisees had said that Jesus drives out demons by the prince of demons. He answers with a rebuke: “You brood of vipers.” He reproves them for the evil in their hearts, which their own words have now shown, as a tree is known by its fruit.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Matthew 12:34",
+        "words": "You brood of vipers",
+        "means": "a rebuke to the Pharisees, whose evil words showed the malice in their hearts"
+      },
+      "refs": [
+        "Matthew 12:24",
+        "Matthew 12:33"
+      ],
+      "evidence": "John Calvin says Christ attacks them with such severity because their slanders betrayed what was less visible in the rest of their life, and reproaches the Pharisees with showing by words the malice they had inwardly conceived. Chrysostom, in Thomas Aquinas' Catena Aurea, calls the words both a rebuke of them and a proof, in their own characters, of what had been said.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 12:34",
+          "quote": "It is because their falsehood and slanders betrayed what was not so visible in the rest of their life, that Christ attacks them with such severity. ... he reproaches the Pharisees with having manifested by words the malice which they had inwardly conceived.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 12:33-35",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-19.shtml",
+          "quote": "He accordingly rebukes them, saying, Generation of vipers, how can ye being evil speak good things? This is both a rebuke of them, and a proof in their own characters of those things which had been said.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-12-36-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -7258,6 +7743,59 @@
           "on": "Matthew 12:40",
           "quote": "Evening and morning, or night and day, is the Hebrew phrase for a natural day ... The very same quantity of time which is here termed three days and three nights, and which, in reality, was only one whole day, a part of two others, and two whole nights, is termed three days and three nights, in the book of Esther",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-12-40-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Matthew 12:40",
+      "strength": "widely agreed",
+      "short": "“In the heart of the earth”: truly buried",
+      "about": "Jesus says He will be “in the heart of the earth.” That means in the earth, in the grave, not at the earth's center. The fuller words can be read as stressing that He would really be buried. They may also show that His death would be real, and not only seem so.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Matthew 12:40",
+        "words": "the heart of the earth",
+        "means": "the earth, that is, the grave where Jesus would truly be buried"
+      },
+      "evidence": "E. W. Bullinger lists it under Pleonasm: in the earth. Joseph Benson: not in the middle of the earth, but in the earth simply. David Brown (Jamieson, Fausset and Brown): simply the grave, but as the most emphatic expression of real and total entombment. Chrysostom, in Thomas Aquinas' Catena Aurea: it declares His tomb, so that none might suspect only the semblance of death.",
+      "limit": "Some take the words to mean simply in the earth. One writer reads the longer wording as chosen on purpose, so that no one would think Jesus only seemed to die. The note does not settle whether the words also point to the place of the dead.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 12:40",
+          "at": "Pleonasm; or, Redundancy: Certain idiomatic words, heart, p. 412",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/412/mode/1up",
+          "quote": "“In the heart of the earth”: i.e., in the earth.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 12:38-40",
+          "quote": "That is, in the earth; for the expression does not imply that he was to be buried in the middle of the earth, but in the earth simply.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 12:40",
+          "quote": "The expression \"in the heart of the earth,\" ... means simply the grave, but this considered as the most emphatic expression of real and total entombment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 12:38-40",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-19.shtml",
+          "quote": "He said not in the earth, but in the heart of the earth, therein declaring His tomb, and that none might suspect that there was only the semblance of death.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -9614,6 +10152,56 @@
       ]
     },
     {
+      "id": "matthew-16-8-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Matthew 16:8",
+      "strength": "widely agreed",
+      "short": "Jesus rebukes His disciples for their little faith",
+      "about": "The disciples are troubled because they brought no bread. Jesus rebukes them: “You of little faith.” What He reproves is that they did not trust Him to provide, though they had twice seen Him feed thousands with a few loaves.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Matthew 16:8",
+        "words": "You of little faith",
+        "means": "a rebuke to the disciples for not trusting Him to provide, after all they had seen"
+      },
+      "refs": [
+        "Matthew 16:9-10"
+      ],
+      "evidence": "John Calvin says He reproves them sharply, as they deserved, for forgetting a favor they had lately received. Matthew Henry says He reproves their distrust, and chides them for their little faith, not for their little forecast. E. H. Plumptre (Ellicott) says He reproves their want of faith. Joseph Benson calls it a sharp rebuke, well deserved.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 16:8",
+          "quote": "they are forgetful of a favor which they lately received, ... and therefore he reproves them sharply, as they deserved.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 16:5-12",
+          "quote": "He reproves their distrust of his ability and readiness to supply them in this strait ... He does not chide them for their little forecast, as they expected he would. ... But that which he chides them for is their little faith.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 16:8",
+          "quote": "Our Lord reproves not the want of discernment which made them slow to receive the meaning of the similitude, but their want of faith.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 16:5-12",
+          "quote": "As Christ's disciples well deserved the sharp rebuke which their Master gave them on this occasion, so it had the designed effect",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-16-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -11260,6 +11848,42 @@
       ]
     },
     {
+      "id": "matthew-21-9-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Matthew 21:9",
+      "strength": "commonly held",
+      "short": "“Son of David”: a title that names the Messiah",
+      "about": "The crowds do more than shout Hosanna. They add “the Son of David”, a well-known title of the Messiah (Matthew 22:42), and so openly recognize His claim to be the Christ.",
+      "refs": [
+        "Matthew 22:42"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Matthew 21:9",
+        "words": "Son of David",
+        "means": "Jesus as the Messiah, the Christ"
+      },
+      "evidence": "Adam Clarke calls Son of David a well-known epithet of the Messiah. E. H. Plumptre (Ellicott's Commentary) says that adding the hosanna to the Son of David made the cry a direct recognition of the claims of Jesus to be the Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Matthew 21:9",
+          "quote": "Thus both the words and actions of the people prove that they acknowledged Christ as their king, and looked to him for deliverance. ... Son of David - A well-known epithet of the Messiah.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 21:9",
+          "quote": "The addition of “Hosanna to the Son of David” made it a direct recognition of the claims of Jesus to be the Christ",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-21-13-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -11289,6 +11913,51 @@
           "quote": "“My house shall be called a house of prayer, but ye have made it a den of thieves.” The Lord thus emphasizes the fact which is plainly stated in Mal 3:8 : “Ye have robbed me.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "matthew-21-13-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Matthew 21:13",
+      "strength": "widely agreed",
+      "short": "Jesus rebukes those who misused the temple",
+      "about": "Jesus has driven the buyers and sellers from the temple courts. Now His words rebuke them: God's house was meant to be “a house of prayer,” and they have turned it to another use. The rebuke takes up Jeremiah's words, “a den of robbers.”",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Matthew 21:13",
+        "words": "you are making it ‘a den of robbers.’",
+        "means": "a rebuke for turning the temple away from the use God gave it"
+      },
+      "refs": [
+        "Matthew 21:12",
+        "Isaiah 56:7",
+        "Jeremiah 7:11"
+      ],
+      "evidence": "John Calvin says Christ justly reproaches them with putting the temple to totally different purposes from those it was dedicated to. Matthew Henry says He spoke to convict them, showing from a scripture reproof how they had abused it. Joseph Benson says that, when the offence was repeated, He used sharper words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 21:13",
+          "quote": "Christ justly reproaches the Jews with having applied it to totally different purposes from those to which it had been dedicated.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 21:12-17",
+          "quote": "What he said, to justify himself, and to convict them ... He shows, from a scripture reproof, how they had abused the temple, and perverted the intention of it; Ye have made it a den of thieves.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 21:12-14",
+          "quote": "He had cast them out three years before, ... bidding them not make that house a house of merchandise: upon the repetition of the offence, he uses sharper words",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -12665,6 +13334,73 @@
       ]
     },
     {
+      "id": "matthew-23-38-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Matthew 23:38",
+      "refs": [
+        "Matthew 23:37"
+      ],
+      "strength": "commonly held",
+      "short": "“Desolate”: the temple is threatened with ruin",
+      "about": "Jesus has just mourned that Jerusalem would not be gathered to Him. Now He says that its house is left desolate. The words are a threat of judgment: the temple will be overthrown, and with it the city or its government.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Matthew 23:38",
+        "words": "left to you desolate",
+        "means": "the threatened overthrow of the temple, and with it the city or its government"
+      },
+      "evidence": "John Calvin says He threatens the destruction of the temple and the breaking up of the whole frame of civil government. Chrysostom, in the Catena Aurea of Thomas Aquinas, says He threatens the punishment they always feared, the overthrow of the city and temple.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 23:38",
+          "quote": "He threatens the destruction of the temple, and the dissolution of the whole frame of civil government.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 23:37-39",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-30.shtml",
+          "quote": "Then He threatens the punishment of which they were ever in fear, to wit, the overthrow of the city and temple, saying, Behold, your house is left unto you desolate.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be heard as grief. They follow straight on from Jesus' sorrow over Jerusalem, whose children He had longed to gather (Matthew 23:37)."
+    },
+    {
+      "id": "matthew-23-39-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Matthew 23:39",
+      "strength": "some interpreters",
+      "short": "“You will not see Me again” can be a threat",
+      "about": "Jesus tells the people of Jerusalem that they will not see Him again until they bless the One who comes in the Lord's name. The words can be read as a threat: those who despise Him now as Redeemer will find Him to be their Judge.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Matthew 23:39",
+        "words": "you will not see Me again",
+        "means": "on one reading, the threat that the Redeemer they despise will be their Judge"
+      },
+      "evidence": "John Calvin explains that Christ will depart, and that they will find to be their Judge the One they now despise as a Redeemer. He calls this a threatening addressed to all who despise the gospel.",
+      "limit": "This is one reading. Many take the words that follow as a promise that Israel will one day welcome Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 23:39",
+          "quote": "I shall depart, and it will not be possible for you any longer to enjoy my presence, but him whom you now despise as a Redeemer and a minister of salvation, you will find to be your Judge. ... And this threatening is addressed to all despisers of the Gospel, more especially to those who falsely profess his name, while they reject his doctrine",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-24-2-type",
       "kind": "figure",
       "form": "type",
@@ -12995,6 +13731,33 @@
           "quote": "They shall see the Son of man coming in the clouds of heaven with power and great glory ... i.e., with power, yes-with great and glorious power.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "matthew-24-30-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Matthew 24:30",
+      "strength": "some interpreters",
+      "short": "“Will mourn” can be read as a threat",
+      "about": "When the Son of Man appears, the tribes of the earth will mourn. The words can be read as a threat against those who despise His teaching and oppose His reign. It may be meant to bring the proud to repentance by fear, and to steady His followers.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Matthew 24:30",
+        "words": "all the tribes of the earth will mourn",
+        "means": "on one reading, the threat of mourning for those who despised His authority"
+      },
+      "evidence": "John Calvin says that, seeing most men would despise His doctrine and oppose His reign, He threatens mourning against all nations, partly to bring the haughty to repentance by terror and partly to confirm the minds of His followers.",
+      "limit": "The words can also be taken as simply foretelling what will happen when He comes. Some read “the tribes of the earth” as the tribes of the land of Judea.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 24:30",
+          "quote": "Perceiving that the greater part of men would despise his doctrine and oppose his reign, he threatens also against all nations mourning and lamentation; because it is proper, that by his presence he should crush and destroy the rebels ... He says this, partly to bring the haughty and refractory to repentance, by striking them with terror; and partly to confirm the minds of his followers",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -13941,6 +14704,42 @@
           "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.xxvi.html",
           "quote": "I know that some raise a cavil here, because John says that Judas alone was grieved because he had the bag, and was a thief from the beginning; but Matthew, that all the disciples were sorrowful. These know not the figure syllepsis, by which one name is put for many, and many for one",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-26-13-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Matthew 26:13",
+      "strength": "commonly held",
+      "short": "Praise for the woman rebukes those who blamed her",
+      "about": "The disciples had called the woman's gift a waste. Jesus promises that what she did will be told wherever the gospel is preached. The promise honors her, and it is also an indirect rebuke to them: the whole world will praise what His own disciples blamed.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Matthew 26:13",
+        "words": "will also be told in memory of her",
+        "means": "an indirect rebuke: the world will honor the deed His disciples blamed"
+      },
+      "refs": [
+        "Matthew 26:8"
+      ],
+      "evidence": "John Calvin says that by this comparison Christ indirectly censures His disciples, since all nations will applaud the action that members of His own household condemned with such bitterness. Joseph Benson says He said it to make them further sensible of their folly in blaming her, since she would be highly celebrated for it through the world.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 26:13",
+          "quote": "by this comparison he indirectly censures his disciples; for among strangers, and in distant parts of the world, all nations, with one consent, will applaud this action, which the members of his own household condemned with such bitterness.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 26:6-13",
+          "quote": "To make them further sensible of their folly in blaming her for this expression of her love to him, he assured them that however much she might be condemned by them, she should be highly celebrated for this action through the world",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

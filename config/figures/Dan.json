@@ -108,6 +108,83 @@
       ]
     },
     {
+      "id": "daniel-2-23-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 2:23",
+      "strength": "widely agreed",
+      "short": "“God of my fathers”: Israel's own God",
+      "about": "Daniel, a captive in Babylon, thanks the “God of my fathers”. The added words describe God by what He had been to Israel: the God who took their fathers as His people. They set Him apart from the gods of the nations, and they can show that the same God is now good to Daniel.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 2:23",
+        "words": "of my fathers",
+        "means": "the God who took Israel's fathers as His own people, and not one of the gods of the nations"
+      },
+      "evidence": "John Calvin says this epithet is not used in vain: it sets aside the Gentiles' many deities, and Daniel was of the race God had adopted. C. F. Keil (Keil and Delitzsch): the true God in opposition to the gods of the heathen. Albert Barnes: He had regarded the fathers as his people. A. R. Fausset (Jamieson, Fausset and Brown): the same God of grace to a captive exile as to Israel of old.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 2:23",
+          "quote": "Nor does he use this epithet in vain, when he praises the God of his fathers; for he wishes to reduce to nothing all the fabrications of the Gentiles concerning a multitude of deities. ... the God of Israel is the God of their fathers, since he was of that race which the Almighty had adopted.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 2:23",
+          "quote": "Through the revelation of the secret hidden to the wise men of this world He has proved Himself to Daniel as the God of the fathers, as the true God in opposition to the gods of the heathen.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 2:23",
+          "quote": "The meaning of the phrase \"God of my fathers\" is, that he had been their protector; had regarded them as his people; had conferred on them great favors.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Daniel 2:23",
+          "quote": "God of my fathers--Thou hast shown Thyself the same God of grace to me, a captive exile, as Thou didst to Israel of old and this on account of the covenant made with our \"fathers\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-2-30-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Daniel 2:30",
+      "refs": [
+        "Daniel 2:28"
+      ],
+      "strength": "some interpreters",
+      "short": "Daniel may be answering an unspoken objection",
+      "about": "Daniel has just said that God is the one who reveals mysteries. The king could then ask how a mere man can do it. On one reading Daniel heads off that question here: the mystery was revealed to him, but not because he is wiser than others. He gives God all the glory.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Daniel 2:30",
+        "words": "not because I have more wisdom than any man alive",
+        "means": "the answer, before the king can ask how a mere man knows a secret only God reveals: not by Daniel's own wisdom"
+      },
+      "evidence": "John Calvin says Daniel here meets an objection Nebuchadnezzar might make: if God alone can reveal secrets, how can a mere mortal do it? Daniel anticipates this and transfers the whole glory to God, confessing that he has no interpretation of his own to offer.",
+      "limit": "The verse voices no objection. The words can also be read simply as Daniel turning the credit from himself to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 2:30",
+          "quote": "Here Daniel meets an objection which Nebuchadnezzar might make, — If God alone can reveal secrets, how, I pray thee, canst thou, a mere mortal, do it? Daniel anticipates this, and transfers the whole glory to God, and ingenuously confesses that he has no interpretation of his own to offer",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-2-31-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -682,6 +759,51 @@
       ]
     },
     {
+      "id": "daniel-4-9-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 4:9",
+      "strength": "commonly held",
+      "short": "The king asks only for the meaning of his dream",
+      "about": "The king asks Daniel for the visions of his dream and for their interpretation too. Yet in the next verses he tells the dream himself. So the first words may seem extra, but the sense is plain: what he wants from Daniel is only the interpretation.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Daniel 4:9",
+        "words": "the visions I saw in my dream",
+        "means": "not a second request: the king tells the dream himself and asks only for its interpretation"
+      },
+      "refs": [
+        "Daniel 4:10"
+      ],
+      "original": {
+        "note": "In Aramaic one verb, tell, covers both: tell the visions of my dream that I saw, and its interpretation.",
+        "strong": [
+          "H0560",
+          "H2376",
+          "H6591"
+        ]
+      },
+      "evidence": "John Calvin says the king asks Daniel to relate the dream and its interpretation, though he relates the dream himself, so something in the words is superfluous, but the sense is not in doubt. Joseph Benson says the king tells the dream himself, so the sentence must mean, tell me the interpretation.",
+      "limit": "The BSB has “explain” where the Aramaic has “tell”. Read as the BSB has it, the king asks what the visions mean, and the first words need not be extra.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 4:9",
+          "quote": "He then asks him to relate his dream and its interpretation But the dream was not unknown, and he relates it to Daniel. There is, therefore, something superfluous in these words, but no doubt about the sense — as Nebuchadnezzar only asks for the explanation of his dream.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 4:9",
+          "quote": "Tell me the visions of my dream, and the interpretation thereof Nebuchadnezzar tells the dream himself in the following words; so that the meaning of this sentence must be, Tell me the interpretation of the dream.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-4-10-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -809,6 +931,46 @@
           "quote": "The second member is synonymous, and affirms the same thing in another way. The word, the utterance of the holy ones, i.e., the watchers ... is שׁאלתּא, the matter. The meaning lying in the etymon, request or question, is not here suitable ... The thing meant is that which is decided regarding the tree, that it should be cut down",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-4-37-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Daniel 4:37",
+      "strength": "widely agreed",
+      "short": "Praise, exalt, glorify: word piled on word for God",
+      "about": "Nebuchadnezzar honors the King of heaven with three words close in meaning: praise, exalt and glorify. He heaps the words together out of strong feeling, and having so many of them shows how eagerly he wants to honor God.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Daniel 4:37",
+        "words": "praise and exalt and glorify",
+        "means": "three words of much the same meaning, heaped together out of strong feeling in praise of God"
+      },
+      "evidence": "John Calvin says this heaping together of words came from strong feeling. A. R. Fausset (Jamieson, Fausset and Brown) says the king heaps up words as if he cannot say enough in praise of God. Joseph Benson says the number and variety of the words express the vehemence of the king's zeal and devotion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 4:37",
+          "quote": "First of all he says, I praise, extol, and glorify the king of heaven! This heaping together of words doubtless proceeded from vehement affection.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Daniel 4:37",
+          "quote": "He heaps word on word, as if he cannot say enough in praise of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 4:37",
+          "quote": "The number and variety of the words here used are meant to express the vehemence of the king's zeal and affectionate devotion.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1216,6 +1378,33 @@
       ]
     },
     {
+      "id": "daniel-6-15-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Daniel 6:15",
+      "strength": "some interpreters",
+      "short": "“Remember, O king” can be heard as a threat",
+      "about": "The men come to Darius together and remind him that no royal decree of the Medes and Persians can be changed. He knew that already, so their words can be read as a threat, meant to frighten him out of changing his mind: he will not be king if he lets Daniel's offense pass.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Daniel 6:15",
+        "words": "Remember, O king",
+        "means": "a threat in the form of a reminder: he will not be king unless he punishes Daniel for breaking his command"
+      },
+      "evidence": "John Calvin says the king knew the law well enough and did not need to be told, but the men treat him in a threatening manner. They hint that he would not be king unless he punished Daniel for neglecting his command, and so frighten him from any change of plan.",
+      "limit": "The verse itself states only the law. The threat is in what the words hint at, not in anything the men say outright.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 6:15",
+          "quote": "He knew it well enough, and they need not instruct him in any unknown matter, but they treat him in a threatening manner. ... Finally, they intimate, that he would not be king unless he revenged the insult offered him by Daniel in neglecting his commandment. ... We see, then, how the satraps rage against their king, and frighten him from any change of counsel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-6-17-type",
       "kind": "figure",
       "form": "type",
@@ -1325,6 +1514,47 @@
       ]
     },
     {
+      "id": "daniel-6-26-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 6:26",
+      "strength": "widely agreed",
+      "short": "“Living”: the word that sets God apart from idols",
+      "about": "King Darius orders his whole kingdom to revere Daniel's God, and gives this as the reason: He is “the living God.” The word “living” says more than that God is alive. He has life in Himself and is the source of all life, while the gods the nations worship are dead things.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 6:26",
+        "words": "living",
+        "means": "God is the source and giver of life, unlike the dead gods of the nations"
+      },
+      "evidence": "John Calvin says the epithet is to be taken actively: God has life in Himself and is the source of life. Adam Clarke lists it first among God's characters in the decree, the Author and Giver of life, all others being dead gods. Matthew Henry gives it as a reason to fear Him: He lives as a God, whereas the gods they worship are dead things.",
+      "limit": "The note does not say how far Darius himself came to trust the God he praised.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 6:26",
+          "quote": "He calls him “the living God,” not only because he has life in himself, but out of himself, and is also the origin and fountain of life. This epithet ought to be taken actively, for God not only lives but has life in himself; and he is also the source of life, since there is no life independent of him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Daniel 6:26",
+          "quote": "See his characters in this decree. 1. He is the living God, the Author and Giver of life; all others are dead gods.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 6:25-28",
+          "quote": "There is good reason why all men should fear before this God, for, (1.) His being is transcendent. \"He is the living God, lives as a God, whereas the gods we worship are dead things, have not so much as an animal life.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-7-2-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -1373,6 +1603,32 @@
           "quote": "the representation of nations and kingdoms by the images of beasts ... affords the prophetic symbolism the necessary analogues and substrata for the vision. ... This emblem corresponds with the representation of the first kingdom with the golden head (Daniel 2). ... With this the interpretation ( Dan 7:24 ), that these horns are so many kings or kingdoms, fully corresponds.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "daniel-7-7-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Daniel 7:7",
+      "strength": "some interpreters",
+      "short": "Three terms that can all tell of one terror",
+      "about": "Daniel calls the fourth beast terrifying, dreadful and extremely strong. The three terms can be read as saying nearly the same thing, heaped together on purpose to give a striking view of the terror the beast inspired.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Daniel 7:7",
+        "words": "terrifying—dreadful and extremely strong",
+        "means": "terms of nearly the same meaning, heaped together to give a striking view of the terror the beast inspired"
+      },
+      "evidence": "Albert Barnes says the terms used here to describe the beast are nearly synonymous, and are heaped together to give an impressive view of the terror it inspired.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Daniel 7:7",
+          "quote": "The terms which are used here in describing the beast - \"dreadful, terrible, exceedingly strong,\" are nearly synonymous, and are heaped together in order to give an impressive view of the terror inspired by the beast.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1437,6 +1693,38 @@
           "quote": "he says there were thousands of thousands, or ten times a hundred thousand; and again, ten thousand times ten thousand, that is, ten thousand myriads. Here the numbers are not reckoned, but God signifies his having at hand the greatest forces obedient to his will",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "daniel-7-20-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Daniel 7:20",
+      "strength": "some interpreters",
+      "short": "What follows “the horn” may explain it",
+      "about": "Daniel asks about another horn, “before which three of them fell”. On one reading, he then goes on to describe it directly: he names “the horn” again, and the words about its eyes and its boastful mouth explain the horn he has just named.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Daniel 7:20",
+        "words": "with eyes and with a mouth that spoke words of arrogance",
+        "means": "can be read as explaining “the horn”, which has just been named again"
+      },
+      "original": {
+        "note": "In Aramaic the horn is named again, and the word for “eyes” follows with an “and” in front of it. That “and” can be read as one that explains.",
+        "strong": [
+          "H5870"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that from the word for falling the relative connection is broken and the direct description is continued. The words for that horn are, he says, an absolute idea, which is then explained by the Vav epexegetic, that is, an “and” that explains.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 7:20",
+          "quote": "from וּנפלוּ (fell down) the relative connection of the passage is broken, and the direct description is continued. דּכּן וקרנא (and that horn) is an absolute idea, which is then explained by the Vav epexegetic.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1686,6 +1974,33 @@
       ]
     },
     {
+      "id": "daniel-8-20-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Daniel 8:20-21",
+      "strength": "some interpreters",
+      "short": "Kingdoms to come can sound as if already here",
+      "about": "The angel says the ram is the kings of Media and Persia, and the goat the king of Greece. The Medes and Persians had not yet taken Babylon, and who would have thought of a Greek king invading Persia? The prophecy can be read as telling what was still to come as if it were already fulfilled.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Daniel 8:20",
+        "words": "represents the kings of Media and Persia",
+        "means": "kings who had not yet risen and taken Babylon, spoken of as if this were already fulfilled"
+      },
+      "evidence": "John Calvin says Daniel tells things exactly as if they were already fulfilled: the ram had not yet risen and seized Babylon, and no one would have thought of a king of Greece invading so powerful an empire, yet Daniel speaks as if it had already taken place.",
+      "limit": "The words can also be taken plainly, as telling only what each animal stands for. Hearing them as already fulfilled does not mean that they were written after the events: they foretell what no one could then have known.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 8:20-21",
+          "quote": "narrates things exactly as if they were already fulfilled. ... having two horns, means the kings of the Medes and Persians This had not then occurred, for that ram had not yet risen and seized upon Babylon ... who ever would have thought of any king of Greece invading that most powerful monarchy ... yet Daniel speaks of his incredible event just as if it had already taken place",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-8-22-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -1710,6 +2025,57 @@
           "on": "Daniel 8:22",
           "quote": "For he confirms what he formerly said concerning the unity of the kingdom and its division into four parts, and he assigns the reason here. They shall spring, says he, from a nation, meaning the Greeks, and all from a single origin. ... how correctly the kingdom of the Greeks is represented to us under the figure of a single beast, although it was immediately dispersed and torn into four parts.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-8-23-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 8:23",
+      "strength": "widely agreed",
+      "short": "Two descriptions that lay bare a wicked king",
+      "about": "The angel tells Daniel of a king to come and describes him in two ways: “insolent” and “skilled in intrigue.” The words do not praise him; they lay bare his character. The first shows a man hardened and without shame. The second shows a man who works by cunning and deceit (see verse 25).",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 8:23",
+        "words": "insolent king, skilled in intrigue",
+        "means": "a king without shame, who works by cunning and deceit"
+      },
+      "refs": [
+        "Daniel 8:25"
+      ],
+      "original": {
+        "note": "In Hebrew the king is az panim, “hard of face,” which the BSB gives as “insolent.”",
+        "strong": [
+          "H5794",
+          "H6440"
+        ]
+      },
+      "evidence": "John Calvin says these two epithets do not compliment the king but defame him: the first for his hardened shamelessness, the second for his cunning. Matthew Henry takes them as his character: insolent, not fearing God, and a master of deceit. H. Deane (Ellicott's Commentary) says he is shameless and uses falsehood and dissimulation to carry out his purposes.",
+      "limit": "The note does not settle whether the words speak only of Antiochus Epiphanes or also of a later enemy of God's people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 8:23",
+          "quote": "to this disposition was added an impudence which faltered at nothing. This is the sense in which I take the words hard of face The following phrase asserts his cunning ... By these two epithets he does not compliment, but rather defames Antiochus Epiphanes, by representing him as hardened as the wicked usually are, without the slightest particle of either reason, or equity, or shame.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 8:15-27",
+          "quote": "His character: He shall be a king of fierce countenance, insolent and furious, neither fearing God nor regarding man, understanding dark sentences, or (rather) versed in dark practices, the hidden things of dishonesty; he was master of all the arts of dissimulation and deceit",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Daniel 8:23",
+          "quote": "The king is represented as being “of a fierce countenance,” he is shameless, he has no reluctance in pursuing the cruelties which he has designed. He “understands dark sayings,” or uses falsehood and dissimulation to carry out his purposes.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1784,6 +2150,56 @@
           "source": "henry",
           "on": "Daniel 11:45",
           "quote": "This is the same with that which was foretold ... (He shall be broken without hand), where we took a view of his miserable end. ... that was the most malicious mischievous enemy to the church, that was a type of the son of perdition, whom the Lord shall consume with the breath of his mouth and destroy with the brightness of his coming, and none shall help him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-9-4-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 9:4",
+      "strength": "widely agreed",
+      "short": "“Great and awesome”: words that call for reverence",
+      "about": "Daniel opens his confession of sin with words Moses used (Deuteronomy 7:21): the Lord is “the great and awesome God,” One to be held in awe. God may always be called so, but here the words can also be heard as fitting the moment: they lead sinners to come before Him humbly.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 9:4",
+        "words": "great and awesome",
+        "means": "God is to be held in reverence and awe by those who come to Him"
+      },
+      "refs": [
+        "Deuteronomy 7:21"
+      ],
+      "evidence": "John Calvin says epithets of God can suit the subject in hand, and Daniel uses these to stir himself and others to humility and reverence. A. R. Fausset (Jamieson, Fausset and Brown) says God's greatness should prepare sinners for humble acknowledgment. C. F. Keil (Keil and Delitzsch) says it had wrought repentance in Israel. Matthew Henry says it is our duty to stand in awe of Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 9:4",
+          "quote": "He calls him, therefore, great and terrible, in order to humble the minds of all the pious before God ... the epithets of God are at one time perpetual, and at another variable ... God may always be called great and terrible; but Daniel calls him so here, to stir up himself and all others to humility and reverence",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Daniel 9:4",
+          "quote": "great and dreadful God--as we know to our cost by the calamities we suffer. The greatness of God and His dreadful abhorrence of sin should prepare sinners for reverent, humble acknowledgment of the justice of their punishment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 9:4",
+          "quote": "The address, \"Thou great and dreadful God, who keepest the covenant,\" etc., points in its first part to the mighty acts of God in destroying His enemies (cf. Deu 7:21 ) ... While the greatness and the terribleness of God, which Israel had now experienced, wrought repentance and sorrow",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 9:4-19",
+          "quote": "Here is his humble, serious, reverent address to God, 1. As a God to be feared, and whom it is our duty always to stand in awe of: \"O Lord! the great and dreadful God, that art able to deal with the greatest and most terrible of the church's enemies.\"",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -1890,6 +2306,63 @@
       ]
     },
     {
+      "id": "daniel-9-5-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Daniel 9:5",
+      "strength": "widely agreed",
+      "short": "Four words for sin, to confess it fully",
+      "about": "Daniel does not stop at one word for the sin he confesses with his people: they have sinned, done wrong, acted wickedly and rebelled. The words lie close together in meaning, and heaping them up gives the confession force. It owns how great the guilt is, and may stir him and his people to repent.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Daniel 9:5",
+        "words": "sinned and done wrong. We have acted wickedly and rebelled",
+        "means": "the people's guilt told in four different words, to confess how great it is"
+      },
+      "original": {
+        "note": "In Hebrew these are four different verbs: chata, to make a false step; avah, to be perverse; rasha, to do wrong; and marad, to rebel.",
+        "strong": [
+          "H2398",
+          "H5753",
+          "H7561",
+          "H4775"
+        ]
+      },
+      "evidence": "John Calvin says Daniel does not heap up so many words in vain: he would stir himself and the people to penitence. Albert Barnes says the varied expressions give intensity. Matthew Henry notes the variety of words that set forth how great the offenses were. C. F. Keil (Keil and Delitzsch) says Daniel confesses in the strongest words, adding rebellion to the three words Solomon used.",
+      "limit": "The words are not exact equals, and each can be given a sense of its own. Some read them as steps that climb from sin to open rebellion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 9:5",
+          "quote": "But great weight is to be attached to the phrases where Daniel uses more than a single word in saying the people acted impiously. ... Whence this copiousness of expression, unless Daniel wished to stimulate himself and the whole people to penitence? ... Daniel, therefore, does not accumulate so many words in vain, when he wishes to confess his own sins and those of the people.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 9:5",
+          "quote": "These varied forms of expression are designed to give \"intensity\" to what he says. It is equivalent to saying that they had sinned in every way possible. The mind, in a state of true repentance, dwells on its sins, and recounts the various forms in which iniquity has been done, and multiplies expressions of regret and sorrow on account of transgression.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 9:5",
+          "quote": "These are the sins Daniel here laments; and we may here observe the variety of words he makes use of to set forth the greatness of their provocations (for it becomes penitents to lay load upon themselves)",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 9:5",
+          "quote": "This guilt Daniel confesses in the strongest words. חטא, to make a false step, designates sin as an erring from the right; עוה, to be perverse, as unrighteousness; רשׁע, to do wrong, as a passionate rebellion against God. To these three words, which Solomon ... had already used ... Daniel yet further adds the expression מרדנוּ, we have rebelled against God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-9-9-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1917,6 +2390,40 @@
           "source": "jfb",
           "on": "Daniel 9:9",
           "quote": "mercies--The plural intensifies the force; mercy manifold and exhibited in countless ways.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-9-9-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Daniel 9:9-10",
+      "strength": "commonly held",
+      "short": "What the rebellion was: not obeying God's voice",
+      "about": "Daniel confesses, “we have rebelled against Him”. The next verse explains that rebellion: the people have not obeyed the voice of the LORD, nor walked in the laws He set before them through His prophets. It shows that their sin was refusing what God Himself had taught them.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Daniel 9:10",
+        "words": "have not obeyed the voice of the LORD our God",
+        "means": "explains the rebellion confessed in verse 9: they refused what God taught them through the prophets"
+      },
+      "evidence": "John Calvin says this verse is clearly added by way of explanation, to express the reason for their wickedness, and that Daniel points out one special kind of sin, despising the teaching which came from God. C. F. Keil (Keil and Delitzsch) says the thought that we need forgiveness, for we have rebelled, is expanded in verses 10 to 14, naming the refusing to hear God's voice through the prophets.",
+      "limit": "One reading carries the filling out on through verse 14; this note keeps to verse 10, where it begins.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 9:10",
+          "quote": "He points out one special kind of sin and method of acting wickedly, namely, despising the teaching which proceeded from God as its author, and was expounded to them by his prophets. ... Clearly enough this verse is added by way of explanation, as Daniel might express the reason for their wickedness.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 9:9-10",
+          "quote": "Compassion and forgiveness are with the Lord our God; and these we need, for we have rebelled against Him. This thought is expanded in Dan 9:10-14 . The rebellion against God, the refusing to hear the voice of the Lord through the prophets, the transgression of His law, of which all Israel of the twelve tribes were guilty, has brought the punishment on the whole people",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1957,6 +2464,33 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/828/mode/1up",
           "quote": "“ To do ” for to bring to pass, do a very great deal, do all. So it is translated in Psa 37:5 ... Dan 9:19",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-9-24-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 9:24",
+      "strength": "some interpreters",
+      "short": "Three phrases that may tell of one gift: pardon",
+      "about": "Gabriel says what the seventy weeks are for, and his first three phrases all speak of sin being dealt with. One might seem enough. The repeating can be read as the angel pressing home one great matter, the forgiveness of sins, because the knowledge of salvation is held in it.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Daniel 9:24",
+        "words": "to stop their transgression, to put an end to sin, to make atonement for iniquity",
+        "means": "the forgiveness of sins, told in three phrases because the knowledge of salvation is held in it"
+      },
+      "evidence": "John Calvin, whose remark stands under Daniel 9:25, says the angel announces remission of sins in these phrases. Such repetition seems superfluous to us, he says, but the knowledge of salvation is comprehended under this head, and this is why the angel insists on it by so many words.",
+      "limit": "This does not make any of the phrases empty, or say that they are exact equals: each can also carry a sense of its own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 9:24",
+          "quote": "he announces remission of sins; for he points this out by the form of expression, to prohibit or close up wickedness, to seal up sinfulness, and to expiate iniquity. ... Such repetition in the language seems to us superfluous, but the knowledge of salvation is comprehended under this head. ... this is the reason why the angel insists on this subject by so many words.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2095,6 +2629,52 @@
       ]
     },
     {
+      "id": "daniel-10-11-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 10:11",
+      "strength": "widely agreed",
+      "short": "“Highly precious”: words to lift Daniel up",
+      "about": "Daniel is trembling on his hands and knees (verse 10) when the heavenly messenger calls him “highly precious,” as he is also called in Daniel 9:23 and 10:19. The words tell him he is dear to God. They are said to calm and strengthen him, and he stands up, though he still trembles.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 10:11",
+        "words": "highly precious",
+        "means": "dear to God and loved by Him, said to calm and strengthen the frightened prophet"
+      },
+      "refs": [
+        "Daniel 9:23",
+        "Daniel 10:10",
+        "Daniel 10:19"
+      ],
+      "evidence": "John Calvin says Daniel is so called because he was dear and precious to God, and that by this epithet the angel wished to animate him and calm his mind. Matthew Henry says it assured him of God's great favor, and that nothing better revives drooping spirits. H. Deane (Ellicott's Commentary), on the same title in 9:23, says it implies that Daniel was worthy of this proof of God's love.",
+      "limit": "Some have taken the word to speak of Daniel's own zeal rather than of God's love for him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 10:11",
+          "quote": "We have previously discussed this word, which some refer to Daniel’s zeal ... I rather incline to the opposite view, thinking him so called through the force of his desires, because he was dear and precious to God. By This epithet the angel wished to animate the holy Prophet, and to calm and quiet his mind for listening to what he so ardently expected.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 10:10-21",
+          "quote": "He assured him of the great favour that God had for him: Thou art a man greatly beloved ... Note, Nothing is more likely, nothing more effectual, to revive the drooping spirits of the saints than to be assured of God's love to them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Daniel 9:23",
+          "quote": "The title “greatly beloved” occurs again (Dan 10:11; Dan 10:19). It implies that Daniel was worthy of this proof of God’s love.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-10-13-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -2142,6 +2722,43 @@
           "on": "Daniel 10:13",
           "quote": "The person is explaining to Daniel how it had happened that he had received no visible answer to a prayer that had been offered with success three weeks previously.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-10-16-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 10:16",
+      "strength": "some interpreters",
+      "short": "“I opened my mouth and said”: his speech is back",
+      "about": "Daniel had become speechless. When one like a man touches his lips, he does not write only that he spoke, but that he opened his mouth and said it. The extra words can be read as showing plainly that he had his speech back, once he was refreshed by that touch.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Daniel 10:16",
+        "words": "I opened my mouth and said",
+        "means": "he had recovered the use of his speech after the touch on his lips"
+      },
+      "refs": [
+        "Daniel 10:15"
+      ],
+      "original": {
+        "note": "In Hebrew there are three verbs in a row: I opened my mouth, and I spoke, and I said.",
+        "strong": [
+          "H6605",
+          "H1696",
+          "H0559"
+        ]
+      },
+      "evidence": "John Calvin says the language, he opened his mouth, and spake, and said, might seem superfluous, but that by this repetition Daniel wished to express plainly his own recovery of the use of speech after being refreshed by the angel's touch.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 10:16",
+          "quote": "The language of this clause might seem superfluous — he opened his mouth, and spake, and said; but by this repetition he wished, as I have stated, to express plainly his own recovery of the use of speech after being refreshed by the angel’s touch.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2429,6 +3046,91 @@
       ]
     },
     {
+      "id": "daniel-11-16-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 11:16",
+      "strength": "widely agreed",
+      "short": "“Beautiful”: a word that honors the land of Israel",
+      "about": "The invader will establish himself in “the Beautiful Land,” the land of Israel, also called this in Daniel 8:9. The word honors that land. On one reading it is so called because God chose it as His dwelling place (Psalm 132:13-14); on another, because it was lovely and fruitful (Ezekiel 20:6).",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 11:16",
+        "words": "Beautiful",
+        "means": "Israel's land honored, either as the place God chose for Himself or for its beauty and fruitfulness"
+      },
+      "refs": [
+        "Daniel 8:9",
+        "Ezekiel 20:6",
+        "Psalm 132:13-14"
+      ],
+      "original": {
+        "note": "In Hebrew the word is tsebi, which means splendor or beauty.",
+        "strong": [
+          "H6643"
+        ]
+      },
+      "evidence": "John Calvin says the epithet is given to Judea not for natural excellence but because God chose it as His seat. A. R. Fausset (Jamieson, Fausset and Brown), on the same name in 8:9, says its chief pleasantness is in being God's chosen land. Albert Barnes says the name was given for its beauty or fertility. C. F. Keil (Keil and Delitzsch), on 8:9, says for its great fruitfulness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 11:16",
+          "quote": "We have previously given the reason for the use of this epithet as applied to Judea, — not through any natural excellence over other lands, but because God had chosen it for himself as his seat and dwelling-place. The excellence of this land depended entirely on the gratuitous beneficence of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Daniel 8:9",
+          "quote": "toward the pleasant land--Judea, \"the glorious land\" ( Dan 11:16 , Dan 11:41 , Dan 11:45 ; compare Psa 48:2 ; Eze 20:6 , Eze 20:15 ). Its chief pleasantness consists in its being God's chosen land ( Psa 132:13 ; Jer 3:19 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 11:16",
+          "quote": "The Hebrew word צבי tsebı̂y means, properly, \"splendor, beauty,\" and was given to the holy land, or Palestine, on account of its beauty, as being a land of beauty or fertility.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 8:9",
+          "quote": "toward the glorious land. הצּבי = הצּבי ארץ, Dan 11:16 , Dan 11:41 . This designation of the land of Israel is framed after Jer 3:19 and Eze 20:6 , Eze 20:15 ... on account of its great fruitfulness as a land flowing with milk and honey",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-11-16-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Daniel 11:16",
+      "strength": "some interpreters",
+      "short": "What the invader brings to the Beautiful Land",
+      "about": "The invader settles in the Beautiful Land, which is the Holy Land. The words that follow can be read as explaining what his stay means: he comes with destruction in his hand, and that destruction is for the Holy Land itself.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Daniel 11:16",
+        "words": "with destruction in his hand",
+        "means": "can be read as explaining his stay in the land: he holds the means to destroy it"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes the land of beauty as the Holy Land and calls the words about destruction in his hand an explanatory clause. He says the destruction refers to the Holy Land, where violent people put arms into the king's hands by which he may destroy it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 11:16",
+          "quote": "he will go into the land of beauty, i.e., into the Holy Land ... and destruction is in his hand (an explanatory clause) ... The destruction, however, refers not to the Egyptians ... but to the Holy Land, in which violent (rapacious) people ... make common cause with the heathen king, and thereby put arms into his hands by which he may destroy the land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as saying that the land is wholly in his hand, or that the destruction is meant for Egypt."
+    },
+    {
       "id": "daniel-11-28-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2506,6 +3208,61 @@
           "on": "Daniel 11:21-45",
           "quote": "But this attempt shall not succeed, as the two former did, nor shall he gain his point, as he had done before once and again; for ... the ships of Chittim shall come against him, that is, the navy of the Romans, or only ambassadors from the Roman senate, who came in ships.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-11-31-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 11:31",
+      "strength": "widely agreed",
+      "short": "“Fortress”: what the temple was to God's people",
+      "about": "The king's forces will desecrate “the temple fortress.” The word “fortress” is added to tell what the temple was to God's people: their spiritual stronghold. It can also assure the faithful that God had not given way to the tyrant, even while His house was being defiled.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 11:31",
+        "words": "fortress",
+        "means": "the temple as the spiritual stronghold of God's people"
+      },
+      "original": {
+        "note": "In Hebrew two nouns stand side by side, miqdash (sanctuary) and maoz (stronghold), and the second describes the first.",
+        "strong": [
+          "H4720",
+          "H4581"
+        ]
+      },
+      "evidence": "John Calvin says the angel uses this epithet to assure the pious that God had not given way to the tyrant. C. F. Keil (Keil and Delitzsch) says it points out the temple as Israel's spiritual fortress. A. R. Fausset (Jamieson, Fausset and Brown) says it is chiefly the spiritual stronghold of the covenant people. H. Deane (Ellicott's Commentary) calls it their spiritual support, and a fortress too.",
+      "limit": "Readers differ on whether the word also speaks of the temple's own walls and defenses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 11:31",
+          "quote": "The angel speaks of the sanctuary of power, to shew the faithful that Antiochus is not the conqueror of God, who was never deprived of his power, but continued the guardian and keeper of his temple even unto the end. He uses this epithet for the temple, to assure the pious that God had not given way to the violence of the tyrant.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 11:31",
+          "quote": "המקדּשׁ is the temple, and המעוז (the strength) is in apposition. This apposition, however, does not say that the temple was fortified ... but it points out the temple as the spiritual fortress of Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Daniel 11:31",
+          "quote": "sanctuary of strength--not only naturally a place of strength, whence it held out to the last against the besiegers, but chiefly the spiritual stronghold of the covenant-people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Daniel 11:31",
+          "quote": "In the Hebrew (see Theodotion) there are two nouns in apposition. Apparently the two words are a name for the Temple, which is so called because it was the spiritual support of God’s people, as well as a very powerful fortress.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2788,6 +3545,43 @@
       ]
     },
     {
+      "id": "daniel-12-1-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Daniel 12:1",
+      "strength": "commonly held",
+      "short": "“Great”: a guardian strong enough for the danger",
+      "about": "In a time of distress worse than any before it, Michael will rise up for Daniel's people, whose prince he is (Daniel 10:21). He is called “the great prince.” “Great” can be read of his power: the danger is beyond all others, and the one who guards God's people is strong enough to meet it.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Daniel 12:1",
+        "words": "great",
+        "means": "strong enough to guard God's people through the worst of troubles"
+      },
+      "refs": [
+        "Daniel 10:21"
+      ],
+      "evidence": "John Calvin says the reason of this epithet is the size of the contest, which calls for insuperable strength, and that Michael would have immense power as guardian of the elect people. Matthew Henry says Christ is that great prince, the prince of the kings of the earth, and if He stand up for His church, none can be against it.",
+      "limit": "Readers differ on who Michael is: some take him as an angel who guards Israel, others as Christ Himself. The note does not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 12:1",
+          "quote": "calls Michael the mighty prince As if he had said, Michael should be the guardian and protector of the elect people, he should exercise immense power ... We now perceive the reason of this epithet, which designates Michael as the great prince For in consequence of the magnitude of the contest, we ought to enjoy the offer of insuperable strength",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 12:1-4",
+          "quote": "Christ is that great prince, for he is the prince of the kings of the earth ... And, if he stand up for his church, who can be against it?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "kind": "figure",
       "form": "type",
       "id": "daniel-12-1-type",
@@ -2813,6 +3607,45 @@
           "on": "Daniel 12:1",
           "quote": "at that time--typically, towards the close of Antiochus' reign; antitypically, the time when Antichrist is to be destroyed at Christ's coming.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-2-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 12:2",
+      "strength": "some interpreters",
+      "short": "“shame and everlasting contempt”: one lot, two words",
+      "about": "Many will awake from the dust, some to everlasting life, others to a lot named with two words: shame, and everlasting contempt. One of the two might have been enough to name it. They can be read as the same lot named twice, so that it is put in full.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "in words",
+        "ref": "Daniel 12:2",
+        "words": "shame and everlasting contempt",
+        "means": "one lot, put in full with two words"
+      },
+      "refs": [
+        "Isaiah 66:24"
+      ],
+      "original": {
+        "note": "In Hebrew the word for contempt is deraon, the word Isaiah 66:24 uses where the BSB has horror.",
+        "strong": [
+          "H1860"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words shame and everlasting contempt under Pleonasm; or, Redundancy, in words. He adds no remark of his own on them.",
+      "limit": "This does not say that the two words are exact equals: each can also carry a sense of its own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 12:2",
+          "at": "Pleonasm; or, Redundancy: in words, p. 414",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/414/mode/1up",
+          "quote": "“And some to shame and everlasting contempt .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2964,6 +3797,33 @@
           "source": "calvin",
           "on": "Daniel 12:10",
           "quote": "He afterwards assigns a reason for their behavior — they understand nothing, they are perfectly blinded. ... The cause then of this impious behavior on the part of the wicked, is added with good reason; namely, they understand nothing.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-10-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Daniel 12:10",
+      "strength": "some interpreters",
+      "short": "Three words can point to cleansing that goes on",
+      "about": "Many will be “purified, made spotless, and refined.” One word could have held the whole thought. Heaping up three can be read as showing that a single cleansing is not enough: as long as they live in this world, God's people need to be made clean again and again.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Daniel 12:10",
+        "words": "purified, made spotless, and refined",
+        "means": "one idea in three words, to show the faithful that they need continual cleansing"
+      },
+      "evidence": "John Calvin says the whole idea could have been put in a single word, but the angel heaps three together to show that one act of cleansing is not enough and that the faithful need continual cleansing as long as they are clothed in flesh.",
+      "limit": "The three are not exact equals. Each has its own picture: grain cleaned of its chaff, cloth made white, metal melted free of its dross.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 12:10",
+          "quote": "the angel shews the insufficiency of one single act of cleansing, and our need of many more. This is the object of this numerous heaping together of words ... He might have embraced the whole idea in a single word; but, ... the angel heaps together these three words to shew the faithful their need of continual cleansing as long as they are clothed in flesh",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }

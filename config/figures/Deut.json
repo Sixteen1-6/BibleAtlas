@@ -1,6 +1,32 @@
 {
   "notes": [
     {
+      "id": "deuteronomy-1-6-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Deuteronomy 1:6",
+      "strength": "some interpreters",
+      "short": "“Our God” can point to the covenant made at Sinai",
+      "about": "Moses does not only say “the LORD.” He adds “our God.” The added words can be read as looking back to Sinai (Horeb), where the LORD received Israel into covenant with Himself. “You have stayed at this mountain long enough” can then mean that Israel now had the laws it needed to keep that covenant.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Deuteronomy 1:6",
+        "words": "our God",
+        "means": "the LORD as the God who had received Israel into covenant with Himself"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls “Jehovah our God” an epithet applied to God, and says it presupposes that Israel had been received into covenant with Him at Sinai. He says the next words imply that the purpose of the stay at Horeb had been answered: Israel had been given the laws and ordinances needed to keep the covenant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 1:6",
+          "quote": "As the epithet applied to God, \"Jehovah our God,\" presupposes the reception of Israel into covenant with Jehovah, which took place at Sinai, so the words, \"ye have dwelt long enough at this mountain,\" imply that the purpose for which Israel was taken to Horeb had been answered, i.e., that they had been furnished with the laws and ordinances requisite for the fulfilment of the covenant",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-28-3-beginnings",
       "kind": "parallelism",
       "form": "beginnings",
@@ -233,6 +259,43 @@
       ]
     },
     {
+      "id": "deuteronomy-1-37-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Deuteronomy 1:37",
+      "strength": "commonly held",
+      "short": "“On your account” can be read as a reproach",
+      "about": "Moses tells Israel that the LORD was angry with him as well, on their account. This can be read as a reproach: he holds up their own guilt before them, for their sin had brought God’s anger on him too.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Deuteronomy 1:37",
+        "words": "on your account",
+        "means": "a reproach to the people: their sin had brought God’s anger on Moses too"
+      },
+      "refs": [
+        "Numbers 20:12"
+      ],
+      "evidence": "John Calvin says Moses justly reproaches them with the fact that God was wroth with him on account of their sin. C. F. Keil (Keil and Delitzsch) says Moses’ object was to stimulate the consciences of the people by holding up before them the magnitude of their guilt: their quarrelling with him occasioned the wrath of God to fall upon him also.",
+      "limit": "The reproach does not clear Moses of his own sin: Numbers 20:12 says that he and Aaron did not trust the LORD.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 1:37",
+          "quote": "since he had only fallen in consequence of being overwhelmed by their obstinate wickedness, he justly reproaches them with the fact that God was wroth with him on account of their sin. ... in reproving the people, he rightly and appropriately complained that the cause of his sin had arisen from them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 1:37",
+          "quote": "to stimulate the consciences of the people, and instil into them a wholesome dread of sin, by holding up before them the magnitude of their guilt. ... Moses simply pointed out the fact, that the quarrelling of the people with him occasioned the wrath of God to fall upon him also.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-2-25-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -267,6 +330,77 @@
           "quote": "Under the whole heaven; which is a synecdoche and an hyperbole, but is explained by the following words, which restrain the sentence to those nations that heard of them.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/deuteronomy/2.htm",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-3-12-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Deuteronomy 3:12",
+      "strength": "some interpreters",
+      "short": "Moses may be answering doubts about this land",
+      "about": "Moses goes over the grant of the land east of the Jordan. Some might question that gift, since the land can be counted as outside the promised inheritance. His words can be read as meeting the doubt before it is raised: God had not given this land in vain, but for His people to possess.",
+      "refs": [
+        "Deuteronomy 3:18"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Deuteronomy 3:12",
+        "words": "we took possession of this land",
+        "means": "the answer to the doubt: God had not in vain given this land to be possessed by His people"
+      },
+      "evidence": "John Calvin says Moses again declares these tribes the rightful possessors of the land, lest any should disturb them. He says the gift itself might be called in question, since the land lay outside the bounds of the inheritance God promised, and that Moses anticipates this objection also, asserting that God had not in vain given it to be possessed by His people.",
+      "limit": "Moses does not state the objection himself; this is one explanation of why he goes over the grant again. In verse 18 he says who gave the land: “The LORD your God has given you this land to possess.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 3:12",
+          "quote": "Lest, then, any should disturb them, he again declares that they were the rightful possessors of that district. Moreover, inasmuch as the very gift of it might be called in question, since it was situated outside the bounds of the inheritance promised by God, Moses anticipates this objection also, asserting that God had not in vain given it to be possessed by His people.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-3-16-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Deuteronomy 3:16",
+      "strength": "commonly held",
+      "short": "How far the land went: “the middle of the valley”",
+      "about": "Moses gave Reuben and Gad land that ran from Gilead “to the Arnon Valley.” The words that follow say more exactly how far that was: “the middle of the valley was the border.” So their land did not stop at the near edge but reached to the middle.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Deuteronomy 3:16",
+        "words": "the middle of the valley was the border",
+        "means": "a more exact statement of “to the Arnon Valley”: the land reached to the middle"
+      },
+      "original": {
+        "note": "In Hebrew the added words begin tokh hannachal, the middle of the nachal. The word nachal can mean either a valley or a brook.",
+        "strong": [
+          "H8432",
+          "H5158"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the middle of the valley a more precise definition of the Arnon valley: the land was to reach not merely to its northern edge but into the middle, to the river. He calls the border explanatory too. Joseph Benson says the land ran from Gilead to Arnon and, to speak exactly, to the middle of that river, half of which belonged to them.",
+      "limit": "On one reading the line is the river that ran through the middle of the valley; on another it is the middle of the river itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 3:16",
+          "quote": "הנּחל תּוך is a more precise definition of ארנן נחל, expressive of the fact that the territory of these tribes was not to reach merely to the northern edge of the Arnon valley, but into the middle of it, viz., to the river Arnon, which flowed through the middle of the valley; and וּגבוּל (and the border) is an explanatory apposition to what goes before",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Deuteronomy 3:16",
+          "quote": "the same Hebrew word means both a valley and a brook, or river. And this sense is agreeable to the truth, that their land extended from Gilead unto Arnon, and, to speak exactly, to the middle of that river; for as that river was the border between them and others, so one half of it belonged to them, as the other half did to others",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -369,6 +503,96 @@
       ]
     },
     {
+      "id": "deuteronomy-4-24-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Deuteronomy 4:24",
+      "strength": "widely agreed",
+      "short": "“A consuming fire” warns of God's fearful judgment",
+      "about": "Moses warns Israel not to make idols, and describes the LORD as “a consuming fire.” The words warn that God is to be feared, and will punish Israel if they provoke Him. They can also recall His glory at Sinai, seen “like a consuming fire on the mountaintop.”",
+      "refs": [
+        "Deuteronomy 4:23",
+        "Exodus 24:17"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Deuteronomy 4:24",
+        "words": "a consuming fire",
+        "means": "the LORD as a God to be feared, who will punish those who provoke Him"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words an epithet applied to God, with special reference to His glory shown in fire. Joseph Benson explains them as a just and terrible God who will severely punish Israel if they provoke Him. Matthew Henry says God's wrath against sinners is dreadful and destroying. John Calvin says Moses compares God to fire to set His fearful vengeance before us.",
+      "limit": "The words are also explained as a comparison: God is likened to fire, which consumes stubble.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 4:24",
+          "quote": "\"A consuming fire\" ( Deu 4:24 ): this epithet is applied to God with special reference to the manifestation of His glory in burning fire ( Exo 24:17 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Deuteronomy 4:24",
+          "quote": "A consuming fire A just and terrible God, who, notwithstanding his special relation to you, will severely punish you, if you provoke him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 4:1-40",
+          "quote": "He is a consuming fire; his wrath against sinners is so; it is dreadful and destroying, it is a fiery indignation which will devour the adversaries",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 4:24",
+          "quote": "He compares Him to fire, to increase our terror of Him. ... in order to incline men’s minds to reverence, he sets before us in this figure God’s fearful vengeance; as though He would instantly consume them, just as fire consumes stubble, if they shall have dared to think of God otherwise than is right.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-4-26-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Deuteronomy 4:26",
+      "strength": "commonly held",
+      "short": "Idols in the land would mean losing the land",
+      "about": "Moses threatens Israel with destruction if they turn from the LORD to idols once they are settled in the land: they will quickly perish from it. He calls heaven and earth as witnesses, which can be read as making the threat strike them more deeply.",
+      "refs": [
+        "Deuteronomy 4:25",
+        "Deuteronomy 4:30-31"
+      ],
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Deuteronomy 4:26",
+        "words": "you will quickly perish from the land",
+        "means": "Moses' threat that Israel will be destroyed out of the land if they turn from the LORD to idols"
+      },
+      "evidence": "John Calvin calls it a threat, and says Moses calls on heaven and earth to witness so that it may affect them more deeply. C. F. Keil (Keil and Delitzsch) says Moses, to give his warning emphasis, holds up the nation's dispersion as the punishment of apostasy, and he calls these the threatened punishments and sufferings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 4:26",
+          "quote": "But although he is treating of idols, still he addresses them on the subject of the curse, which overhangs all despisers of God. And, in order that the threat may affect them more deeply, he calls on “heaven and earth to witness;” as though he had said, that even things inanimate and without reason were in a manner conscious of the vengeance of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 4:25-30",
+          "quote": "To give emphasis to this warning, Moses holds up the future dispersion of the nation among the heathen as the punishment of apostasy from the Lord. ... in that case Moses called upon heaven and earth as witnesses against them, that they should be quickly destroyed out of the land. ... all these things (the threatened punishments and sufferings) will befall thee",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as a warning that tells beforehand what will come. In verses 30 and 31 Moses adds that in later days Israel will return to the LORD, and that He will not abandon or destroy them."
+    },
+    {
       "id": "deuteronomy-4-26-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -408,6 +632,36 @@
           "source": "calvin",
           "on": "Deuteronomy 4:26",
           "quote": "he calls on “heaven and earth to witness;” as though he had said, that even things inanimate and without reason were in a manner conscious of the vengeance of God. Their opinion is a poor one who think that angels and men are thus designated by a metonomy",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-4-28-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Deuteronomy 4:28",
+      "strength": "some interpreters",
+      "short": "Can be read as a reproach for serving dead idols",
+      "about": "Moses warns that if Israel turns to idols, they will be scattered and will serve “man-made gods of wood and stone.” This can be read as a reproach for their stupidity in worshiping dead images, the work of human hands, formed from things that perish.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Deuteronomy 4:28",
+        "words": "man-made gods of wood and stone",
+        "means": "a reproach for worshiping dead images, made by human hands from things that perish"
+      },
+      "refs": [
+        "Deuteronomy 4:25-27"
+      ],
+      "evidence": "John Calvin says that here Moses reproaches them for their stupidity in adoring dead images, formed of corruptible things, and the work of men’s hands.",
+      "limit": "The verse is also a warning of judgment. The note claims only that its words about the idols can be read as a reproach.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 4:28",
+          "quote": "Meanwhile, he reproaches them for their stupidity in adoring dead images, formed of corruptible things, and the work of men’s hands.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -611,6 +865,36 @@
       ]
     },
     {
+      "id": "deuteronomy-5-23-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Deuteronomy 5:23",
+      "strength": "some interpreters",
+      "short": "Moses’ reminder can be read as a reproach",
+      "about": "Moses reminds Israel that when they heard God’s voice at the burning mountain, their own leaders came to him, asking him to hear God for them. This can be read as a reproach: to refuse to believe Moses after choosing him themselves would be gross defiance.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Deuteronomy 5:23",
+        "words": "all the heads of your tribes and your elders approached me",
+        "means": "a reproach: if they will not believe Moses, they refuse the man they themselves chose to stand between them and God"
+      },
+      "refs": [
+        "Deuteronomy 5:27-28"
+      ],
+      "evidence": "John Calvin says that if they refused to give credit to Moses, whom they had themselves chosen as their mediator with God, they were guilty of gross and wicked contumacy, and that this is what he now reproaches them with. He adds that Moses expressly testifies that the requests came through the heads of their tribes and their elders.",
+      "limit": "On this reading the reproach lies in the reminder, not in any harsh word. The request itself was good: the LORD approved it (Deuteronomy 5:28).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 5:23",
+          "quote": "if in future they refused to give credit to Moses, whom they had themselves chosen as their mediator with God, they brought themselves in guilty of gross and wicked contumacy; and this is what he now reproaches them with. ... he expressly testifies that these requests were presented by the heads of their tribes, and their elders.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-7-17-question",
       "kind": "figure",
       "form": "question",
@@ -715,6 +999,40 @@
           "on": "Deuteronomy 8:17",
           "quote": "“To say in the heart,” is a Hebraism for thinking in one’s self, or reflecting in one’s self. He does not, therefore, only require the outward expression of the lips, whereby men profess that they are grateful to God’s bounty",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-9-2-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 9:2",
+      "strength": "some interpreters",
+      "short": "“Descendants of the Anakim” can mean the Anakim",
+      "about": "Moses calls the strong, tall people ahead “the descendants of the Anakim.” This can be read as a fuller way of saying the Anakim. The added words name the nation as descended from a forefather, just as “children of Israel” means the Israelites.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Deuteronomy 9:2",
+        "words": "the descendants of the Anakim",
+        "means": "the Anakim, named as a nation descended from a forefather"
+      },
+      "original": {
+        "note": "In Hebrew “descendants of” is benei, “sons of,” from ben, “son.”",
+        "strong": [
+          "H1121"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm (Redundancy), at the Hebrew word for sons or children: the phrase means Anakim, and the word in the plural means simply the name of the nation viewed as descended from some progenitor, as with the children of Israel for Israelites.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 9:2",
+          "at": "Pleonasm: the word Bahneem, sons or children, p. 409",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/409/mode/1up",
+          "quote": "“Sons of the Anakim”: i.e., Anakim. The word in the plural means simply the name of the nation viewed as descended from some progenitor: e.g., “children of Israel”: i.e., Israelites",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -872,6 +1190,33 @@
       ]
     },
     {
+      "id": "deuteronomy-11-1-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Deuteronomy 11:1",
+      "strength": "some interpreters",
+      "short": "Four words that can all name God's Law",
+      "about": "Moses tells Israel to love the LORD and always keep His charge, statutes, ordinances and commandments. These can be read as several names for one thing: the commands of God's Law. So many words may be meant to make the people listen closely, since God has left out nothing needed to guide them.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Deuteronomy 11:1",
+        "words": "His charge, His statutes, His ordinances, and His commandments",
+        "means": "various names for the commands of God's Law, used together so that the people would listen closely"
+      },
+      "evidence": "John Calvin says Moses designates the precepts of the Law by various names so that the people may attentively apply themselves to listen to God, who has omitted nothing needed to regulate their life. He says the first word, guards, is spoken in commendation of the Law, because it fences in our life, as it were with rails, lest it be exposed to errors.",
+      "limit": "The note does not claim that the four words mean exactly the same thing. The first, “charge”, can be read with a sense of its own: the Law as a guard that fences in our life and keeps it from errors.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 11:1",
+          "quote": "He designates the precepts of the Law by various names, in order that they may zealously and attentively apply themselves to listen to God, who has omitted nothing calculated to regulate their life; ... guards, (custodiae,) which here stands first, is spoken in commendation of the Law on this ground, that it fences in our life, as it were, with rails, lest it should be exposed to errors",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-11-2-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1023,6 +1368,36 @@
       ]
     },
     {
+      "id": "deuteronomy-12-30-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 12:30",
+      "strength": "some interpreters",
+      "short": "Words that seem extra can make the danger vivid",
+      "about": "The verse before already speaks of the LORD cutting these nations off. Moses adds “after they have been destroyed before you.” This can be read as more than repetition: it sets the danger of the snare, the idolatry that ruined those nations, vividly before Israel’s eyes.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Deuteronomy 12:30",
+        "words": "after they have been destroyed before you",
+        "means": "not mere repetition: the words put the danger of the snare vividly before Israel’s eyes"
+      },
+      "refs": [
+        "Deuteronomy 12:29"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the clause is not mere tautology, but serves to depict the danger of the snare most vividly before their eyes. He explains the snare as the sin of idolatry, which had plunged the Canaanites into destruction.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 12:30",
+          "quote": "they were to take heed that they did not get into the snare behind them, i.e., into the sin of idolatry, which had plunged the Canaanites into destruction ... The clause \"after they be destroyed from before thee\" is not mere tautology, but serves to depict the danger of the snare most vividly before their eyes.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "On this reading the words are not idle repetition: they have work of their own, to make the danger vivid."
+    },
+    {
       "id": "deuteronomy-13-3-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1064,6 +1439,38 @@
           "on": "Deuteronomy 13:3",
           "quote": "Now, God proves men’s hearts, not that He may learn what was before unknown, but to lay open what was before concealed. ... But, since it is so very common for human feelings to be attributed to God, where is the use of twisting words, which signify no more than that God makes trial, so that what might have been otherwise doubtful, should be actually displayed?",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-13-4-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Deuteronomy 13:4",
+      "strength": "some interpreters",
+      "short": "Six commands that can be read as alike in meaning",
+      "about": "When a false prophet says to go after other gods, Israel is told to follow the LORD, fear Him, keep His commandments, listen to His voice, serve Him and hold fast to Him. The six can be read as words of like meaning, heaped up to stress how steadfastly the people were to follow Him.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Deuteronomy 13:4",
+        "words": "follow the LORD your God and fear Him. Keep His commandments and listen to His voice; serve Him and hold fast to Him",
+        "means": "words of like meaning heaped together to stress how steadfastly the people were to follow the LORD"
+      },
+      "refs": [
+        "Deuteronomy 13:2"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Synonymia; or, Synonymous Words. He says the synonyms are heaped together to emphasize the steadfastness with which the people were to follow Jehovah, and to impress them with the perfection demanded by the Law.",
+      "limit": "The note does not claim that the six commands mean exactly the same thing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 13:4",
+          "at": "Synonymia; or, Synonymous Words, p. 326",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/326/mode/1up",
+          "quote": "Here the synonyms are heaped together in order to emphasize the steadfastness with which the people were to follow Jehovah, and to impress them with the perfection demanded by the Law.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1516,6 +1923,32 @@
       ]
     },
     {
+      "id": "deuteronomy-20-3-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Deuteronomy 20:3",
+      "strength": "some interpreters",
+      "short": "Four words against fear, one after another",
+      "about": "Before a battle the priest tells Israel not to be fainthearted, afraid, alarmed or terrified. Fear is forbidden not in one word only but in many. This can be read as a reminder of how hard fear is to cure, since it troubles the mind in so many ways and keeps it from resting in God.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Deuteronomy 20:3",
+        "words": "Do not be fainthearted or afraid; do not be alarmed or terrified",
+        "means": "fear forbidden not in one word only but in many, a reminder of how hard it is to cure"
+      },
+      "evidence": "John Calvin says the people's fears are forbidden not in one word only, but with many heaped together. By this, he says, we are reminded how difficult it is to cure fear, which in so many different ways assails and disturbs our minds, that they should not rest in God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 20:3",
+          "quote": "Moreover, He forbids their fears not in one word only, but heaps many together, “let not your hearts faint, fear not, and do not tremble, neither be ye terrified.” By this we are reminded how difficult it is to cure that evil — fear, which in so many different ways assails and disturbs our minds, that they should not rest in God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-21-8-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1916,6 +2349,67 @@
           "quote": "(16-19) Cursed.... — Here we have the counterpart of Deu 28:3-6 , inclusive. The only difference is in the position of “the basket and the store” which come one place earlier in the curses than in the blessings.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-28-13-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 28:13",
+      "strength": "some interpreters",
+      "short": "“The head and not the tail”: promised both ways",
+      "about": "The LORD promises to make an obedient Israel the head, and adds “and not the tail”; they will move only upward, and “never downward.” The first half of each pair says it already; the second says it again from the other side, which can be read as stressing the promise and drawing attention to it.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Sentences: put positively, then negatively",
+        "ref": "Deuteronomy 28:13",
+        "words": "the head and not the tail",
+        "means": "the one promise put first positively and then negatively, to stress it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm, among the sentences where the sense is first put positively and then negatively, and says that this greatly emphasizes the original statement and calls very special attention to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 28:13",
+          "at": "Pleonasm; or, Redundancy: Sentences, Negatively, p. 416",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/416/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “And the Lord shall make thee the head and not the tail: and thou shalt be above only, and thou shalt not be beneath.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-28-14-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 28:14",
+      "strength": "some interpreters",
+      "short": "“Do not turn aside”: the condition put both ways",
+      "about": "Verse 13 gives the condition of the blessing: to hear and carefully follow the LORD's commandments. Verse 14 can be read as saying it again from the other side, not to turn aside from them, so that the condition on which the whole blessing depends is pressed home on the people.",
+      "refs": [
+        "Deuteronomy 28:13",
+        "Deuteronomy 28:2",
+        "Deuteronomy 28:9"
+      ],
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Deuteronomy 28:14",
+        "words": "Do not turn aside to the right or to the left",
+        "means": "the condition of verse 13, to follow the commandments, said again in negative form to impress it on the people"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that, to impress this indispensable condition thoroughly on the people, Moses repeats it at the commencement (28:2), in the middle (28:9) and at the close (28:13 and 28:14), in both a positive and a negative form.",
+      "limit": "Verse 14 is more than a repeat: it goes on to forbid going after other gods to serve them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 28:2-14",
+          "quote": "The indispensable condition for obtaining this blessing, was obedience to the word of the Lord, or keeping His commandments. To impress this condition sine qua non thoroughly upon the people, Moses not only repeats it at the commencement ( Deu 28:2 ), and in the middle ( Deu 28:9 ), but also at the close ( Deu 28:13 , Deu 28:14 ), in both a positive and a negative form.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2364,6 +2858,64 @@
       ]
     },
     {
+      "id": "deuteronomy-32-4-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Deuteronomy 32:4",
+      "strength": "widely agreed",
+      "short": "“The Rock” describes God as unchanging and strong",
+      "about": "Moses calls God “the Rock,” and the word describes Him. It says that God does not change and that His strength cannot be broken, so His people have a sure refuge in Him. Moses uses the name again and again in this song.",
+      "refs": [
+        "Deuteronomy 32:15",
+        "Deuteronomy 32:18",
+        "Deuteronomy 32:30-31"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Deuteronomy 32:4",
+        "words": "the Rock",
+        "means": "God, who does not change, whose strength cannot be broken, and who is a sure refuge"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with this word, tsur (“rock”), which may be put first to make it stand out.",
+        "strong": [
+          "H6697"
+        ]
+      },
+      "evidence": "T. E. Espin (Barnes' Notes) says this epithet, repeated in the song, represents God's immutability and impregnable strength. C. F. Keil (Keil and Delitzsch) says it is placed first for prominence, and names God the unchangeable refuge. Robert Jamieson (Jamieson, Fausset and Brown) says the word expresses power and stability. Matthew Henry says God is immutable, and a shelter to all who fly to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 32:4",
+          "quote": "This epithet, repeated no less than five times in the Song Deu 32:15 , Deu 32:18 , Deu 32:30-31 , represents those attributes of God which Moses is seeking to enforce, immutability and impregnable strength.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 32:4",
+          "quote": "הצּוּר is placed first absolutely, to give it the greater prominence. God is called \"the rock,\" as the unchangeable refuge, who grants a firm defence and secure resort to His people, by virtue of His unchangeableness or impregnable firmness ... This epithet points to the Mosaic age",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 32:4",
+          "quote": "He is the Rock--a word expressive of power and stability.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 32:1-6",
+          "quote": "God is the rock, for he is in himself immutable immovable, and he is to all that seek him and fly to him an impenetrable shelter, and to all that trust in him an everlasting foundation.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-32-6-question",
       "kind": "figure",
       "form": "question",
@@ -2407,6 +2959,42 @@
           "quote": "It is Jehovah that ye requite thus! A people foolish and unwise! ... The first line is an exclamatory question.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-32-6-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 32:6",
+      "strength": "some interpreters",
+      "short": "Foolish, and not wise: one charge made twice",
+      "about": "Moses calls the people foolish, and then says the same from the other side: in Hebrew, not wise. Saying both what they are and what they are not can be read as putting special emphasis on the one charge.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Sentences: put positively, then negatively",
+        "ref": "Deuteronomy 32:6",
+        "words": "foolish and senseless",
+        "means": "one charge put two ways for emphasis: foolish, and also not wise"
+      },
+      "original": {
+        "note": "In Hebrew the people are called nabal, “foolish,” and then lo chakham, “not wise.” The BSB gives the second as “senseless.”",
+        "strong": [
+          "H5036",
+          "H2450"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under Pleonasm; or, Redundancy, where the sense is first put positively and then negatively, or the reverse. He says this greatly emphasizes the original statement and calls very special attention to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 32:6",
+          "at": "Pleonasm; or, Redundancy: Sentences, Negatively, p. 416",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/416/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “O foolish people, and unwise.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2887,6 +3475,33 @@
       ]
     },
     {
+      "id": "deuteronomy-32-30-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Deuteronomy 32:30",
+      "strength": "some interpreters",
+      "short": "May answer the thought that defeat was mere chance",
+      "about": "Moses asks how one man could pursue a thousand. If a few enemies rout Israel, some might call it no wonder, since war is uncertain. The next words can be read as meeting that objection: Israel would surely have won “unless their Rock had sold them,” that is, unless God had taken His help away.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Deuteronomy 32:30",
+        "words": "unless their Rock had sold them",
+        "means": "the answer: Israel could not have failed to win unless God had taken His help away"
+      },
+      "evidence": "John Calvin says some might object that such a defeat was no wonder, given the uncertain chance of war, and that Moses anticipates the objection by declaring that Israel could not be otherwise than successful unless they were deprived of God's aid.",
+      "limit": "Moses does not state the objection himself; this is one explanation of why he adds these words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 32:30",
+          "quote": "But, in case any should object that it was no matter of wonder, if the uncertain chance of war should confer on others the victory ... Moses anticipates the objection by declaring that, unless the people should be deprived of God’s aid, they could not be otherwise than successful.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-32-36-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -3286,6 +3901,45 @@
       ]
     },
     {
+      "id": "deuteronomy-33-6-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 33:6",
+      "strength": "commonly held",
+      "short": "“Live and not die”: Reuben's blessing said both ways",
+      "about": "Moses asks that Reuben live, and adds “and not die.” To live is already not to die, but saying it both ways makes the blessing emphatic: the tribe is not to die out. The added words may also turn back what Jacob had pronounced, that Reuben would no longer excel.",
+      "refs": [
+        "Genesis 49:3-4"
+      ],
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Sentences: put positively, then negatively",
+        "ref": "Deuteronomy 33:6",
+        "words": "live and not die",
+        "means": "let the tribe of Reuben live on, put both ways for emphasis"
+      },
+      "evidence": "E. W. Bullinger lists the words under Pleonasm and says the figure simply but emphatically reverses what Jacob pronounced in Genesis 49:3-4. Adam Clarke says Reuben is not to become extinct as a tribe, and quotes the remark that Scripture often sets down things of importance by affirming the one part and denying the other, as if to say, let him not only not die, but live in peace and prosperity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 33:6",
+          "at": "Pleonasm; or, Redundancy: Sentences, Negatively, pp. 416-417",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/416/mode/1up",
+          "quote": "“Let Reuben live and not die.” Thus this figure simply but emphatically reverses the pronouncement of Jacob in Gen 49:3-4.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Deuteronomy 33:6",
+          "quote": "let him not become extinct as a tribe in Israel. \"It is very usual,\" says Mr. Ainsworth, \"in the Scripture, to set down things of importance and earnestness, by affirmation of the one part, and denial of the other ... as if he had said, Let him not only not die, but let him live in great and increasing peace and prosperity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-33-6-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -3465,6 +4119,33 @@
       ]
     },
     {
+      "id": "deuteronomy-33-9-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Deuteronomy 33:9-10",
+      "strength": "some interpreters",
+      "short": "Keeping God's word may mean teaching it to Israel",
+      "about": "Moses says that Levi kept God's word and maintained His covenant. The next words can be read as saying more plainly how: “He will teach Your ordinances to Jacob and Your law to Israel.” On this reading God's teaching was placed in the Levites' care, and they were to keep it by teaching the people.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Deuteronomy 33:10",
+        "words": "He will teach Your ordinances to Jacob and Your law to Israel",
+        "means": "can explain how God's law was to be kept: by the Levites being the teachers of the people"
+      },
+      "evidence": "John Calvin says the treasure of God's teaching was placed with the Levites, as the next verse sets out more clearly. To him the second clause seems explanatory: it puts more plainly what was said a little obscurely, and points out how the Law is to be kept, by their being teachers of the people.",
+      "limit": "The words about keeping God's word can also be read of the Levites' own lives, as an example to others.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 33:9-10",
+          "quote": "with them was deposited the treasure of Divine instruction, as is more clearly set forth in the next verse, “They shall teach Jacob, etc.” ... it seems to me that the second clause is explanatory, and that it more familiarly sets forth what was spoken with some little obscurity, pointing out the way in which the Law is to be observed, viz., by their being the teachers and masters of the people.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-33-14-same",
       "kind": "parallelism",
       "form": "same",
@@ -3576,6 +4257,43 @@
       ]
     },
     {
+      "id": "deuteronomy-33-19-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Deuteronomy 33:19",
+      "strength": "some interpreters",
+      "short": "“Hidden treasures”: in Hebrew, hidden said twice",
+      "about": "Zebulun and Issachar will feast on the abundance of the seas and on the hidden treasures of the sand. The Hebrew says hidden twice over, in two different words. The doubled words can be read as naming the hidden things of the earth, in contrast with the treasures of the sea.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Words",
+        "ref": "Deuteronomy 33:19",
+        "words": "hidden treasures",
+        "means": "in Hebrew, hidden things that are hidden: the hidden things of the earth, in contrast with the treasures of the sea"
+      },
+      "original": {
+        "note": "In Hebrew two words side by side both mean hidden: sephunei, from saphan, and temunei, from taman. Put literally, they are hidden things hidden of the sand.",
+        "strong": [
+          "H8226",
+          "H2934"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm, among the examples in words, and says it is literally hidden things hidden of the sand, that is, the hidden things of the earth in contrast with the treasures of the sea.",
+      "limit": "The note does not settle what these treasures were, such as glass made from the sand or wealth gained by trade.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 33:19",
+          "at": "Pleonasm; or, Redundancy: Words, Other Words, pp. 413-414",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/413/mode/1up",
+          "quote": "“Treasures hid in the sand.” Here the figure is very freely rendered. Lit., it is “hidden-things hidden of the sand”: i.e., the hidden things of the earth, in contrast with the treasures of the sea.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-33-19-type",
       "kind": "figure",
       "form": "type",
@@ -3660,6 +4378,36 @@
           "source": "henry",
           "on": "Deuteronomy 34:1",
           "quote": "He saw it at a distance. ... Such a sight believers now have, through grace, of the bliss and glory of their future state. ... Canaan was Immanuel's land ... so that in viewing it he had a view of the blessings we enjoy by Christ. It was a type of heaven ... which faith is the substance and evidence of",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-34-2-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Deuteronomy 34:2",
+      "strength": "some interpreters",
+      "short": "The land named for tribes not yet living there",
+      "about": "From the mountain Moses sees the land of Naphtali, Ephraim and Manasseh. Israel had not yet crossed the Jordan, and these parts were still to be given to those tribes. So the names can be read as used ahead of time: the writer calls the land by the names his readers knew.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Deuteronomy 34:2",
+        "words": "Naphtali, the land of Ephraim and Manasseh",
+        "means": "parts of the land already called by the names of the tribes that were still to receive them"
+      },
+      "refs": [
+        "Deuteronomy 34:4"
+      ],
+      "evidence": "John Calvin allows that Naphtali, Ephraim and Manasseh are mentioned by anticipation. He adds that every part was shown to Moses as if close beneath his feet, and calls the land the future habitation of the people.",
+      "limit": "This is about the names only. The LORD truly showed Moses the whole land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 34:1-2",
+          "quote": "I allow, indeed, that Naphtali, and Ephraim, and Manasseh are mentioned by anticipation, but, nevertheless, the Holy Spirit would express that every part was shown to Moses, as if they were close beneath his feet. Else the vision would have been but unsatisfactory and useless, if he had not been allowed to behold the future habitation of the people.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }

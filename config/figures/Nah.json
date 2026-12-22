@@ -145,6 +145,40 @@
       ]
     },
     {
+      "id": "nahum-1-3-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Nahum 1:3",
+      "strength": "commonly held",
+      "short": "God is patient, but the guilty will not go free",
+      "about": "Nahum warns of God's judgment. The ungodly might object that a merciful God would not punish them. The verse grants that He is “slow to anger,” then answers: He is “great in power” and will by no means leave the guilty unpunished. His patience is not weakness.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Nahum 1:3",
+        "words": "great in power",
+        "means": "the answer to those who presume on God's patience: He has the power to punish, and the guilty will not escape"
+      },
+      "evidence": "John Calvin says the prophet anticipates an objection of the ungodly, who asked where the mercy of God was: he concedes that God is slow to wrath, but adds that He is great in strength, so that they may not deceive themselves. C. F. Keil (Keil and Delitzsch) says this opening is to cut off all doubt of the judgment: God's long-suffering is not weak indulgence, for He is great in strength.",
+      "limit": "The verse does not state the objection. One reading hears behind it the taunt of the ungodly, who asked where God's mercy was; another says only that the words remove all doubt that the judgment will come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Nahum 1:3",
+          "quote": "the Prophet speaks here for the purpose of anticipating an objection; for he obviates the audacity of the ungodly who daringly derided God ... — Where is the mercy of God? ... Hence he anticipates this objection, and concedes that God is slow to wrath. ... but at the same time he says that God is great in strength, and this he says, that the ungodly may not flatter and deceive themselves",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 1:2-3",
+          "quote": "to cut off at the very outset all doubt as to the realization of this judgment. ... God does not indeed punish immediately; He is long-suffering ... His long-suffering is not weak indulgence, however, but an emanation from His love and mercy; for He is gedōl-kōăch, great in strength ... and does not leave unpunished",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "nahum-1-5-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -226,6 +260,39 @@
       ]
     },
     {
+      "id": "nahum-1-8-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Nahum 1:8",
+      "strength": "some interpreters",
+      "short": "Can be read as a threat to Nineveh's very ground",
+      "about": "With an overwhelming flood God will make an end of Nineveh. The words can be read as a threat of complete ruin. Fire or water destroys the houses that stand on the ground. On this reading God threatens to bring even the ground itself to nothing.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Nahum 1:8",
+        "words": "He will make an end of Nineveh",
+        "means": "a threat that God will entirely overthrow the Assyrians, even the ground itself"
+      },
+      "original": {
+        "note": "In Hebrew the words say that He will make an end of her place, maqom, which this reading takes as the ground itself.",
+        "strong": [
+          "H4725"
+        ]
+      },
+      "evidence": "John Calvin says it should especially be noticed that the prophet threatens the Assyrians: God would entirely subvert them, not only demolishing the surface, as fire or waters destroy houses, but reducing to nothing the land itself, even the very ground. By the place, he says, the prophet means the ground.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Nahum 1:8",
+          "quote": "By place he means the ground ... it ought especially to be noticed that the Prophet threatens the Assyrians, that God would entirely subvert them, that he would not only demolish the surface, as, when fire or waters destroy houses, but that the Lord would reduce to nothing the land itself, even the very ground.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken as a plain foretelling of the city's end."
+    },
+    {
       "id": "nahum-1-9-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -250,6 +317,64 @@
           "source": "barnes",
           "on": "Nahum 1:9",
           "quote": "Others have understood this, \"affliction shall not rise up the second time,\" but shall destroy at once, utterly and finally ... now, personifying that affliction, he says, that it should be so utterly broken, that it should rise up no more to vex them, as when a serpent's head is, not wounded only but, crushed and trampled underfoot, so that it cannot again lift itself up.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "nahum-1-9-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Nahum 1:9",
+      "strength": "widely agreed",
+      "short": "Nahum rebukes Nineveh for plotting against God",
+      "about": "Nahum speaks straight to Nineveh. It plots against the LORD Himself, and He will bring the plot to an end. The words rebuke the city for its sin and its folly: it sets itself against a God whose power it cannot overcome.",
+      "refs": [
+        "Nahum 1:8",
+        "Nahum 1:11"
+      ],
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "Nahum 1:9",
+        "words": "you plot against the LORD",
+        "means": "the sin Nineveh is rebuked for: setting itself against the almighty God"
+      },
+      "original": {
+        "note": "In Hebrew the first word, mah, here “whatever”, can also ask “what?”. Read so, the line is a question put to those who plot against the LORD.",
+        "strong": [
+          "H4100"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the prophet now upbraids Nineveh with the sin that should bring its end. Matthew Henry says he expostulates with the wicked counselor: how foolish to plot against God. Joseph Benson says he expostulates with the Ninevites. A. R. Fausset (Jamieson, Fausset and Brown) hears an abrupt address to the Assyrians: how mad to resist so powerful a God.",
+      "limit": "The verse does not name those it speaks to. It can also be read as spoken to the one plotter from Nineveh in verse 11, or as a question to Judah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Nahum 1:9",
+          "quote": "The prophet had in few words summed up the close of Nineveh; he now upbraids them with the sin, which should bring it upon them ... It was a war, not simply of ambition, or covetousness, but directly against the power and worship of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Nahum 1:9-15",
+          "quote": "with this wicked counsellor he here expostulates ... \"What do you imagine against the Lord? What a foolish wicked thing it is for you to plot against God, as if you could outwit divine wisdom and overpower omnipotence itself!\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Nahum 1:9-10",
+          "quote": "denounced future destruction against the Ninevites; he now expostulates with them, inquiring what it is they design against God, and on what ground they flatter themselves into such an attempt: as if he had said, What a foolish and wicked thing it is for you to plot against Jehovah, as if you could outwit infinite wisdom, and overcome almighty power.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Nahum 1:9",
+          "quote": "What do ye imagine against the Lord?--abrupt address to the Assyrians. How mad is your attempt, O Assyrians, to resist so powerful a God! What can ye do against such an adversary, successful though ye have been against all other adversaries?",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -645,6 +770,50 @@
           "quote": "Where is the dwelling of the lions? It is gone; there appear no remnants, no footsteps, of it.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "nahum-2-11-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Nahum 2:11",
+      "strength": "commonly held",
+      "short": "Lion, lioness, young lions, cubs: name upon name",
+      "about": "Nineveh is pictured as a lions' den, and the lions are named again and again: lions, young lions, lion, lioness, cubs. The names can be read as words close in meaning, though they differ by age and sex. Heaped together, they may be there to fill up the picture of a city that preyed on the nations.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Nahum 2:11",
+        "words": "lions’ lair or the feeding ground of the young lions, where the lion and lioness prowled with their cubs",
+        "means": "one picture of Nineveh as a den of lions, filled up by naming the lions by sex and age"
+      },
+      "original": {
+        "note": "In Hebrew four different names are used: aryeh (lion), lavi (lioness), kephir (young lion) and gur (cub).",
+        "strong": [
+          "H0738",
+          "H3833",
+          "H3715",
+          "H1482"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synonymia, a repetition of words different in sound and origin but similar in shades of meaning, and gives the verse with its names for the lions. C. F. Keil (Keil and Delitzsch) says the names given to the lions are grouped together, by difference of sex and age, to fill up the picture, whose point is the rulers' and warriors' lust for prey.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Nahum 2:11-12",
+          "at": "Synonymia; or, Synonymous Words, pp. 331-332",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/331/mode/1up",
+          "quote": "The Figure of Synonymia is a repetition of words different in sound and origin, but similar in shades of meaning. ... “Where is the dwelling of the lions, And the feeding place of the young lions, Where the lion, even the old lion, walked, and the lion’s whelp, And none made them afraid?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 2:11-13",
+          "quote": "The point of comparison is the predatory lust of its rulers and their warriors, who crushed the nations like lions ... To fill up the picture, the epithets applied to the lions are grouped together according to the difference of sex and age.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

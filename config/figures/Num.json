@@ -136,6 +136,36 @@
       ]
     },
     {
+      "id": "numbers-5-12-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Numbers 5:12-13",
+      "strength": "some interpreters",
+      "short": "The next words can spell out “unfaithful to him”",
+      "about": "The law speaks of a case where a wife “goes astray and is unfaithful to him,” her husband. The next verse can be read as explaining those words: she has slept with another man, and her husband does not know it. Read this way, the law makes clear which wrong it means: adultery, kept secret.",
+      "refs": [
+        "Numbers 5:14"
+      ],
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Numbers 5:13",
+        "words": "by sleeping with another man",
+        "means": "can explain “unfaithful to him”: the wrong meant is adultery"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls verse 13 an explanatory clause to the words about a wife who went aside and was guilty of unfaithfulness: it was through another man having lain with her, and it was hidden from the eyes of her husband.",
+      "limit": "The words describe the case the law has in view. They do not say that every wife whose husband suspects her is guilty: the law goes on to speak of one who has not defiled herself (Numbers 5:14).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 5:12-13",
+          "quote": "If a man's wife went aside, and was guilty of unfaithfulness towards him ( Num 5:13 is an explanatory clause), through a (another) man having lain with her ... and it was hidden from the eyes of her husband",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-5-15-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -639,6 +669,50 @@
       ]
     },
     {
+      "id": "numbers-10-12-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Numbers 10:12",
+      "strength": "widely agreed",
+      "short": "Arrival in Paran is told before the journey",
+      "about": "The verse says that Israel left Sinai and that the cloud settled in the Wilderness of Paran. But the journey is described only in the verses and chapters that follow, and the camp is said to reach Paran in Numbers 12:16. The arrival is named here ahead of time.",
+      "refs": [
+        "Numbers 12:16"
+      ],
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Numbers 10:12",
+        "words": "the cloud settled in the Wilderness of Paran",
+        "means": "the arrival in Paran, still to come, told here before the journey to it is described"
+      },
+      "evidence": "T. E. Espin and J. F. Thrupp (Barnes' Notes) say the wilderness is mentioned by anticipation, the earliest halting-places not being within it. C. J. Elliott (Ellicott's Commentary) says the fact is mentioned by way of anticipation. C. F. Keil (Keil and Delitzsch) calls the words a preliminary statement: Paran was the third station, reached only after Hazeroth.",
+      "limit": "The cited writers differ on the stop meant: one takes it as the third, after Hazeroth; another as probably Kibroth-hattaavah, which may have been at the southern edge of Paran.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Numbers 10:12",
+          "quote": "The wilderness is mentioned here by anticipation. The earliest halting-places, Kibroth-hattaavah and Hazeroth, were not within its limits",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 10:12",
+          "quote": "The fact is here mentioned by way of anticipation (see Num 10:33 ). The spot referred to is probably Kibroth-hattaavah, which may have been at the southernmost extremity of the wilderness of Paran.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 10:12",
+          "quote": "In these words, the whole journey from the desert of Sinai to the desert of Paran is given summarily, or as a heading; ... The \"desert of Paran\" was not the first station, but the third; and the Israelites did not arrive at it till after they had left Hazeroth ... the words, \"the cloud rested in the desert of Paran\" ( Num 10:12 ), contain a preliminary statement",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-10-31-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -889,6 +963,43 @@
       ]
     },
     {
+      "id": "numbers-11-20-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Numbers 11:20",
+      "strength": "some interpreters",
+      "short": "“Month of days” in Hebrew: a full month",
+      "about": "The LORD tells the people that they will eat meat for “a whole month.” The Hebrew adds the word “days” to “month.” The sentence would stand with “month” alone, and with the added word it can be read as meaning a full month.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Words",
+        "ref": "Numbers 11:20",
+        "words": "whole month",
+        "means": "in Hebrew, “month of days”: a full month"
+      },
+      "original": {
+        "note": "In Hebrew the words are chodesh yamim, “month of days”: yamim, “days,” is added to chodesh, “month.”",
+        "strong": [
+          "H2320",
+          "H3117"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Pleonasm; or, Redundancy, says the word days joined with years and the like is used pleonastically. He explains the Hebrew month of days in Genesis 29:14 as a full month, and applies it to Numbers 11:20-21.",
+      "limit": "The same Hebrew words are also explained as an exchange of the two nouns, the days of a month, with the same sense.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 11:20",
+          "at": "Pleonasm; or, Redundancy: Certain idiomatic words, days, pp. 413-414",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/413/mode/1up",
+          "quote": "The word days joined with years, etc., is used pleonastically. ... Gen 29:14 ... “Heb., a month of days.” This, by the figure of Hypallage ... stands for the days of a month: i.e., a full month. So Num 11:20-21.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-11-23-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1058,6 +1169,44 @@
       ]
     },
     {
+      "id": "numbers-13-23-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Numbers 13:23",
+      "strength": "some interpreters",
+      "short": "“Eshcol” may be a name Israel gave it afterwards",
+      "about": "The spies come to “the Valley of Eshcol” before they have cut the great cluster of grapes that gave it that name for Israel (Numbers 13:24). So the name can be read as used ahead of time: the writer uses the name his readers knew, which Israel began to use only afterwards.",
+      "refs": [
+        "Numbers 13:24",
+        "Genesis 14:13"
+      ],
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Numbers 13:23",
+        "words": "the Valley of Eshcol",
+        "means": "read as the name Israel gave the valley afterwards, in memory of the cluster cut there"
+      },
+      "original": {
+        "note": "In Hebrew the valley's name, Eshcol, is also the word for a “cluster” of grapes, used in this same verse.",
+        "strong": [
+          "H0812",
+          "H0811"
+        ]
+      },
+      "evidence": "John Calvin says a prolepsis is to be noted in the name of the valley of Eshcol: the Israelites began to call it so only afterwards, in memory of the remarkable cluster of grapes brought from it.",
+      "limit": "This is about Israel's own name for the valley. It may have had the name earlier, from Eshcol, an ally of Abram (Genesis 14:13).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 13:23",
+          "quote": "A prolepsis is to be noted in the name of the valley of Eshcol: for it was afterwards that it began to be so called by the Israelites in memory of the remarkable cluster of grapes which Moses states to have been brought from hence",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-13-33-meiosis",
       "kind": "figure",
       "form": "meiosis",
@@ -1180,6 +1329,43 @@
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
+      ]
+    },
+    {
+      "id": "numbers-14-13-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Numbers 14:13",
+      "strength": "some interpreters",
+      "short": "“From among them” may be a fuller “out of Egypt”",
+      "about": "The LORD has spoken of destroying Israel. Moses pleads that the Egyptians will hear of it, for He brought this people “from among them.” In Hebrew the words are, literally, out of the midst of them. They can be read as a fuller way of saying that God brought Israel out of Egypt.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Numbers 14:13",
+        "words": "from among them",
+        "means": "out of Egypt, said more fully: out of the midst of them"
+      },
+      "original": {
+        "note": "In Hebrew the phrase is miqqirbo, from qerev, “midst”: out of the midst of them.",
+        "strong": [
+          "H7130"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm (Redundancy), at the Hebrew words for “midst.” He gives the literal words as out of the midst of them, and explains them as out of Egypt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 14:13",
+          "at": "Pleonasm: the words tavech and kerev, midst, p. 411",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/411/mode/1up",
+          "quote": "The phrase “in the midst” is used ... when it is not to be taken literally ... or when it only adds emphasis to the sense. ... “Thou broughtest up this people in (or by) thy might from among them.” Lit., “out of the midst of them”: out of Egypt.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Numbers 14:12"
       ]
     },
     {
@@ -1389,6 +1575,36 @@
       ]
     },
     {
+      "id": "numbers-14-30-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Numbers 14:30",
+      "strength": "some interpreters",
+      "short": "Can be read as a rebuke: a sworn promise lost",
+      "about": "The LORD tells the grumbling Israelites that, except for Caleb and Joshua, none of them will enter the land He swore to settle them in. This can be read as a severe rebuke: by their own wickedness and self-will they had made God’s sworn promise void for themselves.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Numbers 14:30",
+        "words": "none of you will enter the land in which I swore to settle you",
+        "means": "a rebuke: by their wickedness and self-will they made void, for themselves, a promise God had confirmed by an oath"
+      },
+      "refs": [
+        "Numbers 14:31"
+      ],
+      "evidence": "John Calvin calls this a most severe reproof: that they by their wickedness and self-will should nullify a promise God had ratified by an oath, so far as its fulfillment affected themselves. He adds that God would still be true, although they had rejected the blessing.",
+      "limit": "God’s promise itself did not fail: in the next verse He says He will bring their children into the land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 14:30-31",
+          "quote": "Moreover, this was a most severe reproof, that they by their wickedness and self-will should nullify a promise, which God had ratified by an oath, in so far, at least, as its fulfillment affected themselves: for He points out immediately afterwards that, although they had rejected the proffered blessing, he would still be true",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-14-34-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -1417,6 +1633,56 @@
           "on": "Numbers 14:34",
           "quote": "Thus long they were kept wandering, (1.) To answer the number of the days in which the spies were searching the land. They were content to wait forty days for the testimony of men, because they could not take God's word; and therefore justly are they kept forty years waiting for the performance of God's promise.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-14-45-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Numbers 14:45",
+      "strength": "widely agreed",
+      "short": "“Hormah,” a name the place was given later",
+      "about": "Israel's enemies chase them all the way to Hormah, but the place was given that name only afterwards. The writer already calls it by the later name, the one his readers knew. Numbers 21:3 tells how a place came to be named Hormah.",
+      "refs": [
+        "Numbers 21:3"
+      ],
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Numbers 14:45",
+        "words": "Hormah",
+        "means": "the name the place was given later, used here before it had it"
+      },
+      "original": {
+        "note": "In Hebrew the name Hormah means the place of the ban, that is, of being devoted to destruction.",
+        "strong": [
+          "H2767"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Hormah, the ban-place, is used here proleptically. Robert Jamieson (Jamieson, Fausset and Brown) says the name was afterwards given to the place, in memory of the slaughter of the Israelites on this occasion. Joseph Benson says it was so called afterward, from the slaughter or destruction of the Israelites at this time.",
+      "limit": "Two of the cited writers say the name recalls this defeat of Israel. Numbers 21:3 itself ties the name Hormah to something else: Israel devoted the Canaanites and their cities to destruction, and so named the place.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 14:45",
+          "quote": "Hormah (i.e., the ban-place) is used here proleptically (see at Num 21:3 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Numbers 14:45",
+          "quote": "The name was afterwards given to that place in memory of the immense slaughter of the Israelites on this occasion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 14:45",
+          "quote": "Hormah A place so called afterward, ( Num 21:3 ,) from the slaughter or destruction of the Israelites at this time.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1482,6 +1748,36 @@
       ]
     },
     {
+      "id": "numbers-16-9-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Numbers 16:9",
+      "strength": "some interpreters",
+      "short": "“The God of Israel”: a title that may be emphatic",
+      "about": "Moses reminds Korah, a Levite, how God had set his tribe apart from the rest of Israel. He says that “the God of Israel” did this, using a title in place of the name “the LORD”. The title can be read as emphatic, putting weight on who it was that brought the Levites near.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Numbers 16:9",
+        "words": "the God of Israel",
+        "means": "the LORD, named by this title for emphasis"
+      },
+      "refs": [
+        "Numbers 16:8"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Moses reminded Korah how God had distinguished his tribe by separating the Levites from the rest of the congregation, and that this epithet, the God of Israel, is used emphatically for Jehovah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 16:9",
+          "quote": "reminded Korah the Levite of the way in which God had distinguished his tribe, by separating the Levites from the rest of the congregation ... The God of Israel (this epithet is used emphatically for Jehovah) has brought thee near to Himself, and all thy brethren the sons of Levi with thee",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The title “the God of Israel” can also be read as a usual name for God, with no special weight meant here."
+    },
+    {
       "id": "numbers-16-13-irony",
       "kind": "figure",
       "form": "irony",
@@ -1525,6 +1821,57 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "numbers-16-22-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Numbers 16:22",
+      "strength": "widely agreed",
+      "short": "A title that asks God to spare what He made",
+      "about": "Moses and Aaron beg God not to destroy the whole congregation. They call Him “the God of the spirits of all flesh”, the One who made the spirits of all people. The title is part of the plea: it asks Him to have mercy on the work of His own hands.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Numbers 16:22",
+        "words": "the God of the spirits of all flesh",
+        "means": "God as the Maker of every person's spirit, asked to spare His own work"
+      },
+      "refs": [
+        "Numbers 27:16"
+      ],
+      "evidence": "John Calvin says Moses applies this epithet to God to move Him to preserve His own work, as a potter spares his vessels. C. F. Keil (Keil and Delitzsch) says the Creator cannot destroy His own creatures in wrath. Joseph Benson calls it no empty title but very emphatical. Matthew Henry says God might spare them as the work of His hands, and as God of spirits could tell the leaders from the led.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 16:22",
+          "quote": "There is no question but that Moses applies this epithet to God in connection with the present matter; as if he desired to induce God to preserve His own work, just as a potter spares the vessels formed by himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 16:22",
+          "quote": "The Creator and Preserver of all beings, who has given and still gives life and breath to all flesh, is God of the spirits of all flesh. ... God cannot destroy His own creatures in wrath ... In this epithet, as applied to God, therefore, Moses appeals \"to the universal blessing of creation. ... have mercy upon the works of His own hands\" (Calvin).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 16:22",
+          "quote": "The God of the spirits of all flesh And this is no empty title here, but very emphatical. Thou art the Maker of spirits, destroy not thy own workmanship.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Numbers 16:22",
+          "quote": "The title they give to God: The God of the spirits of all flesh. ... yet it was to be hoped that he would in mercy spare them, not only because they were the work of his own hands, and he had a propriety in them, but because, being the God of spirits, he knew their frame, and could distinguish between the leaders and the led",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The title may say more than that God made them: as the God of their spirits, He knows them and can tell those who led the revolt from those who were led."
     },
     {
       "id": "numbers-16-28-words-left-out",
@@ -1923,6 +2270,44 @@
       ]
     },
     {
+      "id": "numbers-19-2-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Numbers 19:2",
+      "strength": "some interpreters",
+      "short": "“The statute of the law” may stress its importance",
+      "about": "The LORD opens the law of the red heifer with a double name, “the statute of the law.” Either word alone, law or statute, could give the sense. The fuller wording can be read as meant to impress on the people how important the truth connected with the red heifer is.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Numbers 19:2",
+        "words": "the statute of the law",
+        "means": "the law or statute, said more fully to impress on the people the importance of the truth connected with the red heifer"
+      },
+      "refs": [
+        "Numbers 31:21"
+      ],
+      "original": {
+        "note": "In Hebrew the two words are chuqqah, “statute,” and torah, “law.” The same phrase comes once more, in Numbers 31:21.",
+        "strong": [
+          "H2708",
+          "H8451"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm (Redundancy): it means the law or statute, but is put thus to impress upon the people the importance of the special truth connected with the red heifer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 19:2",
+          "at": "Pleonasm: sentences, affirmatively, pp. 415-416",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/415/mode/1up",
+          "quote": "This is the ordinance of the law which Jehovah hath commanded ... i.e., the law or statute, but it is put thus to impress upon the people the importance of the special truth connected with “the red heifer.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-19-3-type",
       "kind": "figure",
       "form": "type",
@@ -2226,6 +2611,61 @@
           "source": "barnes",
           "on": "Numbers 21:3",
           "quote": "He called the name of the place - Render it as: \"the name of the place was called.\" The transitive verb here is, by a common Hebrew idiom, equivalent to an impersonal one.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-21-6-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Numbers 21:6",
+      "strength": "widely agreed",
+      "short": "“Venomous”: in Hebrew, “burning” snakes",
+      "about": "The LORD sent snakes among the people, and many who were bitten died. The word given here as “venomous” is “burning” in Hebrew. It can be read as telling what the bite did: it burned and inflamed the body.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Numbers 21:6",
+        "words": "venomous",
+        "means": "with a bite that burned and inflamed the body"
+      },
+      "original": {
+        "note": "In Hebrew the word is seraphim, “burning ones”, set beside nechashim, the word for snakes.",
+        "strong": [
+          "H8314",
+          "H5175"
+        ]
+      },
+      "limit": "The word may point instead to the snakes' bright, vivid color.",
+      "evidence": "T. E. Espin and J. F. Thrupp (Barnes' Notes) say the epithet denotes the inflammatory effect of the bite. C. F. Keil (Keil and Delitzsch) says they are called burning snakes from their burning, inflammatory bite. Joseph Benson says they are called fiery because their poison caused heat, burning and thirst. Robert Jamieson (Jamieson, Fausset and Brown) allows either their vivid color or the bite.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Numbers 21:6",
+          "quote": "Fiery serpents - The epithet ... denotes the inflammatory effect of their bite.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 21:6",
+          "quote": "lit., burning snakes, so called from their burning, i.e., inflammatory bite",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 21:6",
+          "quote": "They are called fiery from their effects, because their poison caused an intolerable heat, burning, and thirst",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Numbers 21:6",
+          "quote": "They are said to have been \"fiery,\" an epithet applied to them either from their bright, vivid color, or the violent inflammation their bite occasioned.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -3172,6 +3612,38 @@
           "at": "Ellipsis, When the Participle is wanting, pp. 46-47",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/46/mode/1up",
           "quote": "The Heb. is simply:-“And one shall rule (or have dominion) out of Jacob.” The Ellipsis of the participle being supplied, it reads:-“And one shall rule [ being born ] out of Jacob.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-24-20-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Numbers 24:20",
+      "strength": "some interpreters",
+      "short": "“Destruction” can be read as describing Amalek's end",
+      "about": "Balaam says Amalek “was first among the nations”, but he calls Amalek's end “destruction”. The word can be read as describing that end as the result of the war the LORD would wage against Amalek (Exodus 17:16). “First” may mean the first to fight Israel (Exodus 17:8).",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Numbers 24:20",
+        "words": "destruction",
+        "means": "Amalek's end, described as the result of the LORD's war against him"
+      },
+      "refs": [
+        "Exodus 17:8",
+        "Exodus 17:16"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Epitheton, or Epithet. He calls the last phrase an epithet, the result of the war Jehovah would wage with Amalek, gives the sense as: his end is destruction, and adds that Amalek was the first who fought against Israel and that Jehovah will fight against him to the end.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 24:20",
+          "at": "Epitheton; or, Epithet, pp. 440-441",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/440/mode/1up",
+          "quote": "The last phrase “he perish” is an epithet, the result of the war which Jehovah would wage with him. ... “The first of the nations is Amalek, And his end is destruction.” ... For Amalek was the first who fought against Israel (Exo 17:8 ), and Jehovah will fight against Amalek to the end (Exo 17:16 ).",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
