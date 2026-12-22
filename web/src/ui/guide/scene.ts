@@ -32,6 +32,8 @@ export interface Scene {
   tab?: S.Tab;
   /** On a phone, which side shows; the text when left out. */
   pane?: 'read' | 'study';
+  /** On a phone, a verse's links as a list; the map when left out. */
+  list?: boolean;
   /** An extra to open under the verse, by id. */
   extra?: string;
   /** A Hebrew or Greek root to study, by Strong's key, as used in the verse. */
@@ -77,6 +79,7 @@ function snapshot() {
     reading: S.reading.peek(),
     tab: S.tab.peek(),
     pane: S.mobilePane.peek(),
+    links: S.linksView.peek(),
     study: S.study.peek(),
     theme: S.theme.peek(),
     path: S.path.peek(),
@@ -143,6 +146,7 @@ export function openStage(a: Atlas): Stage {
       S.shelfWork.value = null;
       S.shelfRead.value = null;
       S.mobilePane.value = s.pane ?? 'read';
+      S.linksView.value = s.list ? 'list' : 'map';
       if (s.zoom && v !== null) {
         const scale = s.zoom;
         S.view.value = { scale, offset: Math.min(Math.max(0, v / a.n - 0.5 / scale), 1 - 1 / scale) };
@@ -204,6 +208,7 @@ export function openStage(a: Atlas): Stage {
       S.shelfWork.value = was.shelfWork;
       S.shelfRead.value = was.shelfRead;
       S.mobilePane.value = was.pane;
+      S.linksView.value = was.links;
       touring.value = was.touring;
       depth.value = was.depth;
     });

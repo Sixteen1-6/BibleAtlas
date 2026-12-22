@@ -194,6 +194,11 @@ export function Phone({ a, tab, tabs, panel, options }: PhoneProps) {
             ) : wheel ? (
               <div class="map ph-wheel">
                 <Wheel a={a} />
+                {S.selected.value !== null && (
+                  <button type="button" class="ph-chip ph-wheellist" onClick={() => (S.linksView.value = 'list')}>
+                    List
+                  </button>
+                )}
               </div>
             ) : (
               <LinksMap a={a} />

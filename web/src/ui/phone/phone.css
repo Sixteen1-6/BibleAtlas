@@ -374,7 +374,8 @@
   color: var(--ink);
   font: 500 14px var(--font-ui);
 }
-.ph-map .ph-chip {
+.ph-map .ph-chip,
+.ph-wheellist {
   border-color: rgba(160, 172, 235, 0.32);
   background: var(--sky-glass);
   color: var(--sky-ink);
@@ -528,6 +529,13 @@
   flex: 1;
   height: auto;
   min-height: 0;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.ph-wheellist {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
 }
 
 /* ------------------------------------------------------------ the other screens */
