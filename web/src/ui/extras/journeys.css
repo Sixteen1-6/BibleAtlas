@@ -1,0 +1,85 @@
+/* Journeys on the Places map: Back and Next around the stop's name, and the
+   stops as plain links. Only the app's colour variables. */
+
+.xt-body .x-journeys-title {
+  margin: 0 0 4px;
+  font: 600 16px/1.35 var(--font-read);
+  color: var(--ink);
+}
+.x-journeys-step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 8px;
+}
+.x-journeys-btn {
+  flex: none;
+  min-height: 36px;
+  padding: 3px 12px;
+  border: 1px solid var(--accent);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  color: var(--accent);
+  font: 13px var(--font-ui);
+  cursor: pointer;
+}
+.x-journeys-btn:disabled {
+  border-color: var(--line);
+  color: var(--muted);
+  opacity: 0.6;
+  cursor: default;
+}
+.x-journeys-btn:focus-visible,
+.x-journeys-link:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.xt-body .x-journeys-now {
+  margin: 0;
+  text-align: center;
+  font: 15px/1.35 var(--font-ui);
+  color: var(--ink);
+}
+.x-journeys-now .x-journeys-ref {
+  display: block;
+}
+.x-journeys-ref {
+  font: 12.5px var(--font-ui);
+  color: var(--muted);
+}
+.xt-body .x-journeys-where {
+  margin: 0 0 8px;
+  font: 13.5px/1.55 var(--font-ui);
+  color: var(--muted);
+}
+.x-journeys-stops,
+.x-journeys-list {
+  margin: 10px 0 14px;
+  padding-left: 26px;
+  font: 14px/1.8 var(--font-ui);
+  color: var(--muted);
+}
+.x-journeys-list {
+  padding-left: 0;
+  list-style: none;
+}
+.x-journeys-stops li[aria-current='step'] .x-journeys-link {
+  font-weight: 600;
+  color: var(--accent);
+}
+.x-journeys-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.x-journeys-link:hover {
+  text-decoration: underline;
+}
+.x-journeys-back {
+  margin-bottom: 10px;
+}

@@ -1,0 +1,210 @@
+{
+  "format": 1,
+  "about": "Journeys to follow on the Places map: stops in the order the Bible tells them. Each stop is a verse and a place, by the name the verse uses. The build refuses a stop whose verse does not name the place, or that is out of order. Not every place on the way is listed. See crates/atlas-cli/src/extra_journeys.rs.",
+  "journeys": [
+    {
+      "id": "abraham",
+      "title": "Abraham, from Ur to Hebron",
+      "stops": [
+        ["Gen.11.31", "Ur"],
+        ["Gen.11.31", "Haran"],
+        ["Gen.12.6", "Shechem"],
+        ["Gen.12.8", "Bethel"],
+        ["Gen.12.10", "Egypt"],
+        ["Gen.13.3", "Bethel"],
+        ["Gen.13.18", "Hebron"],
+        ["Gen.20.1", "Gerar"],
+        ["Gen.21.33", "Beersheba"],
+        ["Gen.22.2", "Moriah"],
+        ["Gen.22.19", "Beersheba"],
+        ["Gen.23.19", "Hebron"]
+      ]
+    },
+    {
+      "id": "jacob",
+      "title": "Jacob, to Haran, home and down to Egypt",
+      "stops": [
+        ["Gen.28.10", "Beersheba"],
+        ["Gen.28.19", "Bethel"],
+        ["Gen.29.4", "Haran"],
+        ["Gen.31.25", "Gilead"],
+        ["Gen.32.2", "Mahanaim"],
+        ["Gen.32.30", "Peniel"],
+        ["Gen.33.17", "Succoth"],
+        ["Gen.33.18", "Shechem"],
+        ["Gen.35.6", "Bethel"],
+        ["Gen.35.19", "Ephrath"],
+        ["Gen.35.27", "Mamre"],
+        ["Gen.46.1", "Beersheba"],
+        ["Gen.46.28", "Goshen"]
+      ]
+    },
+    {
+      "id": "exodus",
+      "title": "The Exodus, from Egypt to the promised land",
+      "stops": [
+        ["Exod.12.37", "Rameses"],
+        ["Exod.12.37", "Succoth"],
+        ["Exod.13.20", "Etham"],
+        ["Exod.14.2", "Pi-hahiroth"],
+        ["Exod.15.22", "Red Sea"],
+        ["Exod.15.23", "Marah"],
+        ["Exod.15.27", "Elim"],
+        ["Exod.16.1", "Desert of Sin"],
+        ["Exod.17.1", "Rephidim"],
+        ["Exod.19.2", "Wilderness of Sinai"],
+        ["Num.11.35", "Hazeroth"],
+        ["Num.20.1", "Kadesh"],
+        ["Num.20.22", "Mount Hor"],
+        ["Num.21.10", "Oboth"],
+        ["Num.21.13", "Arnon"],
+        ["Num.22.1", "Moab"],
+        ["Josh.3.1", "Shittim"],
+        ["Josh.4.19", "Gilgal"]
+      ]
+    },
+    {
+      "id": "david",
+      "title": "David, from hiding to Jerusalem",
+      "stops": [
+        ["1Sam.19.18", "Ramah"],
+        ["1Sam.21.1", "Nob"],
+        ["1Sam.21.10", "Gath"],
+        ["1Sam.22.1", "Adullam"],
+        ["1Sam.22.3", "Mizpeh"],
+        ["1Sam.23.5", "Keilah"],
+        ["1Sam.23.14", "Wilderness of Ziph"],
+        ["1Sam.23.24", "Wilderness of Maon"],
+        ["1Sam.23.29", "En-gedi"],
+        ["1Sam.27.2", "Gath"],
+        ["1Sam.27.6", "Ziklag"],
+        ["2Sam.2.3", "Hebron"],
+        ["2Sam.5.6", "Jerusalem"]
+      ]
+    },
+    {
+      "id": "elijah",
+      "title": "Elijah, from the brook to Horeb",
+      "stops": [
+        ["1Kgs.17.5", "Cherith"],
+        ["1Kgs.17.9", "Zarephath"],
+        ["1Kgs.18.42", "Carmel"],
+        ["1Kgs.18.46", "Jezreel"],
+        ["1Kgs.19.3", "Beersheba"],
+        ["1Kgs.19.8", "Horeb"]
+      ]
+    },
+    {
+      "id": "child-jesus",
+      "title": "The child Jesus, to Egypt and Nazareth",
+      "stops": [
+        ["Matt.2.1", "Bethlehem"],
+        ["Matt.2.14", "Egypt"],
+        ["Matt.2.23", "Nazareth"]
+      ]
+    },
+    {
+      "id": "to-jerusalem",
+      "title": "Jesus, on the way to Jerusalem",
+      "stops": [
+        ["Mark.8.27", "Caesarea Philippi"],
+        ["Mark.9.30", "Galilee"],
+        ["Mark.9.33", "Capernaum"],
+        ["Mark.10.1", "Judea"],
+        ["Mark.10.46", "Jericho"],
+        ["Mark.11.1", "Bethany"],
+        ["Mark.11.11", "Jerusalem"]
+      ]
+    },
+    {
+      "id": "paul-1",
+      "title": "Paul’s first journey",
+      "stops": [
+        ["Acts.13.1", "Antioch"],
+        ["Acts.13.4", "Seleucia"],
+        ["Acts.13.5", "Salamis"],
+        ["Acts.13.6", "Paphos"],
+        ["Acts.13.13", "Perga"],
+        ["Acts.13.14", "Antioch"],
+        ["Acts.13.51", "Iconium"],
+        ["Acts.14.8", "Lystra"],
+        ["Acts.14.20", "Derbe"],
+        ["Acts.14.21", "Lystra"],
+        ["Acts.14.21", "Iconium"],
+        ["Acts.14.21", "Antioch"],
+        ["Acts.14.25", "Perga"],
+        ["Acts.14.25", "Attalia"],
+        ["Acts.14.26", "Antioch"]
+      ]
+    },
+    {
+      "id": "paul-2",
+      "title": "Paul’s second journey",
+      "stops": [
+        ["Acts.15.35", "Antioch"],
+        ["Acts.15.41", "Cilicia"],
+        ["Acts.16.1", "Derbe"],
+        ["Acts.16.1", "Lystra"],
+        ["Acts.16.6", "Phrygia"],
+        ["Acts.16.6", "Galatia"],
+        ["Acts.16.8", "Troas"],
+        ["Acts.16.11", "Samothrace"],
+        ["Acts.16.11", "Neapolis"],
+        ["Acts.16.12", "Philippi"],
+        ["Acts.17.1", "Thessalonica"],
+        ["Acts.17.10", "Berea"],
+        ["Acts.17.15", "Athens"],
+        ["Acts.18.1", "Corinth"],
+        ["Acts.18.18", "Cenchrea"],
+        ["Acts.18.19", "Ephesus"],
+        ["Acts.18.22", "Caesarea"],
+        ["Acts.18.22", "Jerusalem"],
+        ["Acts.18.22", "Antioch"]
+      ]
+    },
+    {
+      "id": "paul-3",
+      "title": "Paul’s third journey",
+      "stops": [
+        ["Acts.18.23", "Antioch"],
+        ["Acts.18.23", "Galatia"],
+        ["Acts.18.23", "Phrygia"],
+        ["Acts.19.1", "Ephesus"],
+        ["Acts.20.1", "Macedonia"],
+        ["Acts.20.2", "Greece"],
+        ["Acts.20.6", "Philippi"],
+        ["Acts.20.6", "Troas"],
+        ["Acts.20.14", "Assos"],
+        ["Acts.20.14", "Mitylene"],
+        ["Acts.20.15", "Samos"],
+        ["Acts.20.15", "Miletus"],
+        ["Acts.21.1", "Cos"],
+        ["Acts.21.1", "Rhodes"],
+        ["Acts.21.1", "Patara"],
+        ["Acts.21.3", "Tyre"],
+        ["Acts.21.7", "Ptolemais"],
+        ["Acts.21.8", "Caesarea"],
+        ["Acts.21.17", "Jerusalem"]
+      ]
+    },
+    {
+      "id": "rome",
+      "title": "Paul’s voyage to Rome",
+      "stops": [
+        ["Acts.23.11", "Jerusalem"],
+        ["Acts.23.31", "Antipatris"],
+        ["Acts.23.33", "Caesarea"],
+        ["Acts.27.3", "Sidon"],
+        ["Acts.27.5", "Myra"],
+        ["Acts.27.8", "Fair Havens"],
+        ["Acts.28.1", "Malta"],
+        ["Acts.28.12", "Syracuse"],
+        ["Acts.28.13", "Rhegium"],
+        ["Acts.28.13", "Puteoli"],
+        ["Acts.28.15", "Forum of Appius"],
+        ["Acts.28.15", "Three Taverns"],
+        ["Acts.28.16", "Rome"]
+      ]
+    }
+  ]
+}

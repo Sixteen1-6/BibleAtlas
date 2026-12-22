@@ -47,7 +47,7 @@ pub(crate) const THEO: &str = "theographic";
 const NE: &str = "natural-earth";
 
 /// The Bible lands the map covers: west, south, east, north, in degrees.
-const BOX: [f64; 4] = [10.0, 15.0, 60.0, 42.0];
+const BOX: [f64; 4] = [10.0, 15.0, 60.0, 44.0];
 /// Base-map coordinates are whole thousandths of a degree (about 100 m).
 const Q: f64 = 1000.0;
 /// Coastlines, lakes and rivers stay within this many degrees of the source

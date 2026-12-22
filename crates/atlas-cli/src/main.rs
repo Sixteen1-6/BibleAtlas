@@ -25,6 +25,7 @@ mod tours;
 mod extra_peshitta;
 mod extra_quotes;
 mod extra_readings;
+mod extra_journeys;
 mod extra_real_map;
 mod family;
 mod fetch;
