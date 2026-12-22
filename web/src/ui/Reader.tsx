@@ -20,6 +20,7 @@ import { Welcome } from './Welcome';
 import { TourBar } from './TourBar';
 import { READ_AFTER_MS, markRead } from '../data/reading';
 import { OMITTED } from './common';
+import { Listen } from './own-audio';
 
 function wordClass(w: WordRow, hit: boolean, shared: boolean): string {
   let c = 'w';
@@ -209,6 +210,7 @@ export function Reader({ a }: { a: Atlas }) {
         </h1>
         <span class="muted">{orig ? `${!isHebrew ? 'Greek' : aramaicRows === 0 ? 'Hebrew' : aramaicRows === rows.length ? 'Aramaic' : 'Hebrew and Aramaic'} with ${sideVerses ? `${tr} and ${partner}` : tr}` : VERSION_LONG[tr]}</span>
         <div class="nav">
+          <Listen book={book} chapter={chapter} />
           <button class="btn" onClick={() => go(-1)} aria-label="Previous chapter" title="Previous chapter. The J and K keys step through the verses.">
             ‹ Prev
           </button>
