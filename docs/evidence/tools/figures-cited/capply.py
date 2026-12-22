@@ -3,7 +3,7 @@
 
 Each RESULT is what review.js returns; the verdicts' ops are applied to the hand-off's own notes.json and evidence record
 (cite_index is the batch file's numbering, before any change). EXTRA.json, when a name ends in extra.json, is
-[{note, reason, ops}], fixes made after the review; they are applied last with the same numbering. Strength is always set from the writers left; a changed
+[{note, reason, ops, instead?}], fixes made after the review; they are applied last with the same numbering, and with "instead" they replace the judge's. Strength is always set from the writers left; a changed
 quotation gets its context from the pinned copy, and its record says it was re-checked. Writes OUTDIR/notes.json, the
 evidence file and OUTDIR/changes.json (every change with its reason), then runs pack.py's checks on the outcome.
 Refuses to write when a batch is incomplete or an op cannot be applied, unless --anyway."""
@@ -22,7 +22,9 @@ bad, ops, why, verdicts, seen = [], collections.OrderedDict(), {}, collections.C
 for f in files:
     r = json.load(open(f))
     if f.endswith('extra.json'):
-        for x in r: ops.setdefault(x['note'], []).extend(x['ops']); why[x['note']] = (why.get(x['note'], '') + ' ' + x['reason']).strip()
+        for x in r:
+            if x.get('instead'): ops[x['note']] = []; why[x['note']] = ''; verdicts['ruled again by hand'] += 1
+            ops.setdefault(x['note'], []).extend(x['ops']); why[x['note']] = (why.get(x['note'], '') + ' ' + x['reason']).strip()
         continue
     assert r['hn'] == hn, f
     bad += [f'incomplete batch {b}' for b in r['incomplete']]
