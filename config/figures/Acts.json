@@ -47,6 +47,34 @@
       ]
     },
     {
+      "id": "acts-1-8-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Acts 1:8",
+      "strength": "some interpreters",
+      "short": "Place after place joined by “and”: one message",
+      "about": "Jesus names the places where His disciples will be His witnesses: Jerusalem, all Judea, Samaria and the ends of the earth. The places are joined by “and” again and again, which may stress that there is one message for all places and for all times.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Acts 1:8",
+        "words": "in Jerusalem, and in all Judea and Samaria, and to the ends of the earth",
+        "means": "place joined to place, stressing that there is one message for all places and all times"
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton. He says the figure stresses that there is one message, for all places and for all times.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 1:8",
+          "at": "Polysyndeton, or Many-Ands, p. 223",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/223/mode/1up",
+          "quote": "Thus is emphasized for us the fact that there is one message, for all places and for all times.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-1-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -868,6 +896,66 @@
           "quote": "Whereas he doth only name the resurrection of Christ, it is synecdoche; for this part is put for the whole gospel. But Luke maketh mention of the resurrection alone, because it is, as it were, the furnishing or fulfilling of the gospel; and, secondly, because they had endured a sore combat for the same, and the Sadducees were sore grieved at it",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "acts-5-36-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Acts 5:36",
+      "strength": "widely agreed",
+      "short": "“Claiming to be somebody” means somebody great",
+      "about": "Gamaliel reminds the council of Theudas, a man “claiming to be somebody.” The words say less than they mean: Theudas gave himself out to be some great person. When Luke tells of Simon in Acts 8:9 he says it in full: “He claimed to be someone great.”",
+      "refs": [
+        "Acts 8:9"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Positively",
+        "ref": "Acts 5:36",
+        "words": "claiming to be somebody",
+        "means": "Theudas gave himself out to be some great person"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is tina, “someone.” Acts 8:9 has the same word of Simon, with megan, “great,” added.",
+        "strong": [
+          "G5100"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis: the word means some great person, as Acts 8:9 explains it. E. H. Plumptre (Ellicott) explains it as some great personage, and Adam Clarke as saying that he was a great personage. John Calvin reads “some great man” and says the copies that have only “somebody” carry the same sense.",
+      "limit": "Some Greek copies add the word “great” here too. The text the BSB follows does not have it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 5:36",
+          "at": "Tapeinosis, or Demeaning, p. 159",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/159/mode/1up",
+          "quote": "“Theudas, boasting himself to be somebody” (τινα) i.e., some great person; as is explained in Act 8:9.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 5:36",
+          "quote": "The description given by Gamaliel, saying that he was some one — i.e., some great personage",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 5:36",
+          "quote": "Boasting himself to be somebody - Λεγων ειναι τινα ἑαυτον, Saying that he was a great personage",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 5:36",
+          "quote": "That he was some great man. Some books have, Saying that he was somebody; yet both carry one sense.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2002,6 +2090,95 @@
           "quote": "He foretold Paul's bonds at Jerusalem, (1.) By a sign, as the prophets of old did ... this was designed both to confirm the prophecy (it was as sure to be done as if it were done already) and to affect those about him with it, because that which we see usually makes a greater impression upon us than that which we only hear of.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "acts-21-39-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Acts 21:39",
+      "strength": "widely agreed",
+      "short": "“No ordinary city” means a great one",
+      "about": "Paul tells the Roman commander that he is from Tarsus, “a citizen of no ordinary city.” The words only say what Tarsus was not, but they mean much more: it was a great and important city, well known for its learning.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Acts 21:39",
+        "words": "no ordinary city",
+        "means": "a great and important city, known for its learning"
+      },
+      "original": {
+        "note": "In Luke's Greek the city is ouk asēmou, “not insignificant.”",
+        "strong": [
+          "G0767"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis: the words mean a very important city, a famed seat of learning. Adam Clarke says Paul speaks of Tarsus as others did, who called it great and flourishing. E. H. Plumptre (Ellicott) takes the words as a boast, and a rightful one, for Tarsus had fame for its culture.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 21:39",
+          "at": "Tapeinosis, or Demeaning, p. 162",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/162/mode/1up",
+          "quote": "“A citizen of no mean city:” i.e., a very important city. Tarsus was celebrated as a distinguished seat of Greek Philosophy and Literature.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 21:39",
+          "quote": "Tarsus was a city of considerable importance, and in some measure a rival to Rome and Athens ... When St. Paul calls it no mean city, he speaks a language that was common to those who have had occasion to speak of Tarsus. Xenophon, Cyri Anabas. i., calls it, πολιν μεγαλην και ευδαιμονα, a great and flourishing city.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 21:39",
+          "quote": "A citizen of no mean city. — The boast was quite a legitimate one. In addition to all its fame for culture, the town of Tarsus bore on its coins the word METROPOLIS-AUTONOMOS (Independent).",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-22-18-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Acts 22:18",
+      "strength": "commonly held",
+      "short": "“Will not accept” may say less than it means",
+      "about": "The Lord tells Paul to leave Jerusalem, for the people there “will not accept your testimony about Me.” The words can be read as saying less than they mean: they would not only turn his message away, but try to kill him. Acts 9:29 says of an early visit there, “they tried to kill him.”",
+      "refs": [
+        "Acts 9:29"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Acts 22:18",
+        "words": "will not accept your testimony about Me",
+        "means": "they will reject and oppose his witness, and even seek to kill him"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis: they will not only reject the testimony and oppose it to the utmost, but will seek to kill Paul. Joseph Benson explains the words the same way: far from receiving it, they will rather attempt his destruction.",
+      "limit": "Others explain the words just as they stand: the people of Jerusalem would not listen to Paul, so his work there would be lost labour.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 22:18",
+          "at": "Tapeinosis, or Demeaning, p. 162",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/162/mode/1up",
+          "quote": "“Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me:” i.e., they will not only reject it, oppose it to the uttermost, but will seek to kill thee.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 22:18",
+          "quote": "Get thee quickly out of Jerusalem Because of the snares that will be laid for thee, and in order to preach where people will hear: for they will not In Jerusalem; receive thy testimony But, on the contrary, will rather attempt thy destruction.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

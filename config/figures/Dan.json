@@ -89,6 +89,43 @@
       ]
     },
     {
+      "id": "daniel-2-34-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Daniel 2:34",
+      "strength": "commonly held",
+      "short": "“Not by human hands” means by God's own power",
+      "about": "The words say only that no human hand cut out the stone. They mean more than they say: it was God's own doing. Daniel explains it when he says that “the God of heaven will set up a kingdom” (2:44).",
+      "refs": [
+        "Daniel 2:44"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "ref": "Daniel 2:34",
+        "words": "not by human hands",
+        "means": "by God's own power, with no human help"
+      },
+      "evidence": "Keil (Keil and Delitzsch) calls the words a litotes, another name for saying less to mean more: they stand for a higher, divine providence. Fausset (Jamieson, Fausset and Brown) finds them explained in 2:44, where the God of heaven sets up a kingdom, sets them against the image made by man's hands, and takes such words to mean heavenly.",
+      "limit": "One of the writers names the figure; the other gives the same sense, God's act and not man's, without naming it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 2:34",
+          "quote": "Without hands, without human help, is a litotes for: by a higher, a divine providence",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Daniel 2:34",
+          "quote": "without hands--explained in Dan 2:44 , \"The God of heaven shall set up a kingdom,\" as contrasted with the image which was made with hands of man. ... So \"not made with hands,\" that is, heavenly",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-3-15-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -335,6 +372,46 @@
           "quote": "Dan 5:19 . - a Severity (“Whom he would he slew ”). b Favour (“and whom he would he kept alive ”). b Favour (“and whom he would he set up ”). a Severity (“and whom he would he put down ”).",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-5-23-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Daniel 5:23",
+      "strength": "commonly held",
+      "short": "The king “failed to glorify” God: he dishonored Him",
+      "about": "Daniel tells King Belshazzar that he praised gods that cannot see or hear, but failed to glorify the God who holds his breath in His hand. The words say less than they mean: the king had not merely left God without praise, he had dishonored Him.",
+      "figure": {
+        "name": "Tapeinosis",
+        "ref": "Daniel 5:23",
+        "words": "you have failed to glorify the God",
+        "means": "Belshazzar had dishonored God, not merely left Him without praise"
+      },
+      "original": {
+        "note": "In Aramaic the words are a plain denial, “not” and “you have glorified”, where the BSB has “failed to glorify”.",
+        "strong": [
+          "H3809",
+          "H1922"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) sets the gods the king praised against the living God he had not honored, and calls the wording a litotes, a milder phrase for saying he had dishonored Him. H. Deane (Ellicott's Commentary) explains not glorified as dishonored.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 5:23",
+          "quote": "And to show the greatness of this sin, he points to the great contrast that there is between the gods formed of dead material and the living God, on whom depend the life and fortune of men. The former Belshazzar praised, the latter he had not honoured - a Litotes for had dishonoured.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Daniel 5:23",
+          "quote": "Not glorified — i.e. , dishonoured.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -680,6 +757,50 @@
           "quote": "bloody and unbloody sacrifice, the two chief parts of the service of sacrifice, represent the whole of worship by sacrifice.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "daniel-10-19-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Daniel 10:19",
+      "strength": "commonly held",
+      "short": "“Be strong” said twice to a man undone by fear",
+      "about": "The heavenly messenger tells Daniel twice, one after the other, to be strong. Saying it twice means “be very strong”. It can also show how much was needed to rouse him: his strength and breath had gone (verse 17), and one word would not have been enough.",
+      "refs": [
+        "Daniel 10:17"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Daniel 10:19",
+        "words": "Be strong now; be very strong!",
+        "means": "a call to be very strong, said twice to a man overcome with fear"
+      },
+      "original": {
+        "note": "In Hebrew the same command, from chazaq, to be strong, is given twice, joined by “and”. The BSB shows the force of the second with “very”.",
+        "strong": [
+          "H2388"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epizeuxis in Figures of Speech and explains the doubled command as a call to be very strong. John Calvin says the angel's repetition teaches how strong an effort was needed to rouse the prophet: had he been only a little afraid, one word would have been enough.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 10:19",
+          "at": "Epizeuxis, or Duplication, p. 197",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/197/mode/1up",
+          "quote": "“ Be strong , yea, be strong :” i.e. , be very strong.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Daniel 10:19",
+          "quote": "By this repetition, the angel teaches how strong an effort was required to arouse the Prophet; if he had been but slightly terrified, one word would have been enough to recover him. But as he was carried beyond himself, and all his senses had failed him, the angel inculcates twice the same exhortation to be strong.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

@@ -362,6 +362,41 @@
       ]
     },
     {
+      "id": "proverbs-2-9-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Proverbs 2:9",
+      "strength": "some interpreters",
+      "short": "“Every good path” sums up the list with no “and”",
+      "about": "Righteousness and justice and equity are joined by “and”. The last phrase, “every good path”, comes with no “and” before it. It breaks off the list and sums it up: in short, every path that is good.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Proverbs 2:9",
+        "words": "righteousness and justice and equity—every good path",
+        "means": "the last phrase, set down with no “and”, sums up the three things named before it"
+      },
+      "original": {
+        "note": "In Hebrew “and” stands before justice and before equity, but not before the words for “every good path”.",
+        "strong": [
+          "H4941",
+          "H4339",
+          "H3605",
+          "H4570"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) takes all four as things the reader will understand, and calls the fourth the summarizing asyndeton that breaks off the enumeration.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 2:9",
+          "quote": "J. H. Michaelis rightly interprets all these four conceptions as object-accusatives; the fourth is the summarizing asyndeton (cf. Psa 8:7 ) breaking off the enumeration",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-3-3-building",
       "kind": "parallelism",
       "form": "building",
@@ -2450,6 +2485,42 @@
       ]
     },
     {
+      "id": "proverbs-12-3-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Proverbs 12:3",
+      "strength": "commonly held",
+      "short": "“Cannot be established”: he will be overthrown",
+      "about": "The proverb says a man cannot be established through wickedness. That says less than it means: he will not only fail to stand firm, he will be overthrown and rooted up. The next line gives the opposite: “the righteous cannot be uprooted.”",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Proverbs 12:3",
+        "words": "cannot be established through wickedness",
+        "means": "he will be overthrown and rooted up"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis, stated negatively: the man will be overthrown. Matthew Poole explains it of any sinful course by which a man tries to make himself secure, and says the words imply that he will be rooted up.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 12:3",
+          "at": "Tapeinosis, or Demeaning, p. 161",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/161/mode/1up",
+          "quote": "“A man shall not be established by wickedness:” i.e., he shall be overthrown.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Proverbs 12:3",
+          "quote": "by any sinful courses by which he useth to secure or stablish himself; whereby he implies that he shall be rooted up.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/proverbs/12.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-12-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3724,6 +3795,42 @@
       ]
     },
     {
+      "id": "proverbs-17-21-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Proverbs 17:21",
+      "strength": "commonly held",
+      "short": "“Has no joy” means he has great sorrow",
+      "about": "The father of a fool “has no joy.” That says less than it means: he has plenty of sorrow. The first line of the proverb says so openly, for he fathers the fool “to his own grief.”",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Proverbs 17:21",
+        "words": "has no joy",
+        "means": "he has plenty of sorrow"
+      },
+      "evidence": "Bullinger lists the words under Tapeinosis, stated negatively: the father has plenty of sorrow. Matthew Poole says he has great cause of sorrow, since this and similar expressions imply the contrary of what they deny.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 17:21",
+          "at": "Tapeinosis, or Demeaning, p. 161",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/161/mode/1up",
+          "quote": "“The father of a fool hath no joy:” i.e., he hath plenty of sorrow.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Proverbs 17:21",
+          "quote": "Hath no joy, which parents usually have in the birth of a child, and especially of a son; but hath great cause of sorrow, the contrary being implied in this and such-like expressions",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/proverbs/17.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-18-4-building",
       "kind": "parallelism",
       "form": "building",
@@ -3763,6 +3870,42 @@
           "quote": "the words of a “man,” properly so called, are as deep waters which cannot be easily fathomed; they are a copious stream, which flows from a never failing source; they are a fountain of wisdom which is never exhausted.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-18-5-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Proverbs 18:5",
+      "strength": "commonly held",
+      "short": "“Not good” here means very hateful",
+      "about": "Showing partiality to the wicked “is not good,” the proverb says. That says less than it means: it is a most wicked and hateful thing. The next line sets another wrong beside it, depriving the innocent of justice.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Proverbs 18:5",
+        "words": "is not good",
+        "means": "it is a most wicked and hateful thing"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis, stated negatively: to do so is a very hateful thing in God's sight. Matthew Poole explains the words as meaning a most wicked and hateful thing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 18:5",
+          "at": "Tapeinosis, or Demeaning, p. 161",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/161/mode/1up",
+          "quote": "“It is not good to accept the person of the wicked,” i.e., it is a very hateful thing in God’s sight to do so.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Proverbs 18:5",
+          "quote": "It is not good, i.e. it is a most wicked and hateful thing.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/proverbs/18.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4111,6 +4254,40 @@
       ]
     },
     {
+      "id": "proverbs-20-14-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Proverbs 20:14",
+      "strength": "some interpreters",
+      "short": "“Worthless, worthless!” One word said twice",
+      "about": "The buyer says the same word twice: “Worthless, worthless!” Said twice it is stronger: the goods are very bad, worth nothing. It is a picture of how people bargain, for on the way out he gloats.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Proverbs 20:14",
+        "words": "Worthless, worthless",
+        "means": "very bad, worth nothing: the word is said twice for weight"
+      },
+      "original": {
+        "note": "In Hebrew the buyer says one short word twice, ra, ra: “bad, bad”.",
+        "strong": [
+          "H7451"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Epizeuxis: the Hebrew word said twice means very bad, or worth nothing, and he calls it a picture of Eastern bargaining.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 20:14",
+          "at": "Epizeuxis, or Duplication, p. 194",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/194/mode/1up",
+          "quote": "Heb. is רַע רַע (ra, ra), i.e., “very bad,” or “worth nothing.” What a picture of Eastern bargaining!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-21-2-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -4234,6 +4411,43 @@
           "quote": "“He that loveth (and therefore liveth in) pleasure shall be a poor man,” etc. He would not be poor unless he gratified his love of pleasure by spending his substance.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-22-5-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Proverbs 22:5",
+      "strength": "some interpreters",
+      "short": "Thorns and snares, with no “and” in Hebrew",
+      "about": "The proverb puts two dangers on the path of the perverse: thorns that wound, and snares that catch and hold. In Hebrew the two words stand side by side with no “and” between them; the BSB adds one. Whoever guards his soul stays far from both.",
+      "refs": [
+        "Habakkuk 3:11"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Proverbs 22:5",
+        "words": "Thorns and snares",
+        "means": "two dangers on the path, set down one after the other with no “and” in Hebrew"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with tsinnim pachim, “thorns, snares,” and no “and” joins them. In Habakkuk 3:11 the Hebrew sets “sun, moon” side by side in the same way (the BSB adds “and” there too).",
+        "strong": [
+          "H6791",
+          "H6341"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) translates the opening as thorns, snares, calls the placing together of the two words an asyndeton, which the Septuagint wiped out by adding its own “and”, and compares sun, moon in Habakkuk 3:11.",
+      "limit": "The figure is in the Hebrew wording; the BSB smooths it by adding “and.” It is a plain pairing of two words, and no special effect is claimed for it here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 22:5",
+          "quote": "Thorns, snares, are on the way of the crooked; ... the placing together of these two words (the lxx obliterating the asyndeton: τρίβολος καὶ παγίδες) follows the scheme שׁמשׁ ירח, Hab 3:11",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5035,6 +5249,44 @@
           "quote": "In this explanation רעהו is well referred back to לב: and (more than) the sweet advice of his friend. ... the construction is as when we say, in the German language: ... [nothing does more good to a heart than when a friend sympathizingly comforts it] ... In such cases the word \"Herz\" [heart] does not designate a distinct part of the person, but, synecdochically, it denotes the whole person.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-27-12-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Proverbs 27:12",
+      "strength": "some interpreters",
+      "short": "A proverb told with no “and” in Hebrew",
+      "about": "The prudent see danger and hide; the simple walk on and suffer for it. In Hebrew the proverb is seven words with no “and” among them, as if each were counted out to the hearer. The BSB adds its own. The Hebrew of Proverbs 22:3 tells the same proverb with “and” three times.",
+      "refs": [
+        "Proverbs 22:3"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Proverbs 27:12",
+        "words": "The prudent see danger and take cover; but the simple keep going and pay the penalty",
+        "means": "seven Hebrew words set down with no “and”, as if counted out one by one to the hearer"
+      },
+      "original": {
+        "note": "In Hebrew nothing joins the words here. Proverbs 22:3 has the same proverb with “and” before three of them: the words for hiding, for the simple and for being punished.",
+        "strong": [
+          "H5641",
+          "H6612",
+          "H6064"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) sets the verse beside Proverbs 22:3, where three of the words begin with “and”, and says the three asyndeta here make the proverb clumsy, as though it counted out its seven words one at a time to the hearer. He adds that verbs paired with “and”, and still more without it, show the acts falling at the same time.",
+      "limit": "The figure is in the Hebrew wording; the BSB smooths it by adding “and” twice and “but” once. The missing joins can also mark that the acts happen together.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 27:12",
+          "quote": "The simple pass on, suffer injury. = Pro 22:3 , where וּפתיים for פּתאים, ונסתּר for נסתּר, and ונענשׁוּ for נענשׁוּ; the three asyndeta make the proverb clumsy, as if it counted out its seven words separately to the hearer. ... The perfects united in pairs with, and yet more without, Vav, express the coincidence ... as to time.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

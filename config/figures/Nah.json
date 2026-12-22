@@ -1,6 +1,61 @@
 {
   "notes": [
     {
+      "id": "nahum-1-2-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Nahum 1:2",
+      "strength": "widely agreed",
+      "short": "God avenges: said three times over, to make it sure",
+      "about": "Nahum opens by saying three times that the LORD avenges. In Hebrew the same two words, “avenging” and God's name, stand twice in a row, then come a third time. Saying it over and over shows how great and how certain God's vengeance on His enemies is, and may give the opening its solemn weight.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Nahum 1:2",
+        "words": "avenging God; the LORD is avenging and full of wrath. The LORD takes vengeance",
+        "means": "God's vengeance, said three times over to show how great and how certain it is"
+      },
+      "original": {
+        "note": "In Hebrew the same verb, naqam, is used all three times, each time followed by the LORD's name, and the first two stand back to back. The BSB words them three ways: “avenging God”, “the LORD is avenging” and “The LORD takes vengeance”.",
+        "strong": [
+          "H5358",
+          "H3068"
+        ]
+      },
+      "evidence": "Keil (Keil and Delitzsch) says the threefold repetition strengthens the idea of the avenger. E. B. Pusey (Barnes' Notes): it shows how certain and how great the vengeance is. Fausset (Jamieson, Fausset and Brown): repeating God's name and His avenging gives the opening an awful solemnity. Calvin: the prophet confirms it three times so that Israel might be sure of it.",
+      "limit": "One of the writers also hears the Holy Trinity in the threefold wording. This note does not claim that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 1:2",
+          "quote": "The strengthening of the idea of nōqēm involved in the repetition of it three times (cf. Jer 7:4 ; Jer 22:29 ), is increased still further by the apposition",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Nahum 1:2",
+          "quote": "thrice it is said of Him that He is an Avenger. It shows both the certainty and greatness of the vengeance",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Nahum 1:2",
+          "quote": "The repetition of the incommunicable name JEHOVAH, and of His revenging, gives an awful solemnity to the introduction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Nahum 1:2",
+          "quote": "He calls him afterwards the avenger, and he repeats this three times, Jehovah avengeth, Jehovah avengeth and possesseth wrath, he will avenge. ... he confirms this three times, that the Israelites might feel assured that this calamity was seriously announced",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "nahum-1-8-building",
       "kind": "parallelism",
       "form": "building",
@@ -383,6 +438,41 @@
           "quote": "her war-chariots, stands synecdochically for the whole of the apparatus of war (Calvin).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "nahum-3-1-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Nahum 3:1",
+      "strength": "some interpreters",
+      "short": "“Full of lies, full of plunder”, with no “and”",
+      "about": "Nahum cries woe to Nineveh, the city of blood, and says what fills it: lies and plunder. No “and” joins the two charges. They are simply set down side by side, one after the other.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Nahum 3:1",
+        "words": "full of lies, full of plunder",
+        "means": "two charges against the city, lies and plunder, set side by side with no joining word"
+      },
+      "original": {
+        "note": "In Hebrew the two nouns, kachash (lying) and pereq (plunder), stand next to each other with no “and”, and the word for “full” comes once, after both.",
+        "strong": [
+          "H3585",
+          "H6563",
+          "H4392"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the two Hebrew nouns, kachash and pereq, are asyndeton, that is, set together with no joining word, and that both depend on the word for full. He takes the first as lying and deceit, and the second as murder, like a lion tearing its prey.",
+      "limit": "The writer names the figure but gives no reason for it, so none is given here. He also reads the second word as murder, where the BSB has “plunder”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 3:1",
+          "quote": "Cachash and pereq are asyndeton, and accusatives dependent upon מלאה. Cachash, lying and deceit ... Pereq, tearing in pieces for murder, - a figure taken from the lion, which tears its prey in pieces",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

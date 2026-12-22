@@ -1023,6 +1023,42 @@
       ]
     },
     {
+      "id": "habakkuk-3-10-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Habakkuk 3:10",
+      "strength": "some interpreters",
+      "short": "Mountains, torrents, deep: no “and” in Hebrew",
+      "about": "When God comes, the mountains quake, the torrents sweep by and the deep roars. In Hebrew these things are told in short clauses with no “and” to join them, which gives the picture more force.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Habakkuk 3:10",
+        "words": "The mountains saw You and quaked; torrents of water swept by. The deep roared with its voice and lifted its hands on high.",
+        "means": "what God's coming does to the mountains and the waters, told clause after clause with no joining word, to give the picture more force"
+      },
+      "original": {
+        "note": "In Hebrew the verse has no “and” at all: the verbs for saw, quaked, swept by, roared and lifted have nothing to join them. The BSB adds “and” before “quaked” and before “lifted”.",
+        "strong": [
+          "H7200",
+          "H2342",
+          "H5674",
+          "H5414",
+          "H5375"
+        ]
+      },
+      "evidence": "Keil (Keil and Delitzsch) says that leaving out the joining word before the clauses, and before the things named in them, heightens the force of the description.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 3:10",
+          "quote": "The force of the description is heightened by the omission of the copula before the clauses and the particular objects.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-3-13-building",
       "kind": "parallelism",
       "form": "building",
