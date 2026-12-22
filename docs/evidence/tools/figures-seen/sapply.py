@@ -233,6 +233,21 @@ def overlit(ref, tags):
     return lit > len(tags)
 
 
+def widened(ref, words):
+    """A figure that runs over a verse break ("... until He shows us mercy. / Have mercy
+    on us"): the place's verses with the next one, or the one before, when every marked
+    entry stands in just one of those verses and the added verse holds one. Else None."""
+    b, c, v1, v2 = W.parse(ref)
+    for a, z in ((v1, v2 + 1), (v1 - 1, v2)):
+        texts = {v: W.verse(b, c, v) for v in range(a, z + 1)} if a > 0 else {}
+        if not texts or any(x is None for x in texts.values()):
+            continue
+        holds = [[v for v in texts if w in texts[v][0]] for w in words]
+        if all(len(h) == 1 for h in holds) and {a, z} <= {h[0] for h in holds}:
+            return ref_name(b, c, a, z)
+    return None
+
+
 def order_key(r):
     b, c, v1, _ = W.parse(r['ref'])
     return (W.books.index(b), c, v1, r['id'])
@@ -251,11 +266,12 @@ def main():
     res = res.get('result', res)
     assert res['nn'] == nn, (res['nn'], nn)
     forms = {f['id']: f for f in json.load(open(f'{repo}/config/figure-forms.json', encoding='utf-8'))['forms']}
-    clean, judged, disputed = set(), {}, {}
+    clean, judged, disputed, agreed = set(), {}, {}, set()
     for b in res['results']:
         clean.update(b['clean'])
         for d in b['disputed']:
             disputed[d['i']] = d
+        agreed.update(b.get('agreed') or [])
         for j in b.get('judged') or []:
             judged[j['i']] = j
     seen_dir = f'{repo}/config/figures-seen'
@@ -298,6 +314,11 @@ def main():
                     original = []
                     counts['tags dropped'] += 1
                 counts['judge kept'] += 1
+        elif i in agreed:
+            how = 'both readers dropped it'
+            why = 'dropped on reading'
+            reasons.append(disputed[i]['a'].get('reason', ''))
+            counts['both dropped'] += 1
         elif i in disputed:
             why = 'held: no judgement'
         else:
@@ -313,7 +334,15 @@ def main():
         # a search sometimes cut a span just after a comma or a question mark
         words = [re.sub(r'^[\s,.;:!?—–\-”’)\]]+', '', w) for w in words]
         words = tidy(row['ref'], words)
-        r = {'id': id_for(row['ref'], form), 'form': form, 'ref': row['ref'], 'words': words}
+        ref = row['ref']
+        if why is None and i in judged:
+            b, c, v1, v2 = W.parse(ref)
+            if not all(any(w in W.verse(b, c, v)[0] for v in range(v1, v2 + 1)) for w in words):
+                ref = widened(ref, words) or ref
+                if ref != row['ref']:
+                    counts['reference widened'] += 1
+                    words = tidy(ref, words)
+        r = {'id': id_for(ref, form), 'form': form, 'ref': ref, 'words': words}
         if original:
             r['original'] = original
         r['methods'] = row['methods']
@@ -338,7 +367,7 @@ def main():
             x['why'] = reasons[0]
         h = hand[row.get('i0', i)]
         assert h['id'] == row['id']
-        changed = [k for k, a, b in (('form', h['form'], r['form']), ('words', h['words'], r['words']),
+        changed = [k for k, a, b in (('form', h['form'], r['form']), ('ref', h['ref'], r['ref']), ('words', h['words'], r['words']),
                                      ('original', h.get('original') or [], r.get('original') or [])) if a != b]
         if changed:
             x['changed'] = changed
@@ -376,8 +405,10 @@ def main():
     doc = {'_comment': [f'How each place of the catalogue\'s words-{nn}.jsonl was settled before it went in config/figures-seen/: '
                         'two readers read every place against its BSB verse, one asking whether the figure is plainly there '
                         'and one whether the marked words, form and tags are right; a place both passed is kept as handed over, '
-                        'and any place either questioned was read a third time and kept, changed or dropped. '
-                        'A new form stands only where a reader proposed it. Places not read are held, not listed. '
+                        'and any place either questioned was read a third time and kept, changed or dropped'
+                        + (', but for those both would drop and neither would move to another form, which are dropped. ' if agreed else '. ') +
+                        'A new form stands only where a reader proposed it. Places not read are held, not listed. ' +
+                        ('A figure the reading found running over a verse break has the verse beside it added to its reference. ' if counts['reference widened'] else '') +
                         'Stray punctuation before marked words is trimmed, and Strong\'s tags that light the article (G3588) '
                         'or the object marker (H0853), or number eight, the search\'s limit, are taken off as a stretch of words.'],
            'file': f'words-{nn}.jsonl', 'read': checked, 'run': run,
