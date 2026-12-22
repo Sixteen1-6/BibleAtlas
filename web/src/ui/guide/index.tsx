@@ -1,9 +1,10 @@
 // The first-visit guide: its starter, and the small "?" that brings it back.
 // The guide itself (Guide.tsx) is fetched only when it opens, so a returning
-// visitor downloads none of it.
+// visitor downloads none of it. stops.ts says what it covers.
 
 import { useEffect, useState } from 'preact/hooks';
 import type { Guide as GuideType } from './Guide';
+import type { Atlas } from '../../data/atlas';
 import { noticeOpen } from '../commentary/state';
 import * as S from '../../state';
 import './guide.css';
@@ -30,7 +31,7 @@ export function openGuide(): void {
 }
 
 /** Starts the guide on a first visit, and shows it while it is open. */
-export function GuideHost() {
+export function GuideHost({ a }: { a: Atlas }) {
   const [impl, setImpl] = useState<{ C: typeof GuideType } | null>(null);
   const open = S.guideOpen.value;
 
@@ -63,7 +64,7 @@ export function GuideHost() {
     opener = null;
     if (back?.isConnected) back.focus({ preventScroll: true });
   };
-  return <impl.C onClose={close} />;
+  return <impl.C a={a} onClose={close} />;
 }
 
 const HELP_ICON = (
@@ -77,9 +78,9 @@ const HELP_ICON = (
 /** In the header on a wide screen, in the "..." menu on a smaller one. */
 export function GuideButton() {
   return (
-    <button class="iconbtn themebtn guidebtn" onClick={openGuide} title="A short look around the map" aria-label="Show the guide">
+    <button class="iconbtn themebtn guidebtn" onClick={openGuide} title="A tour of everything the app can do" aria-label="Show me around">
       {HELP_ICON}
-      <span class="optlabel">Show the guide</span>
+      <span class="optlabel">Show me around</span>
     </button>
   );
 }

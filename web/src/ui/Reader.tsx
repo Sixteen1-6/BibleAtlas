@@ -59,7 +59,7 @@ export function Reader({ a }: { a: Atlas }) {
   // A chapter open for half a minute counts as read (data/reading.ts).
   useEffect(() => {
     const c = a.bookChapterStart[book] + chapter - 1;
-    const t = setTimeout(() => markRead(c), READ_AFTER_MS);
+    const t = setTimeout(() => S.guideOpen.peek() || markRead(c), READ_AFTER_MS);
     return () => clearTimeout(t);
   }, [a, book, chapter]);
 
