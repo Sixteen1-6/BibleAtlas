@@ -519,6 +519,46 @@
       ]
     },
     {
+      "id": "genesis-2-3-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Genesis 2:3",
+      "strength": "commonly held",
+      "short": "“Sanctified” can explain how the day was blessed",
+      "about": "God blessed the seventh day, and the verse at once adds that He sanctified it. The second word can be read as explaining the first: the blessing God gave the day was to set it apart for holy use. Read this way, the verse itself tells what it means for a day to be blessed.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Genesis 2:3",
+        "words": "sanctified",
+        "means": "can explain what the blessing was: God set the day apart for holy use"
+      },
+      "original": {
+        "note": "In Hebrew the word for “sanctified” means to set apart from what is common.",
+        "strong": [
+          "H6942"
+        ]
+      },
+      "evidence": "John Calvin says Moses added the second word at once to explain what he had said, and that the blessing is nothing else than a solemn consecration. James G. Murphy (Barnes' Notes) says the only good that can be bestowed on a portion of time is to dedicate it to a noble use, and that this consecration is the blessing conferred on the seventh day.",
+      "limit": "The two words can also be taken as two things God did for the day: He blessed it, and He set it apart as holy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 2:3",
+          "quote": "Moses, by adding the word sanctified, wished immediately to explain what he had said, and thus all ambiguity is removed, because the second word is exegetical of the former. For קדש ( kadesh ,) with the Hebrews, is to separate from the common number. ... that benediction is nothing else than a solemn consecration",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Genesis 2:3",
+          "quote": "The only good that can be bestowed on a portion of time is to dedicate it to a noble use, a special and pleasing enjoyment. ... he hallowed it or set it apart to a holy rest. This consecration is the blessing conferred on the seventh day.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-2-4-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -3185,6 +3225,40 @@
           "quote": "Noah removed the covering of the ark--probably only as much of it as would afford him a prospect of the earth around.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-8-21-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Genesis 8:21",
+      "strength": "commonly held",
+      "short": "The second “never again” explains the first",
+      "about": "The LORD promises never again to curse the ground because of man. Then He says it again more plainly: “never again will I destroy all living creatures.” The second promise explains the first. The curse He means is one that would destroy the world, as the flood had just done.",
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Genesis 8:21",
+        "words": "destroy all living creatures as I have done",
+        "means": "explains the curse He will not send again: a destruction of the world like the flood"
+      },
+      "evidence": "John Calvin says that God explains Himself a little afterwards: the later words do not speak of every kind of vengeance, but only of that which should destroy the world. James G. Murphy (Barnes' Notes) calls the closing sentence the same promise said again in a more explicit form: there will be no repetition of the deluge.",
+      "limit": "The promise is that the world will not be destroyed again as it was by the flood. It does not say that God will never punish sin in any other way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 8:21",
+          "quote": "the expression, ‘I will not curse,’ is to be but generally understood ... And he explains himself a little afterwards, saying, ‘I will not smite anymore every thing living.’ For in these words he does not allude to every kind of vengeance, but only to that which should destroy the world, and bring ruin both on mankind and the rest of animals",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Genesis 8:21",
+          "quote": "The closing sentence of this verse is a reiteration in a more explicit form of the same promise. \"Neither will I again smite all living as I have done.\" There will be no repetition of the deluge that had just overswept the land and destroyed the inhabitants.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -8830,6 +8904,35 @@
         }
       ],
       "limit": "This is one reading. The BSB fills the gap with “looked”; the Hebrew names only the amazement."
+    },
+    {
+      "id": "genesis-45-4-fuller-explaining",
+      "kind": "figure",
+      "form": "fuller-explaining",
+      "ref": "Genesis 45:4",
+      "strength": "some interpreters",
+      "short": "“Your brother” can explain which Joseph he is",
+      "about": "Joseph has already said “I am Joseph!” (Genesis 45:3), and his brothers could not answer him. Now he says it again and adds “your brother.” The added words can be read as explaining who he is: not another man of the same name, but the Joseph who is their own brother.",
+      "refs": [
+        "Genesis 45:3"
+      ],
+      "figure": {
+        "name": "Epexegesis, or fuller explaining",
+        "ref": "Genesis 45:4",
+        "words": "your brother",
+        "means": "can explain “I am Joseph”: not another man of that name, but the Joseph who is their brother"
+      },
+      "evidence": "Matthew Henry says that Joseph explains himself by adding that he is their brother, so that they might not suspect he was another man of the same name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 45:4",
+          "quote": "now he teaches them to call him by that: I am Joseph; nay, that they might not suspect it was another of the same name, he explains himself ... I am Joseph, your brother.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "genesis-45-10-exchange-of-accidence",
