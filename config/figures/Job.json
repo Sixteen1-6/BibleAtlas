@@ -575,6 +575,47 @@
       ]
     },
     {
+      "id": "job-3-25-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Job 3:25",
+      "strength": "commonly held",
+      "short": "“The thing I feared”: a fear that Job feared",
+      "about": "Job says that the thing he feared has overtaken him. In Hebrew one word stands here twice, as a noun and as its verb: he feared a fear, and it came upon him. The BSB gives the sense without doubling the word.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "Job 3:25",
+        "words": "the thing I feared",
+        "means": "in Hebrew, a fear that Job feared: the trouble he had dreaded, which has now come upon him"
+      },
+      "original": {
+        "note": "In Hebrew the noun pachad, fear, stands beside its own verb: literally, a fear I feared, and it came upon me.",
+        "strong": [
+          "H6343",
+          "H6342"
+        ]
+      },
+      "evidence": "Albert Barnes (Barnes’ Notes) gives the Hebrew as I feared a fear, and it came upon me, and takes it of Job’s dread that one blow would follow another. Adam Clarke gives it literally as the fear that I feared, or I feared a fear, and says Job had a dread of losing his family and his goods.",
+      "limit": "The writers differ on when Job felt this fear: in his prosperous days, or while the blows were falling one after another. They give the doubled word but do not explain its force.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Job 3:25",
+          "quote": "For the thing which I greatly feared - Margin, As in the Hebrew \"I feared a fear, and it came upon me.\" ... we instinctively feel that there may be a succession of blows that will remove all our comforts from us. Such seems to have been the apprehension of Job.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Job 3:25",
+          "quote": "Literally, the fear that I feared; or, I feared a fear, as in the margin. While I was in prosperity I thought adversity might come, and I had a dread of it. I feared the loss of my family and my property; and both have occurred.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-4-8-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -2958,6 +2999,36 @@
       ]
     },
     {
+      "id": "job-14-19-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Job 14:19",
+      "strength": "some interpreters",
+      "short": "A saying: “water wears away the stones”",
+      "about": "Job says that water wears away stones and torrents wash away the soil, and that God destroys a man’s hope in the same way. The words about water and stones can be read as a saying first found here that later passed into common use.",
+      "figure": {
+        "name": "Proverb",
+        "part": "Appear for the first time in Scripture",
+        "ref": "Job 14:19",
+        "words": "water wears away the stones",
+        "means": "even stones are worn away by water; Job says a man’s hope is destroyed in the same way"
+      },
+      "evidence": "E. W. Bullinger lists the words about the waters and the stones under Parœmia, or Proverb, among sayings that appear for the first time in Scripture and have since passed into general use as proverbial sayings. The likeness to a man’s hope is the verse’s own.",
+      "limit": "Only one writer cited here calls the words a proverb; the verse itself does not mark them as one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 14:19",
+          "at": "Parœmiœ which appear for the first time in Scripture, p. 761",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/761/mode/1up",
+          "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “The waters wear the stones.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-15-8-irony",
       "kind": "figure",
       "form": "irony",
@@ -5277,6 +5348,41 @@
           "on": "Job 28:13-14",
           "quote": "The depth saith, It is not in me , &c. Could the profound abysses of the sea speak, they would tell us they do not conceal this wisdom in their great depths. It is not to be found in any part of the land or sea, though a man should dig or dive ever so deep to find it",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-28-18-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Job 28:18",
+      "strength": "some interpreters",
+      "short": "A saying: wisdom is worth more than rubies",
+      "about": "Job names gold and precious stones one after another and says that none of them can equal wisdom: “the price of wisdom is beyond rubies.” The words can be read as a saying first found here that later passed into common use. Proverbs also sets wisdom above rubies.",
+      "refs": [
+        "Job 28:15-19",
+        "Proverbs 3:15",
+        "Proverbs 8:11"
+      ],
+      "figure": {
+        "name": "Proverb",
+        "part": "Appear for the first time in Scripture",
+        "ref": "Job 28:18",
+        "words": "the price of wisdom is beyond rubies",
+        "means": "wisdom is worth more than precious stones"
+      },
+      "evidence": "E. W. Bullinger lists the words about the price of wisdom under Parœmia, or Proverb, among sayings that appear for the first time in Scripture and have since passed into general use as proverbial sayings.",
+      "limit": "Only one writer cited here calls the words a proverb; the verse itself does not mark them as one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 28:18",
+          "at": "Parœmiœ which appear for the first time in Scripture, p. 761",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/761/mode/1up",
+          "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “The price of wisdom is above rubies.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

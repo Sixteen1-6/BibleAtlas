@@ -1,6 +1,95 @@
 {
   "notes": [
     {
+      "id": "numbers-3-32-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 3:32",
+      "strength": "some interpreters",
+      "short": "“Chief of the leaders”: one word, then its plural",
+      "about": "Eleazar is “chief of the leaders of the Levites”. In Hebrew “chief” and “leaders” are one word, first singular and then plural: “chief of chiefs”. Hebrew repeats a noun in this way to say the highest. The Gershonites, Kohathites and Merarites each have a leader here; Eleazar is over them all.",
+      "refs": [
+        "Numbers 3:24",
+        "Numbers 3:30",
+        "Numbers 3:35"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated in singular and genitive plural",
+        "ref": "Numbers 3:32",
+        "words": "chief of the leaders",
+        "means": "the highest of the Levite leaders; the noun is repeated in the plural to say so with force"
+      },
+      "original": {
+        "note": "In Hebrew the noun nasi, a chief or leader, comes twice, first singular and then plural: “chief of chiefs”.",
+        "strong": [
+          "H5387"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among nouns repeated in the genitive plural to express very emphatically the superlative degree, which he says Hebrew does not have: chief of the chief, which the King James Bible renders chief over the chief.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 3:32",
+          "at": "Polyptoton: Nouns repeated in different numbers, in singular and genitive plural, p. 283",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/283/mode/1up",
+          "quote": "A noun is repeated in the genitive plural in order to express very emphatically the superlative degree which does not exist in Hebrew. ... “ Chief of the chief. ” In A.V. ... : “chief over the chief.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-4-23-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 4:23",
+      "strength": "commonly held",
+      "short": "“To serve in the work”: verbs with their own nouns",
+      "about": "The Gershonites from thirty to fifty years old are counted, everyone who comes “to serve in the work”. In Hebrew two verbs stand here, each with a noun of its own root: to serve the service, to work the work. The pairs add weight to the duty. The first can also be read as the language of war.",
+      "refs": [
+        "Numbers 4:22"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Numbers 4:23",
+        "words": "to serve in the work",
+        "means": "to serve the service and work the work: the Levites' duty at the tent, said with great emphasis"
+      },
+      "original": {
+        "note": "In Hebrew the pairs are litzvo tzava, to serve the service (or, to war the warfare), and laavod avodah, to work the work.",
+        "strong": [
+          "H6633",
+          "H6635",
+          "H5647",
+          "H5656"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs used with their own nouns for great emphasis: to serve the service, to work the work. T. E. Espin and J. F. Thrupp (Barnes' Notes) give the first pair literally as to war the warfare, call the language military, and say the service of God is a sacred warfare.",
+      "limit": "The writers take the first pair differently: one as plain service, the others as the language of war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 4:23",
+          "at": "Polyptoton: Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "A verb and a cognate noun are used together, when great emphasis is placed upon the assertion or expression. ... “All that enter in to serve the service to work the work in the Tabernacle of the congregation.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Numbers 4:23",
+          "quote": "enter in to perform the service - literally, as in the margin, \"to war the warfare,\" or, as the same phrase in part is rendered, Num 4:3, \"enter into the host to do the work.\" The language is military. The service of God is a sacred warfare",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-5-2-type",
       "kind": "figure",
       "form": "type",
@@ -378,6 +467,49 @@
           "quote": "according to the laws of a poetical parallelism: The one thought that the ark of the covenant, with the cloud soaring above it, led the way and sheltered those who were marching, is divided into two clauses; in Num 10:33 only the ark of the covenant is mentioned as going in front of the Israelites, and in Num 10:34 only the cloud as a shelter over them",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "numbers-11-4-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 11:4",
+      "strength": "commonly held",
+      "short": "“A strong craving”: in Hebrew, “craved a craving”",
+      "about": "The rabble among Israel “had a strong craving” for other food. In Hebrew they “craved a craving”, a verb with a noun of its own root. The pair gives the words great emphasis. It may show that this was no mere wish for meat, but a desire that threw off self-control and went beyond all bounds.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Numbers 11:4",
+        "words": "had a strong craving",
+        "means": "their craving was very strong, and may have gone beyond all bounds"
+      },
+      "original": {
+        "note": "In Hebrew the verb avah, to crave, stands with the noun taavah, a craving, from the same root: they “craved a craving”.",
+        "strong": [
+          "H0183",
+          "H8378"
+        ]
+      },
+      "evidence": "Calvin says Moses writes that they lusted a lust to show that they abandoned all self-control and went beyond all bounds. Bullinger lists the verse under Polyptoton, among verbs used with their own nouns for great emphasis, and gives the Hebrew as lusted a lust.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 11:4",
+          "quote": "their disobedience displeased Him ... and then their intemperance and violent passion. For this reason Moses says that they “lusted a lust,” indicating that they abandoned all self-control, so as to go beyond all bounds.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 11:4",
+          "at": "Polyptoton: Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "A verb and a cognate noun are used together, when great emphasis is placed upon the assertion or expression. ... “And the mixt multitude that was among them fell a lusting.” Hebrew, lusted a lust",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -928,6 +1060,63 @@
           "quote": "They charge him with having done them a great deal of wrong in bringing them out of Egypt, invidiously calling that a land flowing with milk and honey ... Onions, and garlick, and fish, they had indeed plenty of in Egypt, but it never pretended to milk and honey; only they would thus banter the promise of Canaan.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "numbers-16-30-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Numbers 16:30",
+      "strength": "widely agreed",
+      "short": "“Something unprecedented”: a deed never done before",
+      "about": "Moses says the rebels' guilt will be plain if the LORD “brings about something unprecedented.” Behind these words the verb for create is joined with its own noun, a creation. The pair speaks of a wonder such as was never done before; here the earth would open and swallow them.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "Numbers 16:30",
+        "words": "brings about something unprecedented",
+        "means": "does a wonder such as had never been done or known before"
+      },
+      "original": {
+        "note": "In Hebrew the verb bara, to create, is joined with its own noun, beriah, a creation: “create a creation”.",
+        "strong": [
+          "H1254",
+          "H1278"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, a verb with its own noun, and explains the pair as doing something wonderful. Clarke gives the same literal words and explains them as a thing never done before; Keil (Keil and Delitzsch), as working an extraordinary miracle; C. J. Elliott (Ellicott's Commentary), as doing something unknown till then.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 16:30",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“But if the Lord make a new thing.” Hebrew, create a creation: i.e., do something wonderful.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Numbers 16:30",
+          "quote": "and if Jehovah should create a creation, i. e., do such a thing as was never done before.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 16:27-30",
+          "quote": "But if Jehovah create a creation (בריאה בּרא, i.e., work an extraordinary miracle), and the earth open its mouth and swallow them up",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 16:30",
+          "quote": "Literally, create a creation — i.e., do something hitherto unknown.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

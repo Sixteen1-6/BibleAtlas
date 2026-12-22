@@ -1110,6 +1110,103 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "james-5-13-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "James 5:13-14",
+      "strength": "some interpreters",
+      "short": "Suffering, cheerful, sick: three questions alike",
+      "about": "Three questions in a row begin alike, and each is answered at once with what to do. The one who suffers should pray, the cheerful one should sing praises, and the sick one should call the elders to pray over him. The repeated question sets prayer in trouble beside praise in gladness.",
+      "lines": [
+        {
+          "ref": "James 5:13",
+          "words": "Is any one of you suffering?",
+          "key": "Is any one"
+        },
+        {
+          "ref": "James 5:13",
+          "words": "Is anyone cheerful?",
+          "key": "Is anyone"
+        },
+        {
+          "ref": "James 5:14",
+          "words": "Is any one of you sick?",
+          "key": "Is any one"
+        }
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Anaphora, like sentence-beginnings. He points to the question “Is any?” (he counts it twice, but quotes all three questions with their answers), and says prayer and praise are contrasted here.",
+      "limit": "In Greek each question opens with its own verb and the word for “anyone” comes second, so the likeness there is in the shape of the questions, not in their first word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:13-14",
+          "at": "Anaphora, or Like Sentence-Beginnings, p. 205",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/205/mode/1up",
+          "quote": "Twice we have the question “ Is any? ” “ Is any among you afflicted? Let him pray. Is any merry? Let him sing psalms. Is any sick among you? Let him call,” etc. Here are contrasted prayer and praise",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-5-17-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "James 5:17",
+      "strength": "widely agreed",
+      "short": "“Prayed earnestly”: in Greek, prayed with prayer",
+      "about": "Where the BSB says that Elijah “prayed earnestly,” the Greek says that he prayed with prayer. The noun and the verb come from one root and stand side by side. It is a Hebrew way of speaking, and it means that he prayed fervently.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "a verb with its own noun",
+        "ref": "James 5:17",
+        "words": "prayed earnestly",
+        "means": "in Greek, he prayed with prayer: he prayed fervently and intensely"
+      },
+      "original": {
+        "note": "In Greek the noun proseuche, prayer, stands beside the verb proseuxato, he prayed.",
+        "strong": [
+          "G4335",
+          "G4336"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, among verbs joined to their own noun, and calls praying earnestly a beautiful rendering of the figure. Clarke, Barnes and Fausset (Jamieson, Fausset and Brown) each give the Greek as praying with prayer, and call it a Hebraism for praying fervently, earnestly or intensely.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:17",
+          "at": "Polyptoton, or Many Inflections, p. 279",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/279/mode/1up",
+          "quote": "“He prayed earnestly.” This is the beautiful rendering of the figure προσευχῇ προσηύξατο (proseuchee proseeuxato) with prayer he prayed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "James 5:17",
+          "quote": "He prayed with prayer; a Hebraism for, he prayed fervently.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "James 5:17",
+          "quote": "And he prayed earnestly - Greek, \"He prayed with prayer\" - a Hebraism, to denote that he prayed earnestly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "James 5:17",
+          "quote": "prayed earnestly--literally, \"prayed with prayer\": Hebraism for prayed intensely.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     }
   ]
 }
