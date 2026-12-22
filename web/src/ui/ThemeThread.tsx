@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { signal } from '@preact/signals';
 import type { ComponentChildren } from 'preact';
-import { type Atlas, type Theme, label, rangeLabel } from '../data/atlas';
+import { type Atlas, type Theme, label, needRoots, rangeLabel } from '../data/atlas';
 import { type BridgeTable, loadBridges } from '../data/bridges';
 import { type RelatedWord, type RelatedWordIn, type ThemeLevel, inTheme, linksBetween, relatedThemes, relatedWordsIn, shownAt, themesThroughLinks, verseThemes, viaName, whereItFits } from '../data/themes';
 import { ALL_VOTES, THREAD_VOTES, type Thread, linksWithinRows, themeLinkCount, themeThread, themeVerses } from '../data/thread';
@@ -38,6 +38,10 @@ export async function lightTheme(a: Atlas, id: string, mode: Mode = 'thread', op
   S.theme.value = id;
   S.path.value = null;
   S.selected.value = keep;
+  if (!S.rootsReady.peek()) {
+    await needRoots(a);
+    if (gen !== generation || S.theme.peek() !== id) return;
+  }
   const verses = themeVerses(a, th);
   S.marks.value = { verses, label: `theme:${id}` };
   const thread = themeThread(a, th);

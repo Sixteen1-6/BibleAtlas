@@ -18,7 +18,8 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for 14 last wordplay notes for Layers (from layers-wordplay-finds), or a later merge:
+#   expect the merge of #202, faster loading (from claude/project-thread-l74fnh), or a later merge; before it,
+#   7aafc4e, which is the merge of the PR for 14 last wordplay notes for Layers (from layers-wordplay-finds), or a later merge:
 #   git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #209 (cited hand-off
 #   40, from layers-figures-h40), #208 (cited hand-off 39, from layers-figures-h39) and #207 (cited hand-off 38,
 #   from layers-figures-h38), 423c04c (the merge of #206, cited hand-off 37), 519f6e8 (#205, cited hand-off 36),
@@ -47,7 +48,8 @@ gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id that PR's Pages run prints (a local build of layers-wordplay-finds with layers-figures-h40 on
+#   expect the id that #202's Pages run prints (a local build of claude/project-thread-l74fnh on 7aafc4e gave
+#   "f836dbfd6205", "15776 checks passed"); before it, the id the Pages run of 7aafc4e prints (a local build of layers-wordplay-finds with layers-figures-h40 on
 #   423c04c gave "8445eac683fa", "9612 checks passed"); before it, the ids the Pages runs of #209, #208, #207, #206,
 #   #205, #204, #203, #201, #200, #199, #198, #197, #196, #195, #194, #193, #192, #191, #186, #190, #189, #188,
 #   #187, #185, #184, #183, #180, #179, #178, #177, #176, #175, #174, #173, #172, #171, #170, #169, #168, #167,
@@ -77,7 +79,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (14 last wordplay notes for Layers, `8445eac683fa` by a local build of `layers-wordplay-finds` with `layers-figures-h40` on `423c04c`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (#202, faster loading, `f836dbfd6205` by a local build of `claude/project-thread-l74fnh` on `7aafc4e`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -99,6 +101,15 @@ Terms used throughout:
 - **Ask** means "Ask the Bible".
 
 ## 0. State on 2026-12-22
+
+**The whole site loads faster (from `claude/project-thread-l74fnh`, after `7aafc4e`).** Shubhanshu, 2026-12-22: "also make sure the loading of everyhting happens fast", "like the notes and stuff etc." The site fetched whole books, every passage's notes and the search index before they were needed. Now:
+- **Chapter files.** `shards.rs` (new) cuts the built files into one small file a chapter: `text/<Book>/<ch>.json`, `layers/<Book>.<ch>.json`, `extras/{figures,figures-seen,customs,peshitta}/ch/<Book>.<ch>.json`, `extras/notes/<Book>/<k>.json` (32 notes a file) and `dict/<id>/<two letters>.json`. The lexicon is cut into files of 100 words, not 500. The whole files are still written, for `verify`, the scripts and the MCP; the pages do not fetch them. `shards::verify` checks that the pieces hold everything the whole files do.
+- **The map's data in three parts.** `packed.rs` (new) writes `start.bin` (what the first screen and the path engine need), `roots.bin` (word study and themes) and `english.bin` (search). `loadAtlas()` fetches all three unless told not to; the map page brings the last two after the first chapter shows (`rootsReady` in `state.ts`).
+- **`meta.json` is small.** The checksum list moved to `files.json`, which only the Sources tab and the checks read.
+- **Panels are fetched before the tap.** An extra's `warm()` names what its panel needs; `VerseExtras.tsx` fetches it once the line has shown for a moment. Not before the reader's first move, not with the browser's data saver on, and commentary only for a reader who has finished the notice.
+- **The page asks early.** The `early-loads` plugin in `vite.config.ts` puts the first files' addresses in the page's head.
+
+Ask's own files are unchanged. Measured at 390x844 on a slow connection (1.6 Mbps, 150 ms), with no service worker, against `1c2267a`: first verses 31.4 s to 8.5 s (5.9 MB to 1.4 MB); the Layers notes after a jump to Isaiah 53:5, 26.6 s to 0.4 s; Psalm 22:1's study note at Deep, 1.0 s to 0.1 s; /sky/ 25.2 s to 11.9 s. One thing costs more: a search made within seconds of opening may wait up to about 4 s there for its index, which the first screen used to wait for.
 
 **Bookends and refrains show only where their words are (#195, from `claude/project-thread-ksfbp6`, after #194).** Shubhanshu, 2026-12-22: "why does every verse on [Ecclesiastes] have the bookends literary device". At Deep, a structure ("How it is built") and cited parallel lines ("How it is written") used to sit under every verse of their passage. Each now sits only under the verses its quoted words are in: Ecclesiastes' bookends at 1:2 and 12:8. The 34 structures go from 3,068 verses to 151, and 113 of the 794 parallelism notes narrow. The two sides of a foil or an echo, figures of speech (a parable, say) and contrasts still show on their whole range. A note's `r` is still the whole passage, which the map outlines; `at` in `extras/structure/<Book>.json` is where it shows. The rule is in `extra_structure.rs`, and in `sits_on` in `extra_figures.rs` with its twin `sitsOn` in `web/src/ui/extras/figures/model.ts`; change those two together.
 

@@ -8,7 +8,7 @@ import { featuredThemes, shownAt, themeCount, themeGroups } from '../data/themes
 import { WhyLinked } from './WhyLinked';
 import { atLeast } from '../depth';
 import * as S from '../state';
-import { Distribution, Provenance, RootChip, Snippet, sharedRoots, useVerseRow } from './common';
+import { useFiles, Distribution, Provenance, RootChip, Snippet, sharedRoots, useVerseRow } from './common';
 import { themeVerses } from '../data/thread';
 import { MiniSky, warmThemes } from './ThemeSky';
 import { Few, OftenLinked, PreviewRow, SeptuagintPairs, ThemeJourney, closeTheme, lightTheme, themeLevel } from './ThemeThread';
@@ -158,7 +158,7 @@ function WordsTraced({ a, theme, verses }: { a: Atlas; theme: Theme; verses: Uin
 
 /** Deep: where the theme is defined and what it was resolved against. */
 function ThemeSource({ a }: { a: Atlas }) {
-  const file = a.meta.files['themes.json'];
+  const file = useFiles(a)?.files['themes.json'];
   const step = a.meta.sources.find((s) => s.id === 'tahot');
   return (
     <p class="tj-why tj-source">

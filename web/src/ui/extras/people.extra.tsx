@@ -50,5 +50,6 @@ export default defineExtra<Data>({
     while (shown < names.length && line(shown + 1).length <= MAX) shown++;
     return line(shown);
   },
+  warm: () => [loadPanel],
   Panel,
 });

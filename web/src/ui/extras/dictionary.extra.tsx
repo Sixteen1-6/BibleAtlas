@@ -65,6 +65,7 @@ export default defineExtra<Data>({
     if (shown === 0) return `${LEAD}: ${all.length === 1 ? 'one entry' : `${all.length} entries`}`;
     return line(shown);
   },
+  warm: () => [loadPanel],
   Panel,
   commentary: true,
   closed(verse, d, a) {

@@ -119,11 +119,17 @@ data/raw/  OpenBible.info cross-references, BSB, STEPBible TAHOT, TAGNT, TBESH, 
       v
 web/public/data/
       atlas.bin        binary container: graph, PageRank, word index, search index (8.4 MB)
-      text/<Book>.json per-book English and original words, loaded on demand
+      start.bin, roots.bin, english.bin
+                       what the browser needs of atlas.bin, packed smaller: the map's, the word study's and search's parts
+      text/<Book>/     English and original words, one file a chapter, loaded on demand
+      layers/, extras/<id>/ch/, extras/notes/<Book>/
+                       notes and panels' data, one small file for each chapter or stretch of notes
+      <file>.json      the same as whole books and whole sets, for the checks and the MCP server; the pages do not fetch them
       lex/<n>.json     lexicon definitions, loaded on demand
       shelf.json       the Sources shelf: every work the app uses or cites, its license, where to read or find it
       dict/<id>/       Easton's and Smith's Bible Dictionaries, one file per letter, loaded on demand
-      meta.json        counts, sources, commits, checksums of every file
+      meta.json        counts, sources and commits, read first on every visit
+      files.json       the checksum of every file
       |  atlas verify: 192 checks
       v
 web/  Preact + TypeScript
@@ -139,7 +145,7 @@ The data is stored like a code-intelligence index. Every verse has a dense integ
 - An inverted index maps each root to every place it occurs, so "find every use of this word" is also an array slice, like "find references" in an editor.
 - English search uses the same kind of index over BSB words.
 
-`atlas.bin` is a container of named, 8-byte-aligned typed arrays (`crates/atlas-core/src/container.rs`). The browser maps each section straight onto a typed array over the downloaded buffer, so nothing is parsed at load. The Rust engine reads the same file, so build time and run time cannot drift apart.
+`atlas.bin` is a container of named, 8-byte-aligned typed arrays (`crates/atlas-core/src/container.rs`). The Rust engine reads it as it is. The browser gets the same arrays in three smaller packed files (`crates/atlas-cli/src/packed.rs`), so a visit downloads only the parts its first screen needs; `atlas verify` unpacks them and checks that they equal `atlas.bin`.
 
 ### Crates
 
@@ -184,7 +190,7 @@ cargo run --release -p atlas-cli -- themes-review --group nature
 
 `atlas build` refuses to run if any source file no longer matches its recorded SHA-256. `atlas verify` then checks the output, including:
 
-- every output file matches the checksum in `meta.json`
+- every output file matches the checksum in `files.json`
 - 31,102 verses, 1,189 chapters, every cross-reference points at a real verse
 - every root index points at a word that really has that root (sampled)
 - Genesis 1:1 begins בראשית and has 7 Hebrew words; John 3:16 begins Οὕτως; John 1:1 uses λόγος three times

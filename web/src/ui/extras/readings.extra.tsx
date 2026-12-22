@@ -32,5 +32,6 @@ export default defineExtra<Data>({
     const l = d.get(verse);
     return l ? lineOf(l) : null;
   },
+  warm: () => [loadPanel, 'extras/readings/notes.json'],
   Panel,
 });

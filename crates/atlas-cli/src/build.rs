@@ -3,8 +3,9 @@
 //! Outputs (all under `--out`, default `web/public/data`):
 //! - `atlas.bin`: binary container with versification, cross-reference CSR,
 //!   PageRank, book-to-book flows, root postings and the English index
-//! - `meta.json`: books, counts, sources with commits and checksums, checksums
-//!   of every output file, build id
+//! - `meta.json`: books, counts, sources with commits, build id
+//! - `files.json`: checksums of every output file and every source file
+//! - the small files a page reads, cut from the others last (see `shards.rs`)
 //! - `lemmas.json`: one row per Hebrew/Aramaic/Greek root (column-oriented)
 //! - `words.json`: sorted English vocabulary for search
 //! - `themes.json`: themes from `config/themes.json` resolved to root indices,
@@ -37,7 +38,7 @@ use std::fs;
 use std::path::Path;
 use std::time::Instant;
 
-pub const LEX_SHARD: usize = 500;
+pub const LEX_SHARD: usize = 100;
 pub const PAGERANK_DAMPING: f32 = 0.85;
 pub const PAGERANK_ITERATIONS: u32 = 40;
 
@@ -496,6 +497,8 @@ pub fn run(root: &Path, raw: &Path, out: &Path) -> Result<(), String> {
     }
     write(out, "lxx.json", crate::lxx::emit(lemmas.iter().map(|l| crate::lxx::Root { key: &l.key, word: &l.word, gloss: &l.gloss, lang: l.lang, kind: l.lex.as_ref().map_or("", |e| e.morph.as_str()), count: l.count }), &lex, &words, &vz).as_bytes(), &mut files)?;
 
+    for (rel, bytes) in crate::shards::build(out, &vz)? { write(out, &rel, &bytes, &mut files)?; }
+
     // Build id: hash of every output's hash, so identical inputs give an identical id.
     let digest: String = files.values().map(|f| f["sha256"].as_str().unwrap().to_string()).collect();
     let build_id = sha256_bytes(digest.as_bytes())[..12].to_string();
@@ -519,14 +522,20 @@ pub fn run(root: &Path, raw: &Path, out: &Path) -> Result<(), String> {
         .sources
         .iter()
         .map(|s| {
-            let locked = inputs.lock.sources.iter().find(|l| l.id == s.id).unwrap();
             json!({
                 "id": s.id, "title": s.title, "provides": s.provides, "license": s.license,
                 "attribution": s.attribution, "homepage": s.homepage, "repo": s.repo, "commit": s.commit,
                 "note": s.note,
-                "files": locked.files.values().map(|f| json!({ "path": f.path, "sha256": f.sha256, "bytes": f.bytes })).collect::<Vec<_>>(),
             })
         })
+        .collect();
+    // The checksums are nine tenths of what meta.json used to be, and every
+    // visit waits for meta.json, so they have a file of their own.
+    let source_files: BTreeMap<&str, Vec<Value>> = inputs
+        .lock
+        .sources
+        .iter()
+        .map(|l| (l.id.as_str(), l.files.values().map(|f| json!({ "path": f.path, "sha256": f.sha256, "bytes": f.bytes })).collect()))
         .collect();
     let sections: Vec<Value> = atlas_core::Container::parse(&bin)
         .unwrap()
@@ -553,19 +562,19 @@ pub fn run(root: &Path, raw: &Path, out: &Path) -> Result<(), String> {
         "books": books_json,
         "sources": sources_json,
         "sections": sections,
-        "files": files,
     });
     if let Some(m) = meta.as_object_mut() {
         for (k, v) in themes.meta {
             m.insert(k.to_string(), v);
         }
     }
-    fs::write(out.join("meta.json"), serde_json::to_string_pretty(&meta).unwrap()).map_err(|e| e.to_string())?;
+    fs::write(out.join("meta.json"), meta.to_string()).map_err(|e| e.to_string())?;
+    fs::write(out.join("files.json"), json!({ "files": files, "sources": source_files }).to_string()).map_err(|e| e.to_string())?;
 
     let total_bytes: u64 = files.values().map(|f| f["bytes"].as_u64().unwrap()).sum();
     eprintln!(
         "wrote {} files ({:.1} MB) to {} in {:.1}s; build {}",
-        files.len() + 1,
+        files.len() + 2,
         total_bytes as f64 / 1e6,
         out.display(),
         t0.elapsed().as_secs_f64(),

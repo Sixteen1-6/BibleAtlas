@@ -36,6 +36,8 @@ mod extra_voices;
 mod lexhtml;
 mod extra_wordplay;
 mod loaded;
+mod packed;
+mod shards;
 mod extra_hard_verses;
 mod extra_figures;
 mod extra_customs;

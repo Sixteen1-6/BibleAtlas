@@ -45,8 +45,9 @@ export class Engine {
       this.fail(`The path engine stopped working${e.message ? ` (${e.message})` : ''}.`);
     };
     this.worker.onmessageerror = () => this.fail('The path engine sent a reply the page could not read.');
-    // The page has already downloaded this atlas.bin (its typed arrays are views
-    // over the whole file), so hand the worker a copy rather than fetch it twice.
+    // The page has already downloaded all the engine reads (start.bin, unpacked:
+    // its typed arrays are views over the whole container), so hand the worker a
+    // copy rather than have it fetch atlas.bin.
     // A copy, because the page keeps using its own.
     const a = S.atlas.peek();
     const whole = a && binUrl === `${DATA_BASE}atlas.bin?${a.version}` ? a.xOff.buffer : null;

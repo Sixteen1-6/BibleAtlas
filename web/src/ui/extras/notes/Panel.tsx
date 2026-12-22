@@ -6,13 +6,12 @@
 
 import '../notes.css';
 import type { ComponentChildren } from 'preact';
-import { locate } from '../../../data/atlas';
 import { CommentaryFoot } from '../../commentary/Gate';
-import { retryFailed, useJson } from '../data';
+import { retryFailed, useJsonAll } from '../data';
 import { Facts, Lead, SourceNote, refName, verseHash } from '../kit';
 import { levelAtLeast } from '../level';
 import type { PanelProps, VerseRef } from '../types';
-import { type Block, type BookFile, type Data, type Hit, type Run, SOURCE, hits, nameFrom } from './model';
+import { type Block, type Data, type Hit, type Note, type Run, SOURCE, filesFor, hits, nameFrom, noteIn } from './model';
 import { NotLoaded } from '../lazy';
 
 function Runs({ runs, a, navigate }: { runs: Run[]; a: PanelProps<Data>['a']; navigate: (v: VerseRef) => void }) {
@@ -74,8 +73,8 @@ function Body({ blocks, a, navigate }: { blocks: Block[]; a: PanelProps<Data>['a
 }
 
 export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
-  const book = a.books[locate(a, verse).book];
-  const file = useJson<BookFile>(a, `extras/notes/${book.osis}.json`);
+  const files = filesFor(data, verse);
+  const file = useJsonAll<Note[]>(a, files);
   const h = hits(data, verse);
   const study = levelAtLeast('study');
   const deep = levelAtLeast('deep');
@@ -83,7 +82,7 @@ export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
   const where = refName(a, verse);
 
   const note = (x: Hit, heading: ComponentChildren) => {
-    const n = file?.notes[x.i];
+    const n = file ? noteIn(files, file, x.i) : undefined;
     return (
       <article key={x.i} class="x-notes-note" aria-label={`Study note on ${refName(a, x.from, x.to)}`}>
         {heading}
@@ -100,7 +99,7 @@ export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
   ));
 
   if (file === null) return <NotLoaded again={retryFailed} what="These notes" />;
-  const ids = [...h.own, ...h.wide].map((x) => file?.notes[x.i]?.id).filter(Boolean);
+  const ids = [...h.own, ...h.wide].map((x) => (file ? noteIn(files, file, x.i)?.id : undefined)).filter(Boolean);
   return (
     <>
       <Lead>

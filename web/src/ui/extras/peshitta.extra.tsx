@@ -49,5 +49,6 @@ export default defineExtra<Data>({
     if (k === LATER) return 'Syriac (a later version): an Aramaic translation from the Greek';
     return null;
   },
+  warm: () => [loadPanel],
   Panel,
 });

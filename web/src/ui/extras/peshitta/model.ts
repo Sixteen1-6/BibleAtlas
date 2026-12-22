@@ -1,7 +1,7 @@
 // The data behind the Syriac extra, as crates/atlas-cli/src/extra_peshitta.rs
 // writes it, and the lookup the line makes over it.
 
-import type { Atlas } from '../../../data/atlas';
+import { type Atlas, locate } from '../../../data/atlas';
 import { loadJson } from '../data';
 import type { VerseRef } from '../types';
 
@@ -14,10 +14,10 @@ interface IndexFile {
   later: [number, number][];
 }
 
-/** web/public/data/extras/peshitta/<Book>.json, loaded when the panel opens. */
+/** web/public/data/extras/peshitta/ch/<Book>.<chapter>.json, loaded when the panel opens. */
 export interface BookFile {
   format: number;
-  /** The book's first verse: index i in syc and rom is verse first + i. */
+  /** The chapter's first verse: index i in syc and rom is verse first + i. */
   first: number;
   /** The Syriac of each verse, with its vowel points ("" where there is none). */
   syc: string[];
@@ -57,7 +57,13 @@ export async function load(a: Atlas): Promise<Data> {
   return { kind };
 }
 
-/** The verse's slot in its book file, or -1. */
+/** The file that holds a verse's chapter. */
+export function fileFor(a: Atlas, verse: VerseRef): string {
+  const l = locate(a, verse);
+  return `extras/peshitta/ch/${a.books[l.book].osis}.${l.chapter}.json`;
+}
+
+/** The verse's slot in its chapter's file, or -1. */
 export function slot(file: BookFile, verse: VerseRef): number {
   const i = verse - file.first;
   return i >= 0 && i < file.syc.length ? i : -1;

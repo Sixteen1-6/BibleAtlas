@@ -13,7 +13,7 @@
 // time one of its verses is shown at Deep.
 
 import { type Signal, signal } from '@preact/signals';
-import type { Atlas } from '../../../data/atlas';
+import { type Atlas, locate } from '../../../data/atlas';
 import * as S from '../../../state';
 import { loadJson } from '../data';
 import type { Form } from '../figures/model';
@@ -80,8 +80,8 @@ function bits(d: Data, verse: VerseRef): number {
 
 function fileOf(d: Data, verse: VerseRef): string | null {
   if (!bits(d, verse)) return null;
-  const b = d.a.books[d.a.verseBook[verse]];
-  return b ? `extras/figures-seen/${b.osis}.json` : null;
+  const l = locate(d.a, verse);
+  return `extras/figures-seen/ch/${d.a.books[l.book].osis}.${l.chapter}.json`;
 }
 
 const failedAt = new Map<string, number>();

@@ -1441,7 +1441,7 @@ const root = document.getElementById('sky')!;
 const note = document.getElementById('sky-loading');
 loadAtlas((msg) => {
   if (note) note.textContent = `${msg}…`;
-})
+}, { english: false })
   .then(async (a) => {
     if (note) note.textContent = 'Gathering the people, places, themes, events and words…';
     const nouns = await loadNouns(a);
