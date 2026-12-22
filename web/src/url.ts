@@ -107,6 +107,8 @@ export function pathFromHash(a: Atlas): [number, number] | null {
 /** Keep the address bar in sync, adding a history entry only for a step (S.step). */
 export function syncHash(a: Atlas): () => void {
   return effect(() => {
+    // The tour shows other places; the address stays on the reader's own.
+    if (S.guideOpen.value) return;
     const h = new URLSearchParams();
     const sel = S.selected.value;
     if (sel !== null) h.set('v', osis(a, sel));

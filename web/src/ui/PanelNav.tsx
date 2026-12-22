@@ -43,6 +43,8 @@ function placeNow(): string {
 }
 
 function keep(): void {
+  // The guide shows pages of its own; they are not places the reader went.
+  if (S.guideOpen.peek()) return;
   const p = placeNow();
   const { list, at } = places.peek();
   if (!p || list[at] === p) return;

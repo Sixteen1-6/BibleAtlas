@@ -231,7 +231,7 @@ function EveryForm({ a, r, fm, here, hereCode, hereGloss, total }: { a: Atlas; r
         ) : (
           <>Its spelling changes with how it is used in a sentence, so it appears in {n} forms, all counted above.</>
         )}{' '}
-        <button class="godeeper" onClick={() => setOpen(true)}>
+        <button class="godeeper seeforms" onClick={() => setOpen(true)}>
           See every form ›
         </button>
       </p>

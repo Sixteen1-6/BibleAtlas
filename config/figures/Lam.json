@@ -1,6 +1,56 @@
 {
   "notes": [
     {
+      "id": "lamentations-1-1-acrostic",
+      "kind": "figure",
+      "form": "acrostic",
+      "ref": "Lamentations 1:1",
+      "strength": "widely agreed",
+      "short": "The first lament runs through the alphabet",
+      "about": "In Hebrew the 22 verses of this lament begin with the 22 letters of the alphabet in order, from aleph in verse 1 to tav in verse 22. No letter is out of place, as two are in each of chapters 2, 3 and 4. The pattern can be read as a help to memory, so that the lament could be learned by heart.",
+      "figure": {
+        "name": "Acrostic",
+        "ref": "Lamentations 1:1",
+        "words": "How lonely lies the city",
+        "means": "In Hebrew this verse begins with aleph, the first letter, and the verses after it run through the alphabet to tav in verse 22."
+      },
+      "evidence": "E. W. Bullinger lists the chapter as an acrostic: 22 verses, each with the next letter. Matthew Henry, introducing the book, says all but chapter 5 follow the alphabet, calls it a help to memory, and notes two letters swapped in chapters 2 to 4. John Calvin, on 3:2, says chapters 1 and 2 follow it, with one swap in the second. E. H. Plumptre (Ellicott) calls chapters 1 to 3 alphabetic.",
+      "limit": "Verse 7 has four lines in Hebrew where the other verses have three. Chapter 5 also has 22 verses but does not follow the alphabet.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:1-22",
+          "at": "Acrostichion, p. 185",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/185/mode/1up",
+          "quote": "Lam 1:1-22 is an acrostic chapter. It consists of 22 verses, each of which commences with a successive letter of the alphabet, and each consists of three lines, except verse 7 ( ז , Zayin ) which contains four lines.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 1-5",
+          "quote": "it is not only poetical, but alphabetical, all except the 5th chapter, as some of David's psalms are; each verse begins with a several letter in the order of the Hebrew alphabet, the first aleph, the second beth, &c. ... which was a help to memory (it being designed that these mournful ditties should be got by heart) ... in the 2nd, 3rd, and 4th chapters, the letter pe is put before ain",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:2",
+          "quote": "The letters of the alphabet are tripled in this chapter, which I had omitted to mention. In the first two chapters each verse begins with the successive letters of the alphabet, except that in the last chapter there is one instance of inversion",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 3",
+          "quote": "The elegy which is contained in this chapter is alphabetic in its structure, like the two that precede it",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-1-antithesis",
       "kind": "figure",
       "form": "antithesis",

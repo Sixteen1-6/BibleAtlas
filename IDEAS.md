@@ -26,7 +26,7 @@ Roughly in order of how much they would add for how much work. Each one builds o
 
 **Compare translations side by side.** BSB next to ESV (through the API, one chapter at a time) with the Hebrew or Greek underneath, highlighting words the two translations render differently.
 
-**Audio.** The BSB has public-domain audio recordings. Play a chapter and highlight the current verse on the map as it reads.
+**Audio.** A reader can already add a recording they have ("Your own audio"), and the verse being read lights up in the chapter. Later: a voice for everyone, which Shubhanshu will choose, and the current verse lit on the map as it reads.
 
 ## Engineering
 

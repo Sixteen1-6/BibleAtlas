@@ -23,6 +23,8 @@ import { ShareDialog, shareOpen } from './ui/ShareDialog';
 import { WordStudy } from './ui/WordStudy';
 import { retry } from './data/fetch';
 import { GuideButton, GuideHost } from './ui/guide';
+import { OwnAudioButton, OwnAudioHost } from './ui/own-audio';
+import { full as playerOpen, windowOpen as ownAudioOpen } from './ui/own-audio/state';
 
 /** The English versions on offer: the ESV only where its server runs. */
 const VERSIONS = (ESV_ENABLED ? ['BSB', 'NET', 'ESV'] : ['BSB', 'NET']) as readonly S.Translation[];
@@ -195,6 +197,7 @@ export function App() {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (playerOpen.value || ownAudioOpen.value) return; // a window over the page has the keys
       const typing = (e.target as HTMLElement)?.closest?.('input, textarea');
       if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing)) {
         e.preventDefault();
@@ -309,6 +312,7 @@ export function App() {
               <span class="optlabel">Share as a picture</span>
             </button>
           )}
+          <OwnAudioButton />
           {atLeast('study') && (
             <div class="seg mapstyle" role="group" aria-label="Map style">
               <button aria-pressed={!wheel} onClick={() => (S.mapMode.value = 'arcs')}>
@@ -355,11 +359,12 @@ export function App() {
           {tab === 'hubs' && <Hubs a={a} />}
           {tab === 'sources' && <Sources a={a} />}
         </aside>
+        <OwnAudioHost a={a} />
       </main>
       {S.paletteOpen.value && <Palette a={a} />}
       <AskSheet a={a} />
       {shareOpen.value && <ShareDialog a={a} />}
-      <GuideHost />
+      <GuideHost a={a} />
     </div>
   );
 }
