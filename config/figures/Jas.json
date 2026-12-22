@@ -1095,6 +1095,38 @@
       ]
     },
     {
+      "id": "james-2-17-interchange",
+      "kind": "figure",
+      "form": "interchange",
+      "ref": "James 2:17",
+      "strength": "some interpreters",
+      "short": "“Dead,” said of faith, may be meant of the man",
+      "about": "James says that faith without action “is dead.” On one reading, the word is joined to the faith but meant of the man: someone who says he has faith, but has no deeds to show for it, is dead.",
+      "figure": {
+        "name": "Hypallage, or interchange",
+        "ref": "James 2:17",
+        "words": "dead",
+        "means": "said of the faith, but meant of the man who says he has such faith"
+      },
+      "refs": [
+        "James 2:14"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Hypallage, or Interchange. He explains the words that faith is dead as meaning that the man who says he has such faith is dead.",
+      "limit": "This is one reading. The verse itself calls the faith dead, and the note does not take that away.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 2:17",
+          "at": "Hypallage; or, Interchange, pp. 537-538",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/537/mode/1up",
+          "quote": "“Faith … is dead”: i.e., the man who says he has such faith is dead.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-2-18-irony",
       "kind": "figure",
       "form": "irony",
@@ -1704,6 +1736,33 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "james-4-1-common-cause",
+      "kind": "figure",
+      "form": "common-cause",
+      "ref": "James 4:1",
+      "strength": "some interpreters",
+      "short": "James asks them to see where quarrels come from",
+      "about": "James asks where their conflicts come from, then answers with a second question: “Don’t they come from the passions at war within you?” It can be read as an appeal to their own consciences: they are asked to judge for themselves that the true cause is not outside them, but within.",
+      "figure": {
+        "name": "Anacœnosis, or common cause",
+        "ref": "James 4:1",
+        "words": "Don’t they come from the passions at war within you?",
+        "means": "an appeal to the readers’ own consciences about where their quarrels start"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the cause of quarrels is often sought in external circumstances, whereas internal lusts are the true origin, and he calls the second question an appeal to their consciences.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "James 4:1",
+          "quote": "whence--The cause of quarrels is often sought in external circumstances, whereas internal lusts are the true origin. ... come they not, &c.--an appeal to their consciences.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken simply as James's own answer to his first question, or as a rebuke of those who quarrel."
     },
     {
       "id": "james-4-2-climbing",
