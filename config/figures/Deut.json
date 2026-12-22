@@ -27,6 +27,49 @@
       ]
     },
     {
+      "id": "deuteronomy-1-22-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Deuteronomy 1:22",
+      "refs": [
+        "Numbers 13:1-2"
+      ],
+      "strength": "widely agreed",
+      "short": "The spies were first the people’s own idea",
+      "about": "In Numbers 13 the story of the spies opens with the LORD telling Moses to send them. Here, years later, Moses adds what came before that: the people themselves had asked for it. The two accounts agree. The people asked first, and God allowed it and gave the order.",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Deuteronomy 1:22",
+        "words": "Let us send men ahead of us",
+        "means": "the people’s own request for spies, which is not mentioned when Numbers 13 tells the story"
+      },
+      "evidence": "Matthew Henry says this did not appear in Numbers, but here we find that the people first desired the spies and God permitted it. C. H. Waller (Ellicott’s Commentary) says we learn here that the proposal first came from the people. John Calvin says the two statements are easily reconciled: this second account is fuller and goes back further than the first.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Deuteronomy 1:22",
+          "quote": "He lays the blame of sending the spies upon them, which did not appear in Numbers ... but here we find that the people first desired it, and God, in permitting it, gave them up to their counsels",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Deuteronomy 1:22",
+          "quote": "A new aspect is here given to the sending of the twelve spies. In Num 13:1 the incident is introduced thus: “And the Lord spake unto Moses, saying, Send thou men.” We learn here that the proposal in the first instance came from the people. Moses would naturally refer it to Jehovah; and, when approved, the scheme was carried out.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Numbers 13:1-3",
+          "quote": "he here states that he sent the spies at God’s command, whereas in ... he relates that he made this concession at the request of the people; but the two statements are easily reconciled. ... The second narrative, therefore, is fuller, and in it Moses goes back further than he had done in the first",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-28-3-beginnings",
       "kind": "parallelism",
       "form": "beginnings",
@@ -441,6 +484,36 @@
       ]
     },
     {
+      "id": "deuteronomy-3-23-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Deuteronomy 3:23",
+      "refs": [
+        "Deuteronomy 3:28",
+        "Numbers 27:15-17"
+      ],
+      "strength": "some interpreters",
+      "short": "A prayer of Moses that Numbers does not mention",
+      "about": "Moses tells Israel that he begged the LORD to let him cross the Jordan. The book of Numbers does not mention this prayer. On one reading it came before he asked God for a new leader (Numbers 27:15-17), since the LORD’s answer here already points him to Joshua (3:28).",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Deuteronomy 3:23",
+        "words": "I also pleaded with the LORD",
+        "means": "a prayer Moses made earlier, first told here"
+      },
+      "evidence": "C. F. Keil says this prayer is not mentioned in the historical account in the fourth book, Numbers, and that it must have come before the prayer of Numbers 27:16 for a shepherd over the people, since the LORD’s reply directs Moses to appoint Joshua.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 3:23-24",
+          "quote": "This prayer is not mentioned in the historical account given in the fourth book; but it must have preceded the prayer for the appointment of a shepherd over the congregation in Num 27:16 , as the Lord directs him in His reply ( Deu 3:28 ) to appoint Joshua as the leader of the people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-3-25-pathos",
       "kind": "figure",
       "form": "pathos",
@@ -599,6 +672,57 @@
           "source": "calvin",
           "on": "Deuteronomy 4:24",
           "quote": "He compares Him to fire, to increase our terror of Him. ... in order to incline men’s minds to reverence, he sets before us in this figure God’s fearful vengeance; as though He would instantly consume them, just as fire consumes stubble, if they shall have dared to think of God otherwise than is right.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-4-26-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Deuteronomy 4:26",
+      "refs": [
+        "Deuteronomy 4:25"
+      ],
+      "strength": "widely agreed",
+      "short": "Heaven and earth are called to witness the warning",
+      "about": "Moses warns that if Israel turns to idols they will quickly perish from the land, and he calls heaven and earth as witnesses to it. This is a most solemn way of declaring a thing true, as in an oath. It can be read as showing that God had given fair warning and would be just to punish.",
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Deuteronomy 4:26",
+        "words": "I call heaven and earth as witnesses",
+        "means": "a solemn call to heaven and earth to bear witness to the warning"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls this a solemn form of adjuration, used figuratively here; Adam Clarke calls it a most solemn method of adjuration that shows the use of oaths. C. F. Keil says heaven and earth witness that God had warned the people and was just in punishing them. John Calvin says Moses calls on them so that the threat may move Israel more deeply.",
+      "limit": "What the witnesses show is read in more than one way: on one reading, that God had warned Israel beforehand; on another, how plainly His judgment would be seen.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 4:26",
+          "quote": "I call heaven and earth to witness against you--This solemn form of adjuration has been common in special circumstances among all people. It is used here figuratively, or as in other parts of Scripture where inanimate objects are called up as witnesses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Deuteronomy 4:26",
+          "quote": "I call heaven and earth to witness against you - A most solemn method of adjuration, in use among all nations in the world. ... God and man being called upon to bear testimony to the truth of what was spoken ... Such appeals to God, for such purposes, show at once both the origin and use of oaths.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 4:26",
+          "quote": "Heaven and earth do not stand here for the rational beings dwelling in them, but are personified ... and mentioned as witnesses who would raise up against Israel, not to proclaim its guilt, but to bear witness that God, the Lord of heaven and earth, had warned the people ... and therefore was just in punishing them for their unfaithfulness",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 4:26",
+          "quote": "in order that the threat may affect them more deeply, he calls on “heaven and earth to witness;” ... When he calls heaven and earth to witness God’s vengeance, it is as much as to say, that it will as clearly appear as the heaven and earth appear before our eyes",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -1038,6 +1162,54 @@
       ]
     },
     {
+      "id": "deuteronomy-8-1-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Deuteronomy 8:1",
+      "strength": "widely agreed",
+      "short": "Moses urges Israel to obey so that they may live",
+      "about": "Moses calls Israel to keep every commandment, and he urges them on by what he sets before them: life, increase and the land the LORD had promised. That hope is meant to stir them to obey.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Deuteronomy 8:1",
+        "words": "You must carefully follow every commandment",
+        "means": "an earnest urging to keep the whole law of God"
+      },
+      "evidence": "John Calvin says Moses here exhorts and incites Israel to obedience by the hope of reward. Robert Jamieson (Jamieson, Fausset and Brown) heads the place an exhortation to obedience and speaks of Moses’ earnest enforcement of the law. C. F. Keil calls it a renewed admonition to keep the whole law. Matthew Henry says Moses sets the great advantages of obedience before them to engage them to it.",
+      "limit": "The words are also a plain command. On one reading the land is not simply held out as pay for obedience: Moses points to the favor God had already shown, so that Israel would be grateful for it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 8:1",
+          "quote": "he here exhorts and incites the Israelites to obedience by proposing to them the hope of reward ... Moses did not simply promise them a reward if they should keep the law; but rather set before them the previous favor, wherewith God had gratuitously prevented them, in order that they might, on their part, shew themselves grateful for it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 8:1",
+          "quote": "AN EXHORTATION TO OBEDIENCE. ... the earnest enforcement of the divine law which Moses was making to the Israelites was in order to secure their being a happy (because a moral and religious) people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 8:1",
+          "quote": "he commenced ( Deu 8:1 ) with the renewed admonition to keep the whole law which he commanded them that day, that they might live and multiply and attain to the possession of the promised land",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 8:1",
+          "quote": "The charge here given them is the same as before, to keep and do all God's commandments. ... To engage them to this obedience, besides the great advantages of it, which he sets before them (that they should live and multiply, and all should be well with them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-8-3-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1177,6 +1349,90 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "deuteronomy-9-22-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Deuteronomy 9:22",
+      "refs": [
+        "Exodus 17:7",
+        "Numbers 11:3",
+        "Numbers 11:34",
+        "Deuteronomy 9:23"
+      ],
+      "strength": "commonly held",
+      "short": "Israel’s rebellions are not listed in order of time",
+      "about": "Moses names places where Israel provoked the LORD, and Kadesh-barnea follows in the next verse. They are not in the order they happened: Massah (Exodus 17:7) came before Taberah (Numbers 11:3). The list moves instead from lesser sins to greater ones.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Deuteronomy 9:22",
+        "words": "at Taberah, at Massah, and at Kibroth-hattaavah",
+        "means": "places where Israel rebelled, not named in order of time"
+      },
+      "evidence": "T. E. Espin (Barnes’ Notes) says the instances in this verse and the next are not given in order of occurrence, but go from the slighter to the more heinous proofs of guilt. C. F. Keil places Taberah in Numbers 11 and Massah in Exodus 17, and says the list is not arranged by time, but advances from the smaller to the more serious forms of guilt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 9:22-23",
+          "quote": "The instances in this and the next verse are not given in order of occurrence. The speaker for his own purposes advances from the slighter to the more heinous proofs of guilt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 9:22-24",
+          "quote": "at Tabeerah, by discontent at the guidance of God ( Num 11:1-3 ); at Massah, by murmuring on account of the want of water ( Exo 17:1 .); at the graves of lust, by longing for flesh ( Num 11:4 .); and at Kadesh-barnea by unbelief ... The list is not arranged chronologically, but advances gradually from the smaller to the more serious forms of guilt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-10-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Deuteronomy 10:1",
+      "refs": [
+        "Exodus 25:10",
+        "Exodus 34:1"
+      ],
+      "strength": "widely agreed",
+      "short": "The command to make the ark had come earlier",
+      "about": "The command to make the ark stands here beside the command to cut new tablets. Directions for the ark had already been given, before the golden calf (Exodus 25:10). Moses tells together things that belong together, without keeping to the order of time.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Deuteronomy 10:1",
+        "words": "make an ark of wood",
+        "means": "a command already given before the golden calf, told here with the new tablets"
+      },
+      "evidence": "T. E. Espin (Barnes’ Notes) and C. F. Keil say the ark was ordered before the people’s apostasy, and that Moses joins things closely related without keeping to the order in which they happened. John Calvin says what is said of the ark is not in its proper place, and that things told together need not belong to the same moment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 10:1",
+          "quote": "The order for making the ark and tabernacle was evidently given before the apostasy of the people ... But here as elsewhere (compare the Deu 9:1 note) Moses connects transactions closely related to each other and to his purpose without regard to the order of occurrence.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 10:1",
+          "quote": "Here again Moses links together such things as were substantially connected, without strictly confining himself to the chronological order ... God had already given directions for the preparation of the ark of the covenant, before the apostasy of the nation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 10:1",
+          "quote": "What is also here said respecting the ark is not in its proper place; for it was a part of the tabernacle, as we have elsewhere seen. It is, therefore, exacting too much to require that the things which are related together, should be referred to the same instant of time.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken in the order they stand: God speaks of the ark along with the new tablets, and Moses then says that he made an ark before he went up the mountain (10:3)."
     },
     {
       "id": "deuteronomy-10-8-metonymy",
@@ -2404,6 +2660,42 @@
       ]
     },
     {
+      "id": "deuteronomy-25-17-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Deuteronomy 25:17-18",
+      "strength": "commonly held",
+      "short": "Moses adds that Amalek attacked the stragglers",
+      "about": "Exodus 17 tells how the Amalekites came and attacked Israel at Rephidim. Here, years later, Moses adds what that account does not give: they came on Israel when the people were tired and weary, and struck those who lagged behind. The two accounts agree, and this one shows how cruel the attack was.",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Deuteronomy 25:18",
+        "words": "attacked all your stragglers",
+        "means": "a detail of Amalek's attack that the earlier account in Exodus 17 does not give"
+      },
+      "refs": [
+        "Exodus 17:8-16"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls what Amalek did a cold-blooded atrocity and says it is not narrated in the previous history, pointing to Exodus 17. C. H. Waller (Ellicott's Commentary) says these details are not given in Exodus 17, and that the Amalekites appear to have found the faint and weary at the water side and cruelly killed them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 25:17",
+          "quote": "Remember what Amalek did--This cold-blooded and dastardly atrocity is not narrated in the previous history ( Exo 17:14 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Deuteronomy 25:18",
+          "quote": "These details are not given in Exodus 17 . Amalek’s attack follows the appearance of the stream of water from Horeb. There was nothing more natural than that the faint and weary should stay behind at the water side. There the Amalekites appear to have found them and cruelly massacred them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-27-1-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -3125,6 +3417,50 @@
           "on": "Deuteronomy 30:20",
           "quote": "That thou mayest love the Lord - Compare Deu 6:5 . Love stands first as the essential and only source of obedience.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-30-19-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Deuteronomy 30:19",
+      "strength": "widely agreed",
+      "short": "Moses calls heaven and earth to be his witnesses",
+      "about": "Moses does not only say that he has set life and death before Israel. He calls heaven and earth as witnesses of it, as he had called on them before (4:26). The call can be read as showing that he has dealt fairly with the people, and as pressing on them more urgently his plea to “choose life”.",
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Deuteronomy 30:19",
+        "words": "I call heaven and earth as witnesses",
+        "means": "Moses calls heaven and earth to witness that he has set life and death before the people"
+      },
+      "refs": [
+        "Deuteronomy 4:26"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Moses calls on heaven and earth as witnesses that he had set life and death before Israel, as in 4:26. Matthew Henry says he appeals to heaven and earth about his fair and faithful dealing with them. John Calvin says he calls heaven and earth to witness the vengeance of God, in order to deal with the people with greater urgency.",
+      "limit": "Moses calls witnesses here; he does not say that he swears an oath. On one reading, what heaven and earth are called to witness is God's vengeance. That reading takes them as the lifeless heaven and earth, spoken of as if they had feeling, and not as people and angels.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 30:19",
+          "quote": "He calls upon heaven and earth as witnesses ( Deu 30:19 , as in Deu 4:26 ), namely, that he had set before them life and death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 30:19",
+          "quote": "he fairly puts them to their choice, with a direction to them to choose well. He appeals to heaven and earth concerning his fair and faithful dealing with them ... They could not but own that whatever was the issue he had delivered his soul",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 30:19",
+          "quote": "It is in order to deal with them with greater urgency that he calls heaven and earth to witness the vengeance of God. In these words he does not address men and angels, as some tamely expound it, but in amplification attributes sense to things inanimate.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4012,6 +4348,59 @@
           "quote": "The appeal to their own experience of the worthlessness of idols is followed by a demand that they should acknowledge Jehovah as the only true God. ... The predicate Elohim (vid., Sa2 7:28 ; Isa 37:16 ) is omitted, because it is contained in the thought itself, and moreover is clearly expressed in the parallel clause which follows, \"there is not a God beside Me.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-32-40-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Deuteronomy 32:40",
+      "strength": "widely agreed",
+      "short": "God swears by His own life",
+      "about": "God lifts His hand to heaven, as people did when they took an oath, and swears: “As surely as I live forever.” People swear by someone greater. God has no one greater to swear by, so He swears by Himself, by His own life. What He swears comes next: He will repay those who hate Him.",
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Deuteronomy 32:40",
+        "words": "As surely as I live forever",
+        "means": "an oath in which God swears by Himself, by His own life"
+      },
+      "refs": [
+        "Deuteronomy 32:41",
+        "Genesis 14:22",
+        "Hebrews 6:13-16"
+      ],
+      "evidence": "John Calvin says these words contain an oath, God swearing by Himself. Matthew Henry says the sentence is ratified with an oath, God swearing by Himself and His own life. C. F. Keil (Keil and Delitzsch) says one taking an oath lifted the hand to heaven, that God can swear by no greater than Himself, and that the oath follows. Joseph Benson puts it as God solemnly swearing to do what follows.",
+      "limit": "The lifted hand is a gesture of people, used here of God in a human way of speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 32:40",
+          "quote": "Certainly the words which follow contain in them an oath, “I live for ever;” and hence it is probable that the elevation of His hand was expressive of His taking the oath ... here, “I live,” is tantamount to His swearing by Himself, or by His eternal essence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 32:40",
+          "quote": "The divine sentence is ratified with an oath ... He lifts up his hand to heaven, the habitation of his holiness; this was an ancient and very significant sign used in swearing ... And, since he could swear by no greater, he swears by himself and his own life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 32:40-42",
+          "quote": "Lifting up the hand to heaven was a gesture by which a person taking an oath invoked God, who is enthroned in heaven, as a witness of the truth and an avenger of falsehood ... Here, as in Exo 6:8 and Num 14:30 , it is used anthropomorphically of God, who is in heaven, and can swear by no greater than Himself ... The oath follows in Deu 32:41 and Deu 32:42 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Deuteronomy 32:40",
+          "quote": "I solemnly swear I will do what here follows. It was the custom to stretch out the hand in swearing ... And say, I live for ever As surely as I live for ever, I will whet my sword",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

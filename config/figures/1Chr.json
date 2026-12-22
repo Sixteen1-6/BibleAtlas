@@ -975,6 +975,52 @@
       ]
     },
     {
+      "id": "1-chronicles-17-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Chronicles 17:1",
+      "strength": "widely agreed",
+      "short": "Told right after the ark came, though years later",
+      "about": "David's wish to build a house for the ark is told right after the ark comes to Jerusalem, as one subject, though years must lie between. 2 Samuel 7:1 says the LORD “had given him rest from all his enemies”, so his greatest wars, told only after this (1 Chronicles 18), can be read as coming first.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Chronicles 17:1",
+        "words": "After David had settled into his palace",
+        "means": "a later time in David's reign, though it is told right after the moving of the ark"
+      },
+      "refs": [
+        "2 Samuel 7:1",
+        "1 Chronicles 16:1",
+        "1 Chronicles 18:1"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the order follows the link between the subjects, that years lay between the events, and that David's greatest wars are told only in the next chapter. Robert Jamieson (Jamieson, Fausset and Brown) dates it after all his wars, late in his reign: exact chronology is not followed. C. J. Ball (Ellicott's Commentary) says the events seem to belong to a later time.",
+      "limit": "How much later it came is read in more than one way: toward the end of David's reign, or at some time before Solomon was born. The wars are told with the words “Some time later” (1 Chronicles 18:1), so the chapters can also be read in the order they stand.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 17:1",
+          "quote": "The date was towards the latter end of David's reign, for it is expressly said in the former book to have been at the cessation of all his wars. But as to narrate the preparations for the removal of the ark and the erection of the temple was the principal object of the historian, the exact chronology is not followed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 17:1",
+          "quote": "this arrangement is adopted on account of the connection between the subjects, though the events must have been separated by a period of several years. ... the greatest of David's wars, those against the Philistines, Syrians, and Ammonites, are narrated only in the succeeding chapter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 17:1",
+          "quote": "In both texts the story of this chapter naturally follows that of the removal of the Ark, although the events themselves appear to belong to a later period of David’s reign, “when the Lord had given him rest round about from all his enemies” ( 2Sa 7:1 ; comp. 1Ch 17:8 ). 1Ch 17:11-14 indicate some time before the birth of Solomon, but the date cannot be more exactly determined.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-17-18-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1120,6 +1166,43 @@
           "on": "1 Chronicles 18:9-17",
           "quote": "When David reigned over all Israel he executed judgment and justice among all his people ... Herein he served the purposes of the kingdom of providence, and of that God who sits in the throne judging right; and he was an eminent type of the Messiah, the sceptre of whose kingdom is a right sceptre.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-19-6-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Chronicles 19:6",
+      "strength": "commonly held",
+      "short": "The price of the hired army, told only here",
+      "about": "The Ammonites hire an army against David. 2 Samuel 10:6 tells of the same hiring and gives the numbers of the soldiers, but not what was paid. This later account adds the price: “a thousand talents of silver”.",
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Chronicles 19:6",
+        "words": "a thousand talents of silver",
+        "means": "the price of the hired army, a detail the account in Samuel does not give"
+      },
+      "refs": [
+        "2 Samuel 10:6"
+      ],
+      "evidence": "George Rawlinson (Barnes' Notes) says of the thousand talents that the price is not given in Samuel. C. J. Ball (Ellicott's Commentary) says this detail is peculiar to the Chronicles.",
+      "limit": "Samuel does not give a different price; it only leaves the price out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Chronicles 19:6",
+          "quote": "A thousand talents of silver - The price is not given in Samuel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 19:6",
+          "quote": "A thousand talents of silver. — The talent was a weight, not a coin, coined money being unknown at that epoch. The sum specified amounts to £400,000. estimating the silver talent at £400. This detail is peculiar to the Chronicles.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

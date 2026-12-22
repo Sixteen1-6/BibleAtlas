@@ -200,6 +200,45 @@
       ]
     },
     {
+      "id": "exodus-2-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 2:1",
+      "strength": "commonly held",
+      "short": "A marriage likely made before Pharaoh's order",
+      "about": "The marriage of Moses' parents is told right after Pharaoh's order to throw the newborn boys into the Nile (Exodus 1:22), but it can be read as coming before that order. Moses' brother Aaron (Exodus 6:20) was three years older than Moses (Exodus 7:7) and seems to have been born before it.",
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 2:1",
+        "words": "married a daughter of Levi",
+        "means": "a marriage that seems to have been made before Pharaoh’s order, though it is told after it"
+      },
+      "refs": [
+        "Exodus 1:22",
+        "Exodus 6:20",
+        "Exodus 7:7"
+      ],
+      "evidence": "John Calvin says that by the figure hysteron proteron Moses now relates what had happened before, since the marriage was not likely made after the edict and Aaron was three years old when Moses was born. Robert Jamieson (Jamieson, Fausset and Brown) says the marriage took place, and Miriam and Aaron were born, some years before the edict.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 2:1",
+          "quote": "it would not be probable otherwise that this marriage was contracted after the passing of the edict. Aaron was three years old when Moses was born ... Therefore, if they were uterine brothers, there is no other explanation except to say that, by the figure called ὕστερον πρότερον, he now relates what had happened before.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 2:1",
+          "quote": "The marriage took place, and two children, Miriam and Aaron, were born some years before the infanticidal edict.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Exodus does not say when they married. The earlier time is worked out from the age of Aaron. The verse can also be read in plain order, as what came after Pharaoh's order."
+    },
+    {
       "id": "exodus-2-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -891,6 +930,36 @@
       ]
     },
     {
+      "id": "exodus-4-19-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 4:19",
+      "strength": "some interpreters",
+      "short": "May be an earlier word from the LORD, told late",
+      "about": "Moses has already asked Jethro to let him go (Exodus 4:18). Only now are we told what the LORD had said to him in Midian: the men who sought to kill him are dead. This can be read as an earlier word, left out before and set in here, to add that Moses had no need to fear them.",
+      "refs": [
+        "Exodus 4:18"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 4:19",
+        "words": "the LORD had said to Moses",
+        "means": "a word God may have given Moses earlier, left out before and set in here out of its place"
+      },
+      "evidence": "John Calvin knows that some join the verse to what follows, as if God spoke after Jethro gave leave. His own opinion is that something left out before is inserted here out of its place, and that Moses adds it to say the fear of danger was removed.",
+      "limit": "The Hebrew can also be read simply as “said”: a new word from the LORD, given after Jethro let Moses go.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 4:19",
+          "quote": "Some connect this sentence with what follows, as if God had spoken to his servant after permission to return had been given him by his father-in-law; but my opinion rather is, that what had before been omitted is here inserted out of its place. Such repetition is frequent in the Scriptures. Moses, therefore, adds to what he had already said, that the fear of danger was removed",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-4-20-epithet",
       "kind": "figure",
       "form": "epithet",
@@ -1418,6 +1487,57 @@
           "quote": "Here is line upon line, to assure them that they should be brought triumphantly out of Egypt ... I will bring you out. I will rid you. I will redeem you. ... Let man take the shame of his unbelief, which needs such repetitions; and let God have the glory of his condescending grace, which gives us such repeated assurances for our satisfaction.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "exodus-6-8-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "Exodus 6:8",
+      "strength": "widely agreed",
+      "short": "God had sworn an oath to give the land",
+      "about": "God reminds Israel that He “swore” to give the land to Abraham, Isaac and Jacob. His word alone is sure, but He confirmed it with an oath so that His people could trust it more fully. People swear with God as their witness; God swears by Himself, since no one is greater (Hebrews 6:13-18).",
+      "refs": [
+        "Genesis 22:16",
+        "Hebrews 6:13-18"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "Exodus 6:8",
+        "words": "I swore",
+        "means": "the oath by which God confirmed His promise of the land"
+      },
+      "original": {
+        "note": "In Hebrew, the words for “I swore” say that the LORD lifted up His hand. Lifting the hand was the sign of swearing an oath.",
+        "strong": [
+          "H5375",
+          "H3027"
+        ]
+      },
+      "evidence": "Adam Clarke says the lifted hand was the usual way of appealing to God, and so a form of swearing. C. F. Keil (Keil and Delitzsch) says it is the attitude of swearing, and that the words point back to Genesis 22:16. John Calvin says an oath ratified the promise so that they might trust it more fully; men so speak in God's sight, but God swears by Himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Exodus 6:8",
+          "quote": "I have lifted up my hand. The usual mode of making an appeal to God, and hence considered to be a form of swearing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 6:8",
+          "quote": "\"with regard to which I have lifted up My hand to give it\" ( Exo 6:8 ). Lifting up the hand (sc., towards heaven) is the attitude of swearing ( Deu 32:40 cf. Gen 14:22 ); and these words point back to Gen 22:16",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 6:8",
+          "quote": "the promise was ratified by the addition of an oath. ... that they might with fuller confidence be persuaded that nothing was promised them in vain. To lift up the hand, means to swear; a similitude taken from men, who, by this gesture, testify that they speak in the sight of God ... This is not applicable to God, who swears by Himself, because there is none greater to whom He may lift His hand",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2243,6 +2363,64 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "exodus-11-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 11:1-3",
+      "strength": "widely agreed",
+      "short": "May have been said before Moses warned Pharaoh",
+      "about": "The LORD's word about one more plague can be read as given before this meeting with Pharaoh (Exodus 10:24-29). It is told only now, in a pause between Moses' words “I will never see your face again” and the rest of his speech (11:4-8). Told here, it can explain why he spoke with such confidence.",
+      "refs": [
+        "Exodus 10:24-29",
+        "Exodus 11:4-8"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 11:1",
+        "words": "the LORD said to Moses",
+        "means": "a word God may have given Moses before this meeting with Pharaoh, told here partway through it"
+      },
+      "original": {
+        "note": "In Hebrew, “said” here can also be read as “had said”, of something already past.",
+        "strong": [
+          "H0559"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says it came before the last interview and is put here to explain Moses' confidence. George Rawlinson (Ellicott's Commentary) says the same. F. C. Cook (Barnes' Notes) says these verses recall a word given earlier. Robert Jamieson (Jamieson, Fausset and Brown) says a word already given in private is inserted here as a parenthesis.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 11:1-3",
+          "quote": "The announcement made by Jehovah to Moses, which is recorded here, occurred before the last interview between Moses and Pharaoh ( Exo 10:24-29 ); but it is introduced by the historian in this place, as serving to explain the confidence with which Moses answered Pharaoh ( Exo 10:29 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Exodus 11:1-3",
+          "quote": "Or \"the Lord had said.\" The first three verses of this chapter are parenthetical. Before Moses relates the last warning given to Pharaoh, he feels it right to recall to his readers' minds the revelation and command which had been previously given to him by the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 11:1-3",
+          "quote": "Rather, Now the Lord had said. The passage ( Exo 11:1-3 ) is parenthetic, and refers to a revelation made to Moses before his present interview with Pharaoh began. The insertion is needed in order to explain the confidence of Moses in regard to the last plague",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 11:2",
+          "quote": "These verses, describing the communication which had been made in private to Moses, are inserted here as a parenthesis",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "It can also be read in plain order, as what the LORD said next, after Moses' answer in Exodus 10:29."
     },
     {
       "id": "exodus-11-4-anthropopatheia",
@@ -4574,6 +4752,43 @@
           "source": "clarke",
           "on": "Exodus 17:9",
           "quote": "Both in the Septuagint and Greek Testament he is called Jesus: the name signifies Savior; and he is allowed to have been a very expressive type of our blessed Lord. He fought with and conquered the enemies of his people ... The parallel between him and the Savior of the world is too evident to require pointing out.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-18-5-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 18:5",
+      "strength": "commonly held",
+      "short": "Jethro's visit may be told before its time",
+      "about": "Jethro finds Moses “encamped at the mountain of God”, yet we read of Israel reaching Sinai only in the next chapter (Exodus 19:1-2). So the visit can be read as told before its place in time: Jethro may have come later, after the LORD had given Israel His law at Sinai.",
+      "refs": [
+        "Exodus 19:1-2"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 18:5",
+        "words": "encamped at the mountain of God",
+        "means": "the camp at Sinai, reached only in Exodus 19, so the visit may be told before its place in time"
+      },
+      "evidence": "Matthew Poole says Jethro came not at this time but after the law was given at Mount Sinai, and that the history is transposed here, as often in Scripture. Adam Clarke says the event is out of its order in time and Jethro came only at the start of the second year, since by Exodus 19:1-2 Israel had not yet come to the mount of God.",
+      "limit": "This is not certain: the visit can also be read just where it stands, before Exodus 19.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Exodus 18:5",
+          "quote": "Jethro came, not at this time, but after the delivery of the law at Mount Sinai ... here is a transposal in this history, which is also frequent in other places of Holy Scripture.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/18.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Exodus 18:5",
+          "quote": "the fact related here is out of its due chronological order, and that Jethro did not come to Moses till the beginning of the second year of the exodus ... it is said that Jethro came to Moses while he was encamped at the mount of God. Now it appears, from Exo 19:1 , Exo 19:2 , that they were not yet come to Horeb, the mount of God",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -7412,6 +7627,50 @@
       "limit": "The verse does not say which day is meant. The next verse tells of a plague that the LORD sent on the people because of the calf."
     },
     {
+      "id": "exodus-33-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Exodus 33:1",
+      "strength": "commonly held",
+      "short": "May have been said before Moses' prayer",
+      "about": "The LORD sends Moses and the people on, but adds that He will not go with them (Exodus 33:3). This can be read as a message He had given before Moses asked Him to forgive them or blot him out of His book (32:32). Told here, after the prayer, it may show what moved Moses to pray so strongly.",
+      "refs": [
+        "Exodus 32:31-32",
+        "Exodus 33:3"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Exodus 33:1",
+        "words": "the LORD said to Moses",
+        "means": "a message that may have come before Moses' prayer in Exodus 32, but is told after it"
+      },
+      "original": {
+        "note": "In Hebrew, “said” here can also be read as “had said”, of something already past.",
+        "strong": [
+          "H1696"
+        ]
+      },
+      "evidence": "John Calvin reads the verb as “had said”, and says what is told here came before the prayer of Moses in order of time and gives the reason he prayed so strongly. Robert Jamieson (Jamieson, Fausset and Brown) also reads “had said”, and says this talk took place before the prayer at the end of the chapter before.",
+      "limit": "It can also be read in plain order, as what the LORD said next after that prayer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 33:1",
+          "quote": "I have used the pluperfect tense; for the reason is here given, whereby Moses was stirred up to such vehemence in prayer ... Wherefore, what is here related, preceded, in order of time, the prayer of Moses; for, being astonished at the sad and almost fatal message, he burst forth into that confused and wild request, that he might be blotted out of the book of life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 33:1",
+          "quote": "the Lord said--rather \"had\" said unto Moses. The conference detailed in this chapter must be considered as having occurred prior to the pathetic intercession of Moses, recorded at the close of the preceding chapter",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-33-3-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -7912,6 +8171,43 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "exodus-35-10-exhortation",
+      "kind": "figure",
+      "form": "exhortation",
+      "ref": "Exodus 35:10",
+      "refs": [
+        "Exodus 35:5"
+      ],
+      "strength": "commonly held",
+      "short": "Moses appeals to the skilled to come and build",
+      "about": "Moses has asked all Israel for materials for the tabernacle. Now he appeals to those with skill: let them come and make what the LORD has commanded. The list of parts that follows his call may be meant to spur them on afresh to do what they had already been clearly taught.",
+      "figure": {
+        "name": "Paræneticon, or exhortation",
+        "ref": "Exodus 35:10",
+        "words": "Let every skilled craftsman among you come",
+        "means": "an appeal to those with skill to give their work, after the call to everyone to give materials"
+      },
+      "evidence": "John Calvin says that Moses, after commanding the people to supply the materials, now exhorts others to contribute their industry, and that this summary of the parts was needed to spur them on afresh to what they had been clearly taught. George Rawlinson (Ellicott's Commentary) says the first appeal is to all, for materials, and the second to some only, the wise-hearted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 35:10",
+          "quote": "after having commanded them severally of their private means to supply the materials, he now exhorts others to contribute their industry for shaping and joining them together. ... a kind of epitome of all those things, of which he before spoke more in full, since it was necessary to spur them on afresh to the performance of what they had been clearly instructed in.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 35:10-19",
+          "quote": "The first appeal is to all; all may contribute something towards the materials of the sacred structure. But the second appeal is to some only. The “wise-hearted” alone can take part in the actual construction",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read simply as a command: those with skill are to come and make what the LORD has commanded."
     },
     {
       "id": "exodus-36-8-type",

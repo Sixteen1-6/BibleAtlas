@@ -1265,6 +1265,50 @@
       ]
     },
     {
+      "id": "judges-7-25-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Judges 7:25",
+      "strength": "widely agreed",
+      "short": "Gideon’s crossing of the Jordan is told only later",
+      "about": "Ephraim’s men bring the heads of Oreb and Zeeb to Gideon “on the other side of the Jordan”, yet his crossing is not told until Judges 8:4. In order of time he crossed first, and the heads were brought to him after. It may be told this way to keep all that concerns Ephraim together.",
+      "refs": [
+        "Judges 8:4"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Judges 7:25",
+        "words": "on the other side of the Jordan",
+        "means": "Gideon had already crossed the river, though the crossing is told later, in 8:4"
+      },
+      "evidence": "F. W. Farrar (Ellicott's Commentary) says this notice is given by anticipation, since the crossing is not mentioned till 8:4. C. F. Keil (Keil and Delitzsch) says Gideon was already east of the river, and that this is given before the crossing but came after it. Joseph Benson says Gideon had crossed before, told only at 8:4 so that what concerned the Ephraimites might be related together.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Judges 7:25",
+          "quote": "To Gideon on the other side Jordan. — i.e. , beyond the Jordan ... This notice is given by anticipation, for Gideon’s crossing the Jordan is not mentioned till Jdg 8:4 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 7:25",
+          "quote": "the statement here is not that the Ephraimites brought the heads from the other side to Gideon on the west of the river, but that they brought them to Gideon when he was in the land to the east of the Jordan. ... It is true, this is given before the account of Gideon's crossing over the Jordan ( Jdg 8:4 ), but in order of time it did not take place till afterwards",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 8:4",
+          "quote": "Or rather, had passed over, for he went over Jordan before Oreb and Zeeb were taken; but this is not mentioned till now, that what concerned the Ephraimites might be related all together, without interruption.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Word for word the Hebrew says “from beyond” the Jordan. So it can also be taken to mean that the heads were brought to Gideon from across the river, and then the verse would not show that he had crossed."
+    },
+    {
       "id": "judges-8-21-judgment-matches-the-deed",
       "kind": "figure",
       "form": "judgment-matches-the-deed",
@@ -1663,6 +1707,59 @@
           "on": "Judges 11:4",
           "quote": "In Jdg 11:4 the account of the war between the Ammonites and Israel, which is mentioned in Jdg 10:17 , is resumed, and its progress under Jephthah is then more fully described.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-11-17-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "Judges 11:17",
+      "strength": "widely agreed",
+      "short": "Moab also refused Israel: a detail first told here",
+      "about": "Jephthah tells how Israel asked the king of Edom for passage and was refused, as Numbers 20:14-21 records. Then he adds what the books of Moses do not mention: Israel asked the king of Moab too, and he also said no. It is part of his proof that Israel took no land from Moab (Judges 11:15).",
+      "refs": [
+        "Numbers 20:14-21",
+        "Judges 11:15",
+        "Deuteronomy 2:9"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "Judges 11:17",
+        "words": "They also sent messengers to the king of Moab",
+        "means": "a request to Moab that the books of Moses do not mention"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the embassy to Moab is not mentioned in the Pentateuch, as it had no direct bearing on Israel's further course. Lord Arthur Hervey (Barnes' Notes) says no mention is made of it there. F. W. Farrar (Ellicott's Commentary) says it is not recorded there. Joseph Benson says we do not read of it, but the command not to distress Moab probably hints at some refusal.",
+      "limit": "The two accounts agree. The books of Moses may pass over this message because it did not change the way Israel went. God's command not to harass the Moabites (Deuteronomy 2:9) may hint that Moab had refused Israel something.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 11:17",
+          "quote": "They also sent to the king of Moab, who sent back a similar refusal. The embassy to the king of Moab is not mentioned in the Pentateuch, as it had no direct bearing upon the further course of the Israelites",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Judges 11:17",
+          "quote": "No mention is made of this embassy to Moab in the Pentateuch.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 11:17",
+          "quote": "Unto the king of Moab. — This is not recorded in the Pentateuch, but the Israelites did not enter the territory of Moab",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 11:17",
+          "quote": "We do not read of such a message sent to the Moabites; but when the Israelites came from Ezion-geber into the wilderness of Moab, we find a command of God given to them not to distress the Moabites, nor contend with them in battle. This intimates there was some occasion for such a command, which was probably their refusing to grant them some common civility.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2451,6 +2548,54 @@
           "quote": "Every one could sling stones at an hair breadth, and not miss; an hyperbolical expression, signifying that they could do this with great exactness. There are many parallel instances in historians of persons that could throw stones or shoot arrows with great certainty ... so as seldom or never to miss",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/judges/20.htm",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "judges-20-28-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "Judges 20:28",
+      "strength": "widely agreed",
+      "short": "An early war, told near the end of Judges",
+      "about": "Israel's war with Benjamin is told near the end of Judges, after Samson's death. Yet the priest is Phinehas, Aaron's grandson, already grown in the days of Moses. So the war came long before Samson, probably not long after Joshua died. The account is true; it is only told out of its order in time.",
+      "refs": [
+        "Numbers 25:7",
+        "Judges 2:8",
+        "Judges 16:30"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "Judges 20:28",
+        "words": "Phinehas son of Eleazar",
+        "means": "Aaron's grandson is still the priest, so this war came long before its place in the book"
+      },
+      "evidence": "Joseph Benson: Phinehas is named to show that the war came not in the order recorded, after Samson, but long before. E. W. Bullinger, under Hysterologia: it took place many years before, though recorded here, for Phinehas was high priest. F. W. Farrar (Ellicott): that he is still priest is a note of time, proving the story earlier than much already recorded.",
+      "limit": "The book gives no date for the war. Its time is worked out mainly from the priest's name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Judges 20:28",
+          "quote": "This is added to give us light respecting the time of this history, and to show, that this war did not take place in the order in which it is here recorded, after the death of Samson, but long before; probably not long after the death of Joshua.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 20:1-21:25",
+          "at": "Hysterologia; or, the First, Last, p. 706",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/706/mode/1up",
+          "quote": "These chapters describe the Benjamite war; which must have taken place many years before; indeed soon after Joshua’s death, though recorded here. For Phinehas, the grandson of Aaron, was high priest (chap. 20:28)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 20:28",
+          "quote": "The fact that the high priest is ... still the grandson of Aaron, who had shown such noble zeal in the desert ... an important note of time, and proves decisively that this narrative, like the last, is anterior to much that has been recorded",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
