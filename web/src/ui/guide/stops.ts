@@ -275,6 +275,13 @@ export function buildParts(): Part[] {
           light: ['.reader .toggles'],
         },
         {
+          id: 'readings',
+          title: 'Two readings side by side',
+          body: 'Some old copies and translations word a verse differently. Where the footnotes say so, this shows both wordings together and names the texts that have each.',
+          scene: { depth: 'study', verse: 'Matt.5.22', extra: 'readings' },
+          light: extra('readings'),
+        },
+        {
           id: 'word',
           title: 'Study one word',
           body: 'This is the word for “loved” in John 3:16: how it sounds, what it means here, its grammar, and how often the Bible uses it.',
@@ -315,6 +322,13 @@ export function buildParts(): Part[] {
           body: 'See who a verse names, their family, and every other verse that names them.',
           scene: { depth: 'study', verse: 'Gen.22.9', extra: 'people' },
           light: extra('people'),
+        },
+        {
+          id: 'journeys',
+          title: 'Follow a journey',
+          body: 'Walk with Abraham, the Exodus, Jesus or Paul on the map of the Bible lands, stop by stop, with the verse for each. A verse that is a stop says so.',
+          scene: { depth: 'study', verse: 'Acts.13.6', extra: 'journeys' },
+          light: extra('journeys'),
         },
         {
           id: 'paths',
@@ -473,7 +487,7 @@ export function buildParts(): Part[] {
     {
       id: 'more',
       name: 'Good to know',
-      about: 'The star page, sharing, light and dark, finding your way back',
+      about: 'The star page, sharing, your own audio, light and dark, finding your way back',
       stops: [
         {
           id: 'sky',
@@ -494,6 +508,13 @@ export function buildParts(): Part[] {
           body: 'This makes a picture of the open verse with its links in a night sky, ready to send or save.',
           scene: { menu: true },
           light: ['.sharebtn'],
+        },
+        {
+          id: 'own-audio',
+          title: 'Listen to your own recording',
+          body: 'Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up.',
+          scene: { menu: true },
+          light: ['.oa-open'],
         },
         {
           id: 'address',
