@@ -20,6 +20,7 @@ mod extra_aramaic;
 mod extra_dictionary;
 mod extra_parallels;
 mod extra_people;
+mod extra_nouns;
 mod tours;
 mod extra_peshitta;
 mod extra_quotes;

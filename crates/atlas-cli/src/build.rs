@@ -408,6 +408,7 @@ pub fn run(root: &Path, raw: &Path, out: &Path) -> Result<(), String> {
     });
     write(out, "lemmas.json", serde_json::to_string(&lemmas_json).unwrap().as_bytes(), &mut files)?;
     for (rel, bytes) in crate::extra_wordplay::build(&vz, &words)? { write(out, &rel, &bytes, &mut files)?; }
+    for (rel, bytes) in crate::extra_nouns::build(root, &lemmas.iter().map(|l| (l.key.as_str(), l.gloss.as_str())).collect::<Vec<_>>(), &words)? { write(out, &rel, &bytes, &mut files)?; }
     write(out, "words.json", serde_json::to_string(&eng.words).unwrap().as_bytes(), &mut files)?;
     write(out, "bsb.txt", english::plain_text(&bsb.text).as_bytes(), &mut files)?;
     for (rel, bytes) in crate::extra_notes::build(&inputs, &vz)? { write(out, &rel, &bytes, &mut files)?; }

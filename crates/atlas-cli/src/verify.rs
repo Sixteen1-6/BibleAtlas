@@ -132,6 +132,7 @@ pub fn run(root: &Path, out: &Path) -> Result<(), String> {
     }
     for (ok, what) in crate::extra_real_map::verify(&d)? { r.check(ok, what); }
     for (ok, what) in crate::extra_people::verify(&d)? { r.check(ok, what); }
+    for (ok, what) in crate::extra_nouns::verify(&d)? { r.check(ok, what); }
     for (ok, what) in crate::tours::verify(&d)? { r.check(ok, what); }
     for (ok, what) in crate::extra_peshitta::verify(&d)? { r.check(ok, what); }
     // Split points where NRSV and KJV numbering differ: the Greek must sit
