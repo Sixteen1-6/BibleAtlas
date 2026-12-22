@@ -22,6 +22,7 @@ import type { BaseFile, Data, EventsFile, Mention, PeopleFile, PlacesFile, Shape
 import { coords, inHundred, info, latOf, lonOf, proposals, readingLine, spread, sureLine, tieWords } from './places';
 import { type Marker, type Shade, projX, projY, shadePath } from './view';
 import { NotLoaded } from '../lazy';
+import { Journeys } from './Journeys';
 
 /** People shown before "all N people". */
 const PEOPLE_SHOWN = 8;
@@ -133,6 +134,7 @@ export function MapPanel({ a, data, verse, navigate }: PanelProps<Data>) {
   const events = useJson<EventsFile>(a, study ? 'extras/real-map/events.json' : null);
   const shapes = useJson<ShapesFile>(a, 'extras/real-map/shapes.json');
   const [tribesOn, setTribesOn] = useState(false);
+  const [following, setFollowing] = useState(false);
   const here = useMemo(() => data.byVerse.get(verse) ?? [], [data, verse]);
   const chapter = useMemo(() => chapterPlaces(a, data, verse, here), [a, data, verse, here]);
   const [chosen, setChosen] = useState<number | null>(null);
@@ -245,6 +247,16 @@ export function MapPanel({ a, data, verse, navigate }: PanelProps<Data>) {
     return [...proposals(places!, p).map((s) => at(lonOf(s), latOf(s))), ...box];
   }, [places, sel, shapes, paths]);
 
+  if (following) {
+    return (
+      <>
+        <button type="button" class="x-real-map-toggle x-journeys-back" onClick={() => setFollowing(false)}>
+          ‹ This verse’s places
+        </button>
+        <Journeys a={a} verse={verse} navigate={navigate} />
+      </>
+    );
+  }
   if (places === null || base === null) return <NotLoaded again={retryFailed} what="The map" />;
   if (!places || !base) return <p class="xt-lead xt-wait">…</p>;
 
@@ -296,6 +308,11 @@ export function MapPanel({ a, data, verse, navigate }: PanelProps<Data>) {
         {study && shapes && (
           <button type="button" class="x-real-map-toggle" aria-pressed={tribesOn} onClick={() => setTribesOn(!tribesOn)}>
             {tribesOn ? 'Hide the tribes’ lands' : 'Show the tribes’ lands'}
+          </button>
+        )}
+        {study && (
+          <button type="button" class="x-real-map-toggle" onClick={() => setFollowing(true)}>
+            Follow a journey
           </button>
         )}
       </div>

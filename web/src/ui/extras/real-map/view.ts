@@ -174,6 +174,18 @@ export interface Marker {
   area: boolean;
   /** One of the sites proposed for a place whose location is uncertain. */
   proposed: boolean;
+  /** A stop on a journey: its number, drawn in the mark. */
+  num?: string;
+}
+
+/** One leg of a journey, a straight line between two stops, in projected units. */
+export interface Leg {
+  from: [number, number];
+  to: [number, number];
+  /** An end whose location is uncertain: drawn dashed. */
+  unsure: boolean;
+  /** The leg that arrives at the chosen stop. */
+  now: boolean;
 }
 
 interface Colors {
@@ -222,6 +234,7 @@ export class MapView {
   private reserved: Rect | null = null;
   private markers: Marker[] = [];
   private shades: Shade[] = [];
+  private legs: Leg[] = [];
   private hits: Hit[] = [];
   private frame = 0;
   private anim: { from: ViewState; to: ViewState; t0: number; ms: number } | null = null;
@@ -313,6 +326,11 @@ export class MapView {
 
   setShades(ss: Shade[]): void {
     this.shades = ss;
+    this.request();
+  }
+
+  setLegs(ls: Leg[]): void {
+    this.legs = ls;
     this.request();
   }
 
@@ -589,6 +607,19 @@ export class MapView {
 
     // Names and places: in pixels.
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // A journey's legs, under its stops; the one that arrives here on top.
+    for (const l of [...this.legs].sort((a, b) => Number(a.now) - Number(b.now))) {
+      ctx.beginPath();
+      ctx.moveTo(sx(l.from[0]), sy(l.from[1]));
+      ctx.lineTo(sx(l.to[0]), sy(l.to[1]));
+      ctx.setLineDash(l.unsure ? [5, 6] : []);
+      ctx.strokeStyle = c.accent;
+      ctx.globalAlpha = l.now ? 1 : 0.5;
+      ctx.lineWidth = l.now ? 3 : 1.8;
+      ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    ctx.globalAlpha = 1;
     ctx.textBaseline = 'middle';
     // Names keep clear of the zoom buttons and the scale bar.
     const taken: Rect[] = [this.bar().rect];
@@ -617,7 +648,7 @@ export class MapView {
       const x = sx(m.x);
       const y = sy(m.y);
       if (x < -40 || y < -40 || x > w + 40 || y > h + 40) continue;
-      const r = m.area ? 0 : m.proposed ? 6 : m.tier === 0 ? 6 : m.tier === 1 ? 4.5 : 3.2;
+      const r = m.num ? (m.tier === 0 ? 11 : 9) : m.area ? 0 : m.proposed ? 6 : m.tier === 0 ? 6 : m.tier === 1 ? 4.5 : 3.2;
       if (r) taken.push([x - r - 1, y - r - 1, x + r + 1, y + r + 1]);
       drawn.push({ m, x, y, r, label: null });
     }
@@ -745,15 +776,15 @@ export class MapView {
         if (m.proposed) {
           ctx.setLineDash([2.5, 2.5]);
           ctx.lineWidth = 1.6;
-          ctx.strokeStyle = m.tier === 2 ? c.muted : c.accent;
+          ctx.strokeStyle = m.tier === 2 && !m.num ? c.muted : c.accent;
           ctx.fillStyle = c.halo;
-          ctx.globalAlpha = 0.65;
+          ctx.globalAlpha = m.num ? 1 : 0.65;
           ctx.fill();
           ctx.globalAlpha = 1;
           ctx.stroke();
           ctx.setLineDash([]);
         } else {
-          ctx.fillStyle = m.tier === 2 ? c.muted : c.accent;
+          ctx.fillStyle = m.tier === 2 && !m.num ? c.muted : c.accent;
           ctx.fill();
           ctx.lineWidth = m.tier === 0 ? 2.5 : 1.5;
           ctx.strokeStyle = c.dot;
@@ -765,6 +796,12 @@ export class MapView {
             ctx.strokeStyle = c.accent;
             ctx.stroke();
           }
+        }
+        if (m.num) {
+          ctx.font = `700 ${m.tier === 0 ? 12 : 10.5}px ${font}`;
+          ctx.textAlign = 'center';
+          ctx.fillStyle = m.proposed ? c.accent : c.dot;
+          ctx.fillText(m.num, x, y + 0.5);
         }
       }
       if (label) {

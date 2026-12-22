@@ -195,6 +195,7 @@ const GROUP: Record<string, Group> = {
   themes: 'bible',
   tours: 'bible',
   'real-map': 'bible',
+  journeys: 'bible',
   people: 'bible',
   ask: 'bible',
   wordplay: 'words',
