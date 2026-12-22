@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 01:31 UTC, against `main` at `c2dd7c9` (the merge of #154, cited hand-off 9), with #155 and #156 (cited hand-offs 10 and 11) open and this PR built on them. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 01:47 UTC, against `main` at `59219a5` (the merge of #157, cited hand-off 12), with #158 (two readings side by side), #159 and #161 (words-30 and 31) and #160 (cited hand-off 13) open. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for the figure catalogue's cited hand-off 12 (from layers-figures-h12), or a later
-#   merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #156 and #155
+#   expect the merge of the PR for "Your own audio" (from own-audio), or a later merge: git log --oneline <that
+#   merge>..origin/main lists what came after; before it, 59219a5 (the merge of #157, cited hand-off 12), the merges
+#   of #156 and #155
 #   (cited hand-offs 11 and 10, from layers-figures-h11 and h10), c2dd7c9 (the merge of #154, cited hand-off 9),
 #   9f15046 (#153, words-29), bb0c8ed (#152, the death of Moses told from Deuteronomy 34 on the Places map), d66e482
 #   (#151, words-28), 1a578f2 (#150, cited hand-off 8), 36559d6 (#149, cited hand-off 7), 80ecca6 (#148, cited
@@ -74,6 +75,8 @@ Terms used throughout:
 - **Ask** means "Ask the Bible".
 
 ## 0. State on 2026-12-22
+
+**Your own audio (from `own-audio`, after #157).** Shubhanshu asked on 2026-12-21 to listen to a recording of the Bible he has beside the text, with the site public and a way for each reader to put in their own. A headphones button in the header (the "..." menu on a phone) opens a window where a reader adds audio files, or a zip of them, named by book and chapter. They are kept in that browser only (IndexedDB `atlas-own-audio`): nothing is uploaded, and no recording, caption or cover ships with the site or may enter this repository. A chapter that has one shows Listen beside its name. The player has a bar, a full view with the cover and the words, speed, the lock screen's controls, and goes on to the next chapter by itself. Captions (`.vtt` or `.srt`) light up line by line, and a cue named for its verse (`3:16` on the line above its time) lights that verse in the chapter and keeps it in view until the reader scrolls. Code: `web/src/data/own-audio.ts` and `web/src/ui/own-audio/`; the player is fetched only when a reader has or opens it, so a first visit loads only the buttons. An iPhone could no longer read files kept as Blobs once Safari had been closed, so the bytes are kept as ArrayBuffers: do not change that back. An iPhone also keeps a Home Screen app's files apart from Safari's, and the window says so. No data changed, so the build id stays the one before.
 
 **The death of Moses at Deuteronomy 34 (from `claude/project-thread-v8jkvh`, after #145).** Shubhanshu, 2026-12-22: "yes fix that". The Places map told it from Genesis 34:1, because Theographic lists that stray verse before Deuteronomy 34:1-12. The build now leaves the stray verse out (`NOT_EVENT_VERSES` in `extra_real_map.rs`), and `atlas verify` checks the event opens at Deuteronomy 34:1. The other events' verse lists were scanned for a first verse in a chapter unlike the rest, and no other was wrong. The event is back on /sky/.
 
