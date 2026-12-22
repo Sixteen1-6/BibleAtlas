@@ -5,7 +5,7 @@ set -e; shopt -s nullglob
 E=$(cd "$(dirname "$0")" && pwd); S=$(cd "$E/../.." && pwd); R=/home/claude/bibleatlas; T=$R/tools/wordplay/every
 cd $R; test "$(git branch --show-current)" = claude/project-thread-1eyqzh
 for f in $T/*.py $T/*.js $T/*.sh; do b=$(basename "$f"); [ -f "$E/$b" ] && cp "$E/$b" "$T/$b" || true; done
-cp $E/sample.py $E/bfmap.py $E/bfall.py $E/mk_left.py $E/pageheld.py $E/bfneed.py $E/bfterms.py $E/bfload.py $E/bfsearch.js $E/every-cited4.js $E/every-cited5.js $E/mk_js5.py $E/sync_branch.sh $T/
+cp $E/sample.py $E/bfmap.py $E/bfall.py $E/mk_left.py $E/pageheld.py $E/bfneed.py $E/bfterms.py $E/bfload.py $E/bfsearch.js $E/every-cited4.js $E/every-cited5.js $E/every-cited6.js $E/mk_js5.py $E/mk_notes33.py $E/show.py $E/sync_branch.sh $T/
 for f in cq.py vw.py figname.py fig/poetrycheck.py fig/figcheck.py; do [ -f $R/tools/wordplay/$f ] && cp $S/wp/$f $R/tools/wordplay/$f || true; done
 cp $E/runs.txt $S/resume/form-notes.json $S/resume/forms_list_25.json $T/records/
 cp $S/trg/run7-note.txt $T/records/first-look-25-32-note.txt

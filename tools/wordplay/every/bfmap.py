@@ -103,6 +103,14 @@ def settle(c):
     got = prove(c['quote'])
     if not page:
         page = hit or got.get('page')
+        b = got.get('between') or [None, None]
+        if not page and all(b) and b[1] - b[0] == 1:
+            # the words stand on one of two facing pages: cite both, as the notes already on main do ("pp. 356-357")
+            c['url'] = c['url'].replace('/page/0/', f'/page/{b[0]}/')
+            c['at'] = re.sub(r'p\. ?0\b', f'pp. {b[0]}-{b[1]}', c.get('at', ''))
+            if f'pp. {b[0]}-{b[1]}' not in c['at']:
+                c['at'] = (c['at'] + ', ' if c['at'] else '') + f'pp. {b[0]}-{b[1]}'
+            return None
         if not page:
             return f"PAGE WANTED (between {got.get('between')})"
         c['url'] = c['url'].replace('/page/0/', f'/page/{page}/')
