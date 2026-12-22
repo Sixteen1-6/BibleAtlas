@@ -834,7 +834,7 @@ function Sky({ w }: { w: World }) {
           <input
             value={query}
             list="sk-names"
-            placeholder={connecting ? 'From (Abraham, Isaiah 53:5)' : 'A verse, a name, any word'}
+            placeholder={connecting ? 'From (Abraham, Isaiah 53:5)' : 'A verse, a name, a word'}
             aria-label={connecting ? 'From' : 'Find a verse, person, place, theme, event or word'}
             onInput={(e) => {
               setQuery((e.target as HTMLInputElement).value);
