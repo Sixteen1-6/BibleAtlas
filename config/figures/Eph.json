@@ -83,6 +83,56 @@
       ]
     },
     {
+      "id": "ephesians-1-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 1:3",
+      "strength": "widely agreed",
+      "short": "“Heavenly,” with the next word left unsaid",
+      "about": "God has blessed us “in the heavenly realms.” Paul's own wording stops at “heavenly” and does not say heavenly what. The word “places” can be understood, and the BSB has “realms.” It can also be “things.” The same short wording returns in 2:6 and 3:10.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Ephesians 1:3",
+        "words": "realms",
+        "means": "the word after “heavenly” is left out and has to be understood: places, or things"
+      },
+      "refs": [
+        "Ephesians 2:6",
+        "Ephesians 3:10"
+      ],
+      "original": {
+        "note": "In Paul's Greek there is only “the heavenly,” with no word beside it for places, realms or things.",
+        "strong": [
+          "G2032"
+        ]
+      },
+      "evidence": "Albert Barnes says the word “places” is understood and not in the original, that it may mean places or things, and calls the form elliptical. Alfred Barry (Ellicott's Commentary) weighs whether to supply “places” or “things” and finds that the local sense agrees best with the context. John Calvin says it is of little consequence whether we understand places or benefits.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Ephesians 1:3",
+          "quote": "The word \"places\" is here understood, and is not in the original. It may mean heavenly \"places,\" or heavenly \"things.\" ... The same phrase occurs again in Eph 2:6 ; Eph 3:10 ; and it is remarkable that it should occur in the same elliptical form four times in this one epistle",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ephesians 1:3",
+          "quote": "It has been doubted whether we ought to supply the word “places” or “things” (as in Joh 3:12 ) in rendering this phrase, which is peculiar to this Epistle, and used in it no less than five times. ... the local sense agrees best with the context here",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Ephesians 1:3",
+          "quote": "In heavenly. Whether we understand the meaning to be, in heavenly Places, or in heavenly Benefits, is of little consequence. All that was intended to be expressed is the superiority of that grace which we receive through Christ.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-1-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -156,6 +206,113 @@
           "quote": "Evil spirits (who are similarly divided into various ranks, Eph 6:12 ), as well as angels of light, and earthly potentates, are included (compare Rom 8:38 ). ... every name--every being whatever.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-1-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 1:23",
+      "strength": "some interpreters",
+      "short": "“All in all”: all of what is left unsaid",
+      "about": "Christ “fills all in all,” and the verse does not say all of what. It can be read as leaving two things unsaid: He fills all the members of His body with all spiritual gifts and graces.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "Ephesians 1:23",
+        "words": "all in all",
+        "means": "can be read as all the members of His body, filled with all spiritual gifts and graces"
+      },
+      "refs": [
+        "Ephesians 4:10"
+      ],
+      "original": {
+        "note": "In Paul's Greek the word for “all” stands twice, and neither time is there a word beside it to say all of what.",
+        "strong": [
+          "G3956"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of other connected words. He supplies the members of His body after the first “all” and spiritual gifts and graces after the second.",
+      "limit": "This is one reading. The note does not claim that Christ fills only His church: Ephesians 4:10 says He ascended “in order to fill all things.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 1:23",
+          "at": "Ellipsis, The Omission of Other Connected Words, pp. 24-25",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/24/mode/1up",
+          "quote": "Here, we must supply:-“that filleth all [ the members of His body ] with all [ spiritual gifts and graces ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-2-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 2:1",
+      "strength": "widely agreed",
+      "short": "“And you”: what God did is said later, in verse 5",
+      "about": "The verse tells Paul's readers they were dead in their sins. The BSB makes it a full sentence, but Paul's Greek runs “you, being dead,” and leaves unsaid what God did for them. That is usually filled in from verse 5, where God “made us alive with Christ”: they were dead, and He made them alive.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied from a later clause",
+        "ref": "Ephesians 2:1",
+        "words": "And you",
+        "means": "what God did, “made alive,” is left unsaid here and is usually understood from verse 5"
+      },
+      "refs": [
+        "Ephesians 2:5"
+      ],
+      "original": {
+        "note": "In Paul's Greek the verse has “you” and “dead” but no word for making alive. That word comes in verse 5.",
+        "strong": [
+          "G4771",
+          "G3498"
+        ]
+      },
+      "evidence": "E. W. Bullinger finds an ellipsis here, usually supplied from verse 5. Albert Barnes says the words are supplied, but not improperly. A. R. Fausset (Jamieson, Fausset and Brown) and Alfred Barry (Ellicott's Commentary) supply them from verse 5, rightly but perhaps not necessarily in Barry's view. Joseph Benson says they are not in the original, and fills the gap from the chapter before.",
+      "limit": "On another reading the gap is filled from the end of chapter 1: you too He has filled with His gifts and graces, and so made alive.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 2:1",
+          "at": "Ellipsis, to be supplied out of a Succeeding Clause, pp. 109-110",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/109/mode/1up",
+          "quote": "There is evidently an Ellipsis in this verse; which has been variously supplied by translators; the usual mode being to Supply the words from a succeeding clause (verse 5)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Ephesians 2:1",
+          "quote": "The words \"hath he quickened,\" or \"made to live,\" are supplied, but not improperly, by our translators.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Ephesians 2:1",
+          "quote": "hath he quickened--supplied from the Greek ( Eph 2:5 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ephesians 2:1",
+          "quote": "The words “hath He quickened” (or, properly, did He quicken ) are supplied here from Eph 2:5 — rightly, as expressing the true sense and tending to greater clearness, but perhaps not necessarily.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ephesians 2:1",
+          "quote": "You hath he quickened Or, (as these words are not in the original,) if we connect this verse with the last clause of the preceding chapter, we may read, you hath he filled , namely, with his gifts and graces, and thereby hath made you alive to himself",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -415,6 +572,45 @@
       ]
     },
     {
+      "id": "ephesians-3-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 3:16",
+      "strength": "some interpreters",
+      "short": "“I ask” can be understood from Paul's bowed knees",
+      "about": "In verse 14 Paul says, “I bow my knees before the Father.” Here he gives what he prays for, but in the Greek he does not say that he is praying. “Praying” can be understood from his bowed knees, and the BSB fills the gap with “I ask.”",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied from a related word nearby",
+        "ref": "Ephesians 3:16",
+        "words": "I ask",
+        "means": "the word for praying is left out, and can be understood from the bowed knees of verse 14"
+      },
+      "refs": [
+        "Ephesians 3:14"
+      ],
+      "original": {
+        "note": "In Paul's Greek the first word is “that,” and then “He may give.” No word for asking or praying stands with them.",
+        "strong": [
+          "G2443",
+          "G1325"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies the word praying before this verse and takes it from the bowing of the knees in verse 14. He lists it where the verb is to be supplied from the noun.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 3:16",
+          "at": "Ellipsis, Where the Verb is to be supplied from the Noun, pp. 57-58",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/57/mode/1up",
+          "quote": "“[ Praying ] that he would grant you,” from “bowing my knees” in verse 14.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-3-17-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -500,6 +696,60 @@
       ]
     },
     {
+      "id": "ephesians-3-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 3:18-19",
+      "strength": "widely agreed",
+      "short": "Length, width, height and depth: of what?",
+      "about": "Paul prays that they may grasp “the length and width and height and depth,” and in the Greek he does not say of what. On one reading it is love, and the BSB fills the gap with “the love of Christ.” On another he leaves it open on purpose.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Ephesians 3:19",
+        "words": "of the love of Christ",
+        "means": "what the four measures belong to is left unsaid; on one reading it is the love of Christ"
+      },
+      "original": {
+        "note": "In Paul's Greek the four measures stand with no word to say of what. The love of Christ comes after them, as what Paul wants his readers to know.",
+        "strong": [
+          "G4114",
+          "G3372",
+          "G5311",
+          "G0899",
+          "G0026"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies the ellipsis from the clause before, so that the four are the measures of love. Joseph Benson fills it in as the love of Christ, embracing all mankind. Alfred Barry (Ellicott's Commentary) says Paul left the phrase incomplete of set purpose, and that if anything is supplied it should probably be the mystery.",
+      "limit": "Not every reader fills the gap with love. On another reading, if anything is filled in, it is probably “of the mystery,” the whole of what Paul has been writing about.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 3:17-19",
+          "at": "Ellipsis, to be supplied by Repeating a Word out of the Preceding Clause, pp. 79-80",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/79/mode/1up",
+          "quote": "supplying the Ellipsis from the preceding clause ... may be strong to apprehend with all the saints what the breadth and length and height and depth [ of love is ] even ( τε ) to know the love of Christ which passeth knowledge",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ephesians 3:18",
+          "quote": "what is the breadth Of the love of Christ, embracing all mankind; and length From everlasting to everlasting; and depth Descending into the abyss of our sin and misery to rescue us thence; and height Exalting us to the summit of heavenly glory and felicity",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ephesians 3:18",
+          "quote": "It has been asked, Of what? Various answers have been given; but as St. Paul has obviously of set purpose omitted all definition, leaving the phrase incomplete in absolute generality, no answer can be perfectly satisfactory. ... If anything is to be supplied, it should probably be “of the mystery” — i.e., of the whole mystery on which St. Paul had been dwelling",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-4-5-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -570,6 +820,91 @@
           "source": "benson",
           "on": "Psalm 68:18",
           "quote": "He certainly speaks principally of another and much more important event, typified, indeed, by that ascent of the ark, and the advantages resulting therefrom to the people, but far more glorious in itself ... He speaks of the ascension of the Messiah into heaven, in consequence of his victory over his and our enemies, obtained by his death and resurrection.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-4-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 4:8",
+      "strength": "some interpreters",
+      "short": "“Gave gifts” can be read as received, then gave",
+      "about": "Christ “gave gifts to men.” The psalm Paul quotes has “received gifts.” On one reading a word for receiving is left unsaid here and can be understood along with “gave”: He received the gifts and gave them to men.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word contained in another",
+        "ref": "Ephesians 4:8",
+        "words": "gave gifts",
+        "means": "on one reading, received gifts and gave them; the receiving is left unsaid"
+      },
+      "refs": [
+        "Psalm 68:18"
+      ],
+      "original": {
+        "note": "In Paul's Greek the verse has a word for “gave” and a word for “gifts,” but none for receiving.",
+        "strong": [
+          "G1325",
+          "G1390"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, among places where the word left out is contained in another word. He supplies the word receiving before gifts, so that Christ, receiving gifts, gave them to men, and he points back to Psalm 68:18.",
+      "limit": "This is one reading. The verse makes full sense as it stands, and the word for receiving is in the psalm, not here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 4:8",
+          "at": "Where the omitted Word is contained in another Word, p. 68",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/68/mode/1up",
+          "quote": "“When he ascended up on high, he led captivity captive and, [receiving] gifts, gave them to men.” See Psa 68:18 above.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-4-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 4:9",
+      "strength": "commonly held",
+      "short": "“This expression” is left for the reader to supply",
+      "about": "Paul takes up “He ascended” from the verse before and asks what it means. His wording has no word beside it to say what it is, and the reader can supply one: “this expression,” or, as it can also be filled out, “this fact.”",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Ephesians 4:9",
+        "words": "He ascended",
+        "means": "this expression, or it can be this fact, that He ascended; that word is left unsaid"
+      },
+      "refs": [
+        "Ephesians 4:8"
+      ],
+      "original": {
+        "note": "In Paul's Greek the small word “the” (to) stands before “He ascended,” with no word for “expression” or “fact” beside it.",
+        "strong": [
+          "G3588",
+          "G0305"
+        ]
+      },
+      "evidence": "E. W. Bullinger says the ellipsis must be supplied, and offers the word fact or the word expression before He ascended. Joseph Benson supplies the words this expression before that he ascended, and asks what it implies.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 4:9",
+          "at": "When the Verb Finite is wanting, pp. 30-31",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/30/mode/1up",
+          "quote": "But the Ellipsis must be supplied: “Now, this [fact]” or “Now, this [expression], He ascended, what is it unless that he also descended first into the lower parts of the earth?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ephesians 4:9",
+          "quote": "Now this expression, that he ascended, what is it? What does it imply, but that he descended first?",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -694,6 +1029,92 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "ephesians-4-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 4:22",
+      "strength": "some interpreters",
+      "short": "“I tell you” can be carried down from verse 17",
+      "about": "As the verse reads here, putting off the old self is part of what the readers were taught in Christ. The words can also be filled out from verse 17, where Paul says “I tell you this”: I tell you to put off your old self.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of words repeated from before",
+        "ref": "Ephesians 4:22",
+        "words": "to put off",
+        "means": "on one reading, I tell you to put off; “I tell you” is left unsaid and brought down from verse 17"
+      },
+      "refs": [
+        "Ephesians 4:17",
+        "Ephesians 4:21"
+      ],
+      "original": {
+        "note": "In Paul's Greek the verse opens with the word for putting off, followed by “you”; it has no word of its own for telling or saying.",
+        "strong": [
+          "G0659"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omission is to be supplied by repeating a word, and says we must repeat “I say also” from verse 17.",
+      "limit": "The words can also follow straight on from verse 21, “taught in Him,” as they do here, with nothing brought down from verse 17.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 4:22",
+          "at": "Where the Omission is to be supplied by repeating a word, pp. 89-90",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/89/mode/1up",
+          "quote": "We must repeat from verse 17, “[I say also] that ye put off concerning the former conversation the old man, which is corrupt according to the deceitful lusts.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-4-29-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 4:29",
+      "strength": "commonly held",
+      "short": "The word for talk is left unsaid the second time",
+      "about": "Paul forbids unwholesome talk and allows only what is helpful for building others up. In his wording the second half says “if any good,” and the word for speech is left for the reader to supply: if any speech is good for building up.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of connected words",
+        "ref": "Ephesians 4:29",
+        "words": "what is helpful",
+        "means": "any speech that is good for building others up; the word for speech is left unsaid"
+      },
+      "original": {
+        "note": "In Paul's Greek the word for talk (logos) stands in the first half of the verse; the second half has “if,” “any” and “good” with no word for speech beside them.",
+        "strong": [
+          "G3056",
+          "G1487",
+          "G5100",
+          "G0018"
+        ]
+      },
+      "evidence": "E. W. Bullinger fills out the ellipsis after the word if: if any speech be good to the use of edifying, let it be spoken. John Calvin likewise supplies the word speech in brackets, and says the phrase means simply, if it be useful.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 4:29",
+          "at": "When Certain Connected Words are omitted, pp. 51-52",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/51/mode/1up",
+          "quote": "With the “if” retained, the Ellipsis is properly supplied thus:- “Let no corrupt communication proceed out of your mouth, but, if any [speech be] good to the use of edifying, [let it be spoken] that it may minister grace unto the hearers.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Ephesians 4:29",
+          "quote": "Here a different phrase is employed, if any (speech) be good to the use of edifying, which means simply, if it be useful.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB does not show the gap: it has “only what is helpful” where Paul's Greek has “if any good.”"
     },
     {
       "id": "ephesians-4-30-anthropopatheia",
@@ -912,6 +1333,50 @@
       ]
     },
     {
+      "id": "ephesians-5-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 5:9",
+      "strength": "commonly held",
+      "short": "“Consists” fills a gap in Paul's wording",
+      "about": "Paul says what the fruit of the light is: “all goodness, righteousness, and truth.” His wording goes straight from “the light” to “in,” and the word between them is left for the reader to supply: the fruit consists in these things.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "Ephesians 5:9",
+        "words": "consists",
+        "means": "the word is left unsaid: the fruit of the light consists in these things"
+      },
+      "original": {
+        "note": "In Paul's Greek the word for “light” is followed at once by the word for “in”; no word for “consists” stands between them.",
+        "strong": [
+          "G5457",
+          "G1722"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the verb is wanting, and supplies consists: the fruit consists in these things. J. A. Bengel (Gnomon) fills out the small word en, in, as is in, consists in.",
+      "limit": "Some copies read “the Spirit” where this text has “the light.” The word left out is the same either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 5:9",
+          "at": "When the Verb Finite is wanting, p. 31",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/31/mode/1up",
+          "quote": "“For the fruit of the Spirit is in all goodness and righteousness and truth:” i.e., [consists] in these things. All the ancient MSS. and critical texts ... agree in reading φωτός (phōtos) of the light, instead of πνεύματος (pneumatos) of the Spirit",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Ephesians 5:9",
+          "quote": "ἐν, in) is in, consists in, etc.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/ephesians/5.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-5-16-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -991,6 +1456,47 @@
           "quote": "“Be filled with the Spirit”: i.e., not with the Person of the Holy Spirit surely! but with His operations: i.e., with the gifts which come through the ministry of the Word; as is clear from Col 3:16, where this effect is produced by the same cause: viz., occupation of the heart with God ... the Word of Christ dwelling richly within us.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-5-33-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ephesians 5:33",
+      "strength": "commonly held",
+      "short": "A word like “see” is left unsaid before “respect”",
+      "about": "Paul says the wife “must respect her husband.” His wording has only “that she respect,” and the word that leads into it is left out; the BSB smooths this over with “must.” “See” can be supplied, or “I wish.” On one reading it is left out in courtesy, which softens the force.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Ephesians 5:33",
+        "words": "must respect",
+        "means": "a word is left unsaid; it can be filled out as see that she respect, or I wish that she respect"
+      },
+      "original": {
+        "note": "In Paul's Greek the words for “the wife” are followed by “that” (hina) and “she respect”; no word for “see” or “I wish” stands there.",
+        "strong": [
+          "G2443",
+          "G5399"
+        ]
+      },
+      "evidence": "Albert Barnes says the word see is supplied by the translators, and that the meaning is the wife's special duty to show respect for her husband. J. A. Bengel (Gnomon) says to supply I will, or I wish, or something similar; he calls it an ellipsis, and says that in a feeling of courtesy it restrains the force of the word that.",
+      "limit": "The word left out does not take the duty away: the verse still tells the husband to love his wife and the wife to respect her husband.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Ephesians 5:33",
+          "quote": "And the wife see that she reverence her husband - The word \"see\" is supplied by our translators. The meaning is, that it was the special duty of the wife to show respect for her husband",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Ephesians 5:33",
+          "quote": "Supply I will, or I wish, or something similar ... The particle gives force; the ellipsis, in a feeling of courtesy, restrains that force",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/ephesians/5.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },

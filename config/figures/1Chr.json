@@ -1,6 +1,52 @@
 {
   "notes": [
     {
+      "id": "1-chronicles-4-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 4:7",
+      "strength": "commonly held",
+      "short": "The name Koz is left for the next verse to give",
+      "about": "The list of Helah’s sons stops at Ethnan in this verse. Koz, the first name in the next verse, is to be understood here as well, at the end of the list, so that he is counted with Helah’s sons. The BSB runs the two verses together, which gives the same sense.",
+      "refs": [
+        "1 Chronicles 4:8"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "1 Chronicles 4:7",
+        "words": "Ethnan",
+        "means": "after Ethnan the name Koz is left out, and must be understood from the start of the next verse"
+      },
+      "original": {
+        "note": "In Hebrew the list ends with “Ethnan”. The name Koz is written only in the next verse, which goes straight on to his own children.",
+        "strong": [
+          "H0869"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse where the omitted word is to be supplied out of a succeeding clause, and adds Koz to the list from verse 8. Joseph Benson, on verse 13, says Koz must be supplied here from the next verse, and that similar ellipses are met with elsewhere.",
+      "limit": "In the Hebrew, this verse names only three sons and does not say outright that Koz is another. That is read from the way the next verse goes on, and the BSB's “and Koz” takes it so.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Chronicles 4:7",
+          "at": "Ellipsis, where the omitted word is to be supplied out of a Succeeding Clause, pp. 104-105",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "“And the sons of Helah were , Zereth, and Jezoar, and Ethnan, [ and Coz ]”: supply from verse 8.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Chronicles 4:13",
+          "quote": "Hathath Understand, and Meonothai , out of the beginning of the following verse, as in 1Ch 4:7 , where Coz must be supplied from the next verse. And similar ellipses we meet with elsewhere.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-4-10-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -61,6 +107,79 @@
       ]
     },
     {
+      "id": "1-chronicles-5-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 5:12",
+      "strength": "some interpreters",
+      "short": "“lived” can be carried over from verse 11",
+      "about": "Verse 12 names four men of Gad, who lived in Bashan. In the original only “in Bashan” stands at the end, with no word for living there. That word can be carried over from the verse before, which says where the people of Gad lived.",
+      "refs": [
+        "1 Chronicles 5:11"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Chronicles 5:12",
+        "words": "who lived",
+        "means": "a word for living is left out, and can be understood from the verse before: these men lived in Bashan"
+      },
+      "original": {
+        "note": "In Hebrew the verse ends with “in Bashan” alone. The word for “lived” is written in verse 11 and is not written again here.",
+        "strong": [
+          "H1316"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) explains the added words in Bashan as dwelling there, because the Hebrew word for dwelt is to be repeated or supplied from the preceding verse.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 5:12-14",
+          "quote": "In Ch1 5:12 four names are mentioned, which are clearly those of heads of families or fathers'-houses, with the addition \"in Bashan,\" i.e., dwelling, for ישׁבוּ is to be repeated or supplied from the preceding verse.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-7-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 7:11",
+      "strength": "some interpreters",
+      "short": "“families”: the Hebrew leaves out “house”",
+      "about": "The sons of Jediael were heads of their families. The Hebrew can be read as a set phrase made shorter. In full it names the “house” of the fathers, that is, the family. Here the word for “house” is not written, as often happens with a phrase used again and again. The BSB gives the full sense.",
+      "refs": [
+        "1 Chronicles 7:7",
+        "1 Chronicles 7:9"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Chronicles 7:11",
+        "words": "families",
+        "means": "the houses of their fathers, that is, their families: the word “house” is left out and can be understood"
+      },
+      "original": {
+        "note": "In Hebrew the wording is heads of “the fathers”, with no word for “house”. In verses 7 and 9 the same phrase has the word for “house” in it.",
+        "strong": [
+          "H7218",
+          "H0001"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the expression is contracted, as often happens in formulas that recur, gives its meaning as the heads of their fathers’ houses, and traces the short wording to the fuller one that has the word for house. He also supplies registered in thought from verse 9.",
+      "limit": "On the same reading the word “registered” is also understood before these words, from verse 9: the men were listed by the heads of their families. The BSB says instead that these sons were the heads.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 7:10-11",
+          "quote": "In Ch1 7:11 the expression is contracted, as often happens in formulae which frequently recur; and the meaning is, \"All these are sons of Jediael ... (registered) according to the heads of their fathers'-houses ... האבות ראשׁי is contracted from בּית־אבות ראשׁי ... and the ל before ראשׁי ... depends upon the התיחשׂם ( Ch1 7:9 ) to be supplied in thought.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-9-33-type",
       "kind": "figure",
       "form": "type",
@@ -88,6 +207,40 @@
           "on": "1 Chronicles 9:14-34",
           "quote": "The singers were employed in that work day and night ... Thus was God continually praised, as it is fit he should be who is continually doing good. ... Thus was the temple a figure of the heavenly one, where they rest not day nor night from praising God",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-9-33-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 9:33",
+      "strength": "some interpreters",
+      "short": "“stayed” fills in a word that is left unsaid",
+      "about": "The musicians stayed in the temple chambers, free from other duties. The original has “in the chambers” with no word for staying, and a word for living or waiting there can be understood. The closing words can also be read as a short way of saying that they were in service, day and night.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Chronicles 9:33",
+        "words": "stayed",
+        "means": "a word for living or waiting is left out and can be understood: the musicians stayed in the temple chambers"
+      },
+      "original": {
+        "note": "In Hebrew “in the chambers” is followed at once by the word for “free”, with no word for staying. The verse ends with “in the work”, where the BSB has “on duty”.",
+        "strong": [
+          "H3957",
+          "H6362",
+          "H4399"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says we must supply dwelling or waiting with the word for in the cells of the temple courts, where the singers were freed from other business to give themselves to their service. He adds that the last word can be used elliptically for being in service.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 9:33-34",
+          "quote": "we must supply with בּלּשׁכת, dwelling or waiting in the cells of the courts of the temple, freed from every other business in order that they may apply themselves wholly to their service ... Yet בּמּלאכה can in this connection quite well be used elliptically or concisely for \"to be in service,\" i.e., to carry on their musical duties.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -321,6 +474,50 @@
       ]
     },
     {
+      "id": "1-chronicles-15-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 15:13",
+      "strength": "commonly held",
+      "short": "What the Levites did not do is left unsaid",
+      "about": "David says the Levites were not with them the first time. The original says only that the first time it was not “you”, and stops. The rest can be filled in from the account: it was not the Levites who brought up the ark. For this, David says, God’s anger burst forth.",
+      "refs": [
+        "1 Chronicles 13:7",
+        "1 Chronicles 15:2"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Chronicles 15:13",
+        "words": "with us",
+        "means": "the end of the thought is left out and can be understood from the account: it was not the Levites who brought up the ark"
+      },
+      "original": {
+        "note": "In Hebrew the opening says only that the first time it was “not you”. Neither “with us” nor any word for bringing the ark is written.",
+        "strong": [
+          "H0859"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the predicate is wanting in the first clause but may easily be supplied from the context, and supplies who brought it up. C. J. Ball (Ellicott’s Commentary) says the Hebrew seems to mean that on the first occasion it was not the heads of the Levitical houses who carried up the ark, but Uzza and Ahio.",
+      "limit": "The BSB fills the gap by saying that the Levites were not there. That they were not the ones who brought up the ark is another way to fill it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 15:13",
+          "quote": "\"For because in the beginning (i.e., when the ark was removed from the house of Amminadab, Ch1 13:1-14 ) it was not you (sc., who brought it up), did Jahve our God made a breach upon us,\" ... In the first clause the predicate is wanting, but it may easily be supplied from the context.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 15:13",
+          "quote": "The Hebrew seems to mean, for because on the first occasion it was not you (that is, the heads of the Levitical houses) — scil., who carried up the ark, but Uzza and Ahio, sons of Abinadab ( 2Sa 6:3 ).",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-16-1-type",
       "kind": "figure",
       "form": "type",
@@ -347,6 +544,52 @@
           "on": "Psalm 96:1",
           "quote": "The substance of this Psalm, and portions of the ninety-seventh, ninety-eighth, and hundredth, are found in 1Ch. 16:7-36, which was used by David's directions in the dedication of the tabernacle on Mount Zion. The dispensation of the Messiah was typified by that event, involving, as it did, a more permanent seat of worship, and the introduction of additional and more spiritual services.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-16-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 16:7",
+      "strength": "commonly held",
+      "short": "“This song”: a word the original leaves out",
+      "about": "David hands Asaph and his brothers something with which to thank the LORD, and the original does not say what it is. “This song” fills the gap: the song begins in the next verse. The gap can also be filled with simpler words: David gave them the words that follow.",
+      "refs": [
+        "1 Chronicles 16:8"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the object, after the verb",
+        "ref": "1 Chronicles 16:7",
+        "words": "this song",
+        "means": "what David handed over is left unsaid: the song, or the words, that follow"
+      },
+      "original": {
+        "note": "In Hebrew, David “gave” (natan) to thank the LORD, by the hand of Asaph and his brothers. No word for a song or a psalm stands in the verse.",
+        "strong": [
+          "H5414"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, the omission of the object after the verb, and says the gap might also be supplied with the following words. Joseph Benson says David gave the singers the song or hymn which follows, but that there is nothing in the Hebrew for psalm, and gives the Greek version's reading: David appointed at first to praise the Lord.",
+      "limit": "On another reading nothing is missing: on that day David first appointed the praising of the LORD itself, by the hand of Asaph and his brothers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Chronicles 16:7",
+          "at": "Ellipsis: The Omission of the Object or Accusative, etc., after the verb, pp. 8-9",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/8/mode/1up",
+          "quote": "“Then on that day, David delivered first this psalm to thank the Lord, etc.” The Ellipsis might also be supplied thus: “David delivered first [ the following words ] to thank the Lord, etc.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Chronicles 16:7",
+          "quote": "he gave them the song or hymn which follows. There is, however, nothing in the Hebrew for psalm. And the translation of the LXX. is perfectly accurate, save that they have rendered נתן, he gave , by εταξε, he appointed. It is, Then, in that day David appointed at first (εν αρχη, in the beginning ) to praise the Lord, by the hand of Asaph and his brethren.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -451,6 +694,94 @@
           "quote": "“Thou knowest ( i.e. , hast respect to) thy servant.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-17-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 17:18",
+      "strength": "commonly held",
+      "short": "“So honoring”: only “honor” is in the original",
+      "about": "David asks what more he can say to God for the honor shown him. The original has only the word “honor” beside “Your servant” and leaves out the act that joins the two. It is filled out as the honor God has put on His servant, and “so honoring” gives the same sense.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a verb, to be supplied from the noun",
+        "ref": "1 Chronicles 17:18",
+        "words": "so honoring",
+        "means": "the honor God has put on David: the original says “honor” and leaves the giving of it unsaid"
+      },
+      "original": {
+        "note": "In Hebrew, “honor” (kavod) stands beside “Your servant,” and no word there says that the honor was given to him or put on him.",
+        "strong": [
+          "H3519"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the verb is to be supplied from the noun, and explains the words as the honor put upon God's servant. George Rawlinson (Barnes' Notes) explains them as the honor which God has done for His servant.",
+      "limit": "The words can also be read with nothing missing, as honor concerning God's servant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Chronicles 17:18",
+          "at": "Ellipsis: Where the Verb is to be supplied from the Noun, pp. 56-57",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/56/mode/1up",
+          "quote": "“What can David speak more to thee for the honour of thy servant?” i.e. , the honour put upon thy servant.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Chronicles 17:18",
+          "quote": "For the honor of thy servant - i. e., \"for the honor which Thou hast done for Thy servant.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-18-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 18:10",
+      "strength": "commonly held",
+      "short": "“Hadoram brought”: left unsaid in the original",
+      "about": "King Tou sends his son Hadoram to David. The original then goes straight to the gifts, all kinds of articles of gold and silver and bronze, without saying that Hadoram had them with him. In the original of 2 Samuel 8:10, where he is called Joram, the missing words stand: they were in his hand.",
+      "refs": [
+        "2 Samuel 8:10"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of certain connected words",
+        "ref": "1 Chronicles 18:10",
+        "words": "Hadoram brought",
+        "means": "the gifts were in Hadoram's hand: the original leaves this out here, but has it in 2 Samuel 8:10"
+      },
+      "original": {
+        "note": "In Hebrew, the last part of the verse only lists the articles (keli) and their metals. It has no word for bringing and does not name Hadoram again.",
+        "strong": [
+          "H3627"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when certain connected words are omitted in the same member of a passage, and supplies from 2 Samuel 8:10 that they were in his hand. C. J. Ball (Ellicott's Commentary) sets the same words of Samuel beside the verse and says the clause is here curtailed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Chronicles 18:10",
+          "at": "Ellipsis: When Certain Connected Words are omitted in the same Member of a Passage, pp. 48-49",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/48/mode/1up",
+          "quote": "The R.V. [Note: The Revised Version, 1881.] supplies “and he had with him .” But the Ellipsis is to be supplied from 2Sa 8:10 , thus, “And all manner of vessels of gold and silver and brass were in his hand ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Chronicles 18:10",
+          "quote": "And ... all manner... — Samuel, “and in his hand [were] vessels of silver, and vessels of gold,” &c. The clause is here curtailed.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -664,6 +995,43 @@
       ]
     },
     {
+      "id": "1-chronicles-25-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 25:4",
+      "strength": "some interpreters",
+      "short": "“Giddalti” may share the end of the next name",
+      "about": "Heman's fourteen sons are listed by name. The name after Giddalti, Romamti-ezer, is made of two words in the original. On one reading its second word, “ezer,” is to be understood after Giddalti as well, so that his name would be Giddalti-ezer.",
+      "refs": [
+        "1 Chronicles 25:29"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Chronicles 25:4",
+        "words": "Giddalti",
+        "means": "on one reading, Giddalti-ezer: the “ezer” of the next name is understood here too"
+      },
+      "original": {
+        "note": "In Hebrew, Romamti-ezer is written as two words. Giddalti is written as one, with no “ezer” after it.",
+        "strong": [
+          "H1437",
+          "H7320"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that Romamti-ezer is one name, although its word ezer is without doubt to be supplied after Giddalti also.",
+      "limit": "Verse 29 names him again as Giddalti alone, so the name can also be taken as complete as it stands.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 25:4",
+          "quote": "עזר רממתּי is one name, cf. 31, although עזר is without doubt to be supplied also after גּדּלתּי.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-26-20-type",
       "kind": "figure",
       "form": "type",
@@ -794,6 +1162,42 @@
           "on": "1 Chronicles 28:11-21",
           "quote": "The temple must be a sacred thing and a type of Christ ... it must not be left to man's art or invention to contrive it, but must be framed by divine institution. Christ the true temple, the church the gospel temple, and heaven the everlasting temple, are all framed according to the divine councils",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-28-17-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Chronicles 28:17",
+      "strength": "some interpreters",
+      "short": "The forks and bowls: what was given may go unsaid",
+      "about": "David hands Solomon the plans for the temple. The original here names the forks, bowls and pitchers and their pure gold, but not what he gave for them. The BSB fills the gap with the weight of the gold. Another reading fills it from verse 11: he gave Solomon the pattern, or plan, of the forks.",
+      "refs": [
+        "1 Chronicles 28:11"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Chronicles 28:17",
+        "words": "the weight of the pure gold",
+        "means": "what David gave for the forks is not said: the weight of their gold or, on one reading, the pattern of them"
+      },
+      "original": {
+        "note": "In Hebrew, the verse opens with the forks (mizlagah), the bowls and the pitchers, then “pure gold.” No word before them says what was given.",
+        "strong": [
+          "H4207"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that before the forks we should probably supply words from verse 11: he gave him the pattern of the forks.",
+      "limit": "The words can also be read with nothing missing, as saying that the forks, bowls and pitchers were of pure gold.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 28:17",
+          "quote": "Before וגו והמּזלגות we should probably supply from Ch1 28:11 : \"he gave him the pattern of the forks",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

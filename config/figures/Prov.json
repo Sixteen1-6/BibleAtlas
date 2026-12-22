@@ -2599,6 +2599,59 @@
       ]
     },
     {
+      "id": "proverbs-10-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 10:1",
+      "strength": "widely agreed",
+      "short": "One parent is named in each line; both are meant",
+      "about": "A wise son brings joy to his father, and a foolish son grief to his mother. Each line names one parent and leaves the other to be understood. The joy is the mother's as well as the father's, and the grief is the father's as well as the mother's.",
+      "refs": [
+        "Proverbs 17:25"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of single words in both clauses",
+        "ref": "Proverbs 10:1",
+        "words": "his father",
+        "means": "his father, with his mother understood too, as the second line's “his mother” takes in his father"
+      },
+      "original": {
+        "note": "In Hebrew the first line has the word for a father (av) and no word for a mother; the second has the word for his mother (em) and no word for a father.",
+        "strong": [
+          "H0001",
+          "H0517"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where both clauses are involved: father is to be understood in the latter clause and mother in the former. Joseph Benson says both parents are to be understood in both branches, though one is expressed in each. Franz Delitzsch (Keil and Delitzsch) says the idea of the parents is only separated, and the two members supply each other.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 10:1",
+          "at": "Ellipsis, Complex: Where both Clauses are Involved, pp. 110-111",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/110/mode/1up",
+          "quote": "Here the word “father” in the former clause is to be understood in the latter; and the word “mother” in the latter clause is to be understood in the former. For a wise son is a joy to a mother as well as to a father, and a foolish son is a heaviness to a father as well as to a mother.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Proverbs 10:1",
+          "quote": "both parents are to be understood in both branches of the sentence, as is evident from the nature of the thing, which affects both of them, and from parallel places, as Pro 17:25 ; Pro 30:17 , although only one be expressed in each branch for the greater elegance.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 10:1",
+          "quote": "A wise son maketh glad his father; A foolish son is his mother's grief. ... The idea of the parents is in this way only separated, and the two members stand in suppletive interchangeable relationship.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-10-2-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2874,6 +2927,58 @@
           "quote": "Right speech is the fruit of a good heart, but the wicked show theirs to be useless.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-10-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 10:23",
+      "strength": "widely agreed",
+      "short": "Wisdom can be the wise man's delight as well",
+      "about": "The fool delights in shameful conduct, but a man of understanding has wisdom. The original has no word where “has” stands. The gap can be filled from the first line: as wrongdoing is like sport to the fool, so wisdom is to the man of understanding, and he rejoices in it.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a repeated word",
+        "ref": "Proverbs 10:23",
+        "words": "has",
+        "means": "no word stands here in the original; it can be filled from the first line: wisdom is as sport, a pleasure, to the man of understanding"
+      },
+      "original": {
+        "note": "In Hebrew the first line says shameful conduct is like sport (sechoq) to a fool. The second says only this: and wisdom to a man of understanding. It has no word for “has”.",
+        "strong": [
+          "H7814",
+          "H2451",
+          "H8394"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, supplied by repeating words out of the preceding clause: to exercise wisdom is as sport to a man of understanding. Franz Delitzsch (Keil and Delitzsch) supplies in brackets that wisdom appears as sport to him, and adds that it brings him joy. J. W. Nutt (Ellicott) supplies in brackets that it is sport to him: he rejoices in wise thoughts and deeds.",
+      "limit": "The line can also be read with nothing carried over from the first: the man of understanding has wisdom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 10:23",
+          "at": "Ellipsis, supplied by Repeating a word out of the Preceding Clause, pp. 83-84",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/83/mode/1up",
+          "quote": "It is as sport to a fool to do mischief, but [ to exercise ] wisdom [ is as sport ] to a man of understanding.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 10:23",
+          "quote": "Sinful conduct appears to the fool, who places himself above the solemnity of the moral law, as sport; and wisdom, on the contrary, (appears as sport) to a man of understanding. ... for he follows in this an inner impulse, it brings to him joy, it is the element in which he feels himself satisfied.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Proverbs 10:23",
+          "quote": "Rather, But wisdom ( is sport ) to a man of understanding, i.e., one rejoices in mischief, the other ... in wise thoughts and deeds.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3365,6 +3470,40 @@
       ]
     },
     {
+      "id": "proverbs-12-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 12:12",
+      "strength": "some interpreters",
+      "short": "The root “flourishes”: what it gives is unsaid",
+      "about": "The wicked desire the plunder of evil men, but the root of the righteous flourishes. In the original the root “gives”, and the line stops without saying what. It can be filled out from what a root is: it brings forth what lies in its nature.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Proverbs 12:12",
+        "words": "flourishes",
+        "means": "“gives”, with the thing given left unsaid: what it lies in a root's nature to bring forth"
+      },
+      "original": {
+        "note": "In Hebrew the last word of the line is “gives” (natan), and no word follows to say what the root gives.",
+        "strong": [
+          "H5414",
+          "H8328"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) translates that the root shoots forth. He says the object of the verb is self-evident, and that “the root giveth” means it is productive in bringing forth what lies in its nature.",
+      "limit": "This is one reading. The word has also been taken to say that the root endures, or holds fast.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 12:12",
+          "quote": "But the root of the righteous shoots forth. ... The obj. is self-evident. ... The root giveth, is equivalent to, it is productive in bringing forth that which lies in its nature.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-12-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3459,6 +3598,50 @@
           "quote": "Those who plot and devise evil against others begin by deceiving them, and end by deceiving themselves also; whereas the “counsellors of peace,” who seek the good of their neighbours, bring joy to them and to themselves also",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-13-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 13:1",
+      "strength": "commonly held",
+      "short": "“Heeds” can be understood from the second line",
+      "about": "A wise son heeds his father's discipline, but a mocker does not listen to rebuke. In the original the first line has no word for what the son does with the discipline. It can be understood from the second line: he hears it, as the mocker does not.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word from the next clause",
+        "ref": "Proverbs 13:1",
+        "words": "heeds",
+        "means": "“listens to”, a word left out here that can be understood from the second line, where the mocker does not listen"
+      },
+      "original": {
+        "note": "In Hebrew the first line has only the words for a wise son and a father's discipline. The word for listening, shama, stands in the second line alone.",
+        "strong": [
+          "H8085",
+          "H4148"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is to be supplied out of a succeeding clause. He calls the ellipsis plain, and says the A.V., which reads heareth, supplies it correctly. E. H. Plumptre (Barnes' Notes) says that at heareth the verb of the second clause is inserted in the first.",
+      "limit": "The first line can also be read with no word added: a wise son is his father's discipline, that is, the fruit of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 13:1",
+          "at": "Ellipsis, supplied out of a Succeeding Clause, pp. 104-105",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "“A wise son heareth his father’s instruction: but a scorner heareth not rebuke.” Here the Ellipsis is plain, and is correctly supplied in the A.V.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Proverbs 13:1",
+          "quote": "Heareth - The verb of the second clause is inserted in the first, just as in the next verse that of the first is inserted in the second.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4730,6 +4913,50 @@
       ]
     },
     {
+      "id": "proverbs-17-21-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 17:21",
+      "strength": "commonly held",
+      "short": "“To his own grief”: a word may be left unsaid",
+      "about": "The verse says that a man who fathers a fool does so to his own grief. The Hebrew names the one who fathers a fool, then adds only: to grief for him. The gap can be filled by saying the fathering again: he fathers him to his own grief.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a repeated word",
+        "ref": "Proverbs 17:21",
+        "words": "to his own grief",
+        "means": "he fathers him to his own grief: the word for fathering is not said a second time, and can be understood"
+      },
+      "original": {
+        "note": "In Hebrew the line reads, word for word: one who fathers a fool, to grief for him. No second word says what he does.",
+        "strong": [
+          "H3205",
+          "H8424"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omission is to be supplied by repeating a word out of the clause before: he begets him to his sorrow. Franz Delitzsch (Keil and Delitzsch) says the word for begetting may be supplied before “to grief”, though the words may also be read as a full statement.",
+      "limit": "The Hebrew words can also be read as a full statement with nothing repeated: a man fathers a fool, and it brings grief to him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 17:21",
+          "at": "Ellipsis: Where the omission is to be supplied by repeating a word or words out of the preceding clause, pp. 83-84",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/83/mode/1up",
+          "quote": "“He that begetteth a fool doeth it to his sorrow,” i.e., begetteth him to his sorrow.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 17:21",
+          "quote": "It is admissible to supply ילדו, developing itself from ילד, before לתוּגה לו ... but not less admissible is it to interpret לתוגה לו as a noun-clause corresponding to the ולא־ישׂמח (thus to be written with Makkeph): it brings grief to him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-18-4-building",
       "kind": "parallelism",
       "form": "building",
@@ -5006,6 +5233,67 @@
           "quote": "The point and the parallel, therefore, lies in the plural “friends”:  i.e. , or many friends in contrast with the faithfulness of the one “friend”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-19-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 19:1",
+      "strength": "widely agreed",
+      "short": "“A fool”: a rich one, though that is not said",
+      "about": "The proverb sets a poor man who walks with integrity above a fool with perverse lips. It never says that the fool is rich, but the contrast with the poor man lets that be understood. A proverb much like it names the rich man: “than a rich man whose ways are perverse.”",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied from a contrary word",
+        "ref": "Proverbs 19:1",
+        "words": "a fool",
+        "means": "a rich man who is a fool: “rich” is left out, and the contrast with the poor man supplies it"
+      },
+      "refs": [
+        "Proverbs 28:6"
+      ],
+      "original": {
+        "note": "In Hebrew the second half reads, word for word: than one crooked in his lips, and he is a fool. No word there says that he is rich.",
+        "strong": [
+          "H6141",
+          "H3684"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where the omitted word is to be supplied from a contrary word, supplies the rich, to complete a contrast clearly implied. E. H. Plumptre (Barnes' Notes) says the perverse man is the rich fool. J. W. Nutt (Ellicott) thinks a rich man likely, from Proverbs 28:6. Franz Delitzsch (Keil and Delitzsch) sees one not poor, proud of his wealth.",
+      "limit": "The verse itself does not call the fool rich. That is drawn from the contrast with the poor man and from the proverb like it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 19:1",
+          "at": "Ellipsis: Where the omitted word is to be supplied from a contrary word, pp. 59-60",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/59/mode/1up",
+          "quote": "“Better is the poor that walketh in his integrity, than [the rich, that is] perverse in his lips, and is a fool.” ... It is necessary merely to define the person as rich to complete the contrast which is clearly implied.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Proverbs 19:1",
+          "quote": "The \"perverse\" man is the rich fool, as contrasted with the poor man who is upright.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Proverbs 19:1",
+          "quote": "That a rich man is here intended appears likely from the parallel passage in Pro 28:6 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 19:1",
+          "quote": "If one with haughty, scornful lips is opposed to the poor, then it is manifestly one not poor who thinks to raise himself above the poor, and haughtily looks down on him. And if it is said that, in spite of this proud demeanour, he is a fool, then this presents the figure of one proud of his wealth",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5321,6 +5609,43 @@
       ]
     },
     {
+      "id": "proverbs-21-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 21:1",
+      "strength": "some interpreters",
+      "short": "“A waterway”: a gardener can be understood",
+      "about": "The king's heart is a waterway in the LORD's hand, and He directs it where He pleases. The picture can be filled out: as a garden's water channels are in the hand of the gardener, so the king's heart is in the LORD's hand, and is as easily turned. The verse does not mention the gardener.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of repeated words",
+        "ref": "Proverbs 21:1",
+        "words": "a waterway",
+        "means": "the little water channels of a garden, which are in the hand of the gardener: on this reading, that last part is left unsaid"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with “streams of water”, set beside the king's heart in the LORD's hand. No word in it speaks of a gardener.",
+        "strong": [
+          "H6388",
+          "H4325"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where a word or words are to be repeated out of the preceding clause, supplies after the channels of water that they are in the hand of the gardener. He explains that the LORD turns the king's heart as easily as a gardener turns a garden's little channels by the simple movement of his foot.",
+      "limit": "This is one reading. The verse is also complete as it stands: the king's heart is itself the waterway, in the hand of the LORD.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 21:1",
+          "at": "Ellipsis: Where the omission is to be supplied by repeating a word or words out of the preceding clause, pp. 98-99",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/98/mode/1up",
+          "quote": "Now we are able to supply the Ellipsis correctly in this verse:- “The king’s heart is in the hand of the Lord as the palgey mayim [are in the hand of the gardener]: He turneth it whithersoever He will.” ... just as the little channels of water in a garden are turned about by the gardener by the simple movement of his foot, so the king’s heart is as easily turned about by the Lord",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-21-2-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -5368,6 +5693,52 @@
           "quote": "The next group extends from Pro 21:2 to Pro 21:8 , where it closes as it began. 2 Every way of a man is right in his own eyes; But a weigher of hearts is Jahve.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-21-5-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 21:5",
+      "strength": "commonly held",
+      "short": "“Leads”: a word the Hebrew leaves unsaid",
+      "about": "The plans of the diligent end in plenty, and haste ends in poverty. In the Hebrew neither half has a word for “bring” or “leads”: the plans of the diligent, only to plenty; every hasty person, only to want. The reader supplies a word such as tend or reach.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "Proverbs 21:5",
+        "words": "leads",
+        "means": "haste tends only to want: the Hebrew has no word for “leads” here, and one like it is to be understood"
+      },
+      "original": {
+        "note": "In Hebrew the verse reads, word for word: plans of a diligent one, only to gain; and every hasty one, only to want.",
+        "strong": [
+          "H4284",
+          "H4195",
+          "H0213",
+          "H4270"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, when the infinitive of the verb is wanting, fills in the second half: the thoughts of everyone who hastens to get riches tend only to want. Franz Delitzsch (Keil and Delitzsch), following the Hebrew construction, adds reach in brackets to the first half, and this his hastening to the second.",
+      "limit": "One reading also fills in what the haste is for: getting riches. The verse itself does not say.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 21:5",
+          "at": "Ellipsis: When the infinitive of the verb is wanting, pp. 36-37",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/36/mode/1up",
+          "quote": "“The thoughts of the diligent tend only to excess, and [the thoughts] of every one that hasteth [to get riches tend] only to want.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 21:5",
+          "quote": "agreeably to the Heb. construction: The thoughts of the industrious are (reach) only to gain, And every one who hastens - it (this his hastening) is only to loss.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5930,6 +6301,67 @@
       ]
     },
     {
+      "id": "proverbs-24-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 24:18",
+      "strength": "widely agreed",
+      "short": "Wrath turned “away from him”, and onto whom?",
+      "about": "The verse warns anyone who gloats when an enemy falls: the LORD will see and disapprove, and turn His wrath away from that enemy. There the verse stops. What is left to be understood is where the wrath goes next: onto the one who gloats.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied from a contrary word",
+        "ref": "Proverbs 24:18",
+        "words": "away from him",
+        "means": "away from the fallen enemy and onto you, the one who gloats: the last part is left unsaid"
+      },
+      "refs": [
+        "Proverbs 24:17"
+      ],
+      "original": {
+        "note": "In Hebrew, as in English, the verse ends with the wrath turned back from him. No word says where it turns next.",
+        "strong": [
+          "H7725",
+          "H0639"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where the omitted word is to be supplied from a contrary word, adds “to thee”, without which he finds no sense in the words. J. W. Nutt (Ellicott) explains: upon thee, as the deeper sinner. Matthew Henry says it is implied that God will turn His wrath against thee. Adam Clarke explains: lest He take the punishment from him and inflict it on thee.",
+      "limit": "The verse itself says only that the wrath turns away from the enemy. That it then falls on the one who gloats is understood, not stated.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 24:17-18",
+          "at": "Ellipsis: Where the omitted word is to be supplied from a contrary word, pp. 59-60",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/59/mode/1up",
+          "quote": "lest the Lord see it, and it displease him, and he turn away his wrath from him [to thee].” Without the supply of this Ellipsis ... there is no sense in the words.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Proverbs 24:18",
+          "quote": "And he turn away his wrath from him. — Upon thee as having sinned more deeply than thine enemy in thus rejoicing at his misfortunes.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Proverbs 24:17-18",
+          "quote": "nay, it is implied that when he turns his wrath from him he will turn it against thee and the cup of trembling shall be put into thy hand.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Proverbs 24:18",
+          "quote": "Wrath is here taken for the effect of wrath, punishment; and the meaning must be as paraphrased above - lest he take the punishment from him, and inflict it upon thee.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-24-27-building",
       "kind": "parallelism",
       "form": "building",
@@ -6092,6 +6524,97 @@
           "quote": "The soft, gentle tongue (cf. רך, Pro 15:1 ) is the opposite of a passionate, sharp, coarse one, which only the more increases the resistance which it seeks to overcome. ... cutting, immoderate language, embitters and drives away; gentle words, on the contrary, persuade, if not immediately, yet by this, that they remain as it were unchangeable.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-25-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 25:22",
+      "strength": "commonly held",
+      "short": "“Heap burning coals”: one word does two jobs",
+      "about": "The verse says that feeding a hungry enemy will heap burning coals on his head. The Hebrew word here first means to fetch or take hold of fire. Joined to “on his head”, it takes in a second step that is left unsaid: putting the coals there.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word contained in another word",
+        "ref": "Proverbs 25:22",
+        "words": "heap",
+        "means": "take up the coals and put them there: by itself the Hebrew word says only the taking up"
+      },
+      "refs": [
+        "Proverbs 25:21"
+      ],
+      "original": {
+        "note": "In Hebrew the word is chathah, to take hold of or fetch fire. No second word says that the coals are then placed on his head.",
+        "strong": [
+          "H2846"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is contained in another word: the word means to take hold of, so he supplies “and place”. Franz Delitzsch (Keil and Delitzsch) says it first means only to fetch or bring fire, but here, joined to the word for on, to fetch and hence to heap up.",
+      "limit": "This is about the wording only, not about what the burning coals picture.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 25:22",
+          "at": "Ellipsis: Where the omitted word is contained in another word, the one combining the two significations, pp. 64-65",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/64/mode/1up",
+          "quote": "“for coals of fire thou Shalt receive [and place] upon his head.” The verb חָתָה (chathah) means to take hold of, to seize, ... elsewhere always of taking up fire or burning coals.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 25:21-22",
+          "quote": "The expression, \"thou shalt heap\" (σωρεύσεις), is also appropriate; for חתה certainly means first only to fetch or bring fire (vid., Pro 6:27 ); but here, by virtue of the constructio praegnans with על, to fetch, and hence to heap up - to pile upon.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-25-27-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 25:27",
+      "strength": "commonly held",
+      "short": "One “not” can serve both lines of the proverb",
+      "about": "The proverb says it is not good to eat too much honey or to search out one’s own glory. In Hebrew the word “not” stands only in the first line. It can be carried over into the second: for people to search out their own glory is not glory.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Proverbs 25:27",
+        "words": "to search out one’s own glory",
+        "means": "the word “not” is left out here and understood from the first line: seeking one’s own glory is not glory",
+        "part": "Of a “not” repeated from the preceding clause"
+      },
+      "original": {
+        "note": "In Hebrew the second line has no “not”. Word for word it is only: and the search of their glory, glory. The “not” stands once, before “good” in the first line.",
+        "strong": [
+          "H3808",
+          "H2714",
+          "H3519"
+        ]
+      },
+      "evidence": "Matthew Poole says the negative particle not is understood here out of the former part of the verse. E. W. Bullinger lists the verse under Ellipsis, where an omitted particle is to be repeated from the preceding clause, among the negatives. He says the negative is frequently omitted, and here gives: for men to search their own glory is not glory.",
+      "limit": "The BSB joins the two lines, so its one “not good” covers both. The second line is short and hard in Hebrew, and it is read in more than one way. Some readings do not supply a “not”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Proverbs 25:27",
+          "quote": "The negative particle not is here understood out of the former part of the verse",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/proverbs/25.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 25:27",
+          "at": "Ellipsis: Where an omitted Particle is to be repeated from the preceding clause (Negatives), p. 93",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/93/mode/1up",
+          "quote": "The negative is frequently omitted ... It is not good to eat much honey: so for men to search their own glory is not glory.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -6912,6 +7435,45 @@
       ]
     },
     {
+      "id": "proverbs-28-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 28:16",
+      "strength": "some interpreters",
+      "short": "The oppressor’s end may be left for us to supply",
+      "about": "The verse says a leader who lacks judgment is also a great oppressor, but one who hates dishonest profit will prolong his days. It does not say what becomes of the oppressor. On one reading, the opposite line supplies it: he will cut his days short.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied from a contrary word",
+        "ref": "Proverbs 28:16",
+        "words": "a great oppressor",
+        "means": "what becomes of him is left unsaid, and can be supplied from the opposite line: he will cut his days short"
+      },
+      "original": {
+        "note": "In Hebrew the first line has no “is”. It only names a leader lacking judgment and great in oppression, and the next words turn at once to the one who hates dishonest profit.",
+        "strong": [
+          "H5057",
+          "H2638",
+          "H4642",
+          "H8130"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under places where the omitted word is to be supplied from a contrary word. In brackets he fills out the first line: the prince that lacks understanding, and also a great oppressor, shall cut off his days.",
+      "limit": "This is one reading of a short Hebrew line. The BSB takes the line as complete in itself: a leader who lacks judgment is also a great oppressor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 28:16",
+          "at": "Ellipsis: Where the omitted Word is to be supplied from a Contrary Word, pp. 59-60",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/59/mode/1up",
+          "quote": "“The prince that lacketh understanding [ and ] also a great oppressor [ shall cut off his days ], but he that hateth covetousness, shall prolong his days.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-28-21-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -6944,6 +7506,41 @@
           "on": "Proverbs 28:21",
           "quote": "For, for a piece of bread. — A thing proverbially of little value. (Comp. Eze 13:19 .) That man will transgress. — So degrading is the habit of servility.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-28-27-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 28:27",
+      "strength": "some interpreters",
+      "short": "In Hebrew the giver’s “to him” is left unsaid",
+      "about": "The proverb says that whoever gives to the poor will not be in need. The Hebrew line is shorter: it names the giver, then says only that there is no lack. The words “to him”, pointing back to the giver, can be supplied: he is the one who will have no lack.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Proverbs 28:27",
+        "words": "will not be in need",
+        "means": "“to him” is left out and understood: there is no lack to the one who gives to the poor"
+      },
+      "original": {
+        "note": "In Hebrew the line is only four words: the one who gives, to the poor, there is no, lack. No word says whose lack is meant.",
+        "strong": [
+          "H5414",
+          "H7326",
+          "H0369",
+          "H4270"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says that in the first line the pronoun referring back to the subject, the giver, is to be supplied, and explains that he who gives to the poor has no want.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 28:27",
+          "quote": "In the first line the pronoun לּו, referring back to the subject noun, is to be supplied, as at Pro 27:7 להּ. He who gives to the poor has no want (מחסּור), for God's blessing reimburses him richly for what he bestows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7307,6 +7904,71 @@
           "on": "Proverbs 6:16",
           "quote": "This numerical form of proverb ... is found also in Pro 30:15-16 ; Pro 30:18-19 ; Pro 30:21-23 ; Pro 30:29-31 ; Job 5:19 ... in all these instances the number first named is increased afterwards by one.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-31-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Proverbs 31:2",
+      "strength": "widely agreed",
+      "short": "In Hebrew Lemuel’s mother says only “What, my son?”",
+      "about": "King Lemuel’s mother begins, “What shall I say, O my son?” In Hebrew the opening is only “What, my son?” The rest of the question is left to be understood: what is she to say to him? The short question, asked three times, shows how deeply she cares for him.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Proverbs 31:2",
+        "words": "shall I say",
+        "means": "these words are left out and understood: what am I to say to you, my son?"
+      },
+      "original": {
+        "note": "In Hebrew the verse has only mah, “what”, three times, each time followed by a name for her son. No word in it means “shall I say”.",
+        "strong": [
+          "H4100",
+          "H1121"
+        ]
+      },
+      "refs": [
+        "Proverbs 31:1"
+      ],
+      "evidence": "Adam Clarke calls the verse very elliptical. A. R. Fausset (Jamieson, Fausset and Brown) and J. W. Nutt (Ellicott) both fill out the opening as what shall I say. Joseph Benson has her ask what words to take and what counsels to give, a short speech arguing her great passion for him. Franz Delitzsch (Keil and Delitzsch) also reads what shall I say, like a deep sigh from the mother’s heart.",
+      "limit": "The gap has been filled in different ways, in some cases with a whole sentence.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Proverbs 31:2",
+          "quote": "This verse is very elliptical; and commentators, according to their different tastes, have inserted words, indeed some of them a whole sentence, to make up the sense.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Proverbs 31:2",
+          "quote": "What, my son?--that is, What shall I say? Repetitions denote earnestness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Proverbs 31:2",
+          "quote": "What, my son ? — i.e. , what shall I say? The question, thrice repeated, shows her extreme anxiety to give good advice to this son",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Proverbs 31:2",
+          "quote": "What, my son A short speech, arguing her great passion for him; what words shall I take? What counsels shall I give thee? My heart is full; I must give it vent; but where shall I begin?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 31:2",
+          "quote": "the underlying thought must be of a subjective nature: what shall I say, אדבּר (vid., under Isa 38:15 ), what advise thee to do? The question, which is at the same time a call, is like a deep sigh from the heart of the mother concerned for the welfare of her son",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

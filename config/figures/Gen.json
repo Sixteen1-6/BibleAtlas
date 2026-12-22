@@ -341,6 +341,46 @@
       ]
     },
     {
+      "id": "genesis-1-30-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 1:30",
+      "strength": "some interpreters",
+      "short": "“I have given” can be carried over from verse 29",
+      "about": "God gives “every green plant for food” to the beasts, the birds and all that crawls. The Hebrew leaves out “I have given” here. It can be carried over from the verse before, where He says, “I have given you every seed-bearing plant”. Said once, the words can serve for both gifts.",
+      "refs": [
+        "Genesis 1:29"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Genesis 1:30",
+        "words": "I have given",
+        "means": "words left out here in the Hebrew, which can be understood from the verse before, where God says them of the food He gives to mankind"
+      },
+      "original": {
+        "note": "In Hebrew, this verse has no word for “given”. After naming the creatures it goes straight on to “every green plant for food”, so the giving can be understood from the verse before.",
+        "strong": [
+          "H3418",
+          "H6212"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted verb is to be repeated from a preceding clause, and says that the King James Version is correct to repeat “I have given” here from verse 29.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 1:30",
+          "at": "Ellipsis: Where the omitted Verb is to be repeated from a preceding clause, p. 81",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/81/mode/1up",
+          "quote": "The verb “ I have given ” is correctly repeated in the A.V. ... from verse 29.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in “I have given” here. The Hebrew of this verse does not have those words."
+    },
+    {
       "id": "genesis-1-31-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1708,6 +1748,40 @@
       ]
     },
     {
+      "id": "genesis-4-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 4:1",
+      "strength": "some interpreters",
+      "short": "Eve's words may be short for “from the LORD”",
+      "about": "Eve says, “With the help of the LORD I have brought forth a man”. The Hebrew has no word for “help”: after “a man” come one small word and the LORD's name. This can be read as a shortened way of saying “from the LORD”, so that Eve says her son came through His blessing.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Genesis 4:1",
+        "words": "With the help of",
+        "means": "a shortened phrase, as it can be read, with the word “from” left out: the child came from the LORD, or through His blessing"
+      },
+      "original": {
+        "note": "In Hebrew, Eve's words end with “a man”, the small word et, which can mean “with”, and the LORD's name. No word for “help” or “from” stands there.",
+        "strong": [
+          "H0854",
+          "H3068"
+        ]
+      },
+      "evidence": "Adam Clarke supposes that the Hebrew behind these words, a small word and the LORD's name, is an elliptical form of expression for “From the Lord”, or through the Divine blessing.",
+      "limit": "This is one way to read a hard phrase. On another view the small word itself means “with”, in the sense of help, so that nothing is left out. Others have taken Eve to be calling the child the LORD.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Genesis 4:1",
+          "quote": "We may therefore suppose that ... eth Yehovah, The Lord, is an elliptical form of expression for ... meeth Yehovah, From The Lord, or through the Divine blessing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-4-1-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -1906,6 +1980,47 @@
       ]
     },
     {
+      "id": "genesis-4-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 4:8",
+      "strength": "commonly held",
+      "short": "What Cain said to Abel is left unsaid in the Hebrew",
+      "about": "Cain speaks to Abel, but the standard Hebrew text does not say what he said. The BSB gives “Let us go out to the field”, which is one way to fill the gap. The account may be hurrying on to what came next, “while they were in the field”, without stopping to give his words.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Genesis 4:8",
+        "words": "Let us go out to the field",
+        "means": "what Cain said to Abel, which is not stated and has to be understood; a call to go into the field is one way to supply it"
+      },
+      "original": {
+        "note": "In Hebrew, the standard text says that Cain “said to his brother Abel”, and the next words are already “while they were in the field”. What he said is not there.",
+        "strong": [
+          "H0559",
+          "H0251"
+        ]
+      },
+      "evidence": "John Calvin calls the speech elliptical and says that something is to be understood, though what it is remains uncertain. C. F. Keil says that what Cain said is not stated, that a call to go into the field may be supplied, and that the writer can be supposed to have hastened on to describe it carried out, without stopping to set down the words.",
+      "limit": "What Cain said is not certain; it could instead be what God had just told him. The BSB's words stand in the Samaritan text and in old translations such as the Greek; scholars differ on whether they once stood in the Hebrew text too.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 4:8",
+          "quote": "In my opinion the speech is elliptical, and something is to be understood, yet what it is remains uncertain.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 4:8",
+          "quote": "What he said is not stated. We may either supply \"it,\" viz., what God had just said to him, ... or we may supply ... some such expressions as \"let us go into the field,\" ... we need not imagine a gap in the text, but may explain the construction ... by supposing that the writer hastened on to describe the carrying out of what was said, without stopping to set down the words themselves.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-4-9-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -2070,6 +2185,41 @@
           "quote": "There are three pairs of lines, and the synonymous words will be at once seen, as we have exhibited them",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "genesis-4-24-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 4:24",
+      "strength": "some interpreters",
+      "short": "“Avenged” is not said again beside Lamech's name",
+      "about": "Lamech boasts that if Cain is avenged sevenfold, “then Lamech seventy-sevenfold.” The word “avenged” is not said again beside his own name. It can be carried over from the first line: Lamech will be avenged seventy-sevenfold, far beyond Cain.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a repeated word",
+        "ref": "Genesis 4:24",
+        "words": "Lamech seventy-sevenfold",
+        "means": "Lamech will be avenged seventy-sevenfold, with “avenged” carried over from what is said of Cain"
+      },
+      "original": {
+        "note": "In Hebrew the word for “avenged” (naqam) stands once, with Cain's name. With Lamech's name there is only the number, seventy and seven.",
+        "strong": [
+          "H5358"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Ellipsis, Where the omitted Verb is to be repeated from a preceding clause. He fills out the second line with the words shall be avenged, and says Lamech declares he would be so avenged that he would outdo Jehovah in His punishment of Cain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 4:24",
+          "at": "Ellipsis, supplied by repeating a word out of the preceding clause, pp. 81-82",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/81/mode/1up",
+          "quote": "“If Cain shall be avenged sevenfold, truly Lamech seventy and sevenfold,” i.e. , “Lamech [ shall be avenged ] seventy and sevenfold.” ... if anyone injured him he declares that he would be so avenged that he would outdo Jehovah in His punishment of Cain.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2943,6 +3093,42 @@
       ]
     },
     {
+      "id": "genesis-12-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 12:15",
+      "strength": "some interpreters",
+      "short": "“Taken” may hold two acts: taken and brought",
+      "about": "Sarai “was taken into the palace of Pharaoh.” The one word “taken” can be read as holding two acts: she was taken, and she was brought into the palace. On this reading the second act is left without a word of its own.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word contained in another word",
+        "ref": "Genesis 12:15",
+        "words": "taken",
+        "means": "taken and brought: “brought” is left out, and its sense may be held in “taken”"
+      },
+      "original": {
+        "note": "In Hebrew the verse has “was taken” (laqach), then “the woman,” then “house of Pharaoh,” with no separate word for “brought.”",
+        "strong": [
+          "H3947"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Ellipsis, where the omitted word is contained in another word that combines the two meanings. He says two senses are combined here, to take possession of and to lead into, and fills the verse out as taken and brought into Pharaoh's house.",
+      "limit": "This is one way of reading the wording. The verse itself says only that she was taken into the palace.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 12:15",
+          "at": "Ellipsis, where the omitted word is contained in another word, pp. 62-63",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/62/mode/1up",
+          "quote": "And here the two senses are combined (take, in the sense of catch , and take, in the sense of lead ), to take possession of , and lead into, i.e. , “The woman was taken [ and brought ] into Pharaoh’s house.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-12-18-question",
       "kind": "figure",
       "form": "question",
@@ -3015,6 +3201,43 @@
           "quote": "“Tents” are put for the many servants, etc., who dwelt in them.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-13-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 13:8",
+      "strength": "some interpreters",
+      "short": "“Brothers” here is “men, brothers” in Hebrew",
+      "about": "Abram asks Lot for peace between them, for “we are brothers.” In Hebrew he sets two words side by side, “men, brothers.” On one reading the words “that is” are left out between them: men, that is, brothers. The second word explains the first.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the words of explanation",
+        "ref": "Genesis 13:8",
+        "words": "brothers",
+        "means": "men, that is, brothers: on this reading the words “that is” are left out between the two"
+      },
+      "original": {
+        "note": "In Hebrew Abram says “men, brothers, we”: the word for men (anashim) and the word for brothers (achim) stand side by side, with no word for “that is” between them.",
+        "strong": [
+          "H0582",
+          "H0251"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse, with the marginal wording men brethren, among places where two nouns are placed together. He says the second explains the first, or there is an ellipsis of the words of explanation, such as “that is.”",
+      "limit": "The two words can also be taken with nothing left out, the second simply explaining the first.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 13:8",
+          "at": "Ellipsis, supplied out of a succeeding clause (note under Acts 7:59), p. 108",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/108/mode/1up",
+          "quote": "Where two substantives are placed together in the same gender, number and case, the latter is in apposition to, and is explanatory of the former; or, there is an Ellipsis of the words of explanation, “that is to say,” or “that is.” ... Gen 13:8 , margin, “ men brethren .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3234,6 +3457,45 @@
       ]
     },
     {
+      "id": "genesis-14-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 14:20",
+      "strength": "some interpreters",
+      "short": "The Hebrew does not name who gave the tenth",
+      "about": "The verse ends, “Then Abram gave Melchizedek a tenth of everything.” The Hebrew leaves the giver's name out and says only that “he” gave. The passage around it, and Hebrews 7:4, make it clear that Abram gave the tenth to Melchizedek, not Melchizedek to Abram.",
+      "refs": [
+        "Hebrews 7:4"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the subject",
+        "ref": "Genesis 14:20",
+        "words": "Abram",
+        "means": "the one who gave the tenth, whose name the Hebrew leaves out"
+      },
+      "original": {
+        "note": "In Hebrew the words are “he gave him” (natan, to give) and then “a tenth of everything,” with neither man named.",
+        "strong": [
+          "H5414",
+          "H4643"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Ellipsis, the omission of the nominative, the word for the one who acts. He fills in Abram as the giver, and says the context and Hebrews 7:4 make it clear that Abram gave the tithes to Melchizedek, and not Melchizedek to Abram.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 14:19-20",
+          "at": "Ellipsis, the omission of the nominative, pp. 4-5",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/4/mode/1up",
+          "quote": "And he [ i.e., Abram ] gave him tithes of all.” From the context, as well as from Heb 7:4 , it is clear that it was Abram who gave the tithes to Melchizedek, and not Melchizedek to Abram.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-14-23-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -3262,6 +3524,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "genesis-14-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 14:23",
+      "strength": "commonly held",
+      "short": "Abram’s oath leaves its curse unsaid",
+      "about": "Abram swears to take nothing from the king of Sodom. In the Hebrew his oath is only “if I take”, and what should then befall him is left unsaid. Saul’s oath says such words: “May God punish me, and ever so severely” (1 Samuel 14:44). Leaving them out can make people think hard about what they swear.",
+      "refs": [
+        "1 Samuel 14:44"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Genesis 14:23",
+        "words": "I will not accept",
+        "means": "the curse in his oath is left out and must be understood: may God punish me if I take anything of yours"
+      },
+      "original": {
+        "note": "In Hebrew the oath runs, if from a thread to a sandal strap, and if I take of all that is yours. The word is im, “if”, and no word for “not” stands with “take”.",
+        "strong": [
+          "H0518",
+          "H3947"
+        ]
+      },
+      "evidence": "John Calvin says the Hebrews have an elliptical form of making oath, in which the calling down of punishment is understood, and that this abrupt form admonishes men to reflect on what they are doing. Matthew Poole gives the Hebrew as, If I shall take, says to understand, God do so and so to me, and calls it a defective manner of swearing used amongst the Hebrews.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 14:23",
+          "quote": "That I will not take from a thread even to a shoe-latchet. The Hebrews have an elliptical form of making oath, in which the imprecation of punishment is understood. In some places, the full expression of it occurs in the Scriptures, “The Lord do so to me and more also,” ... this abrupt form of speech admonishes men to reflect on what they are doing",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 14:23",
+          "quote": "That I will not take; Heb. If I shall take. Understand, God do so and so to me, which is expressed ... A defective manner of swearing used amongst the Hebrews, either to maintain the reverence of oaths, and the dread of perjury, seeing they were afraid so much as to mention the curse which they meant",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/14.htm",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB gives the sense in plain words, “I will not accept”, so the words left out do not show there."
     },
     {
       "id": "genesis-15-14-metonymy",
@@ -4824,6 +5130,43 @@
       ]
     },
     {
+      "id": "genesis-25-28-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 25:28",
+      "strength": "some interpreters",
+      "short": "A word like “sweet” can be filled in here",
+      "about": "Isaac loved Esau because he had a taste for wild game. The Hebrew gives the reason in very few words: for game in his mouth. It can be read with a word left out, such as sweet or pleasant: the food taken in hunting was sweet in Isaac’s mouth.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "Genesis 25:28",
+        "words": "had a taste for",
+        "means": "on one reading a word is left out and can be understood: the food taken in hunting was sweet, or pleasant, in his mouth"
+      },
+      "original": {
+        "note": "In Hebrew the reason runs, word for word, for game in his mouth. No word such as “sweet” or “pleasant” is written.",
+        "strong": [
+          "H6718",
+          "H6310"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, When the Verb Finite is wanting. He supplies was sweet, or was pleasant, so that the food taken in hunting was so in his mouth. He also allows that there may be no Ellipsis, and that it may mean hunting was in Esau’s mouth, on his tongue.",
+      "limit": "The BSB gives the sense in its own words, “had a taste for”. It may also be that nothing is left out, and that the Hebrew means hunting was in Esau's mouth, that is, on his tongue.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 25:28",
+          "at": "Ellipsis, When the Verb Finite is wanting, p. 26",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/26/mode/1up",
+          "quote": "Or it may be that there is no Ellipsis, and it may mean “because hunting was in his [Esau’s] mouth,” i.e., on his tongue. ... the correct supply of the words omitted enables us to retain a literal rendering of the words that are given: “because the food taken by him in hunting [was sweet, or was pleasant] in his mouth.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-25-31-type",
       "kind": "figure",
       "form": "type",
@@ -4918,6 +5261,46 @@
           "quote": "These words graphically describe Esau’s complete indifference to the spiritual privileges of which he had denuded himself. There is no regret, no sad feeling that he had prolonged his life at too high a cost. And if Jacob is cunning, and mean in the advantage he took of his brother, still he valued these privileges",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-25-32-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 25:32",
+      "strength": "some interpreters",
+      "short": "Esau’s question can mean: I will sell it",
+      "about": "Jacob asks Esau to sell him his birthright. Esau answers only that he is about to die, and asks what good a birthright is to him. He does not say in words that he agrees. The thought can be filled in: I will sell it. In the next verse he swears, and sells it.",
+      "refs": [
+        "Genesis 25:31",
+        "Genesis 25:33"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of connected words, for brevity",
+        "ref": "Genesis 25:32",
+        "words": "what good is a birthright to me?",
+        "means": "Esau’s answer is left out and can be understood: I will sell it"
+      },
+      "original": {
+        "note": "In Hebrew the question runs, word for word, and for what this to me a birthright. No word for selling stands in this verse, though it stands in the verse before and the verse after.",
+        "strong": [
+          "H4100",
+          "H1062"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, When Certain Connected Words are omitted in the same Member of a Passage. He says the thought, if not the words, must be supplied: I will sell it. He fills out the next verse in the same way: swear that thou wilt sell it me.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 25:32",
+          "at": "Ellipsis, When Certain Connected Words are omitted, pp. 47-48",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/47/mode/1up",
+          "quote": "“And Esau said, Behold, I am at the point to die; and what profit shall this birthright do to me?” There must be supplied, the thought, if not the words: -“ I will sell it.” So with the next verse. “And Jacob said, Swear to me this day [that thou wilt sell it me]; and he sware unto him: and he sold his birthright unto Jacob.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5604,6 +5987,53 @@
       ]
     },
     {
+      "id": "genesis-30-27-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 30:27",
+      "strength": "commonly held",
+      "short": "In Hebrew, Laban leaves his request unsaid",
+      "about": "Jacob wants to go home. Laban begins, “If I have found favor in your eyes”, but in the Hebrew he does not finish the thought. He goes straight on to how the LORD has blessed him because of Jacob. What he asks is left to be understood: that Jacob should stay. The BSB fills it in: “please stay”.",
+      "refs": [
+        "Genesis 30:25"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a latter clause",
+        "ref": "Genesis 30:27",
+        "words": "stay",
+        "means": "Laban’s request is left out and must be understood: then remain with me"
+      },
+      "original": {
+        "note": "In Hebrew “I have learned by divination” follows straight after “your eyes”. No word for staying is written in the verse.",
+        "strong": [
+          "H5869",
+          "H5172"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under The Ellipsis of a latter clause, and supplies the words remain with me. C. F. Keil (Keil and Delitzsch) says that Laban’s words, if I have found favour in thine eyes, contain an aposiopesis, and supplies then remain.",
+      "limit": "This can also be called a sudden breaking off (aposiopesis). The words to be understood are the same: that Jacob should stay.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 30:27",
+          "at": "Ellipsis of a latter clause, called Anantapodoton, p. 53",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/53/mode/1up",
+          "quote": "The Ellipsis of a latter clause, called Anantapodoton ... It is a hypothetical proposition without the consequent clause. ... “And Laban said unto him, I pray thee, if I have found favour in thine eyes [remain with me: for] I have learned by experience that the Lord hath blessed me for thy sake.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 30:27",
+          "quote": "The words, \"if I have found favour in thine eyes\" (Gen 30:27), contain an aposiopesis, sc., then remain.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-30-33-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -5886,6 +6316,82 @@
       ]
     },
     {
+      "id": "genesis-33-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 33:10",
+      "strength": "some interpreters",
+      "short": "“Insisted” can be filled out: he refused, and said",
+      "about": "Esau tells Jacob to keep what is his, but Jacob “insisted” that Esau take the gift. The Hebrew has only the plain word “said” here. It can be filled out as two things: he refused, and said. The word for refusing is not written, but can be understood from the words that follow.",
+      "refs": [
+        "Genesis 33:9"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied from a contrary word",
+        "ref": "Genesis 33:10",
+        "words": "insisted",
+        "means": "a word for refusing is left out and can be understood: Jacob refused, and said"
+      },
+      "original": {
+        "note": "In Hebrew the word is amar, “said”, and Jacob’s “No, please” comes next. No word for refusing is written.",
+        "strong": [
+          "H0559",
+          "H0408"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, Where the omitted Word is to be supplied from a Contrary Word. He supplies refused and before said, and says that this word is latent in the contrary words which follow.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 33:10",
+          "at": "Ellipsis, Where the omitted Word is to be supplied from a Contrary Word, p. 58",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/58/mode/1up",
+          "quote": "“And Jacob [refused and] said, etc.” This word is latent in the contrary words which follow.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-33-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 33:15",
+      "strength": "some interpreters",
+      "short": "“Why do that?” can mean: do not leave any",
+      "about": "Esau offers to leave some of his people with Jacob. Jacob answers with a short question, “Why do that?”, and does not say in words that he will not have them. The answer can be filled in: you shall not leave any.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied from a contrary word",
+        "ref": "Genesis 33:15",
+        "words": "Why do that?",
+        "means": "Jacob’s answer is left out and can be understood: you shall not leave any"
+      },
+      "original": {
+        "note": "In Hebrew the question is only lamah zeh, “why this”, and Jacob’s next words are “let me find favor”. No word for leaving stands in his reply.",
+        "strong": [
+          "H4100",
+          "H2088",
+          "H4672"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, Where the omitted Word is to be supplied from a Contrary Word. After Jacob’s question, What needeth it, he supplies the answer, Thou shalt not leave any.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 33:15",
+          "at": "Ellipsis, Where the omitted Word is to be supplied from a Contrary Word, pp. 58-59",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/58/mode/1up",
+          "quote": "“And Esau said, Let me now leave with thee some of the folk that are with me. And he [Jacob] said, What needeth it? [Thou shalt not leave any],” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-33-20-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -6123,6 +6629,43 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "genesis-39-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 39:6",
+      "strength": "some interpreters",
+      "short": "The Hebrew says “he” and leaves out the name",
+      "about": "The verse says Potiphar left everything in Joseph’s care and gave thought only to the food he ate. The Hebrew says just “he”, so it may be unclear which man had no thought for anything else. With Potiphar’s name filled in, it can be read plainly: the master is meant, not Joseph.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the subject",
+        "ref": "Genesis 39:6",
+        "words": "Potiphar",
+        "means": "the master’s name is left out and can be filled in: Potiphar left all with Joseph, and Potiphar gave thought to nothing but the food he ate"
+      },
+      "original": {
+        "note": "In Hebrew, the words for “left” and “knew” each say only “he”, and Potiphar’s name does not stand in the verse.",
+        "strong": [
+          "H5800",
+          "H3045"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, The Omission of the Nominative. He says it is not at all clear which of the two men “knew not”, and that it is all clear once the gap is rightly supplied, adding Potiphar’s name both where he left all he had and where he knew not anything save the bread.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 39:6",
+          "at": "Ellipsis: The Omission of the Nominative, pp. 4-5",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/4/mode/1up",
+          "quote": "Here it is not at all clear which it was of the two who “knew not ought he had.” ... If the Ellipsis, however, is rightly supplied, it makes it all clear. ... And he [Potiphar] left all that he had in Joseph’s hand: and he [Potiphar] knew not anything save the bread which he was eating.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in “Potiphar” at the start of the verse, and keeps “he” for the one who gave thought only to his food."
     },
     {
       "id": "genesis-40-19-metonymy",
@@ -6614,6 +7157,43 @@
       ]
     },
     {
+      "id": "genesis-43-33-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 43:33",
+      "strength": "some interpreters",
+      "short": "“Looked” may be a word the Hebrew leaves unsaid",
+      "about": "Joseph’s brothers are seated in order by age, and they look at one another in astonishment. The Hebrew has only the word for being amazed, each man toward the other. It can be read as two things in one word: they marveled at what Joseph did, and they looked at one another.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word contained in another word",
+        "ref": "Genesis 43:33",
+        "words": "looked",
+        "means": "the look has no word of its own and can be understood from the word for being amazed: they marveled, and looked at one another"
+      },
+      "original": {
+        "note": "In Hebrew, the word for being amazed (tamah) is followed by words for each man toward the other, with no separate word for looking.",
+        "strong": [
+          "H8539",
+          "H7453"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, where the omitted word is contained in another word that combines two meanings. He says the men did not marvel at one another but, marveling at what Joseph did, looked at one another, and he fills the gap with “and looked”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 43:33",
+          "at": "Ellipsis: Where the omitted Word is contained in another Word, pp. 62-63",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/62/mode/1up",
+          "quote": "They did not marvel one at another, but, marvelling at what Joseph did, they looked one at another. The two senses are contained in the one verb, thus:-“And the men marvelled [and looked] one at another.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The BSB fills the gap with “looked”; the Hebrew names only the amazement."
+    },
+    {
       "id": "genesis-46-4-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -6682,6 +7262,40 @@
           "quote": "Daughters is here put for daughter, as Genesis 46:7, because Dinah was all the daughters which Jacob had.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/46.htm",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-47-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 47:18",
+      "strength": "some interpreters",
+      "short": "“For if”: a thought may be left unsaid here",
+      "about": "The people tell Joseph they cannot hide that their money is gone. The Hebrew joins the two parts with words that can be taken as “for if”, and what would follow the “if” is not said. It can be filled out with the thought of speaking openly, and then comes the plain fact: the money is gone.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Genesis 47:18",
+        "words": "that our money is gone",
+        "means": "after the word that joins this on, a short thought can be understood: if the people were to speak openly, the money is all gone"
+      },
+      "original": {
+        "note": "In Hebrew, the joining words are ki im, which can be taken word for word as “for if”. On that reading, the words that belong to the “if” are left out.",
+        "strong": [
+          "H3588",
+          "H0518"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Hebrew joining words, a strengthened “but” after a “not”, are to be understood elliptically: literally “for if”, to which he supplies that the people would speak openly.",
+      "limit": "This is one way to take the joining words. The BSB has simply “that”, and the people admit the same thing either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 47:18-19",
+          "quote": "אם כּי is an intensified כּי following a negation (\"but,\" as in Gen 32:29 , etc.), and is to be understood elliptically; lit., \"for if,\" sc., we would speak openly",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -6808,6 +7422,47 @@
           "quote": "\"Hear, ye sons of Jacob; and hearken to Israel your father.\" This is a specimen of the synthetic or synonymous parallel. It affords a good example of the equivalence, and at the same time the distinction, of Jacob and Israel. They both apply to the same person, and to the race of which he is the head. The one refers to the natural, the other to the spiritual.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "genesis-49-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 49:4",
+      "strength": "commonly held",
+      "short": "“Defiled it”: the Hebrew leaves “it” unsaid",
+      "about": "Jacob tells Reuben that he went up to his father’s bed and defiled it. The Hebrew says only that he defiled, and does not say what. On one reading it can be filled out as what should have been sacred to him. On another, Jacob leaves the sentence unfinished, to pass quietly over the deed.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Genesis 49:4",
+        "words": "it",
+        "means": "what Reuben defiled is left unsaid in the Hebrew; it may be filled out as what should have been sacred to him"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “defiled” (chalal) has no “it” beside it. The next words, “my couch”, can be read with what follows them: he went up.",
+        "strong": [
+          "H2490",
+          "H3326"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Hebrew word for “desecrated” is used absolutely, and supplies what should have been sacred to Reuben. Adam Clarke calls the words another unfinished sentence, one that passes over covertly what delicacy forbade Jacob to enlarge on.",
+      "limit": "This is one way to divide the Hebrew words. They can also be read so that “my couch” is itself what was defiled, with nothing left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 49:3-4",
+          "quote": "חלּלתּ is used absolutely: desecrated hast thou, sc., what should have been sacred to thee",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Genesis 49:4",
+          "quote": "Then thou didst defile - Another unfinished sentence, similar to the former, and upon the same subject, passing over a transaction covertly, which delicacy forbade Jacob to enlarge on.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7232,6 +7887,43 @@
           "on": "Genesis 50:15-21",
           "quote": "Joseph was deeply affected by this communication. He gave them the strongest assurances of his forgiveness and thereby gave both a beautiful trait of his own pious character, as well as appeared an eminent type of the Saviour.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-50-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Genesis 50:23",
+      "strength": "some interpreters",
+      "short": "The Hebrew says “born” and may leave out a word",
+      "about": "The verse says the sons of Machir were brought up on Joseph’s knees. The Hebrew says that they were born on his knees, and it can be filled out with a second word that goes with the first: born, and educated, at Joseph’s knees. On this reading the words take in more than their birth.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a related word",
+        "ref": "Genesis 50:23",
+        "words": "brought up",
+        "means": "a second word can be understood after the Hebrew word for “born”: the sons of Machir were born, and educated, at Joseph’s knees"
+      },
+      "original": {
+        "note": "In Hebrew, the word is the one for being born (yalad), followed by “on Joseph’s knees”, with no separate word for bringing up.",
+        "strong": [
+          "H3205",
+          "H1290"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, where the omitted word is to be supplied from analogous or related words. He notes the rendering “born” and supplies “and educated” before the mention of Joseph’s knees.",
+      "limit": "This is one reading. The Hebrew words for being born on Joseph’s knees can also be taken as they stand, with nothing left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 50:23",
+          "at": "Ellipsis: Where the omitted Word is to be supplied from ANALOGOUS, or RELATED Words, pp. 60-61",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/60/mode/1up",
+          "quote": "“The children also of Machir the son of Manasseh were brought up upon Joseph’s knees.” Margin, borne. R.V. ..., born. But the Ellipsis of relation is:-“[and educated] at Joseph’s knees.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

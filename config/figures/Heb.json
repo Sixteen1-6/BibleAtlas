@@ -586,6 +586,43 @@
       ]
     },
     {
+      "id": "hebrews-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 2:3",
+      "strength": "some interpreters",
+      "short": "“To us” can be filled out as “brought to us”",
+      "about": "The Lord first announced this salvation, the verse says, and it was confirmed to us by those who heard Him. On one reading the Greek leaves out a word, which the reader can fill in: it was brought to us by those who heard Him, and was confirmed.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the participle",
+        "ref": "Hebrews 2:3",
+        "words": "to us",
+        "means": "on one reading, the word “brought” is left out: this salvation was brought to us"
+      },
+      "original": {
+        "note": "In Greek the words for “to us” come straight after the words for those who heard, before “was confirmed” (from bebaioo), and no word for “brought” is there.",
+        "strong": [
+          "G0191",
+          "G0950"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, among the places where the participle is wanting, and fills it out with the words being brought: being brought to us by those who heard Him, it was confirmed.",
+      "limit": "This is one way to fill out the wording. The BSB reads it without a gap: it “was confirmed to us by those who heard Him.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 2:3",
+          "at": "Ellipsis: when the participle is wanting, pp. 47-48",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/47/mode/1up",
+          "quote": "“which at the first began to be spoken by the Lord, and, [being brought] unto us by them that heard him, was confirmed,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hebrews-2-6-question",
       "kind": "figure",
       "form": "question",
@@ -623,6 +660,74 @@
           "quote": "What, &c.--How insignificant in himself, yet how exalted by God's grace!",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-2-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 2:11",
+      "strength": "widely agreed",
+      "short": "“Family”: the Greek says only that all are “of one”",
+      "about": "The One who makes holy and those He makes holy are all “of one,” the Greek says, and it does not say one what. The BSB fills in “family.” Many fill in “Father”: all are of God, who brings many sons to glory. That is why Jesus is not ashamed to call them brothers.",
+      "refs": [
+        "Hebrews 2:10"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Hebrews 2:11",
+        "words": "family",
+        "means": "the Greek does not say one what: one family, or one Father, God; on another reading, one nature"
+      },
+      "original": {
+        "note": "In Greek the words are ex henos pantes, “all of one,” and no word follows to say one what.",
+        "strong": [
+          "G1520",
+          "G3956"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis and supplies sons and father. A. R. Fausset (Jamieson, Fausset and Brown) reads one Father, God, and W. F. Moulton (Ellicott's Commentary) one Father. Albert Barnes allows family, spirit, Father or nature, and says some such idea must be understood. Adam Clarke lists the words others put in and prefers nature.",
+      "limit": "Readers fill the gap differently, and one nature, the nature He shares with us, is another choice. To read one Father does not put Christ’s own sonship on a level with ours: His is unique.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 2:11",
+          "at": "Ellipsis: the omission supplied by repeating a word out of the preceding clause, p. 80",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/80/mode/1up",
+          "quote": "“For both he that sanctifieth and they who are sanctified are all [sons] of one [father]: for which cause he is not ashamed to call them brethren.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hebrews 2:11",
+          "quote": "of one--Father, God: not in the sense wherein He is Father of all beings, as angels; for these are excluded by the argument ( Heb 2:16 ); but as He is Father of His spiritual human sons, Christ the Head and elder Brother, and His believing people, the members of the body and family.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 2:11",
+          "quote": "Of one Father. This is the connecting link between Heb 2:11 and Heb 2:10 , which speaks of the “many sons” and their Saviour. Though His sonship is unique and infinitely exalted, He is not ashamed to own them as brethren.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hebrews 2:11",
+          "quote": "\"All of one.\" Of one family; spirit; Father; nature. Either of these significations will suit the connection, and some such idea must be understood.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Hebrews 2:11",
+          "quote": "What this one means has given rise to various conjectures; father, family, blood, seed, race, nature, have all been substituted; nature seems to be that intended",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -798,6 +903,49 @@
         }
       ],
       "checked": "2026-12-22"
+    },
+    {
+      "id": "hebrews-3-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 3:2",
+      "strength": "commonly held",
+      "short": "“Appointed Him”: the office is left unsaid",
+      "about": "God appointed Jesus, the verse says, but it does not say to what. The Greek says only that God “made Him.” The rest is understood from verse 1, which calls Him “the apostle and high priest.” So the words speak of the office God gave Him.",
+      "refs": [
+        "Hebrews 3:1"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Hebrews 3:2",
+        "words": "appointed Him",
+        "means": "what He was appointed to be is left unsaid, and understood from verse 1: high priest, or apostle and high priest"
+      },
+      "original": {
+        "note": "In Greek the words are poiesanti auton, “made Him,” and no word follows to say what He was made.",
+        "strong": [
+          "G4160"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says High Priest is to be supplied from the preceding context after made Him. W. F. Moulton (Ellicott's Commentary) says the words are literally made Him, which many have understood of the creation of our Lord's human nature, and himself takes them of God constituting Jesus Apostle and High Priest.",
+      "limit": "Some have read “made Him” of the making of His human nature. This note reads it of His office.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hebrews 3:2",
+          "quote": "appointed him--\"made Him\" HIGH PRIEST; to be supplied from the preceding context.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 3:2",
+          "quote": "Literally, made Him, an expression which some ancient ... and many modern writers have understood as relating to the creation of the human nature of our Lord. ... so here our thought must rest on Him who constituted Jesus “Apostle and High Priest.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "hebrews-3-3-simile",
@@ -1145,6 +1293,85 @@
         }
       ],
       "checked": "2026-12-22"
+    },
+    {
+      "id": "hebrews-4-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 4:15",
+      "strength": "commonly held",
+      "short": "“That we are”: the Greek leaves “our” unsaid",
+      "about": "Jesus “was tempted in every way that we are.” The Greek says that He was tempted in all things according to likeness, and leaves out whose likeness it is. The word to fill in is “our”: He was tempted according to our likeness, “yet was without sin.”",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a pronoun",
+        "ref": "Hebrews 4:15",
+        "words": "that we are",
+        "means": "“our” or “of us,” left out in the Greek: He was tempted according to our likeness"
+      },
+      "original": {
+        "note": "In Greek the phrase is “according to likeness,” with no word in it for “us” or “our” to say whose likeness is meant.",
+        "strong": [
+          "G3665"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the pronoun, and fills the gap in brackets, once with “of us” and once with “our.” A. R. Fausset (Jamieson, Fausset and Brown) gives the Greek as according to our similitude, with “our” in brackets.",
+      "limit": "This says only whose likeness is meant. The verse itself sets the limit to that likeness: Jesus “was without sin.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 4:15",
+          "at": "Ellipsis, the omission of the Pronoun, pp. 18-19",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/18/mode/1up",
+          "quote": "“But was in all points tempted. according to the likeness [  of us ] apart from sin,”  i.e. , according to [  our ] likeness.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hebrews 4:15",
+          "quote": "like as we are--Greek, \"according to (our) similitude.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-5-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 5:3",
+      "strength": "some interpreters",
+      "short": "“To offer sacrifices”: the Greek says “to offer”",
+      "about": "The high priest must “offer sacrifices for his own sins” as well as the people's. The Greek says only that he must offer for sins, and does not name what he offers. “Sacrifices” can be understood from the word “offer” itself.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word contained in another word",
+        "ref": "Hebrews 5:3",
+        "words": "sacrifices",
+        "means": "the thing offered, which the Greek leaves unsaid; it can be understood from the word “offer”"
+      },
+      "original": {
+        "note": "In Greek there is no separate word for “sacrifices” here: the word for “offer” is followed at once by “for sins.”",
+        "strong": [
+          "G4374",
+          "G0266"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where the omitted word is contained in another word, the one combining the two significations, and supplies “sacrifices” in brackets after “to offer.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 5:3",
+          "at": "Ellipsis, where the omitted Word is contained in another Word, the One combining the two Significations, p. 69",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/69/mode/1up",
+          "quote": "“And by reason hereof he ought, as for the people, so also for himself, to offer [  sacrifices ] for sins.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "hebrews-5-6-type",
@@ -1618,6 +1845,46 @@
       ]
     },
     {
+      "id": "hebrews-7-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 7:4",
+      "strength": "some interpreters",
+      "short": "“Melchizedek”: the Greek says only “this one”",
+      "about": "We are told to consider “how great Melchizedek was.” The Greek does not repeat his name here; it speaks only of “this one.” The word to fill in can be “priest,” from the verse before: “he remains a priest for all time.”",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word repeated from the clause before",
+        "ref": "Hebrews 7:4",
+        "words": "Melchizedek",
+        "means": "the Greek has only “this one”; the word left out can be “priest,” taken from verse 3"
+      },
+      "original": {
+        "note": "In Greek he is pointed to only as “this one,” with neither his name nor a word for “priest” beside it.",
+        "strong": [
+          "G3778"
+        ]
+      },
+      "refs": [
+        "Hebrews 7:1",
+        "Hebrews 7:3"
+      ],
+      "evidence": "E. W. Bullinger lists the verse where the omission is to be supplied by repeating a word out of the preceding clause. He says there is no word for “man” in the Greek, and that “priest” may better be supplied from verse 3.",
+      "limit": "With or without that word, the one meant is Melchizedek, whom verse 1 names as king and priest.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 7:4",
+          "at": "Ellipsis, where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 80",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/80/mode/1up",
+          "quote": "There is here no word for “man” in the Greek, and we may better supply the word “priest” from verse 3. “Now consider how great this [  priest ] was.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hebrews-7-8-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -1713,6 +1980,102 @@
       ]
     },
     {
+      "id": "hebrews-7-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 7:8",
+      "strength": "commonly held",
+      "short": "“Collect the tenth” is said once and meant twice",
+      "about": "Among the Levites “mortal men collect the tenth.” Of Melchizedek the verse says only that “he lives on.” It does not say again that he received the tenth: those words are left out, for the reader to carry over from the first half.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word repeated from the clause before",
+        "ref": "Hebrews 7:8",
+        "words": "in the case of Melchizedek",
+        "means": "the words for receiving the tenth are left out beside it and must be understood: there, one received the tenth"
+      },
+      "original": {
+        "note": "In Greek the second half has only “there,” and then that it is testified that he lives. The word for “receive,” used of the mortal men, is not repeated.",
+        "strong": [
+          "G1563",
+          "G2983"
+        ]
+      },
+      "evidence": "E. W. Bullinger says the ellipsis here may be supplied by adding, in brackets after “there,” that a man received them, that is, the tithes. W. F. Moulton (Ellicott's Commentary) puts “receives tithes” in brackets after “one” in the second half.",
+      "limit": "This covers only the words about the tenth. In what sense it is “affirmed that he lives on” is another question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 7:8",
+          "at": "Ellipsis, where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 92",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/92/mode/1up",
+          "quote": "Hence, here in 7:8 the  Ellipsis may be thus supplied:-“And here men that die receive tithes; but there [  a man received them ] of whom it is testified",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 7:8",
+          "quote": "“There,” in the history now considered, one (receives tithes) of whom the Scripture simply witnesses that he lives.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-7-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 7:20",
+      "strength": "widely agreed",
+      "short": "“This happened”: the Greek leaves it unsaid",
+      "about": "“And none of this happened without an oath.” The Greek leaves out the words for what was done. On one reading they are general, as here: all this was done. On others they come from the verses after: Jesus was made a priest, or was made the guarantee of a better covenant.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Hebrews 7:20",
+        "words": "this happened",
+        "means": "what was done, unsaid in the Greek: on one reading, all this was done; on others, He was made a priest, or made the guarantee (verses 21 and 22)"
+      },
+      "original": {
+        "note": "In Greek the verse has no word for what was done. It says only “inasmuch as,” and then “not without” an oath.",
+        "strong": [
+          "G3728",
+          "G3745"
+        ]
+      },
+      "refs": [
+        "Hebrews 7:21",
+        "Hebrews 7:22"
+      ],
+      "evidence": "J. A. Bengel says to supply, from what follows, that He was made a priest. A. R. Fausset (Jamieson, Fausset and Brown) would rather supply from verse 22, which completes the sentence: He was made surety of the testament. W. F. Moulton (Ellicott's Commentary) says some supplement is needed to make the English sentence clear, and one of general meaning, that all this was done, will serve best.",
+      "limit": "Which words to fill in is not agreed: one writer keeps them general, and two take them from what follows, though not the same words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hebrews 7:20",
+          "quote": "he was made priest--rather supply from Heb 7:22 , which completes the sentence begun in this verse, Heb 7:21 being a parenthesis, \"inasmuch as not without an oath He was made surety of the testament",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 7:20",
+          "quote": "He was made priest. — Some supplement is needed to give clearness to the English sentence; but one of general meaning, such as “all this was done,” will best answer the purpose.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Hebrews 7:20",
+          "quote": "Supply from what follows, He was made a priest. The Apodosis is in Hebrews 7:22",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/hebrews/7.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hebrews-8-1-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1755,6 +2118,44 @@
           "on": "Hebrews 8:1",
           "quote": "in such representations as this we have to do with realities set forth under the symbols of time and place ... For what is ‘the right hand of God’? What is it but the manifestation of His energies, the forthputting of His power?",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/hebrews/8.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-8-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 8:1",
+      "strength": "some interpreters",
+      "short": "“Such a high priest” may lean on Hebrews 7:26",
+      "about": "We have a high priest who sat down at God’s right hand. On one reading, “such a high priest” is to be filled out from Hebrews 7:26, “Such a high priest truly befits us”. The thought of befitting us is then left out here and must be understood: such a high priest as befits us.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Hebrews 8:1",
+        "words": "such a high priest",
+        "means": "on one reading, such a high priest as befits us, the last words being understood from Hebrews 7:26"
+      },
+      "refs": [
+        "Hebrews 7:26"
+      ],
+      "original": {
+        "note": "In Greek the word for such is the same one used in Hebrews 7:26. The words there about befitting us are not repeated here.",
+        "strong": [
+          "G5108"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists this verse among his examples of Ellipsis and fills it out from Hebrews 7:26: such a high priest as became us.",
+      "limit": "This is one reading. The words that follow, “who sat down”, can also be taken to say what “such” means, with nothing left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 8:1",
+          "at": "Where the omitted word is to be supplied out of a Succeeding Clause, p. 110",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/110/mode/1up",
+          "quote": "“We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens,” i.e., “such a high priest [as became us]” (from 7:26).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1861,6 +2262,66 @@
           "on": "Hebrews 8:12",
           "quote": "the divine oblivion is a strong metaphor for the treatment of man’s sins as non-existent.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/hebrews/8.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-9-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 9:1",
+      "strength": "widely agreed",
+      "short": "“The first”: the word covenant is left out",
+      "about": "The first covenant had its own rules for worship and its own holy place on earth. In Greek the word covenant is not written in this verse: the oldest copies say only “the first”. It is understood from the chapter before, where covenant is the subject, so the same line of thought runs on.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the subject",
+        "ref": "Hebrews 9:1",
+        "words": "covenant",
+        "means": "the word left out after “the first”: the covenant spoken of in the chapter before"
+      },
+      "refs": [
+        "Hebrews 8:6-13"
+      ],
+      "original": {
+        "note": "In Greek the word for covenant is not written. The oldest copies say only “the first”.",
+        "strong": [
+          "G4413"
+        ]
+      },
+      "evidence": "Albert Barnes says the word covenant is not in the Greek but is not improperly supplied. Adam Clarke says the whole context shows that covenant is meant, as the subject of the chapter before. W. F. Moulton (Ellicott) puts it in brackets, as the leading thought of the verses before. E. W. Bullinger lists it under the omission of the nominative and says the word is properly supplied.",
+      "limit": "Some later Greek copies read “the first tabernacle” here. The oldest have only “the first”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hebrews 9:1",
+          "quote": "The word \"covenant\" is not in the Greek, but is not improperly supplied. The meaning is, that the former arrangement or dispensation had religious rites and services connected with it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Hebrews 9:1",
+          "quote": "Our translators have introduced the word covenant, as if διαθηκη had been, if not originally in the text, yet in the apostle's mind ... the whole context showing that covenant is that to which the apostle refers, as that was the subject in the preceding chapter, and this is a continuation of the same discourse.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 9:1",
+          "quote": "“Even the first (covenant), then, had ordinances of divine service and its sanctuary, of this world.” ... The ordinary Greek text ... has “the first Tabernacle,” ... All ancient MSS. omit the word; and, as in a long succession of verses “covenant” has been the leading thought, the rendering of the Authorised version is certainly correct.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 9:1",
+          "at": "The Omission of the Nominative, pp. 7-8",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/7/mode/1up",
+          "quote": "“Then verily the first covenant had also ordinances of divine service.” Here the word covenant is properly supplied in italics.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2150,6 +2611,57 @@
           "quote": "dead works--All works done in the natural state, which is a state of sin, are dead; for they come not from living faith in, and love to, \"the living God\" ... Man's works before justification, however lifelike they look, are dead, and cannot therefore be accepted before the living God. ... living God--therefore requiring living spiritual service",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-9-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 9:18",
+      "strength": "widely agreed",
+      "short": "The word “covenant” is left to be understood",
+      "about": "Even the first covenant was put into effect with blood. In Greek the verse says only “the first” and leaves the word covenant to be understood. Two verses later the word is written out, when Moses speaks of “the blood of the covenant”.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Hebrews 9:18",
+        "words": "covenant",
+        "means": "the word left out after “the first”: the first covenant"
+      },
+      "refs": [
+        "Hebrews 9:20"
+      ],
+      "original": {
+        "note": "In Greek the verse says only “the first”; the word for covenant is not written.",
+        "strong": [
+          "G4413"
+        ]
+      },
+      "evidence": "Albert Barnes says the word after first is supplied by the translators, and would rather have covenant than testament. W. F. Moulton (Ellicott) puts covenant in brackets after the first. E. W. Bullinger, translating verses 16 to 18 under Ellipsis, supplies covenant in brackets too.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hebrews 9:18",
+          "quote": "The first testament - Or rather covenant - the word \"testament\" being supplied by the translators.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 9:18",
+          "quote": "Better, Wherefore not even has the first ( covenant ) been dedicated (or, inaugurated ) without blood.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 9:16-18",
+          "at": "Where the omitted Word is contained in another Word, pp. 69-70",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/69/mode/1up",
+          "quote": "in accordance with these Scriptures and facts, we may translate verses 16-18, as follows:- ... neither the first [covenant] was dedicated without blood",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -2522,6 +3034,56 @@
           "quote": "through the veil, that is to say, his flesh”: i.e. , his human nature, Himself as truly and really man.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-10-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 10:22",
+      "strength": "widely agreed",
+      "short": "“Sprinkled from”: the cleansing is left unsaid",
+      "about": "Hearts are sprinkled so that they are cleansed from a guilty conscience. In Greek the words are only “sprinkled from” such a conscience, and the cleansing is left to be understood. The BSB fills it in with “to cleanse us”: sprinkled, and so made clean or set free.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word contained in another word",
+        "ref": "Hebrews 10:22",
+        "words": "to cleanse us",
+        "means": "the thought left unsaid after “sprinkled”: and so cleansed, or set free, from a guilty conscience"
+      },
+      "original": {
+        "note": "In Greek the words are “sprinkled from” an evil conscience, with no separate word for the cleansing.",
+        "strong": [
+          "G4472",
+          "G0575"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) fills out the words as sprinkled so as to be cleansed from; W. F. Moulton (Ellicott), as freed by means of the sprinkling from a conscience defiled by guilt. E. W. Bullinger supplies the thought of being delivered, under his heading for an omitted word contained in another word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hebrews 10:22",
+          "quote": "sprinkled from--that is, sprinkled so as to be cleansed from. evil conscience--a consciousness of guilt unatoned for, and uncleansed away",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 10:22",
+          "quote": "“Sprinkled from an evil conscience:” that is, freed by means of the “sprinkling” from a conscience defiled by guilt.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 10:22",
+          "at": "Where the omitted Word is contained in another Word, pp. 69-70",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/69/mode/1up",
+          "quote": "“Having our hearts sprinkled from an evil conscience,” i.e., “Having our hearts sprinkled [and so being delivered] from an evil conscience.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3113,6 +3675,52 @@
       ]
     },
     {
+      "id": "hebrews-12-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 12:20",
+      "strength": "commonly held",
+      "short": "A shortened command: the man is left unsaid",
+      "about": "Even an animal that touched Mount Sinai had to die. The command is given here in a short form. In Exodus 19:13 it covers anyone who touches it, “whether man or beast”. Here only the animal is named, and the man is left to be understood.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of words in both clauses",
+        "ref": "Hebrews 12:20",
+        "words": "an animal",
+        "means": "the man is left out and must be understood, as in Exodus 19:13: “whether man or beast”"
+      },
+      "refs": [
+        "Exodus 19:12-13"
+      ],
+      "original": {
+        "note": "In Greek the verse names only a beast; there is no word for the man.",
+        "strong": [
+          "G2342"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the full ban of Exodus is abbreviated here, the beast alone being put for man or beast, and the beast’s own punishment left to be understood. E. W. Bullinger, under complex Ellipsis, supplies a man before the beast.",
+      "limit": "Exodus also names a second penalty, being shot with arrows. Some later Greek copies add it here; the oldest do not. That stoning was meant for the man and arrows for the animal is one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hebrews 12:20",
+          "quote": "or thrust through with a dart--omitted in the oldest manuscripts. The full interdict in Exo 19:12-13 is abbreviated here; the beast alone, being put for \"whether man or beast\"; the stoning, which applies to the human offender, alone being specified, the beast's punishment, namely, the being thrust through with a dart, being left to be understood.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 12:20",
+          "at": "Complex: Where both Clauses are Involved, p. 113",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/113/mode/1up",
+          "quote": "Here the man was to be stoned and the beast shot. ... The sense is made clear thus:- “And if so much as [a man or] a beast touch the mountain-[if a man touch] it, he shall be stoned [and if a beast touch it, it shall be] thrust through with a dart.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hebrews-12-22-type",
       "kind": "figure",
       "form": "type",
@@ -3247,6 +3855,41 @@
           "quote": "Who received his message on earth, and delivered it only from mount Sinai, and whose oracles and doctrines were but earthly and carnal, in comparison of Christ's; ... Who received his message in the bosom of the Father, came down from heaven to deliver it to us",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-12-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Hebrews 12:25",
+      "strength": "some interpreters",
+      "short": "In the original, “escape” is said only once",
+      "about": "The people did not escape when they refused the One who warned them on earth; how much less will we, if we reject Him who warns from heaven. The original says “escape” only once. The second time it is left to be understood from the first half of the sentence.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word repeated from the clause before",
+        "ref": "Hebrews 12:25",
+        "words": "will we escape",
+        "means": "in the original “escape” is left out here and is understood from the first half of the sentence"
+      },
+      "original": {
+        "note": "In Greek the word for “escape” (ekpheugō) stands only in the first half. The second half says only “much more we”, with no word for escaping, and the reader carries it over.",
+        "strong": [
+          "G1628"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause. He says that here the words are correctly repeated from what precedes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 12:25",
+          "at": "Ellipsis: Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, pp. 92-93",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/92/mode/1up",
+          "quote": "“See that ye refuse not him that speaketh. For if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven.” Here the words are correctly repeated from what precedes.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

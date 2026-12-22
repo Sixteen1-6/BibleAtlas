@@ -1,6 +1,59 @@
 {
   "notes": [
     {
+      "id": "1-kings-1-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 1:6",
+      "strength": "widely agreed",
+      "short": "“born next after Absalom”: his mother is left out",
+      "about": "Adonijah was “born next after Absalom.” The Hebrew says that she bore him after Absalom, but not who she is. The reader must understand his mother, Haggith, who is named in the verse before. Absalom's mother was Maacah (2 Samuel 3:3-4).",
+      "refs": [
+        "1 Kings 1:5",
+        "2 Samuel 3:3-4"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "words": "born",
+        "means": "that his mother, Haggith, bore him: the Hebrew says “she bore” and leaves out who she is",
+        "ref": "1 Kings 1:6"
+      },
+      "original": {
+        "note": "In Hebrew, the last words say only that she bore him after Absalom. She is not named there, and there is no word for mother.",
+        "strong": [
+          "H3205"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under Ellipsis, supplied by repeating a word out of the preceding clause, and puts in Haggith. George Rawlinson (Barnes' Notes) says that Haggith bore him, and that the words in italics (“his mother”) are not in the original. C. F. Keil (Keil and Delitzsch) says that the one who bore him is left indefinite: his mother is implied in the verb itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 1:6",
+          "at": "Ellipsis, supplied by repeating a word out of the Preceding Clause, p. 71",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/71/mode/1up",
+          "quote": "“And [ Haggith ] bare him after Absalom.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Kings 1:6",
+          "quote": "His mother ... - i. e. Haggith bare Adonijah after Maacah bare Absalom ... The words in italics are not in the original",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 1:6",
+          "quote": "The subject to ילדה is left indefinite, because it is implied in the idea of the verb itself: \"she bare,\" i.e., his mother",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-1-21-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -482,6 +535,40 @@
       ]
     },
     {
+      "id": "1-kings-2-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 2:19",
+      "strength": "some interpreters",
+      "short": "“stood up to greet her”: can mean he went to her",
+      "about": "Solomon honored his mother when she came to him: he “stood up to greet her.” The Hebrew says that he rose to meet her, and does not say that he went. It can be read as a short way of saying that he rose and went to meet her.",
+      "figure": {
+        "name": "Ellipsis",
+        "words": "stood up to greet her",
+        "means": "on this reading, that he rose up and went to meet her: his going is left out and is understood",
+        "ref": "1 Kings 2:19"
+      },
+      "original": {
+        "note": "In Hebrew, the verse says that the king rose to meet her. No word for going stands between the rising and the meeting.",
+        "strong": [
+          "H6965",
+          "H7122"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that Solomon received Bathsheba with the reverence due to the queen-mother. He calls the words about his rising to meet her a pregnant expression for his rising up and going to meet her.",
+      "limit": "This is one reading. The words also make sense as they stand, and the verse does not say how far the king went.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 2:19",
+          "quote": "When Bathsheba came to Solomon, he received her with the reverence due to the queen-mother: \"he rose up to meet her\" (a pregnant expression for \"he rose up and went to meet her\"), made a low bow, then sat upon his throne again",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-2-37-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -627,6 +714,92 @@
           "on": "2 Chronicles 1:10",
           "quote": "That I may go out and come in before this people This is a proverbial speech for governing the people both at home and abroad, in peace and war.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-3-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 3:12",
+      "strength": "commonly held",
+      "short": "“another like you”: another king, on one reading",
+      "about": "God tells Solomon that there has never been, and never will be, another like him. The Hebrew leaves out who is compared with him. It can be filled out as another king, since the Hebrew of the next verse speaks of kings. 1 Kings 10:23 also sets him above “all the kings of the earth.”",
+      "refs": [
+        "1 Kings 3:13",
+        "1 Kings 10:23",
+        "1 Kings 4:31"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word supplied from what follows",
+        "words": "another",
+        "means": "another king, on this reading: a word for king is left out here and is supplied from the next verse",
+        "ref": "1 Kings 3:12"
+      },
+      "original": {
+        "note": "In Hebrew, the words say that none like him has been before him, and that none like him will arise after him. No word for man or king is there.",
+        "strong": [
+          "H3644",
+          "H1961",
+          "H6965"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is supplied out of a succeeding clause: among the kings, words that follow in verse 13; he points also to 10:23. Adam Clarke says that it means no king, either in Israel or among the nations, as the following verse explains.",
+      "limit": "This is one reading, and scholars differ. The verse itself does not say king, and it can also be taken of all people: 1 Kings 4:31 says that Solomon “was wiser than all men.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 3:12",
+          "at": "Ellipsis, supplied out of a Succeeding Clause, p. 104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "“Lo, I have given thee a wise and understanding heart; so that there was none like thee before thee, neither after thee shall any arise like unto thee,” i.e., among the kings , which words follow in verse 13. See also 10:23.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Kings 3:12",
+          "quote": "None like thee before thee - That is, no king, either in Israel or among the nations, as the following verse explains.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-3-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 3:22",
+      "strength": "some interpreters",
+      "short": "“So they argued”: they may have kept on talking",
+      "about": "Each woman says that the living child is hers, and the verse ends, “So they argued before the king.” The Hebrew says only that they spoke before the king. It can be filled out to say that they talked very much, or kept on talking, beyond the few words given here.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "words": "argued",
+        "means": "on this reading, that they talked very much, or kept on talking: the Hebrew says only that they spoke",
+        "ref": "1 Kings 3:22"
+      },
+      "original": {
+        "note": "In Hebrew, the last words say only that they spoke before the king. No word tells how much they said.",
+        "strong": [
+          "H1696"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, the omission of other connected words. He says it is not to be supposed that two women would keep to the few concise words of the verse. He gives the last words literally as saying that they talked before the king, and fills them out: they talked very much, or kept talking.",
+      "limit": "This is one reading. The verse itself does not say how long the two women spoke.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 3:22",
+          "at": "Ellipsis, the Omission of Other Connected Words, p. 20",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/20/mode/1up",
+          "quote": "It is not to be supposed that two women ... would confine themselves to the few concise words of verse 22! ... Literally it reads-“and they talked before the king,” i.e. , “they talked [ very much ] or kept talking before the king.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -778,6 +951,49 @@
           "source": "keil-delitzsch",
           "on": "2 Samuel 7:8-11",
           "quote": "David, the man of war, was not to build the temple; but that was to be reserved for Solomon, the man of peace, the type of the Prince of Peace",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-7-47-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 7:47",
+      "strength": "commonly held",
+      "short": "“unweighed”: a word the Hebrew leaves out",
+      "about": "Solomon left all the bronze articles “unweighed, because there were so many.” The Hebrew says only that he left them all, because there were so very many. The reader must understand that he did not weigh them. The next sentence, about the weight of the bronze, may show this.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a verb",
+        "words": "unweighed",
+        "means": "that he did not weigh them: the Hebrew says only that he left them, and the weighing is understood",
+        "ref": "1 Kings 7:47"
+      },
+      "original": {
+        "note": "In Hebrew, the first sentence says that Solomon left all the articles, for their very great number. It has no word for weighing. The word for weight comes only in the second sentence.",
+        "strong": [
+          "H5117",
+          "H4948"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when the infinitive of the verb is wanting, and fills it out: Solomon omitted to weigh. C. F. Keil (Keil and Delitzsch) says that the verb does not mean he laid the vessels down, but that he let them lie, that is, unweighed, as the added clause about the weight of the brass clearly shows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 7:47",
+          "at": "Ellipsis, when the Infinitive of the verb is wanting, p. 36",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/36/mode/1up",
+          "quote": "“And Solomon left all the vessels unweighed because they were exceeding many,” i.e. , and Solomon omitted to weigh , etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 7:47",
+          "quote": "ויּנּח does not mean he laid them down ... but he let them lie, i.e., unweighed, as the additional clause, \"the weight of the brass was not ascertained,\" clearly shows.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1255,6 +1471,87 @@
       ]
     },
     {
+      "id": "1-kings-11-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 11:6",
+      "strength": "some interpreters",
+      "short": "“follow”: a word for walking may be left out",
+      "about": "Unlike his father David, Solomon did not follow the LORD completely. The Hebrew says that he did not “fill” after the LORD, and has no word for walking. It can be read as a short way of saying that he did not fully walk after the LORD.",
+      "refs": [
+        "Numbers 14:24",
+        "Numbers 32:11-12"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "words": "follow",
+        "means": "on this reading, that he did not fully walk after the LORD: the word for walking is left out and is understood",
+        "ref": "1 Kings 11:6"
+      },
+      "original": {
+        "note": "In Hebrew, the words are “fill” and “after the LORD,” with no word for walking or going. Numbers 14:24 has the same short wording about Caleb, who did follow Him.",
+        "strong": [
+          "H4390",
+          "H0310"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew words a pregnant expression, one that stands for the same words with the Hebrew for walking put in. He says it is the same in Numbers 14:24 and 32:11-12.",
+      "limit": "This is one reading of the wording. That Solomon did not follow the LORD completely is said plainly by the verse itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 11:5-7",
+          "quote": "יי אהרי מלּא, a pregnant expression for יי אח ללכת מלּא, as in Num 14:24 ; Num 32:11-12 , etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-11-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 11:25",
+      "strength": "commonly held",
+      "short": "The Hebrew leaves out the word “did”",
+      "about": "Rezon was Israel’s enemy all through Solomon’s days, and this came on top of the trouble caused by Hadad. The Hebrew stops short: the trouble which Hadad, with no word for what he did. The reader fills it in from the sense: the trouble that Hadad did, or brought.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the verb",
+        "ref": "1 Kings 11:25",
+        "words": "caused by",
+        "means": "The word “did” is left out in the Hebrew: the trouble that Hadad did, or brought."
+      },
+      "original": {
+        "note": "In Hebrew, the words are the trouble (raah) which Hadad, and nothing after his name says that he did it or brought it.",
+        "strong": [
+          "H7451",
+          "H1908"
+        ]
+      },
+      "evidence": "E. W. Bullinger places the verse under Ellipsis, when the verb finite is wanting, and fills it out: the mischief that Hadad did, that is, wrought or brought upon him. C. F. Keil (Keil and Delitzsch) calls the Hebrew words for which Hadad an abbreviated expression, to which the word for did may easily be supplied, as the old Greek translation supplies it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 11:25",
+          "at": "Ellipsis: when the verb finite is wanting, p. 27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "“And he was an adversary to Israel all the days of Solomon, beside the mischief that Hadad did ,” i.e. , that Hadad wrought or brought upon him .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 11:23-25",
+          "quote": "and that with (beside) the mischief which Hadad did ... הדד אשׁר is an abbreviated expression, to which עשׂה may easily be supplied, as it has been by the lxx",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-11-30-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1419,6 +1716,155 @@
           "on": "1 Kings 13:2",
           "quote": "He cried against the altar And consequently against all the worship performed at it. O altar, altar He directs his speech against the altar, because the following signs were to be wrought upon it.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 14:6",
+      "strength": "commonly held",
+      "short": "“Bad news”: the Hebrew says only “hard”",
+      "about": "Ahijah tells Jeroboam’s wife that he is sent to her with bad news. The Hebrew says only that he is sent to her “hard.” What is hard, and what he must do with it, are left out. It can be filled out as sent to tell her hard things. The LORD had told him what to say (verse 5).",
+      "refs": [
+        "1 Kings 14:5"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the verb",
+        "ref": "1 Kings 14:6",
+        "words": "with bad news",
+        "means": "The Hebrew says only “hard.” Left out is what he was sent to tell her: hard things, or a hard saying."
+      },
+      "original": {
+        "note": "In Hebrew, he says he is sent to her qashah, “hard,” and stops there, with no word for news or things and none for telling or bringing.",
+        "strong": [
+          "H7971",
+          "H7186"
+        ]
+      },
+      "evidence": "E. W. Bullinger places the verse under Ellipsis, when the verb finite is wanting. He gives the Hebrew as sent to thee hard, and supplies to tell thee, or to bring thee, or to prophesy to thee, hard things. C. F. Keil (Keil and Delitzsch) says Ahijah was entrusted with a hard saying to her, and takes the one Hebrew word for hard as equal to two words, a hard vision.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:6",
+          "at": "Ellipsis: when the verb finite is wanting, p. 27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "The Hebrew is, “I am sent to thee hard.” The Ellipsis may thus be supplied: “I am sent to thee [ to tell thee, or to bring thee , or to prophesy to thee ] hard [ things ]. See verse 5.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 14:6",
+          "quote": "he addressed her by her name, charged her with her disguise of herself, and told her that he was entrusted with a hard saying to her. קשׁה (cf., Kg1 12:13 ) is equivalent to קשׁה חזוּת",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 14:14",
+      "strength": "widely agreed",
+      "short": "“Yes, even today!” leaves words unsaid",
+      "about": "The prophet says God will raise up a king to cut off Jeroboam’s house, then adds, “yes, even today!” The Hebrew has only “and what?” and “even now.” It can be filled out as: but what do I say? Even now the king is raised up, or the judgment is at hand.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "1 Kings 14:14",
+        "words": "yes, even today",
+        "means": "Left out is “do I say?” and what is true even now: the king is already raised up, or the judgment is at hand."
+      },
+      "original": {
+        "note": "In Hebrew, the verse ends with three short words, u-meh gam attah: and what? even now. No word is there for “do I say,” or for what is true now.",
+        "strong": [
+          "H4100",
+          "H1571",
+          "H6258"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, and C. F. Keil (Keil and Delitzsch) supply do I say after but what, and has He raised him up after even now. Alfred Barry (Ellicott's Commentary) gives but what say I, the judgment is even now at hand, as perhaps the sense. Matthew Poole supplies what do I say, and says the king is already raised in some sort, being now alive though not yet in power.",
+      "limit": "The meaning of these last words has been much disputed, and they have been explained in many ways. This is one way to fill them out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:14",
+          "at": "Ellipsis: supplied by repeating a word or words out of the preceding clause, p. 84",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/84/mode/1up",
+          "quote": "“but what [ do I say ]? even now [ has he raised him up ]:” for Baasha, who was to cut off the house of Jeroboam, had even then been born.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 14:14",
+          "quote": "but what (sc., do I say)? even now,\" sc., has He raised him up. This appears to be the simplest explanation of the last words of the verse, of which very various interpretations have been given.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 14:14",
+          "quote": "The exact meaning of these words has been much disputed. ... On the whole, perhaps, our version gives a not improbable rendering, and a simple and striking sense — “in that day; but what say I? the judgment is even now at hand.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Kings 14:14",
+          "quote": "But what? but what do I say, he shall raise, as it were a thing to be done at a great distance of time? he hath already raised him in some sort; the man is now in being, if not in power, who shall do this",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_kings/14.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 14:15",
+      "strength": "commonly held",
+      "short": "“As a reed is shaken”: a step is left unsaid",
+      "about": "The LORD will strike Israel as a reed is shaken in the water. A step between the blow and the reed is left out, in the Hebrew and in the BSB alike: He will strike Israel so that it is shaken, as the reed is. The picture that follows gives the reader the missing word.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word from a succeeding clause",
+        "ref": "1 Kings 14:15",
+        "words": "as a reed is shaken",
+        "means": "Left out before these words is what the blow does: it shakes Israel, so that it sways like the reed."
+      },
+      "original": {
+        "note": "In Hebrew, the words go straight from strike Israel to as the reed sways in the water. No word between them says that Israel is shaken.",
+        "strong": [
+          "H5221",
+          "H5110",
+          "H7070"
+        ]
+      },
+      "evidence": "E. W. Bullinger places the verse under Ellipsis, where the omitted word is to be supplied out of a succeeding clause, and supplies shaking him before as a reed is shaken. C. F. Keil (Keil and Delitzsch) calls it an abbreviated phrase for this: Jehovah will smite Israel in such a manner that it will sway to and fro like a reed in the water moved by a strong wind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:15",
+          "at": "Ellipsis: where the omitted word is to be supplied out of a succeeding clause, p. 104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "“For the Lord shall smite Israel, [ shaking him ] as a reed is shaken in the water.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 14:15-18",
+          "quote": "\"Jehovah will smite Israel, as the reed shakes in the water,\" is an abbreviated phrase for: Jehovah will smite Israel in such a manner that it will sway to and fro like a reed in the water moved by a strong wind, which has not a sufficiently firm hold to resist the violence of the storm.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1879,6 +2325,49 @@
           "quote": "Ahab's reply has the air of a proverb, with which Orientals always love to answer a foe.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-20-34-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 20:34",
+      "strength": "commonly held",
+      "short": "“Ahab replied”: the Hebrew leaves this out",
+      "about": "Ben-hadad offers his terms, and Ahab answers that he will let him go by this treaty. The Hebrew passes from one king’s words to the other’s without naming the new speaker. “Ahab replied” has to be understood: the “said” that opens the verse is to be repeated.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "1 Kings 20:34",
+        "words": "Ahab replied",
+        "means": "The words “said Ahab” are left out in the Hebrew and must be understood before his answer."
+      },
+      "original": {
+        "note": "In Hebrew, “said” (amar) comes once in this verse, at its start, before Ben-hadad’s words. Ahab’s answer simply begins “and I,” with no speaker named.",
+        "strong": [
+          "H0559",
+          "H0589"
+        ]
+      },
+      "evidence": "E. W. Bullinger places Then said Ahab under Ellipsis, supplied by repeating a word out of the preceding clause: the verb must be repeated. C. F. Keil (Keil and Delitzsch) says that before the Hebrew for “and I” we must supply in thought the words and Ahab said.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 20:34",
+          "at": "Ellipsis: supplied by repeating a word or words out of the preceding clause, p. 82",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/82/mode/1up",
+          "quote": "“Then said Ahab .” The verb must be repeated from the preceding clause.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 20:34",
+          "quote": "\"And I,\" said Ahab, \"will let thee go upon a covenant\" (a treaty on oath), and then made a covenant with him, giving him both life and liberty. Before ואני we must supply in thought אחאב ויּאמר.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

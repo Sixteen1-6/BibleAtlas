@@ -277,6 +277,47 @@
       ]
     },
     {
+      "id": "job-3-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 3:3",
+      "strength": "commonly held",
+      "short": "The night “it was said”: a joining word left out",
+      "about": "Job wishes away “the night it was said, ‘A boy is conceived.'” The Hebrew sets “night” and “said” side by side with no word to join them. It can be filled out as the night which said it, as though the night itself spoke. The BSB takes it as the night in which this was said.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Job 3:3",
+        "words": "the night it was said",
+        "means": "the joining word is left out and can be understood: the night “which” said it, as though the night itself spoke"
+      },
+      "original": {
+        "note": "In Hebrew “said” comes straight after “the night”, with no word between them for “in which” or “which”.",
+        "strong": [
+          "H3915",
+          "H0559"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) calls the clauses of this verse elliptical and fills this one out as the night “which said”, not the night in which they said. A. R. Fausset (Jamieson, Fausset and Brown) says the words “in which” are not in the Hebrew, prefers the night “which said”, and adds that the night is made to speak.",
+      "limit": "The BSB’s “it was said” does not name a speaker. That the night itself speaks is a reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 3:3",
+          "quote": "The elliptical relative clauses, Job 3:3 ... become clear from the translation. Transl. the night ... which said, not: in which they said",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 3:3",
+          "quote": "the night in which--rather \"the night which said.\" The words in italics are not in the Hebrew. Night is personified and poetically made to speak.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-3-5-same",
       "kind": "parallelism",
       "form": "same",
@@ -543,6 +584,87 @@
           "on": "Job 3:13",
           "quote": "he puts it in a great variety of form. ... I should have lain still ... This is a word of less strength than any of those which follow. And been quiet ... A word of stronger signification than that before used. ... I should have slept ... This expression also is in advance of those before used. ... Instead of the troubles and anxieties which I now experience.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-3-21-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 3:21",
+      "strength": "some interpreters",
+      "short": "Death “does not come”: words left unsaid",
+      "about": "Job speaks of those “who long for death that does not come, and search for it like hidden treasure.” In Hebrew the word for coming is left out: death is simply not there. After the treasure a thought can be filled in as well: they search, but do not find it.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "When the verb is wanting",
+        "ref": "Job 3:21",
+        "words": "come",
+        "means": "the word for coming is left out in the Hebrew and must be understood: death does not come"
+      },
+      "original": {
+        "note": "In Hebrew the words after “death” say only that it is not there, with no word for coming.",
+        "strong": [
+          "H0369"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse among places where a verb is wanting. He says the Authorized Version supplies the first verb, that death does not come, but not the second, and he adds in brackets after the hidden treasure that they do not find it.",
+      "limit": "The verse does not say how the search ends. That they do not find it is a reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 3:21",
+          "at": "Ellipsis: the omission of verbs, when the verb finite is wanting, pp. 27-28",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "“Which long for death, but it cometh not; and dig for it more than for hid treasures [ but find it not ].” The A.V. ... supplies the first verb, but not the second.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-3-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 3:23",
+      "strength": "commonly held",
+      "short": "“Why is life given”: a question carried on",
+      "about": "Job asks, “Why is life given to a man whose way is hidden, whom God has hedged in?” The Hebrew leaves the question itself out and begins with “to a man.” The words are carried on from verse 20: “Why is light given to the miserable, and life to the bitter of soul.”",
+      "refs": [
+        "Job 3:20"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Repeated from the preceding clause",
+        "ref": "Job 3:23",
+        "words": "Why is life given",
+        "means": "the question is left out here and must be understood from verse 20, “Why is light given”"
+      },
+      "original": {
+        "note": "In Hebrew the verse begins with “to a man”, and has no word for “Why is life given”.",
+        "strong": [
+          "H1397"
+        ]
+      },
+      "evidence": "E. W. Bullinger says the words “why is light given” are correctly repeated from verse 20, and explains them as asking why life is prolonged. Matthew Poole says the words are conveniently supplied from the place where they stand, since all the words that follow them there, as far as this point, are joined with them in construction and sense.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 3:23",
+          "at": "Ellipsis: where the omission is to be supplied by repeating a word or words out of the preceding clause, p. 99",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/99/mode/1up",
+          "quote": "Here the words, “ why is light given ,” are correctly repeated from verse 20. ... “Wherefore is light given,” i.e. , why is life prolonged, in the case of those who are in misery and long for death?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Job 3:23",
+          "quote": "Why is light given? these words are conveniently supplied out of ... where they are, all the following words hitherto being joined in construction and sense with them.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/job/3.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -954,6 +1076,44 @@
           "source": "barnes",
           "on": "Job 5:7",
           "quote": "The sense is, that as certainly as man is born, so sure is it that he will have trouble. It follows from the condition of our being, as certainly as that unconscious objects will follow the laws of their nature - that sparks will ascend. This seems to have a proverbial cast, and was doubtless regarded as a sentiment universally true.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-5-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 5:8",
+      "strength": "some interpreters",
+      "short": "“Appeal to God”: in Hebrew, seek to God",
+      "about": "Eliphaz says that in Job's place he would appeal to God. In Hebrew the words run: seek to God. The word “to” can point to a second thought that is left unsaid, that of going to Him. On one reading the full sense is to go to God in earnest.",
+      "refs": [
+        "Deuteronomy 12:5",
+        "Job 8:5"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Job 5:8",
+        "words": "appeal to God",
+        "means": "in Hebrew, “seek to God”: a word for going can be understood, so that the sense is to go to Him in earnest"
+      },
+      "original": {
+        "note": "In Hebrew the verb is darash, to seek, and the word el, “to”, stands before “God”. No word for going is written.",
+        "strong": [
+          "H1875",
+          "H0413"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) translates that he would earnestly approach God. He calls the wording, the verb to seek joined with “to”, a constructio praegnans, the grammar term for a verb that carries a second, unstated thought, and gives its sense in Latin, to go to Him earnestly. He compares Deuteronomy 12:5.",
+      "limit": "This is one reading of the short Hebrew wording. The BSB's “appeal to God” gives the sense in plain English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 5:8",
+          "quote": "On the contrary, I would earnestly approach unto God, And commit my cause to the Godhead ... דּרשׁ with אל is constr. praegnans, like Deu 12:5 , sedulo adire",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1472,6 +1632,41 @@
       ]
     },
     {
+      "id": "job-6-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 6:7",
+      "strength": "some interpreters",
+      "short": "“Touch them”: in Hebrew, “them” is not written",
+      "about": "Job says his soul refuses to touch certain things, and that they are loathsome food to him. In Hebrew the first line is shorter: it has no word for “them”. It can be filled out with “that which” at its start: that which his soul refused to touch is like loathsome food to him.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Job 6:7",
+        "words": "touch them",
+        "means": "in Hebrew no word for “them” is written; the line can be filled out with “that which” at its start: that which his soul refused to touch"
+      },
+      "original": {
+        "note": "In Hebrew the line runs, word for word: refuses to touch, my soul. No word for “them” or “that which” stands in it.",
+        "strong": [
+          "H3985",
+          "H5060",
+          "H5315"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the first clause must be taken as an elliptic relative clause that forms the subject. His own translation supplies the missing words: that which Job's soul refused to touch, the same is as his loathsome food.",
+      "limit": "The BSB fills the gap with “them” and reads two statements. To supply “that which” joins them into one, and is one reading of the short Hebrew wording.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 6:7",
+          "quote": "That which my soul refused to touch, The same is as my loathsome food. ... The first clause, Job 6:7 , must be taken as an elliptic relative clause forming the subject",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-6-12-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1820,6 +2015,43 @@
           "source": "jfb",
           "on": "Job 7:21",
           "quote": "It is a figure, from one seeking a sick man in the morning, and finding he has died in the night. So Job implies that, if God does not help him at once, it will be too late, for he will be gone.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-8-5-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 8:5",
+      "strength": "some interpreters",
+      "short": "“Seek God”: in Hebrew, seek to God",
+      "about": "Bildad tells Job to earnestly seek God. In Hebrew the words run: earnestly seek to God. The word “to” can point to a second thought that is left unsaid, that of turning to Him. On one reading the full sense is to turn to God, earnestly seeking Him.",
+      "refs": [
+        "Job 5:8"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Job 8:5",
+        "words": "earnestly seek God",
+        "means": "in Hebrew, “seek to God”: a word for turning can be understood, so that the sense is to turn to Him, earnestly seeking"
+      },
+      "original": {
+        "note": "In Hebrew the verb is shachar, to seek earnestly, and the word el, “to”, stands before “God”. No word for turning is written.",
+        "strong": [
+          "H7836",
+          "H0413"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) gives the sense of the Hebrew, the verb to seek joined with “to”, as turning oneself to God, earnestly seeking. He calls the wording a constructio praegnans, the grammar term for a verb that carries a second, unstated thought, and compares Job 5:8.",
+      "limit": "This is one reading of the short Hebrew wording. The BSB's “earnestly seek God” gives the sense in plain English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 8:5",
+          "quote": "אל־אל שׁחר, to turn one's self to God earnestly seeking, constr. praegnans, like אל־אל דּרשׁ, Job 5:8",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -2411,6 +2643,58 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/876/mode/1up",
           "quote": "A Mouth and Lips and a Tongue are attributed to God, in connection with His will, His word, His commands, etc. ... “Oh that God would speak and open his lips against thee.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-11-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 11:8",
+      "strength": "widely agreed",
+      "short": "A cry, “heights of heaven!”, with no “They are”",
+      "about": "Zophar says the deep things of God are higher than the heavens. In Hebrew the line opens abruptly with only the heights of heaven, and what is so high must be understood. The short wording is forceful, and can sound like someone looking up in wonder.",
+      "refs": [
+        "Job 11:6",
+        "Job 11:7"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Job 11:8",
+        "words": "They are higher",
+        "means": "in Hebrew only the heights of heaven are named; what is so high, God's wisdom or the knowledge of Him, is left to be understood"
+      },
+      "original": {
+        "note": "In Hebrew the verse begins with two words, “heights of heaven”, and then asks “what can you do?” No word for “they” or “it” is written.",
+        "strong": [
+          "H1363",
+          "H8064"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the pronoun must be supplied, meaning the divine wisdom. Albert Barnes, who supplies the knowledge of God, and A. R. Fausset (Jamieson, Fausset and Brown), who supplies the wisdom of God, both call the Hebrew abrupt and quote it as a bare cry about the heights of heaven.",
+      "limit": "The gap is filled in slightly different ways: with the wisdom of God from verse 6, or with the knowledge of God. The BSB's “They” takes up the deep things of God in verse 7.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 11:8",
+          "quote": "The feminine form of expression has reference to the divine wisdom ... The pronoun היא, with reference to this subject of the sentence, must be supplied. She is as \"the heights of heaven\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 11:8",
+          "quote": "It is as high as heaven - That is, the knowledge of God; or the subject is as high as heaven. ... The Hebrew is abrupt and very emphatic: \"The heights of the heavens!\" It is the language of one looking up with astonishment at the high heavens, and over-powered with the thought that the knowledge of God must be higher even than those distant skies.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 11:8",
+          "quote": "It--the \"wisdom\" of God ( Job 11:6 ). The abruptness of the Hebrew is forcible: \"The heights of heaven! What canst thou do\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3024,6 +3308,44 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/761/mode/1up",
           "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “The waters wear the stones.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-15-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 15:3",
+      "strength": "some interpreters",
+      "short": "“Useless words”: in Hebrew, “that” is not written",
+      "about": "Eliphaz asks if a wise man should argue with useless words. In Hebrew the line runs, word for word: with a word, it does not profit. The joining word “that” is not written, and it can be understood here: words that do no good.",
+      "refs": [
+        "Job 15:2"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Job 15:3",
+        "words": "useless words",
+        "means": "in Hebrew, a word “not profits”: the joining word “that” is left out and can be understood, giving words that do no good"
+      },
+      "original": {
+        "note": "In Hebrew “useless” is two words, lo and sakan, “not” and “be of use”. No word for “that” or “which” joins them to “word”.",
+        "strong": [
+          "H1697",
+          "H3808",
+          "H5532"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) calls the Hebrew for not profiting an elliptical relative clause, said of things. He supplies the missing word in his translation, words that do not profit, and again in Latin: with speech which does no good.",
+      "limit": "This is one reading of the short Hebrew wording. The BSB's “useless words” gives the same sense in plain English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 15:3",
+          "quote": "Contending with words, that profit not ... the elliptical relative clause יסכּן לא is best, as referring to things ... sermone ... qui non prodest",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4257,6 +4579,54 @@
       ]
     },
     {
+      "id": "job-19-26-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 19:26",
+      "strength": "widely agreed",
+      "short": "The Hebrew has “this” destroyed: perhaps “this body”",
+      "about": "Job says that even after his skin has been destroyed he will see God. The Hebrew has the word “this” beside “destroyed”, and does not say what “this” is. It can be filled out as “this body”: perhaps Job pointed to his own wasted body as he spoke.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 19:26",
+        "words": "has been destroyed",
+        "means": "the Hebrew has “this” destroyed, and names no thing that “this” is; “body” can be understood: Job's own body"
+      },
+      "original": {
+        "note": "In Hebrew, the line has a word for “this” standing by itself after the word for destroyed. No word for body stands with it.",
+        "strong": [
+          "H2063",
+          "H5362"
+        ]
+      },
+      "evidence": "Albert Barnes says that the word body is supplied, that the Hebrew is simply this, and that Job's body is no doubt meant. Matthew Henry says the word body is added, and that Job perhaps points to his weak and withered limbs. Adam Clarke says the Hebrew has this, not body, and takes it of the wretched make-up of misery and corruption that disease was destroying.",
+      "limit": "This is one reading: the Hebrew “this” can also be taken with the skin, as “thus destroyed”. The BSB has no word here for “this” or “body”. The note is about the missing word only, and does not say how or when Job will see God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Job 19:26",
+          "quote": "This body - The word body is also supplied by the translators. The Hebrew is simply זאת zô'th - this. Perhaps he pointed to his body - for there can be no doubt that his body or flesh is intended.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Job 19:26",
+          "quote": "The word body is added: \"Though they destroy this, this skeleton, this shadow ... this that I lay my hand upon,\" or (pointing perhaps to his weak and withered limbs) \"this that you see, call it what you will;",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Job 19:26",
+          "quote": "They destroy this - not body. נקפו זאת nikkephu zoth, they - diseases and affliction, destroy This wretched composition of misery and corruption.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-20-8-same",
       "kind": "parallelism",
       "form": "same",
@@ -4417,6 +4787,44 @@
       ]
     },
     {
+      "id": "job-20-17-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 20:17",
+      "strength": "some interpreters",
+      "short": "One reading: the flowing streams, the flowing brooks",
+      "about": "The wicked man will not enjoy the streams, or the rivers flowing with honey and cream. On one reading, the Hebrew word the BSB gives as “rivers” means “flowing”, and is to be understood in the first line too: the flowing streams, the flowing brooks of honey and cream.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "The word supplied out of a succeeding clause",
+        "ref": "Job 20:17",
+        "words": "the streams",
+        "means": "“flowing” can be understood here from the next line: the flowing streams"
+      },
+      "original": {
+        "note": "In Hebrew, the first line has only the word for streams. The word read here as “flowing” comes once, in the second line, before the word for brooks.",
+        "strong": [
+          "H6390",
+          "H5104",
+          "H5158"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is to be supplied out of a succeeding clause. He takes the word the King James Version gives as floods to mean streaming or flowing, joins it to brooks, and says it must be repeated also before rivers, the word the BSB gives as streams.",
+      "limit": "The BSB takes the Hebrew word read here as “flowing” to mean “the rivers”, and then nothing need be supplied. The BSB's own “flowing with” stands for the next Hebrew word, read here as “brooks”. Either way the verse speaks of plenty the man will not enjoy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 20:17",
+          "at": "Ellipsis, Where the omitted word is to be supplied out of a Succeeding Clause, pp. 104-105",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "Here the word “floods” means, as in the margin and R.V. ... streaming or flowing, and belongs to the word “brooks.” But it must be repeated also before the word rivers, thus:-“He shall not see the flowing rivers, the flowing brooks of honey and butter.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-20-18-same",
       "kind": "parallelism",
       "form": "same",
@@ -4536,6 +4944,55 @@
           "quote": "Tell me how often do you see the candle of the wicked put out? Do you not as often see it burnt down to the socket, until it goes out of itself?",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "job-21-17-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 21:17",
+      "strength": "widely agreed",
+      "short": "“How often” is said once and meant three times",
+      "about": "Job asks how often the lamp of the wicked is put out. Two more questions follow, about disaster and about God's anger, and “how often” is not said again. It can be carried on to both: how often does disaster come upon them, and how often does God apportion destruction?",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied by repeating words of the preceding clause",
+        "ref": "Job 21:17",
+        "words": "Does disaster come",
+        "means": "“how often” is left out here, and again before the next question, and is understood from the first: how often does disaster come?"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “how often” stands once, at the head of the verse. The lines about disaster and about God's anger have no such word.",
+        "strong": [
+          "H4100"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, supplied by repeating words out of the preceding clause: how oft is rightly repeated of the wicked man's destruction, and he repeats it again before the words on God's anger. Franz Delitzsch says all three members of the verse are under the control of the word for how often. Albert Barnes carries how often on to God's sending sorrows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 21:17",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 95",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/95/mode/1up",
+          "quote": "“How oft is the candle of the wicked put out! and how oft cometh their destruction upon them!” Here the words “ how oft ” are correctly repeated in the A.V. ... But why not repeat them also in the following sentences ... and translate thus: “[ How oft ] He distributeth sorrows in His anger!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 21:17",
+          "quote": "The interrogative כּמּה has here the same signification as in Psa 78:40 : how often ... Both Job 21:17 with its three members and Job 21:18 with two, are under the control of כמה.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 21:17",
+          "quote": "The meaning is, \"How often does it, in fact, happen that the light of the wicked is extinguished, and that God distributes sorrows among them in his anger? ... Job means to ask, how often it was true in fact that God \"apportioned\" the sorrows which he sent on men in accordance with their character.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4686,6 +5143,56 @@
       ]
     },
     {
+      "id": "job-23-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 23:6",
+      "strength": "widely agreed",
+      "short": "“Take note of me”: a word left out in the Hebrew",
+      "about": "Job says that God would not contend with him in great power but would take note of him. The Hebrew says only that God would put or set in Job, and leaves out what. One reading supplies “heart”: He would set His heart on Job, and regard him. Another supplies “strength”: He would put strength in Job.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 23:6",
+        "words": "take note of",
+        "means": "what God would put or set is left out: on one reading His heart, that is, He would regard Job; on another, strength put in Job"
+      },
+      "refs": [
+        "Job 1:8"
+      ],
+      "original": {
+        "note": "In Hebrew, the line has the word for putting or setting, and then “in me” or “on me”, with no word for what is put. In Job 1:8 the same word has “heart” beside it, where the BSB says “considered”.",
+        "strong": [
+          "H7760"
+        ]
+      },
+      "evidence": "Franz Delitzsch reads that God will only regard Job, supplies the Hebrew word for heart, and points to Job 1:8 for the phrase without an ellipsis. Albert Barnes says the word strength is supplied, and not improperly, and takes it that God would enable Job to present his cause. Joseph Benson says strength is not in the text, and is rightly added to complete the sense.",
+      "limit": "The note does not choose between the two words supplied. The BSB gives the sense of the first. On both, God would not use His great power against Job.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 23:6",
+          "quote": "He will do nothing but regard me (ישׂים, scil. לב, elsewhere with על of the object of regard or reflection, Job 34:23 ; Job 37:15 ; Jdg 19:30 , and without an ellipsis, ch. Job 1:8 ;",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 23:6",
+          "quote": "No; but he would put strength in me - The word \"strength\" is not improperly supplied by our translators. It means that he would enable him to make a fair presentation of his cause.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Job 23:6",
+          "quote": "He would not use his power against me, but for me; by enabling me to plead my cause ... The word strength , though not in the text, is rightly added by our translators to complete the sense.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-23-8-building",
       "kind": "parallelism",
       "form": "building",
@@ -4752,6 +5259,40 @@
       ]
     },
     {
+      "id": "job-23-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 23:12",
+      "strength": "some interpreters",
+      "short": "In Hebrew, “from it” is left out after “departed”",
+      "about": "Job says he has not departed from what God commanded. The Hebrew names the command of God's lips first, and then says only that Job has not departed. The words “from it” may have been left out for the shortness of poetry.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 23:12",
+        "words": "departed from",
+        "means": "“from it” is left out in the Hebrew: as for the command of His lips, Job has not departed from it"
+      },
+      "original": {
+        "note": "In Hebrew, the line opens with the command of His lips, and then has the words for “not departed”, with no word for “from it”.",
+        "strong": [
+          "H4687",
+          "H4185"
+        ]
+      },
+      "evidence": "Franz Delitzsch says that the command of His lips stands first, in the sense of as respects the command, and that what is said of it follows without the Hebrew word for from it, which is omitted for poetic brevity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 23:12",
+          "quote": "In Job 23:12 , מצות שׂפתיו precedes as cas. absolutus (as respects the command of His lips); and what is said in this respect follows with Waw apod. (= Arab. f) without the retrospective pronoun ממּנּה (which is omitted for poetic brevity).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB puts the command after “departed from”, so no word is missing in its English."
+    },
+    {
       "id": "job-24-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4796,6 +5337,40 @@
       ]
     },
     {
+      "id": "job-24-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 24:12",
+      "strength": "some interpreters",
+      "short": "“Charges no one”: the word “heart” may be left out",
+      "about": "Men groan and the wounded cry out, and Job says that God charges no one with the wrong. The Hebrew says only that God does not set the wrong, and leaves the rest unsaid. It can be filled out with “heart”: He does not set His heart on it, that is, He does not turn His attention to it.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 24:12",
+        "words": "charges no one",
+        "means": "“heart” can be supplied beside the word for setting: God does not direct His heart, His attention, to the wrong"
+      },
+      "original": {
+        "note": "In Hebrew, the line has three words after “God”: not, sets, and the word for wrong. Nothing says where the wrong is set, or on whom.",
+        "strong": [
+          "H7760",
+          "H8604"
+        ]
+      },
+      "evidence": "Franz Delitzsch translates that God does not observe the abomination. He gives two ways to fill the phrase out, that God does not lay it to heart, or that He does not direct His heart, His attention, to it, and calls the second elliptical here, as in Job 4:20 and Isaiah 41:20.",
+      "limit": "This is one reading. The gap can also be filled out with “to them”, which gives the BSB's sense: God does not charge them with it. Job is telling what he sees; the note does not say that God overlooks wrong.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 24:12",
+          "quote": "He observeth not the abomination, either = לא ישׂים בלבו, Job 22:22 (He layeth it not to heart), or, since the phrase occurs nowhere elliptically, = לא ישׂים לבו על, Job 1:8 ; Job 34:23 ) He does not direct His heart, His attention to it), here as elliptical, as in Job 4:20 ; Isa 41:20 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-24-18-irony",
       "kind": "figure",
       "form": "irony",
@@ -4824,6 +5399,55 @@
           "quote": "In these verses Job quotes the opinions of his adversaries ironically; he quoted them so before ( Job 21:7-21 ). In Job 24:22-24 , he states his own observation as the opposite.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "job-24-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 24:19",
+      "strength": "widely agreed",
+      "short": "Only two Hebrew words: Sheol, and “have sinned”",
+      "about": "Drought and heat consume the melting snow, and so Sheol, the place of the dead, takes those who have sinned. The second half has only two words in Hebrew, one for Sheol and one for having sinned. That Sheol snatches them away, as heat does the snow, is left to be understood.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 24:19",
+        "words": "steals those who",
+        "means": "words the Hebrew leaves out and the reader must understand: Sheol snatches away those who have sinned"
+      },
+      "original": {
+        "note": "In Hebrew, the second half is only the word for Sheol and the word for “they have sinned”. The word for snatching away stands once, in the first half, of the snow water.",
+        "strong": [
+          "H7585",
+          "H2398",
+          "H1497"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the Hebrew terse and elliptical, and gives it as the grave, they have sinned. Franz Delitzsch calls the verse a model of extreme brevity, and fills it out: Sheol snatches away those who have sinned. Albert Barnes finds a wonderful terseness in the words, gives them as Fausset does, and says the common version has the sense.",
+      "limit": "The BSB fills the gap with “steals those who”. On one reading the short wording shows how swift and utter the end of the godless is. On another the verse pictures a quiet and gentle death, as water vanishes in the desert.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Job 24:19",
+          "quote": "The Hebrew is terse and elliptical to express the swift and utter destruction of the godless; (so) \"the grave--they have sinned!\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 24:19",
+          "quote": "Job 24:19 is a model-example of extreme brevity of expression ... and Shel snatches away those who have sinned (= גּזלה את־אשׁר חטאוּ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 24:19",
+          "quote": "There is a wonderful terseness and energy in the original words here ... The Hebrew is (חטאו שׁאול she'ôl châṭâ'û) \"the grave, they have sinned.\" The sense is correctly expressed in the common version. The meaning is, that they who have sinned die in the same quiet and gentle manner with which waters vanish in the desert.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5574,6 +6198,42 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "job-30-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 30:3",
+      "strength": "some interpreters",
+      "short": "“Gaunt”, with no “they are” in the Hebrew",
+      "about": "Job says the people he is describing are gaunt from poverty and hunger. The Hebrew sets down only the want, the hunger and the word for “gaunt”, and never says “they are”. With that left out, the line can be read as a bare sketch, one stroke after another.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 30:3",
+        "words": "Gaunt from poverty and hunger",
+        "means": "the words “such are they” are left out and must be understood: such are these people, gaunt from poverty and hunger"
+      },
+      "original": {
+        "note": "In Hebrew the verse begins: in want and in hunger, gaunt. No word for “they” or “they are” stands with “gaunt”; the next words are simply those gnawing the dry land.",
+        "strong": [
+          "H2639",
+          "H3720",
+          "H1565",
+          "H6207"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the subject, such are they, is wanting. He calls the clause elliptical, and says the verse is ranged line upon line in the manner of a mere sketch.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 30:3",
+          "quote": "or, as here, extreme weakness and incapability of working. The subj.: such are they, is wanting; it is ranged line upon line in the manner of a mere sketch, participles with the demonstrative article follow the elliptical substantival clause.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB does not write “they are” either: it lets “Gaunt” run on into “they gnawed the dry land”."
     },
     {
       "id": "job-30-9-type",
@@ -6746,6 +7406,40 @@
       ]
     },
     {
+      "id": "job-34-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 34:10",
+      "strength": "some interpreters",
+      "short": "“From the Almighty”: the Hebrew leaves out “from”",
+      "about": "Elihu says it is far from God to do wrong, then says the same of “the Almighty”. In Hebrew the small word joined to “God” is not said again before “the Almighty”, and the reader carries it over. The point is that evil and wrong are unthinkable in God.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 34:10",
+        "words": "from the Almighty",
+        "means": "the small word joined to “God” in the first half is left out before “the Almighty” and must be understood there too"
+      },
+      "original": {
+        "note": "In Hebrew the first half has a small word, “to”, joined to “God” (far be it to God), where the BSB has “from”. The second half has only “and the Almighty”, without that small word.",
+        "strong": [
+          "H2486",
+          "H0410",
+          "H7706"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the second half of the verse omits the preposition before the Almighty, which he calls a frequent form of ellipsis, particularly in Isaiah. He takes the verse to say that evil and wrong are inconceivable on the part of God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 34:10",
+          "quote": "evil, wrong, are inconceivable on the part of God; instead of וּלשׁדּי it is only ושׁדּי in the second member of the verse, with the omission of the praep. - a frequent form of ellipsis, particularly in Isaiah",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-34-17-question",
       "kind": "figure",
       "form": "question",
@@ -6798,6 +7492,40 @@
           "quote": "Elihu's argument is the same with that of Abraham, Gen 18:25 , and that of St. Paul, Rom 3:5-6 . If God be unrighteous, how shall he judge , or govern the world? And the argument is undeniable; if God were unjust, there would be nothing but injustice and confusion in the world",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "job-34-32-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 34:32",
+      "strength": "some interpreters",
+      "short": "The Hebrew leaves out “what” in “what I cannot see”",
+      "about": "Elihu gives the words a humbled man might say to God: “Teach me what I cannot see”. The Hebrew leaves out the word “what”, and has only: besides I see. What lies beyond his sight can be read as sins he has not yet acknowledged.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Job 34:32",
+        "words": "what",
+        "means": "the words “that which” are left out and must be understood: besides that which I see, meaning what lies beyond my sight"
+      },
+      "original": {
+        "note": "In Hebrew the words run: besides I see, you teach me. No word for “what” or “that which” stands before “I see”.",
+        "strong": [
+          "H1107",
+          "H2372",
+          "H3384"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) fills out the words as beside that which I behold, and calls them an elliptical object-clause. He explains them as what lies beyond my vision, unacknowledged sins.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 34:32",
+          "quote": "beside that which I behold (elliptical object-clause ... ), i.e., what lies beyond my vision (= ... unacknowledged sins), teach me",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7351,6 +8079,50 @@
           "quote": "This is undoubtedly the sense which: the connection demands; and the idea in the common version, that God had broken up his fixed plans ... is not in accordance with the parallelism. The Hebrew word (שׁבר shâbar) indeed commonly means \"to break, to break in pieces.\" ... The sense is, that God measured out or determined the limits of the sea.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "job-38-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Job 38:19",
+      "strength": "commonly held",
+      "short": "“The home of light”: the Hebrew leaves out “place”",
+      "about": "God asks Job the way to where light lives. The Hebrew says only the way light dwells, and leaves out the words for the place it dwells in. They can be filled in from the second half of the verse, where the Hebrew does name a place for darkness.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "Job 38:19",
+        "words": "to the home of",
+        "means": "the words for the place are left out and must be understood: the way to the place where light dwells"
+      },
+      "original": {
+        "note": "In Hebrew the question runs: where is the way light dwells? No word for a place stands there. The word for “place” comes only in the second half, where the question is about darkness.",
+        "strong": [
+          "H1870",
+          "H7931",
+          "H4725"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse where the omitted word is to be supplied out of a succeeding clause, and fills it out as the way to the place where light dwelleth. A. R. Fausset (Jamieson, Fausset and Brown) supplies the same thought in brackets: to the place wherein.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 38:19",
+          "at": "Ellipsis, where the omitted word is to be supplied out of a Succeeding Clause, pp. 104-105",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "The Ellipsis is to be supplied thus:-“Where is the way [ to the place where ] light dwelleth? and as for darkness, where is the place thereof?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 38:19",
+          "quote": "\"What is the way (to the place wherein) light dwelleth?\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

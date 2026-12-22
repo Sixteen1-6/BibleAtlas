@@ -279,6 +279,44 @@
       ]
     },
     {
+      "id": "leviticus-4-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Leviticus 4:2",
+      "strength": "some interpreters",
+      "short": "What the sinner must bring may be left unsaid",
+      "about": "The law begins with one who sins unintentionally against any of the LORD's commandments. The wording does not say here what he must do. It can be filled out: he shall bring a sin offering. The next verse asks a sin offering of a priest who sins.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Leviticus 4:2",
+        "words": "to do as follows",
+        "means": "on one reading, he shall bring a sin offering, which is left to be understood"
+      },
+      "refs": [
+        "Leviticus 4:3"
+      ],
+      "original": {
+        "note": "In Hebrew the sentence names anyone who sins unintentionally and does any one of the things forbidden, and then stops. No word says what he must bring.",
+        "strong": [
+          "H2398",
+          "H7684",
+          "H6213"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says that to bring out the meaning it is necessary to supply that he shall bring a sin offering.",
+      "limit": "This is one way to fill the gap. The BSB opens the law with “to do as follows”, and the verses after it say what is to be done.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Leviticus 4:2",
+          "quote": "do against any of them--To bring out the meaning, it is necessary to supply, \"he shall bring a sin offering.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "kind": "figure",
       "form": "type",
       "id": "leviticus-4-7-type",
@@ -305,6 +343,110 @@
           "on": "Leviticus 4:1-12",
           "quote": "the remainder of the blood was poured at the foot of the brazen altar ... It likewise signified the pouring out of the soul before God in true repentance, and typified our Saviour's pouring out his soul unto death",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-5-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Leviticus 5:15",
+      "strength": "some interpreters",
+      "short": "“Against” holy things: a taking can be understood",
+      "about": "This law is for someone who sins without meaning to against what belongs to the LORD. The Hebrew says only that he sins “from” the holy things. That can be read as a short way of saying more: he sins by taking away from the LORD something that belonged to Him.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Leviticus 5:15",
+        "words": "against any of",
+        "means": "the taking is left unsaid and can be understood: he sins by taking away from the LORD what belonged to Him"
+      },
+      "original": {
+        "note": "In Hebrew the word behind “against any of” is “from”: he sins “from” the holy things of the LORD. No word for taking stands in the verse, and the BSB adds none; the thought can be understood.",
+        "strong": [
+          "H2398",
+          "H6944"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew wording, sin joined with from, a constructio praegnans (a wording that holds more than it says), and gives the full sense: to sin in anything by taking away from Jehovah that which belonged to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 5:15",
+          "quote": "חטא with מן is constructio praegnans: to sin in anything by taking away from Jehovah that which belonged to Him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-6-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Leviticus 6:9",
+      "strength": "some interpreters",
+      "short": "All night on the hearth: “burn” is said only once",
+      "about": "The burnt offering “is to remain” on the hearth all night. The Hebrew has no word there for what the offering does. The word “burn” comes only at the end, of the fire, but it can be read as belonging to the offering as well: it is to burn on the hearth until morning.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Leviticus 6:9",
+        "words": "is to remain",
+        "means": "is to burn: the word is left out here and can be understood from the end of the verse, where the fire is kept burning"
+      },
+      "original": {
+        "note": "In Hebrew no verb stands where the BSB has “is to remain”: the offering is simply on the hearth, all night until morning. The word for “burn”, yaqad, comes only in the last part, of the fire.",
+        "strong": [
+          "H3344"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) puts burn in brackets, so that the burnt offering shall burn upon the hearth the whole night, and says the verb is wanting in the first clause and only introduced in the second, but belongs to the first clause as well.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 6:9",
+          "quote": "\"It, the burnt-offering, shall (burn) upon the hearth upon the altar the whole night till the morning, and the fire of the altar be kept burning with it.\" The verb תּוּקד is wanting in the first clause, and only introduced in the second; but it belongs to the first clause as well.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-7-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Leviticus 7:11",
+      "strength": "commonly held",
+      "short": "“One may present”: who brings it is left unsaid",
+      "about": "This is the law of the peace offering “that one may present” to the LORD. The Hebrew says only that “he” will present it, and no one has been named for “he” to point back to. The person has to be understood from the act itself: the one who offers it.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Leviticus 7:11",
+        "words": "one",
+        "means": "the person who offers it: the Hebrew names no one, and he is understood from the word for presenting"
+      },
+      "original": {
+        "note": "In Hebrew the word for presenting has “he” built into it, but the verse names no one for “he” to point to. The BSB fills the place with “one”.",
+        "strong": [
+          "H7126"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says of the words which he shall offer that the subject is to be supplied from the verb. C. D. Ginsburg (Ellicott's Commentary) explains them as he who feels it his duty to offer it, a common Hebrew idiom of using a verb with he in it without an antecedent, expressed in English by one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 7:11",
+          "quote": "The Law of the Peace-Offerings, \"which he shall offer to Jehovah\" (the subject is to be supplied from the verb), contains instructions",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 7:11",
+          "quote": "Which he shall offer. — That is, he who feels it his duty to offer it to the Lord. This common Hebrew idiom of using a verb with he in it without an antecedent is better expressed in English by the impersonal, which one shall offer",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -921,6 +1063,53 @@
       ]
     },
     {
+      "id": "leviticus-17-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Leviticus 17:3",
+      "strength": "commonly held",
+      "short": "“Slaughters” can mean slaughters in sacrifice",
+      "about": "The law speaks of anyone who “slaughters” an ox, a lamb or a goat, and does not say what for. On one reading “in sacrifice” is to be understood: verse 5 speaks of sacrifices, and Deuteronomy 12:15 lets Israel slaughter and eat meat within any of their gates.",
+      "refs": [
+        "Leviticus 17:5",
+        "Deuteronomy 12:15"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "The omitted word contained in another word",
+        "ref": "Leviticus 17:3",
+        "words": "slaughters",
+        "means": "slaughters in sacrifice: what the slaughter is for is left unsaid, and “in sacrifice” can be understood"
+      },
+      "original": {
+        "note": "In Hebrew the verse has only the word for slaughter, shachat. No word is added to say whether it is for food or for sacrifice.",
+        "strong": [
+          "H7819"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, where the omitted word is contained in another word, and supplies killeth in sacrifice, which removes the seeming clash with Deuteronomy 12:15. Joseph Benson says the killing is not for common use but for sacrifice, as the sense is limited in verse 5, while some suppose it covers killing for food in the wilderness.",
+      "limit": "This is one reading. Others take the law to cover all slaughter of these animals, for food as well, while Israel was in the wilderness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 17:3",
+          "at": "Ellipsis, IV. Where the omitted Word is contained in another Word, p. 63",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/63/mode/1up",
+          "quote": "This appears to be quite at variance with Deu 12:15 ; Deu 12:21 , which expressly declares, “Thou mayest kill and eat flesh in all thy gates, whatsoever thy soul lusteth after.” The difficulty is at once removed by supplying the second sense which is included in the same word, “that killeth [ in sacrifice ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 17:3",
+          "quote": "That killeth Not for common use, for such beasts might be killed by any person or in any place ... but for sacrifice , as the sense is limited, Lev 17:5 ... It is true, some suppose that the Israelites were forbidden by this law, while they were in the wilderness, to kill, even for food, any of the animals that were wont to be sacrificed, elsewhere than in the door of the tabernacle",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-17-10-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1225,6 +1414,53 @@
           "on": "Leviticus 18:25",
           "quote": "the land, which is here personified, is represented as loathing the wicked conduct of her children and being unable to restrain them. She nauseated them. The same figure is used in Lev 18:28 ; Lev 20:22",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-21-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Leviticus 21:4",
+      "strength": "commonly held",
+      "short": "For whom a priest must not defile himself",
+      "about": "A priest is not to defile himself “for those related to him by marriage”. The Hebrew does not say for whom, and the gap is filled in more than one way. On one reading “for his wife” is to be understood; on another, “for any other”, beyond the close family just named.",
+      "refs": [
+        "Leviticus 21:2-3"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied from analogous, or related words",
+        "ref": "Leviticus 21:4",
+        "words": "for those related to him by marriage",
+        "means": "in Hebrew, for whom is left unsaid: on one reading “for his wife”, on another “for any other”"
+      },
+      "original": {
+        "note": "In Hebrew, where the BSB has “for those related to him by marriage”, the priest is called a baal among his people, a word that can mean a chief man or a husband. No word says for whom he must not defile himself.",
+        "strong": [
+          "H1167",
+          "H2930"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, where the omitted word is to be supplied from analogous or related words, and adds for his wife in brackets. Robert Jamieson (Jamieson, Fausset and Brown) says the sense may be fully expressed as for any other, and gives the sense according to others: a husband shall not defile himself by the obsequies of a wife.",
+      "limit": "The Hebrew of this verse is hard and is read in other ways too. The note claims only that the Hebrew does not say for whom the priest must not defile himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 21:4",
+          "at": "Ellipsis, III. Where the omitted Word is to be supplied from Analogous, or Related Words, pp. 61-62",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/61/mode/1up",
+          "quote": "“But he being a chief man [ a priest ] among his people, shall not defile himself [ for his wife ] to profane himself.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Leviticus 21:4",
+          "quote": "But he shall not defile himself--\"for any other,\" as the sense may be fully expressed. ... The word rendered \"chief man\" signifies also \"a husband\"; and the sense according to others is, \"But he being a husband, shall not defile himself by the obsequies of a wife\" ( Eze 44:25 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

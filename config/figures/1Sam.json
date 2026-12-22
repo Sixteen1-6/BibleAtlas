@@ -124,6 +124,43 @@
       ]
     },
     {
+      "id": "1-samuel-1-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 1:3",
+      "strength": "some interpreters",
+      "short": "“The LORD of Hosts” may be short for a longer title",
+      "about": "Elkanah goes up to worship and sacrifice to “the LORD of Hosts.” The Hebrew can be read as a shortened title with “God of” left unsaid: the LORD, the God of hosts. The Bible also writes that longer title out in full: “the LORD, the God of Hosts.”",
+      "refs": [
+        "1 Kings 19:10"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Samuel 1:3",
+        "words": "LORD of Hosts",
+        "means": "on this reading “God of” is left out and is to be understood: the LORD, God of hosts"
+      },
+      "original": {
+        "note": "In Hebrew, the title here is God's name with the word for “hosts” right after it. On this reading “God of” is to be understood between the two.",
+        "strong": [
+          "H3068",
+          "H6635"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the title an abbreviation of the longer one, and says it is rather to be taken as an ellipsis, where the general term “God of,” implied in the name Jehovah, is to be supplied in thought.",
+      "limit": "This is one reading of the Hebrew. The title can also be read just as it stands, with no word left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 1:3",
+          "quote": "\"Jehovah Zebaoth\" is an abbreviation of \"Jehovah Elohe Zebaoth,\" ... The combination \"Jehovah Zebaoth\" is rather to be taken as an ellipsis, where the general term Elohe (God of), which is implied in the word Jehovah, is to be supplied in thought",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-1-11-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -307,6 +344,50 @@
       ]
     },
     {
+      "id": "1-samuel-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 2:3",
+      "strength": "commonly held",
+      "short": "One “not” in the Hebrew covers both lines",
+      "about": "Hannah warns the proud not to boast, and not to let arrogance come from their mouths. In the Hebrew the word “not” is said only once, in the first line. The second line leaves it out, and it is carried over from the line before. The BSB joins the two lines with “or”.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word repeated from the clause before",
+        "ref": "1 Samuel 2:3",
+        "words": "or let arrogance come",
+        "means": "“not” is left out here and carried over from the line before: do not let arrogance come"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “not” opens the first line. The second line has only the words for arrogance going out of the mouth, with no “not” of its own.",
+        "strong": [
+          "H0408",
+          "H3318",
+          "H6277"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where an omitted particle is to be repeated from the preceding clause, and says there that the negative is frequently omitted and generally supplied in the A.V. C. F. Keil (Keil and Delitzsch) puts “not” in brackets in the second line, and says that this clause too depends on the Hebrew “not” of the first.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 2:3",
+          "at": "Ellipsis, where an omitted Particle is to be repeated from the preceding clause, p. 93",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/93/mode/1up",
+          "quote": "Where an omitted Particle is to be repeated from the preceding clause ... The negative is frequently omitted; and is generally supplied in the A.V. ... “Talk no more so exceeding proudly; let not arrogancy come out of your mouth.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 2:3",
+          "quote": "Let (not) insolence go out of thy mouth! ... גּבהה is defined more precisely in the following clause, which is also dependent upon אל by the word עתק",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-15-11-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -425,6 +506,47 @@
           "quote": "the antithesis. It is not, however, inconsistent with the superior kinds of Hebrew poetry; for we meet with it in the thanksgiving ode of Hannah ... The bows of the mighty are broken; And they that stumbled are girded with strength: The full have hired themselves for bread; And the hungry have ceased to hunger: The barren also hath borne seven; And she who had many children is become fruitless.",
           "read": "the 1816 printing, in the scan at archive.org/details/lecturesonsacred02lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-2-5-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 2:5",
+      "strength": "commonly held",
+      "short": "In the Hebrew, “hunger” is left to be understood",
+      "about": "Hannah sings that the well-fed must now work for food, while the starving “hunger no more.” The Hebrew says only that the hungry stopped, without saying what they stopped. The hunger is left to be understood: they are hungry no longer.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Samuel 2:5",
+        "words": "hunger",
+        "means": "what they ceased from is left unsaid: they ceased to be hungry"
+      },
+      "original": {
+        "note": "In Hebrew, the line has just two words, one for the hungry and one for ceasing. It does not say what they ceased from.",
+        "strong": [
+          "H7457",
+          "H2308"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) fills out “ceased” with the words “to hunger.” Joseph Benson explains that they ceased to suffer hunger, or to complain of it.",
+      "limit": "The line may also mean that they stopped complaining of hunger.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Samuel 2:5",
+          "quote": "they that were hungry ceased--that is, to hunger.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 2:5",
+          "quote": "They that were hungry ceased That is, ceased to suffer hunger, or to complain of it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -716,6 +838,41 @@
       ]
     },
     {
+      "id": "1-samuel-10-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 10:9",
+      "strength": "some interpreters",
+      "short": "In the Hebrew, “gave him” may be left unsaid",
+      "about": "As Saul left Samuel, God changed his heart. The Hebrew puts this in very few words: God changed for him another heart. It can be filled out as two thoughts in one: God changed him, and gave him another heart.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Samuel 10:9",
+        "words": "changed Saul’s heart",
+        "means": "the words “and gave him” are left out and can be understood: God changed him, and gave him another heart"
+      },
+      "original": {
+        "note": "In Hebrew the words run, one by one, and changed for him God a heart, another. No word for giving is written.",
+        "strong": [
+          "H2015",
+          "H3820",
+          "H0312"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) renders the Hebrew as God changed to him another heart, and calls it a pregnant expression for this: God changed him, and gave him another heart.",
+      "limit": "This is one way to fill out a short Hebrew wording. The BSB gives the sense as “changed Saul's heart”. The note does not say whether the change was a lasting turning to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 10:9",
+          "quote": "\"God changed to him another heart,\" - a pregnant expression for \"God changed him, and gave him another heart\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-10-12-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -802,6 +959,120 @@
           "source": "barnes",
           "on": "1 Samuel 12:3",
           "quote": "His anointed - i. e., king Saul. The title Messiah ... or anointed, had been given to the High Priests ... but this is the earliest instance of an actual king of Israel bearing the title of God's Christ, and thus typifying the true Messiah or Christ of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-12-21-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 12:21",
+      "strength": "some interpreters",
+      "short": "To turn from the LORD may mean to turn to idols",
+      "about": "Samuel warns Israel not to turn aside after worthless things. In the Hebrew the word “for” comes before these words, and something is left out after it. It can be filled out from the warning itself: do not turn aside from the LORD, for you turn aside after what is empty, that is, after false gods.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Samuel 12:21",
+        "words": "after worthless things",
+        "means": "“you turn aside” is left out before these words and can be understood again from the warning just given"
+      },
+      "refs": [
+        "1 Samuel 12:20"
+      ],
+      "original": {
+        "note": "In Hebrew the word ki, “for”, stands between “turn aside” and “after”, and the word for turning aside is not written a second time.",
+        "strong": [
+          "H5493",
+          "H3588",
+          "H0310"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that after the Hebrew word for “for” the same verb must be supplied from the context: do not turn aside from the Lord, for ye turn aside after that which is vain. He says the vain, worthless thing signifies the false gods.",
+      "limit": "The BSB gives this as one warning, without this first “for”. Scholars differ on how to take that word, and this filling out is one reading of the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 12:21",
+          "quote": "To the כּי after תּסוּרוּ the same verb must be supplied from the context: \"Do not turn aside (from the Lord), for (ye turn aside) after that which is vain.\" התּהוּ, the vain, worthless thing, signifies the false gods.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-13-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 13:3",
+      "strength": "some interpreters",
+      "short": "“Let the Hebrews hear!”: what they hear is unsaid",
+      "about": "Saul blows the horn through the land and the call goes out, “Let the Hebrews hear!” What they are to hear is left unsaid. It can be filled in from the start of the verse: Jonathan’s attack on the outpost. Read this way, the call is both good news and a summons to rise and fight.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Samuel 13:3",
+        "words": "Let the Hebrews hear",
+        "means": "what they are to hear is left out and can be understood from the story: Jonathan’s attack on the outpost"
+      },
+      "original": {
+        "note": "In Hebrew the call is only two words, “let hear” and “the Hebrews”. No word such as “it” or “this” follows.",
+        "strong": [
+          "H8085",
+          "H5680"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the object to “let them hear” may be easily supplied from the context, namely Jonathan’s feat of arms, and that Saul had this trumpeted not only as a joyful message but also as an indirect summons to the whole nation to rise and make war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 13:3-4",
+          "quote": "The object to \"let them hear\" may be easily supplied from the context, viz., Jonathan's feat of arms. Saul had this trumpeted in the whole land, not only as a joyful message for the Hebrews, but also as an indirect summons to the whole nation to rise and make war upon the Philistines.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-13-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 13:8",
+      "strength": "commonly held",
+      "short": "“Appointed by Samuel”: a word the Hebrew leaves out",
+      "about": "Saul waited seven days, for the time Samuel had appointed. The Hebrew says only: the set time that Samuel. It stops there, without saying what Samuel did. The word for the set time supplies it: he had set, or appointed, that time.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Where the verb is supplied from the noun",
+        "ref": "1 Samuel 13:8",
+        "words": "appointed by Samuel",
+        "means": "“had appointed” is left out after Samuel’s name and is understood from the word for the set time"
+      },
+      "original": {
+        "note": "In Hebrew the words run, one by one, to the set time which Samuel, and the next words begin a new statement. The word for the set time is moed.",
+        "strong": [
+          "H4150",
+          "H8050"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse where the Verb is to be supplied from the Noun, and adds “had appointed” in brackets after Samuel. C. F. Keil (Keil and Delitzsch) says the Hebrew verb may easily be supplied to the words for “which Samuel” from the word for the set time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 13:8",
+          "at": "Ellipsis, Where the Verb is to be supplied from the Noun, pp. 56-57",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/56/mode/1up",
+          "quote": "Where the Verb is to be supplied from the Noun ... “And he tarried seven days, according to the time that Samuel [ had appointed ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 13:8",
+          "quote": "Saul waited seven days for Samuel's coming, according to the time appointed by Samuel ... The verb יעד may easily be supplied to שׁמוּאל אשׁר from the word למּועד",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1012,6 +1283,127 @@
       ]
     },
     {
+      "id": "1-samuel-16-5-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 16:5",
+      "strength": "some interpreters",
+      "short": "“Come with me” may mean: come and take part",
+      "about": "Samuel tells the elders of Bethlehem to come with him to the sacrifice. This can be read as a short way of saying something fuller: come, and take part in the sacrifice. The call to Jesse in 16:3 can be understood in the same way.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Samuel 16:5",
+        "words": "come with me to the sacrifice",
+        "means": "the words “and take part” are left out and can be understood: come and take part in the sacrifice"
+      },
+      "refs": [
+        "1 Samuel 16:3-4"
+      ],
+      "original": {
+        "note": "In Hebrew the words run, one by one, and come with me in (or at) the sacrifice. No word for taking part is written.",
+        "strong": [
+          "H0935",
+          "H0854",
+          "H2077"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the expression constructio praegnans, a pregnant construction, for this: come and take part in the sacrifice. He says the call to the sacrifice in 16:3 is to be understood in the same way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 16:5",
+          "quote": "The expression, \"Come with me to the sacrifice,\" is constructio praegnans for \"Come and take part in the sacrifice.\" \"Call to the sacrifice\" ( Sa1 16:3 ) is to be understood in the same way.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-16-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 16:7",
+      "strength": "commonly held",
+      "short": "God does not see as man does: a word left out",
+      "about": "God tells Samuel that He does not see as man does. The Hebrew is shorter: it says only, not as man sees, and leaves God’s own seeing to be understood. The end of the verse gives the missing word: man sees the outward appearance, but the LORD sees the heart.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "1 Samuel 16:7",
+        "words": "the LORD does not see",
+        "means": "God’s own seeing is left out in the Hebrew and must be understood: He does not see as man sees"
+      },
+      "original": {
+        "note": "In Hebrew the words run, one by one, for not that which sees man. The word for “sees” stands there once, with man, and is written of the LORD only at the end of the verse.",
+        "strong": [
+          "H7200",
+          "H0120"
+        ]
+      },
+      "evidence": "E. W. Bullinger says the verb “seeth” is correctly repeated from the succeeding clause, and that it may be simply that it is not as man sees, or that “I see not” as man sees, which comes to the same thing. C. F. Keil (Keil and Delitzsch) supplies “do I see” after the words about how man sees.",
+      "limit": "The gap can be filled with “the LORD” or with “I”. The sense is the same.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 16:7",
+          "at": "Ellipsis, Where the omitted word is to be supplied out of a Succeeding Clause, p. 104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "Here the verb “ seeth ” is correctly repeated from the succeeding clause. It is not necessary to repeat “the Lord,” though it is true, and greatly beautifies the English. It may be simply “for it is not as man seeth,” or, “for I see not as man seeth,” which comes to the same thing.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 16:6-7",
+          "quote": "for not as man seeth (sc., do I see); for man looketh at the eyes, and Jehovah looketh at the heart.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-16-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 16:11",
+      "strength": "some interpreters",
+      "short": "“Are these all” may ask: have they all passed by?",
+      "about": "Samuel asks if these are all the sons Jesse has. The Hebrew asks if the young men are finished, and does not say finished with what. Seven sons have just passed before Samuel (16:10), so it can be filled out as: are the young men finished passing by?",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "After the verb to finish",
+        "ref": "1 Samuel 16:11",
+        "words": "Are these all",
+        "means": "“passing by” is left out and can be understood: are the young men finished passing by?"
+      },
+      "refs": [
+        "1 Samuel 16:10"
+      ],
+      "original": {
+        "note": "In Hebrew the question is only two words, “are they finished” and “the young men”. No word says what they have finished.",
+        "strong": [
+          "H8552",
+          "H5288"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under When the Infinitive of the verb is wanting, after the verb to finish. He says the Hebrew asks if the young men have finished, that is, if they are finished passing by, or done passing before me.",
+      "limit": "The BSB gives the sense of the question. This filling out is one reading of the shorter Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 16:11",
+          "at": "Ellipsis, When the Infinitive of the verb is wanting: after the verb to finish, p. 36",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/36/mode/1up",
+          "quote": "Here the Ellipsis is avoided by a free and idiomatic translation. The Heb. reads, “Have the young men finished?” i.e. , “ Are the young men finished passing by? ” or done passing before me?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-16-13-type",
       "kind": "figure",
       "form": "type",
@@ -1208,6 +1600,116 @@
       ]
     },
     {
+      "id": "1-samuel-19-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 19:16",
+      "strength": "some interpreters",
+      "short": "“there was the idol”: “laid” can be understood",
+      "about": "Saul's men come in and find the household idol in David's bed. The Hebrew of this verse has no word for how it was put there. “Laid” can be filled in from 1 Samuel 19:13, where Michal took the idol and “laid it in the bed”.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Samuel 19:16",
+        "words": "there was the idol",
+        "means": "the idol was laid there; the word “laid” is not written and can be understood from 1 Samuel 19:13"
+      },
+      "refs": [
+        "1 Samuel 19:13"
+      ],
+      "original": {
+        "note": "In Hebrew the words here are only “and see”, “the teraphim” (the household idol) and “to the bed”. No word for “laid” is written.",
+        "strong": [
+          "H8655",
+          "H4296"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) puts the word “laid” in brackets when he gives the words about the teraphim in the bed, and says that the verb can be naturally supplied from 1 Samuel 19:13.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 19:15-17",
+          "quote": "\"Behold, teraphim were (laid) in the bed.\" The verb can be naturally supplied from Sa1 19:13 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-20-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 20:9",
+      "strength": "some interpreters",
+      "short": "Jonathan's promise may be an unfinished oath",
+      "about": "Jonathan assures David that he would warn him of any harm his father planned. The BSB has it as a question: “would I not tell you?” The Hebrew can also be read as an oath left unfinished, with the curse on himself unsaid. He speaks such an oath in full in 1 Samuel 20:13.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Samuel 20:9",
+        "words": "would I not tell you?",
+        "means": "on one reading, an oath to tell David; the words calling on God to punish Jonathan if he does not tell are left unsaid"
+      },
+      "refs": [
+        "1 Samuel 20:13"
+      ],
+      "original": {
+        "note": "In Hebrew the sentence has “if I know” near its start and ends with “and not”, “it”, “I tell”, “to you”. No words of an oath are written with it.",
+        "strong": [
+          "H5046"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words are to be understood as an assurance on oath, with the formula of the oath to be supplied in thought, and he fills it in after them: may God do so to me.",
+      "limit": "This is one reading. The words are also read as a plain question, as the BSB has them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 20:9",
+          "quote": "\"But (כּי after a previous negative assertion) if I certainly discover that evil is determined by my father to come upon thee, and I do not tell it thee,\" sc., \"may God do so to me,\" etc. The words are to be understood as an asseveration on oath, in which the formula of an oath is to be supplied in thought.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-20-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 20:16",
+      "strength": "some interpreters",
+      "short": "The Hebrew leaves the word “covenant” unsaid",
+      "about": "Jonathan binds himself to David's family by a covenant. The Hebrew here has the word for making a covenant but leaves “covenant” itself to be understood, as it also does in 1 Samuel 22:8 and 2 Chronicles 7:18. In 1 Samuel 18:3 both words are written.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Samuel 20:16",
+        "words": "a covenant",
+        "means": "the word “covenant”, which the Hebrew leaves to be understood from the word for making one"
+      },
+      "refs": [
+        "1 Samuel 18:3",
+        "1 Samuel 22:8",
+        "2 Chronicles 7:18"
+      ],
+      "original": {
+        "note": "In Hebrew the word is karat, “to cut”, used for making a covenant. Berit, “covenant”, is written with it in 1 Samuel 18:3 but not here.",
+        "strong": [
+          "H3772"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that Jonathan concluded a covenant with the house of David, and that the Hebrew word for covenant must be supplied in thought to the verb, as in 1 Samuel 22:8 and 2 Chronicles 7:18.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 20:16",
+          "quote": "Thus Jonathan concluded a covenant with the house of David, namely, by bringing David to promise kindness to his family for ever. The word בּרית must be supplied in thought to יכרת, as in Sa1 22:8 and Ch2 7:18 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in the word: “made a covenant”."
+    },
+    {
       "id": "1-samuel-20-26-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1317,6 +1819,39 @@
       ]
     },
     {
+      "id": "1-samuel-23-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 23:23",
+      "strength": "some interpreters",
+      "short": "“find out”: whom to find may be left unsaid",
+      "about": "Saul tells the men of Ziph to learn all the places where David hides. In the Hebrew, “find out” is followed by “from all” the hiding places, with no word for whom they are to find. On one reading David himself is understood: they were to search him out in every corner.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Samuel 23:23",
+        "words": "find out",
+        "means": "on one reading, to find David out; the Hebrew leaves the one to be found unsaid"
+      },
+      "original": {
+        "note": "In Hebrew “find out” is yada, “to know”, and the next word is “from all”. No “him” is written with it.",
+        "strong": [
+          "H3045"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the men were to search David out in every corner, and that the object of the Hebrew verb “know” must be supplied from the context.",
+      "limit": "The words are also read simply as an order to find out the hiding places, as the BSB has them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 23:23",
+          "quote": "They were to search him out in every corner (the object to דּעוּ must be supplied from the context).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-24-3-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -1389,6 +1924,57 @@
           "on": "1 Samuel 24:1-8",
           "quote": "Thus did he render good for evil to him from whom he had received evil for good, and was herein both a type of Christ, who saved his persecutors, and an example to all Christians not to be overcome of evil, but to overcome evil with good.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-24-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 24:10",
+      "strength": "widely agreed",
+      "short": "In Hebrew, what spared Saul is left unsaid",
+      "about": "David says he spared Saul in the cave. The BSB has “I spared you”, but the Hebrew has “it spared you” and does not say what spared him. “My eye” can be understood, as the Hebrew of Deuteronomy 7:16 has “your eye” with the same word.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Samuel 24:10",
+        "words": "I spared you",
+        "means": "David's eye spared Saul: the Hebrew leaves out what did the sparing, and “my eye” can be understood"
+      },
+      "refs": [
+        "Deuteronomy 7:16",
+        "Genesis 45:20"
+      ],
+      "original": {
+        "note": "In Hebrew the words are only “and it spared” and “on you”, with no name for what spared. The Hebrew of Genesis 45:20 and Deuteronomy 7:16 has the word for “eye” with this same verb, chus.",
+        "strong": [
+          "H2347"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) reads “it (mine eye)” and says Genesis 45:20 and Deuteronomy 7:16 show the word is to be supplied. Matthew Poole says “mine eye” is easily understood, from the phrase's use elsewhere in Scripture. H. D. M. Spence (Ellicott's commentary) says the English Version supplies it as an obvious subject, but finds another writer's “my soul” or “my hand” happier.",
+      "limit": "The writers differ on the word to fill in: two take “my eye”; one calls it obvious but finds “my soul” or “my hand” a happier choice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 24:8-10",
+          "quote": "and I spared thee:\" lit. it (mine eye) spared thee (cf. Gen 45:20 ; Deu 7:16 , etc., which show that עיני is to be supplied).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 24:10",
+          "quote": "Mine eye; which words are easily understood both from the nature of the thing, and from the use of this phrase in other scriptures ... The eye is said to spare, because it affects the heart with pity, and moves a man to spare.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/24.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 24:10",
+          "quote": "But mine eye spared thee. — The English Version supplies an obvious subject in “mine eye.” Clericus suggests more happily, “my soul,” or “my hand,” before “spared thee.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1649,6 +2235,40 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "1-samuel-26-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Samuel 26:16",
+      "strength": "some interpreters",
+      "short": "“water jug”: “look” can be understood again",
+      "about": "David tells Abner to look for the king's spear and water jug. In the Hebrew “look” is written once, before the spear. It can be understood a second time before the jug: look where the spear is, and look at the jug too.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "1 Samuel 26:16",
+        "words": "water jug",
+        "means": "look at the water jug too; the word “look” is written once, before the spear, and can be understood again here"
+      },
+      "original": {
+        "note": "In Hebrew “look” (raah) stands before “where” and the spear. The water jug (tsappachat) follows after “and”, with no second “look”.",
+        "strong": [
+          "H7200",
+          "H6835"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Hebrew word for “look” is to be repeated in thought before the pitcher, and fills it in: look where the king's spear is, and look at the pitcher at his head.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 26:15-16",
+          "quote": "ראה is to be repeated in thought before את־צפּחת: \"look where the king's spear is; and (look) at the pitcher at his head,\" sc., where it is.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB does not repeat “look”. It asks where both the spear and the water jug are."
     },
     {
       "id": "1-samuel-26-23-frame",
