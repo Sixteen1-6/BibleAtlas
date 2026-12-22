@@ -75,6 +75,47 @@
       ]
     },
     {
+      "id": "1-john-2-9-allegory",
+      "kind": "figure",
+      "form": "allegory",
+      "ref": "1 John 2:9-11",
+      "strength": "widely agreed",
+      "short": "Love walks in the light; hatred gropes in the dark",
+      "about": "One picture runs through these verses. The one who loves his brother stays in the light and does not stumble. The one who hates is in the dark: he walks in it, cannot see where he is going, and is blinded by it. Whoever is without love cannot see the way to live, whatever he claims.",
+      "figure": {
+        "name": "Allegory",
+        "ref": "1 John 2:11",
+        "words": "walks in the darkness. He does not know where he is going, because the darkness has blinded his eyes",
+        "means": "life without love: like someone walking in the dark, a person cannot see where his way leads or what may make him fall"
+      },
+      "evidence": "John Calvin says John pursues the same metaphor: all who are strangers to love are blind and walk in darkness. Adam Clarke says the one who walks in the light sees the stumbling blocks, his path being lit; many fall because they do not see the snares. Albert Barnes says the one who hates is like one who walks in the dark, not knowing where his course will lead.",
+      "limit": "The writers call it a metaphor or explain it as a likeness; none of them names it an allegory.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:9",
+          "quote": "He pursues the same metaphor. ... Now, on the other hand, he concludes that all are blind and walk in darkness who are strangers to love.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 2:10",
+          "quote": "as he walks in the light, he sees the stumbling blocks that are in the way, and avoids them; every part of his path being illuminated. Many fall into sin because they do not see the snares that are in the way; and they do not see the snares because they either have not received, or do not abide in, the light.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 2:11",
+          "quote": "He is like one who walks in the dark, and who sees no object distinctly. ... He wanders about not knowing what direction he shall take, or where the course which he is on will lead. The general meaning is, that he is ignorant of the whole nature of religion",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-12-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -279,6 +320,35 @@
       ]
     },
     {
+      "id": "1-john-2-18-antimetabole",
+      "kind": "figure",
+      "form": "antimetabole",
+      "ref": "1 John 2:18",
+      "strength": "some interpreters",
+      "short": "“Last hour” and “antichrist” come back in reverse",
+      "about": "The verse names “the last hour” and the antichrist who is coming, then turns the words around: many antichrists have already appeared, and by this “we know it is the last hour.” The turn sets the one who is coming beside the many who are already here.",
+      "figure": {
+        "name": "Antimetabole",
+        "ref": "1 John 2:18",
+        "words": "it is the last hour; and just as you have heard that the antichrist is coming, so now many antichrists have appeared. This is how we know it is the last hour",
+        "means": "the antichrist who is coming, set beside the many who have already appeared, with the last hour named first and last"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Antimetabole, or Counterchange, words repeated in reverse order to set one thing against another, and marks it a b b a: last time, antichrist to come, many come even now, last time.",
+      "limit": "The note is about how the words are set out. It does not say who the antichrist is or how long the last hour runs; Christians differ on both.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:18",
+          "at": "Antimetabole, or Counterchange, p. 303",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/303/mode/1up",
+          "quote": "a Last time (little children) b Antichrist to come (and as) b many come (even now) a last time (whereby).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-18-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -312,6 +382,52 @@
           "quote": "It is the last time, or hour. ... And doubtless, if the eternity of God’s kingdom be borne in mind, so long a time will appear to us as a moment. We must understand the design of the Apostle, that he calls that the last time, during which all things shall be so completed, that nothing will remain except the last revelation of Christ.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-20-type",
+      "kind": "figure",
+      "form": "type",
+      "ref": "1 John 2:20",
+      "strength": "commonly held",
+      "short": "The priests' oil can picture the Spirit's anointing",
+      "about": "John says believers have “an anointing from the Holy One.” The word may look back to the oil poured on Israel's priests. Some read that oil as a type, a picture ahead of time of the Holy Spirit, whom Christ, Himself anointed by the Father, gives to all who are His.",
+      "refs": [
+        "Exodus 30:30",
+        "1 Samuel 16:13",
+        "1 John 2:27",
+        "2 Corinthians 1:21-22"
+      ],
+      "figure": {
+        "name": "Type",
+        "ref": "1 John 2:20",
+        "words": "an anointing from the Holy One",
+        "means": "the Holy Spirit, given to believers through Christ; the oil poured on Israel’s priests can be read as picturing this gift ahead of time"
+      },
+      "original": {
+        "note": "In John's Greek the word is chrisma, the oil used for anointing.",
+        "strong": [
+          "G5545"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the costly oil poured on the head of priests and kings typified this spiritual oil, which comes from Christ, the Head, to us, His members. John Calvin says John alludes, no doubt, to the ancient types, the oil of the priests, and that we share in the Spirit only through Christ, who was anointed by the Father to pour out His fullness on us.",
+      "limit": "The verse does not mention the old oil; the link is drawn from the word John uses. The New Testament does not itself call that oil a type, though it does say that God “anointed us” and gave us His Spirit (2 Corinthians 1:21-22). Some take “the Holy One” to be the Holy Spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:20",
+          "quote": "The material unguent of costliest ingredients, poured on the head of priests and kings, typified this spiritual unguent, derived from Christ, the Head, to us, His members.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 2:20",
+          "quote": "when he says that they had an unction from the Holy One, he alludes, no doubt, to the ancient types. The oil by which the priests were anointed was obtained from the sanctuary ... he was anointed by the Father, that he might pour forth on us a manifold abundance from his own fullness. ... we are not otherwise made partakers of the Spirit than through Christ",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
