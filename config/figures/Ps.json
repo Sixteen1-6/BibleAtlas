@@ -17583,6 +17583,41 @@
       ]
     },
     {
+      "id": "psalm-47-6-double-encircling",
+      "kind": "figure",
+      "form": "double-encircling",
+      "ref": "Psalm 47:6",
+      "strength": "commonly held",
+      "short": "“Sing praises” begins and ends both halves",
+      "about": "The verse calls us twice to praise God, the second time as “our King.” Each call begins with “sing praises” and ends with “sing praises” again. Said over and over like this, the words can be heard as pressing on us how needful and good it is to praise Him, and that we should do it often.",
+      "figure": {
+        "name": "Epadiplosis",
+        "ref": "Psalm 47:6",
+        "words": "Sing praises to God, sing praises; sing praises to our King, sing praises",
+        "means": "two calls to praise God, each beginning and ending with the same words"
+      },
+      "evidence": "E. W. Bullinger, under Epadiplosis, or Double Encircling, gives this verse for the same words at the beginning and end of successive sentences. Matthew Henry follows the repeats through both halves of the verse and says they press us to praise God, as a very necessary and excellent duty that we ought to be frequent in.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 47:6",
+          "at": "Epadiplosis, or Double Encircling, p. 250",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/250/mode/1up",
+          "quote": "When Epanadiplosis occurs at the beginning and end of successive sentences, it is called EPADIPLOSIS ... Sing praises to God, sing praises: Sing praises unto our King, sing praises.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 47:6",
+          "quote": "We are here most earnestly pressed to praise God ... Sing praises to God, and again, Sing praises, Sing praises to our King, and again, Sing praises. This intimates that it is a very necessary and excellent duty, that it is a duty we ought to be frequent and abundant in; we may sing praises again and again in the same words, and it is no vain repetition if it be done with new affections.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-47-6-exultation",
       "kind": "figure",
       "form": "exultation",
@@ -34824,6 +34859,55 @@
       ]
     },
     {
+      "id": "psalm-115-13-syntheton",
+      "kind": "figure",
+      "form": "syntheton",
+      "ref": "Psalm 115:13",
+      "strength": "widely agreed",
+      "short": "“Small and great”: all who fear the LORD",
+      "about": "“Small and great” may be heard as a familiar pair of words that means more than the two words say. It takes in all who fear the LORD: young and old, poor and rich, lowly and high. None of them is too small for God to bless, and none is so great that he does not need His blessing.",
+      "figure": {
+        "name": "Syntheton",
+        "ref": "Psalm 115:13",
+        "words": "small and great",
+        "means": "all who fear the LORD, young and old, poor and rich, lowly and high"
+      },
+      "evidence": "E. W. Bullinger lists the pair under Syntheton, or Combination, where much more is meant than is expressed. Albert Barnes hears in it children and grown persons, poor and rich, humble and exalted. Matthew Henry and Joseph Benson hear young and old, poor and rich, and say the greatest need God's blessing and the meanest who fear Him are not denied it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 115:13",
+          "at": "Syntheton, or Combination, p. 442",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/442/mode/1up",
+          "quote": "two words are by common usage joined by a conjunction for the sake of emphasis ... “Small and great.” ... Here, in Syntheton, much more is meant than is expressed and embraced by the conjunction of the two words.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 115:13",
+          "quote": "Both small and great - Margin, as in Hebrew, with. The little with the great; children and grown persons; the poor and the rich; the ignorant and the learned; those of humble rank, and those of most exalted birth and condition.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 115:13",
+          "quote": "He will bless them both small and great, both young and old. God has blessings in store for those that are good betimes and for those that are old disciples, both those that are poor in the world and those that make a figure. The greatest need his blessing, and it shall not be denied to the meanest that fear him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 115:13",
+          "quote": "He will bless them, both small and great That is, both young and old; both rich and poor; both high and low. ... the greatest need his blessing, and it shall not be denied to the meanest that fear him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-116-4-refrain",
       "kind": "parallelism",
       "form": "refrain",
@@ -35224,6 +35308,35 @@
           "on": "Psalm 118:8",
           "quote": "Literally, \"Good is it to trust in Yahweh more than to confide in man.\" This is the Hebrew form of comparison, and is equivalent to what is stated in our version, \"It is better,\" etc.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-118-8-combined-repetition",
+      "kind": "figure",
+      "form": "combined-repetition",
+      "ref": "Psalm 118:8-9",
+      "strength": "some interpreters",
+      "short": "Twice: “better to take refuge in the LORD”",
+      "about": "Two verses in a row begin with “It is better to take refuge in the LORD” and close with “than to trust in” and one more word: “man,” then “princes.” With the opening and the closing words both repeated, what is said of people in general is said again of princes.",
+      "figure": {
+        "name": "Cœnotes",
+        "ref": "Psalm 118:8",
+        "words": "It is better to take refuge in the LORD than to trust in",
+        "means": "the words that open this verse and, all but the last word, close it; both come again in the next verse"
+      },
+      "evidence": "E. W. Bullinger, under Cœnotes, or Combined Repetition, says the figure is two phrases repeated, one at the beginning and the other at the end of successive sentences, and gives these two verses for it.",
+      "limit": "The two endings are not quite the same: one verse closes with “man,” the other with “princes.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 118:8-9",
+          "at": "Cœnotes, or Combined Repetition, pp. 344-345",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/344/mode/1up",
+          "quote": "The figure is so called when two separate phrases are repeated, one at the beginning and the other at the end of successive sentences or paragraphs. ... It is better to trust in the Lord than to put confidence in man: It is better to trust in the Lord than to put confidence in princes.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -38673,6 +38786,35 @@
           "quote": "a The idols of the heathen. b Their fabrication. c Mouths without speech. d Eyes without sight. d Ears without hearing. c Mouths without breath. b The fabricators. a The idolatrous heathen.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "psalm-136-1-combined-repetition",
+      "kind": "figure",
+      "form": "combined-repetition",
+      "ref": "Psalm 136:1-3",
+      "strength": "some interpreters",
+      "short": "“Give thanks” three times, with the same ending",
+      "about": "The first three verses all begin with “Give thanks” and all end with “His loving devotion endures forever.” In between, each names the One to thank: the LORD, the God of gods, the Lord of lords. So three times over the call to thank God and the words about His lasting love are heard together.",
+      "figure": {
+        "name": "Cœnotes",
+        "ref": "Psalm 136:1",
+        "words": "Give thanks",
+        "means": "the call that begins each of the three verses, as “His loving devotion endures forever” ends each"
+      },
+      "evidence": "E. W. Bullinger, under Cœnotes, or Combined Repetition, says these three successive verses begin with the call to give thanks and end with the words about the LORD's mercy enduring for ever.",
+      "limit": "The closing words run on through the whole psalm, and “Give thanks” comes back in its last verse. The note is only about the three verses in a row that share both.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 136:1-3",
+          "at": "Cœnotes, or Combined Repetition, pp. 345-346",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/345/mode/1up",
+          "quote": "Where the three successive verses begin with the words, “ O, give thanks,” and end with the words “ for his mercy endureth for ever. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

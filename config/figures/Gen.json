@@ -4751,6 +4751,72 @@
       ]
     },
     {
+      "id": "genesis-10-1-mirror",
+      "kind": "parallelism",
+      "form": "mirror",
+      "ref": "Genesis 10:1-22",
+      "strength": "commonly held",
+      "short": "Three brothers named, then listed in reverse",
+      "about": "Verse 1 names the brothers in order: Shem, Ham, and Japheth. The lists of their families then come in the reverse order: the sons of Japheth first, the sons of Ham next, and the sons of Shem last. Shem is named first of the three, but his family is told last.",
+      "lines": [
+        {
+          "ref": "Genesis 10:1",
+          "words": "Shem,",
+          "mark": "A"
+        },
+        {
+          "ref": "Genesis 10:1",
+          "words": "Ham,",
+          "mark": "B"
+        },
+        {
+          "ref": "Genesis 10:1",
+          "words": "and Japheth,",
+          "mark": "C",
+          "key": "Japheth"
+        },
+        {
+          "ref": "Genesis 10:2",
+          "words": "The sons of Japheth:",
+          "mark": "C'",
+          "key": "Japheth"
+        },
+        {
+          "ref": "Genesis 10:6",
+          "words": "The sons of Ham:",
+          "mark": "B'",
+          "key": "Ham"
+        },
+        {
+          "ref": "Genesis 10:22",
+          "words": "The sons of Shem:",
+          "mark": "A'",
+          "key": "Shem"
+        }
+      ],
+      "evidence": "E. W. Bullinger, under Epanodos, or Inversion, sets out the chapter as Shem, Ham and Japheth, then the sons of Japheth, of Ham and of Shem, lettering the parts a, b, c, c, b, a. C. F. Keil (Keil and Delitzsch) says verse 1 gives the three names according to their relative ages, but in the genealogy itself Japheth is mentioned first and Shem last.",
+      "limit": "The note claims only the order of the names. The chapter does not say why the order turns round.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 10:1-31",
+          "at": "Epanodos, or Inversion, p. 299",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/299/mode/1up",
+          "quote": "a 1-. Shem , b -1-. Ham , c -1. and Japheth. c 2-5. The sons of Japheth. b 6-20. The sons of Ham. a 21-31. The sons of Shem.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 10:1-31",
+          "quote": "In Gen 10:1 the names of the three sons are introduced according to their relative ages, to give completeness and finish to the Tholedoth; but in the genealogy itself Japhet is mentioned first and Shem last",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-10-2-description-of-order",
       "kind": "figure",
       "form": "description-of-order",

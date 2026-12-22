@@ -714,6 +714,44 @@
       ]
     },
     {
+      "id": "galatians-2-5-negation",
+      "kind": "figure",
+      "form": "negation",
+      "ref": "Galatians 2:5",
+      "strength": "some interpreters",
+      "short": "Paul says he stood firm by denying he gave in",
+      "about": "False brothers wanted to enslave Paul and his friends (verse 4). He could simply have said that he stood firm. Instead his words can be read as a denial, though no one in the passage has said that he gave in: “We did not give in to them for a moment.”",
+      "refs": [
+        "Galatians 2:4"
+      ],
+      "figure": {
+        "name": "Negatio, or denial",
+        "ref": "Galatians 2:5",
+        "words": "did not give in to them for a moment",
+        "means": "he stood firm, said in the form of a denial"
+      },
+      "original": {
+        "note": "In Paul’s Greek the denial is oude pros horan, not even for an hour, which the BSB gives as for a moment.",
+        "strong": [
+          "G3761",
+          "G5610"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the verse as his example of Negatio, or Negation, which he explains as denying what has not been affirmed: a thing is not merely stated but put in the form of a denial. He quotes it in the older wording: no, not for an hour.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 2:5",
+          "at": "Negatio; or, Negation, p. 961",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/961/mode/1up",
+          "quote": "it is a denying of that which has not been affirmed: i.e., when, instead of merely making a statement, it is put in the form of a denial. ... Paul uses it in Gal 2:5 , “To whom we gave place by subjection, no, not for an hour.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "galatians-2-6-concession",
       "kind": "figure",
       "form": "concession",
@@ -3474,6 +3512,43 @@
           "quote": "The proverb is true which says that a little leaven leavens the whole mass of dough. And so, in your case, the malcontents may be few, but they will soon ruin the whole Church. It seems decidedly more in accordance with the context to take the “little leaven” as referring rather to a few seceders than to a little bad doctrine.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "galatians-5-10-retracting",
+      "kind": "figure",
+      "form": "retracting",
+      "ref": "Galatians 5:10",
+      "strength": "commonly held",
+      "short": "After the rebuke, Paul still hopes well of them",
+      "about": "Paul has just asked the Galatians who kept them “from obeying the truth” (verse 7). Now he says he is confident in the Lord that they will come round to his view. The kind words soften the rebuke: for all he has said against them, he still thinks well of them and expects them to be set right.",
+      "refs": [
+        "Galatians 5:7"
+      ],
+      "figure": {
+        "name": "Palinodia, or retracting",
+        "ref": "Galatians 5:10",
+        "words": "I am confident in the Lord that you will take no other view",
+        "means": "good hope of them, spoken after the rebuke to soften it"
+      },
+      "evidence": "Albert Barnes says Paul makes this remark to modify the severity of his reproof, and to show that, after all he had said, he still had confidence in their piety. John Chrysostom says Paul everywhere joins complaint with praises, and here speaks as one who knows his disciples and their readiness to be set right.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Galatians 5:10",
+          "quote": "he makes this remark in order to modify the severity of his tone of reprehension, and to show that, notwithstanding all he had said, he had confidence still in their piety.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "chrysostom",
+          "work": "chrysostom-galatians",
+          "on": "Galatians 5:10",
+          "quote": "Every where he connects complaint with his praises; here it is as if he had said, I know my disciples, I know your readiness to be set right.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/chrysostom/galatians/5.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },
