@@ -1,6 +1,189 @@
 {
   "notes": [
     {
+      "id": "acts-1-5-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 1:5",
+      "strength": "widely agreed",
+      "short": "The Spirit is named for the power He pours out",
+      "about": "To be baptized with the Holy Spirit is read as being plunged into His power and given His gifts in fuller measure. The Spirit, the Giver, is named for what He gives; verse 8 calls it power: “you will receive power when the Holy Spirit comes upon you.”",
+      "refs": [
+        "Acts 1:8"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Acts 1:5",
+        "words": "the Holy Spirit",
+        "means": "the power and gifts the Spirit pours out, to fill and cover them"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Cause, where the Spirit is put for His operations, and explains it as being immersed in spiritual power. Matthew Henry says they would have larger measures of His gifts, graces and comforts and be baptized with them. E. H. Plumptre (Ellicott's commentary) says their spirits would be plunged into the power of the Divine Spirit.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 1:5",
+          "at": "Metonymy of the Cause: the Spirit for His operations, p. 542",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/542/mode/1up",
+          "quote": "“Ye shall be baptized with the Holy Ghost”: i.e., ye shall be immersed in spiritual “power” (see verse 8), which shall cover you as well as fill you and flow out from you.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 1:5",
+          "quote": "You shall be baptized with the Holy Ghost; that is, [1.] \"The Holy Ghost shall be poured out upon you more plentifully than ever.\" ... but now they shall have larger measures of his gifts, graces, and comforts, and be baptized with them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 1:5",
+          "quote": "Now they were told that their spirits were to be as fully baptised, i.e., plunged, into the power of the Divine Spirit, as their bodies had then been plunged in the waters of the Jordan.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-1-10-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 1:10",
+      "strength": "widely agreed",
+      "short": "Angels called “men” for the form they took",
+      "about": "Luke calls the two who stood by the apostles men, naming them by the form in which they appeared. They were angels, seen in human form. Luke speaks the same way of the two at the empty tomb.",
+      "refs": [
+        "Luke 24:4"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "ref": "Acts 1:10",
+        "words": "two men",
+        "means": "angels, named men for the human form in which they appeared"
+      },
+      "evidence": "John Calvin says Luke calls them men by reason of their form, though they were not men, and calls this way of speaking a metonymy. Albert Barnes says they were angels who appeared in human form, and Luke describes them as they appeared. Adam Clarke calls them angels in human shape, and David Brown (Jamieson, Fausset and Brown) angels in human form.",
+      "limit": "The note does not say whether the angels took real bodies; that is left open.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Acts 1:10",
+          "quote": "Two men He calleth them so by reason of their form. For although it might be that they had the bodies of men in deed, concerning which thing I will not greatly stand in defense of either part, yet certain it is they were not men; but because this metonymia is commonly used in the Scriptures, especially in the First Book of Moses, I will not greatly stand thereupon.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 1:10",
+          "quote": "From the raiment of these \"men,\" and the nature of their message, it seems clear that they were angelic beings, who were sent to meet and comfort the disciples on this occasion. They appeared in human form, and Luke describes them as they appeared. Angels are not infrequently called people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 1:10",
+          "quote": "Two men stood by them - Doubtless, angels in human shape.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 1:10",
+          "quote": "two men in white apparel--angels in human form, as in Luk 24:4",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-1-11-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 1:11",
+      "strength": "some interpreters",
+      "short": "“Taken from you” means from their company",
+      "about": "Two men dressed in white tell the disciples that Jesus has been taken from you into heaven. Here you stands for their presence and company: He was taken out of their presence. Verse 22 speaks the same way, of the day Jesus was taken up from us.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Acts 1:11",
+        "words": "from you",
+        "means": "from the disciples' presence and company"
+      },
+      "refs": [
+        "Acts 1:22"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Subject, where a thing is put for what goes with it, and explains taken from you as taken from the disciples' presence and company, with verse 22 as a second example.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 1:11",
+          "at": "Metonymy of the Subject, p. 569",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/569/mode/1up",
+          "quote": "“This same Jesus, which is taken up from you”: i.e., from your presence and company. So verse 22.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-1-18-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 1:18",
+      "strength": "widely agreed",
+      "short": "Judas is said to buy the field his money bought",
+      "about": "The verse says Judas bought a field. The priests bought it with the silver he threw back, using the money to buy the potter's field (Matthew 27:7). The buying is put on Judas because he supplied the money and gave occasion to it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect",
+        "ref": "Acts 1:18",
+        "words": "Judas bought a field",
+        "means": "the field was bought by the priests with his money, so the purchase is laid to him"
+      },
+      "refs": [
+        "Matthew 27:7"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Effect and glosses purchased as caused to be purchased. Albert Barnes says a man is often said to do what he furnishes the means of doing; Joseph Benson says Judas might be said to have bought it, having supplied the money; Adam Clarke says Judas probably did not buy it himself, and that we often lay to a man the outcome of his own acts.",
+      "limit": "One writer also allows that Judas may have begun to bargain for the field before he died, though he holds that the verse reads well without that guess.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 1:18",
+          "at": "Metonymy of the Effect, p. 562",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/562/mode/1up",
+          "quote": "“Now this man purchased (i.e., caused to be purchased) a field.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 1:18",
+          "quote": "The money which was given for betraying the Lord Jesus was thrown down in the temple, and the field was purchased with it by the Jewish priests. See Mat 27:5 , Mat 27:10 , and the notes on that place. A man is said often to do a thing when he furnishes means for doing it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 1:18",
+          "quote": "That is, a field was purchased therewith: for that reward, being restored by him to the chief priests, had been paid by them for the purchase of a field, which, in some sense, he might be said to have purchased, having supplied the money that paid for it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 1:18",
+          "quote": "Probably Judas did not purchase the field himself, but the money for which he sold his Lord was thus applied, see Mat 27:6-8 . ... for, in ordinary conversation, we often attribute to a man what is the consequence of his own actions",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "acts-9-4-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -127,6 +310,102 @@
           "quote": "Because the word ministry was base, he addeth apostleship, wherein there is greater dignity; although the sense shall be more plain if you expound it, “the ministry of the apostleship.” For the figure hypallage is common in the Scriptures.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "acts-2-4-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 2:4",
+      "strength": "widely agreed",
+      "short": "“Other tongues” stands for other languages",
+      "about": "Filled with the Holy Spirit, they began to speak in other tongues. The tongue, the organ of speech, is put for the language it speaks: they spoke in languages they had not learned, and in verse 6 each one heard them speaking his own language.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Acts 2:4",
+        "words": "other tongues",
+        "means": "other languages, which the speakers had not learned"
+      },
+      "refs": [
+        "Acts 2:6"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Cause, where the tongue is put for the language peculiar to any people or nation, and explains other tongues as other languages. Albert Barnes and Joseph Benson explain them as languages the speakers had not learned, and David Brown (Jamieson, Fausset and Brown) as real, living languages.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 2:4",
+          "at": "Metonymy of the Cause, p. 546",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/546/mode/1up",
+          "quote": "“They … began to speak with other tongues”: i.e., in other languages",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 2:4",
+          "quote": "Began to speak with other tongues - In other languages than their native tongue. The languages which they spoke are specified in Act 2:9-11 . ... This language implies plainly that they were now endued with a faculty of speaking languages which they had not before learned.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 2:4",
+          "quote": "And began to speak with other tongues To speak languages of which they had before been entirely ignorant.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 2:4",
+          "quote": "they . . . began to speak with . . . tongues, &c.--real, living languages, as is plain from what follows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-3-6-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 3:6",
+      "strength": "widely agreed",
+      "short": "“Silver or gold” stands for money",
+      "about": "The lame man asked for money, and Peter says he has no silver or gold. The metals are put for the money made of them: he had no money to give. But he could give more than money, healing in the name of Jesus Christ of Nazareth.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Acts 3:6",
+        "words": "Silver or gold",
+        "means": "money, the coins made of silver and gold"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Cause, where the material is put for what is made of it, and glosses silver and gold as money. Albert Barnes says the man had asked for money and Peter had none to give; E. H. Plumptre (Ellicott's Commentary) says the apostles had no money of their own to give, but could give more than money.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 3:6",
+          "at": "Metonymy of the Cause, p. 559",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/559/mode/1up",
+          "quote": "“Silver and gold (i.e., money, like the Scottish “siller” and French l’argent) have I none.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 3:6",
+          "quote": "Silver and gold have I none - The man had asked for money; Peter assures him that he had not that to give; what he did was done, however, in such a way as to show his willingness to aid him if he had possessed money.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 3:6",
+          "quote": "They, obeying their Lord’s commands ( Mat 10:9 ), had no money that they could call their own to give to those that asked them. But they could give more than money.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -266,6 +545,56 @@
           "quote": "“thy hand,” that is, thine over-ruling power; “thy counsel,” that is, thy pre-disposing wisdom. These two topics give the subject of the next stanza; in which, by an epanodos, they are taken up in the inverted order. First, an appeal is made to the wisdom or “counsel” of God",
           "read": "the 1820 printing, in the scan at archive.org/details/sacredliterature00jebb",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "acts-6-7-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 6:7",
+      "strength": "widely agreed",
+      "short": "“The faith” stands for the gospel believed",
+      "about": "A great number of priests became obedient to the faith. Faith, the act of believing, is put for what is believed, the gospel. To obey the faith is to receive the gospel's teaching and to live by it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Acts 6:7",
+        "words": "the faith",
+        "means": "the gospel, the teaching that is believed"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct, faith put for the thing believed. John Calvin calls it a figurative speech by metonymy, faith being taken for the Word of God and the profession of Christianity; Albert Barnes says faith is put by a figure of speech for the gospel itself; Joseph Benson says the priests embraced the doctrine of the gospel.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 6:7",
+          "at": "Metonymy of the Adjunct, p. 599",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/599/mode/1up",
+          "quote": "“And a great company of the Priests were obedient to the faith”: i.e., to the doctrine believed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 6:7",
+          "quote": "Seeing that (in speaking properly) our faith doth obey the doctrine of the gospel, it is a figurative speech, uttered by metonymia, when Luke saith. That they obeyed the faith; for the word faith is taken by him for the Word of God, and the very profession of Christianity.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 6:7",
+          "quote": "Were obedient to the faith - The word \"faith\" here is evidently put for the \"Christian religion.\" Faith is one of the main requirements of the gospel Mar 16:16 , and by a figure of speech is put for the gospel itself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 6:7",
+          "quote": "That is, they embraced the doctrine of the gospel, and evinced the sincerity of their faith in it, by a cheerful compliance with all its rules and precepts.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -478,6 +807,139 @@
       ]
     },
     {
+      "id": "acts-7-51-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 7:51",
+      "strength": "widely agreed",
+      "short": "Resisting the Spirit who spoke by the prophets",
+      "about": "Stephen says they always resist the Holy Spirit, as their fathers did. The Spirit is named for His testimony given through the prophets. Their fathers persecuted the prophets (verse 52), and now they resisted the same Spirit speaking through Christ's witnesses.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Acts 7:51",
+        "words": "the Holy Spirit",
+        "means": "the Spirit's testimony, given through the prophets and now through Christ's witnesses"
+      },
+      "refs": [
+        "Acts 7:52"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Cause, the Spirit put for His operations, and explains it as resisting the Spirit's testimony given by the prophets. John Calvin says those resist the Spirit who reject Him speaking in the prophets; Matthew Henry says they resisted the Holy Ghost speaking to them by the prophets.",
+      "limit": "One writer adds a second sense, the Spirit striving with their consciences; another holds that the outward ministry is meant, not inward promptings.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 7:51",
+          "at": "Metonymy of the Cause, p. 542",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/542/mode/1up",
+          "quote": "“Ye do always resist the Holy Ghost”: i.e., the testimony of the Holy Spirit as given by the prophets. Their fathers resisted the prophets, and would not hear the Spirit’s voice in them and now they, like their fathers, were resisting the same testimony as given at Pentecost, and since then culminating in Stephen.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 7:51",
+          "quote": "And those are said to resist the Spirit who reject him when he speaketh in the prophets. Neither doth he speak in this place of secret revelations, wherewith God inspireth every one, but of the external ministry; which we must note diligently.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 7:51",
+          "quote": "They resisted the Holy Ghost speaking to them by the prophets, whom they opposed and contradicted, hated and ridiculed; this seems especially meant here, by the following explication, Which of the prophets have not your fathers persecuted? In persecuting and silencing those that spoke by the inspiration of the Holy Ghost they resisted the Holy Ghost.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-9-4-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 9:4",
+      "strength": "commonly held",
+      "short": "“Me” is put for the disciples Saul was hunting",
+      "about": "Saul was hunting the disciples of the Lord, yet Jesus asks why Saul persecutes Him. He names Himself for His people, who belong to Him: what is done to them is spoken of as done to Him. The reason may be their union with Him as members of His body, and His sympathy with them in their sufferings.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: Christ put for His people",
+        "ref": "Acts 9:4",
+        "words": "Me",
+        "means": "His people, the disciples who belong to Him"
+      },
+      "refs": [
+        "Acts 9:1-2"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where Christ is put for His people, and explains the Me as His people who belong to Him. Joseph Benson says the persecutions of Christ's disciples are here represented as His own, because of their union with Him by the Holy Spirit as members of His body, and His sympathy with them.",
+      "limit": "The figure does not make the bond between Christ and His people any less real: they belong to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 9:4",
+          "at": "Metonymy of the Subject, p. 583",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/583/mode/1up",
+          "quote": "“Saul, Saul, why persecutest thou me?” i.e. , My People who belong to Me. See verse 5; and compare verses 1 and 2.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 9:4",
+          "quote": "Saul, Saul, why persecutest thou me? The persecutions of Christ's disciples are here represented as the persecutions of Christ himself; because of their union with him by the Holy Spirit, which renders them members of his body; and because of that sympathy which he has with them under all their sufferings.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-10-15-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 10:15",
+      "strength": "widely agreed",
+      "short": "“Made clean” means declared clean",
+      "about": "The voice tells Peter not to call impure what God has made clean. To make clean here is to declare clean: God pronounced clean what had been held unclean. Verse 28 shows the lesson reached people too, so that Peter should not “call any man impure or unclean.”",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Acts 10:15",
+        "words": "made clean",
+        "means": "declared clean: God pronounced clean what had been counted unclean"
+      },
+      "refs": [
+        "Acts 10:28"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Subject and explains cleansed as declared to be ceremonially clean, as verse 28 shows. Albert Barnes reads it as what God has pronounced or declared pure, meant to show that the Gentiles might be admitted. Adam Clarke says God, who made the distinction between clean and unclean, now pronounces all to be clean.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 10:15",
+          "at": "Metonymy of the Subject, p. 572",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/572/mode/1up",
+          "quote": "“What God hath cleansed”: i.e. , declared to be (ceremonially) clean: as is clear from verse 28.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 10:15",
+          "quote": "What God hath cleansed - What God has pronounced or declared pure. ... It was to show him that they who had been esteemed by the Jews as unclean or profane - the entire Gentile world - might now be admitted to similar privileges with the Jews.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 10:15",
+          "quote": "What God hath cleansed - God, who made at first the distinction between Jews and Gentiles, has a right to remove it, whenever and by whatever means he pleases: he, therefore, who made the distinction, for wise purposes, between the clean and the unclean, now pronounces all to be clean.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "acts-13-51-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -529,6 +991,100 @@
       ]
     },
     {
+      "id": "acts-14-15-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 14:15",
+      "strength": "widely agreed",
+      "short": "“These worthless things” stands for the idols",
+      "about": "Paul and Barnabas call the people of Lystra away from these worthless things to the living God. The idols are named by what they are, worthless, in contrast with the God who lives and made all things.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Acts 14:15",
+        "words": "these worthless things",
+        "means": "the idols and false gods, named by their emptiness"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Adjunct, explaining the vanities as idols, and notes that the term Living God is generally used where idols are in view. Albert Barnes says the words mean ceasing to worship idols, which are called vanities because they are unreal and have no power to help. Adam Clarke explains them as these idols and false gods.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 14:15",
+          "at": "Metonymy of the Adjunct, p. 591",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/591/mode/1up",
+          "quote": "“We … preach unto you that ye should turn from these vanities ( i.e. , idols) unto the living God.” Note that the term “Living God” is generally used when idols are mentioned or implied in the context",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 14:15",
+          "quote": "That ye should turn from these vanities - That you should cease to worship idols. ... They are called vanities, a lie, or lying vanities, as opposed to the living and true God, because they are unreal; because they have no power to help: because confidence in them is vain.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 14:15",
+          "quote": "That ye should turn from these vanities - That is, from these idols and false gods. How often false gods and idolatry are termed vanity in the Scriptures, no careful reader of the Bible needs to be told.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-15-10-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 15:10",
+      "strength": "widely agreed",
+      "short": "“A yoke” stands for a burden too heavy to bear",
+      "about": "Peter warns against placing a yoke on the necks of the Gentile disciples. The yoke stands for a burden: the demands of the law, which some wanted laid on them, and which neither the Jews nor their fathers had been able to bear.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the sign for the thing signified",
+        "ref": "Acts 15:10",
+        "words": "a yoke",
+        "means": "a heavy burden: the law's demands pressed on the Gentile believers"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where the sign is put for the thing signified, the yoke for a burden. Albert Barnes says the rites are called a yoke here because they were burdensome and oppressive. John Calvin says it means a heavier burden laid on consciences than they can bear. David Brown (Jamieson, Fausset and Brown) says it was an obligation to keep the whole law.",
+      "limit": "The writers differ on what the burden was: one says the rites and ceremonies, others the duty to keep the whole law, which no one could fulfil.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 15:10",
+          "at": "Metonymy of the Adjunct, p. 604",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/604/mode/1up",
+          "quote": "“Now therefore why tempt ye God, to put a yoke ( i.e. , a burden) on the neck of the disciples.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 15:10",
+          "quote": "To put a yoke - That which would be burdensome and oppressive, or which would infringe on their just freedom as the children of God. ... In this place those rites are called a yoke, because: (1) They were burdensome and oppressive; and, (2) Because they would be an infringement of Christian freedom.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 15:10",
+          "quote": "That the yoke should be laid upon their necks. The meaning of the words is plain, that God is tempted when there is laid upon men’s consciences a sorer burden than they are able to bear",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 15:10",
+          "quote": "He that was circumcised became thereby bound to keep the whole law. (See Gal 5:1-6 ). It was not then the mere yoke of burdensome ceremonies, but of an obligation which the more earnest and spiritual men became, the more impossible they felt it to fulfil.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "acts-18-6-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -576,6 +1132,52 @@
           "quote": "He shook his raiment - This was an action similar to that of shaking the dust of the feet ... St. Paul's act on this occasion seems to have been the same with this of Nehemiah, and with the same signification; and it is likely that he was led by a Divine impulse to do it - thus signifying the shaking and emptying out of this disobedient people",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "acts-19-2-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 19:2",
+      "strength": "widely agreed",
+      "short": "“The Holy Spirit” stands for His gifts",
+      "about": "Paul asks the disciples at Ephesus whether they received the Holy Spirit when they believed. The Spirit is named for His gifts: Paul asks not about the work that brought them to faith but about the special gifts, as verse 6 shows when they speak in tongues and prophesy.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause: the Spirit for His gifts",
+        "ref": "Acts 19:2",
+        "words": "the Holy Spirit",
+        "means": "the gifts and powers the Spirit gives, not the Spirit's first work of bringing them to faith"
+      },
+      "refs": [
+        "Acts 19:6"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where the Spirit is put for His gifts, and says it must mean the gifts, as verse 6 shows. John Calvin says Paul speaks not of the Spirit of regeneration but of His special gifts, and names the figure metonymy in the word Spirit. Albert Barnes reads it as the extraordinary and miraculous influences of the Spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 19:2",
+          "at": "Metonymy of the Cause, p. 540",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/540/mode/1up",
+          "quote": "“Did ye on believing receive the Holy Ghost?” Here, this must mean the wondrous gifts of the Spirit, because they had already received Him, or they could not have believed at all. Verse 6 also shows that this must be so, for the very gifts and powers are named and exercised.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 19:2",
+          "quote": "The end of the history doth show that Paul doth not speak in this place of the Spirit of regeneration, but of the special gifts which God gave to divers at the beginning of the gospel, for the common edifying of the Church. ... Therefore, they confess that they know not whether God give such gifts. Therefore, there is in the word Spirit the figure metonymia.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 19:2",
+          "quote": "Have ye received the Holy Spirit? - Have ye received the extraordinary effusions and miraculous influences of the Holy Spirit? Paul would not doubt that, if they had \"believed,\" they had received the ordinary converting influences of the Holy Spirit - for it was one of his favorite doctrines that the Holy Spirit renews the heart.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -783,6 +1385,89 @@
           "quote": "In their outward form they were among the oldest and most familiar of Greek proverbs. ... They do not occur in any collection of Hebrew proverbs ... What they taught was, of course, that to resist a power altogether superior to our own is a profitless and perilous experiment.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "acts-27-9-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 27:9",
+      "strength": "commonly held",
+      "short": "“The Fast” stands for the season when it fell",
+      "about": "Luke marks the time of year by the Fast, kept on the tenth day of the seventh month. The Fast is named in place of the season when it fell, about the start of October, when winter was near and sailing had become dangerous.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Acts 27:9",
+        "words": "the Fast",
+        "means": "the time of year when the Fast fell, about the start of October, when sailing had become dangerous"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct: the Fast is used for the time of year at which it fell, the tenth day of the seventh month, about October 1, when sailing is specially dangerous. John Calvin says Luke added the word to mark the end of harvest, noting the time of year by the custom of the Jews.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 27:9",
+          "at": "Metonymy of the Adjunct: the Fast for its time of year, p. 597",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/597/mode/1up",
+          "quote": "“Because the fast was now already past”: i.e., the time appointed for fasting, viz., the tenth day of the seventh month. ... (about our Oct. 1, when sailing in those seas is specially dangerous).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 27:9",
+          "quote": "He doth not only mean that the winds were contrary then, but also that the time of the year was not then commodious, which he expresseth more plainly afterward, when he saith that the fast was passed; for I think that this word was added by way of exposition, to note the end of harvest. ... for he noteth out the times of the year according to the custom of the Jews.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-28-20-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Acts 28:20",
+      "strength": "widely agreed",
+      "short": "“The hope of Israel” means what Israel hoped for",
+      "about": "Paul tells the Jews of Rome he wears his chain because of the hope of Israel. Hope is named in place of what Israel hoped for: the promised Messiah, the resurrection of the dead, or both together. He said the same before Agrippa (Acts 26:6-8).",
+      "refs": [
+        "Acts 26:6-8"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Acts 28:20",
+        "words": "the hope of Israel",
+        "means": "what Israel hoped for: the promised Messiah, the resurrection of the dead, or both together"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct, where hope is put for the object on which it is set, and explains it as the Messiah, whom Israel hoped for. Joseph Benson glosses it as what Israel hopes for, the Messiah and the resurrection. Adam Clarke says both might be called the hope of Israel and it is hard to tell which is meant.",
+      "limit": "The writers differ on what the hope is here: one reads it as the Messiah, another as the Messiah together with the resurrection of the dead, and another finds it hard to tell which of the two is meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 28:20",
+          "at": "Metonymy of the Adjunct: hope for what is hoped for, p. 600",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/600/mode/1up",
+          "quote": "“For the hope of Israel I am bound with this chain”: i.e., for the Messiah’s sake, Whom Israel hoped for.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 28:20",
+          "quote": "because that for the hope of Israel What Israel hopes for, namely, the Messiah and the resurrection; I am bound with this chain And exposed to all these sufferings",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 28:20",
+          "quote": "I have proclaimed Jesus as the Messiah; have maintained that though he was crucified by the Jews, yet he rose again from the dead; and, through him, I have preached the general resurrection of mankind: this all Israel professes to hope for ... Both the Messiah and the resurrection might be said to be the hope of Israel; and it is hard to tell which of them is here meant",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     }

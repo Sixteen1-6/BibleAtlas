@@ -1,6 +1,99 @@
 {
   "notes": [
     {
+      "id": "1-corinthians-1-4-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 1:4",
+      "strength": "widely agreed",
+      "short": "“Grace” stands for the gifts God gave them",
+      "about": "Paul thanks God for the grace given the Corinthians in Christ Jesus. Grace here is named for what God's favor gave: the gifts He freely bestowed on them, such as the speech and knowledge the next verse names.",
+      "refs": [
+        "1 Corinthians 1:5"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "ref": "1 Corinthians 1:4",
+        "words": "the grace",
+        "means": "the gifts and blessings God freely gave them, which flow from His favor"
+      },
+      "evidence": "John Calvin says grace here means, by metonymy, not God's favor but the gifts He bestows freely. Albert Barnes explains it as the favors God has bestowed, named in the verses that follow; Joseph Benson as all the spiritual blessings God freely conferred on them for Christ's sake.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 1:4",
+          "quote": "For the grace, etc. This is a general term, for it comprehends blessings of every kind that they had obtained through means of the gospel. For the term grace denotes here not the favor of God, but by metonymy (μετωνυμικῶς), the gifts that he bestows upon men gratuitously.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 1:4",
+          "quote": "For the grace of God - On account of the favors which God has bestowed on you through the Lord Jesus. Those favors are specified in the following verses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "1 Corinthians 1:4",
+          "quote": "for the grace of God which is given you , &c. For all those spiritual blessings which are freely conferred upon you by God, for Christ's sake.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-1-21-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 1:21",
+      "strength": "widely agreed",
+      "short": "The message the world calls “foolishness”",
+      "about": "God saves those who believe through the foolishness of what was preached. The message of the cross is not foolish; it bears that name because the wise of the world judged it so. What the world thinks of the message is named in place of the message itself, which is in truth God's wisdom.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "1 Corinthians 1:21",
+        "words": "the foolishness of what was preached",
+        "means": "the preaching of Christ crucified, which the world judged foolish though it is the wisdom of God"
+      },
+      "evidence": "E. W. Bullinger lists the words under Metonymy of the Adjunct: the preaching is not foolish, but man thinks it is, and so it is called foolishness. Albert Barnes says it is the preaching of the cross, which the world thought foolish; Adam Clarke says the Gentiles called the Gospel foolishness, though it was God's wisdom; John Calvin calls the name a concession to how it looked to foolish sages.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 1:21",
+          "at": "Metonymy of the Adjunct: the appearance for the thing, p. 597",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/597/mode/1up",
+          "quote": "“The foolishness of preaching.” The preaching of the gospel is not foolishness, but man thinks it is, and hence it is here so-called.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 1:21",
+          "quote": "Not \"by foolish preaching,\" but by the preaching of the cross, which was regarded as foolish and absurd by the people of the world. The plan is wise, but it has been esteemed by the mass of people, and was particularly so esteemed by the Greek philosophers, to be egregiously foolish and ridiculous",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Corinthians 1:21",
+          "quote": "By the preaching of Christ crucified, which the Gentiles termed μωρια, foolishness, in opposition to their own doctrines, which they termed σοφια, wisdom. It was not by the foolishness of preaching, literally, nor by the foolish preaching, that God saved the world; but by that Gospel which they called μωρια, foolishness; which was, in fact, the wisdom of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 1:21",
+          "quote": "He makes a concession when he calls the gospel the foolishness of preaching, having that appearance in the view of those foolish sages (μωροσόφοις) who, intoxicated with false confidence, fear not to subject God’s sacred truth to their senseless criticism.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-1-24-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -46,6 +139,57 @@
           "quote": "a Power. “Christ the power of God.” b Wisdom. “And the wisdom of God.” b Wisdom. “Because the foolishness of God is wiser than men.” a Power. “And the weakness of God is stronger than men.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-1-25-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 1:25",
+      "strength": "widely agreed",
+      "short": "“The foolishness of God”: what men think foolish",
+      "about": "Nothing in God is foolish. The foolishness of God names what people think foolish in His ways, such as His plan to save through the cross. Even what they count as folly in Him is wiser than all human wisdom.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "1 Corinthians 1:25",
+        "words": "the foolishness of God",
+        "means": "what God appoints and does that seems foolish to people, such as His plan of salvation"
+      },
+      "evidence": "E. W. Bullinger lists the words under Metonymy of the Adjunct: what man thinks foolishness. Albert Barnes says the verse does not call anything God does foolish but means what appears so to people. John Calvin says it is what appears foolishness, since neither folly nor weakness can strictly be ascribed to God. Adam Clarke explains it as God's appointments that seem foolishness to men.",
+      "limit": "The note is on the foolishness of God. The weakness of God in the same verse is read the same way, as what people count weak in His ways.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 1:25",
+          "at": "Metonymy of the Adjunct: the appearance for the thing, p. 597",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/597/mode/1up",
+          "quote": "“The foolishness of God”: i.e., that which man thinks foolishness. Compare verse 18.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 1:25",
+          "quote": "That which God appoints, requires, commands, does, etc., which appears to people to be foolish. The passage is not to be understood as affirming that it is really foolish or unwise; but that it appears so to people ... the plan of salvation - a plan apparently foolish to the mass of people ... the things of his appointment which appear weak",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 1:25",
+          "quote": "While the Lord deals with us in such a way as to seem to act foolishly, because he does not exhibit his wisdom, what appears foolishness surpasses in wisdom all the ingenuity of men. ... that weakness, as it is reckoned, is stronger than any power of men. ... in strict propriety neither foolishness nor weakness can be ascribed to God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Corinthians 1:25",
+          "quote": "The meaning of these strong expressions is, that the things of God's appointment, which seem to men foolishness, are infinitely beyond the highest degree of human wisdom",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -515,6 +659,110 @@
       ]
     },
     {
+      "id": "1-corinthians-7-16-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 7:16",
+      "strength": "widely agreed",
+      "short": "To “save” a spouse: to be the means God uses",
+      "about": "Paul asks the believing wife how she knows whether she will save her husband, and the husband the same about his wife. Only God saves. The believer is said to save because God may use a faithful spouse as the means of the other's conversion, as 1 Peter 3:1 also shows.",
+      "refs": [
+        "1 Peter 3:1"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect",
+        "ref": "1 Corinthians 7:16",
+        "words": "save your husband",
+        "means": "be the means God uses to bring the husband to faith and salvation"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Effect: to save is to be the means of salvation. John Calvin says the saying is not strictly accurate, since it gives to man what belongs to God, who works through His instruments. Albert Barnes explains it as being the means of conversion, and A. R. Fausset (Jamieson, Fausset and Brown) as being the instrument of salvation.",
+      "limit": "Writers differ on whether the question gives a reason to stay with an unbelieving spouse or a reason to let one who leaves go; the note does not take up that question.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 7:16",
+          "at": "Metonymy of the Effect, p. 563",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/563/mode/1up",
+          "quote": "“For what knowest thou, O wife, whether thou shalt save (i.e., be the means of salvation or the occasion of much blessing to) thy husband?” etc. See 1Pe 3:1 .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 7:16",
+          "quote": "As to his saying, however, that a husband may be saved by his wife, the expression, it is true, is not strictly accurate, as he ascribes to man what belongs to God; but there is no absurdity in it. For as God acts efficaciously by his instruments which he makes use of, he does, in a manner, communicate his power to them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 7:16",
+          "quote": "Save thy husband - Gain him over to the Christian faith; be the means of his conversion and salvation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Corinthians 7:16",
+          "quote": "save--be the instrument of salvation to",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-8-3-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 8:3",
+      "strength": "widely agreed",
+      "short": "“Known by God”: loved and acknowledged as His",
+      "about": "The one who loves God is known by God. Knowing is named here for what comes of it: to be known by God is to be approved and loved by Him, and counted among His own.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "1 Corinthians 8:3",
+        "words": "is known by God",
+        "means": "is approved and loved by God, and acknowledged as His own"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Cause: to be known by God is to be loved and cared for by Him. Albert Barnes takes known in the sense of approved and loved by God, a sense the word often has in Scripture. John Calvin says it means to be held in esteem, or reckoned among God's sons; Adam Clarke says approved of God and acknowledged as His.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 8:3",
+          "at": "Metonymy of the Cause: the thing for its effect, p. 553",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/553/mode/1up",
+          "quote": "“If any man love God, the same is known of him”: i.e., is loved and cared for by Him (see Heterosis of the verb).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 8:3",
+          "quote": "The words \"is known\" (ἔγνωσται egnōstai) I suppose to be taken here in the sense of \"is approved by God; is loved by him; meets with his favor, etc.\" In this sense the word \"known\" is often used in the Scriptures.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 8:3",
+          "quote": "To be known by God means to be held in any estimation, or to be reckoned among his sons.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Corinthians 8:3",
+          "quote": "the same is known of him - is approved of God, and acknowledged as his genuine follower.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-9-13-same",
       "kind": "parallelism",
       "form": "same",
@@ -741,6 +989,123 @@
           "quote": "This figure repeats the word or words in a reverse order, for the purpose of opposing one thing to another, or of contrasting two or more things. ... a “For the man b is not of the woman; b but the woman a of the man. c Neither was the man created d for the woman, d but the woman c for the man. ”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-11-24-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 11:24-25",
+      "strength": "some interpreters",
+      "short": "“Remembrance” may be more than calling Him to mind",
+      "about": "At the bread and again at the cup, Jesus tells His disciples to do this in remembrance of Him. Remembrance can be read as standing for what remembering Him brings forth: the faith, love and hope bound up in acknowledging His death, and a longing for His return.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "1 Corinthians 11:24",
+        "words": "in remembrance of Me",
+        "means": "not bare recollection, but the faith, love and hope that remembering Christ's death brings forth"
+      },
+      "evidence": "E. W. Bullinger lists the words under Metonymy of the Cause, where the thing is put for the effect or product of it: remembrance here is not a mere calling to mind, but the faith, love and hope it produces, bound up in acknowledging Christ's death, with a desire for His return.",
+      "limit": "The note does not deny that the words call believers to remember Christ; it reads that remembering as taking in what it brings forth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 11:24-25",
+          "at": "Metonymy of the Cause: the thing for its effect, p. 555",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/555/mode/1up",
+          "quote": "So the noun is used of the Lord’s Supper, “in remembrance of Me”: i.e., not a mere calling to mind, but that which is produced by such remembrance: viz., faith, love, hope, which are all bound up in that acknowledgment of Christ’s death ... Henceforth they were to remember Christ, and the exodus which He accomplished, and to desire His return, looking for it with loving hope.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-11-25-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 11:25",
+      "strength": "commonly held",
+      "short": "“This cup” stands for what it holds",
+      "about": "Jesus names the cup, but He means what is in it, which His disciples were to drink. The cup is named in place of what it holds, as again in the next verse: “drink this cup.”",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: the container for the contents",
+        "ref": "1 Corinthians 11:25",
+        "words": "This cup",
+        "means": "what is in the cup, which the disciples were to drink"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Subject, where cup is put for the wine in it, and says the cup is put here, as in other places, for its contents. Simon Browne (Matthew Henry's Commentary) says this part of the Supper is always told by a figure, the cup being put for what was in it, and that the words of the institution never say what the drink was.",
+      "limit": "The words go on to call the cup the new covenant in His blood. This note does not treat those words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 11:25-28",
+          "at": "Metonymy of the Subject: cup for the wine in it, p. 577",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/577/mode/1up",
+          "quote": "Cup is put for the wine in it ... 1Co 10:16; 1Co 10:21; 1Co 11:25-28. -In these and other places “cup” is put for the contents of it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 11:25",
+          "quote": "In every place of scripture in which we have an account of this part of the institution it is always expressed by a figure. The cup is put for what was in it, without once specifying what the liquor was, in the words of the institution.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-11-32-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 Corinthians 11:32",
+      "strength": "widely agreed",
+      "short": "“The world” stands for the ungodly",
+      "about": "Paul says the Lord disciplines believers so that they will not be “condemned with the world.” The world is named here for the people in it who are not Christ's, the ungodly. They face condemnation, and the Lord disciplines His own so that they will not share it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: the world for some of its people",
+        "ref": "1 Corinthians 11:32",
+        "words": "the world",
+        "means": "the ungodly, the people of the world who are not Christ's"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Subject, where the world is put for a portion of its inhabitants, and explains it as the ungodly. Albert Barnes explains it as those who were not Christians, the wicked. T. Teignmouth Shore (Ellicott's Commentary) reads it as the heathen. John Calvin explains it by the children of this world, the wicked, whom the Lord often passes over.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 11:32",
+          "at": "Metonymy of the Subject: the world for a portion of its inhabitants, p. 577",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/577/mode/1up",
+          "quote": "“That we should not be condemned with the world”: i.e., with the ungodly.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 11:32",
+          "quote": "it is to be regarded as the chastisement of a father's hand, in order that we should not be condemned with the wicked. ... That we should not be condemned with the world - It is implied here: (1) That the world - those who were not Christians, would be condemned;",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Corinthians 11:32",
+          "quote": "This verse explicitly declares that the condemnation following an unworthy partaking was not final condemnation, but temporal suffering to save them from being condemned with the heathen.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 11:32",
+          "quote": "that we may not be condemned with the world, he intimates two things. The first is, that the children of this world, while they sleep on quietly and securely in their delights, are fattened up, like hogs, for the day of slaughter ... For though the Lord sometimes invites the wicked, also, to repentance by his chastisements, yet he often passes them over as strangers",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

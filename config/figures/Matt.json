@@ -1,6 +1,105 @@
 {
   "notes": [
     {
+      "id": "matthew-2-6-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 2:6",
+      "strength": "widely agreed",
+      "short": "“The rulers” stand for the clans they led",
+      "about": "Micah says Bethlehem is small among the clans of Judah. As Matthew gives the prophecy, the rulers who led those clans are named in their place: the leaders stand for the families and the districts under them.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Matthew 2:6",
+        "words": "the rulers of Judah",
+        "means": "the clans or thousands of Judah, named by the rulers who led them"
+      },
+      "refs": [
+        "Micah 5:2"
+      ],
+      "original": {
+        "note": "In Matthew's Greek the word is hēgemōn, a leader or governor, where Micah's prophecy speaks of the thousands, the clans of Judah.",
+        "strong": [
+          "G2232"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists it in Figures of Speech: the princes who led men by the thousand are put for the thousands or families they led. Adam Clarke says the thousands were small governments, and that Matthew's word for princes and Micah's thousands mean the same here. David Brown (Jamieson, Fausset and Brown) says Matthew names the heads of the families in place of the divisions themselves.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 2:6",
+          "at": "Metonymy of the Subject, p. 583",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/583/mode/1up",
+          "quote": "“Art not the least among the princes of Judah.” Here the princes who led-men by the thousand are put for the thousands or families whom they led.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 2:6",
+          "quote": "Among the princes of Juda - In Mic 5:2 , it is, the thousands of Judah. ... Now these Thousands being petty governments, Matthew renders them by the word ηγεμοσιν, because the word princes or governors was more intelligible in the Greek tongue than thousands, though, in this case, they both signify the same.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 2:6",
+          "quote": "The \"thousands of Juda,\" in the prophet, mean the subordinate divisions of the tribe: our Evangelist, instead of these, merely names the \"princes\" or heads of these families, including the districts which they occupied",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-3-2-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 3:2",
+      "strength": "commonly held",
+      "short": "“Heaven” stands for God, who dwells there",
+      "about": "The kingdom of heaven is the kingdom of God, His reign. Heaven, where God dwells, is named in place of God Himself, as when Daniel tells the king that “Heaven rules” and the lost son confesses, “I have sinned against heaven.”",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Matthew 3:2",
+        "words": "heaven",
+        "means": "God Himself, named by the heaven where He dwells: the kingdom of heaven is God's reign"
+      },
+      "refs": [
+        "Daniel 4:26",
+        "Luke 15:18"
+      ],
+      "original": {
+        "note": "In Matthew's Greek the word for heaven, ouranos, stands in the plural here: the kingdom of the heavens.",
+        "strong": [
+          "G3772"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where heaven is put for God, who dwells there: the kingdom of heaven is the kingdom of God, the sphere in which He rules. Albert Barnes says the words would be best translated as the reign of God drawing near, and that heaven is sometimes, by a figure of speech, put for the Great Being whose residence is there.",
+      "limit": "The words can also be read as the kingdom that has its source in heaven. Either way it is God's own reign.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 3:2",
+          "at": "Metonymy of the Subject, p. 580",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/580/mode/1up",
+          "quote": "“The kingdom of heaven”: i.e. , of God; the sphere in which God rules and reigns. For the word βασιλεία means dominion rather than territory .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 3:2",
+          "quote": "The expression \"the kingdom of heaven is at hand\" would be best translated, \"the reign of God draws near.\" ... The word \"heaven,\" or \"heavens,\" as it is in the original, means sometimes the place so called; and sometimes it is, by a figure of speech, put for the Great Being whose residence is there",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-10-34-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -699,6 +798,99 @@
       ]
     },
     {
+      "id": "matthew-6-5-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 6:5",
+      "strength": "commonly held",
+      "short": "“They love to pray” means they make a habit of it",
+      "about": "The hypocrites are said to love praying where men can see them. The feeling is named for what it produces: they do not only like it, they make a practice of praying in public, and the love of it is why they do it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Matthew 6:5",
+        "words": "they love to pray",
+        "means": "they make a practice of praying in public, because they love to"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech among verbs where the feeling is put for what it produces: they pray in public, and they do it because they love it. J. A. Bengel says they love it and therefore make a practice of it.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 6:5",
+          "at": "Metonymy of the Cause, p. 555",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/555/mode/1up",
+          "quote": "“They love to pray standing in the synagogues and in the corners of the streets,” and they do it because they love it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "bengel",
+          "on": "Matthew 6:5",
+          "quote": "Φιλοῦσιν, κ.τ.λ., they love, etc.) and, therefore, make a practice of doing so.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/matthew/6.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-13-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 6:13",
+      "strength": "widely agreed",
+      "short": "“Lead us not” means do not let us be led",
+      "about": "The prayer asks God not to lead us into temptation, yet Scripture says He tempts no one. The verb names as His act what He allows to happen, so the plea is that He would not let us be led into temptation.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Matthew 6:13",
+        "words": "lead us not",
+        "means": "do not let us be led, do not permit us to be brought into temptation"
+      },
+      "refs": [
+        "James 1:13"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech: lead us not means suffer us not to be led. Adam Clarke calls it a Hebraism, in which God is said to do what He only permits to be done. Albert Barnes says God tempts no one, so the words are used in the sense of permitting. Augustine, in the Catena Aurea of Thomas Aquinas, says God does not of Himself lead a man, but suffers him to be led.",
+      "limit": "This reading does not claim that God never tests His people.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 6:13",
+          "at": "Metonymy of the Subject, p. 572",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/572/mode/1up",
+          "quote": "“And lead us not into temptation”: i.e. , suffer us not to be led.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 6:13",
+          "quote": "Bring us not in, or lead us not in. This is a mere Hebraism: God is said to do a thing which he only permits or suffers to be done.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 6:13",
+          "quote": "God tempts no man. See Jam 1:13 . This phrase, then, must be used in the sense of \"permitting.\" Do not \"suffer\" us, or \"permit\" us, to be tempted to sin.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 6:13",
+          "at": "Augustine, Sermon on the Mount ii. 9",
+          "url": "https://www.ecatholic2000.com/catena/untitled-13.shtml",
+          "quote": "Many in interpreting say, ‘Suffer us not to be led into temptation,’ as being what is implied in the word lead. For God does not of Himself lead a man, but suffer him to be led from whom He has withdrawn His aid.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-6-19-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -1126,6 +1318,35 @@
       ]
     },
     {
+      "id": "matthew-7-11-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 7:11",
+      "strength": "some interpreters",
+      "short": "“Know how to give”: they understand enough to give",
+      "about": "Jesus says that fathers who are evil still know how to give good gifts. The verb know may be put for what knowing brings about: for all their blindness and selfishness, they can understand enough to give good gifts. How much more will the Father in heaven give good things to those who ask Him.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause: an act for what it brings about",
+        "ref": "Matthew 7:11",
+        "words": "know how to give good gifts",
+        "means": "are able, for all their blindness and selfishness, to understand enough to give good gifts"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Cause, among the verbs of knowing: to know how to give here means to be able, for all innate blindness and in spite of selfishness, to understand enough to give good gifts.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 7:11",
+          "at": "Metonymy of the Cause, p. 554",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/554/mode/1up",
+          "quote": "“If ye then, being evil, know how to give good gifts unto your children,” etc.: i.e., are able, notwithstanding all your innate blindness, to understand enough, in spite of your selfishness, to give good gifts, etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-7-16-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -1228,6 +1449,90 @@
       ]
     },
     {
+      "id": "matthew-8-3-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 8:3",
+      "strength": "some interpreters",
+      "short": "“His leprosy was cleansed”: the man was made clean",
+      "about": "Jesus touches the leper and says, Be clean, and at once his leprosy was cleansed. The disease can be taken as named in place of the man who had it: it was the leper who was made clean, as Mark 1:42 tells it.",
+      "refs": [
+        "Mark 1:42"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 8:3",
+        "words": "his leprosy",
+        "means": "the man who had the disease: the leper himself was made clean"
+      },
+      "evidence": "E. W. Bullinger lists the verse twice in Figures of Speech. Under Hypallage he reads that the man was cleansed from his leprosy, and adds that leprosy is perhaps put by Metonymy of the Adjunct for the person diseased with it. Under Metonymy of the Adjunct he says the words mean the leper, pointing to verses 2 and 3 and to Mark 1:42.",
+      "limit": "The words can also be read as two words trading places, meaning that he was cleansed of his leprosy. Either way the man himself was made clean.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 8:3",
+          "at": "Hypallage, and Metonymy of the Adjunct, p. 591",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/591/mode/1up",
+          "quote": "“His leprosy was cleansed”: i.e., he was cleansed from his leprosy. Or perhaps leprosy is put (by Metonymy of the adjunct) for the person diseased with it. ... “His leprosy was cleansed”: i.e., the leper. See verses 2, 3, and compare Mar 1:42.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-8-12-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 8:12",
+      "strength": "widely agreed",
+      "short": "“Sons of the kingdom”: heirs by outward privilege",
+      "about": "Jesus warns that the sons of the kingdom will be thrown into the outer darkness. They are called by the name their outward place gave them: born inside God’s people and heirs by privilege, yet not His by faith. The title names what they were counted to be.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: what is counted for what is",
+        "ref": "Matthew 8:12",
+        "words": "the sons of the kingdom",
+        "means": "those counted heirs of the kingdom by birth and outward privilege"
+      },
+      "evidence": "Bullinger lists it in Figures of Speech under Metonymy of the Adjunct: those counted sons by outward privilege and inheritance. Calvin says they did not truly belong to the Church but held a place in it, so He allows them the name. Barnes says they called themselves so, and the Lord used their way of speaking. Benson says He so names unbelieving Jews born in the visible Church.",
+      "limit": "The name need not have been empty: while God's covenant stood with Abraham's family, the inheritance of the kingdom may have belonged to them in a special way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 8:12",
+          "at": "Metonymy of the Adjunct, p. 597",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/597/mode/1up",
+          "quote": "“The children of the kingdom shall be cast out into outer darkness”: i.e., those who were considered to be such as by outward privilege and inheritance were so.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 8:12",
+          "quote": "Though they did not actually belong to the Church of God, yet, as they occupied a place in the Church, he allows them this designation. Besides, it ought to be observed that, so long as the covenant of God remained in the family of Abraham, there was such force in it, that the inheritance of the heavenly kingdom belonged peculiarly to them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 8:12",
+          "quote": "That is, the children, or the people, who \"expected the kingdom,\" or to whom it properly belonged; or, in other words, the Jews. they supposed themselves to be the special favorites of heaven. ... They called themselves, therefore, the children or the members of the kingdom of God, to the exclusion of the Gentiles. Our Saviour used the manner of speech to which they were accustomed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 8:12",
+          "quote": "But the children of the kingdom So he terms the Jews, even the unbelieving Jews, because they had been born and brought up within the pale of the visible Church, and enjoyed all the advantages which it afforded its members",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-9-12-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1263,6 +1568,49 @@
           "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “They that be whole need not a physician.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-9-13-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 9:13",
+      "strength": "widely agreed",
+      "short": "“The righteous”: righteous in their own eyes",
+      "about": "Jesus says He came to call not the righteous, but sinners. The word names the Pharisees as they saw themselves: righteous in their own eyes.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: what is counted for what is",
+        "ref": "Matthew 9:13",
+        "words": "the righteous",
+        "means": "those righteous in their own eyes, as the Pharisees counted themselves"
+      },
+      "evidence": "Bullinger lists it in Figures of Speech under Metonymy of the Adjunct: righteous in their own eyes. Barnes says no one is righteous by nature, but the Pharisees pretended to be. Plumptre (Ellicott’s Commentary) says the word is used with studied reference to their own estimate of themselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 9:13",
+          "at": "Metonymy of the Adjunct, p. 597",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/597/mode/1up",
+          "quote": "“I am not come to call the righteous (i.e., righteous in their own eyes).”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 9:13",
+          "quote": "No human beings are by nature righteous ... The Pharisees, however, \"pretended\" to be righteous.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 9:13",
+          "quote": "It was the very purpose of His coming, not to call “righteous men” (again with studied reference to their own estimate of themselves), but “sinners,”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1380,6 +1728,52 @@
       ]
     },
     {
+      "id": "matthew-10-9-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 10:9",
+      "strength": "widely agreed",
+      "short": "Gold, silver and copper stand for money",
+      "about": "Jesus sends out the Twelve with no gold or silver or copper in their belts. The metals are named for the coins made from them: they were to take no money for the journey. The same command in Mark 6:8 reads “no money in their belts.”",
+      "refs": [
+        "Mark 6:8"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause: the material for what is made of it",
+        "ref": "Matthew 10:9",
+        "words": "gold or silver or copper",
+        "means": "money, the coins made from these metals"
+      },
+      "evidence": "E. W. Bullinger lists it in Figures of Speech under Metonymy of the Cause, metals put for what is made with them: money. Albert Barnes says the ban is meant to keep them from providing money for the journey, small coins being of brass. E. H. Plumptre (Ellicott's Commentary) says Matthew names all three forms of the money then in circulation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 10:9",
+          "at": "Metonymy of the Cause: metals for what is made of them, p. 559",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/559/mode/1up",
+          "quote": "“Provide neither gold, nor silver, nor brass (i.e., money made from these) in your purses.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 10:9",
+          "quote": "This prohibition of gold, silver, and brass is designed to prevent their providing money for their journey. Pieces of money of \"small value\" were made of brass.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 10:9",
+          "quote": "“Silver” alone is named in St. Luke; brass — i.e., bronze or copper coinage — in St. Mark. St. Matthew’s report includes all the three forms of the money then in circulation.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-10-10-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1417,6 +1811,44 @@
           "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “The workman is worthy of his meat.” So Luk 10:7. 1Co 9:7, etc.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-11-11-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 11:11",
+      "strength": "some interpreters",
+      "short": "“The kingdom of heaven”: heaven may stand for God",
+      "about": "Jesus says the least in the kingdom of heaven is greater than John. Heaven may be named here in place of God, who dwells there: Luke 7:28 gives the same saying as “the kingdom of God.” Read this way, the phrase speaks of God's own reign.",
+      "refs": [
+        "Luke 7:28"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: heaven for God",
+        "ref": "Matthew 11:11",
+        "words": "kingdom of heaven",
+        "means": "the kingdom of God: heaven is named for God, who dwells there"
+      },
+      "original": {
+        "note": "In Matthew's Greek the word is plural, the heavens, which gives the phrase more weight.",
+        "strong": [
+          "G3772"
+        ]
+      },
+      "evidence": "Bullinger, in Figures of Speech under Metonymy of the Subject, sets this verse beside Luke 7:28, where the same saying reads the kingdom of God, and says heaven is often put for God, who dwells there. He adds that the Greek plural, heavens, is put for the singular to weigh the phrase still more.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 11:11",
+          "at": "Metonymy of the Subject: heaven put for God, p. 580",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/580/mode/1up",
+          "quote": "“He that is least in the kingdom of heaven is greater than he (i.e., John the Baptist),” and Luk 7:28: “He that is least in the kingdom of God is greater than he.” ... “Heaven” is frequently put for “God,” who dwells there. ... the plural, “heavens” (as it is in the Greek) is put for the singular to still more emphasize the expression.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1471,6 +1903,75 @@
           "quote": "We have played music to you, and ye have not danced; that is, I have shewed you an unrestricted life, and ye are not convinced; We have mourned unto you, and ye have not lamented; that is, John lived a hard life, and ye heeded him not.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "matthew-11-20-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 11:20",
+      "strength": "some interpreters",
+      "short": "“The cities” stand for the people in them",
+      "about": "Jesus denounces the cities where most of His miracles were done, because they did not repent. He is not rebuking walls and buildings: the cities are named in place of the people who lived in them and saw His works.",
+      "figure": {
+        "name": "Metonymy",
+        "ref": "Matthew 11:20",
+        "words": "the cities",
+        "means": "the people who lived in those towns, who saw His miracles and did not repent"
+      },
+      "evidence": "Remigius, in the Catena Aurea of Thomas Aquinas, says of this rebuke of the towns that in speaking of a city or country the Lord chides not the buildings and walls but the people living there, naming the figure metonymy, the container put for what it holds.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 11:20-24",
+          "at": "Remigius, in the Catena Aurea on Matthew 11:20-24",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.xi.html",
+          "quote": "And be it known, that in speaking of the city or country, the Lord does not chide with the buildings and walls, but with the men that inhabit there, by the figure metonymy, putting the thing containing for the thing contained.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-11-23-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 11:23",
+      "strength": "commonly held",
+      "short": "“Capernaum” stands for the people who lived there",
+      "about": "Jesus speaks to Capernaum, where many of His miracles were performed. The town’s name stands for its people: it is they whom He rebukes, since they saw His works and did not repent.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: a city for its people",
+        "ref": "Matthew 11:23",
+        "words": "Capernaum",
+        "means": "the people of Capernaum, who saw His miracles and did not repent"
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Metonymy of the Subject, among cities put for their inhabitants: Chorazin, Bethsaida and Capernaum. Remigius, in the Catena Aurea of Thomas Aquinas, says that in speaking of a city the Lord chides not its buildings and walls but the people living there, naming the figure metonymy.",
+      "limit": "The note does not decide whether being brought down to Hades means the ruin of the town, the judgment of its people, or both.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 11:23",
+          "at": "Metonymy of the Subject: a city for its inhabitants, p. 580",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/580/mode/1up",
+          "quote": "“Chorazin,” “Bethsaida,” and “Capernaum,” are put for their inhabitants.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 11:20-24",
+          "at": "Remigius, in the Catena Aurea on Matthew 11:20-24",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.xi.html",
+          "quote": "And be it known, that in speaking of the city or country, the Lord does not chide with the buildings and walls, but with the men that inhabit there, by the figure metonymy, putting the thing containing for the thing contained.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -2439,6 +2940,49 @@
       ]
     },
     {
+      "id": "matthew-14-9-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 14:9",
+      "strength": "commonly held",
+      "short": "“Was grieved” may name the sorrow Herod showed",
+      "about": "Scripture sometimes speaks of a thing as it seemed to those present. Read this way, the words name the sorrow Herod showed before his guests, whatever he felt within. In his heart he may even have been glad.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 14:9",
+        "words": "The king was grieved",
+        "means": "the grief Herod showed: how the thing appeared, put for the thing itself"
+      },
+      "refs": [
+        "Mark 6:26"
+      ],
+      "evidence": "E. W. Bullinger lists it in Figures of Speech among places where the appearance of a thing is put for the thing itself: the king was sorry, or appeared to be sorry. Jerome, in the Catena Aurea of Thomas Aquinas, says Scripture tells events as they were viewed at the time, so Herod is called sorry because his guests believed he was, though he had joy in his mind.",
+      "limit": "Not all agree: others take the grief as real, and on that reading there is no figure here. Mark 6:26 tells the same moment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 14:9",
+          "at": "Metonymy of the Adjunct, p. 598",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/598/mode/1up",
+          "quote": "“And the king was sorry” (or appeared to be sorry).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 14:6-12",
+          "at": "Jerome, Commentary on Matthew",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.xiv.html",
+          "quote": "It is the manner of Scripture to speak of events as they were commonly viewed at the time by all. So Joseph is called by Mary herself the father of Jesus; so here Herod is said to be sorry, because the guests believed that he was so. This dissembler of his own inclinations, this contriver of a murder displayed sorrow in his face, when he had joy in his mind.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-15-3-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -2793,6 +3337,86 @@
       ]
     },
     {
+      "id": "matthew-16-19-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 16:19",
+      "strength": "widely agreed",
+      "short": "“Bind” and “loose” stand for giving a ruling",
+      "about": "Binding and loosing here are not tying and untying. The words are put for giving a ruling: to bind may be to declare a thing binding or forbidden, or a person unfit for fellowship, and to loose to declare the reverse. What is so ruled on earth will be bound or loosed in heaven.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Matthew 16:19",
+        "words": "bind on earth",
+        "means": "giving a ruling: declaring a thing binding or forbidden, or a person unfit for fellowship; to loose is to declare the reverse"
+      },
+      "refs": [
+        "Matthew 18:18"
+      ],
+      "evidence": "E. W. Bullinger lists it in Figures of Speech: to bind is to declare a thing binding as a precept, and to loose is to declare it not binding. Albert Barnes says the phrase meant to prohibit and to permit. Adam Clarke explains the binding and loosing as pronouncing fit or unfit for fellowship, to be taken as coming immediately from heaven.",
+      "limit": "The writers differ on what is bound and loosed: things declared forbidden or allowed, or people pronounced fit or unfit for fellowship. Matthew 18:18 gives the same words to all the disciples.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 16:19",
+          "at": "Metonymy of the Subject, p. 572",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/572/mode/1up",
+          "quote": "“Whatsoever thou shalt bind on earth ( i.e. , declare to be binding as a precept, etc.), shall be bound in heaven; and whatsoever thou shalt loose on earth ( i.e. , declare to be not binding) shall be loosed in heaven.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 16:19",
+          "quote": "The phrase \"to bind\" and \"to loose\" was often used by the Jews. It meant to prohibit and to permit. To bind a thing was to forbid it; to loose it, to allow it to be done. ... When Jesus gave this power to the apostles, he meant that whatsoever they forbade in the church should have divine authority; whatever they permitted, or commanded, should also have divine authority",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 16:19",
+          "quote": "The disciples of our Lord, from having the keys, i.e. the true knowledge of the doctrine of the kingdom of heaven, should be able at all times to distinguish between the clean and the unclean, and pronounce infallible judgment; and this binding and loosing, or pronouncing fit or unfit for fellowship with the members of Christ, ... should be considered as proceeding immediately from heaven",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-16-25-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 16:25",
+      "strength": "some interpreters",
+      "short": "“Save his life”: to hold it back from Christ",
+      "about": "To save one's life here may stand for caring more for it and preserving it, instead of giving it up for Christ. Whoever wants to hold his life back in that way will lose it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Matthew 16:25",
+        "words": "save his life",
+        "means": "to care more for one’s own life and preserve it, instead of giving it up for Christ"
+      },
+      "refs": [
+        "John 12:25"
+      ],
+      "evidence": "E. W. Bullinger explains it in Figures of Speech beside John 12:25, among verbs of loving and hating put for the actions consequent upon them: whoever would save his life is one who cares more for it and preserves it, instead of giving it up for Christ.",
+      "limit": "This note is only on saving one's life, not on the losing and finding in the same verse.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 16:25",
+          "at": "Metonymy of the Cause, p. 556",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/556/mode/1up",
+          "quote": "“He that loveth his life shall lose it”: i.e. , that cares more for his life than for Christ. ... This is the explanation of Mat 16:25 , where it reads, “whosoever shall save his life”: i.e. , shall care more for it, and preserve it, instead of giving it up for Christ.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-17-17-exclamation",
       "kind": "figure",
       "form": "exclamation",
@@ -2990,6 +3614,60 @@
       ]
     },
     {
+      "id": "matthew-18-18-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 18:18",
+      "strength": "widely agreed",
+      "short": "“Bind” and “loose” stand for the church’s rulings",
+      "about": "As in Matthew 16:19, binding and loosing are not tying and untying. They stand for exercising authority: here the rulings made about a brother who sins, as verses 15 to 17 describe. These may include receiving him or putting him out. Heaven upholds them.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 18:18",
+        "words": "whatever you bind on earth will be bound in heaven",
+        "means": "exercising authority: rulings in the church’s discipline, which heaven confirms"
+      },
+      "refs": [
+        "Matthew 18:15-17",
+        "Matthew 16:19"
+      ],
+      "evidence": "E. W. Bullinger lists it in Figures of Speech: to bind and loose is put for exercising authority. Albert Barnes says whatever they do in the discipline of the church God will approve. David Brown (Jamieson, Fausset and Brown) says it concerns admission to and rejection from the church. Adam Clarke calls it the rulings they make about an offending brother.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 18:18",
+          "at": "Metonymy of the Adjunct, p. 606",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/606/mode/1up",
+          "quote": "To bind and loose put for exercising of authority. Mat 16:19 ; Mat 18:18.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 18:18",
+          "quote": "The meaning of this verse is, whatever you shall do in the discipline of the church shall be approved by God or bound in heaven.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 18:18",
+          "quote": "It has to do with admission to and rejection from the membership of the Church.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 18:18",
+          "quote": "Whatever determinations ye make, in conformity to these directions for your conduct to an offending brother, will be accounted just, and ratified by the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-18-23-parable",
       "kind": "figure",
       "form": "parable",
@@ -3164,6 +3842,56 @@
           "quote": "But now when He would exhibit a type of His judgments on the rebellious, He represents the future by the destruction of a tree; Let no fruit grow on thee henceforward for ever.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "matthew-21-25-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 21:25",
+      "strength": "widely agreed",
+      "short": "“From heaven” means from God",
+      "about": "Jesus asks whether John’s baptism was from heaven or from men. Heaven, where God dwells, is named for God Himself: the question is whether John’s baptism came by God’s authority and command, or only by the authority of men.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Matthew 21:25",
+        "words": "from heaven",
+        "means": "from God, who dwells in heaven: by His authority and command"
+      },
+      "evidence": "E. W. Bullinger lists it in Figures of Speech among places where heaven is put for God, who dwells there. Albert Barnes explains from heaven as by divine authority, or by the command of God. Adam Clarke reads the question as whether John had a divine commission. John Calvin restates it as from God or from men.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 21:25",
+          "at": "Metonymy of the Subject, p. 581",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/581/mode/1up",
+          "quote": "“The baptism of John, whence was it? from heaven ( i.e. , from God), or of men?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 21:25",
+          "quote": "From heaven - By divine authority, or by the command of God. From men - By human authority.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 21:25",
+          "quote": "The baptism of John - Had John a Divine commission or not, for his baptism and preaching?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 21:25",
+          "quote": "Yet this mode of expression contains a useful doctrine, ... from God, or from men? For hence we infer, that no doctrine and no sacrament ought to be received among the godly, unless it be evident that it has come from God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -3368,6 +4096,56 @@
       ]
     },
     {
+      "id": "matthew-23-2-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 23:2",
+      "strength": "widely agreed",
+      "short": "“Sit in Moses’ seat”: hold authority to teach",
+      "about": "The words are about more than a chair. Teachers sat to explain the Law, so to sit in Moses’ seat stands for holding his place as teacher: the authority to teach and explain the Law that Moses gave.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 23:2",
+        "words": "sit in Moses’ seat",
+        "means": "the authority to teach and explain the Law given through Moses: teachers sat to explain it, and the seat stands for authority"
+      },
+      "evidence": "E. W. Bullinger lists it in Figures of Speech: sitting is put for public teaching or for judgment, Moses for his Law, and the seat for authority. Adam Clarke and Albert Barnes say teachers sat to expound the Law, so the seat of Moses means authority to teach it. David Brown (Jamieson, Fausset and Brown) takes it as sitting as interpreters of the law Moses gave.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 23:2",
+          "at": "Metonymy of the Adjunct, p. 604",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/604/mode/1up",
+          "quote": "Here “sit” is put for public teaching ... or for judgment ... “Moses” is put for the Law and precepts and authority of Moses. “Seat” is put for right, authority or rule.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 23:2",
+          "quote": "What our Lord says here refers to their expounding the Scriptures, for it was the custom of the Jewish doctors to sit while they expounded the law and prophets ... By the seat of Moses, we are to understand authority to teach the law. Moses was the great teacher of the Jewish people; and the scribes, etc., are here represented as his successors.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 23:2",
+          "quote": "The office of explaining that Law among the Jews devolved on the scribes and Pharisees. In the synagogues they sat while expounding the Law, and rose when they read it. By \"sitting in the seat of Moses\" we are to understand authority to teach the Law; or, as he taught the nation by giving the Law, so they taught it by explaining it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 23:2",
+          "quote": "The Jewish teachers stood to read, but sat to expound the Scriptures ... in Moses' seat--that is, as interpreters of the law given by Moses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-23-25-hypocatastasis",
       "kind": "figure",
       "form": "hypocatastasis",
@@ -3517,6 +4295,53 @@
           "quote": "What the enigmatic proverb (if indeed it be enigmatic) means, is that wherever life is gone, wherever a church or nation is decaying and putrescent, there to the end of time will God’s ministers of vengeance, the vultures that do their work of destruction ... assuredly be found.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-24-31-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 24:31",
+      "strength": "widely agreed",
+      "short": "“The four winds”: the four quarters of the earth",
+      "about": "The angels gather His elect from the four winds. The winds are named in place of the quarters they blow from: east, west, north and south. So the elect are gathered from every part of the world.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 24:31",
+        "words": "the four winds",
+        "means": "the four quarters of the earth: east, west, north and south"
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Metonymy of the Adjunct and explains the four winds as the four quarters of the earth. Barnes says the same, adding that those quarters were named by the winds blowing from them. Remigius, in the Catena Aurea of Thomas Aquinas, explains them as the four quarters of the world.",
+      "limit": "The writers differ on who the elect are here; the note claims only what the four winds stand for.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 24:31",
+          "at": "Metonymy of the Adjunct: what is placed for the place where it is, p. 592",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/592/mode/1up",
+          "quote": "“They shall gather his elect from the four winds”: i.e. , from the four quarters of the earth.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 24:31",
+          "quote": "From the four winds - That is, from the four quarters of the globe - east, west, north, and south. The Jews expressed those quarters by the winds blowing from them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 24:31",
+          "at": "Remigius, Catena Aurea on Matthew 24:31",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.xxiv.html",
+          "quote": "That is, from the four quarters of the world, north, south, east, and west.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -3748,6 +4573,35 @@
       ]
     },
     {
+      "id": "matthew-25-10-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 25:10",
+      "strength": "some interpreters",
+      "short": "“The wedding banquet”: the place where it is held",
+      "about": "Those who were ready went in with the bridegroom to the wedding banquet. The banquet may stand here for the place where it was to be held: they went in there with him, and then the door was shut.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 25:10",
+        "words": "the wedding banquet",
+        "means": "the place where the wedding was to be celebrated"
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Metonymy of the Adjunct, where what is placed is put for the place where it is, and explains going in to the marriage as going to the place where the marriage was to be celebrated.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 25:10",
+          "at": "Metonymy of the Adjunct: what is placed for the place where it is, p. 592",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/592/mode/1up",
+          "quote": "“They that were ready went in with him to the marriage”: i.e. , to the place where the marriage was to be celebrated.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-25-14-parable",
       "kind": "figure",
       "form": "parable",
@@ -3809,6 +4663,38 @@
       ]
     },
     {
+      "id": "matthew-25-23-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 25:23",
+      "strength": "some interpreters",
+      "short": "“The joy of your master”: where he shows his joy",
+      "about": "The master bids his faithful servant, “Enter into the joy of your master!” The joy may stand for the place where the master shows his joy, and the servant is bidden to come in there. The first servant hears the same words in verse 21.",
+      "refs": [
+        "Matthew 25:21"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 25:23",
+        "words": "the joy of your master",
+        "means": "the place where the master shows his joy"
+      },
+      "evidence": "Bullinger lists verses 21 and 23 in Figures of Speech under Metonymy of the Adjunct, where what is placed is put for the place where it is, and explains entering the joy of the lord as entering the place where the lord showed his joy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 25:23",
+          "at": "Metonymy of the Adjunct: what is placed for the place where it is, p. 592",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/592/mode/1up",
+          "quote": "“Enter thou into the joy of the lord”: i.e. , into the place where the lord manifested his joy.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-25-32-simile",
       "kind": "figure",
       "form": "simile",
@@ -3853,6 +4739,82 @@
           "quote": "Elsewhere the shepherd’s work is the symbol of protective, self-sacrificing love ... Here we are reminded that even the shepherd has at times to execute the sentence of judgment which involves separation. The “right” hand and the “left” are used ... as indicating respectively good and evil, acceptance and rejection.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "matthew-26-17-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 26:17",
+      "strength": "commonly held",
+      "short": "“The Passover” stands for the lamb eaten at it",
+      "about": "The disciples ask where they should prepare for Jesus to eat the Passover. The Passover was a feast, but what was eaten was its lamb: the name of the feast is given to the lamb killed and eaten at it.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Matthew 26:17",
+        "words": "the Passover",
+        "means": "the Passover lamb, killed and eaten at the feast"
+      },
+      "original": {
+        "note": "In Matthew's Greek the word is pascha, the name of the feast, used here of the lamb eaten at it.",
+        "strong": [
+          "G3957"
+        ]
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Metonymy of the Adjunct, where the Passover is put for the lamb slain at it. Barnes takes the passover that Luke says must be killed as the paschal lamb, and says the word translated Passover commonly means not the feast itself but the lamb killed at it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 26:17",
+          "at": "Metonymy of the Adjunct: Passover for the Lamb slain at it, p. 596",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/596/mode/1up",
+          "quote": "“To eat the Passover”: i.e. , the lamb.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 26:17",
+          "quote": "Luke says, \"in which the passover must be killed\" - that is, in which the \"paschal lamb,\" or the lamb eaten on the occasion, was killed. The word in the original, translated \"Passover,\" commonly means, not the \"feast\" itself, but the \"lamb\" that was killed on the occasion",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-26-26-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 26:26",
+      "strength": "commonly held",
+      "short": "“This is My body”: the bread named for His body",
+      "about": "Jesus gives the bread and says, “Take and eat; this is My body.” Many read this as a figure in which a sign is given the name of what it signifies: the bread is called His body because it represents the body He was about to give up to death.",
+      "figure": {
+        "name": "Metonymy",
+        "ref": "Matthew 26:26",
+        "words": "this is My body",
+        "means": "the bread, given the name of the body it signifies and represents"
+      },
+      "evidence": "Calvin says the name of the thing signified is transferred to the sign, and that whenever an outward sign is said to be what it represents, it is an instance of metonymy. Barnes explains the words as meaning that the bread represents His body, soon to be broken, and recalls His sufferings.",
+      "limit": "Christians have long differed over these words. Many hold that the bread is truly changed into His body, a view the cited writers reject. The note gives only the reading they state.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 26:26",
+          "quote": "Christ declares that the bread is his body. These words relate to a sacrament ... the name of the thing signified is transferred to the sign ... whenever an outward sign is said to be that which it represents, it is universally agreed to be an instance of metonymy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 26:26",
+          "quote": "This is my body - This represents my body. This broken bread shows the manner in which my body will be broken; or this will serve to recall my dying sufferings to your remembrance.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     }

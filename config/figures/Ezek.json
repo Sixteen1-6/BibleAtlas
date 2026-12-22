@@ -1,6 +1,35 @@
 {
   "notes": [
     {
+      "id": "ezekiel-3-1-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 3:1",
+      "strength": "some interpreters",
+      "short": "“The house of Israel” means Israel’s descendants",
+      "about": "Ezekiel is sent to speak to the house of Israel. A house is named in place of the household that belongs to it: here the descendants of Israel, the people Ezekiel is sent to, not any building.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: house for household",
+        "ref": "Ezekiel 3:1",
+        "words": "the house of Israel",
+        "means": "the descendants of Israel, the people, not a building"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Subject, where house is put for household, and explains the house of Israel here as the descendants of Israel.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 3:1",
+          "at": "Metonymy of the Subject: house for household, p. 574",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/574/mode/1up",
+          "quote": "“Go speak unto the house ( i.e. , the descendants) of Israel.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "ezekiel-3-24-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -123,6 +152,79 @@
           "quote": "The thought is plainly that the prophet is to take a sword, on account of its symbolism, and use it instead of a razor. ... The symbolism was the more marked because Ezekiel was a priest, and the priests were expressly forbidden in the law to shave either the head or the beard ( Lev 21:5 ). The shaving, therefore, of a priest’s head and beard with a sword betokened a most desolating judgment.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-5-12-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 5:12",
+      "refs": [
+        "Ezekiel 5:10"
+      ],
+      "strength": "widely agreed",
+      "short": "“To every wind” means to every quarter",
+      "about": "A third of the people will be scattered to every wind. The winds stand for all quarters of the world: the survivors will be driven out in every direction. Verse 10 says the same of the whole remnant.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: what is placed for its place",
+        "ref": "Ezekiel 5:12",
+        "words": "to every wind",
+        "means": "all quarters of the world, every direction the survivors would be driven"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Adjunct and explains all the winds as all quarters. C. F. Keil explains the same words in verse 10 as all quarters of the world, described more fully in verses 11 and 12. Matthew Henry says those who escape would be scattered into all parts of the world, so expressed as all the winds, and tossed like chaff.",
+      "limit": "The words can also picture the scattered as chaff before the wind, tossed and driven to and fro, not only spread abroad.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 5:12",
+          "at": "Metonymy of the Adjunct: what is placed for the place, p. 592",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/592/mode/1up",
+          "quote": "“I will scatter a third part into all the winds”: i.e. , into all quarters.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezekiel 5:10-17",
+          "quote": "and after the capture of the city, the dispersion of those who remained \"to all the winds, i.e., to all quarters of the world.\" This is described more minutely, as an appendix to the symbolical act in Eze 5:1 and Eze 5:2 , in Eze 5:11 and Eze 5:12 , with a solemn oath",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ezekiel 5:5-17",
+          "quote": "And, lastly, those who escape shall be scattered into all parts of the world, into all the winds (so it is expressed ...), intimating that they should not only be dispersed, but hurried, and tossed, and driven to and fro, as chaff before the wind.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-6-3-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 6:3",
+      "strength": "some interpreters",
+      "short": "“A sword” against the mountains means death",
+      "about": "God tells the mountains and valleys that He will bring a sword against them. A sword cannot wound hills, so the sword is named for the death it brings, which would fall on the people who worshiped idols there.",
+      "figure": {
+        "name": "Metonymy",
+        "ref": "Ezekiel 6:3",
+        "words": "a sword",
+        "means": "death for the people of the land: the sword is the cause, death its effect"
+      },
+      "evidence": "John Calvin says the Prophet speaks to the mountains for the sake of men, since a sword could not injure the mountains: when the sword is named, death is meant, the cause being put for the effect. He also says the mountains, hills and valleys are named because perverse and impure worship flourished there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Ezekiel 6:3",
+          "quote": "Hence we infer that when the Prophet addresses the mountains, yet he speaks for the sake of man. For the sword could not injure the mountains ... when mention is made of the sword, we know that death is understood: for the cause is put for the effect. ... mountains, and hills, and valleys, and descending waters are named, because perverse and impure worship flourished there.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -334,6 +436,49 @@
       ]
     },
     {
+      "id": "ezekiel-7-15-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 7:15",
+      "strength": "widely agreed",
+      "short": "“The sword” stands for war in the open country",
+      "about": "The sword is outside, plague and famine within. The sword stands for war: enemy armies laying waste the country while plague and famine waste the city, so that no one is safe in field or city.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the sign for the thing signified",
+        "ref": "Ezekiel 7:15",
+        "words": "The sword",
+        "means": "war and destruction by enemy armies through the open country"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where the sign is put for the thing signified, and explains the sword as war, or destruction. Adam Clarke explains the sword without as war through all the country. John Calvin takes the sword in the field as the foreign enemies God would arm to lay the whole land waste.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 7:15",
+          "at": "Metonymy of the Adjunct: the sign for the thing signified, p. 604",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/604/mode/1up",
+          "quote": "“The sword ( i.e. , war, or destruction) is without.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Ezekiel 7:15",
+          "quote": "The sword is without - War through all the country, and pestilence and famine within the city, shall destroy the whole, except a small remnant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Ezekiel 7:15",
+          "quote": "Now he says, he had in his hand a sword, and pestilence, and famine. If they went out into the field, says he, a sword shall meet them; if they remain at home in the city, pestilence and famine shall consume them there; as if he said, God could fetch various kinds of destruction from different quarters, because he will arm foreign enemies, who shall devastate the whole land",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "ezekiel-7-19-same",
       "kind": "parallelism",
       "form": "same",
@@ -435,6 +580,67 @@
           "quote": "Make a chain, in which to drag the criminal to the bar, and set him before the tribunal of divine justice; let him stand in fetters (as a notorious malefactor), stand pinioned to receive his doom. ... The chain signified the siege of Jerusalem, or the slavery of those that were carried into captivity, or that they were all bound over to the righteous judgment of God, reserved in chains.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-7-27-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 7:27",
+      "strength": "some interpreters",
+      "short": "“Clothed with despair”: torn clothes of mourning",
+      "about": "The prince will be clothed with despair. The words can be read as naming his grief in place of its outward sign: his garments torn, as mourners tore their clothes. His very clothing will show his mourning.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Ezekiel 7:27",
+        "words": "clothed with despair",
+        "means": "clothed with garments torn in grief, the sign of his mourning"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Metonymy of the Subject, where the thing signified is put for its sign: the prince clothed with desolation means clothed with his garments rent, the sign of his mourning.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 7:27",
+          "at": "Metonymy of the Subject, p. 587",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/587/mode/1up",
+          "quote": "“The prince shall be clothed with desolation”: i.e. , with his garments rent, which was the sign of his mourning.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-8-11-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 8:11",
+      "strength": "some interpreters",
+      "short": "“Before them stood”: serving the idols in worship",
+      "about": "Seventy elders stood before the idols engraved on the wall, each holding a censer. Their standing is named in place of the service it showed: they stood there to minister before those idols, offering them incense.",
+      "refs": [
+        "Ezekiel 8:10"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Ezekiel 8:11",
+        "words": "Before them stood",
+        "means": "ministered before them, serving the idols in worship"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Metonymy of the Adjunct, among verbs where the sign is put for the thing signified: there stood before them means there ministered before them.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 8:11",
+          "at": "Metonymy of the Adjunct, p. 606",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/606/mode/1up",
+          "quote": "“And there stood ( i.e. , ministered) before them seventy men,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -843,6 +1049,49 @@
       ]
     },
     {
+      "id": "ezekiel-13-19-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 13:19",
+      "strength": "widely agreed",
+      "short": "“You have killed”: foretelling death by lies",
+      "about": "The false prophetesses are said to have killed those who should not have died and spared those who should not have lived. The deed is named in place of what they declared: by their lies they foretold death for some and promised life to those who should not live.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Ezekiel 13:19",
+        "words": "you have killed those who should not have died",
+        "means": "falsely foretold death for those who should live; spared likewise stands for falsely promising life"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Metonymy of the Subject, a deed put for declaring it: to slay and to save alive mean to prophesy falsely that some would die and to promise life to others. A. R. Fausset (Jamieson, Fausset and Brown) takes the slaying as predicting ruin for the godly. John Calvin says prophets kill by denouncing death; these proclaim life to the doomed.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 13:19",
+          "at": "Metonymy of the Subject, p. 571",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/571/mode/1up",
+          "quote": "“And will ye pollute me among my people for handfuls of barley and for pieces of bread, to slay the souls that should not die and to save the souls alive that should not live”: to prophesy (falsely) that they should die, and to promise life to those who should not live.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Ezekiel 13:19",
+          "quote": "slay . . . souls that should not die, &c.--to predict the slaying or perdition of the godly whom I will save. As true ministers are said to save and slay their hearers, according to the spirit respectively in which these receive their message ... so false ministers imitate them; but they promise safety to those on the broad way to ruin and predict ruin to those on the narrow way of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Ezekiel 13:19",
+          "quote": "prophets who faithfully and properly discharge their duty both kill and make alive ... for they denounce eternal death to all unbelievers unless they repent ... When false prophets desire to rival God’s servants ... they proclaim life to souls already adjudged to destruction ... they slay the souls which ought not to die ... For they fulminate according to their pleasure",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "ezekiel-15-2-parable",
       "kind": "figure",
       "form": "parable",
@@ -1159,6 +1408,42 @@
           "quote": "We have seen this proverb already, Jer 31:29 , etc., and have considered its general meaning. ... It refers simply to these questions: How far can the moral evil of the parent be extended to his offspring? And, Are the faults and evil propensities of the parents, not only transferred to the children, but punished in them?",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-18-20-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 18:20",
+      "strength": "commonly held",
+      "short": "“Bear the iniquity”: suffer the penalty for sin",
+      "about": "A son will not bear the iniquity of his father. To bear iniquity here is to bear the punishment it brings: the sin is named in place of its penalty. Each one answers for his own sin, and no son pays the penalty due for his father's.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Ezekiel 18:20",
+        "words": "bear the iniquity of his father",
+        "means": "suffer the punishment due for his father's sin"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Metonymy of the Cause, where sin is put for its punishment: joined with the verb to bear, iniquity means the punishment or judgment for iniquity. John Calvin reads the clause as the son not paying the penalty due to the father, since each receives what is due to himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 18:20",
+          "at": "Metonymy of the Cause, p. 551",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/551/mode/1up",
+          "quote": "Sin and its synonyms are put for the effects or punishment of sin. ... When joined with the verb to bear ( i.e. , to bear iniquity), it means to bear the punishment or judgment for iniquity, etc. See ... Eze 18:20",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Ezekiel 18:20",
+          "quote": "the question arises how the Spirit here pronounces that the son should not pay the penalty due to the father, when God so often declares that he visits the sins of the fathers upon the children unto the third and fourth generation ... he means that the son shall not bear his father’s iniquity, since he shall receive the reward due to himself and sustain his own burden.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -1555,6 +1840,93 @@
       ]
     },
     {
+      "id": "ezekiel-21-26-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 21:26",
+      "strength": "widely agreed",
+      "short": "Turban and crown stand for the offices they mark",
+      "about": "The LORD orders the turban removed and the crown taken off. These signs of rank are put for the rank itself: taking off the crown means the prince of Israel is deposed and his royal power is taken from him.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Ezekiel 21:26",
+        "words": "Remove the turban, and take off the crown",
+        "means": "the offices they are signs of: the prince's royal power is taken away and, if the turban is the high priest's, the high priesthood too"
+      },
+      "evidence": "E. W. Bullinger lists the verse where the sign is put for the thing signified: diadem and crown for the symbols of royalty. C. F. Keil calls them insignia of the offices of high priest and king, whose removal abolishes both. G. Currey (Barnes' Notes) says glory is removed from priest and king alike. Matthew Henry says Zedekiah shall be deposed; Joseph Benson, that he loses his kingly dignity.",
+      "limit": "Writers differ on the turban: some take it as a royal headdress, others as the high priest's turban, so that both kingship and priesthood are meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 21:26",
+          "at": "Metonymy of the Adjunct, p. 604",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/604/mode/1up",
+          "quote": "“Remove the diadem, and take off the crown.” Here the diadem and crown are put for the symbols of royalty of him who wears them.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezekiel 21:23-27",
+          "quote": "The diadem of the priest and the regal crown are the insignia of the offices of high priest and king; and consequently their removal is the abolition of both high-priesthood and monarchy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Ezekiel 21:26",
+          "quote": "The diadem (\"the mitre,\" the unique head-dress of the high priest) shall be removed, and the crown taken off (this shall not be as it is), the low exalted, and the high abased. Glory shall be removed alike from priest and king; the present glory and power attached to the government of God's people shall be quite removed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ezekiel 21:18-27",
+          "quote": "That Zedekiah shall be deposed. He has forfeited his crown, and he shall no longer wear it; he has by his profaneness profaned his crown, and it shall be cast to the ground ... Note, Men lose their dignity by their iniquity. Their profaneness and wickedness remove their diadem, and take off their crown, and make them the reverse of what they were.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ezekiel 21:26",
+          "quote": "Remove the diadem The original word is often used for the priestly mitre, but here it means some kingly ornament, probably the royal tire of the head. Take off the crown Depose him from his kingly dignity.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-21-29-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 21:29",
+      "strength": "some interpreters",
+      "short": "“Whose day has come”: their day of judgment",
+      "about": "The sword is to fall on the necks of the wicked who are slain, whose day has come. Their day is put for what happens in it: the calamity or judgment that falls on them, which the verse goes on to call the time of their final punishment.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Ezekiel 21:29",
+        "words": "whose day has come",
+        "means": "the calamity or judgment that comes on them in that day"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy, where a day is put for what happens in it: their day is put for their calamity or judgment, and he compares verse 25.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 21:29",
+          "at": "Metonymy of the Adjunct, p. 594",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/594/mode/1up",
+          "quote": "“The wicked, whose day is come”: i.e. , whose calamity or judgment shall have an end. Compare verse 25.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "ezekiel-23-2-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -1599,6 +1971,88 @@
           "quote": "This chapter closes the series of prophecies beginning with Ezekiel 20 , and consists of an extended allegory. Its object, quite in connection with Ezekiel 21, 22 , is to set forth the sinfulness of Judah. The allegory is much like that of Ezekiel 16 , but differs from it ... by using as a basis here a comparison between the northern and southern kingdoms.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-23-19-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 23:19",
+      "strength": "some interpreters",
+      "short": "“Remembering” her youth: longing for it again",
+      "about": "Jerusalem, pictured as an unfaithful woman, is said to remember the days of her youth in Egypt. The remembering can be read as standing for what it stirred in her: she longed again for her old sins, and so she multiplied them.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause",
+        "ref": "Ezekiel 23:19",
+        "words": "remembering the days of her youth",
+        "means": "desiring again the sins she had first committed in Egypt"
+      },
+      "evidence": "Bullinger lists the verse under Metonymy of the Cause, an action put for what it produces: calling to remembrance the days of her youth is put for desiring again the former sins.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 23:19",
+          "at": "Metonymy of the Cause, p. 555",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/555/mode/1up",
+          "quote": "“Yet she multiplied her whoredoms, in calling to remembrance the days of her youth, wherein she had played the harlot in the land of Egypt”: i.e. , in desiring again the former sins.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-23-32-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 23:32",
+      "strength": "widely agreed",
+      "short": "Drinking the cup means drinking what it holds",
+      "about": "Jerusalem will drink her sister's cup, deep and wide. The cup is named for what is in it: what she must drink is the same judgment and sorrow that Samaria drank before her, and it will bring her scorn.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Ezekiel 23:32",
+        "words": "your sister’s cup",
+        "means": "what the cup holds: the same wrath, pain and sorrow that Samaria had to suffer"
+      },
+      "refs": [
+        "Ezekiel 23:33"
+      ],
+      "evidence": "Bullinger lists the verse under Metonymy of the Subject: the cup is put for what is in it. F. Gardiner (Ellicott) says the cup Samaria drank was filled with pain and sorrow, and Jerusalem must drink it. C. F. Keil (Keil and Delitzsch) calls it the figure of the cup of God's wrathful judgment, and Henry says it holds abundance of God's wrath and of miseries.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 23:32",
+          "at": "Metonymy of the Subject, p. 577",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/577/mode/1up",
+          "quote": "“Cup” is put for what is in it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ezekiel 23:32",
+          "quote": "The cup of humiliation already drunk by Samaria was large, and filled with pain and sorrow, yet Jerusalem must drink it amid the derision of her neighbours.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezekiel 23:22-35",
+          "quote": "Judah shall drink the cup of the wrathful judgment of God, as Samaria has done. For the figure of the cup, compare Isa 51:17 and Jer 25:15 . This cup is described in Eze 23:32 as deep and wide, i.e., very capacious, so that whoever exhausts all its contents must be thoroughly intoxicated.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ezekiel 23:22-35",
+          "quote": "I will give her cup, her portion of miseries, into thy hand, the cup of the Lord's fury ... This cup is said to be deep and large, and to contain much ... abundance of God's wrath and abundance of miseries, the fruits of that wrath.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-11-22"
         }
       ]
     },
@@ -1712,6 +2166,60 @@
           "quote": "sign--a typical representative in his own person of what was to befall them ( Isa 20:3 ).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-24-16-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Ezekiel 24:16",
+      "strength": "widely agreed",
+      "short": "“The desire of your eyes”: Ezekiel’s wife",
+      "about": "The LORD tells Ezekiel He will take away the desire of his eyes. The longing is put for the one he longed for: his wife, who died soon after. Her death then became a sign of what the LORD would do to His sanctuary, which He also calls the desire of their eyes.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Ezekiel 24:16",
+        "words": "the desire of your eyes",
+        "means": "his wife, the one he loved, who was the object of his desire"
+      },
+      "refs": [
+        "Ezekiel 24:18",
+        "Ezekiel 24:21"
+      ],
+      "evidence": "Bullinger lists the verse under Metonymy, desire put for the person desired: the desire of thine eyes is his wife, the object of his desire. A. R. Fausset (Jamieson, Fausset and Brown) and C. F. Keil (Keil and Delitzsch) both say it is his wife, Fausset adding that she represents the sanctuary. Benson says God takes away his wife, the object of his love and affection.",
+      "checked": "2026-11-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezekiel 24:16",
+          "at": "Metonymy of the Adjunct, p. 601",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/601/mode/1up",
+          "quote": "“The desire of thine eyes”: i.e. , thy wife, who is the object of thy desire.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Ezekiel 24:16",
+          "quote": "desire of . . . eyes--his wife: representing the sanctuary ( Eze 24:21 ) in which the Jews so much gloried.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezekiel 24:15-24",
+          "quote": "The delight of the eyes ( Eze 24:16 ) is his wife ( Eze 24:18 )",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ezekiel 24:16",
+          "quote": "Behold, I take away from thee thy wife, the object of thy love and thy affection, by a sudden stroke from my own immediate hand, that is, by a sudden death.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-11-22"
         }
       ]
     },

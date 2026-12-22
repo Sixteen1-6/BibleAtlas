@@ -1,6 +1,39 @@
 {
   "notes": [
     {
+      "id": "micah-1-4-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 1:4",
+      "strength": "some interpreters",
+      "short": "Mountains and valleys: perhaps those living there",
+      "about": "The mountains melt beneath the LORD and the valleys split apart. The mountains and valleys can be read as named for the people who live in them, much as Psalm 68:2 says that “as wax melts before the fire, the wicked will perish in the presence of God.”",
+      "refs": [
+        "Psalm 68:2"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "Micah 1:4",
+        "words": "The mountains will melt beneath Him, and the valleys will split apart",
+        "means": "perhaps the people who live in the mountains and valleys, melting and breaking before Him"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Subject, the place put for what is in it, and, comparing Psalm 68:2 and 1 Chronicles 12:15, says it seems the mountains and valleys are put for their inhabitants.",
+      "limit": "The reading is put as likely, not certain. The note does not deny that the mountains and valleys themselves are pictured melting before Him.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 1:4",
+          "at": "Metonymy of the Subject: the place for what is in it, p. 576",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/576/mode/1up",
+          "quote": "From a comparison with Psa 68:2 and 1Ch 12:15 (16) it seems that “mountains” and “valleys” are here put for their inhabitants.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "micah-1-4-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -60,6 +93,62 @@
           "quote": "Do men trust to the height and strength of the mountains and rocks ... They shall be molten under him, melted down as wax before the fire ... Do they trust to the fruitfulness of the valleys, and their products? They shall be cleft, or rent ... They shall be ploughed and washed away as the ground is by the waters that are poured down a steep place.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-1-5-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 1:5",
+      "strength": "widely agreed",
+      "short": "“Is it not Samaria?”: the city named as the sin",
+      "about": "Micah asks what Jacob's transgression is and answers with a city: Samaria. Judah's high place is Jerusalem. Each capital is named as the sin because the sin sprang from it: from these cities the idolatry spread through both kingdoms.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect",
+        "ref": "Micah 1:5",
+        "words": "What is the transgression of Jacob? Is it not Samaria?",
+        "means": "the cause of Jacob's transgression: Samaria, the source from which the idolatry spread over the land"
+      },
+      "original": {
+        "note": "In Hebrew the question begins with mi, who: who is the transgression of Jacob? The word points to an author, and the answer names a city.",
+        "strong": [
+          "H4310"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Effect: Samaria and Jerusalem were the cause of the transgression. E. B. Pusey (Barnes' Notes) reads who, asks who is its cause, and calls Samaria a fountain of evil. A. R. Fausset (Jamieson, Fausset and Brown) calls the city the cause of Jacob's apostasy, and C. F. Keil (Keil and Delitzsch) calls the two capitals the authors of the apostasy.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 1:5",
+          "at": "Metonymy of the Effect, p. 565",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/565/mode/1up",
+          "quote": "“What is the transgression of Jacob? Is it not Samaria? And what are the high places of Judah? Are they not Jerusalem?” i.e., Samaria and Jerusalem were the cause of the transgression of Israel",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 1:5",
+          "quote": "\"What, (rather who) is the transgression of Jacob?\" Who is its cause? In whom does it lie? Is it not Samaria? The metropolis must, in its own nature, be the source of good or evil to the land. ... became a fountain of evil, whence the stream of ungodliness overflowed the land. It became the impersonation of the people's sin",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Micah 1:5",
+          "quote": "He answers, Is it not Samaria? Is not that city (the seat of the calf-worship) the cause of Jacob's apostasy ... What city is the cause of the idolatries on the high places of Judah? Is it not Jerusalem",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 1:5-7",
+          "quote": "מי, who? - referring to the author. The apostasy of Israel originates with Samaria; the worship on the high places with Jerusalem. The capitals of the two kingdoms are the authors of the apostasy, as the centres and sources of the corruption which has spread from them over the kingdoms.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -211,6 +300,56 @@
           "quote": "Several places are here brought in mourning, and are called upon to mourn; but with this proviso, that they should not let the Philistines hear them ... But, though it may be prudent not to give way to a noisy sorrow, yet it is duty to admit a silent one when the church of God is in distress. \"Roll thyself in the dust\" (as great mourners used to do)",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-1-16-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 1:16",
+      "strength": "widely agreed",
+      "short": "“As bald as an eagle”: the sign of deep grief",
+      "about": "Shaving the head was a sign of mourning. So the call to shave and to grow as bald as an eagle stands for the grief itself: mourn, and mourn deeply, for the precious children who will go into exile.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "Micah 1:16",
+        "words": "make yourselves as bald as an eagle",
+        "means": "grieve deeply, since shaving the head was the sign of mourning"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct, the sign put for the thing signified: making bald is put for grieving. A. R. Fausset (Jamieson, Fausset and Brown) calls it a token of deep mourning and explains enlarging the baldness as mourning grievously. E. B. Pusey (Barnes' Notes): outdo others in grief. John Calvin: they shaved in mourning; nothing would be seen but mourning.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 1:16",
+          "at": "Metonymy of the Adjunct: the sign for the thing signified, p. 607",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/607/mode/1up",
+          "quote": "Making bald is put for grieving. Mic 1:16.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Micah 1:16",
+          "quote": "Make thee bald, &c.--a token of deep mourning ... Mourn, O land, for thy darling children. poll--shave off thy hair. enlarge thy baldness--Mourn grievously.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 1:16",
+          "quote": "\"Enlarge thy baldness;\" outdo in grief what others do; for the cause of thy grief is more than that of others.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Micah 1:16",
+          "quote": "Now they were wont in mourning, as we have seen in other places, to shave and even tear off their hair ... the Prophet here means that the condition of the people would be so calamitous that nothing would be seen anywhere but mourning.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -639,6 +778,35 @@
       ]
     },
     {
+      "id": "micah-6-9-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 6:9",
+      "strength": "some interpreters",
+      "short": "“To the city”: the people who live in it",
+      "about": "The voice of the LORD calls out to the city. The city stands for the people who live in it: it is to them that the call is made.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject: a city for those who live in it",
+        "ref": "Micah 6:9",
+        "words": "the city",
+        "means": "the people who live in the city, to whom the LORD's voice calls"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Subject, where a city is put for its inhabitants: the LORD's voice cries to the city, that is, to the people who live in it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 6:9",
+          "at": "Metonymy of the Subject, p. 580",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/580/mode/1up",
+          "quote": "“The Lord’s voice crieth unto the city”: i.e., to the inhabitants.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "micah-6-11-same",
       "kind": "parallelism",
       "form": "same",
@@ -849,6 +1017,114 @@
       ]
     },
     {
+      "id": "micah-7-4-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 7:4",
+      "strength": "widely agreed",
+      "short": "“The day for your watchmen”: the judgment",
+      "about": "“The day for your watchmen” stands for what that day brings: the judgment that the watchmen, the prophets, saw coming and warned of, which the next words call “the day of your visitation.”",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the time for what happens in it",
+        "ref": "Micah 7:4",
+        "words": "The day for your watchmen",
+        "means": "the calamity the watchmen, the prophets, saw coming and warned of: the LORD's visitation in judgment"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct, a day put for what happens in it: the calamity the watchmen will see coming. Adam Clarke reads it as the day of vengeance the prophets foresaw; E. B. Pusey (Barnes' Notes), as the visitation the watchmen, or prophets, long foresaw; C. F. Keil (Keil and Delitzsch), as the day of judgment, explained by its apposition, thy visitation.",
+      "limit": "Some read the watchmen as the false prophets, and the day as the punishment coming on them.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 7:4",
+          "at": "Metonymy of the Adjunct, p. 595",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/595/mode/1up",
+          "quote": "“The day of thy watchmen”: i.e., the calamity which the watchmen will see coming.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Micah 7:4",
+          "quote": "The day of thy watchmen - The day of vengeance, which the prophets have foreseen and proclaimed, is at hand.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 7:4",
+          "quote": "The day of thy watchmen and thy visitation cometh - ... Nothing now hinders the \"visitation\", which \"the watchmen\", or prophets, had so long foreseen and forewarned of.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 7:4-6",
+          "quote": "he interrupts the description of the corrupt condition of things by pointing to the day of judgment. The \"day of thy watch-men,\" i.e., of thy prophets ( Jer 6:17 ; Eze 3:17 ; Eze 33:7 ), is explained in the apposition peqŭddâthekhâ (thy visitation).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "micah-7-9-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 7:9",
+      "strength": "widely agreed",
+      "short": "“The rage of the LORD”: the punishment it brings",
+      "about": "The speaker must endure the rage of the LORD. What is borne is not the feeling itself but what it brings: the punishment God's anger lays on His people for their sin, borne until He takes up their cause.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Cause: a feeling for what it brings about",
+        "ref": "Micah 7:9",
+        "words": "the rage of the LORD",
+        "means": "the chastisement His anger inflicts, which His people must endure for their sin"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Cause, a feeling put for its effects: the indignation is the chastisements it inflicts. A. R. Fausset (Jamieson, Fausset and Brown) and Joseph Benson gloss it as the punishment inflicted; E. B. Pusey (Barnes' Notes) speaks of penitents under punishment, seeming to lie under wrath; C. F. Keil (Keil and Delitzsch), of wrath shown in sufferings.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 7:9",
+          "at": "Metonymy of the Cause, p. 550",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/550/mode/1up",
+          "quote": "“I will bear the indignation of Jehovah”: i.e., the chastisements which it inflicts.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Micah 7:9",
+          "quote": "the indignation of the Lord--His punishment inflicted on me ( Lam 3:39 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Micah 7:8-9",
+          "quote": "I will bear the indignation of the Lord I will patiently, or without repining, bear the affliction, or punishment, Jehovah has inflicted upon me.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 7:9",
+          "quote": "I will bear the indignation of the Lord, because I have sinned against Him - This is the temper of all penitents, when stricken by God, or under chastisement from Him. ... Micah speaks in the name of those who were penitent, and so were forgiven, and yet, in that they were under punishment, seemed to lie under the wrath of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 7:9-10",
+          "quote": "This consciousness and feeling generate patience and hope: patience to bear the wrath of God manifesting itself in the sufferings; hope that the sufferings, as inflicted by the righteous God, will cease as soon as the divine justice has been satisfied.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "micah-7-12-building",
       "kind": "parallelism",
       "form": "building",
@@ -887,6 +1163,59 @@
           "quote": "the length and breadth from which the people shall come to her ... (Euphrates); the ancient, widest, boundary of the promised land; ... These last are too large to be the real boundaries of the land. ... To this, Micah adds a new description, \"from mountain to mountain\", including, probably, all subdivisions in our habitable earth, as the words, \"sea to sea\", had embraced it as a whole.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-7-16-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Micah 7:16",
+      "strength": "widely agreed",
+      "short": "Hands over mouths: silenced, with no answer",
+      "about": "The nations will put their hands over their mouths. The gesture stands for what it shows: they are struck silent at what the LORD does for His people, with nothing left to say and no more boasting. Job makes the same sign before God in Job 40:4.",
+      "refs": [
+        "Job 40:4"
+      ],
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct: the sign for what it signifies",
+        "ref": "Micah 7:16",
+        "words": "their hands over their mouths",
+        "means": "silence: the nations have no answer to give and boast no more"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct, a sign put for what it signifies: the hand on the mouth for silence, or having no answer. A. R. Fausset (Jamieson, Fausset and Brown) calls it the gesture of silence; E. B. Pusey (Barnes' Notes), a token they were reduced to silence; John Calvin says the phrase means to be silent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Micah 7:16",
+          "at": "Metonymy of the Adjunct, p. 607",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/607/mode/1up",
+          "quote": "To put the hand or hands on the mouth is put for silence, or for having no answer ... Mic 7:16",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Micah 7:16",
+          "quote": "lay . . . hand upon . . . mouth--the gesture of silence ( Job 21:5 ; Job 40:4 ; Psa 107:42 ; Isa 52:15 ). They shall be struck dumb at Israel's marvellous deliverance, and no longer boast that God's people is destroyed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Micah 7:16",
+          "quote": "\"They shall lay their hand upon their mouth\", in token that they were reduced to silence, having no more to say",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Micah 7:16",
+          "quote": "He adds, They shall lay their hand on their mouth; that is, they shall not dare to boast hereafter, as they have hitherto done; for this phrase in Hebrew means to be silent.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     }
