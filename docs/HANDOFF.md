@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 01:11 UTC, against `main` at `d66e482` (the merge of #151, words-28), with #153 (words-29) open and this PR built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 01:35 UTC, against `main` at `c2dd7c9` (the merge of #154, cited hand-off 9), with #155, #156 and #157 (cited hand-offs 10 to 12) open and this PR built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,9 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for the figure catalogue's cited hand-off 9 (from layers-figures-h09), or a later
-#   merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merge of #153
-#   (words-29, from layers-seen-29), d66e482 (the merge of #151, words-28), 1a578f2 (#150, cited hand-off 8),
+#   expect the merge of the two readings PR (from claude/project-thread-gwz2zd), or a later merge:
+#   git log --oneline <that merge>..origin/main lists what came after; before it, c2dd7c9 (the merge of #154, the
+#   figure catalogue's cited hand-off 9, from layers-figures-h09), 9f15046 (#153, words-29, from layers-seen-29), d66e482 (the merge of #151, words-28), 1a578f2 (#150, cited hand-off 8),
 #   36559d6 (#149, cited hand-off 7), 80ecca6 (#148, cited hand-off 6), 4dd3cf7 (#147, cited hand-off 5), cf884b4
 #   (#145, words, stories and tours on the side page, which adds the build's nouns), 2b221f9 (#146, words-27),
 #   d12f655 (#144, words-25), 2731669 (#143, words-23), 9ccb427 (#142, words-22), 2fe86b5 (#141, words-21) and
@@ -31,8 +31,9 @@ gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id that PR's Pages run prints (a local build of layers-figures-h09 with layers-seen-29 on d66e482
-#   gave "5f6b49498ed3", "9575 checks passed"); before it, the id #153's Pages run prints (a local build of
+#   expect the id the two readings PR's Pages run prints (a local build of it on c2dd7c9 gave "e523bd08bea5",
+#   "9586 checks passed"); before it, the id #154's Pages run prints (a local build of layers-figures-h09 with
+#   layers-seen-29 on d66e482 gave "5f6b49498ed3", "9575 checks passed"); before it, the id #153's Pages run prints (a local build of
 #   layers-seen-29 gave "e6437dc0e003"); before it, the id #151's run (50942112668) prints (a local build gave
 #   "721de5192ec0"); before it, "f4482f0e3793" ("9574 checks passed"), which the run of #150 (50941149526) printed;
 #   before it, "865c114f3306", which the run of #149 (50939445667) printed and which holds #148 too, since #148's
@@ -48,7 +49,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the figure catalogue's cited hand-off 9, `5f6b49498ed3` by a local build of `layers-figures-h09` with `layers-seen-29` on `d66e482`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the two readings, `e523bd08bea5` by a local build of `claude/project-thread-gwz2zd` on `c2dd7c9`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -70,6 +71,8 @@ Terms used throughout:
 - **Ask** means "Ask the Bible".
 
 ## 0. State on 2026-12-22
+
+**Two readings, side by side (from `claude/project-thread-gwz2zd`, after #154).** Shubhanshu asked on 2026-12-22 for a further look at anselm-project.com for ideas, and picked "Both, readings first": this, then journeys on the Places map as a PR of its own. At Study and Deep, 818 verses where the old copies or translations differ carry a "Two readings" chip. It opens the BSB's verse, with the place marked, beside the other wording and the texts that have it in plain words ("the old Greek translation"); Deep adds the footnote as printed and the original words. Every wording comes from the BSB's own footnotes in the USFM the build already pins, and nothing was taken from the other site. New build module `crates/atlas-cli/src/extra_readings.rs`; outputs `extras/readings.json` (22 kB) and `extras/readings/notes.json` (259 kB, loaded on opening); panel in `web/src/ui/extras/readings/`. 817 footnotes are read and 41 are left out, printed by the build, because a part of them is not one it reads. It is not behind the commentary notice, because it shows only wordings of Scripture and who has them.
 
 **The death of Moses at Deuteronomy 34 (from `claude/project-thread-v8jkvh`, after #145).** Shubhanshu, 2026-12-22: "yes fix that". The Places map told it from Genesis 34:1, because Theographic lists that stray verse before Deuteronomy 34:1-12. The build now leaves the stray verse out (`NOT_EVENT_VERSES` in `extra_real_map.rs`), and `atlas verify` checks the event opens at Deuteronomy 34:1. The other events' verse lists were scanned for a first verse in a chapter unlike the rest, and no other was wrong. The event is back on /sky/.
 

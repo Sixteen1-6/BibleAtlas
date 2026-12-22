@@ -1,0 +1,48 @@
+.xt-body .x-readings-side {
+  margin: 0 0 0.35rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.x-readings-mark {
+  color: var(--accent);
+  font-weight: 700;
+  padding: 0 0.1em;
+}
+.x-readings-some {
+  background: var(--accent-soft);
+  color: inherit;
+  border-radius: 3px;
+}
+.x-readings-note {
+  display: flex;
+  gap: 0.35rem;
+}
+.x-readings-note > div {
+  min-width: 0;
+}
+.x-readings-note + .x-readings-note,
+.x-readings-other + .x-readings-other {
+  margin-top: 0.9rem;
+}
+.x-readings-other h4 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.xt-body .x-readings-words {
+  margin: 0.15rem 0;
+  font-family: var(--font-read);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.x-readings-or {
+  color: var(--muted);
+}
+.xt-body .x-readings-who,
+.xt-body .x-readings-foot {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}

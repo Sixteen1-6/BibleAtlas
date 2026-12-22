@@ -121,11 +121,11 @@ const MAX_FORMULA: usize = 110;
 /// One verse of the USFM edition: its words as printed (markers removed, the
 /// divine name in capitals, each run of space as one) and its footnotes, each
 /// with the place in the words where it stands, in chars.
-struct UVerse {
-    chapter: u16,
-    verse: u16,
-    text: Vec<char>,
-    notes: Vec<(usize, String)>,
+pub(crate) struct UVerse {
+    pub(crate) chapter: u16,
+    pub(crate) verse: u16,
+    pub(crate) text: Vec<char>,
+    pub(crate) notes: Vec<(usize, String)>,
 }
 
 /// Lines that hold no verse text: titles, headings, the parallel-passage
@@ -170,7 +170,7 @@ fn read_number(cs: &[char], mut i: usize) -> (Option<u16>, usize) {
     (n, i)
 }
 
-fn read_usfm(text: &str) -> Vec<UVerse> {
+pub(crate) fn read_usfm(text: &str) -> Vec<UVerse> {
     let mut out = Vec::new();
     let mut chapter = 0u16;
     let mut cur: Option<UVerse> = None;
@@ -1108,7 +1108,7 @@ fn keys_in(words: &[(u32, Tok)]) -> HashSet<String> {
 }
 
 /// A char place as the web counts it (UTF-16 code units).
-fn utf16_at(t: &[char], i: usize) -> u32 {
+pub(crate) fn utf16_at(t: &[char], i: usize) -> u32 {
     t[..i.min(t.len())]
         .iter()
         .map(|c| c.len_utf16() as u32)
@@ -1139,7 +1139,7 @@ fn map_place(u: &[char], j: &[char], at: usize) -> Option<usize> {
     Some(mj[mu.iter().position(|&i| i == at)?])
 }
 
-fn same_text(u: &[char], j: &[char]) -> bool {
+pub(crate) fn same_text(u: &[char], j: &[char]) -> bool {
     u.len() == j.len()
         && u.iter()
             .zip(j)
