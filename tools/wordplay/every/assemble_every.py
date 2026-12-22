@@ -59,6 +59,23 @@ def span(n):
 
 report = {'batches': {}, 'dropped_cites': [], 'held': [], 'needs_writer': [], 'duplicates': [], 'renamed': [], 'originals_dropped': [], 'unfinished': []}
 
+FIGWORDS = {}
+
+
+def same_words(n, add=False):
+    """The id of an earlier note with the same form on the same words of the same verse, whatever its ref covers
+    (for lines, the same first line)."""
+    f = n.get('figure') or next(iter(n.get('lines') or []), None)
+    if not f:
+        return None
+    w = re.sub(r'[^\w ]', '', f['words'].lower()).strip()
+    at = FIGWORDS.setdefault((n['form'], f['ref']), [])
+    twin = next((i for x, i in at if x in w or w in x), None)
+    if add:
+        at.append((w, n['id']))
+    return twin
+
+
 # main's notes
 live, live_span = {}, {}
 for f in sorted(glob.glob(f'{repo}/config/figures/*.json')):
@@ -66,6 +83,7 @@ for f in sorted(glob.glob(f'{repo}/config/figures/*.json')):
     for n in jload(f)['notes']:
         live[n['id']] = os.path.basename(f)
         live_span[span(n)] = n['id']
+        same_words(n, add=True)
 
 batches = jload(f'{H}/batches.json')
 JROOT = '/root/.claude/projects/-home-claude/8f2fa849-c61c-5244-bf9c-beef3d451f62/subagents/workflows'
@@ -131,6 +149,10 @@ for b in batches:
         if span(n) in live_span:
             report['duplicates'].append({'batch': k, 'note': n['id'], 'same_as': live_span[span(n)]})
             continue
+        twin = same_words(n)
+        if twin:
+            report['duplicates'].append({'batch': k, 'note': n['id'], 'same_as': twin})
+            continue
         base, i = n['id'], 2
         while n['id'] in seen_ids:
             n['id'] = f'{base}-{i}'
@@ -153,6 +175,7 @@ for b in batches:
             continue
         seen_ids.add(n['id'])
         live_span[span(n)] = n['id']
+        same_words(n, add=True)
         new.append(n)
         recs_all += recs
 
