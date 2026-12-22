@@ -2,6 +2,8 @@
 // - Phones (900 px and narrower, the app's own breakpoint): a bottom sheet over
 //   a dimmed page. The page behind it is inert, so focus stays in the sheet.
 //   A tap outside, a swipe down, the close button, Escape or Back closes it.
+// - Phones, Places and Christian writers: a whole screen above the bottom bar,
+//   as in the app (ui/phone), so the bar's other buttons stay in reach.
 // - Wider screens: a side panel over the study column, the app's usual detail
 //   area, widened into the reader's empty margin when there is room so two
 //   passages fit side by side. The reader and the map stay usable.
@@ -70,8 +72,9 @@ function useDock(on: boolean, tall: boolean): Dock | null {
   return on ? dock : null;
 }
 
-export function Shell({ title, at, onDismiss, onBack, backTitle, tall = false, children }: { title: string; at: string; onDismiss: () => void; onBack?: () => void; backTitle?: string; tall?: boolean; children: ComponentChildren }) {
+export function Shell({ title, at, onDismiss, onBack, backTitle, tall = false, page = false, children }: { title: string; at: string; onDismiss: () => void; onBack?: () => void; backTitle?: string; tall?: boolean; /** On a phone, a whole screen above the bottom bar (ui/phone) instead of a sheet. */ page?: boolean; children: ComponentChildren }) {
   const phone = usePhone();
+  const full = phone && page;
   // Ask's sheet, which gives no onBack, keeps its own look and size.
   const big = !!onBack && S.panelWide.value;
   const dock = useDock(!phone, tall || big);
@@ -86,14 +89,15 @@ export function Shell({ title, at, onDismiss, onBack, backTitle, tall = false, c
   // longer inert when focus goes back to the note that opened the panel.
   useLayoutEffect(() => {
     if (!phone) return;
-    const app = document.getElementById('app');
+    // Under a whole screen the bottom bar stays in use; only what it covers is put away.
+    const app = full ? document.querySelector<HTMLElement>('.ph-stage') : document.getElementById('app');
     if (!app) return;
     const was = app.inert;
     app.inert = true;
     return () => {
       app.inert = was;
     };
-  }, [phone]);
+  }, [phone, full]);
 
   // Focus the heading on open (and when the layout switches), and hand focus
   // back to the note that opened the panel on close.
@@ -132,7 +136,7 @@ export function Shell({ title, at, onDismiss, onBack, backTitle, tall = false, c
     if (done && d.dy > 80) dismiss.current();
     else el.style.transform = '';
   };
-  const swipe = phone
+  const swipe = phone && !full
     ? {
         onPointerDown: (e: PointerEvent) => {
           if ((e.target as Element).closest('button') || (e.pointerType === 'mouse' && e.button !== 0)) return;
@@ -159,10 +163,10 @@ export function Shell({ title, at, onDismiss, onBack, backTitle, tall = false, c
   const place = !phone && dock ? (big ? { top: `${dock.top}px` } : { top: `${dock.top}px`, width: `${dock.width}px` }) : undefined;
   return (
     <>
-      {phone && <div class="xt-scrim" onClick={() => dismiss.current()} />}
-      <div ref={box} class={`xt-panel ${phone ? 'xt-sheet' : 'xt-dock'}${big ? ' xt-wide' : ''}`} style={place} role="dialog" aria-modal={phone ? 'true' : 'false'} aria-labelledby={id}>
+      {phone && !full && <div class="xt-scrim" onClick={() => dismiss.current()} />}
+      <div ref={box} class={`xt-panel ${full ? 'xt-page' : phone ? 'xt-sheet' : 'xt-dock'}${big && !full ? ' xt-wide' : ''}`} style={place} role="dialog" aria-modal={phone && !full ? 'true' : 'false'} aria-labelledby={id}>
         <header class="xt-head" {...swipe}>
-          {phone && <span class="xt-grab" aria-hidden="true" />}
+          {phone && !full && <span class="xt-grab" aria-hidden="true" />}
           {onBack && (
             <button type="button" class="pnbtn xt-back" onClick={onBack} title={backTitle} aria-label={backTitle}>
               <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
@@ -177,7 +181,7 @@ export function Shell({ title, at, onDismiss, onBack, backTitle, tall = false, c
             </h2>
             <p class="xt-at">{at}</p>
           </div>
-          {onBack && (
+          {onBack && !full && (
             <button
               type="button"
               class="pnbtn pnwide xt-size"

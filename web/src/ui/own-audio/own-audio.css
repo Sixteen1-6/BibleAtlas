@@ -23,9 +23,6 @@
 .work:has(> .oa-bar) {
   grid-template-rows: minmax(0, 1fr) auto auto;
 }
-.work:has(> .oa-bar) > .mobtabs {
-  grid-row: 3;
-}
 .oa-gone {
   position: absolute;
   left: 0;
