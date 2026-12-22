@@ -15,3 +15,8 @@
 # Secrets
 .env
 web/.env
+
+# iPhone app: the signing team is each person's own
+/ios/Signing.local.xcconfig
+/ios/build
+xcuserdata/
