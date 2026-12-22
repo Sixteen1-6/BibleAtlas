@@ -435,6 +435,49 @@
       ]
     },
     {
+      "id": "joel-1-17-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Joel 1:17",
+      "strength": "commonly held",
+      "short": "“The seeds” are named for being scattered",
+      "about": "Joel says that “the seeds lie shriveled beneath the clods”. The Hebrew word for them comes from the act of scattering, and it can be read as scattered things. On that reading a word for an action does the work of a name: the grain is named for being scattered.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A verb form for a noun",
+        "ref": "Joel 1:17",
+        "words": "The seeds",
+        "means": "the seeds, called scattered things because they are scattered"
+      },
+      "original": {
+        "note": "In Hebrew the word is perudoth, which can be read as scattered things.",
+        "strong": [
+          "H6507"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the participle for a noun: scattered things have rotted, that is, the seeds have. John Calvin says that seeds are called peredut from the act of scattering, and that the prophet gives the grains this name because they are scattered.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Joel 1:17",
+          "at": "Antimereia of the Verb: The Participle for a Noun, p. 493",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/493/mode/1up",
+          "quote": "“Rotted have scattered things”: i.e. , rotted have the seeds.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Joel 1:17",
+          "quote": "For they call seeds פרדות peredut from the act of scattering. He then calls grains by this name, because they are scattered; and he says that they rotted in the fields when they ought to have germinated.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The word can also be taken simply as a Hebrew name for seeds, and then no word is doing another's work."
+    },
+    {
       "id": "joel-1-18-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
