@@ -313,6 +313,35 @@
       ]
     },
     {
+      "id": "exodus-8-17-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Exodus 8:17",
+      "strength": "some interpreters",
+      "short": "“All the dust” became gnats: the whole land struck",
+      "about": "Aaron strikes the dust with his staff, and “All the dust of the earth turned into gnats throughout the land of Egypt.” The words can be read as saying more than is meant literally, to put it strongly: wherever there was dust in all the land, it became gnats.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Exodus 8:17",
+        "words": "All the dust of the earth turned into gnats",
+        "means": "wherever in all the land there was dust, it became gnats"
+      },
+      "evidence": "E. W. Bullinger lists the words under Hyperbole and explains them as meaning that wherever there was dust in all the land, it became lice (gnats in the BSB).",
+      "limit": "This takes nothing from the miracle: the dust did become gnats. The words may also be taken just as they stand, of all the dust in Egypt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 8:17",
+          "at": "Hyperbole, or Exaggeration, p. 423",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/423/mode/1up",
+          "quote": "“All the dust of the land became lice throughout all the land of Egypt”: i.e., wherever in all the land there was dust, it became lice.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "exodus-9-6-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -490,6 +519,43 @@
           "quote": "This death. ... The entire destruction of the harvest threatened death to large numbers of the poorer class of persons.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-10-23-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Exodus 10:23",
+      "strength": "commonly held",
+      "short": "“No one left his place”: all work stopped",
+      "about": "In the plague of darkness, “for three days no one left his place.” The words can be read as saying more than is meant literally: people could still move about in the dark, but all their ordinary work stopped. Pharaoh sends for Moses in the very next verse.",
+      "refs": [
+        "Exodus 10:24"
+      ],
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Exodus 10:23",
+        "words": "no one left his place",
+        "means": "the Egyptians stopped all their ordinary work"
+      },
+      "evidence": "John Calvin, on verse 24, takes the words as spoken hyperbolically: the Egyptians ceased from all work that needed light, though night does not keep people from moving about. Joseph Benson approves another writer's remark that they are not to be taken so strictly, as if no Egyptian rose from his place, and says they denote a total stop of ordinary business, with all confined to their houses.",
+      "limit": "One writer adds that the people were all confined to their houses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 10:23",
+          "quote": "But when it is here related, that “none rose from his place,” I understand that it is spoken hyperbolically, as though it were said that they ceased from all the occupations which required light. But although the night does not allow of our executing the works in which men are employed by day, still it does not so confine them that they are unable to move about.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Exodus 10:23",
+          "quote": "Le Clerc, however, justly remarks, that we are not to understand the expression so strictly, as if not one of the Egyptians rose from his place; ... The expression denotes that there was a total inaction and cessation from ordinary business, that they were all confined to their houses",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
