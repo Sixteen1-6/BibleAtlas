@@ -118,6 +118,7 @@ def main(hn, out, size=10, src=None):
         if fg:
             fb, fc, f1, f2 = W.parse(fg['ref'])
             if not any(fg['words'] in (W.verse(fb, fc, v) or ('',))[0] for v in range(f1, f2 + 1)): P(f"figure.words {fg['words']!r} not in {fg['ref']}")
+            if any((W.verse(fb, fc, v) or ('',))[0].count(fg['words']) > 1 for v in range(f1, f2 + 1)): P(f"figure.words {fg['words']!r} stand more than once in the verse")
             if len(fg['means']) > 160: P(f"means {len(fg['means'])}")
         keys = set()
         for i, ct in enumerate(n['cites']):
