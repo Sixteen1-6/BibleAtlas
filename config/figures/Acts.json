@@ -4783,6 +4783,53 @@
       ]
     },
     {
+      "id": "acts-13-34-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Acts 13:34",
+      "refs": [
+        "Isaiah 55:3"
+      ],
+      "strength": "commonly held",
+      "short": "“Holy” blessings: the mercies promised to David",
+      "about": "Paul quotes Isaiah 55:3 to show that Jesus, once raised, will never see decay. The Greek word usually means holy or just things, but here it stands for the mercies and promises that God gave David by grace.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "of one word, its meaning taken from another language",
+        "ref": "Acts 13:34",
+        "words": "holy and sure blessings",
+        "means": "the mercies and promises that God gave David by grace, called holy things"
+      },
+      "original": {
+        "note": "In Greek the words are ta hosia, “holy things.” They stand for the Hebrew chesed of Isaiah 55:3, God's mercy, which the BSB gives there as “loving devotion.”",
+        "strong": [
+          "G3741",
+          "H2617"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Catachresis, or incongruity: the Greek for holy or just things is used for promises made and mercies given in pure grace, the Hebrew word having both meanings. John Calvin says that Paul followed the Greek translators when he put holy things for mercies, while the prophet means the grace promised to David.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 13:34",
+          "at": "Catachresis; or, Incongruity: Of one word ... by permutation from another language, p. 679",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/679/mode/1up",
+          "quote": "Here the words τὰ ὅσια (ta hosia), holy or just things, are used for promises made, and mercies vouchsafed, in pure grace; the Heb. חֲסַדִים (chasadeem) having both meanings. ... The passage means “I will give to you the faithful promises made to David.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 13:34",
+          "quote": "And Paul followed the Greek interpreters when he put holy things for mercies. ... the holy things of David, whereas the prophet meaneth rather the grace promised to David.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The word can also be taken in its own sense, as things that are holy. The BSB keeps that sense: “holy and sure blessings.”"
+    },
+    {
       "id": "acts-13-39-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -5497,6 +5544,59 @@
       ]
     },
     {
+      "id": "acts-17-18-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Acts 17:18",
+      "strength": "widely agreed",
+      "short": "“This babbler”: the philosophers scorn Paul",
+      "about": "Paul tells the philosophers of Athens the good news of Jesus, and some of them ask what this babbler is trying to say. Their word means a picker-up of seeds, one who gathers scraps of knowledge and passes them on. With it they show their contempt for a stranger who would teach them.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Acts 17:18",
+        "words": "this babbler",
+        "means": "their scorn for Paul, as an unknown foreigner who presumes to teach the learned"
+      },
+      "original": {
+        "note": "In Greek the word is spermologos, “seed-picker.” It was used of a bird that picks up seeds, and then of a person who gathers scraps of knowledge and passes them on.",
+        "strong": [
+          "G4691"
+        ]
+      },
+      "evidence": "Albert Barnes says that the words were spoken in scorn and contempt for an unknown foreigner. David Brown (Jamieson, Fausset and Brown) explains the word as a picker-up of seeds, a term of contempt for any pretended teacher. E. H. Plumptre (Ellicott's Commentary) speaks of the philosophers' scorn of the stranger. Joseph Benson says that the word expresses their contempt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Acts 17:18",
+          "quote": "And some said - This was said in scorn and contempt. ... It was a word, therefore, expressive of their contempt for an unknown foreigner who should pretend to instruct the learned men and philosophers of Greece.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 17:18",
+          "quote": "What will this babbler say?--The word, which means \"a picker-up of seeds,\" bird-like, is applied to a gatherer and retailer of scraps of knowledge, a prater; a general term of contempt for any pretended teacher.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 17:18",
+          "quote": "The philosophers, in their scorn of the stranger who was so ready to discuss great questions with any whom he met, applied the derisive epithet to him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 17:18",
+          "quote": "The expression, rendered babbler ... admirably expresses the contempt which these philosophers had of this unknown foreigner, who pretended to teach all the several professors of their learned and illustrious body.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-17-21-word-picture",
       "kind": "figure",
       "form": "word-picture",
@@ -5524,6 +5624,71 @@
           "on": "Acts 17:21",
           "quote": "literally, \"newer thing,\" as if what was new becoming presently stale, they craved something still more new [BENGEL]. This lively description of the Athenian character is abundantly attested by their own writers.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-17-23-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Acts 17:23",
+      "strength": "some interpreters",
+      "short": "“I now proclaim to you”: Greek may stress the “I”",
+      "about": "Paul found an altar to an unknown god. In Greek he puts what they worship without knowing first, then “this,” then “I,” and only then “announce.” The order can be read as bringing out his emphasis: what they do not know, he himself makes known to them.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Acts 17:23",
+        "words": "I now proclaim to you",
+        "means": "in Greek “this” and “I” come before the verb, which can be read as stressing that Paul himself announces it"
+      },
+      "original": {
+        "note": "In Greek the last words run touto ego katangello humin: this, I, announce, to you. “This” (touto) and “I” (ego) both stand before the verb.",
+        "strong": [
+          "G3778",
+          "G1473",
+          "G2605"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hyperbaton, or transposition, and says that the true emphasis is brought out by it. His rendering keeps the Greek order: what they worship unknowing comes first, then this, and then I, which he gives twice, before the verb.",
+      "limit": "Greek word order is freer than English, so how much stress it carries here is a matter of judgment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 17:23",
+          "at": "Hyperbaton; or, Transposition, p. 695",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/695/mode/1up",
+          "quote": "The true emphasis is here brought out by the Hyperbaton: “For passing through and beholding the objects of your worship, I found an altar also, on which stood inscribed, ‘To an unknown God.’ What therefore, unknowing, ye reverence, this I-even I, announce to you.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-17-27-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Acts 17:27",
+      "strength": "some interpreters",
+      "short": "Paul counts himself in: “each one of us”",
+      "about": "Paul tells the men of Athens why God made the nations: that “they” would seek Him. Then he turns from “they” to “us”: God is not far from each one of us. Here he can be read as counting himself in with the hearers he is speaking to.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Acts 17:27",
+        "words": "each one of us",
+        "means": "Paul together with the people of Athens whom he is addressing"
+      },
+      "evidence": "E. W. Bullinger gives this verse as his first example of Association, or inclusion, in which the speaker associates himself with those whom he addresses and includes himself in what he says for others.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 17:27",
+          "at": "Association; or, Inclusion: When the Writer or Speaker associates himself with those whom he addresses, pp. 899-900",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/899/mode/1up",
+          "quote": "When the Writer or Speaker associates himself with those whom he addresses ... the writer or speaker turns, and (1) includes himself in what he says for others ... We have examples in Act 17:27. -“That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5778,6 +5943,33 @@
           "on": "Acts 18:23",
           "quote": "in order--visiting the several churches in succession. ... Galatia is mentioned first here, as he would come to it first from Antioch.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-18-25-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Acts 18:25",
+      "strength": "some interpreters",
+      "short": "Praise, then its limit: only John's baptism",
+      "about": "Luke says that Apollos had been instructed in the way of the Lord and taught accurately about Jesus. Then he adds that Apollos knew only the baptism of John. This can be read as a correction of the praise: Apollos understood the gospel, but only as far as John had taught it.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Acts 18:25",
+        "words": "though he knew only the baptism of John",
+        "means": "it corrects the praise just given: Apollos had learned only what John's teaching could give him"
+      },
+      "evidence": "John Calvin says that the clause about John's baptism seems not to agree with the praise before it, but is added by way of correction. He finds that the two agree very well: Apollos understood the doctrine of the gospel, yet had been trained only in its principles, as far as John taught them.",
+      "limit": "The praise is not withdrawn. The added words only mark how far it goes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Acts 18:25",
+          "quote": "That which Luke addeth shortly after seemeth not to agree with this commendation, to wit, that he knew only the baptism of John. But this latter member is added by way of correction. Nevertheless, these two agree very well together; that he understood the doctrine of the gospel, ... yet had he been trained up only in the principles of the gospel, so much as could be had out of John’s institution.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7123,6 +7315,43 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "acts-25-19-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Acts 25:19",
+      "strength": "commonly held",
+      "short": "Festus speaks slightingly of Jesus",
+      "about": "Festus tells King Agrippa about Paul's case and speaks of the Lord as “a certain Jesus who had died,” as if His death and resurrection were a small matter. Yet the One he slights says of Himself, “I was dead, and behold, now I am alive forever and ever!”",
+      "refs": [
+        "Revelation 1:18"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Acts 25:19",
+        "words": "a certain Jesus who had died",
+        "means": "Festus' scorn: he speaks of Christ and His resurrection as of little account"
+      },
+      "evidence": "Albert Barnes says Festus did not believe that Jesus had been raised, and so spoke of it with the utmost contempt. Matthew Henry says he speaks slightly of Christ and of His death and resurrection, as if Christ were below his notice, though He was dead and is alive for evermore.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Acts 25:19",
+          "quote": "It is evident that Festus had no belief that Jesus had been raised up ... As Festus did not believe this, he spoke of it with the utmost contempt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 25:13-27",
+          "quote": "See how slightly this Roman speaks of Christ, and of his death and resurrection ... as if it were no more than this, There was one Jesus that was dead, and Paul affirmed he was alive. ... Whereas this Jesus, whom he prides himself in being thus ignorant of, as if he were below his notice, is he that was dead, and is alive, and lives for evermore",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as a plain report. Festus had not expected such a charge, and he says that he was at a loss how to look into these matters (verses 18 and 20)."
     },
     {
       "id": "acts-25-26-synecdoche",

@@ -2141,6 +2141,40 @@
       ]
     },
     {
+      "id": "matthew-5-3-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Matthew 5:3-11",
+      "strength": "some interpreters",
+      "short": "“Blessed” is set first in each of the nine sayings",
+      "about": "Each of these nine sayings opens with “Blessed”, before it names the people who are blessed. The word can be read as moved to the front from the end of the sentence, where it would usually stand, to draw attention to it and give it weight.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Matthew 5:3",
+        "words": "Blessed",
+        "means": "the word that would usually end the sentence, set first to draw attention to it"
+      },
+      "original": {
+        "note": "In Matthew's Greek makarioi, “blessed”, is the first word of each saying.",
+        "strong": [
+          "G3107"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Hyperbaton; or, Transposition, says that in these verses, called the Beatitudes, the participle (“blessed”) is put out of its usual place and made to begin the sentences instead of ending them, which calls attention to the emphasis placed upon it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 5:3-11",
+          "at": "Hyperbaton; or, Transposition, p. 694",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/694/mode/1up",
+          "quote": "In these verses, called the “Beatitudes,” the participle is put out of its usual place, and made to begin the sentences instead of ending them: thus calling attention to the emphasis placed upon it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-5-4-blessing",
       "kind": "figure",
       "form": "blessing",
@@ -3317,6 +3351,42 @@
       ]
     },
     {
+      "id": "matthew-5-39-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Matthew 5:39",
+      "strength": "commonly held",
+      "short": "How not to resist: turn the other cheek",
+      "about": "Jesus says not to resist an evil person, and at once explains what He means by a case: someone who is slapped on the right cheek should turn the other also. The example shows a wrong being borne instead of answered with a fight.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Matthew 5:39",
+        "words": "turn to him the other also",
+        "means": "what it means not to resist: to take the wrong rather than enter into strife"
+      },
+      "evidence": "Albert Barnes says Jesus immediately explains what He means: He keeps to smaller matters, the first being a blow on the cheek, and says that in these we had better take wrong than enter into strife and lawsuits. Augustine, in the Catena Aurea of Thomas Aquinas, says He explains the saying by the words about offering the other cheek.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Matthew 5:39",
+          "quote": "Our Saviour immediately explains what he means by it. ... he confines himself to smaller matters, to things of comparatively trivial interest, and says that in these we had better take wrong than to enter into strife and lawsuits. The first case is where we are smitten on the cheek.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 5:38-42",
+          "at": "Augustine, Sermon on the Mount i. 19",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.v.html",
+          "quote": "Therefore He says not, Render not evil for evil, but, Resist not against evil, not only repay not what is offered to you, but do not resist that it should not be done to you. For thus accordingly He explains that saying, If any man smite thee on thy right cheek, offer to him the left also.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-5-45-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -3412,6 +3482,45 @@
           "at": "Heterosis of the Tenses: The Present for the Future, pp. 521-522",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/521/mode/1up",
           "quote": "“What reward have ye?” i.e., will ye have?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-1-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Matthew 6:1",
+      "strength": "some interpreters",
+      "short": "“Righteous acts” may mean piety and kindness",
+      "about": "Jesus warns against doing “righteous acts” in order to be seen. The Greek word is the one for righteousness itself. Here it can be read as used for ordinary acts of piety and kindness. He goes on to speak of giving to the needy, prayer and fasting.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Matthew 6:1",
+        "words": "righteous acts",
+        "means": "ordinary acts of piety and kindness"
+      },
+      "refs": [
+        "Matthew 6:2-18",
+        "Matthew 5:20"
+      ],
+      "original": {
+        "note": "In Matthew's Greek the word is dikaiosune, “righteousness”; some copies have the word for alms in its place.",
+        "strong": [
+          "G1343"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Catachresis; or, Incongruity, says the Greek word for righteousness is used of ordinary piety, kindness and the like, and lists this verse as a place for it, according to the reading that has that word.",
+      "limit": "The word can also be taken in its full sense here, as in Matthew 5:20: the whole of a right life, with giving, prayer and fasting as parts of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 6:1",
+          "at": "Catachresis; or, Incongruity, pp. 679-680",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/679/mode/1up",
+          "quote": "δικαιοσύνη (dikaiosunee), righteousness, is used of ordinary piety, kindness, etc. So 2Co 9:9. Mat 6:1 according to one reading",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -4346,6 +4455,48 @@
       "limit": "The word can also be taken just as it stands, as the day after today, since the verse goes on to speak of today and its own trouble."
     },
     {
+      "id": "matthew-6-34-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Matthew 6:34",
+      "strength": "commonly held",
+      "short": "“Trouble”: in Greek, often the word for wickedness",
+      "about": "The Greek word given here as “trouble” often means wickedness. Here it is used of the trouble each day brings with it: on one reading its toil and hardship, on another the troubling things we must struggle against, lest they lead us into sin. Today has enough without adding tomorrow’s.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Matthew 6:34",
+        "words": "trouble",
+        "means": "the trouble that each day brings with it, not wickedness"
+      },
+      "original": {
+        "note": "In Matthew's Greek the word is kakia, which in the New Testament letters commonly means wickedness.",
+        "strong": [
+          "G2549"
+        ]
+      },
+      "evidence": "Jerome, in the Catena Aurea of Thomas Aquinas, says that by evil Jesus means here not what is contrary to virtue, but toil, affliction and the hardships of life. E. H. Plumptre (Ellicott's Commentary) says the word commonly has the sense of wickedness in the Epistles, too strong here, and takes it of the troubling element each day brings, which we must contend against lest it lead us into sin.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 6:34",
+          "at": "Jerome, Commentary on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-13.shtml",
+          "quote": "For sufficient for the day is the evil thereof. By evil He means here not that which is contrary to virtue, but toil, and affliction, and the hardships of life.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 6:34",
+          "quote": "The word rendered “evil” ... in the Epistles has commonly the sense of “wickedness.” That meaning would be too strong here; but it reminds us that our Lord is speaking not of what we call the simple accidents or misfortunes of life, but of the troubling element which each day brings with it, and against which we have to contend, lest it should lead us into sin.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-6-34-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -5027,6 +5178,43 @@
           "on": "Matthew 7:12",
           "quote": "Our Lord Jesus here presses upon us that righteousness towards men which is an essential branch of true religion ... Now here we have, 1. The rule of justice laid down; Whatsoever ye would that men should do to you, do you even so to them.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-7-13-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Matthew 7:13",
+      "strength": "some interpreters",
+      "short": "“Narrow”, “wide” and “broad” are set first",
+      "about": "Jesus says to enter through the narrow gate. In Greek “narrow” stands before “gate”, “wide” before “gate” and “broad” before “way”. The order can be read as calling attention to these words: how narrow the one gate is, how wide the other, and how broad its way.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Matthew 7:13",
+        "words": "narrow",
+        "means": "how narrow the gate is, brought out by placing this word before its noun"
+      },
+      "original": {
+        "note": "In Matthew's Greek each word comes before its noun: stenes, “narrow”, and plateia, “wide”, before “gate”, and euruchoros, “broad”, before “way”.",
+        "strong": [
+          "G4728",
+          "G4116",
+          "G2149"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Hyperbaton; or, Transposition, says the adjective for the gate is placed before the noun to call attention to its narrowness, and that it is so with the adjectives “wide” and “broad”, which are both to be emphasized.",
+      "limit": "In English “narrow” comes before its noun anyway; the changed order shows in “wide is the gate and broad is the way”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 7:13",
+          "at": "Hyperbaton; or, Transposition, pp. 694-695",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/694/mode/1up",
+          "quote": "“Enter ye in at the strait gate.” Here the adjective is placed before the noun to call attention to its narrowness. So with the adjectives “wide” and “broad,” which are both to be emphasized.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7475,6 +7663,36 @@
       ]
     },
     {
+      "id": "matthew-11-9-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Matthew 11:9",
+      "strength": "some interpreters",
+      "short": "“A prophet?” Yes, and something greater",
+      "about": "Jesus asks whether the crowds went out to see a prophet. He answers yes, then at once goes further: John is “more than a prophet”. It can be read as though He were correcting that word, and the people as well, by adding a weightier one.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "part": "Where it is Partial or Relative",
+        "ref": "Matthew 11:9",
+        "words": "more than a prophet",
+        "means": "the weightier words added, as though to correct “a prophet”"
+      },
+      "evidence": "E. W. Bullinger, under Epanorthosis; or, Correction, in the part headed Where it is Partial or Relative, says that after asking about a prophet the Lord adds, as though correcting it and them, that John is more than a prophet.",
+      "limit": "The first word is not withdrawn as false: Jesus says yes to it before He adds to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 11:9",
+          "at": "Epanorthosis; or, Correction, pp. 909-910",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/909/mode/1up",
+          "quote": "But what went ye out for to see? A prophet? (and then, as though correcting it and them, the Lord adds), yea, I say unto you, and more than a prophet.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-11-11-circumlocution",
       "kind": "figure",
       "form": "circumlocution",
@@ -7515,6 +7733,43 @@
           "on": "Matthew 11:11",
           "quote": "Among them that are born of women That is, among the whole race of mankind in all former ages, there hath not risen a greater than John the Baptist",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-11-11-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Matthew 11:11",
+      "strength": "commonly held",
+      "short": "High praise of John, and then a limit to it",
+      "about": "Jesus has just said that no one born of women is greater than John. At once He adds that even the least in the kingdom of heaven is greater than he. The second saying limits the high praise of the first, and may be meant to keep the people from setting John above Christ.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Matthew 11:11",
+        "words": "Yet even the least in the kingdom of heaven is greater than he",
+        "means": "the limit set at once to the praise just given to John"
+      },
+      "evidence": "Chrysostom, in the Catena Aurea of Thomas Aquinas, says Jesus corrects His abundant praise of John with this saying, so that it might not lead the Jews to set John above Christ. Matthew Henry says this high praise of John has a surprising limitation in these words.",
+      "limit": "The note does not settle who “the least in the kingdom of heaven” is; interpreters differ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 11:11-15",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-18.shtml",
+          "quote": "That the abundance of this praise might not beget a wrong inclination in the Jews to set John above Christ, he corrects this, saying, He that is least in the kingdom of heaven is greater than he.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 11:7-15",
+          "quote": "Yet this high encomium of John has a surprising limitation, notwithstanding, he that is least in the kingdom of heaven is greater than he.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -8106,6 +8361,43 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "matthew-12-5-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Matthew 12:5",
+      "strength": "commonly held",
+      "short": "The priests only seemed to “break the Sabbath”",
+      "about": "Jesus says the priests break the Sabbath in the temple and yet are innocent. “Break”, in Matthew's Greek “profane”, is not used here in its strict sense: He speaks of the priests' work as it would look to people with a mistaken idea of what the Sabbath forbids.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "Of two words, where the meanings are remotely akin",
+        "ref": "Matthew 12:5",
+        "words": "break the Sabbath",
+        "means": "the priests' work in the temple, which only looked like breaking the Sabbath"
+      },
+      "evidence": "E. W. Bullinger, under Catachresis: it sounds incongruous to state this as a fact, but it expresses what was true by the mistaken notions of the Pharisees about manual work on the Sabbath. John Calvin: the expression is not strictly accurate and is accommodated to Christ's hearers, since the Law, in telling men to abstain from their employments, does not forbid the services of religion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 12:5",
+          "at": "Catachresis: Of two words, where the meanings are remotely akin, p. 676",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/676/mode/1up",
+          "quote": "“On the sabbath days the Priests in the temple profane the sabbath, and are blameless.” It sounds incongruous to state this as a fact: but it expresses what was true according to the mistaken notions of the Pharisees as to manual works performed on the sabbath.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 12:5",
+          "quote": "When Christ says, that the priests Profane the Sabbath, the expression is not strictly accurate, and is accommodated to his hearers; for when the Law enjoins men to abstain from their employments, it does not forbid them to perform the services of religion. But Christ admits that to be true which might appear to be so in the eye of ignorant persons",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The word can also be taken plainly: on the Sabbath the priests do the work of other days, offering the sacrifices that the Law commands, and so they bear no guilt."
     },
     {
       "id": "matthew-12-7-exchange-of-accidence",
@@ -14887,6 +15179,42 @@
       ]
     },
     {
+      "id": "matthew-24-29-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Matthew 24:29",
+      "strength": "some interpreters",
+      "short": "“Powers” may mean the armies of the heavens",
+      "about": "Jesus says the powers of the heavens will be shaken. The word usually means powers, but here it can be read as armies, because one Hebrew word has both meanings. Read this way, He speaks of the armies of the heavens being shaken.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "Of one word, its meaning taken from another language",
+        "ref": "Matthew 24:29",
+        "words": "powers",
+        "means": "armies, on this reading"
+      },
+      "original": {
+        "note": "In Matthew's Greek the word is dunameis, “powers”. The Hebrew word chayil can mean both power and army.",
+        "strong": [
+          "G1411"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Catachresis: dunameis, powers, here means really armies, from the Hebrew word that has both meanings.",
+      "limit": "This is one reading of the phrase. The word can also be taken in its usual sense, as powers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 24:29",
+          "at": "Catachresis: Of one word, where the Greek receives its real meaning by permutation from another language, p. 678",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/678/mode/1up",
+          "quote": "“And the powers of the heavens shall be shaken.” Here, δυνάμεις (dunameis), powers, means really armies, from the Hebrew הַיִל (chayeel) which has both meanings.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-24-29-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -16490,6 +16818,33 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/521/mode/1up",
           "quote": "“Until the day when I drink ( i.e. , shall be drinking) it with you new,” etc.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-26-39-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Matthew 26:39",
+      "strength": "some interpreters",
+      "short": "Jesus puts His Father's will above His own request",
+      "about": "Jesus asks that the cup pass from Him, “if it is possible”, and at once adds, “Yet not as I will, but as You will.” The second sentence can be read as correcting the first: He holds back His own wish and submits to His Father's will.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Matthew 26:39",
+        "words": "Yet not as I will, but as You will",
+        "means": "His Father's will, set at once above His own wish that the cup pass from Him"
+      },
+      "evidence": "John Calvin: after praying to be freed from death, Christ immediately restrains Himself and, submitting to the authority of the Father, corrects and recalls that wish. When the dread of death was before His mind and He eagerly presented that prayer, there was no fault in this.",
+      "limit": "Calling this a correction does not mean that Jesus changed His mind, or that there was any fault in what He first asked. He asked it only “if it is possible”, so the second sentence can also be read as completing His request, not taking it back.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 26:39",
+          "quote": "after having prayed to be freed from death, he immediately restrains himself, and, submitting to the authority of the Father, corrects and recalls that wish which had suddenly escaped him. ... When the dread of death was presented to his mind, and brought along with it such darkness, that he left out of view every thing else, and eagerly presented that prayer, there was no fault in this.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

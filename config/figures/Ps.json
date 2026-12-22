@@ -4193,6 +4193,38 @@
       ]
     },
     {
+      "id": "psalm-7-12-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Psalm 7:12-13",
+      "strength": "some interpreters",
+      "short": "The next verse may explain the sword and the bow",
+      "about": "God, the righteous judge (Psalm 7:11), will sharpen His sword and has strung His bow against anyone who does not repent. The next verse can be read as explaining that picture: the sword and the bow are “His deadly weapons,” and He ordains His arrows with fire.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Psalm 7:13",
+        "words": "His deadly weapons",
+        "means": "explains the sword and the bow of the verse before"
+      },
+      "refs": [
+        "Psalm 7:11"
+      ],
+      "evidence": "E. W. Bullinger lists the psalm in Figures of Speech under Hermeneia, or Interpretation, and says that in it verse 13 explains verse 12.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 7:12-13",
+          "at": "Hermeneia; or, Interpretation, pp. 401-402",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/401/mode/1up",
+          "quote": "where verse 13 (14) explains verse 12 (13)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The next verse can also be read as simply going on with the same picture, adding the arrows to the sword and the bow."
+    },
+    {
       "id": "psalm-7-14-synonymous-words",
       "kind": "figure",
       "form": "synonymous-words",
@@ -8852,6 +8884,32 @@
       ]
     },
     {
+      "id": "psalm-22-4-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Psalm 22:4",
+      "strength": "some interpreters",
+      "short": "“Our fathers” can join the sufferer to his people",
+      "about": "The sufferer pleads what God did for Israel long ago. Read of Christ, who was descended from those who trusted God, “our fathers” can be heard as Him counting Himself one of that people. Their story then becomes His plea: God stepped in for them, so may He now save Him.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Psalm 22:4",
+        "words": "our fathers",
+        "means": "the sufferer counts himself one of the people who trusted God"
+      },
+      "evidence": "Albert Barnes, applying the verse to the Redeemer as descended from holy men who had trusted in God, says he identifies himself with that people, regards himself as one of their number, and names God's merciful help to them as a reason why God should now save him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 22:4",
+          "quote": "As applicable to the Redeemer, the argument is that he was descended from those holy and suffering men who had trusted in God ... He identifies himself with that people; he regards himself as one of their number; and he makes mention of God's merciful interposition in their behalf ... as a reason why he should now interpose in his behalf and save him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-22-4-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -10222,6 +10280,52 @@
           "quote": "Let me not be ashamed - That is, let me never be so forsaken by thee as to have occasion for shame that I have thus trusted in thee. ... that he might not be disappointed ... Let not mine enemies triumph over me - This explains what the psalmist meant by his prayer that he might not be \"ashamed,\" or put to shame. He prayed that he might not be vanquished by his foes",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-25-2-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Psalm 25:2-20",
+      "strength": "commonly held",
+      "short": "The opening plea comes back near the end",
+      "about": "Near the start David says that he trusts in God and asks not to be put to shame. Near the end he asks the same again and says again where his trust lies: “for I take refuge in You.” So he closes the psalm as he began it, depending on God.",
+      "lines": [
+        {
+          "ref": "Psalm 25:2",
+          "words": "in You, my God, I trust. Do not let me be put to shame;",
+          "key": "put to shame"
+        },
+        {
+          "ref": "Psalm 25:20",
+          "words": "let me not be put to shame, for I take refuge in You.",
+          "key": "put to shame"
+        }
+      ],
+      "pairs": [
+        [
+          "trust",
+          "take refuge"
+        ]
+      ],
+      "evidence": "Adam Clarke, on the plea in verse 20 not to be put to shame, says David ends as he began, and points back to the same plea and trust in verse 2. Matthew Henry says David concludes the psalm as he began, with professions of dependence upon God, and that verse 20 repeats his profession of dependence.",
+      "limit": "The two pleas match in thought and in the words “put to shame,” not word for word. They stand near the ends of the psalm, not at its very first and last lines: verse 1 comes before, and verses 21 and 22 follow.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Psalm 25:20",
+          "quote": "Let me not be ashamed - He ends as he began; see Psa 25:2 : \"Let me not be confounded, for I put my trust in thee.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 25:15-22",
+          "quote": "David ... concludes the psalm, as he began, with professions of dependence upon God and desire towards him. ... He repeats his profession of dependence upon God ... Let me not be ashamed, for I put my trust in thee",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -14777,6 +14881,35 @@
       ]
     },
     {
+      "id": "psalm-44-15-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Psalm 44:15",
+      "strength": "some interpreters",
+      "short": "“My disgrace” may be the whole nation’s disgrace",
+      "about": "The psalm has been telling how God’s people are beaten and mocked, and it says “us.” Here one voice says “my disgrace.” He can be read as speaking at the head of the people and counting himself one with them, so that the shame of the whole nation is his own.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Psalm 44:15",
+        "words": "my disgrace",
+        "means": "the disgrace of the whole nation, which he speaks of as his own"
+      },
+      "refs": [
+        "Psalm 44:9-14"
+      ],
+      "evidence": "Albert Barnes says the psalmist is represented here as the head of the people, and that, identifying himself with the people, he speaks of the national disgrace as his own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 44:15",
+          "quote": "The psalmist here is represented as the head of the people ... identifying himself with the people, he speaks of the national disgrace as his own.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-44-20-adjuration",
       "kind": "figure",
       "form": "adjuration",
@@ -17546,6 +17679,32 @@
       ]
     },
     {
+      "id": "psalm-60-1-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Psalm 60:1",
+      "strength": "some interpreters",
+      "short": "“Us” may join King David to all his people",
+      "about": "David is king now, yet he prays, “You have rejected us, O God.” He can be read as speaking of the whole people as well as himself. On this reading, though his own countrymen had been his bitterest enemies, he forgets the wrongs they did him and joins himself with them in his prayer.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Psalm 60:1",
+        "words": "rejected us",
+        "means": "the whole people as well as David himself, who joins himself with them"
+      },
+      "evidence": "John Calvin says that David evidently speaks here of the whole people as well as himself, and that, though he had found his own countrymen his bitterest foes, he forgets the injuries they had done him and associates himself with the rest of them in his addresses to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 60:1",
+          "quote": "in this place he evidently speaks of the whole people as well as himself. ... though he had found his own countrymen his worst and bitterest foes, now that he sat upon the throne, he forgets all the injuries which they had done him, and, mindful only of the situation which he occupied, associates himself with the rest of them in his addresses to God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-60-9-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -18701,6 +18860,33 @@
           "on": "Psalm 66:14",
           "quote": "אשׁר is an accusative of the object relating to the vows, quae aperuerunt = aperiendo nuncupaverunt labia mea (Geier).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-66-20-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Psalm 66:20",
+      "strength": "some interpreters",
+      "short": "Perhaps a correction: God’s mercy, not his prayer",
+      "about": "The psalmist blesses God for not rejecting his prayer, then adds that God has not withheld His loving devotion. The added words can be read as a correction: so that no one thinks some worth in his prayer won the rescue, he gives the credit to God’s mercy.",
+      "figure": {
+        "name": "Epanorthosis",
+        "ref": "Psalm 66:20",
+        "words": "His loving devotion",
+        "means": "what sent the rescue: God’s mercy, not some worth in the prayer"
+      },
+      "evidence": "Matthew Henry says the psalmist adds God’s mercy by way of correction, in case anyone should think the deliverance was granted for some worthiness in his prayer: it was mercy that sent it, not the prayer that fetched it.",
+      "limit": "The verse does not take back its first words: God did hear the prayer. This is one reading of why His mercy is named after it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 66:13-20",
+          "quote": "He has not turned away my prayer, nor his mercy. Lest it should be thought that the deliverance was granted for the sake of some worthiness in his prayer, he ascribes it to God's mercy. This he adds by way of correction: \"It was not my prayer that fetched the deliverance, but his mercy that sent it.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -20526,6 +20712,33 @@
       ]
     },
     {
+      "id": "psalm-73-1-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Psalm 73:1",
+      "strength": "some interpreters",
+      "short": "“Israel,” then at once “those who are pure in heart”",
+      "about": "God is good to Israel, the psalm begins, and at once it adds, “to those who are pure in heart.” The second phrase can be read as a kind of correction of the first. On that reading it limits the name Israel, for many may proudly claim the name who are not Israel in truth.",
+      "figure": {
+        "name": "Epanorthosis",
+        "ref": "Psalm 73:1",
+        "words": "those who are pure in heart",
+        "means": "the name “Israel” limited to the pure in heart, not given to all who claim it"
+      },
+      "evidence": "John Calvin says the psalmist limits the name Israel, immediately after using it, to those who are right of heart, and calls this a kind of correction of the first sentence, since many proudly lay claim to the name while they are only Ishmaelites and Edomites.",
+      "limit": "This is one reading. God’s goodness to Israel is not taken back; the second phrase only makes plain who is meant by the name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 73:1",
+          "quote": "immediately after he limits this name to those who are right of heart; which is a kind of correction of the first sentence; for many proudly lay claim to the name of Israel, as if they constituted the chief members of the Church, while they are but Ishmaelites and Edomites.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-73-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -20909,6 +21122,57 @@
           "quote": "The lot of apostates, described by a figure of frequent use ( Jer 3:1 , Jer 3:3 ; Eze 23:35 ), is contrasted with his, who finds happiness in nearness to God ( Jam 4:8 ), and his delightful work the declaration of His praise.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-74-1-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Psalm 74:1",
+      "strength": "widely agreed",
+      "short": "“Smolder”: a word for fire, used of God’s anger",
+      "about": "Fire smolders; here God’s anger does, against the people He tends like sheep. In Hebrew the word is “smoke.” Smoke is a sign of fire, and the word is used here for the heat of His anger. It may also suggest that the anger lasts.",
+      "refs": [
+        "Psalm 80:4"
+      ],
+      "figure": {
+        "name": "Catachresis",
+        "ref": "Psalm 74:1",
+        "words": "smolder",
+        "means": "the heat of God’s anger, spoken of as a fire that smokes"
+      },
+      "original": {
+        "note": "In Hebrew the verb is ashan, “to smoke.” Psalm 80:4 uses the same verb of God while His people pray.",
+        "strong": [
+          "H6225"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Catachresis, or incongruity, together with Psalm 80:4, where he says smoke is used for the heat of anger. Albert Barnes says smoke indicates fire, and that Scripture often speaks this way when it compares anger with fire. A. R. Fausset (Jamieson, Fausset and Brown) says fire is a figure for God’s anger, and that the word smoke suggests its continuance.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 74:1",
+          "at": "Catachresis; or, Incongruity: of two words, where the meanings are remotely akin, pp. 675-676",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/675/mode/1up",
+          "quote": "“Why doth thine anger smoke against the sheep of thy pasture?” Psa 80:4 (5). -“How long wilt thou smoke against the prayer of thy people?” (margin). Used by Catachresis for the heat of anger.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 74:1",
+          "quote": "The presence of smoke indicates fire, and the language here is such as often occurs in the Scriptures, when anger or wrath is compared with fire.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 74:1",
+          "quote": "The figure of fire to denote God's anger is often used; and here, and in Deu 29:20 , by the word \"smoke,\" suggests its continuance.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -21759,6 +22023,38 @@
           "on": "Psalm 77:19",
           "quote": "The idea here is, that there are no traces in regard to many of the dealings of God, which appear most incomprehensible to us, and which trouble us most, as there can be no footprints left in the waters.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-77-19-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Psalm 77:19",
+      "strength": "some interpreters",
+      "short": "The last line may explain the path through the sea",
+      "about": "God’s path led through the sea, the verse says, and His way through the mighty waters. The last line can be read as giving the meaning of the first two: His was a way that could not be traced, for His footprints were not to be found.",
+      "refs": [
+        "Exodus 14:21-22"
+      ],
+      "figure": {
+        "name": "Hermeneia",
+        "ref": "Psalm 77:19",
+        "words": "Your footprints were not to be found",
+        "means": "given as the meaning of the path through the sea: God’s steps could not be traced"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hermeneia, or interpretation: after the words about God’s way in the sea and His path in the great waters, the interpretation is added, that His footsteps are not known.",
+      "limit": "With “but,” the last line can also be read as a contrast: God went through the sea, yet left no trace to be seen. Either way, He truly brought Israel through it on dry ground (Exodus 14:21-22).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 77:19",
+          "at": "Hermeneia; or, Interpretation, p. 402",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/402/mode/1up",
+          "quote": "After saying “Thy way is in the sea, And thy path in the great waters,” the interpretation is added: “And thy footsteps are not known.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -23006,6 +23302,57 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/342/mode/1up",
           "quote": "Three times we have the prayer: “Turn us again, O God, and cause thy face to shine, and we shall be saved.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-80-4-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Psalm 80:4",
+      "strength": "widely agreed",
+      "short": "“Smolder”: God’s anger while His people pray",
+      "about": "The people ask how long God’s anger will smolder against their prayers. In Hebrew the verse says that God Himself smokes. The word is used here to speak of His anger: on one reading, its heat, like a smoking fire; on another, the hard breathing of someone angry.",
+      "refs": [
+        "Psalm 74:1"
+      ],
+      "figure": {
+        "name": "Catachresis",
+        "ref": "Psalm 80:4",
+        "words": "smolder",
+        "means": "God’s anger, spoken of as smoke"
+      },
+      "original": {
+        "note": "In Hebrew the verb is ashan, “to smoke,” and it is said of God Himself: the verse has no separate word for anger. Psalm 74:1 uses the same verb of His anger.",
+        "strong": [
+          "H6225"
+        ]
+      },
+      "evidence": "E. W. Bullinger says smoke is used here by catachresis for the heat of anger. Albert Barnes notes that the Hebrew has God smoke, a picture drawn from comparing anger with fire. Franz Delitzsch (Keil and Delitzsch) says the smoking of God’s nostrils, the hard breathing of anger, is boldly transferred to God Himself, in keeping with how the Bible speaks of His wrath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 80:4",
+          "at": "Catachresis; or, Incongruity: of two words, where the meanings are remotely akin, pp. 675-676",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/675/mode/1up",
+          "quote": "“How long wilt thou smoke against the prayer of thy people?” (margin). Used by Catachresis for the heat of anger.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 80:4",
+          "quote": "How long wilt thou be angry - Margin, as in Hebrew, wilt thou smoke. The allusion is derived from the comparison of anger with fire.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 80:4",
+          "quote": "The transferring of the smoking ... of God's nostrils = the hard breathing of anger ... to God Himself is bold, but in keeping with the spirit of the Biblical view of the wrath of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -34069,6 +34416,50 @@
           "on": "Psalm 144:11",
           "quote": "Here he repeats his prayer and plea, ... His persecutors were still of the same character, false and perfidious",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-144-15-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Psalm 144:15",
+      "strength": "widely agreed",
+      "short": "Blessed with plenty? Rather, blessed with God",
+      "about": "After picturing thriving children, full storehouses, great flocks and peace, the psalm calls such a people blessed. The next words can be read as correcting that with something better: the true happiness is to have the LORD as God, even without plenty.",
+      "refs": [
+        "Psalm 144:12-14"
+      ],
+      "figure": {
+        "name": "Epanorthosis",
+        "ref": "Psalm 144:15",
+        "words": "blessed are the people whose God is the LORD",
+        "means": "the better answer: true happiness is to have the LORD as God"
+      },
+      "evidence": "Matthew Poole calls the closing words a correction of the last sentence: plenty is very desirable, but Israel’s true and chief happiness is that God is theirs by covenant. Matthew Henry says the psalmist begins as most do, calling those who prosper happy, but immediately corrects himself. Joseph Benson says he corrects the former clause by adding that the people whose God is the Lord are happy.",
+      "limit": "The first line is not taken back: plenty and peace are good to have, but they are not the chief happiness. The second line can also be read as naming where these blessings come from: the LORD, who is their God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Psalm 144:15",
+          "quote": "This is a correction of the last sentence. This is a very desirable estate; but the true and chief happiness of our Israel doth not consist in these things, which are common to others with us, but in this peculiar privilege, that the true and blessed God is our God by covenant and special relation.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/144.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 144:9-15",
+          "quote": "The psalmist began to say, as most do, Happy are the people that are in such a case; those are blessed that prosper in the world. But he immediately corrects himself: Yea, rather, happy are the people whose God is the Lord, who have his favour, and love, and grace, according to the tenour of the covenant, though they have not abundance of this world's goods.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 144:15",
+          "quote": "Hence the psalmist corrects the former clause of the verse by adding, Happy is that people whose God is the Lord As if he had said, It is desirable to have temporal prosperity, but the true and chief happiness of God's people doth not consist therein ... but in this peculiar privilege, that the living, true, and blessed God is their God by covenant and special relation",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

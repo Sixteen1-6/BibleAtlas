@@ -1488,6 +1488,36 @@
       ]
     },
     {
+      "id": "judges-9-15-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Judges 9:15",
+      "strength": "some interpreters",
+      "short": "“Fire” from a thornbush that fire soon burns up",
+      "about": "The thornbush threatens fire that will burn up cedars. This can be read as a strained use of words: a low thornbush cannot burn up others, for the smallest fire soon turns it to ash. The thornbush is Abimelech (verse 20), and its fire may stand for the ruin and bloodshed of his reign.",
+      "refs": [
+        "Judges 9:20"
+      ],
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Judges 9:15",
+        "words": "fire come out of the thornbush",
+        "means": "a strained picture of fire, which may stand for the desolation and blood of Abimelech's reign"
+      },
+      "evidence": "Adam Clarke calls the words a strong catachresis: the bramble is so far from being able to consume others that the smallest fire reduces it to ashes. He says Abimelech was the bramble and the cedars were the nobles and people of Israel, and that desolation and blood would mark the whole of his reign.",
+      "limit": "The picture can also be taken as a fitting one, since even a worthless thornbush can kindle a blaze that burns tall cedars to the ground.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 9:15",
+          "quote": "Let fire come out of the bramble - A strong catachresis. The bramble was ... so far from being able to consume others, that the smallest fire will reduce it to ashes ... Abimelech was the bramble; and the cedars of Lebanon, all the nobles and people of Israel. ... If, therefore, they took him for their king, they might rest assured that desolation and blood would mark the whole of his reign.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-9-15-irony",
       "kind": "figure",
       "form": "irony",
@@ -1602,6 +1632,57 @@
           "on": "Judges 9:24",
           "quote": "The introduction of לשׂוּם, however, brings an anakolouthon into the construction, since the transitive שׂוּם presupposes Elohim as the subject and דּמם as the object, whereas the parallel חמס is the subject to the intransitive לבוא: that the wickedness might come, and that God might lay the blood not only upon Abimelech, the author of the crime, but also upon the lords of Shechem",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-9-28-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Judges 9:28",
+      "strength": "widely agreed",
+      "short": "“Who is Abimelech”: a sneer, not a real question",
+      "about": "Gaal asks the people of Shechem, “Who is Abimelech, and who is Shechem, that we should serve him?” The question does not ask for facts. It scorns Abimelech as a man not worth serving. Gaal then holds it against him that he is the son of Jerubbaal, who had torn down Baal's altar.",
+      "refs": [
+        "Judges 6:32"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Judges 9:28",
+        "words": "Who is Abimelech",
+        "means": "a scornful question: Abimelech is contemptible and unworthy to rule them"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says “who is” must express disparagement and contempt both times. F. W. Farrar (Ellicott's Commentary) calls the question obviously contemptuous. Matthew Henry says Gaal speaks scornfully of Abimelech and of his father. Joseph Benson explains it: what is he but a man every way unworthy to govern you?",
+      "limit": "“Who is Shechem” is read in different ways: as scorn for the city too, or as a second, disdainful name for Abimelech himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:28-29",
+          "quote": "מי (who is?) in this double question cannot possibly be used in two different and altogether opposite senses ... but that in both instances it must be expressive of disparagement and contempt ... Abimelech was regarded by him as contemptible ... because he was a son of Jerubbaal, a son of the man who destroyed the altar of Baal",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 9:28",
+          "quote": "This is obviously contemptuous, like “Who is David? and who is the son of Jesse?” in 1Sa 25:10 ... the Baal-fighter’s son has no claim on Baal-worshippers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 9:22-49",
+          "quote": "They loved to hear that impudent upstart speak scornfully, (1.) Of Abimelech, though calling him in disdain Shechem, or a Shechemite, he reflected upon their own city. (2.) Of his good father likewise, Gideon: Is not he the son of Jerubbaal?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 9:28",
+          "quote": "What is he but a base-born person, a cruel tyrant, and one every way unworthy to govern you? ... Of Jerubbaal Of Gideon, a person famous only by his fierceness against that Baal which you justly honour and reverence, whose altar he overthrew",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1956,6 +2037,63 @@
           "source": "ellicott",
           "on": "Judges 11:34",
           "quote": "The “beside her” is, literally, beside him; but this is only ... a Hebrew idiom, which is also found in Zec 8:10 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-12-4-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Judges 12:4",
+      "strength": "widely agreed",
+      "short": "“Fugitives”: Ephraim's scornful name for Gilead",
+      "about": "The men of Ephraim call the Gileadites “fugitives in Ephraim.” It is an insult: it treats them as runaways, the outcasts of their own people. The verse gives it as the reason Gilead struck Ephraim down. In the next verse it is Ephraim's men who are the fugitives.",
+      "refs": [
+        "Judges 12:5"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Judges 12:4",
+        "words": "fugitives",
+        "means": "runaways and outcasts, the refuse of their own people"
+      },
+      "original": {
+        "note": "In Hebrew the word for “fugitives” is palit, the same word used in the next verse for the men of Ephraim who fled.",
+        "strong": [
+          "H6412"
+        ]
+      },
+      "evidence": "Matthew Henry says it was said in scorn, and that the same Hebrew word is then used of Ephraim's men who fled. Robert Jamieson (Jamieson, Fausset and Brown) speaks of insulting sneers that they were outcasts. C. F. Keil (Keil and Delitzsch) calls it a contemptuous speech, though the words are obscure. Joseph Benson calls it a contemptuous expression, meant to provoke.",
+      "limit": "The wording is hard and its meaning not certain. The words can also be read as Gilead's own, said of Ephraim's fugitives.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 12:1-7",
+          "quote": "They said in scorn, \"You Gileadites that dwell here on the other side Jordan are but fugitives of Ephraim, the scum and dregs of the tribes of Joseph ... in the Hebrew the same word ... is used of the Ephraimites that escaped, or that fled, which they had used in scorn of the Gileadites, calling them fugitives.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Judges 12:4",
+          "quote": "The remonstrances of Jephthah, though reasonable and temperate, were not only ineffectual, but followed by insulting sneers that the Gileadites were reckoned both by the western Manassites and Ephraimites as outcasts--the scum and refuse of their common stock.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 12:4",
+          "quote": "The meaning of these obscure words is probably the following: Ye Gileadites are a mob gathered together from Ephraimites that have run away ... This contemptuous speech did not apply to the tribes of Reuben and Gad as such, but simply to the warriors whom Jephthah had gathered together out of Gilead.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 12:4",
+          "quote": "Ye Gileadites are fugitives of Ephraim A contemptuous expression, designed to provoke and kindle wrath. ... These they opprobriously call fugitives , that is, such as had deserted their brethren of Ephraim and Manasseh, planted themselves beyond Jordan, at a distance from their brethren",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }

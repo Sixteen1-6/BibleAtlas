@@ -5878,6 +5878,49 @@
       ]
     },
     {
+      "id": "proverbs-18-9-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Proverbs 18:9-19",
+      "strength": "some interpreters",
+      "short": "“Brother” can be read as framing these sayings",
+      "about": "The sayings in verses 8 to 19 can be read as one group, with the word brother near its start and again at its close. Verse 9 calls the man who is slothful in his work a brother to the one who destroys; verse 19 says an offended brother is harder to win than a fortified city.",
+      "lines": [
+        {
+          "ref": "Proverbs 18:9",
+          "words": "is brother to him who destroys.",
+          "key": "brother"
+        },
+        {
+          "ref": "Proverbs 18:19",
+          "words": "An offended brother is harder to win than a fortified city,",
+          "key": "brother"
+        }
+      ],
+      "refs": [
+        "Proverbs 18:8",
+        "Proverbs 18:20-24"
+      ],
+      "original": {
+        "note": "In Hebrew both verses have the same word, ach, brother.",
+        "strong": [
+          "H0251"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says that the series of proverbs which began with the one on the flatterer closes with verse 19, and that the catchword ach, brother, which occurred at its commencement in the second line of verse 9, is repeated at its close and also serves as a landmark of the group that follows, verses 20 to 24.",
+      "limit": "The group is counted from verse 8, on the gossip, so the word stands in its second saying, not its first. On this reading the word also marks the group that follows, verses 20 to 24. That these sayings make one group is a reading of how the proverbs are arranged.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 18:9-19",
+          "quote": "With Pro 18:19 , the series of proverbs which began with that of the flatterer closes. The catchword אח, which occurred at its commencement, 9b, is repeated at its close, and serves also as a landmark of the group following Pro 18:20-24 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-18-15-same",
       "kind": "parallelism",
       "form": "same",
@@ -7609,6 +7652,47 @@
       ]
     },
     {
+      "id": "proverbs-25-19-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Proverbs 25:19",
+      "refs": [
+        "Proverbs 25:14",
+        "Proverbs 25:18"
+      ],
+      "strength": "some interpreters",
+      "short": "The broken tooth is put first, the trust after it",
+      "about": "Trust in a faithless man fails in time of trouble like a broken tooth or an unsteady foot. The Hebrew, like the English here, names the tooth and the foot first and the trust only after them. That order may give the saying its emphasis: such trust is useless when it is needed.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Proverbs 25:19",
+        "words": "a broken tooth or a foot out of joint",
+        "means": "the useless tooth and foot, named before the trust they picture, for emphasis"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with the broken tooth (shen roah) and the unsteady foot (regel muadet); the word for trust (mivtach) comes only after them.",
+        "strong": [
+          "H8127",
+          "H7465",
+          "H7272",
+          "H4571",
+          "H4009"
+        ]
+      },
+      "evidence": "E. H. Plumptre (Barnes' Notes) says the stress lies on the uselessness of the tooth and the foot, and that the King James Version loses the emphasis and point of the Hebrew by inverting its order, in which the broken tooth and the foot come before the confidence.",
+      "limit": "Other sayings in this chapter, such as verses 14 and 18, put the picture first in the same way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Proverbs 25:19",
+          "quote": "Stress is to be laid on the uselessness of the \"broken tooth\" and the \"foot out of joint,\" or tottering, rather than on the pain connected with them. The King James Version loses the emphasis and point of the Hebrew by inverting the original order, which is \"a broken ... joint is confidence\" etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "proverbs-25-22-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -9019,6 +9103,36 @@
           "source": "barnes",
           "on": "Proverbs 30:18",
           "quote": "Another enigma. The four things of Pro 30:16 agreed in the common point of insatiableness; the four now mentioned agree in this, that they leave no trace behind them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-30-20-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Proverbs 30:20",
+      "refs": [
+        "Proverbs 30:18-19"
+      ],
+      "strength": "some interpreters",
+      "short": "An adulteress may show what the fourth way means",
+      "about": "Verse 19 ends its list of puzzling ways with “the way of a man with a maiden.” This verse can be read as explaining that line by a strong example: an adulteress wipes her mouth and denies any wrong, as if her sin had left no trace.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Proverbs 30:20",
+        "words": "the way of an adulteress",
+        "means": "a strong example of what the fourth way in verse 19 means: sins of the flesh that leave no trace"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) concludes that verse 20 explains what is meant by the way of a man with a maid, by a strong example of how sins of the flesh leave no track in their consequences.",
+      "limit": "Verse 20 can also be read as a saying of its own, and “the way of a man with a maiden” as the wonder of love, not as sin. The verses do not say outright what the four ways have in common; that they leave no trace is a reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 30:20",
+          "quote": "One has therefore to suppose that Pro 30:20 explains what is meant by \"the way of a man with a maid\" by a strong example ... for the tracklessness of sins of the flesh in their consequences.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
