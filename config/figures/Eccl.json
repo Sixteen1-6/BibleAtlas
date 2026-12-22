@@ -836,6 +836,41 @@
       ]
     },
     {
+      "id": "ecclesiastes-7-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ecclesiastes 7:12",
+      "strength": "some interpreters",
+      "short": "Wisdom shelters “like money”: a link left unsaid",
+      "about": "Wisdom is called a shelter, “like money.” The Hebrew only sets two phrases side by side, in the shade of wisdom and in the shade of money. The link left out can be filled in this way: to be in wisdom's shade is the same as to be in money's, since each shields a person from the ills of life.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Ecclesiastes 7:12",
+        "words": "like",
+        "means": "the link is left out and can be understood: to be in the shade of wisdom is the same as to be in the shade of money"
+      },
+      "original": {
+        "note": "In Hebrew the line runs, word for word, in the shade of wisdom, in the shade of money. “Shade” is the word behind “shelter,” and no word for “like” or “is” stands there.",
+        "strong": [
+          "H6738",
+          "H2451",
+          "H3701"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) gives the Hebrew literally and puts in brackets the words it leaves out: to be in, or under, the shadow of wisdom is the same as to be in the shadow of money. He adds that wisdom shields one from the ills of life no less than money does.",
+      "limit": "The words that fill the gap are supplied from the sense, and this is one way to fill it. The verse goes on to say what wisdom does beyond giving shelter: it “preserves the life of its owner.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Ecclesiastes 7:12",
+          "quote": "Literally, (To be) in (that is, under) the shadow ( Isa 30:2 ) of wisdom (is the same as to be) in (under) the shadow of money; wisdom no less shields one from the ills of life than money does.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-7-17-question",
       "kind": "figure",
       "form": "question",
@@ -945,6 +980,49 @@
           "quote": "“A man’s wisdom maketh his face to shine (  i.e. , the man himself), and his hardness is changed.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-8-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ecclesiastes 8:2",
+      "strength": "commonly held",
+      "short": "“I say”: the Hebrew has only “I”",
+      "about": "The verse tells the reader to keep the king's command, and adds “I say.” The Hebrew opens with the word “I” standing alone, and goes on to the command without saying what “I” does. The missing word is understood from the sense: I counsel you, or I charge you.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a verb",
+        "ref": "Ecclesiastes 8:2",
+        "words": "I say",
+        "means": "the word after “I” is left out and must be understood: I counsel you, or I charge you"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with ani, “I,” and no word for “say,” “counsel” or “charge” goes with it.",
+        "strong": [
+          "H0589"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Ellipsis, when the verb finite is wanting, and fills it out as “I counsel thee.” Matthew Henry gives “I counsel thee” and says it may as well be supplied “I charge thee,” not only as a prince but as a preacher.",
+      "limit": "The missing word is supplied from the sense, so “say,” “counsel” and “charge” are each only a way of filling the gap.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 8:2",
+          "at": "Ellipsis, When the Verb Finite is wanting, p. 29",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/29/mode/1up",
+          "quote": "“I counsel thee keep the king’s commandment.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Ecclesiastes 8:1-5",
+          "quote": "I counsel thee; it may as well be supplied, I charge thee, not only as a prince but as a preacher: he might do both",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

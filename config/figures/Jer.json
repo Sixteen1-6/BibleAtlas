@@ -907,6 +907,40 @@
       ]
     },
     {
+      "id": "jeremiah-2-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 2:25",
+      "strength": "some interpreters",
+      "short": "The people's refusal is cut short in Hebrew",
+      "about": "God says His people should have kept their feet from going bare, and they refuse to listen. In Hebrew their refusal is two bare words, “hopeless” and “no”. Nothing with the “no” says what they will not do, and an answer cut so short can be heard as all the more stubborn.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 2:25",
+        "words": "It is hopeless!",
+        "means": "a refusal cut short: in Hebrew only “hopeless” and “no”, with what they will not do left out"
+      },
+      "original": {
+        "note": "In Hebrew the answer is no'ash, hopeless, and then lo, no. No word for doing anything stands with the “no”.",
+        "strong": [
+          "H2976",
+          "H3808"
+        ]
+      },
+      "evidence": "John Calvin says the prophet speaks concisely to express more strikingly the refractory conduct of the people: he adds No, with no verb put there, and an elliptical expression is more forcible to set forth their ferocity.",
+      "limit": "This translation gives the whole refusal as “It is hopeless!” and does not print the “no” by itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jeremiah 2:25",
+          "quote": "The Prophet speaks concisely in order to express more strikingly the refractory conduct of the people. ... and then he adds, No. There is no verb put here; but an elliptical expression, as I have said, is more forcible to set forth the ferocity of the people.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-2-27-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1399,6 +1433,40 @@
       ]
     },
     {
+      "id": "jeremiah-3-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 3:16",
+      "strength": "some interpreters",
+      "short": "The ark's name can be read as an unfinished cry",
+      "about": "God promises a day when His people will no longer discuss the ark of the covenant. In Hebrew the line can also be read as a cry they will no longer utter, “the ark of the covenant of the LORD”, with what they would say about the ark left out for effect.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 3:16",
+        "words": "the ark of the covenant of the LORD",
+        "means": "on one reading, a cry about the ark, with what the people would say of it left unsaid"
+      },
+      "original": {
+        "note": "In Hebrew the line says that they will not say again, ark of the covenant of the LORD. No word for “about” stands before the ark, and what they would say of it is not given.",
+        "strong": [
+          "H0559",
+          "H0727"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes the words as the substance of what is said, with the predicate omitted for rhetorical effect, so that they are an exclamation. He gives another scholar's way of filling it out: it is the aim of all our wishes, the object of our longing.",
+      "limit": "This is one reading of the line. This translation takes it as saying that they will no longer discuss the ark.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 3:16",
+          "quote": "They must be taken as the substance of what is said, the predicate being omitted for rhetorical effect, so that the words are to be taken as an exclamation. Hgstb. supplies: It is the aim of all our wishes, the object of our longing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-3-19-type",
       "kind": "figure",
       "form": "type",
@@ -1429,6 +1497,43 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "jeremiah-3-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 3:20",
+      "strength": "some interpreters",
+      "short": "The comparison to a wife leaves out its “as”",
+      "about": "God compares Israel's unfaithfulness to a wife who betrays her husband. In Hebrew the comparing word “as” is left out. The line only says that a woman betrays her husband, and the next line answers: “so you have betrayed Me, O house of Israel”.",
+      "refs": [
+        "Isaiah 55:9"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 3:20",
+        "words": "as",
+        "means": "the comparing word is left out: in Hebrew only that a woman betrays her husband, and then “so”"
+      },
+      "original": {
+        "note": "In Hebrew no word for “as” stands before the word for betray (bagad), though “so” (ken) opens the next line. Isaiah 55:9 is worded the same way.",
+        "strong": [
+          "H0898",
+          "H3651"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that Israel fell away from its God like a faithless wife from her husband, and that the particle of comparison is omitted before the verb, as in Isaiah 55:9.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 3:20",
+          "quote": "Like a faithless wife from her husband, Israel fell away from its God. The particle of comparison כּאשׁר is omitted before the verb, as in Isa 55:9",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation fills in “as”, both here and in Isaiah 55:9. The Hebrew of each verse has only “so”."
     },
     {
       "id": "jeremiah-3-23-metonymy",
@@ -3288,6 +3393,73 @@
       ]
     },
     {
+      "id": "jeremiah-6-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 6:16",
+      "strength": "some interpreters",
+      "short": "The people's refusal leaves out “in it”",
+      "about": "God tells His people to ask for the good way and walk in it. In Hebrew their answer is only that they will not walk. The words “in it” are left out, and the good way can be understood from what God has just said.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 6:16",
+        "words": "We will not walk in it",
+        "means": "“in it” is left out: the Hebrew has only that they will not walk, and the good way is understood"
+      },
+      "original": {
+        "note": "In Hebrew the answer is two words: lo, not, and nelekh, we will walk. God's call to walk just before does have the word for “in it”; their answer does not.",
+        "strong": [
+          "H3808",
+          "H1980"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) translates the answer as We will not go, and says that we may supply from the context: on the way of good.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 6:16",
+          "quote": "To \"we will not go,\" we may supply from the context: on the way of good.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation fills the gap with “in it”, which the people's answer does not have in Hebrew."
+    },
+    {
+      "id": "jeremiah-6-17-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 6:17",
+      "strength": "some interpreters",
+      "short": "God's call to listen comes without “and said”",
+      "about": "God says He set watchmen over His people, and then comes the call to listen for the ram's horn. In Hebrew no word says who is speaking. The call can be read as God's own words, with “and said” left to be understood, as it is filled in here.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 6:17",
+        "words": "and said",
+        "means": "the words that bring in the speaker are left out: “and I said”, with God speaking"
+      },
+      "original": {
+        "note": "In Hebrew the word for watchmen is followed at once by the call to listen, with no word for saying between them. The people's answer does open with “and they said”.",
+        "strong": [
+          "H6822",
+          "H7181"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the call to hearken is not the words of the watchmen, for it is they who blow the trumpet, but the words of God, so that we have to supply, and I said.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 6:17",
+          "quote": "\"Hearken to the sound,\" etc., are not the words of the watchmen (prophets), for it is they who blow the trumpet, but the words of God; so that we have to supply, \"and I said.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-6-18-apostrophe",
       "kind": "figure",
       "form": "apostrophe",
@@ -4116,6 +4288,40 @@
       ]
     },
     {
+      "id": "jeremiah-9-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 9:12",
+      "strength": "some interpreters",
+      "short": "“To whom”: a second “who?” may be left unsaid",
+      "about": "Jeremiah asks who is wise enough to understand the land's ruin, and to whom the LORD has spoken. The Hebrew has its “who?” only once, at the start. It can be carried on in thought to the second question: and who is the man to whom God has spoken? Both can be read as saying that no such man is found.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Jeremiah 9:12",
+        "words": "To whom",
+        "means": "“who?”, said once at the start, is understood again: and who is he to whom the LORD has spoken"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “who?”, mi, stands only at the start of the verse. The second question opens with “and whom”, and no new “who?” comes before it.",
+        "strong": [
+          "H4310",
+          "H0834"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the second clause depends on the Hebrew word for who, which is to be repeated in thought, so that it asks who he is that the mouth of the LORD has spoken to. He says such wisdom and spiritual light is not found in the people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 9:12",
+          "quote": "But such wisdom and such spiritual enlightenment is not found in the infatuated people. ... The second clause, \"and to whom,\" etc., is dependent on the מי, which is to be repeated in thought: and who is he that, etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation adds no second “who?”. It makes a new question that begins “To whom”."
+    },
+    {
       "id": "jeremiah-9-18-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -4141,6 +4347,77 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "jeremiah-9-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 9:19",
+      "strength": "some interpreters",
+      "short": "“How devastated we are”: “saying” may be understood",
+      "about": "A sound of wailing is heard from Zion, and the words of the wail follow at once: how devastated the people are, and how great their shame. The Hebrew goes straight from the sound to the words. A word such as “saying” can be understood between them.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a verb",
+        "ref": "Jeremiah 9:19",
+        "words": "How devastated we are",
+        "means": "the words of the wailing; “saying” is left out before them and can be understood"
+      },
+      "original": {
+        "note": "In Hebrew, the first word of the wail, ekh, “how”, comes right after “from Zion”, with no word for “saying” between them.",
+        "strong": [
+          "H6726",
+          "H0349"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when the verb finite is wanting. He fills the gap in brackets with the word saying, set between the voice of wailing heard out of Zion and the cry itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jeremiah 9:19",
+          "at": "Ellipsis, When the Verb Finite is wanting, pp. 34-35",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/34/mode/1up",
+          "quote": "“For a voice of wailing is heard out of Zion, [ saying ], How are we spoiled!”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation does not fill the gap. It has only a colon and quotation marks before the cry."
+    },
+    {
+      "id": "jeremiah-9-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 9:20",
+      "strength": "some interpreters",
+      "short": "“one another to lament”: “teach” is said only once",
+      "about": "The women are told to teach their daughters to wail, and one another to lament. The Hebrew says “teach” only once, of the daughters. In the last words it is left out, and can be supplied from the words before: each woman is to teach her neighbor a lament.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Jeremiah 9:20",
+        "words": "one another to lament",
+        "means": "“teach” is left out here and is supplied from the words before: teach one another to lament"
+      },
+      "original": {
+        "note": "In Hebrew, the last words name only a woman, her neighbor and a lament. The word for “teach”, lamad, stands only in the words before them, about the daughters.",
+        "strong": [
+          "H3925",
+          "H7468"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that in the last clause the verb for teaching is to be supplied from what comes before it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 9:20",
+          "quote": "In the last clause the verb \"teach\" is to be supplied from the preceding context.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation leaves the gap as it is: it too says “teach” only once."
     },
     {
       "id": "jeremiah-9-21-prosopopoeia",
@@ -4300,6 +4577,43 @@
           "on": "Jeremiah 9:25",
           "quote": "Better, I will punish all those that are circumcised in uncircumcision — all, i.e., who have the outward sign, but not the inward purity of which it was the symbol.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-10-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 10:3",
+      "strength": "some interpreters",
+      "short": "“a tree”: “the god” may be left unsaid",
+      "about": "The nations' customs are worthless: they cut down a tree and a craftsman shapes it. On one reading, the Hebrew speaks of wood that someone has cut from the forest, and leaves unsaid what is wood: their god. The customs are then worthless because the god is worthless.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Jeremiah 10:3",
+        "words": "a tree",
+        "means": "on one reading, “wood”, with “it is”, meaning the god, left unsaid: the god is wood cut from the forest"
+      },
+      "refs": [
+        "Jeremiah 8:19"
+      ],
+      "original": {
+        "note": "In Hebrew, the word etz means both “tree” and “wood”, and the line does not name the god. On this reading it is understood from a word just before, hevel, “worthless”, which in the plural is used for false gods, as in Jeremiah 8:19.",
+        "strong": [
+          "H6086",
+          "H1892"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) reads the line as saying that it, the god, is wood which one has hewn out of the forest. He says this part of the sentence is omitted and must be supplied from the Hebrew word for vanity, used in the plural for the false gods, and that the vanity of the customs is proved by the vanity of the gods.",
+      "limit": "The line can also be read with nothing left out, as in the BSB: people cut down a tree from the forest.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 10:3",
+          "quote": "The vanity of the religious ordinances of the heathen is proved by the vanity of their gods. \"For wood, which one has hewn out of the forest,\" sc. it is, viz., the god. The predicate is omitted, and must be supplied from הבל, a word which is in the plural used directly for the false gods",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4724,6 +5038,50 @@
           "retrieved": "2026-11-14"
         }
       ]
+    },
+    {
+      "id": "jeremiah-11-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 11:19",
+      "strength": "commonly held",
+      "short": "“Let us destroy”: no “saying” before the plot",
+      "about": "Jeremiah did not know that people had plotted against him. Then come the plotters' own words: “Let us destroy the tree with its fruit”. The Hebrew quotes them directly, with no word for “saying” before them. Such a word can be understood there.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a verb",
+        "ref": "Jeremiah 11:19",
+        "words": "Let us destroy",
+        "means": "the plotters' own words; “saying” is left out before them and can be understood"
+      },
+      "original": {
+        "note": "In Hebrew, the plotters' first word, “let us destroy”, comes right after the word for their plans, with no lemor, “saying”, between them.",
+        "strong": [
+          "H4284",
+          "H7843"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when the verb finite is wanting, among places where the verb to say is omitted in the original, and gives saying as the word supplied. C. F. Keil (Keil and Delitzsch) says the designs against Jeremiah are quoted directly, without the Hebrew word for saying.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jeremiah 11:19",
+          "at": "Ellipsis, When the Verb Finite is wanting, pp. 34-35",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/34/mode/1up",
+          "quote": "The Verb “to say” This is frequently omitted in the original, but is generally supplied in italics in the A.V. ... Jer 11:19 . -“I knew not that they had devised devices against me, saying .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 11:19",
+          "quote": "In like manner Jeremiah had no suspicion that his countrymen were harbouring evil designs against him. These designs are quoted directly without לאמר.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation does not fill the gap. It has only a colon and quotation marks before the plotters' words."
     },
     {
       "id": "jeremiah-11-23-synecdoche",
@@ -5782,6 +6140,43 @@
       ]
     },
     {
+      "id": "jeremiah-14-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 14:8",
+      "strength": "some interpreters",
+      "short": "“stays but a night”: “his tent” may be left unsaid",
+      "about": "Jeremiah asks why God seems like a traveler who stays but a night. On one reading, the Hebrew word means “stretches out”, and what the traveler stretches out is left unsaid: his tent. God then seems like a stranger who sets up a tent in the land only to spend the night.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Jeremiah 14:8",
+        "words": "stays",
+        "means": "on one reading, “stretches out”, with “his tent” left unsaid: he sets up his tent for the night"
+      },
+      "refs": [
+        "Genesis 12:8",
+        "Jeremiah 14:9"
+      ],
+      "original": {
+        "note": "In Hebrew, the word is natah, which can mean “stretch out” or “turn aside”. In Genesis 12:8 the same word is used of Abram's tent, and there the tent is named. Here no tent is named.",
+        "strong": [
+          "H5186"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says God seems a stranger who sets up His tent in the land only to spend the night. He says the ancient expositors take the Hebrew word elliptically, as in Genesis 12:8, of one who stretches out his tent to pass the night, and he abides by that reading.",
+      "limit": "The BSB has “stays” and names no tent. The word can also be read as turning aside from the road for the night, with nothing left out. The verse tells how God seemed in the drought; the next verse says that He is among His people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 14:8",
+          "quote": "He seems a stranger passing through the land, who sets up His tent there only to spend the night ... The ancient expositors take נטה elliptically, as in Gen 12:8 : that stretches out His tent to pass the night. ... We therefore abide by the old interpretation, since \"swerve from the way\" has here no suitable meaning.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-14-16-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -6284,6 +6679,59 @@
           "quote": "But the prohibition to marry was full of meaning; it was to shew that the people were wholly given up to destruction. ... he received this command in a vision; and though he might not have been unmarried, he might still have proclaimed this prophecy ... his celibacy might have been intended to be, as it were, a living representation, in order to produce an effect on the Jews.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-16-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 16:7",
+      "strength": "widely agreed",
+      "short": "“No food”: the Hebrew leaves out the word “bread”",
+      "about": "In the coming judgment no one will offer food to comfort those who mourn. The Hebrew says only that people will not “break” for them, and leaves out what is broken. The word to be understood is bread, broken for people in mourning.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the object, after the verb",
+        "ref": "Jeremiah 16:7",
+        "words": "food",
+        "means": "bread; the Hebrew says only “break”, and the word “bread” is left out and must be understood"
+      },
+      "refs": [
+        "Isaiah 58:7"
+      ],
+      "original": {
+        "note": "In Hebrew, the word is paras, “break”, with no word for bread after it. In Isaiah 58:7 the same word is used of sharing bread with the hungry, and there the bread is named.",
+        "strong": [
+          "H6536"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, the omission of the object or accusative after the verb, and fills it out as breaking bread for them in mourning. A. R. Fausset (Jamieson, Fausset and Brown) says bread, eaten at the funeral feast, is to be supplied. C. F. Keil (Keil and Delitzsch) supplies the bread, as in Isaiah 58:7, and speaks of bread and wine sent to the relatives of the dead.",
+      "limit": "The BSB fills the gap with “food”. The bread is read both as eaten at a funeral meal and as sent to the house of the mourners.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jeremiah 16:7",
+          "at": "Ellipsis, The Omission of the Object or Accusative, etc., after the verb, pp. 11-12",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/11/mode/1up",
+          "quote": "The word tear is פָּרַס (paras ) to break, cleave, divide . So that the Ellipsis will be, “Neither shall men break [ bread ] for them in mourning”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Jeremiah 16:7",
+          "quote": "tear themselves--rather, \"break bread,\" namely, that eaten at the funeral-feast ( Deu 26:14 ; Job 42:11 ; Eze 24:17 ; Hos 9:4 ). \"Bread\" is to be supplied, as in Lam 4:4",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 16:7",
+          "quote": "פּרס, as in Isa 58:7 , for פּרשׂ, Lam 4:4 , break, sc. the bread (cf. Isa. l.c.) for mourning ... The words refer to the custom of sending bread and wine for refreshment into the house of the surviving relatives of one dead, to comfort them in their sorrow",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7053,6 +7501,43 @@
       ]
     },
     {
+      "id": "jeremiah-18-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 18:15",
+      "strength": "some interpreters",
+      "short": "“leaving”: a word the Hebrew may leave unsaid",
+      "about": "God says His people stumble in their ways, leaving the ancient roads. The Hebrew has no word for “leaving” before the ancient roads. On one reading such a word is left out and must be understood: they were made to stumble so that they forsook the old paths.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word supplied from a contrary word",
+        "ref": "Jeremiah 18:15",
+        "words": "leaving",
+        "means": "a word left out in the Hebrew, to be understood on this reading: so that they forsake the ancient paths"
+      },
+      "original": {
+        "note": "In Hebrew, “in their ways” is followed at once by the words for “paths” and “of old”, with no word for leaving or forsaking between them.",
+        "strong": [
+          "H7635",
+          "H5769"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is to be supplied from a contrary word. He fills the gap in brackets, so that they forsake, before the ancient paths.",
+      "limit": "The BSB fills the gap with “leaving”. The line can also be read with nothing left out: the ancient roads are then another name for the ways in which the people stumbled.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jeremiah 18:15",
+          "at": "Ellipsis, Where the omitted word is to be supplied from a contrary word, p. 60",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/60/mode/1up",
+          "quote": "they have caused them to stumble in their ways [ so that they forsake ] the ancient paths",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-18-19-apostrophe",
       "kind": "figure",
       "form": "apostrophe",
@@ -7136,6 +7621,57 @@
           "on": "Jeremiah 18:20",
           "quote": "In the particulars here specified, Jeremiah was a type of Jesus Christ ( Psa 109:4-5 ; Joh 15:25 ). ... So Jesus Christ, the antitype of previous partial intercessors ( Isa 59:16 ).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-19-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 19:1",
+      "strength": "widely agreed",
+      "short": "The Hebrew has no word for “Take” here",
+      "about": "The LORD tells Jeremiah to buy a clay jar and to take some of the elders and leading priests. The Hebrew has no word for “Take” here: it goes straight from buying the jar to the elders, and the reader understands the second command. The BSB fills it in.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 19:1",
+        "words": "Take",
+        "means": "the word take, which the Hebrew leaves out and the reader must understand before the elders",
+        "part": "Of the verb"
+      },
+      "original": {
+        "note": "In Hebrew the command runs: go and buy a potter’s clay jar, and some of the elders of the people. No word for take stands before the elders.",
+        "strong": [
+          "H7069",
+          "H2205"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when the verb finite is wanting. C. F. Keil (Keil and Delitzsch) says a verb seems wanting before the elders; he would not assume a gap in the text, but lets buy reach on to them: buy a jar and (take) certain of the elders. E. H. Plumptre (Ellicott's Commentary) says take is not in the Hebrew, but some such verb has to be supplied, or go carried on.",
+      "limit": "The gap is filled in different ways: with a word such as take, or by letting the word for buy, or the word for go, carry on into the second half.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jeremiah 19:1",
+          "at": "Ellipsis: The Omission of Verbs and Participles, When the Verb Finite is wanting, p. 29",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/29/mode/1up",
+          "quote": "When the Verb Finite is wanting ... Jer 19:1. “Go and get ... a potter’s earthen vessel and take of the elders of the people, &c.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 19:1",
+          "quote": "Before \"of the elders of the people\" a verb seems to be awanting, for which cause many supply ולקחתּ ... rightly so far as sense is concerned; but we are hardly entitled to assume a lacuna in the text. ... the verb \"buy\" being also joined in zeugma with \"of the elders:\" buy a jar and (take) certain of the elders",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Jeremiah 19:1",
+          "quote": "The word “take” is not in the Hebrew, but either some such verb has to be supplied. or the verb “go” has to be carried on, “Let the ancients... go with thee.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7336,6 +7872,41 @@
           "quote": "there is no doubt but that his language is ironical ... He assumes the character of his enemies, who boasted that he presumptuously prophesied of the calamity and ruin of the city, as no such thing would take place ... He then says that he was deceived, not that he thought so ... it was that the Jews might know that they vomited forth reproaches, not against a mortal man, but against God himself",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-20-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 20:9",
+      "strength": "some interpreters",
+      "short": "In Hebrew, what burns inside him is not named",
+      "about": "Jeremiah thinks of speaking no more in God’s name, but “His message becomes a fire burning in my heart”. The Hebrew does not name what burns; it says only that something was in his heart like a burning fire. It can be read as the word of the LORD, which he is holding back.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 20:9",
+        "words": "His message",
+        "means": "what burns is not named in Hebrew; it can be understood as the word of the LORD, held back by Jeremiah"
+      },
+      "original": {
+        "note": "In Hebrew the line runs: and it was in my heart like a burning fire. No word for “His message” stands there.",
+        "strong": [
+          "H1961",
+          "H3820",
+          "H0784"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says of the words it was within him as burning fire that the subject is not expressed, but is the word of the LORD which is held back.",
+      "limit": "The BSB fills the gap with “His message”. The line can also be read as saying that there was something like a burning fire in his heart, with nothing left unnamed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 20:9",
+          "quote": "but it was within him as burning fire. The subject is not expressed, but is ... the word of Jahveh which is held back.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7602,6 +8173,54 @@
           "quote": "“Execute ye judgment and righteousness ”: i.e. , execute ye judgment, yea-and righteous judgment too.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-22-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 22:6",
+      "strength": "widely agreed",
+      "short": "God’s oath leaves its second half unsaid",
+      "about": "The LORD tells the house of Judah’s king that He “will surely turn you into a desert”. In Hebrew this is an oath with only its first half spoken: if I do not make you a desert. What should follow if He did not do it is left unsaid, and the words mean that He certainly will.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 22:6",
+        "words": "surely",
+        "means": "an oath whose end is left unsaid: if I do not do this, then words such as let Me not be believed again"
+      },
+      "original": {
+        "note": "In Hebrew the words run: if I do not make you a desert. The word if (im) opens the oath, and its other half is not given.",
+        "strong": [
+          "H0518",
+          "H3808"
+        ]
+      },
+      "evidence": "John Calvin says God makes an oath here in a shortened way of speaking, where a curse on Himself is to be understood, and gives three ways to word it. R. Payne Smith (Barnes’ Notes) says it is literally if not, the form of an oath with the curse left out. A. R. Fausset (Jamieson, Fausset and Brown) calls it a formula of swearing to express certainty, and supplies believe Me not ever after.",
+      "limit": "The BSB gives the sense in plain words with “surely”. The unsaid half is filled in with different words, such as let Me not be believed, or let My power be thought nothing; the verse itself does not give them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jeremiah 22:6",
+          "quote": "God again makes an oath; for it is, we know, an elliptical mode of expression, when the particle אם, am, is only used, for an imprecation is to be understood, — “Let me not be thought a God;” or, “Let my power be deemed nothing;” or, “Let me not be hereafter counted true and faithful.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Jeremiah 22:6",
+          "quote": "Yet surely - literally, if not, the form of an oath with the imprecation omitted.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Jeremiah 22:6",
+          "quote": "the Hebrew is a formula of swearing to express certainly: \"If I do not make thee . . . believe Me not ever hereafter\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -8683,6 +9302,41 @@
           "quote": "It is often observed, that the Hebrew word עולם, here rendered perpetual, does not always imply eternity, or perpetuity, in a strict sense; but is sometimes taken for such a duration as had a remarkable period to conclude it. ... So here the sense of the word is to be restrained to the period of seventy years, mentioned Jer 25:11.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-25-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 25:9",
+      "strength": "some interpreters",
+      "short": "“I will send for”: in Hebrew this is left unsaid",
+      "about": "The LORD will summon the families of the north, “and I will send for My servant Nebuchadnezzar”. The Hebrew has only “and to Nebuchadnezzar” there. The word for sending, said once at the start, can be read as understood again before his name, and the change may make the king stand out.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 25:9",
+        "words": "I will send for",
+        "means": "the word send, said once at the start in Hebrew, to be understood again before Nebuchadnezzar"
+      },
+      "original": {
+        "note": "In Hebrew the words run: I am sending, and I will take all the families of the north, declares the LORD, and to Nebuchadnezzar. The word for send is not said again.",
+        "strong": [
+          "H7971",
+          "H0413",
+          "H5019"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words and to Nebuchadnezzar cannot be joined with take, but must depend on send, which is again repeated in thought. He adds that this very change in the wording gives prominence to Nebuchadnezzar.",
+      "limit": "The BSB fills the gap with “I will send for”. Some Hebrew copies have “and Nebuchadnezzar” in place of “and to Nebuchadnezzar”, which leaves no gap to fill; scholars differ on the wording.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 25:9",
+          "quote": "ואל נבוך cannot be joined with \"and take,\" but must depend from שׁלח in such a way that that verb is again repeated in thought. ... There is prominence given to Nebuchadnezzar by the very change of the construction, another \"send\" requiring to be repeated before \"to Nebuchadrezzar.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -10280,6 +10934,41 @@
       ]
     },
     {
+      "id": "jeremiah-31-24-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 31:24",
+      "strength": "some interpreters",
+      "short": "In Hebrew, “those who” may be left unsaid",
+      "about": "Judah will live in the land again, “the farmers and those who move with the flocks”. The Hebrew says only: farmers, and they move with the flock. It can be filled out with the words those who, so that farmers and herders are both named, each at peace in his own work.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 31:24",
+        "words": "those who",
+        "means": "words that can be understood in the Hebrew, so that those who keep flocks are named beside the farmers"
+      },
+      "original": {
+        "note": "In Hebrew the words run: farmers, and they move about with the flock. No word for “those who” stands there.",
+        "strong": [
+          "H0406",
+          "H5265",
+          "H5739"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) supplies the words those who in brackets, both where he translates the verse and where he explains it: husbandmen and (those who) pasture flocks, each one following undisturbed his own peaceful work, farming and the keeping of cattle.",
+      "limit": "The BSB fills the gap with “those who”. The words can also be read of the farmers themselves, living safely in the land with their flocks, with nothing left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 31:24",
+          "quote": "husbandmen and [those who] move about with the flock. ... \"husbandmen and (those who) pasture flocks,\" i.e., each one pursuing undisturbed his own peaceful employment, agriculture and cattle-rearing",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-31-28-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -10654,6 +11343,40 @@
       ]
     },
     {
+      "id": "jeremiah-33-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 33:22",
+      "strength": "some interpreters",
+      "short": "In Hebrew, the “As” can be read as left out",
+      "about": "God promises to multiply David’s descendants and the Levites, as the hosts of heaven are past counting and the sand past measuring. The Hebrew can be read as leaving out the word “As” that opens the comparison, so that the reader supplies it to go with “so too”.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 33:22",
+        "words": "As",
+        "means": "the word as, which can be read as left out in Hebrew: as the hosts of heaven cannot be counted, so God will multiply them"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with asher, a word that often means which, and not with kaasher, which means as. The word ken, so, comes later in the verse.",
+        "strong": [
+          "H0834",
+          "H3651"
+        ]
+      },
+      "evidence": "John Calvin says there is an omission at the beginning, where the word of comparison is left out, since asher cannot be taken for kaasher. He fills it out: as the hosts of the heavens cannot be numbered, so God promises to multiply the seed of David and the Levites.",
+      "limit": "The BSB has “As” here, so no gap shows. The Hebrew word that opens the verse can also be taken to mean “as”, with nothing left out. The sense is the same.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jeremiah 33:22",
+          "quote": "There is an omission at the beginning; the particle of comparison is left out, for אשר asher, cannot be taken for כאשר caasher: As the hosts of the heavens cannot be numbered, nor the sand of the sea, so God promises that he would multiply the seed of David, and also the Levites.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-34-21-same",
       "kind": "parallelism",
       "form": "same",
@@ -10931,6 +11654,51 @@
           "source": "jfb",
           "on": "Jeremiah 38:23",
           "quote": "\"wives . . . children . . . thou\"; an ascending climax.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-41-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 41:7",
+      "strength": "commonly held",
+      "short": "In Hebrew, the throwing is left unsaid",
+      "about": "Ishmael and his men “slaughtered them and threw them into a cistern”. The Hebrew has no words for “and threw them”: it says that he slaughtered them into the middle of the cistern. The throwing is understood, and verse 9 says that Ishmael had thrown the bodies there.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 41:7",
+        "words": "threw them",
+        "means": "the throwing, left out in Hebrew: he killed them and threw their bodies into the cistern"
+      },
+      "refs": [
+        "Jeremiah 41:9"
+      ],
+      "original": {
+        "note": "In Hebrew the words run: and Ishmael slaughtered them into the middle of the cistern. No word for throw stands there.",
+        "strong": [
+          "H7819",
+          "H0413",
+          "H0953"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says, comparing verse 9, that the men had not been killed in the pit, so the words for casting them in are rightly supplied. C. F. Keil (Keil and Delitzsch) explains slew them into the midst of the pit as killed them and cast their corpses into the pit.",
+      "limit": "The BSB fills the gap with “threw them”. The words can also be read as saying that the men were killed beside the cistern.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Jeremiah 41:7",
+          "quote": "and cast them into . . . pit--He had not killed them in the pit (compare Jer 41:9 ); these words are therefore rightly supplied in English Version.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 41:7",
+          "quote": "\"Ishmael slew them into the midst of the pit\" (which was there), i.e., killed them and cast their corpses into the pit.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -12197,6 +12965,42 @@
       ]
     },
     {
+      "id": "jeremiah-48-34-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 48:34",
+      "strength": "some interpreters",
+      "short": "In Hebrew, “to” is left out before the last town",
+      "about": "The cry of Moab is heard from town to town. In Hebrew the last town, Eglath-shelishiyah, is named with no “to” in front of it. The word may be carried over from the lines before, where the cry reaches “to Elealeh” and “to Jahaz”. Read so, this town too is a place the wailing reaches.",
+      "refs": [
+        "Isaiah 15:8"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 48:34",
+        "words": "Eglath-shelishiyah",
+        "means": "the word “to” is left out before this name and may be understood from the lines before: the wailing is heard as far as this town too"
+      },
+      "original": {
+        "note": "In Hebrew the small word ad, “to”, stands before Elealeh, Jahaz and Horonaim, but not before Eglath-shelishiyah.",
+        "strong": [
+          "H5704"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says each half of the verse names three towns: the first is where the cry starts, and the other two are points up to which it is heard. He says the Hebrew word ad is omitted, and may be supplied from the parallel half, as in Isaiah 15:8.",
+      "limit": "The BSB joins this name to Horonaim with “and”, a word the Hebrew does not have there. The note rests on taking Eglath-shelishiyah as the name of a town, as the BSB does.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Jeremiah 48:34",
+          "quote": "three towns are named in both members, the first one, as the starting-point of the cry of wailing, the other two as points up to which it is heard. The preposition עד, which is omitted, may be supplied from the parallel member, as in Isa 15:8 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-48-36-same",
       "kind": "parallelism",
       "form": "same",
@@ -12622,6 +13426,40 @@
           "source": "calvin",
           "on": "Jeremiah 49:20",
           "quote": "He speaks after the manner of men ... God does not deliberate or consult, but has once for all decreed before the creation of the world what he will do; nor does he toss about his thoughts in all directions, as men do, who do not immediately see what is right or what ought to be done. ... whatever Jeremiah had hitherto predicted of the Idumeans, could not be retracted, for it was a settled decree",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-49-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 49:20",
+      "strength": "some interpreters",
+      "short": "“Surely” can be read as an oath left half unsaid",
+      "about": "The LORD's plan against Edom is told in strong words: “Surely the little ones of the flock will be dragged away”. Where the verse says “Surely”, the Hebrew has only “if not”. That can be read as an oath with the rest left unsaid, and an oath would make the warning stronger than a plain statement.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 49:20",
+        "words": "Surely",
+        "means": "the Hebrew has only “if not”; the rest of the oath is left out and can be understood, such as: do not believe Me after this"
+      },
+      "original": {
+        "note": "In Hebrew the words are im lo, “if not”. They can be read as the opening of an oath, with its other half not spoken.",
+        "strong": [
+          "H0518",
+          "H3808"
+        ]
+      },
+      "evidence": "John Calvin says the formula of swearing is used here in the words if not. He calls it an elliptical phrase, in which an appeal is understood: not to believe the speaker hereafter, or not to regard Him as God. He says this form of oath affirms more strongly than a simple statement would.",
+      "limit": "The writer quoted takes the little ones of the flock as those who drag Edom away, while the verse here has them dragged away. The note is only about the oath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jeremiah 49:20",
+          "quote": "The formula of swearing is adopted, when he says, If not, draw them, etc. It is an elliptical phrase, as it has often been observed; such an obtestation as this is understood, “Believe me not hereafter,” or, “Regard me not as God.” In short, it is a form of an oath, which is a stronger affirmation than if he had simply said, “Draw them forth shall the least of the flock.”",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -13190,6 +14028,43 @@
       ]
     },
     {
+      "id": "jeremiah-50-45-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 50:45",
+      "strength": "some interpreters",
+      "short": "“Surely” can be read as God's oath, half unsaid",
+      "about": "The LORD's plan against Babylon is told in strong words: “Surely the little ones of the flock will be dragged away”. Where the verse says “Surely”, the Hebrew has only “if not”. That can be read as an oath with its other half left unsaid: God swears that Babylon is given up to ruin.",
+      "refs": [
+        "Jeremiah 49:20"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 50:45",
+        "words": "Surely",
+        "means": "the Hebrew has only “if not”; the rest of the oath is left out and can be understood: God swears that this will be"
+      },
+      "original": {
+        "note": "In Hebrew the words are im lo, “if not”, which can be read as the opening of an oath. They come twice, behind “Surely” and again behind “certainly”.",
+        "strong": [
+          "H0518",
+          "H3808"
+        ]
+      },
+      "evidence": "John Calvin says the prophet here brings in God as making an oath, since the words if not show the sentence to be elliptical. He says this form of swearing is common in Scripture, and that God swears the Babylonians were already given up to destruction.",
+      "limit": "The writer quoted takes the little ones of the flock as those who overcome Babylon, while the verse here has them dragged away. The note is only about the oath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Jeremiah 50:45",
+          "quote": "But he introduces God here as making an oath, for the particles, “if not,” אם לא, am la, show the sentence to be elliptical; and we know that this form of swearing is common in Scripture. Then God swears, that the Babylonians were already given up to destruction, so that even the least of the flock would be superior to them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-51-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -13589,6 +14464,42 @@
       ]
     },
     {
+      "id": "jeremiah-51-31-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 51:31",
+      "strength": "some interpreters",
+      "short": "“From end to end”: “each” may be left unsaid",
+      "about": "Runners meet as they bring the king word that Babylon is captured “from end to end”. The Hebrew has only “from the end”. On one reading the word “each” is left out: the city is taken from each end. That would fit the runners who meet one another, since they would be coming from both ends.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "Jeremiah 51:31",
+        "words": "from end to end",
+        "means": "the Hebrew is “from the end”; the word “each” may be left out and understood: from each end of the city"
+      },
+      "original": {
+        "note": "In Hebrew the verse closes with one word, “from the end”, and there is no word for “each” beside it.",
+        "strong": [
+          "H7097"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, in The Omission of Other Connected Words, says the Hebrew is from the end, or, with the omitted word supplied, from each end. He says the messengers who came in at the end where the river left the city ran to meet those who came in where it entered.",
+      "limit": "“Each” is one way to fill the gap, and it has been filled in other ways.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jeremiah 51:31",
+          "at": "Ellipsis: The Omission of Other Connected Words, pp. 20-21",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/20/mode/1up",
+          "quote": "Thus it is clear that there is an Ellipsis, and much confusion in supplying it. The Hebrew is “from the end”: or with the Ellipsis supplied “from [each] end.” ... The forces of Cyrus ... entered the city by the bed of the river at each end; and the messengers who entered at the end where the waters quitted the city ran to meet those who had come in where the waters entered the city",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jeremiah-51-32-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -13681,6 +14592,44 @@
           "quote": "Sheshach--Babylon; as the parallelism in Jer 51:41 proves. ... In Jer 51:41 there can be no concealment, as Babylon is expressly mentioned.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-51-46-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Jeremiah 51:46",
+      "strength": "some interpreters",
+      "short": "“Do not let”: the main words may be left unsaid",
+      "about": "God's people are told not to lose heart when the rumor comes. The Hebrew opens with only “and lest”, as if the main part of the sentence were left out. It can be filled out so: that your heart may not faint, I will give you some hint of the time. Rumors in one year and then the next are that hint.",
+      "refs": [
+        "Genesis 3:22",
+        "Exodus 13:17",
+        "Deuteronomy 8:12"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Jeremiah 51:46",
+        "words": "Do not let",
+        "means": "the Hebrew has only “and lest”; the main words may be left out and understood as: I will give you some hint of the time"
+      },
+      "original": {
+        "note": "In Hebrew the verse opens with pen, “lest”, joined to “and”, and the main part of the sentence is not stated in the verse.",
+        "strong": [
+          "H6435"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the opening an ellipsis, and compares the same one in Genesis 3:22, Exodus 13:17 and Deuteronomy 8:12. He fills it out: that their heart may not faint at the first rumor of war, they are given some intimation of the time: a rumor in the first year, another in the next, and then their time to go out.",
+      "limit": "This is one way to fill the gap. The verse also reads plainly as a call not to be afraid.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Jeremiah 51:46",
+          "quote": "And lest--Compare, for the same ellipsis, Gen 3:22 ; Exo 13:17 ; Deu 8:12 . \"And in order that your heart may not faint at the (first) rumor\" (of war), I will give you some intimation of the time. In the first \"year\" there shall \"come a rumor\" ... \"After that, in another year, shall come a rumor,\" ... Then is your time to \"go out\" ( Jer 51:45 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

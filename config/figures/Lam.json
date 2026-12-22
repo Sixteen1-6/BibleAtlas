@@ -193,6 +193,49 @@
       ]
     },
     {
+      "id": "lamentations-1-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 1:1",
+      "strength": "commonly held",
+      "short": "One “How” can carry on through the whole verse",
+      "about": "The verse opens with “How”, a cry over the lonely city. The word is not said again in the lines that follow, but it can be understood there too: how the great one has become a widow, how the princess has become a slave! Read so, each line shares the cry of the first.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Lamentations 1:1",
+        "words": "has become a slave",
+        "means": "the word “how” is left out here and can be understood from the start of the verse: how the princess has become a slave!"
+      },
+      "original": {
+        "note": "In Hebrew the word for “how”, ekhah, stands once, as the first word of the verse, and not again before the widow or the slave.",
+        "strong": [
+          "H0349"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, says the word How is frequently left out in Lamentations and to be supplied by repetition, and he gives this verse, with how before both the widow and the tributary. A. R. Fausset (Jamieson, Fausset and Brown), giving another writer's rendering as better balanced, has how in brackets before the princess.",
+      "limit": "The lines can also be read as plain statements, as they stand here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:1-2",
+          "at": "Ellipsis: Where the Omission is to be supplied by Repeating a word or words out of the Preceding Clause, p. 95",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/95/mode/1up",
+          "quote": "the word very frequently occurs in the book of Lamentations; and its Ellipsis or omission is frequently to be supplied by repetition. ... How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:1",
+          "quote": "the members of each sentence are better balanced in antithesis, thus, \"how is she that was great among the nations become as a widow! (how) she who was princess among the provinces ... become tributary!\" [MAURER].",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-4-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -1935,6 +1978,45 @@
       ]
     },
     {
+      "id": "lamentations-3-41-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 3:41",
+      "strength": "some interpreters",
+      "short": "“Saying” may be left out before the prayer",
+      "about": "The people are called to lift “our hearts and hands to God in heaven”, and the next verse is at once a prayer: “We have sinned and rebelled”. No word joins the two. On one reading “saying” is left out and to be understood, so that the call leads into the words to be prayed.",
+      "refs": [
+        "Lamentations 3:42"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of verbs",
+        "ref": "Lamentations 3:41",
+        "words": "in heaven",
+        "means": "after these words “saying” is left out and can be understood, leading into the prayer of the next verse"
+      },
+      "original": {
+        "note": "In Hebrew the verse ends with “in the heavens”, and no word for “saying” follows before the prayer begins.",
+        "strong": [
+          "H8064"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, in The Omission of Verbs and Participles, and supplies the missing word, saying, in brackets at its end.",
+      "limit": "This is one reading. The prayer can also be taken to follow straight on the call to pray, with no word missing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:41",
+          "at": "Ellipsis: The Omission of Verbs and Participles, pp. 34-35",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/34/mode/1up",
+          "quote": "“Let us lift up our heart with our hands unto God in the heavens, [saying].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-52-type",
       "kind": "figure",
       "form": "type",
@@ -1961,6 +2043,40 @@
           "source": "jfb",
           "on": "Lamentations 3:52",
           "quote": "without cause-- ( Psa 69:4 ; Psa 109:3-4 ). Type of Messiah ( Joh 15:25 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-53-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 3:53",
+      "strength": "some interpreters",
+      "short": "The throwing down can be read as left unsaid",
+      "about": "The sufferer says his enemies dropped him alive into a pit. The Hebrew says it more tightly: they were destroying his life in the pit. The throwing itself can be read as left unsaid, for the reader to supply: they sought to destroy his life when they threw him in.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Lamentations 3:53",
+        "words": "dropped",
+        "means": "the throwing down, which can be understood though the Hebrew does not say it: they sought to destroy his life when they threw him into the pit"
+      },
+      "original": {
+        "note": "In Hebrew the line says that they were destroying, or cutting off, his life in the pit. It has no word for throwing him down into it.",
+        "strong": [
+          "H6789",
+          "H0953",
+          "H2416"
+        ]
+      },
+      "evidence": "C. F. Keil calls the line a pregnant construction, that they were destroying (cutting off) his life down into the pit, and fills it out: they sought to destroy his life when they hurled him down into the pit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:53",
+          "quote": "צמתוּ בבּור, \"they were destroying (cutting off) my life down into the pit,\" is a pregnant construction, and must be understood de conatu: \"they sought to destroy my life when they hurled me down into the pit, and cast stones on me,\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

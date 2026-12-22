@@ -428,6 +428,73 @@
       ]
     },
     {
+      "id": "acts-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 2:3",
+      "strength": "widely agreed",
+      "short": "Who or what sat on each is left unsaid",
+      "about": "In the BSB the tongues “came to rest” on each of them. Luke's word is about one, not many: “he sat” or “it sat”, and who or what sat is not named. On one reading it is the fire, or one of its tongues. On another it is the Holy Spirit, who is named in the next verse.",
+      "refs": [
+        "Acts 2:4"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied from a succeeding clause",
+        "ref": "Acts 2:3",
+        "words": "came to rest",
+        "means": "he or it sat, with no name given: the fire or one tongue of it on one reading, the Holy Spirit on another"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is “sat”, said of one and not of many, and no word beside it tells who or what sat.",
+        "strong": [
+          "G2523"
+        ]
+      },
+      "evidence": "E. W. Bullinger, Matthew Henry and J. A. Bengel supply the Holy Spirit: Henry notes that it is not they sat but he, and Bengel calls it an ellipsis and names Him the Sitter. Joseph Benson also notes that it is not they sat, but supplies the fire, or one of the tongues. E. H. Plumptre (Ellicott's Commentary) supplies a tongue of fire.",
+      "limit": "This note does not choose between the readings. Only who or what “sat” is left unsaid; the tongues of fire that they saw are told as a plain event.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 2:3",
+          "at": "Ellipsis: Where the omitted word is to be supplied out of a Succeeding Clause, p. 107",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/107/mode/1up",
+          "quote": "“And there appeared unto them cloven tongues like as of fire, and it sat upon each of them,” i.e., the Holy Spirit , as is clear from the next verse.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 2:1-4",
+          "quote": "it sat—ekathise, not they sat, those cloven tongues, but he, that is the Spirit (signified thereby), rested upon each of them, as he is said to rest upon the prophets of old.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Acts 2:3",
+          "quote": "viz. ὁ καθίζων, the sitter. ... An appropriate ellipsis: for not immediately, but only after a little time, it was evident that the Sitter was the Holy Spirit.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/acts/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 2:2-3",
+          "quote": "And it sat (εκαθισε, not they sat, ) upon each of them That is, the fire, or one of these tongues, or flames, sat upon each",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 2:3",
+          "quote": "The verb “it (sc., a tongue of fire) sat upon” is in the tense which expresses momentary, not continuous, action.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-2-4-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -567,6 +634,49 @@
           "on": "Acts 2:14-36",
           "quote": "The assurance he had of his Father's presence and power going along with him ... on my right hand, the hand of action, strengthening, guiding, and upholding that, that I should not be moved",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-2-29-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 2:29",
+      "strength": "commonly held",
+      "short": "“I can tell you”: only “allowed” is said",
+      "about": "In the BSB Peter says, “I can tell you with confidence” that David died and was buried. Luke's Greek is shorter: only “allowed”, with “I am” or “let me be” left unsaid. With “let me be”, he is asking leave to speak. The short wording may itself express his feeling as he speaks.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "When the verb “to be” is omitted",
+        "ref": "Acts 2:29",
+        "words": "I can",
+        "means": "“I am” allowed, or “let me be” allowed; the words “I am” or “let me be” are left unsaid"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is “allowed”, and no word for “is” or “let it be” stands with it.",
+        "strong": [
+          "G1832"
+        ]
+      },
+      "evidence": "J. A. Bengel supplies the missing word and reads: let it be allowed to me. He says the ellipsis in this place is expressive of ethos (a Greek word for character or feeling). E. W. Bullinger, under the verb substantive (the verb to be) omitted, supplies let me be permitted, and gives I am, or may be, permitted as other ways to fill it.",
+      "limit": "In Greek a word like this often stands without “is” or “be”, so hearing Peter's feeling in the short wording is one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "Acts 2:29",
+          "quote": "viz. ἔστω, let it be allowed to me. ... The neuter is frequently without a verb. ... The ellipsis in this place is expressive of ἦθος.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/acts/2.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 2:29",
+          "at": "Ellipsis: When the Verb Substantive is omitted, p. 41",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/41/mode/1up",
+          "quote": "So that we must supply the verb substantive ( ἔστω , esto ), let me be: -“[ let me be ] permitted to speak freely unto you, or I am , or may be , permitted, etc.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1415,6 +1525,112 @@
       ]
     },
     {
+      "id": "acts-7-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 7:9",
+      "strength": "widely agreed",
+      "short": "Sold “into Egypt”: sold, and taken there",
+      "about": "Joseph's brothers sold him “into Egypt.” One step is left unsaid: they sold him, and so he was taken away there. The word for “sold” can also mean to put away by giving over, so it can hold both the sale and the sending. Genesis says who took him.",
+      "refs": [
+        "Genesis 37:28"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Omitted word contained in another word",
+        "ref": "Acts 7:9",
+        "words": "into Egypt",
+        "means": "sold, and so sent away and taken into Egypt; the sending away is left unsaid"
+      },
+      "original": {
+        "note": "In Luke's Greek the verse has only “sold into Egypt”, with no word for sending or taking him there; the BSB adds none either. The word for “sold” can also mean to put away by giving over.",
+        "strong": [
+          "G0591"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies the words, and sent him away, and says the word for sold means to put away by giving over. J. A. Bengel calls it an abbreviated expression: they removed from them him who was soon after carried away into Egypt. Albert Barnes fills it out: sold him, that he might be taken to Egypt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 7:9",
+          "at": "Ellipsis: Where the omitted Word is contained in another Word, p. 67",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/67/mode/1up",
+          "quote": "“And the patriarchs, moved with envy, sold Joseph [ and sent him away ] into Egypt. Ἀποδίδωμι ( apodidōmi ) does not mean merely to sell , but to put away by giving over , whether for money or for any other return.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Acts 7:9",
+          "quote": "removed (alienated) from them him who was presently after carried away into Egypt. An abbreviated expression",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/acts/7.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 7:9",
+          "quote": "Sold Joseph into Egypt - Sold him, that he might be taken to Egypt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-7-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 7:15-16",
+      "strength": "widely agreed",
+      "short": "Whose bones? “Our fathers” is left unsaid",
+      "about": "Stephen says that Jacob and “our fathers” died in Egypt. In Luke's Greek the next words are only “were carried over” to Shechem, without saying who; the BSB fills in “Their bones.” “Our fathers” is to be understood: Jacob's sons, and not Jacob, who was buried in the cave at Machpelah.",
+      "refs": [
+        "Genesis 50:13",
+        "Joshua 24:32"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied by repeating words from before",
+        "ref": "Acts 7:16",
+        "words": "Their bones",
+        "means": "“our fathers”, the sons of Jacob, were carried over, not Jacob himself"
+      },
+      "original": {
+        "note": "In Luke's Greek verse 16 has only “were carried over”, said of more than one, with no word beside it to tell who.",
+        "strong": [
+          "G3346"
+        ]
+      },
+      "evidence": "E. W. Bullinger supplies our fathers, repeated from the clause before, since the word is plural and cannot mean Jacob, who was buried in Machpelah. Matthew Henry says it must be understood of the other patriarchs, not of Jacob himself. Joseph Benson says that as Jacob was carried to Machpelah, so the patriarchs were carried to Shechem.",
+      "limit": "The Old Testament records only the burial of Joseph's bones at Shechem. This note is about whose burial is meant, not about how Stephen sums up the buying of the burial ground.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 7:15-16",
+          "at": "Ellipsis: Where the Omission is to be supplied by Repeating a word or words out of the Preceding Clause, pp. 75-76",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/75/mode/1up",
+          "quote": "In verse 16 the verb is plural and must necessarily refer not to “he” (Jacob), who was buried in Machpelah, but to “our fathers.” ... “So Jacob went down into Egypt, and died, he and our fathers, and [ our fathers ] were carried over into Sychem",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Acts 7:1-16",
+          "quote": "it seems by this (though it is not mentioned in the story) that the bones of all the other patriarchs were carried with his, each of them giving the same commandment concerning them that he had done; and of them this must be understood, not of Jacob himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 7:15-16",
+          "quote": "and were carried over into Sychem That is, as Jacob was immediately carried, with solemn funeral pomp and procession, to be buried in the cave of Machpelah ... so the patriarchs also, having been embalmed, and put into coffins, in Egypt ... were, at the return of Israel from thence, carried over to Sychem",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-7-34-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1845,6 +2061,63 @@
       ]
     },
     {
+      "id": "acts-7-59-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 7:59",
+      "strength": "widely agreed",
+      "short": "Stephen “appealed”: to whom? His prayer tells us",
+      "about": "While he is being stoned, Stephen calls out in prayer. At that word the Greek does not name the one he calls on. The prayer itself fills the gap: he is calling on the Lord Jesus. Leaving the name unsaid there may put the weight on his act of calling on Him.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "Acts 7:59",
+        "words": "appealed",
+        "means": "the one he calls on is not named at this word: it is the Lord Jesus, named in the prayer that follows"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is epikaleō, to call upon. No name and no word for God follows it; the next words are simply, and saying, Lord Jesus.",
+        "strong": [
+          "G1941"
+        ]
+      },
+      "evidence": "E. W. Bullinger finds a word left out after calling upon, and supplies the Lord Jesus from the prayer. Joseph Benson and Adam Clarke give the Greek as invoking and saying, with the prayer made to Christ. E. H. Plumptre (Ellicott's Commentary) calls the word God an insertion to complete the sense.",
+      "limit": "The BSB adds no name here either. The sense is clear without one, since the prayer itself names the Lord Jesus.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 7:59",
+          "at": "Ellipsis, Where the omitted word is to be supplied out of a Succeeding Clause, p. 107",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/107/mode/1up",
+          "quote": "The Greek reads, “calling upon and saying.” There is evidently an Ellipsis after the verb “calling upon,” ... Both words must therefore be repeated thus:-“calling upon the Lord Jesus and saying [Lord Jesus] receive my spirit.” By this Ellipsis the emphasis is thrown on the act of invocation and shows that this act of prayer was addressed to the Lord Jesus",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 7:59",
+          "quote": "The word God is not in the original, which is literally, invoking; and saying, Lord Jesus, receive my spirit For Christ was the person to whom he prayed",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 7:59",
+          "quote": "the whole sentence literally reads thus: And they stoned Stephen, invoking and saying, Lord Jesus, receive my spirit! Here is a most manifest proof that prayer is offered to Jesus Christ",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 7:59",
+          "quote": "The words are memorable as an instance of direct prayer addressed ... “to Christ as God” ... The word “God,” in the sentence “calling upon God,” it should be noted, is, as the italics show, an insertion to complete the sense.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-9-4-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1881,6 +2154,52 @@
           "quote": "Saul, Saul, why persecutest thou me? The persecutions of Christ's disciples are here represented as the persecutions of Christ himself; because of their union with him by the Holy Spirit, which renders them members of his body; and because of that sympathy which he has with them under all their sufferings.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-9-34-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 9:34",
+      "strength": "commonly held",
+      "short": "“Your mat” is left unsaid in the Greek",
+      "about": "Peter tells Aeneas, bedridden for eight years, to get up and put away his mat. The Greek does not name the mat. It says only: spread for yourself. What to spread is left to be understood: his bed. He may be told here to do for himself what others had long done for him.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the object after the verb",
+        "ref": "Acts 9:34",
+        "words": "your mat",
+        "means": "what he is to spread is left unsaid: his bed"
+      },
+      "refs": [
+        "Acts 9:33"
+      ],
+      "original": {
+        "note": "In Luke's Greek the command is the word to spread, strōnnumi, followed by the word for yourself. No word for a mat or a bed stands there.",
+        "strong": [
+          "G4766",
+          "G4771"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the object after the verb. He gives the Greek as arise, and spread for thyself, and supplies a bed. E. H. Plumptre (Ellicott's Commentary) gives the words about the bed more accurately as make, or arrange, for thyself, and says Aeneas was to do for himself what others had done for him for so many years.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 9:34",
+          "at": "Ellipsis, The Omission of the Object or Accusative, etc., after the verb, pp. 12-13",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/12/mode/1up",
+          "quote": "The Greek reads, “Arise, and spread for thyself,” i.e., spread [a bed] for thyself: in other words, “make thy bed.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Acts 9:34",
+          "quote": "Make thy bed. — More accurately, make, or, arrange for thyself. He was to do at once for himself what for so many years others had done for him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1947,6 +2266,55 @@
       ]
     },
     {
+      "id": "acts-10-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 10:10",
+      "strength": "widely agreed",
+      "short": "“The meal” is left unsaid in the Greek",
+      "about": "Peter is hungry and wants to eat, and while the meal is being prepared he falls into a trance. The Greek says only that they were making ready. It does not say what they were making ready: the meal is left to be understood.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the object after the verb",
+        "ref": "Acts 10:10",
+        "words": "the meal",
+        "means": "what was being made ready is left unsaid: the food"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is paraskeuazō, to make ready. No word stands with it for what was being made ready.",
+        "strong": [
+          "G3903"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the object after the verb, and supplies the food. Albert Barnes explains the making ready as preparing a meal. Adam Clarke sets the Greek word beside making ready and explains it as dressing the victuals for the family.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 10:10",
+          "at": "Ellipsis, The Omission of the Object or Accusative, etc., after the verb, pp. 12-13",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/12/mode/1up",
+          "quote": "“But while they made ready, he fell into a trance,” i.e., while they made ready [the food].",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 10:10",
+          "quote": "it is said that they were making ready, that is, preparing a meal, it would seem that this was the customary hour of dining.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Acts 10:10",
+          "quote": "It seems that this happened about dinner-time; for it appears that they were making ready, παρασκευαζοντων, dressing the victuals for the family.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-10-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1989,6 +2357,97 @@
           "quote": "What God hath cleansed - God, who made at first the distinction between Jews and Gentiles, has a right to remove it, whenever and by whatever means he pleases: he, therefore, who made the distinction, for wise purposes, between the clean and the unclean, now pronounces all to be clean.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "acts-10-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 10:15",
+      "strength": "some interpreters",
+      "short": "“Spoke” is left unsaid in the Greek",
+      "about": "The voice that told Peter to eat now speaks to him again. The Greek has no word here for “spoke.” It says only: and a voice again, a second time, to him. The word can be filled in from the sense, as the BSB does.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the verb",
+        "ref": "Acts 10:15",
+        "words": "spoke",
+        "means": "what the voice did is left unsaid: it spoke"
+      },
+      "refs": [
+        "Acts 10:13"
+      ],
+      "original": {
+        "note": "In Luke's Greek the words run: and a voice again, a second time, to him. No word for speaking stands with phōnē, the word for voice.",
+        "strong": [
+          "G5456"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse among places where the finite verb is wanting, under the verb to say, which he says is frequently omitted in the original. He gives it filled out with the word spake.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 10:15",
+          "at": "Ellipsis, The Omission of Verbs and Participles, When the Verb Finite is wanting, pp. 34-35",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/34/mode/1up",
+          "quote": "The Verb “to say” This is frequently omitted in the original, but is generally supplied in italics in the A.V. ... “And the voice spake unto him again the second time.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-10-36-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Acts 10:36",
+      "strength": "widely agreed",
+      "short": "“This message”: a word may be left unsaid",
+      "about": "Peter speaks of the message God sent to Israel, the good news of peace through Jesus Christ. In the Greek he opens with the message itself, and a word that would join it to the rest can be read as left out. It can be filled out with “concerning,” or with “this is.”",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "Acts 10:36",
+        "words": "this message",
+        "means": "a word before the message can be read as left unsaid: concerning, or this is"
+      },
+      "refs": [
+        "Acts 10:37"
+      ],
+      "original": {
+        "note": "In Luke's Greek the verse opens with logos, the word or message God sent to the sons of Israel. No word such as concerning stands before it.",
+        "strong": [
+          "G3056"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of other connected words, and supplies according to, or this is. John Calvin calls the Greek abrupt, understands a preposition, and reads concerning the matter; he notes that others join the word to ye know. Albert Barnes also finds a preposition understood, and reads in regard to the word.",
+      "limit": "Others join the opening to “You yourselves know” in the next verse, and then no word is missing. The BSB makes the verse a full sentence, “He has sent this message”, so it shows no gap.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 10:36",
+          "at": "Ellipsis, The Omission of Other Connected Words, pp. 22-23",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/22/mode/1up",
+          "quote": "The Ellipsis here is caused by a Hebraism, as in Hag 2:5. ... So this will read, “[According to] the word which God sent, etc.” ... Hence “[This is] the word which God sent.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 10:36",
+          "quote": "Concerning the matter. Because the Greek text is abrupt, some think that the accusative case is put instead of the nominative ... Other some refer it unto the word ye know, which followeth afterward ... But forasmuch as it is common and familiar amongst the Grecians to understand the prepositions; this sense, which I have set down, seemeth to me more agreeable",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 10:36",
+          "quote": "I understand the first term \"word\" to be an introduction of the doctrine which Peter set forth, and to be governed by a preposition understood. ... \"In regard to the Word, or the doctrine which God sent to the children of Israel, proclaiming peace through Jesus Christ",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

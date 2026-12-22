@@ -352,6 +352,41 @@
       ]
     },
     {
+      "id": "malachi-2-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Malachi 2:15",
+      "strength": "some interpreters",
+      "short": "“And why one?” leaves out its verb in Hebrew",
+      "about": "The first question asks if the LORD has not “made them one”. The second asks only “And why one?” In Hebrew the verb of the first question, which can mean made or did, is not said again. It is left to be understood. On one reading the second question asks what the one did, and the one is Abraham.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Malachi 2:15",
+        "words": "why one",
+        "means": "the verb of the first question is left out and understood again; on one reading: what did the one, Abraham, do?"
+      },
+      "original": {
+        "note": "In Hebrew, asah, which can mean made or did, stands in the first question. The second has only the words for “and what” and “the one”, and asah is not said again.",
+        "strong": [
+          "H6213",
+          "H4100",
+          "H0259"
+        ]
+      },
+      "evidence": "C. F. Keil calls the words elliptical: the Hebrew asah is left out and may easily be supplied from the previous clause. He takes the question to ask what the one did, and the one to be Abraham.",
+      "limit": "The verse is hard, and this is only one reading of the question. The BSB adds no verb to “And why one?”, and its words can be heard as asking why the LORD made them one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:15",
+          "quote": "\"And what did the one do?\" ... The words וּמה האחד are elliptical, the verb עשׂה, which may easily be supplied from the previous clause, being omitted ... האחד, not unus aliquis, but the well-known one, whom it was most natural to think of when the question in hand was that of putting away a wife, viz., Abraham",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "malachi-2-15-refrain",
       "kind": "parallelism",
       "form": "refrain",
@@ -393,6 +428,46 @@
           "quote": "This warning is accounted for in Mal 2:16 , first of all in the statement that God hates putting away. ... With a repetition of the warning to beware of this faithlessness, the subject is brought to a close.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "malachi-2-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Malachi 2:16",
+      "strength": "commonly held",
+      "short": "“I hate divorce”: the Hebrew leaves “I” unsaid",
+      "about": "The LORD says that He hates divorce. The Hebrew does not write the word “I” beside “hate”. Who hates is understood from the words that follow, “says the LORD, the God of Israel”.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Malachi 2:16",
+        "words": "I hate",
+        "means": "the word “I” is left out and understood: it is the LORD, who is speaking, who hates divorce"
+      },
+      "original": {
+        "note": "In Hebrew, the word is sane, to hate, and no word for “I” stands with it.",
+        "strong": [
+          "H8130"
+        ]
+      },
+      "evidence": "C. F. Keil says the word for the one who hates is omitted, because it is easily inferred from the words that follow, in which the LORD speaks. W. H. Lowe (Ellicott's Commentary) puts the word I in brackets in the rendering he proposes.",
+      "limit": "Scholars differ on how to read this brief Hebrew line. The note claims only that “I” is not written out there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Malachi 2:16",
+          "quote": "God hates putting away. שׁלּח is the inf. constr. piel and the object to שׂנא: \"the sending away (of a wife), divorce.\" שׂנא is a participle, the pronominal subject being omitted, as in maggı̄d in Zac 9:12 , because it may easily be inferred from the following words: אמר יי (saith the Lord of hosts).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Malachi 2:16",
+          "quote": "For [I] hate divorce [of the first wife], saith the God of Israel",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
