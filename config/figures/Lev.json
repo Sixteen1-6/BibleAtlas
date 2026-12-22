@@ -279,6 +279,51 @@
       ]
     },
     {
+      "id": "leviticus-3-11-metaphor",
+      "kind": "figure",
+      "form": "metaphor",
+      "ref": "Leviticus 3:11",
+      "strength": "widely agreed",
+      "short": "The offering burned on the altar is called “food”",
+      "about": "The part burned on the altar is called food, an offering to the LORD. The word is a picture, since God does not need to eat. It shows how the offering pleases Him: He accepts it and delights in it, as people delight in their food.",
+      "refs": [
+        "Leviticus 3:16",
+        "Psalm 50:12"
+      ],
+      "figure": {
+        "name": "Metaphor",
+        "ref": "Leviticus 3:11",
+        "words": "food",
+        "means": "an offering that God accepts and delights in, as people delight in their food"
+      },
+      "evidence": "Joseph Benson: so called to denote God's acceptance of it and delight in it, as men delight in their food. Matthew Henry: it fed the holy fire, and was acceptable to God as our food is to us. John Calvin, on the same word in verse 16, calls “food” a harsh metaphor: the service pleased God, just as the food we eat pleases us, though God, who gives life to all, does not want food.",
+      "limit": "The picture does not mean that God is fed by the offerings. In Psalm 50:12 He says, “If I were hungry, I would not tell you”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Leviticus 3:11",
+          "quote": "The food of the offering So called, to denote God's acceptance of it, and delight in it; as men delight in their food.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Leviticus 3:11",
+          "quote": "That which was burnt upon the altar is called the food of the offering ... It fed the holy fire; it was acceptable to God as our food is to us",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Leviticus 3:16",
+          "quote": "although there is a harsh metaphor contained in the word “food,” yet it admirably expresses what the Holy Spirit would teach, that the legal service pleased God, just as the food which we eat is pleasing to us ... It is indeed sure that God, who breathes life into all, and borrows nothing from any, does not want food",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-4-2-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -408,6 +453,38 @@
           "on": "Leviticus 6:9",
           "quote": "\"It, the burnt-offering, shall (burn) upon the hearth upon the altar the whole night till the morning, and the fire of the altar be kept burning with it.\" The verb תּוּקד is wanting in the first clause, and only introduced in the second; but it belongs to the first clause as well.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-6-25-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Leviticus 6:25",
+      "strength": "some interpreters",
+      "short": "“Most holy”: in Hebrew, holiness of holinesses",
+      "about": "The LORD says the sin offering is most holy. In Hebrew the word for what is holy comes twice, holiness of holinesses. This can be read as a Hebrew way of speaking that gives the offering a special holiness, which may invite people to treat it with reverence.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Leviticus 6:25",
+        "words": "most holy",
+        "means": "especially holy"
+      },
+      "original": {
+        "note": "In Hebrew the words are qodesh qodashim. The word for holiness, or a holy thing, is used twice: word for word, holiness of holinesses.",
+        "strong": [
+          "H6944"
+        ]
+      },
+      "evidence": "John Calvin says a reason is added here that may invite reverence for the sin offerings: especial sanctity is attributed to them, which by the idiom of the Hebrew language is called holiness of holinesses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Leviticus 6:25",
+          "quote": "A reason, however, is at the same time added, which may invite reverence to be paid to the sin-offerings, when especial sanctity is attributed to them, which, according to the idiom of the Hebrew language, is called “holiness of holinesses.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -686,6 +763,92 @@
           "on": "Leviticus 11:2-8",
           "quote": "by having a diet peculiar to themselves, they might be kept from familiar conversation with their idolatrous neighbours, and might typify God's spiritual Israel, who not in these little things, but in the temper of their spirits, and the course of their lives, should be governed by a sober singularity, and not be conformed to this world.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-13-3-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Leviticus 13:3",
+      "strength": "widely agreed",
+      "short": "“Pronounce him unclean”: in Hebrew, make him so",
+      "about": "When the signs of disease are there, the priest must pronounce the person unclean. The Hebrew says, word for word, that he makes him unclean. It is a way of speaking in which a man is said to do what he declares. The priest does not cause the uncleanness; he declares it.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Leviticus 13:3",
+        "words": "pronounce him unclean",
+        "means": "declare that he is unclean"
+      },
+      "original": {
+        "note": "In Hebrew no separate word for pronounce stands here. The verb is from tame, unclean, and word for word the text says that he makes him unclean.",
+        "strong": [
+          "H2930"
+        ]
+      },
+      "evidence": "Adam Clarke: literally, shall pollute him, that is, in the Hebrew idiom, shall declare or pronounce him polluted. C. D. Ginsburg (Ellicott's Commentary): literally, make him unclean, since a man is often said to do what in his official capacity he pronounces as done. E. W. Bullinger, under Metonymy of the Subject, gives the words as uncleanse him, that is, he shall pronounce him unclean.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Leviticus 13:3",
+          "quote": "literally, shall pollute him, i. e., in the Hebrew idiom, shall declare or pronounce him polluted ... The office was the same in both, a declaration of the truth, not from any power that they possessed of cleansing or polluting",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 13:3",
+          "quote": "Pronounce him unclean. — Literally, make him unclean. According to the frequently occurring phraseology a man is said to do that which in his official capacity he pronounces as done, or orders to be done.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 13:3",
+          "at": "Metonymy of the Subject: Verbs, pp. 570-571",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/570/mode/1up",
+          "quote": "“And the priest shall look on him, and he shall be unclean (or “uncleanse him,” for the verb is in the Piel)”: i.e., “he shall pronounce him unclean,”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-13-20-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Leviticus 13:20",
+      "strength": "some interpreters",
+      "short": "In Hebrew, the priest is said to make him unclean",
+      "about": "When the signs of disease are there, the priest pronounces the person unclean. The Hebrew has one word here, which says that he makes him unclean. It can be read as a way of speaking in which someone is said to do a thing when he declares it. Verse 6 says “clean” in the same way.",
+      "refs": [
+        "Leviticus 13:6"
+      ],
+      "figure": {
+        "name": "Idioma",
+        "part": "Active Verbs used to declare, not to do",
+        "ref": "Leviticus 13:20",
+        "words": "pronounce him unclean",
+        "means": "declare that he is unclean, not make him so"
+      },
+      "original": {
+        "note": "In Hebrew no separate word for pronounce stands here. There is one word, from tame, unclean, and word for word it says that the priest makes him unclean.",
+        "strong": [
+          "H2930"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists this verse, with verses 6, 8, 11, 13 and 17, under Idioma, where active verbs are used to declare that a thing has been or shall be done, and not the actual doing of it. He says the priest is said to cleanse or pollute according as he declares that the thing is clean or polluted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 13:20",
+          "at": "Idioma: Active Verbs used to declare that the thing has been or shall be done, pp. 822-823",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/822/mode/1up",
+          "quote": "The Priest is said to cleanse or pollute according as he declares that the thing is clean or polluted. See Lev 13:6; Lev 13:8; Lev 13:11; Lev 13:13; Lev 13:17; Lev 13:20, etc., where it is actually translated “pronounce.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

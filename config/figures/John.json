@@ -457,6 +457,43 @@
       ]
     },
     {
+      "id": "john-1-16-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 1:16",
+      "strength": "some interpreters",
+      "short": "“Grace upon grace” can mean abundance of grace",
+      "about": "John says that from the fullness of Christ “we have all received grace upon grace.” The word for grace is said twice. This can be read as a Hebrew way of speaking, in which a word is repeated to say there is much of a thing: here, abundance of grace.",
+      "refs": [
+        "Genesis 14:10"
+      ],
+      "figure": {
+        "name": "Idioma",
+        "ref": "John 1:16",
+        "words": "grace upon grace",
+        "means": "abundance of grace"
+      },
+      "original": {
+        "note": "In John's Greek the words are, word for word, grace for grace. In Hebrew a word can be said twice to show that there is much of a thing: Genesis 14:10 says pits, pits, for many pits.",
+        "strong": [
+          "G5485",
+          "G0473"
+        ]
+      },
+      "evidence": "Albert Barnes, noting that many interpretations of the phrase have been proposed, says the meaning is probably abundance of grace: the Hebrews, in expressing the superlative, used simply to repeat the word, as pits, pits, for many pits, so grace for grace may mean much grace.",
+      "limit": "The phrase has been read in many ways, and this is one of them. The verse does not itself say that it follows a Hebrew way of speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 1:16",
+          "quote": "Many interpretations of this phrase have been proposed. ... The meaning is, probably, simply that we have received through him \"abundance\" of grace or favor. The Hebrews, in expressing the superlative degree of comparison, used simply to repeat the word - thus, \"pits, pits,\" meaning many pits (Hebrew in Gen 14:10 ). So here grace for grace may mean \"much\" grace",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-16-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1083,6 +1120,78 @@
           "source": "ellicott",
           "on": "John 1:51",
           "quote": "This is the first use of this formula of doubled words, which is not found in the New Testament outside St. John’s Gospel. They are always spoken by our Lord, and connected with some deeper truth, to which they direct attention.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "form": "idiom",
+      "id": "john-2-4-idiom",
+      "ref": "John 2:4",
+      "strength": "widely agreed",
+      "short": "A set question that turns a request aside",
+      "about": "Mary says the wine is gone. Jesus answers, “Woman, why does this concern us?” Word for word, John's Greek asks: what to me and to you? It was a set question, found in the Old Testament too, for turning a request aside. It can mean: what have you to do with Me in this? Or: what do we have in common?",
+      "refs": [
+        "John 2:3",
+        "John 2:7-9",
+        "2 Samuel 16:10",
+        "2 Kings 3:13"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "part": "Idiomatic Phrases",
+        "ref": "John 2:4",
+        "words": "why does this concern us?",
+        "means": "a set way of turning a request aside; here it can mean: what have you to do with Me? or: what do we have in common?"
+      },
+      "original": {
+        "note": "In John's Greek the question is only a few words long. Word for word it is: what to me and to you?",
+        "strong": [
+          "G5101",
+          "G1473",
+          "G4771"
+        ]
+      },
+      "evidence": "John Calvin gives the literal Greek, then its force: what hast thou to do with me? E. W. Bullinger gives: what have we in common, and lists it under Refusals and Denials. Adam Clarke, on Matthew 8:29, calls it a Jewish phrase of refusal, comparing this verse. H. W. Watkins (Ellicott's Commentary) sees nothing common between the two. Joseph Benson agrees with Calvin, and notes another rendering.",
+      "limit": "Some take the question more as the English here has it: the wine is no concern of His or hers. The answer need not be heard as disrespectful, and Jesus did go on to turn the water into wine.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 2:4",
+          "quote": "The Greek words (Τί ἐμοὶ καὶ σοὶ) literally mean, What to me and to thee? But the Greek phraseology is of the same import with the Latin — Quid tibi mecum? (what hast thou to do with me?) ... he will not act in this matter at his mother’s suggestion.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 2:4",
+          "at": "Idioma, Idiomatic Phrases, p. 842, and Erotesis, or Interrogating: In Refusals and Denials, p. 953",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/953/mode/1up",
+          "quote": "“What to me and to thee?” ... “What have I to do with thee?” means what is there between thee and me: i.e., what have we in common. ... Joh 2:4 ... In Refusals and Denials ... “What have I to do with thee?” (Joh 2:4 ). See under Idiom",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 8:29",
+          "quote": "What have we to do with thee, is a Jewish phrase, which often occurs in the Old Testament, signifying an abrupt refusal of some request, or a wish not to be troubled with the company or importunity of others. ... Compare Jdg 11:12 ; Sa2 16:10 ; Kg2 9:18 ; Ezr 4:3 ; Joh 2:4 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 2:4",
+          "quote": "the second part of the sentence declares beyond all doubt that the two regarded His life-work from stand-points so different that there is nothing common between them. It is literally, What is that to me and to thee? The parallels for the form of the question are Jos 22:24 ; Jdg 11:12 ; 2Sa 16:10 ; 1Ki 17:18 ; 2Ki 3:13",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 2:4",
+          "quote": "What have I to do with thee? Or rather, What hast thou to do with me? namely, to direct me when and how my miracles are to be wrought. The original expression, τι εμοι και σοι, is rendered by some, What is this to me and thee? namely, that they want wine: What concern is it of ours? ... our Lord's answer to his mother was not in the least disrespectful",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
