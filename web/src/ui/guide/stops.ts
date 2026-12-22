@@ -124,7 +124,7 @@ export function buildParts(): Part[] {
     {
       id: 'reading',
       name: 'Reading',
-      about: 'Chapters, translations, learning by heart, your own notes',
+      about: 'Chapters, translations, learning by heart, your own notes and highlights',
       stops: [
         {
           id: 'chapter',
@@ -159,6 +159,13 @@ export function buildParts(): Part[] {
           body: `${tap} Add a note to write down what you see in a verse. A small pencil then marks it in the text. ${inMenu ? 'The “...” menu' : 'A pencil at the top'} lists your notes and the verses you are memorizing. They are kept only in this browser.`,
           scene: { verse: 'John.3.16' },
           light: ['.reader [data-mine="note"]', '.reader .verse.sel'],
+        },
+        {
+          id: 'highlight',
+          title: 'Highlight in any color',
+          body: `${tap} Highlight and pick a color, or mix one of your own. ${tap} the same color again to take it away. Your highlights are listed beside your notes.`,
+          scene: { verse: 'John.3.16' },
+          light: ['.reader [data-mine="highlight"]', '.reader .verse.sel'],
         },
         {
           id: 'translation',

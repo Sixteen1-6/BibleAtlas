@@ -10,7 +10,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { type Atlas, label, locate } from '../../data/atlas';
-import { idOf, learning, notes, removeLearning, removeNote, removed, said, startLearning, today, whenDue } from '../../data/mine';
+import { highlights, idOf, learning, notes, removeHighlight, removeLearning, removeNote, removed, said, startLearning, today, whenDue } from '../../data/mine';
 import { type ChapterText, loadChapter } from '../../data/text';
 import * as S from '../../state';
 import { fromOsis } from '../../url';
@@ -200,9 +200,10 @@ function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice
 }
 
 /** Everything the reader keeps, as a plain text file. */
-function saveCopy(a: Atlas, verses: [string, number][], own: [string, number][]): void {
+function saveCopy(a: Atlas, verses: [string, number][], own: [string, number][], lit: [string, number][]): void {
   const lines = ['My verses and notes, from Bible Atlas', ''];
   if (verses.length) lines.push('Verses I am memorizing', ...verses.map(([, v]) => label(a, v)), '');
+  if (lit.length) lines.push('Verses I highlighted', ...lit.map(([, v]) => label(a, v)), '');
   if (own.length) lines.push('My notes', '');
   for (const [id, v] of own) lines.push(label(a, v), notes.peek()[id].text.trim(), '');
   const url = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/plain;charset=utf-8' }));
@@ -222,6 +223,7 @@ function List({ a }: { a: Atlas }) {
       .sort((x, y) => x[1] - y[1]);
   const verses = inOrder(Object.keys(learning.value));
   const own = inOrder(Object.keys(notes.value));
+  const lit = inOrder(Object.keys(highlights.value));
   const go = (v: number) => {
     close();
     if (openPanel.peek()) closeExtra('navigate');
@@ -275,12 +277,34 @@ function List({ a }: { a: Atlas }) {
         </section>
       )}
       <Removed kind="note" />
-      {verses.length + own.length > 0 ? (
+      {lit.length > 0 && (
+        <section>
+          <h3>Your highlights</h3>
+          <ul class="mine-list">
+            {lit.map(([id, v]) => (
+              <li key={id}>
+                <button type="button" class="mine-ref" onClick={() => go(v)}>
+                  <span class="mine-lit" style={{ '--hl': highlights.value[id].color }}>
+                    {label(a, v)}
+                  </span>
+                </button>
+                <span class="mine-acts">
+                  <button type="button" class="mine-link" onClick={() => removeHighlight(id)} aria-label={`Take the highlight off ${label(a, v)}`}>
+                    Remove
+                  </button>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <Removed kind="highlight" />
+      {verses.length + own.length + lit.length > 0 ? (
         <div class="mine-foot">
           <p>
             <WhereKept /> Clearing the browser’s data deletes them, so save a copy of anything you want to keep.
           </p>
-          <button type="button" class="btn" onClick={() => saveCopy(a, verses, own)}>
+          <button type="button" class="btn" onClick={() => saveCopy(a, verses, own, lit)}>
             Save a copy
           </button>
         </div>

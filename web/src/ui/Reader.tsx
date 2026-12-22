@@ -22,7 +22,7 @@ import { TourBar } from './TourBar';
 import { READ_AFTER_MS, markRead } from '../data/reading';
 import { OMITTED } from './common';
 import { Listen } from './own-audio';
-import { notes } from '../data/mine';
+import { highlights, notes } from '../data/mine';
 import { DueLine, MineRow, PENCIL } from './mine';
 import { DepthControl } from './Depth';
 import { NextChapter } from './phone/Read';
@@ -294,6 +294,8 @@ export function Reader({ a }: { a: Atlas }) {
           const english = liveVerses ? liveVerses[String(i + 1)] ?? '' : row[0];
           const words = other ? row[1] : row[1].filter((w) => !(w[5] & FLAG.otherEditions));
           const xc = linkCount(a, v);
+          const own = `${b.osis}.${chapter}.${i + 1}`;
+          const lit = english ? highlights.value[own]?.color : undefined;
           const lang = isHebrew ? 'he' : 'gr';
           const indexOf = (w: WordRow) => row[1].indexOf(w);
           // Pairs follow the BSB, so they are off while another version is shown.
@@ -307,11 +309,13 @@ export function Reader({ a }: { a: Atlas }) {
                 <button class="num" aria-label={`Select verse ${i + 1}`}>
                   {i + 1}
                 </button>
-                {al ? (
-                  <PairedEnglish v={v} text={english} al={al} />
-                ) : !liveVerses && poem ? (
-                  <PoetryLines text={english} lines={poem} />
-                ) : english || <span class="muted">{liveVerses ? `The ${tr} does not include this verse in its main text.` : OMITTED}</span>}
+                <span class={lit && 'mine-lit'} style={lit && { '--hl': lit }}>
+                  {al ? (
+                    <PairedEnglish v={v} text={english} al={al} />
+                  ) : !liveVerses && poem ? (
+                    <PoetryLines text={english} lines={poem} />
+                  ) : english || <span class="muted">{liveVerses ? `The ${tr} does not include this verse in its main text.` : OMITTED}</span>}
+                </span>
                 {(xc > 0 || layered.has(v)) && <span class="xcs">
                 {xc > 0 && (
                   <button
@@ -341,7 +345,7 @@ export function Reader({ a }: { a: Atlas }) {
                   </button>
                 )}
                 </span>}
-                {notes.value[`${b.osis}.${chapter}.${i + 1}`] && sel.value !== v && (
+                {notes.value[own] && sel.value !== v && (
                   <button
                     class="mine-mark"
                     onClick={(e) => {

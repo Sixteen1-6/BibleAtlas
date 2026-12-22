@@ -1,5 +1,5 @@
 // The reader's own things on the page: the quiet row under an open verse
-// (Memorize, Add a note), the note itself, the line at the top on a day a
+// (Memorize, Add a note, Highlight), the note itself, the line at the top on a day a
 // verse comes back, and the button that lists it all. That button and that
 // line exist only once there is something behind them. data/mine.ts keeps
 // everything, in this browser only.
@@ -7,7 +7,7 @@
 import './mine.css';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { type Atlas, label } from '../../data/atlas';
-import { dueToday, hasMine, idOf, keeps, learning, notes, putBack, removeNote, removed, today, writeNote } from '../../data/mine';
+import { dueToday, hasMine, highlight, highlights, idOf, keeps, learning, notes, putBack, removeHighlight, removeNote, removed, today, writeNote } from '../../data/mine';
 import * as S from '../../state';
 import { fromOsis } from '../../url';
 import { mineOpen, practice } from './state';
@@ -59,7 +59,7 @@ export function MineButton() {
         removed.value = null;
         mineOpen.value = { page: 'list' };
       }}
-      title="The verses you are memorizing and the notes you wrote"
+      title="The verses you are memorizing, your notes and your highlights"
       aria-label="Your verses and notes"
     >
       {PENCIL}
@@ -103,12 +103,14 @@ export function DueLine({ a }: { a: Atlas }) {
 }
 
 /** "Note deleted. Undo", where it was taken out. */
-export function Removed({ kind, id }: { kind: 'note' | 'learning'; id?: string }) {
+const GONE = { note: 'Note deleted.', learning: 'Taken off your list.', highlight: 'Highlight removed.' };
+
+export function Removed({ kind, id }: { kind: keyof typeof GONE; id?: string }) {
   const r = removed.value;
   if (!r || r.kind !== kind || (id !== undefined && r.id !== id)) return null;
   return (
     <p class="mine-undo" role="status">
-      {kind === 'note' ? 'Note deleted.' : 'Taken off your list.'}{' '}
+      {GONE[kind]}{' '}
       <button type="button" class="mine-link" onClick={putBack}>
         Undo
       </button>
@@ -180,9 +182,53 @@ function Editor({ id, name, done }: { id: string; name: string; done: () => void
   );
 }
 
-/** Under the open verse: Memorize, and the reader's own note. */
+/** The colors on offer, before any the reader mixes. */
+const COLORS: [name: string, color: string][] = [
+  ['Yellow', '#ffd34d'],
+  ['Orange', '#ff9f45'],
+  ['Pink', '#ff7aa8'],
+  ['Purple', '#a98bff'],
+  ['Blue', '#5fb4ff'],
+  ['Green', '#5fcf80'],
+];
+/** How many of the reader's own colors stay on offer. */
+const OWN_COLORS = 3;
+
+/** The colors for one verse. The one it has is marked, and a tap on it takes it away. */
+function Colors({ id, name }: { id: string; name: string }) {
+  const at = highlights.value[id]?.color;
+  // Colors the reader mixed, the latest first, so a second verse can match the first.
+  // They keep their places while one is being mixed here.
+  const [own] = useState(() => {
+    const ready = new Set(COLORS.map(([, c]) => c));
+    const mixed = Object.values(highlights.peek())
+      .filter((h) => !ready.has(h.color))
+      .sort((x, y) => (x.at < y.at ? 1 : -1));
+    return [...new Set(mixed.map((h) => h.color))].slice(0, OWN_COLORS);
+  });
+  const mixing = at !== undefined && !own.includes(at) && !COLORS.some(([, c]) => c === at);
+  return (
+    <div class="mine-colors" role="group" aria-label={`Highlight ${name}`}>
+      {[...COLORS, ...own.map((c): [string, string] => ['Your own color', c])].map(([word, c]) => (
+        <button key={c} type="button" class="mine-color" style={{ '--c': c }} aria-pressed={at === c} aria-label={word} title={at === c ? 'Take the highlight away' : word} onClick={() => (at === c ? removeHighlight(id) : ((removed.value = null), highlight(id, c)))} />
+      ))}
+      <label class="mine-any" data-on={mixing} style={mixing ? { '--c': at } : undefined}>
+        <input type="color" value={at ?? COLORS[0][1]} onInput={(e) => ((removed.value = null), highlight(id, e.currentTarget.value))} />
+        Any color
+      </label>
+      {at && (
+        <button type="button" class="mine-link" onClick={() => removeHighlight(id)}>
+          Remove
+        </button>
+      )}
+    </div>
+  );
+}
+
+/** Under the open verse: Memorize, the reader's own note, and its highlight. */
 export function MineRow({ a, v, omitted }: { a: Atlas; v: number; omitted: boolean }) {
   const [editing, setEditing] = useState(false);
+  const [coloring, setColoring] = useState(false);
   const row = useRef<HTMLDivElement>(null);
   const id = idOf(a, v);
   const name = label(a, v);
@@ -225,7 +271,14 @@ export function MineRow({ a, v, omitted }: { a: Atlas; v: number; omitted: boole
             {note ? 'Edit your note' : 'Add a note'}
           </button>
         )}
+        {!omitted && (
+          <button type="button" class={`xt-chip${coloring ? ' xt-on' : ''}`} data-mine="highlight" aria-expanded={coloring} onClick={() => setColoring(!coloring)}>
+            Highlight
+          </button>
+        )}
       </div>
+      {coloring && <Colors id={id} name={name} />}
+      <Removed kind="highlight" id={id} />
     </div>
   );
 }
