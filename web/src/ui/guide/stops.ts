@@ -324,6 +324,13 @@ export function buildParts(): Part[] {
           light: extra('people'),
         },
         {
+          id: 'journeys',
+          title: 'Follow a journey',
+          body: 'Walk with Abraham, the Exodus, Jesus or Paul on the map of the Bible lands, stop by stop, with the verse for each. A verse that is a stop says so.',
+          scene: { depth: 'study', verse: 'Acts.13.6', extra: 'journeys' },
+          light: extra('journeys'),
+        },
+        {
           id: 'paths',
           title: 'Paths between two verses',
           body: 'Choose any two verses, and the app finds up to three roads of links that join them. Here is one from the lamb God provides to John the Baptist’s words.',
@@ -505,7 +512,7 @@ export function buildParts(): Part[] {
         {
           id: 'own-audio',
           title: 'Listen to your own recording',
-          body: 'If you have a recording of the Bible, add it here and listen beside the text. It stays on this device, and the verse being read lights up when the recording comes with captions.',
+          body: 'Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up.',
           scene: { menu: true },
           light: ['.oa-open'],
         },
