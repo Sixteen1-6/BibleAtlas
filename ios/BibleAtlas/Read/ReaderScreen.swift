@@ -12,8 +12,7 @@ struct ReaderScreen: View {
             .onChange(of: player.now) { old, new in
                 // The page goes on with the reading only if it was on the chapter being read.
                 guard let new, let old, old == app.place else { return }
-                app.arriveAt = nil
-                app.place = new
+                app.follow(to: new)
             }
             .onAppear { appearance.apply() }
             .onChange(of: appearance) { appearance.apply() }
@@ -90,8 +89,7 @@ private struct Pager: UIViewControllerRepresentable {
         func pageViewController(_ pages: UIPageViewController, didFinishAnimating _: Bool, previousViewControllers _: [UIViewController], transitionCompleted done: Bool) {
             turning = false
             if done, let page = pages.viewControllers?.first as? Page, page.place != app.place {
-                app.arriveAt = nil
-                app.place = page.place
+                app.follow(to: page.place)
             } else {
                 // The chapter may have changed under a swipe that was let go.
                 show(app.place, in: pages)

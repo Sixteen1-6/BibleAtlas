@@ -17,6 +17,7 @@ private struct Shelf: View {
     @Environment(AppModel.self) private var app
     @Environment(Player.self) private var player
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
     @State private var picking = false
     @State private var folders = false
     @State private var sure = false
@@ -29,28 +30,23 @@ private struct Shelf: View {
         let books = own.booksKept
         NavigationStack {
             List {
-                Section {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("Do you have a recording of the Bible? Add it here to listen beside the text, with its words if you have them.")
-                            .foregroundStyle(Color("Ink"))
-                        Text("Your files stay on this iPhone. They are never sent anywhere.")
-                            .font(.subheadline)
-                            .foregroundStyle(Color("Muted"))
-                    }
-                    .listRowBackground(Color.clear)
-                    .listRowInsets(EdgeInsets(top: 4, leading: 20, bottom: 4, trailing: 20))
-                }
                 report
+                if books.isEmpty { intro }
                 if !books.isEmpty {
                     Section {
                         ForEach(books, id: \.self) { b in row(b) }
-                            .onDelete { at in for i in at { own.remove(book: books[i]) } }
+                            .onDelete { at in
+                                for i in at { own.remove(book: books[i]) }
+                                adder.forgetResult()
+                            }
                             .deleteDisabled(adder.busy)
                     } footer: {
                         Text("\(AudioText.count(own.chapters.count, "chapter")), \(AudioText.size(own.bytes())) on this iPhone.").foregroundStyle(Color("Muted"))
                     }
                     .listRowBackground(Color("SurfaceRaised"))
                 }
+                // Once there is something to play, it comes first.
+                if !books.isEmpty { intro }
                 naming(open: books.isEmpty)
                 if !books.isEmpty {
                     Section {
@@ -60,6 +56,8 @@ private struct Shelf: View {
                             .confirmationDialog("Remove all recordings from this iPhone?", isPresented: $sure, titleVisibility: .visible) {
                                 Button("Remove all", role: .destructive) {
                                     own.remove(book: nil)
+                                    // "Added 2 chapters" is no longer so.
+                                    adder.forgetResult()
                                     editing = .inactive
                                 }
                             } message: {
@@ -94,21 +92,36 @@ private struct Shelf: View {
         .onDisappear { if !adder.busy { adder.forgetResult() } }
     }
 
+    private var intro: some View {
+        Section {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Do you have a recording of the Bible? Add it here to listen beside the text, with its words if you have them.")
+                    .foregroundStyle(Color("Ink"))
+                Text("Your files stay on this iPhone. They are never sent anywhere.")
+                    .font(.subheadline)
+                    .foregroundStyle(Color("Muted"))
+            }
+            .listRowBackground(Color.clear)
+            .listRowInsets(EdgeInsets(top: 4, leading: 20, bottom: 4, trailing: 20))
+        }
+    }
+
     // MARK: Books
 
+    /// Drawn once more as its book is removed, so nothing here may count on a chapter being left.
     private func row(_ b: Int) -> some View {
         let book = app.atlas.books[b], kept = own.chapters(in: b)
         return Button {
-            // The chapter in the player if it is this book's, or the book's first.
-            let first = player.now.flatMap { $0.book == b ? $0 : nil } ?? kept[0]
-            if player.now != first || !player.playing { player.listen(first) }
-            app.open(first)
+            guard let p = player.lastPlace(in: b) ?? own.chapters(in: b).first else { return }
+            if player.now != p || !player.playing { player.listen(p) }
+            app.open(p)
         } label: {
             HStack(spacing: 14) {
-                BookCover(url: own.cover(of: b), name: book.name).frame(width: 52)
+                // Beside very large words it would leave them no room.
+                if !isLargeType { BookCover(url: own.cover(of: b), name: book.name).frame(width: 52) }
                 VStack(alignment: .leading, spacing: 2) {
                     Text(book.name).font(.headline).fontDesign(.serif).foregroundStyle(Color("Ink"))
-                    Text(about(kept, of: book.chapters.count)).font(.subheadline).foregroundStyle(Color("Muted"))
+                    Text(about(b, kept, of: book.chapters.count)).font(.subheadline).foregroundStyle(Color("Muted"))
                 }
                 Spacer(minLength: 0)
                 Image(systemName: "play.fill").foregroundStyle(Color.accentColor).accessibilityHidden(true)
@@ -120,10 +133,10 @@ private struct Shelf: View {
         .accessibilityHint("Plays it")
     }
 
-    private func about(_ kept: [Place], of all: Int) -> String {
+    private func about(_ b: Int, _ kept: [Place], of all: Int) -> String {
         let n = kept.count == all ? AudioText.count(all, "chapter") : "\(kept.count) of \(AudioText.count(all, "chapter"))"
         let words = kept.filter { own.kept[$0]?.words != nil }.count
-        return [n, words == 0 ? nil : words == kept.count ? "with words" : "some with words", AudioText.size(own.bytes(in: kept[0].book))].compactMap { $0 }.joined(separator: ", ")
+        return [n, words == 0 ? nil : words == kept.count ? "with words" : "some with words", AudioText.size(own.bytes(in: b))].compactMap { $0 }.joined(separator: ", ")
     }
 
     // MARK: Adding
@@ -161,6 +174,7 @@ private struct Shelf: View {
             }
         }
         .buttonStyle(.plain)
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         .foregroundStyle(Color.accentColor)
         .padding(.horizontal, 20)
         .padding(.top, 12)

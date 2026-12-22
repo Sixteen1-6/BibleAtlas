@@ -26,11 +26,17 @@ func setLines(_ text: String, _ lines: [PoetryLine]) -> [SetLine] {
 }
 
 extension Atlas {
+    func startsPsalm(_ v: Int) -> Bool { books[Int(verseBook[v])].osis == "Ps" && number(of: v) == 1 }
+
     /// What Copy and Share give: the words, where they are, and the translation.
     func quotation(_ v: Int) -> String { "\(bsb[v])\n\(label(v)) (BSB)" }
 
     /// The site at this verse.
     func address(_ v: Int) -> URL { URL(string: "https://everyversemap.com/#v=\(osis(v))&tab=connections")! }
+
+    /// The site at a word or a theme: its full study.
+    func address(root r: Int) -> URL { URL(string: "https://everyversemap.com/#w=\(lemmas.key[r])&tab=word")! }
+    func address(theme j: Int) -> URL { URL(string: "https://everyversemap.com/#t=\(themes[j].id)&tab=themes")! }
 
     /// The words of a passage, its first verses when it is long.
     func words(_ v: Int, span: Int = 1) -> String {

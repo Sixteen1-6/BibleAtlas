@@ -55,8 +55,7 @@ struct MiniPlayer: View {
             // The page goes along with the reading, if it was on that chapter.
             .onChange(of: player.now) { old, new in
                 guard let old, let new, app.place == old else { return }
-                app.arriveAt = nil
-                app.place = new
+                app.follow(to: new)
             }
         }
     }

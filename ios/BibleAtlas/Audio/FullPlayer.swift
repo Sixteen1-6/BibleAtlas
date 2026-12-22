@@ -19,6 +19,7 @@ struct FullPlayer: View {
                     HStack(spacing: 24) {
                         middle(now)
                         VStack(spacing: 8) {
+                            done
                             Spacer(minLength: 0)
                             title(now)
                             controls(now)
@@ -29,12 +30,13 @@ struct FullPlayer: View {
                     .padding(.top, 20)
                 } else {
                     VStack(spacing: 0) {
+                        done.padding(.horizontal, 20)
                         middle(now)
                         controls(now)
                             .padding(.horizontal, 20)
                             .padding(.top, 10)
                     }
-                    .padding(.top, 24)
+                    .padding(.top, 12)
                 }
             }
         }
@@ -42,6 +44,21 @@ struct FullPlayer: View {
         .presentationDragIndicator(.visible)
         // Its book was removed, or it was put away from the lock screen.
         .onChange(of: player.now == nil) { _, gone in if gone { dismiss() } }
+        // Following the words needs no touch, so the phone would lock by itself.
+        .onChange(of: [follows, adding], initial: true) { UIApplication.shared.isIdleTimerDisabled = follows || adding }
+        .onDisappear { UIApplication.shared.isIdleTimerDisabled = adding }
+    }
+
+    private var adding: Bool { player.adder?.busy == true }
+    private var follows: Bool { player.playing && !large && player.sleep == .off }
+
+    private var done: some View {
+        Button("Done") { dismiss() }
+            .font(.body.weight(.semibold))
+            .frame(minWidth: 44, minHeight: 44)
+            .contentShape(Rectangle())
+            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+            .frame(maxWidth: .infinity, alignment: .trailing)
     }
 
     private var hasWords: Bool { !player.lines.isEmpty }
@@ -228,6 +245,15 @@ private struct Scrubber: View {
                 }
             }
             .tint(Color.accentColor)
+            // The slider does not always say that it was let go. Once it has been still a moment, go there.
+            .task(id: held) {
+                guard let h = held else { return }
+                try? await Task.sleep(for: .milliseconds(300))
+                if Task.isCancelled { return }
+                player.seek(to: h)
+                held = nil
+            }
+            .onChange(of: player.now) { held = nil }
             .disabled(length <= 0)
             .frame(minHeight: 44)
             .accessibilityLabel("Place in the chapter")
@@ -251,6 +277,8 @@ private struct SpokenWords: View {
     @Environment(\.accessibilityReduceMotion) private var still
     /// Until when the reader's own scrolling is left alone.
     @State private var free = Date.distantPast
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
+    @Environment(\.verticalSizeClass) private var height
 
     var body: some View {
         // One copy for the whole list, so a row never asks a shorter new chapter for a line it has not.
@@ -279,7 +307,7 @@ private struct SpokenWords: View {
     private func show(_ scroll: ScrollViewProxy, calm: Bool) {
         guard Date() > free else { return }
         // Before the first line is said, the top: the list may still be where the last chapter was.
-        withAnimation(calm ? nil : .easeInOut(duration: 0.35)) { scroll.scrollTo(max(player.line, 0), anchor: UnitPoint(x: 0.5, y: 0.38)) }
+        withAnimation(calm ? nil : .easeInOut(duration: 0.35)) { scroll.scrollTo(max(player.line, 0), anchor: isLargeType || height == .compact ? .top : UnitPoint(x: 0.5, y: 0.38)) }
     }
 
     /// The verse number, on the verse's first line only.

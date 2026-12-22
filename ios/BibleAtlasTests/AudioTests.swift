@@ -5,6 +5,7 @@
 import AVFoundation
 import Compression
 import MediaPlayer
+import SwiftUI
 import XCTest
 import zlib
 @testable import BibleAtlas
@@ -567,6 +568,49 @@ final class AudioTests: XCTestCase {
         XCTAssertEqual(player.time.at, 0)
         player.previous()
         try await until("John") { player.now == place("John", 3) && player.playing }
+    }
+
+    func testANextByMistakeLosesNoPlace() async throws {
+        await add(try write("John 3.wav", silence(60)), try write("John 4.wav", silence(60)), try write("John 3.vtt", Data("3:7\n00:00.000 --> 00:59.000\na\n".utf8)))
+        player.listen(place("John", 3))
+        try await until("the verse") { player.playing && player.verse == 7 && player.time.length > 0 }
+        player.seek(to: 30)
+        try await until("the seek") { player.time.at > 30.1 }
+        player.next()
+        XCTAssertEqual(player.now, place("John", 4))
+        XCTAssertNil(player.verse, "the old chapter's verse is not the new one's")
+        try await until("the next") { player.time.length > 0 && player.playing }
+        player.previous()
+        try await until("where it was left") { player.now == place("John", 3) && player.time.length > 0 && player.time.at >= 30 }
+    }
+
+    func testABookGoesOnFromItsLastChapter() async throws {
+        await add(try write("John 3.wav", silence(20)), try write("John 4.wav", silence(20)), try write("Acts 1.wav", silence(20)))
+        let john = place("John", 3).book
+        XCTAssertNil(player.lastPlace(in: john))
+        player.listen(place("John", 4))
+        XCTAssertEqual(player.lastPlace(in: john), place("John", 4))
+        try await until("it to play") { player.time.at > 0.2 }
+        player.close()
+        player.listen(place("Acts", 1))
+        XCTAssertEqual(player.lastPlace(in: john), place("John", 4))
+        own.remove(book: john)
+        XCTAssertNil(player.lastPlace(in: john))
+    }
+
+    /// The row of a book is drawn once more after its chapters are gone.
+    func testRemovingBooksWhileTheirRowsAreShown() async throws {
+        for all in [true, false] {
+            await add(try write("John 3.wav", silence(1)), try write("Acts 1.wav", silence(1)))
+            let window = UIWindow(windowScene: UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first!)
+            window.rootViewController = UIHostingController(rootView: OwnAudioScreen().environment(AppModel(atlas: atlas, defaults: saved)).environment(player))
+            window.isHidden = false
+            try await Task.sleep(for: .milliseconds(400))
+            if all { own.remove(book: nil) } else { for b in own.booksKept { own.remove(book: b) } }
+            try await Task.sleep(for: .milliseconds(600))
+            XCTAssertTrue(own.booksKept.isEmpty)
+            window.isHidden = true
+        }
     }
 
     // MARK: What the site itself answers

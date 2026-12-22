@@ -12,6 +12,8 @@ struct ListenButton: View {
             Button { player.listen(place) } label: {
                 Label(on ? "Pause" : "Listen", systemImage: on ? "pause.fill" : "play.fill")
                     .font(.subheadline.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .padding(.horizontal, 16)
                     .frame(minHeight: 44)
                     .background(Color("AccentSoft"), in: Capsule())

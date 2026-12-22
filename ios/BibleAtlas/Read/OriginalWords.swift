@@ -4,11 +4,30 @@ import SwiftUI
 
 enum OriginalWords {
     /// A verse's words in the main text. Words only in other Greek editions are
-    /// left to the site, which says which editions have them.
+    /// left to the site, which says which editions have them, unless the verse is
+    /// in the English and has no others (John 7:53 to 8:11, Mark 16:9 to 20).
     static func of(_ v: Int, in atlas: Atlas) async -> [OriginalWord] {
         let p = atlas.place(of: v)
         guard let book = try? await TextStore.shared.book(atlas.books[p.book].osis) else { return [] }
-        return book.chapters[p.chapter - 1][atlas.number(of: v) - 1].words.filter { !$0.otherEditionsOnly && !$0.text.isEmpty }
+        let verse = book.chapters[p.chapter - 1][atlas.number(of: v) - 1]
+        let all = verse.words.filter { !$0.text.isEmpty }, main = all.filter { !$0.otherEditionsOnly }
+        return main.isEmpty && !verse.english.isEmpty ? all : main
+    }
+
+    /// What to say over the words.
+    static func note(_ words: [OriginalWord], _ atlas: Atlas, _ v: Int) -> String {
+        let hebrew = atlas.books[atlas.place(of: v).book].isOldTestament
+        let order = "The English under each word follows the order of the original, so it can read oddly."
+        if words.allSatisfy(\.otherEditionsOnly) { return "Some old manuscripts do not have this passage. These are the Greek words from those that do. \(order)" }
+        return "\(language(words, atlas, v))\(hebrew ? ", read from right to left" : ""). Tap a word to see where else it is used. \(order)"
+    }
+
+    /// How often a word is there. The source splits a word into its senses, and one
+    /// name among its people and places, so a count of one part must not pass for the whole.
+    static func tally(times: Int, verses: Int, others: Int) -> String {
+        let sense = others > 0
+        if times == 1 { return sense ? "Once in this sense" : "Once in the Bible" }
+        return "\(times.formatted()) times\(sense ? " in this sense" : ""), in \(verses.formatted()) \(verses == 1 ? "verse" : "verses")"
     }
 
     static func language(_ words: [OriginalWord], _ atlas: Atlas, _ v: Int) -> String {
@@ -44,8 +63,9 @@ enum OriginalWords {
         return words.isEmpty ? "Its meaning is not certain." : words
     }
 
-    /// Double brackets around a passage some manuscripts leave out (John 7:53) are not part of the word.
-    static func script(_ text: String) -> String { text.filter { !"[]".contains($0) } }
+    /// Double brackets around a passage some manuscripts leave out (John 7:53), and
+    /// the marks where a paragraph ends, are not part of the word.
+    static func script(_ text: String) -> String { text.filter { !"[]¶¬".contains($0) } }
 
     /// "miz.Mor" shows its syllables with dots, which look like ends of sentences.
     static func aloud(_ translit: String) -> String { translit.replacingOccurrences(of: ".", with: "-") }
@@ -67,6 +87,12 @@ extension Atlas {
 
     /// How many times a word is in the main text.
     func times(ofRoot r: Int) -> Int { Int(lOff[r + 1]) - Int(lOff[r]) }
+
+    /// How many times the same word, by its number and spelling, is there in its other senses.
+    func timesInOtherSenses(ofRoot r: Int) -> Int {
+        let number = lemmas.key[r].prefix(5)
+        return lemmas.key.indices.reduce(0) { $1 != r && lemmas.key[$1].hasPrefix(number) && lemmas.word[$1] == lemmas.word[r] ? $0 + times(ofRoot: $1) : $0 }
+    }
 }
 
 struct OriginalWordsPage: View {
@@ -79,7 +105,7 @@ struct OriginalWordsPage: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 if !words.isEmpty {
-                    Text("\(OriginalWords.language(words, app.atlas, verse))\(hebrew ? ", read from right to left" : ""). Tap a word to see every verse that has it.")
+                    Text(OriginalWords.note(words, app.atlas, verse))
                         .font(.subheadline).foregroundStyle(Color("Muted"))
                         .fixedSize(horizontal: false, vertical: true)
                     Flow(spacing: 8) {
@@ -114,7 +140,8 @@ struct OriginalWordsPage: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
         .frame(minWidth: 52, minHeight: 44)
-        if let r = w.root {
+        // The lists of verses do not count words that are only in other editions.
+        if let r = w.root, !w.otherEditionsOnly {
             NavigationLink(value: VerseStep.word(r)) {
                 face
                     .background(RoundedRectangle(cornerRadius: 12).fill(Color("SurfaceRaised")))
@@ -133,6 +160,7 @@ struct WordPage: View {
     let root: Int
     @Environment(AppModel.self) private var app
     @State private var verses: [Int] = []
+    @State private var others = 0
 
     var body: some View {
         let l = app.atlas.lemmas
@@ -147,7 +175,13 @@ struct WordPage: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, 10)
                 if !verses.isEmpty {
-                    Heading(tally).padding(.top, 20)
+                    Heading(OriginalWords.tally(times: app.atlas.times(ofRoot: root), verses: verses.count, others: others)).padding(.top, 20)
+                    if others > 0 {
+                        Text("The same word is used \(others == 1 ? "once more" : "\(others.formatted()) more times") in another sense, or for another person or place.")
+                            .font(.footnote).foregroundStyle(Color("Muted"))
+                            .fixedSize(horizontal: false, vertical: true)
+                            .padding(.top, 2)
+                    }
                     ForEach(verses, id: \.self) { PassageRow(verse: $0) }
                 }
             }
@@ -155,17 +189,12 @@ struct WordPage: View {
             .padding(.bottom, 24)
         }
         .background(Color("Surface"))
+        .safeAreaInset(edge: .bottom, spacing: 0) { SiteBar(name: "More on this word", address: app.atlas.address(root: root)) }
         .navigationTitle("Word")
         .navigationBarTitleDisplayMode(.inline)
         .task {
             let atlas = app.atlas, root = root
-            verses = await Task.detached(priority: .userInitiated) { atlas.verses(withRoot: root) }.value
+            (verses, others) = await Task.detached(priority: .userInitiated) { (atlas.verses(withRoot: root), atlas.timesInOtherSenses(ofRoot: root)) }.value
         }
-    }
-
-    private var tally: String {
-        let times = app.atlas.times(ofRoot: root)
-        if times == 1 { return "Once in the Bible" }
-        return "\(times.formatted()) times, in \(verses.count.formatted()) \(verses.count == 1 ? "verse" : "verses")"
     }
 }

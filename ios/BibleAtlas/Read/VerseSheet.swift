@@ -11,26 +11,38 @@ enum VerseStep: Hashable {
 
 struct VerseSheet: View {
     let verse: Int
+    @Environment(AppModel.self) private var app
     @State private var path: [VerseStep] = []
 
     var body: some View {
         NavigationStack(path: $path) {
             VersePage(verse: verse, isFirst: true)
+                .toolbar { done }
                 .navigationDestination(for: VerseStep.self) { step in
-                    switch step {
-                    case .verse(let v): VersePage(verse: v, isFirst: false)
-                    case .theme(let j): ThemePage(theme: j)
-                    case .words(let v): OriginalWordsPage(verse: v)
-                    case .word(let r): WordPage(root: r)
+                    Group {
+                        switch step {
+                        case .verse(let v): VersePage(verse: v, isFirst: false)
+                        case .theme(let j): ThemePage(theme: j)
+                        case .words(let v): OriginalWordsPage(verse: v)
+                        case .word(let r): WordPage(root: r)
+                        }
                     }
+                    .toolbar { done }
                 }
         }
         // Another verse in the same sheet starts over.
         .onChange(of: verse) { path = [] }
         .id(verse)
         .presentationDetents([.medium, .large])
+        // A drag moves the list; the handle makes the sheet taller.
+        .presentationContentInteraction(.scrolls)
         .presentationDragIndicator(.visible)
         .presentationBackground(Color("Surface"))
+    }
+
+    /// With the phone on its side there is no handle and nothing outside to tap.
+    private var done: some ToolbarContent {
+        ToolbarItem(placement: .confirmationAction) { Button("Done") { app.sheet = nil } }
     }
 }
 
@@ -41,6 +53,7 @@ private struct VersePage: View {
     @Environment(AppModel.self) private var app
     @State private var facts: VerseFacts?
     @State private var words: [OriginalWord] = []
+    @State private var lines: [PoetryLine] = []
     @State private var all = false
     @State private var atlasOpen = false
 
@@ -52,9 +65,16 @@ private struct VersePage: View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 0) {
                 let text = atlas.bsb[verse]
-                Text(text.isEmpty ? omittedVerse : text)
-                    .scripture(scale: 0.95)
-                    .foregroundStyle(Color(text.isEmpty ? "Muted" : "Ink"))
+                Group {
+                    if lines.first?.kind != .title {
+                        Text(text.isEmpty ? omittedVerse : text)
+                            .scripture(scale: 0.95)
+                            .foregroundStyle(Color(text.isEmpty ? "Muted" : "Ink"))
+                    } else {
+                        // Set apart as on the page, so that a psalm's title does not read as its first words.
+                        VerseLines(lines: setLines(text, lines), scale: 0.95)
+                    }
+                }
                     .textSelection(.enabled)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, 4)
@@ -81,10 +101,12 @@ private struct VersePage: View {
         .navigationBarTitleDisplayMode(.inline)
         .task(id: verse) {
             async let found = VerseFacts.of(verse, in: atlas)
+            let p = atlas.place(of: verse)
+            lines = (try? await TextStore.shared.book(atlas.books[p.book].osis))?.chapters[p.chapter - 1][atlas.number(of: verse) - 1].lines ?? []
             words = await OriginalWords.of(verse, in: atlas)
             facts = await found
         }
-        .sheet(isPresented: $atlasOpen) { FullAtlas(address: atlas.address(verse)) }
+        .sheet(isPresented: $atlasOpen) { FullAtlas(name: "Notes and maps", address: atlas.address(verse)) }
     }
 
     private func themes(_ list: [Int]) -> some View {
@@ -128,6 +150,7 @@ private struct VersePage: View {
 
     @ViewBuilder private func links(_ list: [Link]) -> some View {
         Heading("Linked passages").padding(.top, 14)
+        Text("Chosen by readers of the Bible, strongest first.").font(.footnote).foregroundStyle(Color("Muted")).padding(.top, 2)
         ForEach(all ? list : Array(list.prefix(Self.few))) { l in
             PassageRow(verse: l.verse, span: l.span)
         }
@@ -141,18 +164,8 @@ private struct VersePage: View {
 
     private var actions: some View {
         HStack(spacing: 4) {
-            Button { atlasOpen = true } label: {
-                Text("Open in the full atlas")
-                    .font(.body.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.7)
-                    .foregroundStyle(Color.accentColor)
-                    .padding(.horizontal, 12)
-                    .frame(maxWidth: .infinity, minHeight: 48)
-                    .background(Capsule().fill(Color("SurfaceRaised")))
-                    .overlay(Capsule().strokeBorder(Color("Hairline")))
-                    .contentShape(Capsule())
-            }
-            .buttonStyle(.plain)
-            .accessibilityHint("Notes, maps and Christian writers on this verse, on everyversemap.com")
+            SiteKey(name: "Notes and maps") { atlasOpen = true }
+            .accessibilityHint("Study notes, places and more on this verse, from everyversemap.com")
             if !atlas.bsb[verse].isEmpty {
                 CopyKey(text: atlas.quotation(verse))
                 ShareLink(item: atlas.quotation(verse)) {
@@ -217,7 +230,8 @@ struct PassageRow: View {
                 Text(app.atlas.label(verse, span: span)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
                 Text(app.atlas.words(verse, span: span))
                     .scripture(scale: 0.85).foregroundStyle(Color("Ink"))
-                    .lineLimit(4)
+                    // A psalm's title comes before its first verse, and can fill four lines alone.
+                    .lineLimit(app.atlas.startsPsalm(verse) ? 8 : 4)
                     .multilineTextAlignment(.leading)
             }
             .padding(.vertical, 10)

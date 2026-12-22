@@ -263,13 +263,19 @@ struct SearchScreen: View {
         } else if let answer, answer.query == typed, answer.nothing == nil {
             // A search that found nothing is not worth offering again.
             remember(typed)
+            if let best = answer.rows.first { say("Best match, \(best.label)") }
+        } else if let answer, answer.query == typed, let nothing = answer.nothing {
+            say(nothing)
         }
     }
 
     private func go(_ d: SearchAnswer.Destination) {
         remember(d.label)
-        if let chapter = d.reference.chapter(in: app.atlas) { app.open(chapter) } else { app.open(verse: d.reference.first) }
+        if let chapter = d.reference.chapter(in: app.atlas) { app.open(found: chapter) } else { app.open(verse: d.reference.first) }
     }
+
+    /// For those who cannot see that the results have come.
+    private func say(_ s: String) { AccessibilityNotification.Announcement(s).post() }
 
     private func remember(_ query: String?) {
         guard let query, !SearchEngine.isAboutEndingLife(query) else { return }

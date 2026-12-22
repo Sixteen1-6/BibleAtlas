@@ -146,6 +146,8 @@ final class Player {
         wanted = !still
         goOnAfter = false
         queue.pause()
+        // The page must not look for the old chapter's verse in the new one.
+        if now != place { verse = nil }
         now = place
         trouble = nil
         time.at = from
@@ -190,10 +192,22 @@ final class Player {
     }
 
     func back() { seek(to: time.at - Self.skip) }
-    func next() { if let p = beside(1) { open(p) } }
-    /// As a music player does: back to the start first, then to the chapter before.
+    func next() {
+        guard let p = beside(1) else { return }
+        // It may have been pressed by mistake.
+        keepPlace()
+        open(p)
+    }
+    /// As a music player does: back to the start first, then to the chapter before,
+    /// where it was left if that was partway.
     func previous() {
-        if time.at <= 5, let p = beside(-1) { open(p) } else { seek(to: 0) }
+        if time.at <= 5, let p = beside(-1) { open(p, from: left(in: p)) } else { seek(to: 0) }
+    }
+
+    /// The chapter of a book to go on with: the one in the player, or the last one left.
+    func lastPlace(in book: Int) -> Place? {
+        if let now, now.book == book { return now }
+        return lefts.first { $0.place.book == book && has($0.place) }?.place
     }
 
     func setSpeed(_ s: Double) {
@@ -376,7 +390,7 @@ final class Player {
             // read it drops without a word: go on by hand.
             Task {
                 try? await Task.sleep(for: .seconds(0.5))
-                if wanted, !opening, current?.item === l.item, queue.currentItem == nil || queue.currentItem === l.item { next() }
+                if wanted, !opening, current?.item === l.item, queue.currentItem == nil || queue.currentItem === l.item, let p = beside(1) { open(p) }
             }
         } else if let next = beside(1) {
             open(next)

@@ -92,6 +92,10 @@ final class ReadTests: XCTestCase {
         let a = try await atlas()
         XCTAssertEqual(a.address(verse("John.3.16", a)).absoluteString, "https://everyversemap.com/#v=John.3.16&tab=connections")
         XCTAssertEqual(a.address(verse("1Cor.13.4", a)).absoluteString, "https://everyversemap.com/#v=1Cor.13.4&tab=connections")
+        XCTAssertEqual(a.address(root: a.lemmas.key.firstIndex(of: "H7200G")!).absoluteString, "https://everyversemap.com/#w=H7200G&tab=word")
+        XCTAssertEqual(a.address(theme: a.themes.firstIndex { $0.id == "lamb" }!).absoluteString, "https://everyversemap.com/#t=lamb&tab=themes")
+        XCTAssertTrue(a.lemmas.key.allSatisfy { $0.allSatisfy { $0.isASCII && ($0.isLetter || $0.isNumber) } })
+        XCTAssertTrue(a.themes.allSatisfy { URL(string: "https://everyversemap.com/#t=\($0.id)") != nil })
         XCTAssertEqual(a.quotation(verse("John.11.35", a)), "Jesus wept.\nJohn 11:35 (BSB)")
         XCTAssertEqual(a.words(verse("Matt.17.21", a)), omittedVerse)
     }
@@ -122,6 +126,8 @@ final class ReadTests: XCTestCase {
         for v in 0..<a.n {
             for w in await OriginalWords.of(v, in: a) {
                 XCTAssertFalse(OriginalWords.script(w.text).isEmpty, a.label(v))
+                // Not counted in the lists of verses, so these are shown without a way on.
+                if w.otherEditionsOnly { continue }
                 let english = OriginalWords.english(w)
                 if english.isEmpty || english.contains(where: { "[]<>{}¿`".contains($0) }) || english.contains("obj.") { XCTFail("\(a.label(v)) \(english)") }
                 guard let r = w.root else { continue }
@@ -142,6 +148,90 @@ final class ReadTests: XCTestCase {
             XCTAssertEqual(OriginalWords.plain(from), to)
         }
         XCTAssertEqual(OriginalWords.script("[[Καὶ"), "Καὶ")
+        XCTAssertEqual(OriginalWords.script("αὐτῶν.¶"), "αὐτῶν.")
+    }
+
+    /// The woman caught in adultery and the end of Mark are in the English, so their Greek is too.
+    func testPassagesSomeManuscriptsLeaveOutHaveTheirWords() async throws {
+        let a = try await atlas()
+        var others: [Int] = []
+        for v in 0..<a.n {
+            let words = await OriginalWords.of(v, in: a)
+            XCTAssertEqual(words.isEmpty, a.bsb[v].isEmpty, a.label(v))
+            if !words.isEmpty, words.allSatisfy(\.otherEditionsOnly) {
+                others.append(v)
+                XCTAssertTrue(OriginalWords.note(words, a, v).hasPrefix("Some old manuscripts do not have this passage."))
+            } else {
+                XCTAssertFalse(words.contains(where: \.otherEditionsOnly), a.label(v))
+            }
+        }
+        XCTAssertEqual(others, Array(verse("Mark.16.9", a)...verse("Mark.16.20", a)) + Array(verse("John.7.53", a)...verse("John.8.11", a)))
+    }
+
+    func testAWordInOneSenseDoesNotPassForTheWhole() async throws {
+        let a = try await atlas()
+        let provider = a.lemmas.key.firstIndex(of: "H7200N")!
+        XCTAssertEqual(a.times(ofRoot: provider), 1)
+        XCTAssertGreaterThan(a.timesInOtherSenses(ofRoot: provider), 1_000)
+        XCTAssertEqual(OriginalWords.tally(times: 1, verses: 1, others: 1_300), "Once in this sense")
+        XCTAssertEqual(OriginalWords.tally(times: 1, verses: 1, others: 0), "Once in the Bible")
+        XCTAssertEqual(OriginalWords.tally(times: 216, verses: 194, others: 162), "216 times in this sense, in 194 verses")
+        XCTAssertEqual(OriginalWords.tally(times: 3, verses: 1, others: 0), "3 times, in 1 verse")
+    }
+
+    // MARK: Keeping the reader's place
+
+    @MainActor private func model(_ a: Atlas, _ d: UserDefaults) -> AppModel { AppModel(atlas: a, defaults: d) }
+
+    private func fresh() -> UserDefaults {
+        let name = "ReadTests-\(UUID().uuidString)"
+        addTeardownBlock { UserDefaults.standard.removePersistentDomain(forName: name) }
+        return UserDefaults(suiteName: name)!
+    }
+
+    @MainActor func testTheWayBackAfterALink() async throws {
+        let a = try await atlas()
+        let app = model(a, fresh())
+        let psalm = a.place(of: verse("Ps.23.1", a)), john = a.place(of: verse("John.10.11", a))
+        app.open(psalm)
+        XCTAssertTrue(app.trail.isEmpty, "choosing a chapter is not a way off")
+        app.top = verse("Ps.23.4", a)
+        app.open(verse: verse("John.10.11", a))
+        XCTAssertEqual(app.trail.map(\.place), [psalm])
+        app.open(verse: verse("John.10.14", a))
+        XCTAssertEqual(app.trail.count, 1, "the same chapter is not another place")
+        app.open(verse: verse("1Cor.13.4", a))
+        app.goBack()
+        XCTAssertEqual(app.place, john)
+        app.goBack()
+        XCTAssertEqual(app.place, psalm)
+        XCTAssertEqual(app.arrival, .init(verse: verse("Ps.23.4", a), quiet: true))
+        XCTAssertTrue(app.trail.isEmpty)
+
+        app.open(found: john)
+        app.turn(1)
+        XCTAssertEqual(app.trail.count, 1, "one turn may be a slip")
+        app.turn(1)
+        XCTAssertTrue(app.trail.isEmpty)
+    }
+
+    @MainActor func testTheLineIsKeptWhenTurningBackAndBetweenVisits() async throws {
+        let a = try await atlas(), d = fresh()
+        let app = model(a, d)
+        let v = verse("John.3.16", a)
+        app.open(a.place(of: v))
+        app.top = v
+        app.turn(1)
+        XCTAssertNil(app.arrival)
+        app.turn(-1)
+        XCTAssertEqual(app.arrival, .init(verse: v, quiet: true))
+        app.keepTop()
+        XCTAssertEqual(model(a, d).arrival, .init(verse: v, quiet: true))
+        app.top = verse("John.3.1", a)
+        app.keepTop()
+        XCTAssertNil(model(a, d).arrival, "a chapter's start is its title")
+        app.turn(1)
+        XCTAssertNil(model(a, d).arrival)
     }
 
     func testLanguagesInPlainWords() async throws {

@@ -39,6 +39,14 @@ struct BookPicker: View {
                 .buttonStyle(.plain)
                 .accessibilityAddTraits(side == isOld ? .isSelected : [])
             }
+            Button("Done") { app.sheet = nil }
+                .font(.body.weight(.semibold))
+                .foregroundStyle(Color.accentColor)
+                .lineLimit(1)
+                .fixedSize()
+                .padding(.horizontal, 8)
+                .frame(minHeight: 44)
+                .contentShape(Rectangle())
         }
         .padding(4)
         .background(Capsule().fill(Color("SurfaceRaised")).overlay(Capsule().strokeBorder(Color("Hairline"))))

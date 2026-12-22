@@ -2,13 +2,14 @@ import SwiftUI
 
 struct SettingsScreen: View {
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
     @AppStorage(TextSize.key) private var step = TextSize.normal
     @AppStorage(Appearance.key) private var appearance = Appearance.system
 
     var body: some View {
         NavigationStack {
             Form {
-                Section("Text size") {
+                Section {
                     Text("The LORD is my shepherd; I shall not want.")
                         .scripture().foregroundStyle(Color("Ink"))
                         .fixedSize(horizontal: false, vertical: true)
@@ -21,23 +22,23 @@ struct SettingsScreen: View {
                     }
                     .foregroundStyle(Color("Muted"))
                     .frame(minHeight: 44)
-                }
+                } header: { head("Text size") }
                 .listRowBackground(Color("Surface"))
-                Section("Appearance") {
-                    Picker("Appearance", selection: $appearance) {
-                        ForEach(Appearance.allCases, id: \.self) { Text($0.name) }
+                Section {
+                    if isLargeType {
+                        // The side by side kind stays small whatever the phone's text size.
+                        looks.pickerStyle(.inline).labelsHidden()
+                    } else {
+                        looks.pickerStyle(.segmented).controlSize(.large).frame(minHeight: 44)
                     }
-                    .pickerStyle(.segmented)
-                    .controlSize(.large)
-                    .frame(minHeight: 44)
-                }
+                } header: { head("Appearance") }
                 .listRowBackground(Color("Surface"))
-                Section("How it works") {
+                Section {
                     line("hand.tap", "Tap a verse to see the passages it is linked to, its themes, and its Hebrew or Greek words.")
                     line("arrow.left.and.right", "Swipe left or right to turn the chapter. Tap the chapter’s name to go anywhere.")
                     line("list.number", "Links come strongest first, ranked by the votes of readers at OpenBible.info.")
-                    line("wifi.slash", "All of this works with no connection. The full atlas, with notes and maps, needs one.")
-                }
+                    line("wifi.slash", "All of this works with no connection. Notes and maps need one.")
+                } header: { head("How it works") }
                 .listRowBackground(Color("Surface"))
                 Section {
                     NavigationLink("Sources") { SourcesPage() }.frame(minHeight: 32)
@@ -51,8 +52,19 @@ struct SettingsScreen: View {
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
         }
         .presentationDetents([.medium, .large])
+        // A drag moves the page; the handle makes it taller.
+        .presentationContentInteraction(.scrolls)
         .presentationDragIndicator(.visible)
     }
+
+    private var looks: some View {
+        Picker("Appearance", selection: $appearance) {
+            ForEach(Appearance.allCases, id: \.self) { Text($0.name) }
+        }
+    }
+
+    /// The system's own gray is made for a white page, and too pale on this one.
+    private func head(_ s: String) -> some View { Text(s).foregroundStyle(Color("Muted")) }
 
     private func line(_ icon: String, _ text: String) -> some View {
         Label { Text(text).font(.subheadline).foregroundStyle(Color("Ink")) } icon: { Image(systemName: icon).foregroundStyle(Color.accentColor) }
@@ -71,7 +83,7 @@ enum UsedSources {
         ("tagnt", "The Greek words of the New Testament."),
         ("tbesh", "The short meanings of Hebrew and Aramaic words."),
         ("tbesg", "The short meanings of Greek words."),
-        ("clear-align", "Which English words translate which original words."),
+        ("clear-align", "Which English words translate which original words. Used on everyversemap.com."),
         ("kjv", "Lets search find a verse by its King James wording."),
         ("asv", "Lets search find a verse by its American Standard wording."),
     ]
@@ -91,7 +103,7 @@ private struct SourcesPage: View {
                     if let s = app.atlas.meta.sources.first(where: { $0.id == used.id }) { credit(s, used.use) }
                 }
             } footer: {
-                Text("Bible Atlas puts these works in a form of its own and joins them verse by verse. Some parts are left out.")
+                Text("Bible Atlas puts these works in a form of its own and joins them verse by verse. Some parts are left out.").foregroundStyle(Color("Muted"))
             }
             .listRowBackground(Color("Surface"))
         }

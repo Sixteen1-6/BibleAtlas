@@ -12,6 +12,8 @@ final class PageLight {
     var said: Int?
     /// The verses wholly in view.
     @ObservationIgnored var inView: [Int] = []
+    /// The first of them, or the last there was while one long verse fills the page.
+    @ObservationIgnored var top: Int?
     /// Until when the reader's own scrolling is left alone.
     @ObservationIgnored var freeUntil = Date.distantPast
     @ObservationIgnored var fade: Task<Void, Never>?
@@ -55,17 +57,26 @@ struct ChapterPage: View {
                                 VerseRow(verse: v, number: i + 1, english: atlas.bsb[v], lines: rows?[i].lines ?? [], light: light)
                                     .accessibilityFocused($heard, equals: v)
                             }
+                            // Inside, so that it keeps clear of the last verse when the page
+                            // opens partway down and the heights above are still guesses.
+                            NextChapter(place: place)
                         }
                         .scrollTargetLayout()
-                        NextChapter(place: place)
                     }
                 }
                 .padding(.horizontal, 20)
                 .frame(maxWidth: 680)
                 .frame(maxWidth: .infinity)
             }
-            .onScrollTargetVisibilityChange(idType: Int.self, threshold: 0.9) { light.inView = $0 }
+            .onScrollTargetVisibilityChange(idType: Int.self, threshold: 0.9) { seen in
+                light.inView = seen
+                if let first = seen.min() {
+                    light.top = first
+                    if app.place == place { app.top = first }
+                }
+            }
             .onScrollPhaseChange { was, phase in
+                if phase == .idle, app.place == place { app.keepTop() }
                 // The wait is counted from when the finger and the page have come to rest.
                 if phase == .interacting || phase == .decelerating {
                     light.freeUntil = .distantFuture
@@ -98,17 +109,26 @@ struct ChapterPage: View {
 private struct ChapterHead: View {
     let place: Place
     @Environment(AppModel.self) private var app
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
+    /// Read once: taking the line away under a tap would move the page.
+    @State private var hint = !UserDefaults.standard.bool(forKey: VerseRow.tapped)
 
     var body: some View {
-        HStack(alignment: .center, spacing: 12) {
+        // Beside very large words the button would have no room for its own.
+        let across = isLargeType ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12)) : AnyLayout(HStackLayout(alignment: .center, spacing: 12))
+        across {
             VStack(alignment: .leading, spacing: 2) {
                 Text(app.atlas.title(place))
                     .font(.largeTitle.weight(.semibold)).fontDesign(.serif)
                     .foregroundStyle(Color("Ink"))
                     .accessibilityAddTraits(.isHeader)
                 Text("Berean Standard Bible").font(.footnote).foregroundStyle(Color("Muted"))
+                // Nothing else on the page says so. Gone for good once one was tapped.
+                if hint {
+                    Text("Tap a verse to see what it is linked to.").font(.subheadline).foregroundStyle(Color("Muted")).padding(.top, 8)
+                }
             }
-            Spacer(minLength: 0)
+            if !isLargeType { Spacer(minLength: 0) }
             ListenButton(place: place)
         }
         .padding(.top, 20)
@@ -122,7 +142,10 @@ private struct NextChapter: View {
 
     var body: some View {
         if let next = app.atlas.chapter(place, step: 1) {
-            Button { app.open(next) } label: {
+            Button {
+                app.open(next)
+                AccessibilityNotification.ScreenChanged().post()
+            } label: {
                 HStack(spacing: 6) {
                     Text(app.atlas.title(next))
                     Image(systemName: "chevron.right").imageScale(.small)
@@ -156,7 +179,7 @@ struct VerseRow: View {
     @ScaledMetric(relativeTo: .caption) private var gutter: CGFloat = 23
 
     var body: some View {
-        Button { app.sheet = .verse(verse) } label: {
+        Button(action: open) {
             Group {
                 if typeSize.isAccessibilitySize {
                     // Beside very large words the number's column would take a third of the page.
@@ -176,7 +199,14 @@ struct VerseRow: View {
         .accessibilityLabel("Verse \(number). \(english.isEmpty ? omittedVerse : english)")
         .accessibilityHint("Opens its links, themes and original words")
         .accessibilityAddTraits(.isButton)
-        .accessibilityAction { app.sheet = .verse(verse) }
+        .accessibilityAction(.default, open)
+    }
+
+    static let tapped = "tappedVerse"
+
+    private func open() {
+        app.sheet = .verse(verse)
+        if !UserDefaults.standard.bool(forKey: Self.tapped) { UserDefaults.standard.set(true, forKey: Self.tapped) }
     }
 
     private var count: some View {
@@ -201,6 +231,7 @@ struct VerseRow: View {
 /// further in, a psalm's title in italics, and a gap where a stanza starts.
 struct VerseLines: View {
     let lines: [SetLine]
+    var scale: CGFloat = 1
     @ScaledMetric(relativeTo: .body) private var step: CGFloat = 22
 
     var body: some View {
@@ -209,7 +240,7 @@ struct VerseLines: View {
                 let l = lines[i]
                 Text(l.text.trimmingCharacters(in: .whitespaces))
                     .italic(l.kind == .title)
-                    .scripture()
+                    .scripture(scale: scale)
                     .foregroundStyle(Color(l.kind == .title ? "Muted" : "Ink"))
                     .padding(.leading, l.kind == .indent ? step : l.kind == .refrain ? step * 2 : 0)
                     .padding(.top, i > 0 && (l.gap || lines[i - 1].kind == .title) ? 12 : 0)
@@ -254,17 +285,28 @@ private struct Guide: View {
         let ready: Bool
     }
     private struct Arrival: Equatable {
-        let verse: Int?
+        let at: AppModel.Arrival?
         let ready: Bool
     }
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
+    @Environment(\.verticalSizeClass) private var height
+    @AppStorage(TextSize.key) private var step = TextSize.normal
+
+    /// A verse may be longer than the screen. Then its start goes to the top;
+    /// any other lines up a little way down, with what comes before it.
+    private func spot(_ y: Double) -> UnitPoint { isLargeType || height == .compact || step > 4 ? .top : UnitPoint(x: 0.5, y: y) }
 
     var body: some View {
         let number = player.now == place ? player.verse : nil
         let said = number.map { range.lowerBound + $0 - 1 }.flatMap { range.contains($0) ? $0 : nil }
-        let arrival = app.place == place ? app.arriveAt.flatMap { range.contains($0) ? $0 : nil } : nil
+        let arrival = app.place == place ? app.arrival.flatMap { range.contains($0.verse) ? $0 : nil } : nil
         Color.clear
-            .onChange(of: Arrival(verse: arrival, ready: ready), initial: true) { _, now in
-                if now.ready, let v = now.verse { arrive(at: v) }
+            .onChange(of: Arrival(at: arrival, ready: ready), initial: true) { _, now in
+                if now.ready, let a = now.at { arrive(a) }
+            }
+            // A page swiped to may have been in place, and scrolled, before.
+            .onChange(of: app.place == place) { _, here in
+                if here, let top = light.top { app.top = top }
             }
             .onChange(of: Reading(verse: said, playing: player.playing, ready: ready), initial: true) { _, now in
                 if light.said != now.verse { light.said = now.verse }
@@ -272,10 +314,11 @@ private struct Guide: View {
             }
     }
 
-    private func arrive(at v: Int) {
+    private func arrive(_ a: AppModel.Arrival) {
+        let v = a.verse
         light.freeUntil = .now + 8
         light.fade?.cancel()
-        light.arrived = v
+        light.arrived = a.quiet ? nil : v
         light.fade = Task {
             // The rows have no size until the page is laid out, and their heights are
             // guesses until they are drawn: go there, then go again once they are known.
@@ -283,9 +326,9 @@ private struct Guide: View {
                 try? await Task.sleep(for: .milliseconds(wait))
                 // Another verse was asked for meanwhile: leave the page to it.
                 if Task.isCancelled { return }
-                proxy.scrollTo(v, anchor: UnitPoint(x: 0.5, y: 0.2))
+                proxy.scrollTo(v, anchor: a.quiet ? .top : spot(0.2))
             }
-            if app.arriveAt == v { app.arriveAt = nil }
+            app.arrived(at: a)
             focus(v)
             try? await Task.sleep(for: .seconds(2.6))
             if !Task.isCancelled { light.arrived = nil }
@@ -298,6 +341,6 @@ private struct Guide: View {
         if v == range.lowerBound, light.inView.isEmpty { return }
         // Already in view, with more of the chapter under it: leave the page still.
         if light.inView.contains(v), v != light.inView.max() { return }
-        withAnimation(still ? nil : .easeInOut(duration: 0.45)) { proxy.scrollTo(v, anchor: UnitPoint(x: 0.5, y: 0.14)) }
+        withAnimation(still ? nil : .easeInOut(duration: 0.45)) { proxy.scrollTo(v, anchor: spot(0.14)) }
     }
 }
