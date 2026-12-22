@@ -22,6 +22,7 @@ import { ESV_ENABLED } from '../data/esv';
 import { type Cited, type HowWeKnow, type Shelf, type Work, type WriterRow, licenseWords, useShelf, workFor } from '../data/shelf';
 import { type Depth, atLeast } from '../depth';
 import * as S from '../state';
+import { useFiles } from './common';
 import { ASKS, useGate } from './commentary/Gate';
 import { closeCommentary, reviewNotice } from './commentary/state';
 import { Dictionary, VerseLink, focusView, scrollStudyTo } from './Dictionary';
@@ -339,7 +340,7 @@ function Card({ a, shelf, w, open, study, deep }: { a: Atlas; shelf: Shelf; w: W
               <p class="shelf-citation">{w.citation}</p>
               {w.licenseNote && w.license !== 'copyrighted' && <p class="muted">{w.licenseNote}</p>}
               {datasets.map((s) => (
-                <Dataset key={s.id} s={s} />
+                <Dataset key={s.id} a={a} s={s} />
               ))}
             </div>
           )}
@@ -605,7 +606,8 @@ function Writers({ w }: { w: Work }) {
 }
 
 /** A dataset's pins, for Deep: its license, attribution, commit and checksums. */
-function Dataset({ s }: { s: SourceMeta }) {
+function Dataset({ a, s }: { a: Atlas; s: SourceMeta }) {
+  const files = useFiles(a)?.sources[s.id] ?? [];
   return (
     <div class="src">
       <b>{s.title}</b>
@@ -621,10 +623,10 @@ function Dataset({ s }: { s: SourceMeta }) {
       </p>
       <p class="muted shelf-small">{s.attribution}</p>
       {s.note && <p class="muted shelf-small">{s.note}</p>}
-      {s.files.length > 0 && (
+      {files.length > 0 && (
         <details class="src-files">
-          <summary>{s.files.length === 1 ? 'The file and its checksum' : `${s.files.length} files and their checksums`}</summary>
-          {s.files.map((f) => (
+          <summary>{files.length === 1 ? 'The file and its checksum' : `${files.length} files and their checksums`}</summary>
+          {files.map((f) => (
             <div key={f.path} class="hash">
               <code>{f.path}</code>
               <br />

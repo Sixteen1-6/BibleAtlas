@@ -72,5 +72,6 @@ export default defineExtra<Data>({
     }
     return line;
   },
+  warm: () => [loadPanel],
   Panel,
 });

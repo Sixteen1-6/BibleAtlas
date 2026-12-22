@@ -24,9 +24,26 @@ export type Block = ['p', Run[]] | ['ul' | 'ol', Run[][]];
 
 /** web/public/data/extras/notes/<Book>.json, loaded when the panel opens:
  * the book's notes in the same order as the index. */
-export interface BookFile {
-  format: number;
-  notes: { id: string; b: Block[] }[];
+export interface Note {
+  id: string;
+  b: Block[];
+}
+
+/** Notes to a file: extras/notes/<Book>/<k>.json holds the book's notes from
+ * number PER_FILE * k on (NOTES in crates/atlas-cli/src/shards.rs). */
+const PER_FILE = 32;
+
+/** The files that hold a verse's notes. */
+export function filesFor(d: Data, verse: VerseRef): string[] {
+  const h = hits(d, verse);
+  const osis = d.a.books[d.a.verseBook[verse]].osis;
+  return [...new Set([...h.own, ...h.wide].map((x) => `extras/notes/${osis}/${Math.floor(x.i / PER_FILE)}.json`))];
+}
+
+/** Note `i` of the book, from the files filesFor() named and what they held. */
+export function noteIn(files: readonly string[], got: readonly (readonly Note[])[], i: number): Note | undefined {
+  const k = files.findIndex((f) => f.endsWith(`/${Math.floor(i / PER_FILE)}.json`));
+  return got[k]?.[i % PER_FILE];
 }
 
 /** The panel's source line. */

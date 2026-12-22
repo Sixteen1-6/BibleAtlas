@@ -24,7 +24,7 @@
 import './grammar.css';
 import type { ComponentType } from 'preact';
 import { readerHere } from './first-move';
-import { type Data, hasOutline, lineAt, load } from './grammar/model';
+import { type Data, bookFile, codesFile, hasOutline, lineAt, load } from './grammar/model';
 import { type ChapterPanelProps, type PanelProps, defineExtra } from './types';
 import { Waiting, lazyCode, useCode } from './lazy';
 
@@ -63,6 +63,7 @@ export default defineExtra<Data>({
   chapterNote(chapter, d) {
     return hasOutline(d, chapter) ? 'Word choice: how this chapter’s thoughts are joined' : null;
   },
+  warm: (verse, _, a) => [loadPanels, bookFile(a, a.verseBook[verse]), codesFile(a, a.verseBook[verse])],
   Panel,
   ChapterPanel,
 });

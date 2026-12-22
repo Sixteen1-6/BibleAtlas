@@ -6,7 +6,7 @@
 
 import { useEffect, useState } from 'preact/hooks';
 import { type Atlas, DATA_BASE } from './atlas';
-import { fetchRetry } from './fetch';
+import { LoadError, fetchRetry } from './fetch';
 
 export type License = 'public-domain' | 'cc-by-4.0' | 'cc-by-sa-4.0' | 'mit' | 'copyrighted';
 
@@ -210,14 +210,22 @@ export function loadDictIndex(a: Atlas, dict: string): Promise<IndexRow[]> {
   return json<IndexRow[]>(a, `dict/${dict}/index.json`);
 }
 
-/** One entry, from its letter file (the first character of its slug), or
+/** One entry, from the file of the entries that begin with the same two characters
+ * (crates/atlas-cli/src/shards.rs, with "_" for one a short slug does not have), or
  * 'missing' when the dictionary has no entry by that name. Given the
  * dictionary's letters, a letter it lacks is not fetched. Fails only if the
  * file does not load. */
 export async function loadEntry(a: Atlas, dict: string, slug: string, letters?: readonly string[]): Promise<DictEntry | 'missing'> {
   if (!ID.test(dict) || !ID.test(slug) || (letters && !letters.includes(slug[0]))) return 'missing';
-  const letter = await json<Record<string, DictEntry | undefined>>(a, `dict/${dict}/${slug[0]}.json`);
-  return Object.prototype.hasOwnProperty.call(letter, slug) ? letter[slug] ?? 'missing' : 'missing';
+  let some: Record<string, DictEntry | undefined>;
+  try {
+    some = await json(a, `dict/${dict}/${slug.padEnd(2, '_').slice(0, 2)}.json`);
+  } catch (e) {
+    // No entry begins this way.
+    if (e instanceof LoadError && e.status === 404) return 'missing';
+    throw e;
+  }
+  return Object.prototype.hasOwnProperty.call(some, slug) ? some[slug] ?? 'missing' : 'missing';
 }
 
 function fold(s: string): string {

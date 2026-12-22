@@ -63,7 +63,7 @@ const load = (bin: ArrayBuffer) => withBytes(new Uint8Array(bin), (p, l) => x!.a
 
 async function handle(req: Request): Promise<unknown> {
   if (req.op === 'init') {
-    // The page usually posts its own copy of atlas.bin, so it is downloaded once.
+    // The page usually posts its own copy of the graph, so atlas.bin is not downloaded.
     const [mod, bin] = await Promise.all([
       WebAssembly.instantiateStreaming(get(wasmUrl, 'atlas.wasm'), {}),
       req.bin ?? get(req.binUrl, 'atlas.bin').then((r) => r.arrayBuffer()),

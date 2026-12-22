@@ -1,7 +1,7 @@
 // Command palette: a reference, an English phrase, or a Hebrew/Greek word.
 
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { type Atlas, label, langName, rangeLabel } from '../data/atlas';
+import { type Atlas, label, langName, needEnglish, rangeLabel } from '../data/atlas';
 import { extraText, loadExtraText, loadPlainText, plainText } from '../data/plain';
 import { type Extra, type SearchResult, inOwnLetters, searchEnglish, searchRoots, markWords } from '../data/search';
 import { getVerse } from '../data/text';
@@ -70,6 +70,8 @@ export function Palette({ a }: { a: Atlas }) {
   const [res, setRes] = useState<SearchResult | null>(null);
   const [texts, setTexts] = useState<string[] | null>(plainText);
   const [extra, setExtra] = useState<Extra | null>(extraText);
+  // The index of English words arrives before the texts do, and gives the first results.
+  const [indexed, setIndexed] = useState(a.englishWords.length > 0);
   const [active, setActive] = useState(0);
   const input = useRef<HTMLInputElement>(null);
 
@@ -77,9 +79,14 @@ export function Palette({ a }: { a: Atlas }) {
   const asks = askIndex.value;
   useEffect(() => void loadAsk(a).catch(() => {}), []);
   useEffect(() => {
-    if (!texts) loadPlainText(a).then(setTexts, () => {});
-    // Other translations' wording: search works without it and improves when it lands.
-    if (!extra) loadExtraText(a).then(setExtra, () => {});
+    // The index first and alone, so the first results are not held up by the texts.
+    void needEnglish(a)
+      .then(() => setIndexed(true), () => {})
+      .then(() => {
+        if (!texts) loadPlainText(a).then(setTexts, () => {});
+        // Other translations' wording: search works without it and improves when it lands.
+        if (!extra) loadExtraText(a).then(setExtra, () => {});
+      });
   }, []);
 
   useEffect(() => {
@@ -98,7 +105,7 @@ export function Palette({ a }: { a: Atlas }) {
       // Someone asking about ending their life gets help and hope (matchAsk), not every verse that says "kill" or "die".
       const care = isCare(query);
       // "Mathew 5:3" is a reference, not words to look for; "שָׁלוֹם" is a root's own spelling.
-      const found = care || (range && /\d/.test(query)) || inOwnLetters(query) ? null : searchEnglish(a, q, 30, texts, extra);
+      const found = !indexed || care || (range && /\d/.test(query)) || inOwnLetters(query) ? null : searchEnglish(a, q, 30, texts, extra);
       // "My grace is sufficient for you" looks for its verse; "my dad has dementia" asks.
       const top = found?.verses[0];
       const quoted = top !== undefined && !!texts && holdsWords(texts[top] + (found!.spans[0] === 2 ? ` ${texts[top + 1]}` : ''), query);
@@ -112,7 +119,7 @@ export function Palette({ a }: { a: Atlas }) {
     return () => {
       live = false;
     };
-  }, [q, texts, extra, asks]);
+  }, [q, indexed, texts, extra, asks]);
 
   const choose = (it: Item) => {
     S.paletteOpen.value = false;
@@ -170,7 +177,7 @@ export function Palette({ a }: { a: Atlas }) {
             </li>
           ))}
         </ul>
-        <div class="foot">{footNote(q, res, items[0]?.kind === 'ref', items.some((it) => it.kind === 'root'))}</div>
+        <div class="foot">{!indexed && q.trim() && !items.length ? 'Loading the words…' : footNote(q, res, items[0]?.kind === 'ref', items.some((it) => it.kind === 'root'))}</div>
       </div>
     </div>
   );

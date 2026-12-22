@@ -4,7 +4,7 @@
 // Freeman heads it with. The small index loads with the line; a book's
 // entries load when a panel opens.
 
-import type { Atlas } from '../../../data/atlas';
+import { type Atlas, locate } from '../../../data/atlas';
 import { loadJson } from '../data';
 import type { VerseRef } from '../types';
 
@@ -59,7 +59,9 @@ export async function load(a: Atlas): Promise<Data> {
   return { a, at };
 }
 
-/** The files holding a verse's entries: each entry is in the book of its first heading verse. */
+/** The file holding a verse's entries: every entry that touches its chapter. */
 export function filesFor(d: Data, verse: VerseRef): string[] {
-  return d.at.has(verse) ? [`extras/customs/${d.a.books[d.a.verseBook[verse]].osis}.json`] : [];
+  if (!d.at.has(verse)) return [];
+  const l = locate(d.a, verse);
+  return [`extras/customs/ch/${d.a.books[l.book].osis}.${l.chapter}.json`];
 }

@@ -137,6 +137,11 @@ export function bookFile(a: Atlas, book: number): string {
   return `extras/grammar/${a.books[book].osis}.json`;
 }
 
+/** STEPBible's words for each tag in the book's language. */
+export function codesFile(a: Atlas, book: number): string {
+  return `extras/grammar/codes-${a.books[book].testament === 'OT' ? 'h' : 'g'}.json`;
+}
+
 /** The tag STEPBible expands for a word: a Greek word's whole tag, or a
  * Hebrew or Aramaic word's verb part with its language letter ("HVqw3ms"). */
 export function verbCode(tag: string): string {

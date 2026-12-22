@@ -32,10 +32,49 @@ function askKey(): string {
   }
 }
 
+/** The data build's id, from meta.json; empty if the data is not built. */
+function buildId(): string {
+  try {
+    return (JSON.parse(readFileSync(fileURLToPath(new URL('./public/data/meta.json', import.meta.url)), 'utf8')) as { buildId: string }).buildId;
+  } catch {
+    return '';
+  }
+}
+
+/** Has the page ask for the data its first screen needs while its script is
+ * still on the way, not after: meta.json (picked up in data/atlas.ts), then
+ * the files it leads to, and the chapter the address names. The addresses are
+ * the ones the app uses, so each file is fetched once. If the data has moved
+ * on since this page was built, the app sees that in meta.json and fetches the
+ * newer files itself. */
+function earlyLoads(): Plugin {
+  let base = '/';
+  return {
+    name: 'early-loads',
+    apply: 'build',
+    configResolved(c) {
+      base = c.base;
+    },
+    transformIndexHtml(html, ctx) {
+      const id = buildId();
+      if (!id) return html;
+      const data = `${base}data/`;
+      const sky = ctx.path.includes('sky');
+      const files = ['start.bin', 'lemmas.json', 'themes.json', ...(sky ? ['roots.bin'] : [])];
+      const meta = `window.atlasMeta=fetch(${JSON.stringify(`${data}meta.json?t=`)}+Date.now()).then(function(r){return r.ok?r.json():null});window.atlasMeta.catch(function(){});`;
+      // A first visit opens on Isaiah 53 (App.tsx, FIRST_VERSE).
+      const chapter = `(function(){try{var m=/[#&]v=([1-3]?[A-Za-z]+)\\.(\\d+)\\./.exec(location.hash);if(!m&&(location.hash.length>1||localStorage.getItem('atlas.welcome')==='hidden'))return;var l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.href=${JSON.stringify(`${data}text/`)}+(m?m[1]+'/'+m[2]:'Isa/53')+${JSON.stringify(`.json?v=${id}`)};document.head.appendChild(l)}catch(e){}})();`;
+      const links = files.map((f) => `<link rel="preload" as="fetch" crossorigin="anonymous" href="${data}${f}?v=${id}" />`);
+      // After the charset, which has to come in the first 1024 bytes.
+      return html.replace('<meta charset="UTF-8" />', (m) => [m, `<script>${meta}${sky ? '' : chapter}</script>`, ...links].join('\n    '));
+    },
+  };
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   return {
-    plugins: [preact(), esvProxy(env.ESV_API_KEY)],
+    plugins: [preact(), earlyLoads(), esvProxy(env.ESV_API_KEY)],
     define: { __ASK_KEY__: JSON.stringify(askKey()) },
     worker: { format: 'es' },
     build: {

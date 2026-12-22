@@ -24,7 +24,9 @@ fn json(path: &Path) -> Result<Value, String> {
 
 impl Loaded {
     pub fn open(dir: &Path) -> Result<Self, String> {
-        let meta = json(&dir.join("meta.json"))?;
+        let mut meta = json(&dir.join("meta.json"))?;
+        // The checks read the outputs' checksums where they used to be.
+        meta["files"] = json(&dir.join("files.json"))?["files"].take();
         let bin = fs::read(dir.join("atlas.bin")).map_err(|e| format!("reading atlas.bin: {e}"))?;
         let (vz, graph) = {
             let c = Container::parse(&bin).map_err(|e| format!("atlas.bin: {e:?}"))?;

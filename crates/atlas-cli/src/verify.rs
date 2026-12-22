@@ -53,8 +53,8 @@ pub fn run(root: &Path, out: &Path) -> Result<(), String> {
     let d = Loaded::open(out)?;
     let mut r = Report { passed: 0, failed: Vec::new() };
 
-    // 1. Every output file matches the checksum recorded in meta.json.
-    for (rel, f) in d.meta["files"].as_object().ok_or("meta.json has no files")? {
+    // 1. Every output file matches the checksum recorded in files.json.
+    for (rel, f) in d.meta["files"].as_object().ok_or("files.json has no files")? {
         let bytes = fs::read(out.join(rel)).map_err(|e| format!("{rel}: {e}"))?;
         r.check(f["sha256"].as_str() == Some(&sha256_bytes(&bytes)), format!("{rel} checksum"));
     }
@@ -70,6 +70,7 @@ pub fn run(root: &Path, out: &Path) -> Result<(), String> {
     for (ok, what) in crate::extra_customs::verify(&d)? { r.check(ok, what); }
     for (ok, what) in crate::poetry_lines::verify(&d)? { r.check(ok, what); }
     for (ok, what) in crate::layers_index::verify(&d)? { r.check(ok, what); }
+    for (ok, what) in crate::shards::verify(&d)? { r.check(ok, what); }
     r.check(d.graph.validate().is_ok(), format!("cross-reference CSR: {:?}", d.graph.validate()));
     r.check(d.graph.edge_count() > 330_000, format!("only {} cross-references", d.graph.edge_count()));
     for (ok, what) in crate::extra_hard_verses::verify(&d)? { r.check(ok, what); }

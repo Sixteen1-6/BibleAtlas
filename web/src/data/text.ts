@@ -1,4 +1,4 @@
-// Per-book text shards, loaded on first use and kept in memory.
+// The text, a chapter at a time, loaded on first use and kept in memory.
 
 import type { VerseAlign } from './align';
 import { type Atlas, DATA_BASE, locate } from './atlas';
@@ -16,11 +16,12 @@ export interface WordNote {
 }
 /** [BSB English, original-language words, which English words came from which original word] */
 export type VerseRow = [string, WordRow[], VerseAlign?];
-export interface BookText {
+export interface ChapterText {
   book: string;
-  chapters: VerseRow[][];
-  /** The BSB's poetry lines, by "<chapter>.<verse>": [start, kind] for each
-   * line, the start counted in the verse's BSB text (poetry_lines.rs). */
+  chapter: number;
+  verses: VerseRow[];
+  /** The BSB's poetry lines, by verse number: [start, kind] for each line,
+   * the start counted in the verse's BSB text (poetry_lines.rs). */
   lines?: Record<string, [number, number][]>;
 }
 
@@ -29,30 +30,32 @@ export const LINE = { line: 1, indent: 2, refrain: 3, prose: 4, title: 5, gap: 8
 
 export const FLAG = { aramaic: 1, otherEditions: 2, variant: 4, significant: 8 } as const;
 
-const cache = new Map<number, Promise<BookText>>();
+const cache = new Map<string, Promise<ChapterText>>();
 
-export function loadBook(a: Atlas, book: number): Promise<BookText> {
-  let p = cache.get(book);
+/** One chapter (numbered from 1). */
+export function loadChapter(a: Atlas, book: number, chapter: number): Promise<ChapterText> {
+  const file = `text/${a.books[book].osis}/${chapter}.json`;
+  let p = cache.get(file);
   if (!p) {
-    const osis = a.books[book].osis;
-    p = fetchRetry(`${DATA_BASE}text/${osis}.json?${a.version}`).then((r) => {
-      if (!r.ok) throw new Error(`text/${osis}.json: HTTP ${r.status}`);
-      return r.json() as Promise<BookText>;
+    p = fetchRetry(`${DATA_BASE}${file}?${a.version}`).then((r) => {
+      if (!r.ok) throw new Error(`${file}: HTTP ${r.status}`);
+      return r.json() as Promise<ChapterText>;
     });
-    p.catch(() => cache.delete(book));
-    cache.set(book, p);
+    p.catch(() => cache.delete(file));
+    cache.set(file, p);
   }
   return p;
 }
 
-export function isBookLoaded(book: number): boolean {
-  return cache.has(book);
+/** Whether a verse's chapter is loaded or on its way. */
+export function isVerseLoaded(a: Atlas, v: number): boolean {
+  const l = locate(a, v);
+  return cache.has(`text/${a.books[l.book].osis}/${l.chapter}.json`);
 }
 
 export async function getVerse(a: Atlas, v: number): Promise<VerseRow> {
   const l = locate(a, v);
-  const t = await loadBook(a, l.book);
-  return t.chapters[l.chapter - 1][l.verse - 1];
+  return (await loadChapter(a, l.book, l.chapter)).verses[l.verse - 1];
 }
 
 export async function getVerses(a: Atlas, vs: ArrayLike<number>): Promise<VerseRow[]> {
