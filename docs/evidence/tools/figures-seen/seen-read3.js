@@ -20,7 +20,7 @@ The places come from searches. A search's own note is shown, but it may be wrong
 
 To see places, run: python3 -I ${TOOL} ${FILE} <first> <end>   (0-based, end not included). It prints, for each place, the form (its plain label and Bullinger's definition), the reference, the marked words (with a warning if one is not in the verse), the BSB verse, its poetry lines where the BSB sets it as poetry, the verses before and after, and, where the place has Strong's tags, the Hebrew or Greek words with the tagged ones marked. To see any other verse: python3 -I ${TOOL} verse "Psalm 1:1". Do not edit any file and do not use the web.
 
-The live forms (id: label) you may name are: same: Said twice (the second line says the first again in other words); opposite: Said by its opposite (the second line sets the opposite against the first); building: Built on (the second line adds to or completes the first); climbing: Climbing lines (each line takes up words of the one before and goes a step higher); mirror: Mirrored lines (A B B' A'); turns: Alternating lines (A B A' B'); frame: Framed (the same words open and close); refrain: Refrain; beginnings: Like beginnings; metonymy: One thing named for another it goes with (cause for effect, container for contents, a name for the person, the earth for its people); synecdoche: A part for the whole or the whole for a part; anthropopatheia: Human parts or feelings said of God; prosopopoeia: Things spoken of as persons; simile: A likeness with "like" or "as"; metaphor: Said to be the thing it is like; numbers; apostrophe: Turning to speak to someone or something absent; hyperbole: Saying more than is meant, for force; irony; question: A question that is not asking; doubling: The same word twice for force; inflections: The same word in different forms; euphemism: A gentle word for a hard thing; hendiadys: Two words for one thing; paradox; understatement; many-ands: And, and, and; no-ands: Without "and"; contrast: People set side by side; likeness: People alike; acrostic; type; allegory; parable; antithesis: Opposites set together; antimetabole: Words repeated in reverse order; aposiopesis: Breaking off; meiosis: Belittling one thing to magnify another; exclamation; riddle; hypocatastasis: A likeness implied, neither thing named; proverb.${args.extra ? '\n\n' + args.extra : ''}
+The live forms (id: label) you may name are: same: Said twice (the second line says the first again in other words); opposite: Said by its opposite (the second line sets the opposite against the first); building: Built on (the second line adds to or completes the first); climbing: Climbing lines (each line takes up words of the one before and goes a step higher); mirror: Mirrored lines (A B B' A'); turns: Alternating lines (A B A' B'); frame: Framed (the same words open and close); refrain: Refrain; beginnings: Like beginnings; metonymy: One thing named for another it goes with (cause for effect, container for contents, a name for the person, the earth for its people); synecdoche: A part for the whole or the whole for a part; anthropopatheia: Human parts or feelings said of God; prosopopoeia: Things spoken of as persons; simile: A likeness with "like" or "as"; metaphor: Said to be the thing it is like; numbers; apostrophe: Turning to speak to someone or something absent; hyperbole: Saying more than is meant, for force; irony; question: A question that is not asking; doubling: The same word twice for force; inflections: The same word in different forms; euphemism: A gentle word for a hard thing; hendiadys: Two words for one thing; paradox; understatement; many-ands: And, and, and; no-ands: Without "and"; contrast: People set side by side; likeness: People alike; acrostic; type; allegory; parable; antithesis: Opposites set together; antimetabole: Words repeated in reverse order; aposiopesis: Breaking off; meiosis: Belittling one thing to magnify another; exclamation; riddle; hypocatastasis: A likeness implied, neither thing named; proverb.@@RULES@@
 
 For parallel lines (same, opposite, building, climbing, mirror, turns): the marked words must be the BSB's own poetry lines (or whole groups of them) and the lines must truly stand in that relation. "Same" needs the second line to restate the first; a line that adds something new is "building"; a line that sets the opposite is "opposite". For a figure of speech the marked words must be the words that carry the figure (the word used for something else, the likeness, the question, the doubled word), not a stretch of the verse that merely contains them. For Strong's tags: they must point at the words that carry the figure; tags on words that have nothing to do with it (an object marker, a name that is not the figure) are wrong.`
 
@@ -82,12 +82,25 @@ const JUDGE = {
 const batches = []
 for (let s = 0; s < N; s += BATCH) batches.push([s, Math.min(N, s + BATCH)])
 
+// The rules of the forms new to the app. args.rules (form: [label, rules]) with args.forms (the form of each place) gives an
+// agent only the rules of the forms among its own places, and names the file's others; args.extra gives every agent one text.
+function setup(places) {
+  let x = args.extra || ''
+  if (args.rules) {
+    const own = [...new Set(places.map(i => args.forms[i]))].filter(f => args.rules[f])
+    const rest = Object.keys(args.rules).filter(f => !own.includes(f))
+    x = `These places use ${own.length === 1 ? 'a form' : 'forms'} new to the app. Judge each place by the rules of the form it names.\n\n${own.map(f => args.rules[f][1]).join('\n\n')}`
+      + (rest.length ? `\n\nOther new forms you may name (id: label): ${rest.map(f => `${f}: ${args.rules[f][0]}`).join('; ')}.` : '')
+  }
+  return SETUP.replace('@@RULES@@', () => x ? '\n\n' + x : '')
+}
+
 function readPrompt(b, lens) {
   const [s, e] = b
   const L = lens === 'figure'
     ? 'Your lens: is the figure really there? Read each verse in its context and ask whether a careful reader would see this very figure in these words without being told. Be strict: a place that only might be read that way is not plain.'
     : 'Your lens: are the marked words and the form exactly right? Check each marked span is the part of the verse that shows the figure (for parallel lines, the BSB\'s own lines, in the right relation), that the form is the right live form, and that any Strong\'s tags point at the words that carry it. Also say whether the figure is plainly there.'
-  return `${SETUP}
+  return `${setup(Array.from({ length: e - s }, (_, k) => s + k))}
 
 ${STRICT}
 
@@ -98,7 +111,7 @@ Read places ${s} to ${e - 1} of words-${NN} as checked (run: python3 -I ${TOOL} 
 
 function judgePrompt(b, disputed) {
   const lines = disputed.map(d => `- place ${d.i} (${d.id}): reader 1 ${JSON.stringify(d.a)}; reader 2 ${JSON.stringify(d.b)}`).join('\n')
-  return `${SETUP}
+  return `${setup(disputed.map(d => d.i))}
 
 ${STRICT}
 
