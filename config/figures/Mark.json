@@ -1182,6 +1182,46 @@
       ]
     },
     {
+      "id": "mark-12-24-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Mark 12:24",
+      "strength": "commonly held",
+      "short": "A question that tells the Sadducees they are wrong",
+      "about": "The Sadducees denied the resurrection. Jesus answers with a question that expects a yes: they are mistaken. He is not asking to learn. He charges them with error, because they know neither the Scriptures nor God's power. In verse 27 He says it outright: “You are badly mistaken!”",
+      "refs": [
+        "Mark 12:27",
+        "Matthew 22:29"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "In Negative Affirmation",
+        "ref": "Mark 12:24",
+        "words": "Aren’t you mistaken",
+        "means": "you are mistaken: the answer can only be yes"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Erotesis, in Negative Affirmation: questions put in the negative whose answer must be a strong yes. Matthew Henry takes the question as Christ's charge that the Sadducees were in error, which they could not but feel themselves, and that ignorance was its cause.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 12:24",
+          "at": "Erotesis, In Negative Affirmation, pp. 947-948",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/948/mode/1up",
+          "quote": "Where the question is put in the negative form, and the answer must be in the affirmative, and very emphatically so ... “Do ye not therefore err, because ye know not the Scriptures, neither the power of God?” (Mar 12:24 ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Mark 12:18-27",
+          "quote": "He charges the Sadducees with error, and charges that upon their ignorance. ... Do ye not therefore err? Ye cannot but be sensible of it yourselves, and that the cause of your error is, (1.) Because ye do not know the scriptures.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "mark-13-34-parable",
       "kind": "figure",
       "form": "parable",
@@ -1315,6 +1355,61 @@
       ]
     },
     {
+      "id": "mark-14-65-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Mark 14:65",
+      "strength": "widely agreed",
+      "short": "“Prophesy!”: a taunt at the blindfolded Jesus",
+      "about": "They blindfold Jesus, hit Him and call on Him to prophesy, as if they took Him for a prophet. They mean the opposite: the call is a taunt that ridicules His claim to be one. Matthew gives it more fully: “Prophesy to us, Christ! Who hit You?”",
+      "figure": {
+        "name": "Irony",
+        "ref": "Mark 14:65",
+        "words": "Prophesy!",
+        "means": "that they did not take Him for a prophet: they covered His eyes, then mocked Him by telling Him to prophesy"
+      },
+      "refs": [
+        "Matthew 26:68",
+        "Luke 22:63-64"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) notes the sarcastic fling at Him as “the Christ” and the stinging demand to name who struck Him. E. H. Plumptre (Ellicott) calls it a taunt, given point by the blindfold. Bede, in Thomas Aquinas' Catena Aurea, says they meant to insult Him for wishing to be seen as a prophet. Albert Barnes, on Matthew 26:68, says they ridiculed His claim to be the Messiah.",
+      "limit": "Mark gives only the one word. The question of who hit Him comes from Matthew and Luke.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Mark 14:65",
+          "quote": "The sarcastic fling at Him as \"the Christ,\" and the demand of Him in this character to name the unseen perpetrator of the blows inflicted on Him, was in them as infamous as to Him it must have been, and was intended to be, stinging.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Mark 14:65",
+          "quote": "It was this (recorded by St. Mark and St. Luke, but not by St. Matthew) which gave point to the taunt “Prophesy.” They blindfolded the Prophet, and then called on Him to use His power of supernatural vision.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Mark 14:65",
+          "at": "Bede, Catena Aurea on Mark 14:60-65",
+          "url": "https://www.ecatholic2000.com/catena/untitled-54.shtml",
+          "quote": "By saying, Prophesy, who is he that smote thee, they mean to insult Him, because He wished to be looked upon as a prophet by the people.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 26:68",
+          "quote": "Mark informs us that before they said this they had blindfolded him. Having prevented his seeing, they ridiculed his pretensions of being the Messiah.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "mark-14-72-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -1427,6 +1522,92 @@
           "quote": "Treason, murder, and felony, are the three most enormous crimes that are usually punished by the sword of justice; and Barabbas was guilty of all three ... they said Barabbas; as if his crimes were less, and therefore he less deserved to die; or as if his merits were greater, and therefore he better deserved to live. ... This was it that Peter charged so home upon them",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mark-15-18-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Mark 15:18",
+      "strength": "widely agreed",
+      "short": "“Hail, King of the Jews!”: a greeting in mockery",
+      "about": "The soldiers hail Jesus as a king, after dressing Him in purple and a crown of thorns. They do not mean it. Their greeting copies the honor paid to kings in order to ridicule His claim to be one, and verse 20 names it for what it was: “After they had mocked Him”.",
+      "figure": {
+        "name": "Irony",
+        "part": "Simulated Irony",
+        "ref": "Mark 15:18",
+        "words": "Hail, King of the Jews!",
+        "means": "the opposite of honor: they pretend to greet a king so as to mock His claim to be one"
+      },
+      "refs": [
+        "Mark 15:17",
+        "Mark 15:19-20",
+        "Matthew 27:29"
+      ],
+      "evidence": "E. W. Bullinger lists “Hail, King of the Jews!” at Matthew 27:29 under simulated irony, words said in pretence, and adds Mark 15:20. Matthew Henry says the soldiers mimicked the acclamations given to kings. Joseph Benson says they made the crown of thorns to ridicule His claim to royalty, and saluted Him in a ludicrous manner, as if He were a newly made prince.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 15:20",
+          "at": "Eironeia, or Irony: Simulated Irony, p. 815",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/815/mode/1up",
+          "quote": "Simulated Irony: Where the words in question are used by man either in dissimulation or hypocrisy ... “Hail, King of the Jews!” So also verses 40, 42 and 43; Mar 15:20",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Mark 15:18",
+          "quote": "Are kings attended with the acclamations of their subjects, O king, live for ever? That also is mimicked; they saluted him with \"Hail, King of the Jews; such a prince, and such a people, even good enough for one another.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Mark 15:18",
+          "quote": "platted a crown of thorns, &c. Still further to ridicule his pretensions to royalty ... and began to salute him In a ludicrous manner, as if he had been a new-created prince, and this his coronation-day.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "mark-15-36-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Mark 15:36",
+      "strength": "commonly held",
+      "short": "“Let us see if Elijah comes”: heard as mockery",
+      "about": "Jesus had cried out to God, and some said He was calling Elijah. The man with the sponge now speaks as if Elijah might come to take Him down. The words can be heard as irony, said not in hope but in ridicule of Jesus' cry.",
+      "figure": {
+        "name": "Irony",
+        "ref": "Mark 15:36",
+        "words": "Let us see if Elijah comes to take Him down.",
+        "means": "ridicule, not hope: he makes sport of Jesus' cry as if it were a call to Elijah"
+      },
+      "refs": [
+        "Mark 15:34-35",
+        "Matthew 27:47-49"
+      ],
+      "evidence": "John Calvin says the call to let Jesus alone appears to carry ridicule, and that the man who first mocked Christ spoke ironically to his companions. Matthew Henry says the bystanders bantered Christ's prayer, though they knew what He had said, and that these words only added to the reproach.",
+      "limit": "Not every writer hears mockery. Some think the bystanders truly mistook His words, and that they waited in eager expectation to see whether Elijah would come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Mark 15:36",
+          "quote": "The phrase, let him alone, appears to have implied not restraint, but ridicule; accordingly, the person who first mocked Christ, ironically addressing his companions, says, Let us see if Elijah will come.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Mark 15:36",
+          "quote": "Christ's prayer was bantered by them that stood by ... they said, He calls for Elias, though they knew very well what he said ... whoever it was that checked him who did it, did but add to the reproach; \"Let him alone; he has called for Elias: let us see whether Elias will come take him down; and if not, we may conclude that he also hath abandoned him.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

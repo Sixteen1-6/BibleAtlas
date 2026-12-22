@@ -44,6 +44,43 @@
       ]
     },
     {
+      "id": "habakkuk-1-12-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Habakkuk 1:12",
+      "strength": "commonly held",
+      "short": "A question of faith that expects the answer yes",
+      "about": "God has told Habakkuk that the Chaldeans are coming in judgment, and he answers with a question. He is not in doubt. It expects the answer yes: the LORD has been his God from of old. From this he draws his hope: “We will not die.”",
+      "refs": [
+        "Habakkuk 1:6"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Habakkuk 1:12",
+        "words": "Are You not from everlasting, O LORD, my God, my Holy One?",
+        "means": "yes, beyond doubt: the LORD, the Holy One, has been our God from of old"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the question requires the answer yes, and that the prophet draws from it the inference that they shall not die. He agrees with an earlier writer that the prophet has no doubt but shows how faith is sustained in the midst of conflicts. John Calvin says the question is much stronger than a simple statement, and means that the thing admits of no doubt.",
+      "limit": "The writers cited take the words to say that the LORD has been Israel’s God from of old. Others take them to say that God Himself has no beginning. Either way, the answer expected is yes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 1:12",
+          "quote": "On the interrogative form of the words (\"art Thou not?\"), which requires an affirmative reply, Luther has aptly observed that \"he speaks to God interrogatively ... not that he has any doubt on the subject, but that he shows how faith is sustained in the midst of conflicts ... But as the question is sure to receive an affirmative reply, the prophet draws this inference from it: \"we shall not die,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Habakkuk 1:12",
+          "quote": "The question is much more emphatical than if he had simply declared that the true God was worshipped in Judea, and would therefore be the protector of that nation; for when the Prophet puts a question, he means, according to what is commonly understood in Hebrew, that the thing admits of no doubt.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-1-12-same",
       "kind": "parallelism",
       "form": "same",
@@ -431,6 +468,90 @@
           "quote": "English Version keeps up the metaphor better. It is not enough for thee to be \"drunken\" thyself, unless thou canst lead others into the same state. The thing meant is, that the Chaldean king, with his insatiable desires (a kind of intoxication), allured neighboring states into the same mad thirst for war to obtain booty, and then at last exposed them to loss and shame",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-18-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Habakkuk 2:18",
+      "strength": "widely agreed",
+      "short": "“What use is an idol” means it is no use at all",
+      "about": "Habakkuk asks what use an idol is, and the answer is plain: none. It came from the hands and skill of a craftsman, so it cannot help the one who trusts in it. The question is not asked to learn. It takes away all confidence in idols.",
+      "refs": [
+        "Isaiah 44:10",
+        "Jeremiah 2:11"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Habakkuk 2:18",
+        "words": "What use is an idol, that a craftsman should carve it",
+        "means": "an idol is of no use: a thing made by human hands cannot help anyone"
+      },
+      "original": {
+        "note": "In Hebrew “use” is a form of yaal, to profit, that looks back on what has been: what good has an idol ever done?",
+        "strong": [
+          "H3276"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the question equals saying the idol is of no use, a truth known from experience, and overthrows trust in idols. John Calvin says the prophet speaks with contempt: what comes from human skill cannot help. E. B. Pusey (Barnes’ Notes) asks what Baal ever brought but God’s wrath, and says idols will not profit the Chaldeans either.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 2:18",
+          "quote": "This confidence the prophet overthrows in Hab 2:18: \"What use is it?\" equivalent to \"The idol is of no use\" ... הועיל is the perfect, expressing a truth founded upon experience, as a fact: What profit has it ever brought?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Habakkuk 2:18",
+          "quote": "Hence he says, What avails the graven image? He speaks here contemptuously of images formed by men’s hands. ... But the Prophet shows here the reason why the worship of idols is useless ... since the graven image has its origin from the hand and skill of man, what can it avail?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Habakkuk 2:18",
+          "quote": "What did Baal and Ashtaroth profit you? What availed it ever but to draw down the wrath of God? Even so neither shall it profit the Chaldaean.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-19-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Habakkuk 2:19",
+      "strength": "commonly held",
+      "short": "“Can it give guidance?” No: an idol is silent",
+      "about": "The prophet asks whether the idol can give guidance. He is not looking for an answer: the question shows astonishment, and the only answer is no. Under its gold and silver the idol is wood or silent stone, and there is no breath in it.",
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Habakkuk 2:19",
+        "words": "Can it give guidance?",
+        "means": "no, it cannot: a lifeless idol has nothing to teach those who pray to it"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words a question of astonishment that anyone could expect help from lifeless wood or stone. A. R. Fausset (Jamieson, Fausset and Brown) first takes them as an exclamation implying an ironical question that must be answered no, then gives another reading: the idol itself ought to teach people that it is deaf, and so no god.",
+      "limit": "Some read the words as a statement, not a question: the silent idol itself is enough to teach people that it is no god.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Habakkuk 2:19",
+          "quote": "An exclamation of the prophet, implying an ironical question to which a negative answer must be given. What! \"It teach?\" Certainly not [MAURER]. Or, \"It (the idol itself) shall (that is, ought to) teach you that it is deaf, and therefore no God\" [CALVIN].",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 2:19",
+          "quote": "Therefore woe be to him who expects help from such lifeless wood or image of stone. ... הוּא יורה is a question of astonishment at such a delusion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -838,6 +959,66 @@
           "quote": "the nations on both sides of it are filled with terror. Of these, two are individualized in Hab 3:7 , viz., Cushan and Midian. ... nor with the introduction of Midian in the parallel clause. ... the tents with their inhabitants, the latter being principally intended. The same remark applies to יריעות, lit., the tent-curtains of the land of Midian, i.e., of the tents pitched in the land of Midian.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-3-8-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Habakkuk 3:8",
+      "strength": "widely agreed",
+      "short": "Was God angry at rivers? A question with a point",
+      "about": "Habakkuk asks three times if God was angry at the rivers and the sea. He waits for no answer. Many read the question as meaning no: God did not divide the waters out of anger at them, but to save His people. His “chariots of salvation” show why He came.",
+      "refs": [
+        "Exodus 14:21",
+        "Joshua 3:16",
+        "Habakkuk 3:13"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Habakkuk 3:8",
+        "words": "Were You angry at the rivers, O LORD?",
+        "means": "as many read it, no: God’s aim was not to punish the waters but to save His people"
+      },
+      "evidence": "John Calvin says a question has more force about what is not in doubt: God was not angry with the waters. A. R. Fausset (Jamieson, Fausset and Brown) and Joseph Benson give the same answer, and E. B. Pusey (Barnes’ Notes) says the asking declares a further aim, salvation. C. F. Keil (Keil and Delitzsch) says it expects no answer, but takes it as a yes in substance.",
+      "limit": "One reading takes the question as a poetic yes: it shows how great God’s wrath is, reaching the seas and rivers of the whole earth. Both readings agree that God rides out to save His people.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Habakkuk 3:8",
+          "quote": "a question has much more force when it refers to what is in no way doubtful. What! can God be angry with rivers? ... He therefore denies, that when God dried the Red Sea, and when he stopped the flowing of Jordan, he had put forth his power against the sea or against the river, as though he was angry with them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Habakkuk 3:8",
+          "quote": "The answer to this is tacitly implied in \"Thy chariots of salvation.\" \"Nay; it was not displeasure against the waters, but His pleasure in interposing for His people's salvation\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Habakkuk 3:8",
+          "quote": "Can it be imagined, that when God caused the Red sea to be dry in the midst of it, and the waters of the river Jordan to stop, it was done out of displeasure against the waters? Surely not. But it was done out of God's singular care of, and regard for, his people",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Habakkuk 3:8",
+          "quote": "The prophet asks the question thrice, as to the two miracles of the dividing of the Red Sea and the Jordan River, thereby the more earnestly declaring, that God meant somewhat by these acts and beyond them. ... God's purpose therein aforetime was not as to the sea or the rivers, but for the salvation of His elect",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 3:8",
+          "quote": "The question is merely a poetical turn given to a lively composition, which expects no answer, and is simply introduced to set forth the greatness of the wrath of God, so that in substance it is an affirmation. ... the riding of God has for its object the salvation or deliverance of His people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

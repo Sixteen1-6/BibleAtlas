@@ -846,6 +846,58 @@
       ]
     },
     {
+      "id": "psalm-2-1-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 2:1",
+      "strength": "widely agreed",
+      "short": "“Why do the nations rage?” A cry of indignation",
+      "about": "The psalm opens by asking why the nations rage and plot. It does not ask in order to be told. The question shows surprise at their folly and indignation at their revolt “against the LORD and against His Anointed One” (verse 2). What they plan cannot succeed.",
+      "refs": [
+        "Psalm 2:2"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Indignation",
+        "ref": "Psalm 2:1",
+        "words": "Why do the nations rage and the peoples plot in vain?",
+        "means": "their revolt against God is foolish and wrong, and it will come to nothing"
+      },
+      "original": {
+        "note": "In Hebrew “in vain” is riq, emptiness: what the peoples plot has nothing in it.",
+        "strong": [
+          "H7385"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse among questions asked in indignation. Fausset (Jamieson, Fausset and Brown) hears surprise at the nations' folly mingled with indignation at their rebellion. Delitzsch (Keil and Delitzsch) says the question, tinged with astonishment, expresses the certainty that their undertaking is groundless and fruitless.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 2:1",
+          "at": "Erotesis, In Indignation, p. 956",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/956/mode/1up",
+          "quote": "In Indignation “Why do the heathen rage? and [ why do ] the people imagine a vain thing?” (Psa 2:1 ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 2:1",
+          "quote": "the writer breaks forth into an exclamation in which are mingled surprise at their folly, and indignation at their rebellion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 2:1",
+          "quote": "The mischievous undertaking condemns itself, It is groundless and fruitless. This certainty is expressed, with a tinge of involuntary astonishment, in the question.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-2-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -1122,6 +1174,56 @@
           "quote": "To kiss is equivalent to to do homage. Samuel kisses Saul ( Sa1 10:1 ), saying that thereby he does homage to him.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-3-1-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Psalm 3:1",
+      "strength": "widely agreed",
+      "short": "David cries out at how many have risen up",
+      "about": "David does not calmly count his enemies. He cries out to God, “how my foes have increased!” The cry shows his shock and grief that so many have joined his son Absalom against him, and he brings that grief straight to the LORD.",
+      "refs": [
+        "2 Samuel 15:12-13"
+      ],
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Psalm 3:1",
+        "words": "O LORD, how my foes have increased! How many rise up against me!",
+        "means": "shock and grief at how many have turned against him, poured out to God"
+      },
+      "original": {
+        "note": "In Hebrew the first “how” is mah, used here as a word of exclamation.",
+        "strong": [
+          "H4100"
+        ]
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) calls the Hebrew “how” exclamative and these lines a lament over present distress. Henry says David complains to God of how many his enemies are, and speaks of it as one amazed. Calvin says that, alarmed at their great numbers, he freely made his complaint to God and, as it were, poured out his soul to Him.",
+      "limit": "The words can also be heard as a question asked in grief: how have so many come to be against me?",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 3:1-2",
+          "quote": "The first strophe contains the lament concerning the existing distress. From its combination with the exclamative מה, רבּוּ is accented on the ultima",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 3:1-3",
+          "quote": "Two things he complains of, concerning his enemies:—1. That they were very many: Lord, how are they increased! ... He speaks of it as one amazed, and well he might, that a people he had so many ways obliged should almost generally revolt from him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Psalm 3:1-2",
+          "quote": "It is therefore not wonderful though he was affrighted by the great numbers who were opposed to him ... It was a mark of uncommon faith, when smitten with so great consternation, to venture freely to make his complaint to God, and, as it were, to pour out his soul into his bosom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3165,6 +3267,43 @@
       ]
     },
     {
+      "id": "psalm-10-13-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 10:13",
+      "strength": "commonly held",
+      "short": "A complaint to God, put as a question",
+      "about": "The psalm has already described the wicked man who reviles the LORD (verses 3 and 4). Now it lays that complaint before God as a question. It is asked less to learn the man’s reasons than to plead with God: how can such scorn go unpunished?",
+      "refs": [
+        "Psalm 10:3-4"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Psalm 10:13",
+        "words": "Why has the wicked man renounced God?",
+        "means": "a complaint: how can God allow the wicked man to scorn Him and leave him unpunished?"
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) says the complaint of verses 3 and 4 is here put to God in the form of a question: how is this permitted, since God in His holiness can suffer no injury to His honor? Henry says the psalmist pleads the insults these men put on God, and speaks in astonishment that they are allowed to scorn Him and are not punished at once.",
+      "limit": "The question can also be taken as a real one that the next words answer: the wicked man scorns God because he tells himself God will never call him to account.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 10:12-13",
+          "quote": "That which is complained of in Psa 10:3 , Psa 10:4 is put in the form of a question to God in Psa 10:13 : wherefore ... does it come to pass, i.e., is it permitted to come to pass? ... on what ground, since God's holiness can suffer no injury to His honour?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 10:12-18",
+          "quote": "He pleads the great affronts which these proud oppressors put upon God himself ... it is not for thy glory to let them go unpunished ... The psalmist here speaks with astonishment ... \"Why are they suffered thus to contemn God? Why does he not immediately vindicate himself and take vengeance on them?\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-10-14-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -3333,6 +3472,56 @@
           "quote": "Lest mine enemy say, I have prevailed against him - I have overpowered him; I have conquered him. That is, to triumph over him as having obtained a complete victory. And those that trouble me - Hebrew, \"My adversaries.\" The reference here is the same as in the former member of the verse. It is to the enemies that seemed almost to have triumphed over him already ... \"Rejoice.\" Exult; triumph.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-14-4-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 14:4",
+      "strength": "widely agreed",
+      "short": "A question that says: they know nothing",
+      "about": "The question is not asked to find something out. It says that those who do evil have no true knowledge: they act as if they had no sense at all. Psalm 82:5 says the same as a plain statement: “They do not know or understand.”",
+      "refs": [
+        "Psalm 82:5"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Psalm 14:4",
+        "words": "Will the workers of iniquity never learn?",
+        "means": "those who do evil have no true knowledge, and act as if they had no sense"
+      },
+      "original": {
+        "note": "In Hebrew the question asks whether they know nothing. Its verb is yada, to know, which Psalm 82:5 uses in its plain statement.",
+        "strong": [
+          "H3045"
+        ]
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) says what is clothed here in the form of a question is turned into an assertion in Psalm 82:5, and that it means they are devoid of all knowledge. Barnes says the statement implied in the question is that they have no knowledge. Henry takes it as a plain charge of folly: they have no knowledge, and this is obvious from how they treat the people of God.",
+      "limit": "The writers differ on who asks: God Himself, or David, speaking of the people of God as his own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 14:4",
+          "quote": "That which is here clothed in the form of a question, הלא ידעוּ, is reversed into an assertion in Psa 82:5 of that Psalm. ... therefore it is to be rendered: have they attained to no knowledge, are they devoid of all knowledge, and therefore like the brutes",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 14:4",
+          "quote": "The whole verse might have been, and should have been put in the form of a question. The first statement implied in the question is, that they have \"no knowledge.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 14:4-7",
+          "quote": "He shows them, 2. Their folly: They have no knowledge; this is obvious, for if they had any knowledge of God, if they did rightly understand themselves, and would but consider things as men, they would not be so abusive and barbarous as they are to the people of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4246,6 +4435,54 @@
       ]
     },
     {
+      "id": "psalm-22-1-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 22:1",
+      "strength": "widely agreed",
+      "short": "A question that is really a lament",
+      "about": "The question pours out grief more than it asks for a reason. The sufferer feels that God has left him, and he tells God so. He still calls Him “my God,” so it is the question of someone who longs for God, not of someone who has given Him up. Jesus cried out these words on the cross.",
+      "refs": [
+        "Matthew 27:46",
+        "Mark 15:34"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Lamentation",
+        "ref": "Psalm 22:1",
+        "words": "why have You forsaken me?",
+        "means": "a lament: he feels that God has forsaken him, yet he still calls Him “my God”"
+      },
+      "evidence": "Bullinger lists the words under Erotesis (a question asked to make a point), in lamentation. Delitzsch (Keil and Delitzsch) calls it a plaintive question from the lowest depths, one of alienation and yearning and not of impatience and despair. Calvin calls it a complaint in which grief made the psalmist say that God had forsaken him, while faith still called God his own.",
+      "limit": "The question can also be heard as a real one: what is the cause of this? The words are heard both as David's own, in his troubles, and as Christ's on the cross.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 22:1",
+          "at": "Erotesis; or, Interrogating, In Lamentation, p. 955",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/955/mode/1up",
+          "quote": "In Lamentation ... “Why hast thou forsaken me?” (Psa 22:1 (2)).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 22:1-2",
+          "quote": "The question beginning with למּה ... is not an expression of impatience and despair, but of alienation and yearning. ... it is just this contradiction that urges him to the plaintive question, which comes up from the lowest depths: Why hast Thou forsaken me?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Psalm 22:1",
+          "quote": "the complaint which follows immediately after, Why hast thou forsaken me? Whilst the vehemence of grief, and the infirmity of the flesh, forced from the Psalmist these words, I am forsaken of God; faith, lest he should when so severely tried sink into despair, put into his mouth a correction of this language, so that he boldly called God, of whom he thought he was forsaken, his God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-22-4-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -4356,6 +4593,66 @@
           "quote": "Psa 22:7 (8). -“All they that see me laugh me to scorn”: i.e. , the great majority; for there were many that believed.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-22-8-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Psalm 22:8",
+      "strength": "widely agreed",
+      "short": "“He trusts in the LORD”: true words said in mockery",
+      "about": "The sufferer's enemies say that he trusts in the LORD, and call on the LORD to rescue him. They do not mean it: they are taunting his faith while he seems forsaken. Yet it is true that he trusts in the LORD. Men mocked Jesus with nearly the same words as He hung on the cross (Matthew 27:43).",
+      "refs": [
+        "Matthew 27:43"
+      ],
+      "figure": {
+        "name": "Irony",
+        "part": "Simulated Irony",
+        "ref": "Psalm 22:8",
+        "words": "He trusts in the LORD, let the LORD deliver him",
+        "means": "a taunt: his enemies do not mean the words as truth, but make sport of his trust in God"
+      },
+      "original": {
+        "note": "In Hebrew “trusts” is galal, to roll: the picture is of a man rolling his burden onto the LORD.",
+        "strong": [
+          "H1556"
+        ]
+      },
+      "evidence": "Bullinger lists the words under simulated irony: true, but not meant as truth by his enemies. Albert Barnes calls them taunting language, bidding God rescue one dear to Him whom they call an impostor. Fausset (Jamieson, Fausset and Brown) hears enemies sporting with his faith. Matthew Henry says they jest at his sufferings and that David was taunted for his trust in God.",
+      "limit": "Some read the opening words as a command, telling him to commit himself to the LORD. Read that way too, they are mockery.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 22:8",
+          "at": "Eironeia, or Irony: Simulated Irony, p. 815",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/815/mode/1up",
+          "quote": "“He trusted in the Lord that he would deliver him.” Most true, but not meant as truth in the lips of His enemies, as is clear from Mat 27:43",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 22:8",
+          "quote": "The language here is the taunting language of his enemies ... If this is so, say they, let him come and rescue one so dear to himself. Let him show his friendship for this vagrant, this impostor, this despised and worthless man",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 22:8",
+          "quote": "This is the language of enemies sporting with his faith in the hour of his desertion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 22:1-10",
+          "quote": "They make mouths at him, make merry over him, and make a jest of his sufferings: They shoot out the lip, they shake their head, saying, This was he that said he trusted God would deliver him; now let him deliver him. David was sometimes taunted for his confidence in God; but in the sufferings of Christ this was literally and exactly fulfilled.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -4940,6 +5237,53 @@
       ]
     },
     {
+      "id": "psalm-25-12-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 25:12",
+      "strength": "widely agreed",
+      "short": "A question that says: look at this person",
+      "about": "The question does not ask for a name. It turns our eyes to the person who fears the LORD, whoever that may be, so that we hear what God does for him: He teaches him the right path, and blesses him and his children (verse 13).",
+      "refs": [
+        "Psalm 25:13",
+        "Psalm 34:12"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Demonstration",
+        "ref": "Psalm 25:12",
+        "words": "Who is the man who fears the LORD?",
+        "means": "look at anyone who fears the LORD, whoever he is, and see what God does for him"
+      },
+      "evidence": "Bullinger lists the verse under Erotesis (a question asked to make a point) and says it calls attention to what is shown next. Delitzsch (Keil and Delitzsch) says it is asked only to draw attention to such a person and then to state what he may expect, as in Psalm 34:12. Barnes says the statement takes in every man: wherever such a person is found, it will be true of him.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 25:12",
+          "at": "Erotesis; or, Interrogating, In Demonstration, p. 951",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/951/mode/1up",
+          "quote": "“What man is he that feareth the Lord?” (Psa 25:12 ). This is to call attention to the demonstration in the next verse.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 25:12",
+          "quote": "The question: quisnam est vir, which resembles Psa 34:13 ; Psa 107:43 ; Isa 50:10 , is only propounded in order to draw attention to the person who bears the character described, and then to state what such an one has to expect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 25:12",
+          "quote": "Who is he. The statement in this verse is intended to include every man; or to be universal. Wherever one is found who has the character here referred to, or whoever he may be, of him what is here affirmed will be true, that God will lead him in the way that he shall choose.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-25-13-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -5322,6 +5666,55 @@
       ]
     },
     {
+      "id": "psalm-31-19-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Psalm 31:19",
+      "strength": "widely agreed",
+      "short": "A cry of wonder at God’s goodness",
+      "about": "The psalm breaks into a cry: “How great is Your goodness.” It is not a cool statement about God. After his long trouble David looks at the good God keeps in store for those who fear Him, and cries out in wonder and praise.",
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Psalm 31:19",
+        "words": "How great is Your goodness which You have laid up for those who fear You",
+        "means": "wonder and praise at how much good God keeps in store for His people"
+      },
+      "original": {
+        "note": "In Hebrew the cry opens with mah, “how”, the same word of wonder that opens Psalm 36:7.",
+        "strong": [
+          "H4100"
+        ]
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) calls the verse an exclamation of adoring admiration, opened by the same Hebrew word as Psalm 36:7. Maclaren says the psalmist, after describing his own desperate state, struggles up into the sunshine and then breaks out in these words. Henry says God’s goodness to His people is matter for wonder to all eternity, and that David here admired it.",
+      "refs": [
+        "Psalm 36:7"
+      ],
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 31:19-24",
+          "quote": "The thought: how gracious hath Jahve been to me, takes a more universal form in Psa 31:20 . It is an exclamation (מה, as in Psa 36:8 ) of adoring admiration.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 31:19-24",
+          "quote": "His goodness to them is wonderful, and will be, to eternity, matter of admiration: O how great is thy goodness! How profound are the counsels of it! how rich are the treasures of it! ... Having admired God's goodness to all the saints, he here owns how good he had found him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "maclaren",
+          "on": "Psalm 31:19",
+          "quote": "The Psalmist has been describing, with the eloquence of misery, his own desperate condition ... So he struggles up on to the green earth again, and he feels the sunshine; and then he breaks out ... Oh! how great is Thy goodness",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/psalms/31.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-31-20-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -5672,6 +6065,43 @@
       ]
     },
     {
+      "id": "psalm-36-7-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Psalm 36:7",
+      "strength": "commonly held",
+      "short": "A cry of wonder at God’s love",
+      "about": "After setting God's love beside the heavens and His judgments beside the deepest sea, David cries out: “How precious is Your loving devotion, O God.” The cry shows his wonder at how precious God's love is.",
+      "refs": [
+        "Psalm 36:5-6"
+      ],
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Psalm 36:7",
+        "words": "How precious is Your loving devotion, O God",
+        "means": "wonder at how precious God’s love is"
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) says the psalmist, lost in a depth so worthy of adoration, exclaims how precious God’s mercy is, valuable beyond all treasures. Clarke says he asks it in the way of admiration and expects no answer from angels or men, since God’s kindness is excellent beyond describing.",
+      "limit": "One reading hears a question asked in wonder, another a plain cry. Both take it as wonder at God’s love.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 36:5-9",
+          "quote": "Lost in this depth, which is so worthy of adoration, the Psalmist exclaims: How precious (cf. Psa 139:17 ) is Thy mercy, Elohim! i.e., how valuable beyond all treasures, and how precious to him who knows how to prize it!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 36:7",
+          "quote": "How excellent is thy loving-kindness - He asks the question in the way of admiration; but expects no answer from angels or men. It is indescribably excellent, abundant, and free",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-37-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -5886,6 +6316,50 @@
       ]
     },
     {
+      "id": "psalm-39-7-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 39:7",
+      "strength": "widely agreed",
+      "short": "A question that says: the world has nothing for me",
+      "about": "David has seen how short life is and how empty its striving. When he asks, “for what do I wait?” he is not asking to be told. The question says, more strongly than a plain statement, that he looks for nothing from this world. His own answer follows: “My hope is in You.”",
+      "refs": [
+        "Psalm 39:4-6"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Psalm 39:7",
+        "words": "for what do I wait?",
+        "means": "I look for nothing from this passing world; my hope is in the Lord"
+      },
+      "evidence": "Fausset (Jamieson, Fausset and Brown) says that putting it as a question makes the implied no stronger: this world offers nothing to hope for. Henry gives the answer as nothing from the things of sense and time. Poole turns the question into a plain statement: he will never look for happiness from these empty things, and will seek it only in the love and favor of God.",
+      "limit": "The words can also be heard as David asking himself where his hope now rests. Either way, the next line gives the answer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 39:7",
+          "quote": "The interrogation makes the implied negative stronger. Though this world offers nothing to our expectation, God is worthy of all confidence.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 39:7-13",
+          "quote": "He despairs of a happiness in the things of the world, and disclaims all expectations from it: \"Now, Lord, what wait I for? Even nothing from the things of sense and time; I have nothing to wish for, nothing to hope for, from this earth.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "poole",
+          "on": "Psalm 39:7",
+          "quote": "I will never expect nor seek for happiness here from these vanities ... I will seek for happiness no where but in the love and favour of God",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/39.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-44-2-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -6039,6 +6513,33 @@
           "quote": "It is a song of loves, concerning the holy love that is between Christ and his church. ... It is a marriage-song; and therefore the transcendent excellencies of Christ are represented by the beauty of the royal bridegroom",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-46-2-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Psalm 46:2",
+      "strength": "some interpreters",
+      "short": "Mountains falling into the sea: a world upturned",
+      "about": "The psalm says, “we will not fear, though the earth is transformed and the mountains are toppled into the depths of the seas.” The words say more than is literally meant. They picture the whole world turned upside down, and show that those who trust God need not fear even then.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Psalm 46:2",
+        "words": "the earth is transformed and the mountains are toppled into the depths of the seas",
+        "means": "an upheaval that turns the whole world upside down"
+      },
+      "evidence": "John Calvin calls the moving of the earth and the falling of the mountains into the sea hyperbolical modes of expression, which still denote a revolution and turning upside down of the whole world.",
+      "limit": "Other writers read the falling mountains as a picture of nations and kingdoms in turmoil, or as the worst case faith could face. The note does not choose between these readings.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 46:1-2",
+          "quote": "Though the earth be moved, and the mountains fall into the midst of the sea, are hyperbolical modes of expression, but they nevertheless denote a revolution, and turning upside down of the whole world.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -6246,6 +6747,37 @@
       ]
     },
     {
+      "id": "psalm-49-8-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Psalm 49:8",
+      "strength": "some interpreters",
+      "short": "A ransom called “costly” that no one can pay",
+      "about": "The psalm calls the ransom for a man’s life “costly.” One reading hears irony here, since the price is far more than costly: it cannot be found at all, and anyone who wished to pay it would have to let it alone forever. No man can redeem another from death (verses 7 to 9).",
+      "refs": [
+        "Psalm 49:7",
+        "Psalm 49:9"
+      ],
+      "figure": {
+        "name": "Irony",
+        "ref": "Psalm 49:8",
+        "words": "costly",
+        "means": "too costly: a price so high that it cannot be found, so no one can ever pay it"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says that by an easy flight of irony the verse calls the ransom for men’s souls too precious, meaning exorbitant or not to be found, so that whoever might wish to pay it is obliged to let it alone.",
+      "limit": "Others take “costly” plainly, as a price too high for any wealth to pay. The point is the same either way.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 49:5-12",
+          "quote": "By an easy flight of irony, Psa 49:9 says that the lu'tron which is required to be paid for the souls of men is too precious, i.e., exorbitant, or such as cannot be found, and that he (whoever might wish to lay it down) lets it alone (is obliged to let it alone) for ever",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-51-5-building",
       "kind": "parallelism",
       "form": "building",
@@ -6431,6 +6963,57 @@
       ]
     },
     {
+      "id": "psalm-52-1-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Psalm 52:1",
+      "strength": "widely agreed",
+      "short": "Doeg the informer is called a “mighty man”",
+      "about": "“Mighty man” is a hero’s title, but David means the opposite. Doeg boasted of evil as if it were a brave deed. His might was in a deceitful tongue (verses 2 to 4), and he had struck down priests, not soldiers (1 Samuel 22:18). The title mocks him.",
+      "refs": [
+        "Psalm 52:2-4",
+        "1 Samuel 22:18"
+      ],
+      "figure": {
+        "name": "Irony",
+        "ref": "Psalm 52:1",
+        "words": "O mighty man",
+        "means": "no hero at all: a man strong only in slander, who struck down unarmed priests"
+      },
+      "original": {
+        "note": "In Hebrew “mighty man” is gibbor, a hero.",
+        "strong": [
+          "H1368"
+        ]
+      },
+      "evidence": "Matthew Poole says David speaks ironically, as if praising a valiant captain for killing a few unarmed persons. Franz Delitzsch (Keil and Delitzsch) says Doeg is sarcastically called a hero, since he caused a massacre by his cunning tongue, not his strength. A. R. Fausset (Jamieson, Fausset and Brown) says he may be so addressed ironically, for his might in slander.",
+      "limit": "Some take the title plainly, of Doeg’s strength, office or wealth, and some think Saul is meant.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Psalm 52:1",
+          "quote": "O mighty man! he speak ironically. O valiant captain! O glorious action! to kill a few weak and unarmed persons",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/52.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 52:1",
+          "quote": "Doeg, who causes a massacre, not, however, by the strength of his hand, but by the cunning of his tongue, does this. Hence he is sarcastically called גּבּור",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 52:1",
+          "quote": "mighty man--literally, \"hero.\" Doeg may be thus addressed, ironically, in respect of his might in slander.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-54-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -6477,6 +7060,57 @@
           "quote": "The Name of God is the manifestation of His nature, which has mercy as its central point (for the Name of God is טּוב, v. 8, Ps 52:11), so that בּשׁמך (which is here the parallel word to בּגבוּרתך) is consequently equivalent to בּחסדּך. The obtaining of right for any one ... is attributed to the all-conquering might of God, which is only one side of the divine Name",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-56-7-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 56:7",
+      "strength": "widely agreed",
+      "short": "“Will they escape?” means: certainly not",
+      "about": "David asks whether the men who hunt him will escape in spite of such sin. The question expects the answer no: wrongdoing will not keep them safe from God. So he goes straight on to pray, “In Your anger, O God, cast down the nations.”",
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Affirmative Negation",
+        "ref": "Psalm 56:7",
+        "words": "will they escape?",
+        "means": "no, they will not escape; their sin will not keep them safe from God"
+      },
+      "evidence": "Bullinger lists the verse under Erotesis and answers it: no, they shall not. Henry gives the same answer and adds that sin will never be the sinner's security. Clarke asks if such conduct shall go unpunished, and answers no. Delitzsch (Keil and Delitzsch) says the words can only be a question, and that its answer is by no means.",
+      "limit": "The Hebrew has no separate word to mark a question here, and some read a statement instead: they escape by their sin. The BSB reads it as a question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 56:7",
+          "at": "Erotesis, in Affirmative Negation, p. 949",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/949/mode/1up",
+          "quote": "“Shall they escape by iniquity?” (Psa 56:7 (8)). No, they shall not.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 56:1-7",
+          "quote": "They hope to escape God's judgments, as they escape men's, by violence and fraud, and the arts of injustice and treachery; but shall they escape? No, certainly they shall not. The sin of sinners will never be their security",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 56:7",
+          "quote": "Shall such conduct go unpunished? Shall their address, their dexterity in working iniquity, be the means of their escape? No.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 56:5-7",
+          "quote": "which is not to be understood otherwise than as a question ... shall they, the liers-in-wait, notwithstanding such evil good-for-nothing mode of action, escape? ... the \"by no means\" which belongs as answer to this question passes over forthwith into the prayer for the overthrow of the evil ones.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -6742,6 +7376,43 @@
           "quote": "He prays, \"Hide me from the secret counsel of the wicked, from the mischief which they secretly consult among themselves to do against me ... \"Hide me from them, that they may not find me, that they may not reach me. Let me be safe under thy protection.\"",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-64-6-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Psalm 64:6",
+      "strength": "some interpreters",
+      "short": "Plotters’ hearts “mysterious,” but not to God",
+      "about": "The plotters boast that their secret plan is perfect, and David adds that the heart is “mysterious,” or deep. One reading hears irony in his words: the heart is deep indeed, but not too deep for God, who knows it and will strike the plotters suddenly (verse 7).",
+      "refs": [
+        "Psalm 64:7",
+        "Jeremiah 17:9-10"
+      ],
+      "figure": {
+        "name": "Irony",
+        "ref": "Psalm 64:6",
+        "words": "the inner man and the heart are mysterious",
+        "means": "man’s heart is deep indeed, yet not too deep for God, who knows the heart"
+      },
+      "original": {
+        "note": "In Hebrew the word for “mysterious” is amoq, deep.",
+        "strong": [
+          "H6013"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the poet adds these words ironically, after the plotters’ clever stroke: the heart is, verily, deep. His next remark, on verse 7, goes on that man’s heart is deep but not too deep for God, who knows the heart, and points to Jeremiah 17:9.",
+      "limit": "Others take the words plainly: David grants that the plot was deeply laid, or says that such a heart is deep in wickedness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 64:5-7",
+          "quote": "they excogitate knavish tricks, they are ready - a delicately devised, clever stroke (nominative of the result), and (as the poet ironically adds) the inward part of man and the heart is (verily) deep. ... Deep is man's heart and inward part, but not too deep for God, who knoweth the heart (Jer 17:9.)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -7862,6 +8533,53 @@
       ]
     },
     {
+      "id": "psalm-77-7-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 77:7-9",
+      "strength": "widely agreed",
+      "short": "Questions that cry out in grief",
+      "about": "Asaph asks if the Lord will spurn “us” forever and never show His favor again, and more such questions follow. They pour out his grief more than they ask for information. A few verses later he turns from them to remember the works of the LORD.",
+      "refs": [
+        "Psalm 77:11-12"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Lamentation",
+        "ref": "Psalm 77:7",
+        "words": "Will the Lord spurn us forever and never show His favor again?",
+        "means": "a cry of grief: it feels as if God has turned away for good"
+      },
+      "evidence": "Bullinger lists verses 7 to 9 under Erotesis in Lamentation and says these lamentations come from being taken up with oneself. Fausset (Jamieson, Fausset and Brown) says the earnest questions show impatient sorrow. Henry calls them the language of a disconsolate soul walking in darkness, and answers them from Scripture: the Lord will not cast off His people.",
+      "limit": "There is real doubt here as well as grief. Some also hear a real inquiry: Asaph weighs whether he must conclude that God will show no more mercy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 77:7-9",
+          "at": "Erotesis, in Lamentation, p. 955",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/955/mode/1up",
+          "quote": "“Will the Lord cast off for ever? and will he be favourable no more? ... Hath God forgotten to be gracious? ... These lamentations arise from self-occupation (see verses 1-6). It is our natural “infirmity” (verse 10), that leads us into it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 77:4-9",
+          "quote": "Thus he is led to express his anxious feelings in several earnest questions indicative of impatient sorrow.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 77:1-10",
+          "quote": "This is the language of a disconsolate deserted soul, walking in darkness and having no light ... If fear and melancholy ask such peevish questions, let faith answer them from the Scripture: Will the Lord cast off for ever? God forbid ... No; the Lord will not cast off his people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-77-16-same",
       "kind": "parallelism",
       "form": "same",
@@ -8003,6 +8721,42 @@
           "quote": "saying, Can God furnish a table? Is he able to provide, not only bare support and sustenance, but variety of nourishing and pleasant food, here in this barren wilderness?",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-78-27-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Psalm 78:27",
+      "strength": "commonly held",
+      "short": "Birds “like the sand of the sea”: a vast number",
+      "about": "God sent Israel meat in the wilderness: “He rained meat on them like dust, and winged birds like the sand of the sea.” Dust and sand stand for a vast number. The words say more than is literally meant, to show how great a number of birds God sent.",
+      "figure": {
+        "name": "Hyperbole",
+        "part": "in comparisons",
+        "ref": "Psalm 78:27",
+        "words": "meat on them like dust, and winged birds like the sand of the sea",
+        "means": "a vast number of birds"
+      },
+      "evidence": "E. W. Bullinger lists the verse among hyperbolical comparisons: the sand of the sea and the dust of the earth are used to express a vast number. Albert Barnes (Barnes' Notes) says the word dust denotes their great abundance and the sand of the sea their great numbers.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 78:27",
+          "at": "Hyperbole, or Exaggeration, pp. 426-427",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/426/mode/1up",
+          "quote": "The sand of the sea and the dust of the earth are constantly used to express a vast number. (See under Idiom). ... Psa 78:27: of the feathered fowl in the wilderness.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 78:27",
+          "quote": "He rained flesh also upon them as dust - The flesh of quails, Num 11:31 . The word \"rained\" means that they seemed to come upon them like a copious shower. The word dust denotes their great abundance. ... Like as the sand of the sea - An expression also designed to denote their great numbers",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -8273,6 +9027,47 @@
           "quote": "For they have devoured Jacob - literally, \"They have eaten.\" That is, they have eaten up what the land produced.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-79-10-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 79:10",
+      "strength": "commonly held",
+      "short": "A question that pleads: do not let them say it",
+      "about": "God's people ask why the nations should say, “Where is their God?” They are not asking for a reason. The question is a plea: do not let them say it. They have just prayed for help “for the glory of Your name” (verse 9). The same plea is made in Exodus 32:12 and Joel 2:17.",
+      "refs": [
+        "Psalm 79:9",
+        "Exodus 32:12",
+        "Joel 2:17"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Prohibitions",
+        "ref": "Psalm 79:10",
+        "words": "Why should the nations ask",
+        "means": "do not let the nations say, “Where is their God?”"
+      },
+      "evidence": "Bullinger lists it under Erotesis in Prohibitions: let not the heathen say it. Henry says the people plead this because their mockers blasphemed God, as if He could not or would not help.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 79:10",
+          "at": "Erotesis, in Prohibitions, p. 954",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/954/mode/1up",
+          "quote": "“Wherefore should the heathen say,” etc.? (Psa 79:10 ): i.e. , let not the heathen say.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 79:6-13",
+          "quote": "those that derided them blasphemed God, as if he were weak and could not help them, or had withdrawn and would not; therefore they plead ... \"Wherefore should the heathen say, Where is their God? He has forsaken them, and forgotten them; and this they get by worshipping a God whom they cannot see.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -8836,6 +9631,52 @@
       ]
     },
     {
+      "id": "psalm-89-6-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 89:6",
+      "strength": "widely agreed",
+      "short": "A question that says: no one in heaven is like Him",
+      "about": "The psalm looks up to the skies and to the heavenly beings and asks who there is like the LORD. The answer is no one: even the angels, great as they are, cannot be compared with Him. Israel asked much the same at the sea: “Who among the gods is like You, O LORD?”",
+      "refs": [
+        "Exodus 15:11"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Affirmative Negation",
+        "ref": "Psalm 89:6",
+        "words": "who in the skies can compare with the LORD?",
+        "means": "no one can, not even the angels; the LORD is beyond compare"
+      },
+      "evidence": "Bullinger names the verse under Erotesis, among questions whose answer is a very emphatic no. Barnes gives the idea as this: none in the world above can be compared with God, not even the angels, great and glorious as they are. Henry says there is none like Him: if any could vie with God it would be the angels, and they are all infinitely short of Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 89:6",
+          "at": "Erotesis, in Affirmative Negation, p. 949",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/949/mode/1up",
+          "quote": "where the question is put in the affirmative, and the answer to be supplied by the mind is a very emphatic negative. ... “Who is like unto thee?” is the cry of all the “poor and needy” ones whom Jehovah has delivered. (Psa 35:10 ). ... Psa 89:6 (7)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 89:6",
+          "quote": "The idea is that none in the regions above - the upper world - can be compared with God. There is no other god - there is no one among the angels, great and glorious as they are, that can be likened to him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 89:5-14",
+          "quote": "there is none like him, nor any to be compared with him ... If there be any beings that can pretend to vie with God, surely they must be found among the angels; but they are all infinitely short of him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-89-38-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -8988,6 +9829,60 @@
       ]
     },
     {
+      "id": "psalm-90-11-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 90:11",
+      "strength": "widely agreed",
+      "short": "A question that says: no one fully knows His anger",
+      "about": "Moses asks, “Who knows the power of Your anger?” and expects no name in reply. The question says that no one can measure God's anger fully. It may also say that few think of it as they should. So in the next verse he prays, “teach us to number our days.”",
+      "refs": [
+        "Psalm 90:12"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Affirmative Negation",
+        "ref": "Psalm 90:11",
+        "words": "Who knows the power of Your anger?",
+        "means": "no one can fully measure God’s anger"
+      },
+      "evidence": "Bullinger lists it under Erotesis and answers: not every one. Fausset (Jamieson, Fausset and Brown) says the whole verse may be read as a question implying the negative: no one knows what God's anger can do. Barnes asks who can measure it, and says no one can take it in. Henry says none can perfectly comprehend it, and few seriously consider it as they ought.",
+      "limit": "The writers differ on how far the answer goes: no one at all, or only a few.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 90:11",
+          "at": "Erotesis, in Affirmative Negation, p. 950",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/950/mode/1up",
+          "quote": "“Who knoweth the power of thine anger?” (Psa 90:11 ). Not every one.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 90:11",
+          "quote": "The whole verse may be read as a question implying the negative, \"No one knows what Thy anger can do, and what Thy wrath is, estimated by a true piety.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 90:11",
+          "quote": "Who can measure it, or take a correct estimate of it, as it is manifest in cutting down the race of people? ... As no one can understand or take in the one, so no one can understand or take in the other.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 90:7-11",
+          "quote": "1. None can perfectly comprehend it. ... which of us can fully comprehend or describe it? 2. Few do seriously consider it as they ought.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-91-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -9072,6 +9967,164 @@
           "quote": "Which is constantly green and flourishing ... and therefore a fit emblem of the flourishing state of a righteous man. ... These then, as well as the palm-trees, compared with the short-lived and withering grass, are a striking illustration of the well-founded, durable, and continually increasing virtue and happiness of the truly righteous",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-94-16-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 94:16",
+      "strength": "widely agreed",
+      "short": "A question that says: only God will stand by me",
+      "about": "The psalmist asks who will rise up for him against the wicked. The question says that no one else will: God alone is his help. The next verse shows it: “Unless the LORD had been my helper, I would soon have dwelt in the abode of silence.”",
+      "refs": [
+        "Psalm 94:17"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Affirmative Negation",
+        "ref": "Psalm 94:16",
+        "words": "Who will rise up for me against the wicked?",
+        "means": "no one will, except the LORD"
+      },
+      "evidence": "Bullinger lists it under Erotesis: there is no one to do this but God, as the next verse shows. Fausset (Jamieson, Fausset and Brown) says these questions imply that none other than God will help. Delitzsch (Keil and Delitzsch) gives the meaning as this: no man would rise to help him against the evildoers, and God alone is his help.",
+      "limit": "The words may also be a real cry for help in a time of danger. The next verse says where his help came from.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 94:16",
+          "at": "Erotesis, in Affirmative Negation, p. 949",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/949/mode/1up",
+          "quote": "“Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?” (Psa 94:16 ): i.e. , there is no one to do this but God; as verse 17 clearly shows.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 94:16",
+          "quote": "These questions imply that none other than God will help",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 94:16-19",
+          "quote": "The meaning of the question in Psa 94:16 is, that there is no man who would rise and succour him in the conflict with the evil-doers ... God alone is his help.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "psalm-94-17-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "Psalm 94:17",
+      "strength": "some interpreters",
+      "short": "“The abode of silence”: a gentle word for the grave",
+      "about": "The psalmist says that without the LORD he would soon have dwelt in “the abode of silence.” This can be read as a gentle way of saying a hard thing: he would soon have been dead and buried. Psalm 115:17 also speaks of the dead as those who “descend into silence.”",
+      "refs": [
+        "Psalm 115:17"
+      ],
+      "figure": {
+        "name": "Euphemism",
+        "ref": "Psalm 94:17",
+        "words": "the abode of silence",
+        "means": "the grave: he would soon have been dead and buried"
+      },
+      "evidence": "Bullinger lists the verse under Euphemismos, his heading for a harsh expression changed for a gentler one, and explains the words in plain terms: the psalmist would soon have been dead and buried.",
+      "limit": "This is one reading. The words may also simply describe the grave as a silent place, with no aim to soften it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 94:17",
+          "at": "Euphemismos, or Euphemy, p. 687",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/687/mode/1up",
+          "quote": "“Unless the Lord had been my help, my soul had almost (marg., quickly ) dwelt in silence”: i.e. , I should soon have been dead and buried.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "psalm-94-20-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 94:20",
+      "strength": "widely agreed",
+      "short": "A question that says God never backs corrupt rule",
+      "about": "The psalm asks God if a corrupt throne can be His ally. It is not asked to find out: the answer is plainly no. God does not side with rulers who do wrong and even make it law. The verses that follow say He is a refuge for His people and will repay the wicked.",
+      "refs": [
+        "Psalm 94:22-23"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Psalm 94:20",
+        "words": "Can a corrupt throne be Your ally",
+        "means": "no: God will never side with rulers who do wrong and make it law"
+      },
+      "original": {
+        "note": "In Hebrew the verb is chabar, to be joined or allied with someone, as partners are.",
+        "strong": [
+          "H2266"
+        ]
+      },
+      "evidence": "Albert Barnes says the question form strongly implies that this cannot be, and explains the Hebrew word as being joined in a partnership or alliance. Matthew Henry gives the answer the question expects: we know God will not support such tyrants. Matthew Poole likewise answers that God will not protect them but will show His justice and displeasure against them.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 94:20",
+          "quote": "The Hebrew word means to be associated with, or allied to, and would be properly applied to a partnership, or anything where there is fellowship or alliance. The interrogative form here strongly implies that this \"cannot be.\" Such laws - such purposes - \"cannot\" be in accordance with the laws and authority of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 94:12-23",
+          "quote": "They humbly expostulate with God: \"Lord, shall the throne of iniquity have fellowship with thee? Wilt thou countenance and support these tyrants in their wickedness? We know thou wilt not.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "poole",
+          "on": "Psalm 94:20",
+          "quote": "Wilt thou take part with the unrighteous powers of the world, who oppress thy people? ... I know thou wilt not afford them thy protection and patronage, but wilt manifest thy justice and displeasure against them",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/94.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-96-7-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Psalm 96:7",
+      "strength": "some interpreters",
+      "short": "“Glory and strength” as one idea: great glory",
+      "about": "The nations are called to give the LORD “glory and strength.” The two words can be read as one idea, with the second adding force to the first: glory, and great glory too. Read this way, the psalm calls all peoples to give Him great glory.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "Psalm 96:7",
+        "words": "glory and strength",
+        "means": "one idea, not two: glory, and great glory too"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hendiadys, among pairs of nouns, and reads the two words as glory, yes, and great glory too.",
+      "limit": "This is one reading. The two words may also be kept apart, as glory and strength that both belong to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 96:7",
+          "at": "Hendiadys, or Two for One: Nouns, p. 660",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/660/mode/1up",
+          "quote": "“Give unto the Lord glory and strength ”: i.e. , glory, yes-and great glory too.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -9906,6 +10959,48 @@
       ]
     },
     {
+      "id": "psalm-107-26-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Psalm 107:26",
+      "strength": "widely agreed",
+      "short": "Ships lifted “to the heavens”: a violent storm",
+      "about": "Of sailors caught in a storm the psalm says, “They mounted up to the heavens, then sunk to the depths.” The words say more than is literally meant. The ships seemed to rise to the sky and sink to the bottom of the sea, and the picture shows how violent the storm was.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Psalm 107:26",
+        "words": "They mounted up to the heavens, then sunk to the depths",
+        "means": "the violence of the storm, as the waves tossed the ships high and low"
+      },
+      "evidence": "E. W. Bullinger lists the words as hyperbole expressing the violence of a storm, with waves, as we say, mountain-high. Matthew Henry says the ships seem to mount up to the heavens and then sink as if to the depths; and Joseph Benson says they rise so high it appears they would touch the clouds, then sink as if buried in the sea.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 107:26",
+          "at": "Hyperbole, or Exaggeration, p. 424",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/424/mode/1up",
+          "quote": "“They mount up to the heaven, they go down again to the depths”: to express the violence of a storm; and waves, as we say, “mountain-high.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 107:23-32",
+          "quote": "Then the ships are kicked like tennis-balls on the tops of the waves; they seem to mount up to the heavens, and then they couch again, as if they would go down to the depths",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 107:26",
+          "quote": "They mount up to heaven , &c. The ships are sometimes raised so high, that it appears as if they would touch the clouds; and then sink down as low as if they would be buried in the bottom of the sea, to the great astonishment and dread of the passengers",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-109-14-same",
       "kind": "parallelism",
       "form": "same",
@@ -10692,6 +11787,43 @@
       ]
     },
     {
+      "id": "psalm-120-3-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 120:3",
+      "strength": "commonly held",
+      "short": "A question that warns the deceitful tongue",
+      "about": "The psalmist asks the deceitful tongue what God will do to it. He is not asking to find out. The question is a warning, meant to make the liar think about what he has to expect, and the next verse gives the answer: sharp arrows and burning coals.",
+      "refs": [
+        "Psalm 120:4"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Psalm 120:3",
+        "words": "What will He do to you, and what will be added to you",
+        "means": "a warning that God will surely punish the lying tongue, as the next verse says"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the question is put to the false tongue to let the liar hear, by a flight of sarcasm, what he has to expect. Matthew Henry calls the words a threatening addressed to the sinner himself, to awaken his conscience to what the righteous Judge will do.",
+      "limit": "Others read the question as asking what the lying tongue can gain, and answer that it gains nothing.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 120:1-4",
+          "quote": "The question which the poet, sure of the answering of his cry for help, puts to the false tongue is designed to let the person addressed hear by a flight of sarcasm what he has to expect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 120:1-4",
+          "quote": "The threatening is addressed to the sinner himself, for the awakening of his conscience, if he have any left: \"Consider what shall be given unto thee, and what shall be done unto thee, by the righteous Judge of heaven and earth, thou false tongue.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-122-7-same",
       "kind": "parallelism",
       "form": "same",
@@ -10996,6 +12128,56 @@
       ]
     },
     {
+      "id": "psalm-130-3-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Psalm 130:3",
+      "strength": "widely agreed",
+      "short": "A question whose answer is “No one”",
+      "about": "The psalm asks who could stand if God kept a record of sins. The answer it expects is no one. To stand here is to be cleared before God, and if He held every sin against us, none of us could be. The next verse gives the hope: with God there is forgiveness.",
+      "refs": [
+        "Psalm 130:4"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Psalm 130:3",
+        "words": "who, O Lord, could stand",
+        "means": "no one could stand before God if He held every sin against us"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the question implies a negative, thus stated more strongly, and that to stand is the opposite of the guilty sinking down in fear. Joseph Benson answers that no man could acquit himself, and that to stand is to be cleared at a trial. Albert Barnes says we could have no hope; Matthew Henry, that we cannot stand.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 130:3",
+          "quote": "Standing is opposed to the guilty sinking down in fear and self-condemnation ... The question implies a negative, which is thus more strongly stated.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 130:3-4",
+          "quote": "No man could acquit himself, or escape the sentence of condemnation, because all men are sinners. To stand is a judicial phrase, and imports a man being absolved or justified upon a fair trial.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 130:3",
+          "quote": "if he should overlook nothing, forgive nothing, we could have no hope. Who shall stand? - Who shall stand upright? Who could stand before thee? Who could hope to be acquitted?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 130:1-4",
+          "quote": "if he proceed against us, we have no way to help ourselves, we cannot stand, but shall certainly be cast. If God deal with us in strict justice, we are undone",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "psalm-132-2-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -11088,6 +12270,87 @@
           "quote": "extended Alternation ... A 1, 2. David swears to Jehovah. B 3-5. What David sware. ... D 8. Prayer to enter into rest. E 9-. Prayer for priests. F -9. Prayer for saints. G 10. Prayer for Messiah. A 11-. Jehovah swears to David. B -11, 12. What Jehovah sware. ... D 14, 15. Answer to prayer in D. E 16-. Answer to prayer in E. F -16. Answer to prayer in F. G 17, 18. Answer to prayer in G.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-132-3-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Psalm 132:3-4",
+      "strength": "commonly held",
+      "short": "A vow of no bed and no sleep shows David's zeal",
+      "about": "David vowed not to enter his house, get into his bed or give sleep to his eyes until he found a place for the LORD. The vow says more than is meant to the letter, to show how strongly he longed to do this. It may mean that until then he would take no ease at home and no untroubled rest.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Psalm 132:4",
+        "words": "I will not give sleep to my eyes or slumber to my eyelids",
+        "means": "how strongly David was set on finding a dwelling for the LORD"
+      },
+      "refs": [
+        "Psalm 132:2",
+        "Psalm 132:5"
+      ],
+      "evidence": "Matthew Poole says these clauses are not to be taken strictly, but as a hyperbolical expression of David's passionate desire to do this work. Franz Delitzsch (Keil and Delitzsch) calls it a hyperbolically expressed vow: until then David would take no joy in his own house and no sleep free from care, and in short would not rest.",
+      "limit": "The vow was real. Some take it nearer to the letter, as a vow to settle on the place before he slept again.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Psalm 132:3",
+          "quote": "This and the following clauses are not to be understood strictly and properly, as if he would never come into his house or bed till this was done ... but figuratively as an hyperbolical expression, such as are usual both in Scripture and in all other authors, to signify his passionate desire of doing this work",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/132.htm",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 132:2-5",
+          "quote": "For he had vowed unto God that he would give himself absolutely no rest until he had obtained a fixed abode for Jahve. ... The meaning of the hyperbolically expressed vow in the form of an oath is that for so long he will not rejoice at his own dwelling-house, nor give himself up to sleep that is free from anxiety; in fine, for so long he will not rest.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "psalm-133-1-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Psalm 133:1",
+      "strength": "widely agreed",
+      "short": "“Behold”: look at brothers living in harmony",
+      "about": "“Behold” asks us to stop and look. It sets the scene before our eyes, brothers living together in harmony, so that we take careful note of how good and pleasant it is. The word may also invite us to wonder at such unity.",
+      "figure": {
+        "name": "Asterismos, or indicating",
+        "ref": "Psalm 133:1",
+        "words": "Behold",
+        "means": "look, and take careful note of how good this unity is"
+      },
+      "evidence": "E. W. Bullinger gives the verse as his example of Asterismos and says “behold” tells us to look and note attentively. John Calvin says the word sets the state of things visibly before our eyes. Matthew Henry hears a call to behold and wonder at so much goodness among men.",
+      "limit": "One writer also hears in the word a quiet contrast with the strife that had divided the kingdom before.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 133:1",
+          "at": "Asterismos; or, Indicating, p. 926",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/926/mode/1up",
+          "quote": "the word “behold” is not a mere interjection, but is really a verb, telling us actually to look and see, and observe and note attentively. ... how good and how pleasant it is for brethren to dwell together in unity!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Psalm 133:1",
+          "quote": "The exclamation with which the Psalm opens, Behold! is particularly expressive, not only as setting the state of things visibly before our eyes, but suggesting a tacit contrast between the delightfulness of peace and those civil commotions",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 133:1-3",
+          "quote": "Behold it is a rare thing, and therefore admirable. Behold and wonder that there should be so much goodness and pleasantness among men, so much of heaven on this earth!",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -11355,6 +12618,35 @@
           "quote": "He then insists upon particulars, to show that his whole life was known to God, who watched him in all his motions — when he slept, when he arose, or when he walked abroad.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-139-8-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Psalm 139:8-10",
+      "strength": "some interpreters",
+      "short": "Heaven, Sheol, the far sea: God is there",
+      "about": "David pictures going up to the heavens, making his bed in Sheol, or rising on the wings of the dawn to the farthest sea, and each time God is there to guide and hold him. The pictures say more than is meant to the letter, to show how wonderfully God is present everywhere.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Psalm 139:8",
+        "words": "If I ascend to the heavens, You are there; if I make my bed in Sheol, You are there",
+        "means": "that no place, however high, deep or far, lies outside God's presence"
+      },
+      "evidence": "E. W. Bullinger lists verses 8 and 10 as hyperbolical hypotheses, things impossible in themselves but used to express the greatness of the subject, here to show the wondrous omnipresence of God.",
+      "limit": "The note does not claim that God's presence is overstated. What goes beyond the letter is the journeys David pictures himself making.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 139:8-10",
+          "at": "Hyperbole, or Exaggeration, p. 427",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/427/mode/1up",
+          "quote": "Sometimes we have Hyperbolical Hypotheses, which are impossible in themselves, but are used to express the greatness of the subject spoken of. Psa 139:8; Psa 139:10. -To show the wondrous omnipresence of God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

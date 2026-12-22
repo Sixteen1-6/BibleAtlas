@@ -148,6 +148,33 @@
       ]
     },
     {
+      "id": "1-chronicles-12-14-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Chronicles 12:14",
+      "strength": "some interpreters",
+      "short": "One worth a hundred: the Gadites' uncommon valor",
+      "about": "The Gadites who joined David are described as men “the least of whom was a match for a hundred, and the greatest for a thousand.” The numbers say more than is meant literally. They are a strong way of showing how uncommonly brave these fighting men were.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Chronicles 12:14",
+        "words": "the least of whom was a match for a hundred, and the greatest for a thousand",
+        "means": "their uncommon valor: each one worth many ordinary fighting men"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says David at Ziklag had too few men for each of these to command so many, so the words mean that the least could rout a hundred and the greatest was worth a thousand ordinary men, and he calls this a strong hyperbole for their uncommon valor.",
+      "limit": "Some translations read the numbers as the men each one commanded, which leaves no figure; the BSB reads them as the foes each could match.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Chronicles 12:14",
+          "quote": "David, while at Ziklag, had not so large an amount of forces as to give to each of these the command of so many men. ... the import of the passage is, that one of the least could discomfit a hundred, and the greatest was worth a thousand ordinary men; a strong hyperbole to express their uncommon valor.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-chronicles-12-32-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -379,6 +406,43 @@
           "quote": "the author of the Chronicle describing the two latter evils more at length than Samuel does ... The second parallel clause, \"the sword of thine enemies to attaining\" (so that it reach thee), serves to intensify. So also in reference to the third evil ... and the parallel clause added to both: \"and the angel of the Lord destroying in the whole domain of Israel.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-22-5-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "1 Chronicles 22:5",
+      "strength": "some interpreters",
+      "short": "“Famous and glorious”: a glorious fame",
+      "about": "David says that the house for the LORD must be famous and glorious throughout all lands. The two words joined by “and” can be read as one idea, not two: the temple is to have a glorious fame.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "1 Chronicles 22:5",
+        "words": "famous and glorious",
+        "means": "one idea: of glorious fame"
+      },
+      "original": {
+        "note": "In Hebrew these are two nouns joined by “and”: fame (shem, a name) and glory (tipharah).",
+        "strong": [
+          "H8034",
+          "H8597"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Hendiadys, where two words are used and one thing is meant, and reads of fame and of glory as of glorious fame.",
+      "limit": "The words can also be read simply as two things, fame and glory.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Chronicles 22:5",
+          "at": "Hendiadys, or Two for One: Nouns, p. 660",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/660/mode/1up",
+          "quote": "“ Of fame and of glory ”; i.e. , of glorious fame.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

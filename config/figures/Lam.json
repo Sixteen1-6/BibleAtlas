@@ -50,6 +50,50 @@
       ]
     },
     {
+      "id": "lamentations-1-1-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Lamentations 1:1",
+      "strength": "commonly held",
+      "short": "“How lonely lies the city”: a cry over Jerusalem",
+      "about": "The book opens with a cry, not a calm report: “How lonely lies the city, once so full of people!” Grief and astonishment break out together. God had chosen Jerusalem as His dwelling place, and hardly anyone could have believed that it would ever lie empty.",
+      "refs": [
+        "Lamentations 2:1",
+        "Lamentations 4:1"
+      ],
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Lamentations 1:1",
+        "words": "How lonely lies the city, once so full of people!",
+        "means": "grief and astonishment at Jerusalem's fall, breaking out in a cry"
+      },
+      "original": {
+        "note": "In Hebrew the first word is ekhah, how, a cry of sorrow that also opens Lamentations 2 and 4.",
+        "strong": [
+          "H0349"
+        ]
+      },
+      "evidence": "Calvin says the prophet, filled with amazement, exclaimed “How!” because no one could have thought such a thing would happen. Keil (Keil and Delitzsch) calls the first word an expression of complaint mingled with astonishment.",
+      "limit": "Some take the words as a question asked in pity, or as asking what has brought the city to this.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 1:1",
+          "quote": "The Prophet could not sufficiently express the greatness of the calamity, except by expressing his astonishment. ... It was not, then, without reason that the Prophet exclaimed, How! for no one could have ever thought that such a thing would have happened",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:1",
+          "quote": "איכה is here, as in Lam 2:1 ; Lam 4:1-2 , an expression of complaint mingled with astonishment; so in Jer 48:17 ; Isa 1:21 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -168,6 +212,49 @@
           "quote": "it is not only poetical, but alphabetical, all except the 5th chapter, as some of David's psalms are; each verse begins with a several letter in the order of the Hebrew alphabet, the first aleph, the second beth, &c. … which was a help to memory (it being designed that these mournful ditties should be got by heart)",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-1-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Lamentations 2:1",
+      "strength": "widely agreed",
+      "short": "Cast “from heaven to earth”: Zion's great fall",
+      "about": "In His anger the Lord “has cast the glory of Israel from heaven to earth.” Israel had never stood in the sky. The words say more than is meant literally, to show how high Zion's glory and prosperity had stood and how low she has now been brought.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Lamentations 2:1",
+        "words": "He has cast the glory of Israel from heaven to earth",
+        "means": "Zion brought down from the height of her glory and prosperity to the lowest misery"
+      },
+      "evidence": "E. W. Bullinger lists the words under Hyperbole, as expressing Zion's degradation and the height of glory she fell from. A. R. Fausset (Jamieson, Fausset and Brown) explains them as dashed down from the highest prosperity to the lowest misery. John Calvin explains them as God drawing His people down from the high dignity they had for a time enjoyed.",
+      "limit": "The writers differ on what the glory of Israel is: the city of Zion, its people, or the temple.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:1",
+          "at": "Hyperbole, or Exaggeration, p. 425",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/425/mode/1up",
+          "quote": "“How hath the Lord … cast down from heaven unto the earth the beauty of Israel”: to express the degradation of Zion and the height of glory from which she had fallen.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 2:1",
+          "quote": "cast down from heaven unto . . . earth-- ( Mat 11:23 ); dashed down from the highest prosperity to the lowest misery.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:1",
+          "quote": "I am content with the first explanation, that God had clouded the daughter of Zion in his wrath; and then follows an explanation, that he had cast her from heaven to the earth. So then God covered with darkness his people, when he drew them down from the high dignity which they had for a time enjoyed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -425,6 +512,40 @@
       ]
     },
     {
+      "id": "lamentations-2-18-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Lamentations 2:18",
+      "strength": "commonly held",
+      "short": "Tears “like a river”: how great the grief was",
+      "about": "The wall of the Daughter of Zion is told to “let your tears run down like a river” day and night. No wall weeps, and no eyes pour out a river. The words say more than is meant literally, to show how great the grief of the whole city was.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Lamentations 2:18",
+        "words": "let your tears run down like a river",
+        "means": "the exceeding greatness of the grief: the cry of the whole city"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words a hyperbole for the exceeding greatness of the grief. John Calvin says that walls cannot shed tears and that only by this hyperbolical language could Jeremiah express how great the cry was; by the wall he means the whole city.",
+      "limit": "The wall weeping is also a personification; this note is on the overstatement of the river of tears.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:18",
+          "quote": "The expression, \"Let tears run down like a stream,\" is a hyperbole used to indicate the exceeding greatness of the grief.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:18",
+          "quote": "by stating a part for the whole, he includes under the word wall, the whole city ... neither houses, nor walls, nor gates, nor streets, could shed tears; but Jeremiah could not, except by this hyperbolical language, sufficiently express the extent of their cry. This was the reason why he addressed the very wall of the city, and bade it to shed tears like a river",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-18-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -462,6 +583,53 @@
           "quote": "As the wall and rampart are said to lament, ( Lam 2:8 ,) because their ruins were objects of lamentation; so here the ruined wall, including the ruined city and its inhabitants, is called upon, by a beautiful prosopopœia, to mourn and weep over the desolations of that place which God had chosen for his peculiar residence",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-20-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Lamentations 2:20",
+      "strength": "widely agreed",
+      "short": "Two questions that cry out over the siege",
+      "about": "Jerusalem asks God whether such things should ever be. The questions are a cry of grief, for it had already happened: starving mothers had eaten their own children, and priests and prophets had been killed in God's house. The horror is laid before Him as a plea for mercy.",
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "Lamentation",
+        "ref": "Lamentations 2:20",
+        "words": "Should women eat their offspring, the infants they have nurtured? Should priests and prophets be killed in the sanctuary of the Lord?",
+        "means": "such things should never happen, yet they have, and the city begs God to look and have mercy"
+      },
+      "refs": [
+        "Lamentations 4:10",
+        "Leviticus 26:29"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Erotesis, questions asked in lamentation. C. F. Keil (Keil and Delitzsch) says it only asks whether such a thing could happen, while implying that it already has, and that God cannot stay inactive at it. John Calvin says the prophet names these horrors to seek God's pardon, and takes the first question to mean that it was by no means right.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:20",
+          "at": "Erotesis, in Lamentation, p. 955",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/955/mode/1up",
+          "quote": "16. In Lamentation ... “Shall the women eat their fruit, and children of a span long? Shall the priest and the prophet be slain in the sanctuary of the Lord?” (Lam 2:20 ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:20",
+          "quote": "In view of such inhuman cruelties and such desecration of His sanctuary, God cannot remain inactive. ... It is merely asked whether something could happen in a certain way, while it is implied that it has actually occurred already.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:20",
+          "quote": "He now mentions some things calculated to produce horror, and thus to obtain pardon from God, Should women eat their own fruit? ... He then says, that it was by no means right, that mothers should eat their own children",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -523,6 +691,88 @@
       ]
     },
     {
+      "id": "lamentations-3-4-metaphor",
+      "kind": "figure",
+      "form": "metaphor",
+      "ref": "Lamentations 3:4",
+      "strength": "widely agreed",
+      "short": "“He has shattered my bones”: the pain of grief",
+      "about": "The speaker says God “has shattered my bones.” The words are a picture. They show how sharp his anguish was, as painful as if every bone were broken, for in his sufferings he felt God's anger.",
+      "figure": {
+        "name": "Metaphor",
+        "ref": "Lamentations 3:4",
+        "words": "He has shattered my bones",
+        "means": "anguish under God's anger, as painful as if every bone were broken"
+      },
+      "evidence": "John Calvin calls the words metaphorical, adding that the broken bones may seem overstated but do not always express how great such sorrow is. Joseph Benson explains them as anguish of mind, as painful as if all the bones were broken. C. F. Keil (Keil and Delitzsch) finds figures of God's chastisement here, and takes the broken bones as the anguish of a soul shaken by the sense of God's wrath.",
+      "limit": "Strong as the picture is, it may not overstate the grief. Some take the words of bodily pain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:4",
+          "quote": "These, as it evidently appears, are metaphorical words. ... He then adds, He hath broken my bones This seems to be hyperbolical; but we have said elsewhere that this simile does not in every instance express the greatness of the sorrow which the faithful feel under a sense of God’s wrath.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 3:3-7",
+          "quote": "He hath broken my bones The anguish I feel in my mind is as painful to me as if all my bones were broken.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:3-5",
+          "quote": "From Lam 3:4 onwards this divine chastisement is more minutely set forth under various figures, and first of all as a wasting away of the vital force. ... \"He hath broken my bones\" is a reminiscence from the lamentation of Hezekiah in Isa 38:13 ... The meaning is thus excellently given by Pareau: indicantur animi, fortius irae divinae malorumque sensu conquassati, angores.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-6-simile",
+      "kind": "figure",
+      "form": "simile",
+      "ref": "Lamentations 3:6",
+      "strength": "widely agreed",
+      "short": "Like the long dead: the depth of his sorrow",
+      "about": "The speaker says God “has made me dwell in darkness like those dead for ages.” He likens himself to people long buried, decayed and forgotten. The likeness shows how deep and dark his trouble was.",
+      "figure": {
+        "name": "Simile",
+        "ref": "Lamentations 3:6",
+        "words": "like those dead for ages",
+        "means": "the speaker in his sorrow, as one long buried and forgotten"
+      },
+      "evidence": "John Calvin says the comparison with the dead of ages explains the prophet's meaning: he dwelt in darkness as though long dead and decayed, so great is his sorrow under God's wrath. Matthew Henry says his trouble was dark as the grave, like that of the long dead whom no one remembers. A. R. Fausset (Jamieson, Fausset and Brown) says he and his people are consigned to oblivion like the dead.",
+      "limit": "Some take the darkness as the grave or the realm of the dead, and some think also of the dungeon the prophet was cast into. Some read “dead for ages” as dead for ever, not long dead.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:6",
+          "quote": "But the comparison which follows more clearly explains the Prophet’s meaning, as the dead of ages. ... he dwelt in darkness, into which he had been cast by God’s hand, and that he dwelt there as though he had been long dead, and his body had become now putrid. ... it is not possible sufficiently to set forth the greatness of that sorrow which the faithful feel when terrified by the wrath of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 3:1-20",
+          "quote": "Darkness is put for great trouble and perplexity, the want both of comfort and of direction ... He has set me in dark places, dark as the grave, like those that are dead of old, that are quite forgotten, nobody knows who or what they were.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 3:6",
+          "quote": "dark places--sepulchers. As those \"dead long since\"; so Jeremiah and his people are consigned to oblivion",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-23-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -548,6 +798,58 @@
           "quote": "The Morning is put for a more lengthened period or continuous time ... The Lord’s mercies and compassions are “new every morning”: i.e. , always and continually new.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-37-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Lamentations 3:37",
+      "strength": "widely agreed",
+      "short": "A question whose answer is: no one",
+      "about": "The question expects the answer “no one.” Nothing happens on earth that the Lord has not appointed, and no one can carry out a plan against His will. Its wording may echo what is said of God in the Psalms: “He spoke, and it came to be.”",
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Lamentations 3:37",
+        "words": "Who has spoken and it came to pass, unless the Lord has ordained it?",
+        "means": "no one can make a thing happen by his word unless the Lord has appointed it"
+      },
+      "refs": [
+        "Psalm 33:9",
+        "Lamentations 3:38"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says it is an answer in question form, modelled on Psalm 33:9, and means that nothing takes place that the Lord has not appointed. Matthew Henry and Joseph Benson draw the same truth: men can do nothing apart from God's counsel and providence. John Calvin takes it as a sharp rebuke, asked as of a thing absurd, of those who think God does not govern the world.",
+      "limit": "One cited writer hears it as a rebuke of people who say that things happen without God's command. The point is the same, that nothing is outside His rule. He adds that this does not make God the author of evil.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:37-39",
+          "quote": "Lam 3:37 brings the answer to this question in a lively manner, and likewise in an interrogative form ... The form of the expression is an imitation of Psa 33:9 . ... The meaning is as follows: Nothing takes place on the earth which the Lord has not appointed; no man can give and execute a command against the will of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:37",
+          "quote": "He checks such madness by a sharp rebuke — for the question implies an astonishment, as though the Prophet had said, that it was like a prodigy to find men who imagined that God ... exercised no care over the world ... the Prophet asks as of a thing absurd and extremely disgraceful. ... Thus we see that God is not the author of evils, though nothing happens but by his nod and through his will",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 3:37-41",
+          "quote": "This is here laid down as a great truth ... whatever men's actions are, it is God that overrules them: Who is he that saith, and it cometh to pass (that designs a thing and bring his designs to effect), if the Lord commandeth it not? Men can do nothing but according to the counsel of God, nor have any power or success but what is given them from above.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 3:37-38",
+          "quote": "Or who designs a thing, and brings his designs to effect, when the Lord is against him? ... The sum is: Nothing comes to pass in the world but by the disposal of the divine providence, which is directed by infinite wisdom, justice, and goodness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -703,6 +1005,35 @@
       ]
     },
     {
+      "id": "lamentations-4-7-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Lamentations 4:7-8",
+      "strength": "some interpreters",
+      "short": "Whiter than milk, then blacker than soot",
+      "about": "Zion's dignitaries were once “brighter than snow, whiter than milk,” but now their appearance is “blacker than soot.” The words can be read as saying more than is meant literally, to set their former honor against their present shame.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Lamentations 4:7",
+        "words": "brighter than snow, whiter than milk",
+        "means": "the high honor of Zion's leading men before the fall, set against their shame in verse 8"
+      },
+      "evidence": "E. W. Bullinger lists the two verses under Hyperbole, as expressing and contrasting the dignity and indignity of the sons of Zion.",
+      "limit": "Some take verse 7 as a plain picture of how fair and healthy these men truly looked. The word for dignitaries can also mean Nazirites, men set apart to God by a vow.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 4:7-8",
+          "at": "Hyperbole, or Exaggeration, p. 427",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/427/mode/1up",
+          "quote": "To express and contrast the dignity and indignity of the sons of Zion.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "lamentations-4-17-same",
       "kind": "parallelism",
       "form": "same",
@@ -747,6 +1078,114 @@
           "quote": "\"for our help, a help of vanity,\" i.e., for a vain help; ... The vain help is more distinctly specified in the second member of the verse, as a looking out for a nation that will not help.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-4-19-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Lamentations 4:19",
+      "strength": "commonly held",
+      "short": "Swifter than eagles: how fast the enemy pursued",
+      "about": "Those who chased Jerusalem's people were “swifter than the eagles in the sky.” The words say more than is meant literally. They show how fast the Chaldeans (the Babylonian army) came after them.",
+      "refs": [
+        "2 Samuel 1:23",
+        "Jeremiah 4:13"
+      ],
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Lamentations 4:19",
+        "words": "swifter than the eagles in the sky",
+        "means": "the great speed of the enemy's pursuit"
+      },
+      "evidence": "John Calvin calls it a hyperbolical expression, the only way the prophet could express how incredibly fast the Chaldeans hastened after the Jews. E. W. Bullinger lists it under Hyperbole with 2 Samuel 1:23 and Jeremiah 4:13, as expressing great velocity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 4:19",
+          "quote": "As, then, he had made the Chaldeans to be like hunters, so he says now, that in flying they exceeded the eagles. It is, indeed. a hyperbolical expression, but the Prophet could not otherwise express the incredible celerity with which the Chaldeans hastened in pursuing the Jews.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 4:19",
+          "at": "Hyperbole, or Exaggeration, p. 427",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/427/mode/1up",
+          "quote": "2Sa 1:23. -Saul and Jonathan “swifter than eagles,” “stronger than lions.” So Jer 4:13, and Lam 4:19, to express great velocity.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-4-21-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Lamentations 4:21",
+      "strength": "widely agreed",
+      "short": "Edom told to “rejoice and be glad”: said in irony",
+      "about": "Edom was glad when Jerusalem fell (Psalm 137:7). Here she is told to go on rejoicing, but the words mean the opposite: her joy will be short. The cup of God's wrath will pass to her as well, and He will punish her for her sins (verse 22).",
+      "refs": [
+        "Lamentations 4:22",
+        "Psalm 137:7"
+      ],
+      "figure": {
+        "name": "Irony",
+        "part": "Divine Irony",
+        "ref": "Lamentations 4:21",
+        "words": "rejoice and be glad, O Daughter of Edom",
+        "means": "that Edom's joy will not last, because her own punishment is coming"
+      },
+      "evidence": "Bullinger lists the words under Irony, since verse 22 announces judgment. C. F. Keil (Keil and Delitzsch) calls them ironical: for all her joy Edom will not escape. Matthew Henry says they are spoken ironically. A. R. Fausset (Jamieson, Fausset and Brown) and R. Payne Smith (Barnes' Notes) say Edom is told ironically to rejoice. Adam Clarke calls it a strong irony.",
+      "limit": "The words can also be taken without irony, as showing how low Judah had sunk, left open to the taunts of her enemies.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 4:21",
+          "at": "Eironeia, or Irony: Divine Irony, p. 810",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/810/mode/1up",
+          "quote": "This is Irony; for judgment is announced in verse 22. The meaning simply is, that, however much Edom might rejoice, the punishment of her iniquity should be accomplished.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 4:21",
+          "quote": "The words \"exult and rejoice\" are ironical, and signify: \"Rejoice as much as you please; you will not, for all that, escape the punishment for your sins.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 4:21",
+          "quote": "It is spoken ironically ... \"Rejoice and be glad, O daughter of Edom! go on to insult over Zion in distress, till thou hast filled up the measure of thy iniquity.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 4:21",
+          "quote": "At the same time it is implied, Edom's joy shall be short-lived. Ironically she is told, Rejoice while thou mayest",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 4:21",
+          "quote": "First then Edom, the representative of the Church's foes, is ironically told to rejoice. Rejoice she did at the capture of Jerusalem ... but her punishment is quickly to follow.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 4:21",
+          "quote": "A strong irony. The cup also shall pass through unto thee - Thou who hast triumphed in our disasters shalt shortly have enough of thy own.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

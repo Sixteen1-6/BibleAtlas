@@ -72,6 +72,50 @@
       ]
     },
     {
+      "id": "exodus-3-11-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Exodus 3:11",
+      "strength": "widely agreed",
+      "short": "“Who am I” means: I am not fit for this",
+      "about": "Moses is not asking God to tell him who he is. The question is his answer to God's call: he is not fit to face Pharaoh or to bring Israel out of Egypt. God meets that doubt with a promise: “I will surely be with you.”",
+      "refs": [
+        "Exodus 3:10",
+        "Exodus 3:12"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Exodus 3:11",
+        "words": "Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?",
+        "means": "I am not fit to go to Pharaoh or to bring Israel out of Egypt"
+      },
+      "evidence": "John Calvin says Moses answers that he is not sufficient for the task. Matthew Henry says he pleads his own insufficiency, as unworthy of the honor and not equal to the task. George Rawlinson (Ellicott's Commentary) says God replies to what Moses meant, not to what he said: that he was unfit for the mission.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 3:11",
+          "quote": "conscious of his own weakness, he answers that he is not sufficient for it, and therefore refuses the commission. ... This, then, seems to be the excuse of modesty and humility",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 3:11-15",
+          "quote": "He objects his own insufficiency for the service he was called to ... Who am I? He thinks himself unworthy of the honour, and not par negotio—equal to the task.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 3:12",
+          "quote": "An answer addressed not to the thing said, but to the thing meant. Moses meant to urge that he was unfit for the mission. God’s reply is, “Not unfit, since I will be with thee.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-3-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -104,6 +148,39 @@
           "quote": "With the same object he affirms that the whole country flows “with milk and honey,” lest its barrenness should alarm them, because famine had driven their fathers out from thence. ... they need not fear want, because God will abundantly supply them with food, as if the whole of that land were filled with rivers of milk and honey.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-4-14-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Exodus 4:14",
+      "strength": "some interpreters",
+      "short": "A question that means: yes, you have Aaron",
+      "about": "The LORD is not asking for information. The question expects a firm yes: Moses does have a brother who can speak for him. Moses had pleaded that he was “slow of speech and tongue.” Of Aaron the LORD says, “I know that he can speak well.”",
+      "refs": [
+        "Exodus 4:10",
+        "Exodus 4:16"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Negative Affirmation",
+        "ref": "Exodus 4:14",
+        "words": "Is not Aaron the Levite your brother?",
+        "means": "yes, Aaron is your brother, and the LORD knows that he can speak well"
+      },
+      "evidence": "Bullinger lists the words under Erotesis in Negative Affirmation, where the question is put with a not and the answer must be a very emphatic yes. He takes the next words into the question and explains it as God saying that He knows Aaron is eloquent.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 4:14",
+          "at": "Erotesis, In Negative Affirmation, p. 947",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/947/mode/1up",
+          "quote": "Where the question is put in the negative form, and the answer must be in the affirmative, and very emphatically so ... “Is not Aaron the Levite thy brother, whom I know to be eloquent?” (Exo 4:14 ): i.e. , I know that he is so.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -313,6 +390,35 @@
       ]
     },
     {
+      "id": "exodus-8-17-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Exodus 8:17",
+      "strength": "some interpreters",
+      "short": "“All the dust” became gnats: the whole land struck",
+      "about": "Aaron strikes the dust with his staff, and “All the dust of the earth turned into gnats throughout the land of Egypt.” The words can be read as saying more than is meant literally, to put it strongly: wherever there was dust in all the land, it became gnats.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Exodus 8:17",
+        "words": "All the dust of the earth turned into gnats",
+        "means": "wherever in all the land there was dust, it became gnats"
+      },
+      "evidence": "E. W. Bullinger lists the words under Hyperbole and explains them as meaning that wherever there was dust in all the land, it became lice (gnats in the BSB).",
+      "limit": "This takes nothing from the miracle: the dust did become gnats. The words may also be taken just as they stand, of all the dust in Egypt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 8:17",
+          "at": "Hyperbole, or Exaggeration, p. 423",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/423/mode/1up",
+          "quote": "“All the dust of the land became lice throughout all the land of Egypt”: i.e., wherever in all the land there was dust, it became lice.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "exodus-9-6-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -451,6 +557,43 @@
       ]
     },
     {
+      "id": "exodus-10-10-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Exodus 10:10",
+      "strength": "commonly held",
+      "short": "“May the LORD be with you”: a blessing as a sneer",
+      "about": "Pharaoh's words sound like a blessing, but he means the opposite. He will not let the children go, and he scorns both Moses and the LORD, as if no help from God could take them out against his will. In the next verse he has Moses and Aaron driven from his presence.",
+      "refs": [
+        "Exodus 10:11"
+      ],
+      "figure": {
+        "name": "Irony",
+        "ref": "Exodus 10:10",
+        "words": "May the LORD be with you",
+        "means": "scorn, not a blessing: Pharaoh does not mean to let them all go, and mocks their trust in God"
+      },
+      "evidence": "Calvin has no doubt that it was an ironical sneer, insulting both God and Moses and Aaron and deriding their confidence. Keil (Keil and Delitzsch) says Pharaoh answered scornfully, wishing them the LORD's help only in the way he would let them go, and that this showed contempt for the LORD as well as for them.",
+      "limit": "Writers explain the sneer in different ways: as a dare to prove that God is on their side, or as a wish that God would help them only as much as Pharaoh will let them go, which is not at all.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 10:10",
+          "quote": "I have no doubt that it was an ironical sneer, whereby he insults, at the same time, both God and them; as if he had said, “You boast that God is on your side; experience will prove this, if I shall let you go.” ... he derides their confidence",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 10:8-11",
+          "quote": "Pharaoh was so indignant, that he answered scornfully at first: \"Be it so; Jehovah be with you when I let you and your little ones go;\" i.e., may Jehovah help you in the same way in which I let you and your little ones go. This indicated contempt not only for Moses and Aaron, but also for Jehovah",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "exodus-10-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -490,6 +633,43 @@
           "quote": "This death. ... The entire destruction of the harvest threatened death to large numbers of the poorer class of persons.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-10-23-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Exodus 10:23",
+      "strength": "commonly held",
+      "short": "“No one left his place”: all work stopped",
+      "about": "In the plague of darkness, “for three days no one left his place.” The words can be read as saying more than is meant literally: people could still move about in the dark, but all their ordinary work stopped. Pharaoh sends for Moses in the very next verse.",
+      "refs": [
+        "Exodus 10:24"
+      ],
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Exodus 10:23",
+        "words": "no one left his place",
+        "means": "the Egyptians stopped all their ordinary work"
+      },
+      "evidence": "John Calvin, on verse 24, takes the words as spoken hyperbolically: the Egyptians ceased from all work that needed light, though night does not keep people from moving about. Joseph Benson approves another writer's remark that they are not to be taken so strictly, as if no Egyptian rose from his place, and says they denote a total stop of ordinary business, with all confined to their houses.",
+      "limit": "One writer adds that the people were all confined to their houses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 10:23",
+          "quote": "But when it is here related, that “none rose from his place,” I understand that it is spoken hyperbolically, as though it were said that they ceased from all the occupations which required light. But although the night does not allow of our executing the works in which men are employed by day, still it does not so confine them that they are unable to move about.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Exodus 10:23",
+          "quote": "Le Clerc, however, justly remarks, that we are not to understand the expression so strictly, as if not one of the Egyptians rose from his place; ... The expression denotes that there was a total inaction and cessation from ordinary business, that they were all confined to their houses",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -1906,6 +2086,38 @@
           "quote": "The name of Jehovah was in this angel (Exo 23:21), that is to say, Jehovah revealed Himself in him; ... This angel was not a created spirit, therefore, but the manifestation of Jehovah Himself, who went before them in the pillar of cloud and fire, to guide and to defend them",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-28-2-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Exodus 28:2",
+      "strength": "some interpreters",
+      "short": "“Glory and splendor”: one glorious honor",
+      "about": "Aaron's holy garments are made “to give him glory and splendor.” The two words can be read as one idea: a glorious honor for the man set apart as priest. The old Greek translation has here the same pair Peter uses of Jesus, who “received honor and glory from God the Father.”",
+      "refs": [
+        "2 Peter 1:17"
+      ],
+      "figure": {
+        "name": "Hendiadys",
+        "ref": "Exodus 28:2",
+        "words": "glory and splendor",
+        "means": "one thing, not two: a glorious honor given to Aaron as priest"
+      },
+      "evidence": "Bullinger, under Hendiadys, reads honor and glory at 2 Peter 1:17 as one glorious honor. He then says that the same two words, which he gives in Greek, stand here for Aaron's garments, and gives them the same sense. The Greek pair is that of the Septuagint.",
+      "limit": "This is one reading. The two words can also be taken as two separate things, glory and splendor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 28:2",
+          "at": "Hendiadys, or Two for One: Nouns, p. 670",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/670/mode/1up",
+          "quote": "“For he received from God the Father honour and glory”: i.e. , honour, yes-and glorious honour too. ... when Aaron was consecrated to his priestly office ... “thou (Moses) shalt make holy garments for Aaron thy brother, for glory and for beauty.” Here are the same two words, τιμὴ καὶ δόξα ( timee kai doxa ), for honour, yes-and for glorious honour too!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

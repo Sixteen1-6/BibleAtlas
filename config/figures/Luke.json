@@ -1,6 +1,43 @@
 {
   "notes": [
     {
+      "id": "luke-1-17-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Luke 1:17",
+      "strength": "commonly held",
+      "short": "“Spirit and power”: one thing said in two words",
+      "about": "The angel says John will go “in the spirit and power of Elijah.” The two words can be read as one thing: the spiritual power that was seen in Elijah would be at work in John.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "Luke 1:17",
+        "words": "the spirit and power of Elijah",
+        "means": "one thing, not two: the spiritual power that was in Elijah, to be at work in John"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hendiadys, two words for one thing, and reads it as Elijah's powerful spirit. John Calvin understands by the two words the power of the Spirit given to Elijah, with the word power added to explain the first. He says that Elijah's soul did not pass into John, but that the same Spirit worked in John with a similar power.",
+      "limit": "Of those who read one thing here, one speaks of Elijah's powerful spirit and another of the power of God's Spirit given to Elijah. Others take the two words apart: Elijah's courage and zeal, and the power of God that went with his words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 1:17",
+          "at": "Hendiadys, or Two for One: Nouns, p. 663",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/663/mode/1up",
+          "quote": "“He shall go before Him in the spirit and power of Elijah”: i.e. , in spirit, yes-in Elijah’s powerful spirit too.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 1:17",
+          "quote": "By the words spirit and power, I understand the power or excellency of the Spirit, with which Elijah was endued; for we must not here indulge in a dream ... that the soul of the prophet passed into the body of John, but the same Spirit of God ... afterwards exerted a similar power and efficacy in the Baptist. The latter term, power, is added, by way of exposition",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "luke-1-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -718,6 +755,46 @@
       ]
     },
     {
+      "id": "luke-2-37-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Luke 2:37",
+      "strength": "widely agreed",
+      "short": "“Never left the temple”: there at every service",
+      "about": "Luke says that Anna “never left the temple.” The words say more than is meant to the letter. They mean that she was there almost constantly, at all the set times of prayer and worship. And she did not only attend: she worshiped God with fasting and prayer.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Luke 2:37",
+        "words": "She never left the temple",
+        "means": "she was there almost constantly, at every set time of worship"
+      },
+      "evidence": "John Calvin calls this a hyperbolical expression, plainly meaning that Anna was almost constantly in the temple. Joseph Benson says it does not mean she stayed there without a break, but that she came at all the set hours of prayer. Albert Barnes says it means she was constant and regular at all the public services.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 2:37",
+          "quote": "She departed not from the temple This is a hyperbolical expression; but the meaning is plain, that Anna was almost constantly in the temple.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 2:37",
+          "quote": "who departed not from the temple The meaning is, not that she abode continually in the temple: for none lived there save the priests and Levites; but she attended there constantly at all the stated hours of prayer.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 2:37",
+          "quote": "When it is said that she departed not from the temple, it is meant that she was \"constant\" and \"regular\" in all the public services at the temple, or was never absent from those services.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "luke-2-48-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -881,6 +958,47 @@
           "quote": "A common proverb, which none could either misunderstand or misapply. ... Jesus Christ represents himself here as the sovereign Physician of souls. 2. That all stand in need of his healing power. 3. That men must acknowledge their spiritual maladies, and the need they have of his mercy, in order to be healed by him.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "luke-5-32-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Luke 5:32",
+      "strength": "commonly held",
+      "short": "“The righteous”: said by their own estimate",
+      "about": "The Pharisees had complained about eating with sinners. When Jesus says He has not come to call “the righteous”, He can be heard to speak in irony: He takes up their own estimate of themselves, though Paul says that all have sinned (Romans 3:23).",
+      "figure": {
+        "name": "Irony",
+        "ref": "Luke 5:32",
+        "words": "the righteous",
+        "means": "those who counted themselves righteous, though they too were sinners"
+      },
+      "refs": [
+        "Luke 5:30",
+        "Romans 3:23"
+      ],
+      "evidence": "Chrysostom, in the Catena Aurea of Thomas Aquinas, says Jesus speaks of the righteous ironically, since Paul shows that all have sinned. E. H. Plumptre (Ellicott's Commentary), on the same saying in Matthew 9:13, does not name the figure, but says the words “righteous men” are used with studied reference to their own estimate of themselves.",
+      "limit": "Others read the words plainly, of people who are truly righteous and do not need this call, or of the angels.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 5:27-32",
+          "at": "Chrysostom, Catena Aurea on Luke 5:27-32",
+          "url": "https://www.ecatholic2000.com/catena/untitled-66.shtml",
+          "quote": "Now He speaks of the righteous ironically, as when He says, Behold Adam is become as one of us. (Gen. 3:22.) But that there was none righteous upon the earth St. Paul shews, saying, All have sinned, and need the grace of God.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 9:13",
+          "quote": "It was the very purpose of His coming, not to call “righteous men” (again with studied reference to their own estimate of themselves), but “sinners,” and to call them, not to continue as they were, but, as St. Luke adds (the words are wanting in the best MSS. here and also in St. Mark), “to repentance.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1398,6 +1516,38 @@
       ]
     },
     {
+      "id": "luke-7-35-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "Luke 7:35",
+      "strength": "some interpreters",
+      "short": "Wisdom’s children: a gentle rebuke to the rest",
+      "about": "That generation had rejected both John and Jesus (verses 33 and 34). Jesus does not say outright that they were unwise. He says that wisdom is shown to be right by her children. It can be read as a rebuke in gentle words: the truly wise received Him, so those who refused Him were not wise.",
+      "refs": [
+        "Luke 7:33-34"
+      ],
+      "figure": {
+        "name": "Euphemism",
+        "ref": "Luke 7:35",
+        "words": "wisdom is vindicated by all her children",
+        "means": "the wise received Him; those who refused Him are rebuked, without being named"
+      },
+      "evidence": "E. W. Bullinger lists the verse with Matthew 11:19 under Euphemy, a hard thing said in a gentler way: by it the Lord condemns those who did not receive Him, since true wisdom was shown in submitting to the Son of God.",
+      "limit": "This is one reading. The words can also be taken simply as they stand: God's wisdom keeps the praise of those who are truly her children, whoever else refuses her.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 7:35",
+          "at": "Euphemismos, or Euphemy, p. 688",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/688/mode/1up",
+          "quote": "“But wisdom is justified of (or on the part of) her children.” By this Euphemy the Lord Jesus condemns those who received Him not. True wisdom was shown in submitting to the Son of God ... all who were truly wise submitted themselves. Those who did not are thus rebuked.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "luke-7-41-parable",
       "kind": "figure",
       "form": "parable",
@@ -1566,6 +1716,36 @@
       ]
     },
     {
+      "id": "luke-7-47-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Luke 7:47",
+      "strength": "some interpreters",
+      "short": "“Loves little”: heard as a gentle irony",
+      "about": "Jesus ends with a line meant for Simon, the Pharisee who gave Him no water, kiss or oil. The words say “little”, but they can be heard as a gentle irony: a hint that in Simon's case there was no love and no forgiveness.",
+      "figure": {
+        "name": "Irony",
+        "ref": "Luke 7:47",
+        "words": "he who has been forgiven little loves little",
+        "means": "a hint that in Simon's case there was no love, and no forgiveness, rather than a little of each"
+      },
+      "refs": [
+        "Luke 7:41-46"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls the words a delicately ironical hint that in Simon's case there was no love and no forgiveness.",
+      "limit": "Others take the words plainly: Simon thought his sins few, so he had little sense of being forgiven, and loved little.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 7:47",
+          "quote": "little forgiven . . . loveth little--delicately ironical intimation of no love and no forgiveness in the present case.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-8-5-parable",
       "kind": "figure",
       "form": "parable",
@@ -1675,6 +1855,130 @@
       ]
     },
     {
+      "id": "luke-8-28-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Luke 8:28",
+      "strength": "commonly held",
+      "short": "A question that pushes Jesus away",
+      "about": "The demon-possessed man shouts, “What do You want with me, Jesus, Son of the Most High God?” The question is not asked to learn anything. It is a refusal: the demons want no part with Him. Yet they admit who He is, and dread His power: “I beg You not to torture me!”",
+      "refs": [
+        "Matthew 8:29",
+        "Mark 5:7"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "In Refusals and Denials",
+        "ref": "Luke 8:28",
+        "words": "What do You want with me",
+        "means": "I want nothing to do with You: a refusal put as a question"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Erotesis, in Refusals and Denials, with other places where the same question is asked, such as Matthew 8:29 and Mark 5:7. Matthew Henry says the demons by these words protested against having any league with Christ, neither wishing to serve Him nor hoping for good from Him, though they dreaded His power.",
+      "limit": "On the same cry in Matthew 8:29, some hear a complaint more than a refusal: why do You trouble us?",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 8:28",
+          "at": "Erotesis, In Refusals and Denials, p. 953",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/953/mode/1up",
+          "quote": "In Refusals and Denials ... “What have I to do with thee?” (Joh 2:4 ). See under Idiom . Also ... Mat 8:29 . Mar 5:7 . Luk 8:28 .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 8:22-39",
+          "quote": "protested against having any league or confederacy with him ... What have I to do with thee? The devils have neither inclination to do service to Christ nor expectation to receive benefit by him: What have we to do with thee? But they dreaded his power and wrath: I beseech thee, torment me not.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "luke-9-25-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Luke 9:25",
+      "strength": "commonly held",
+      "short": "“Gain the whole world”: more than anyone ever gets",
+      "about": "Jesus asks what good it does a man “to gain the whole world” and lose himself. No one ever gains the whole world. Jesus names the greatest gain there could be, to set it against the loss: even that would not make up for losing one's very self.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Luke 9:25",
+        "words": "to gain the whole world",
+        "means": "to get the most that could ever be had"
+      },
+      "refs": [
+        "Matthew 16:26",
+        "Mark 8:36"
+      ],
+      "evidence": "E. W. Bullinger lists the words, with Mark 8:36, among “Hyperbolical Hypotheses”, impossible in themselves, and says they express the utmost gain and make the strongest contrast. David Brown (Jamieson, Fausset and Brown), on Matthew 16:26, where he also gives Luke's wording, says no one ever did or will gain the whole world, and calls it an extravagant concession.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 9:25",
+          "at": "Hyperbole, or Exaggeration, p. 427",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/427/mode/1up",
+          "quote": "Hyperbolical Hypotheses, which are impossible in themselves, but are used to express the greatness of the subject spoken of. ... Mar 8:36. Luk 9:25. - To express the utmost gain and make the strongest contrast.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 16:26",
+          "quote": "it is thus expressed in Luk 9:25: \"If he gain the whole world, and lose himself, or be cast away,\" ... Not that any ever did, or ever will gain the whole world ... but to make the extravagant concession, that by giving himself entirely up to it, a man gains the whole world; yet, setting over against this gain the forfeiture of his soul ... what is he profited?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "luke-9-31-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "Luke 9:31",
+      "strength": "commonly held",
+      "short": "“His departure”: a gentle word for His death",
+      "about": "On the mountain Moses and Elijah speak about “His departure.” The words mean His death, soon to come at Jerusalem, but they name it softly, as a going out. Peter, who was there, later speaks of his own death as “my departure.”",
+      "refs": [
+        "Luke 9:30",
+        "2 Peter 1:15"
+      ],
+      "figure": {
+        "name": "Euphemism",
+        "ref": "Luke 9:31",
+        "words": "His departure",
+        "means": "His death, soon to come at Jerusalem, named gently as a going out"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is exodos, a going out or departure.",
+        "strong": [
+          "G1841"
+        ]
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls the word a beautiful euphemism, a softened term for death, which Peter also uses of his own. Matthew Henry says Christ's death is here called His going out, and that Moses and Elijah spoke of it to Him in this way to make the foresight of it easier to His human nature.",
+      "limit": "Some hear more than death in the word: His rising and ascending as well, or an echo of Israel's going out of Egypt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 9:31",
+          "quote": "of his decease--\"departure\"; beautiful euphemism (softened term) for death, which Peter, who witnessed the scene, uses to express his own expected death",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 9:28-36",
+          "quote": "The death of Christ is here called his exit, his going out, his leaving the world. Moses and Elias spoke of it to him under that notion, to reconcile him to it, and to make the foresight of it the more easy to his human nature.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-9-62-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -1728,6 +2032,52 @@
           "quote": "They are said to look back, who become involved in the cares of the world, so as to allow themselves to be withdrawn from the right path; particularly, when they plunge themselves into those employments which disqualify them to follow Christ.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "luke-10-4-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Luke 10:4",
+      "strength": "widely agreed",
+      "short": "“Do not greet anyone”: hurry on, do not be held up",
+      "about": "Jesus tells the seventy-two, “Do not greet anyone along the road.” He is not telling them to be rude. The command says more than is meant to the letter: they are to hurry on with their message, and not be held up by long, formal greetings. Elisha gave his servant the same charge in 2 Kings 4:29.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Luke 10:4",
+        "words": "Do not greet anyone along the road",
+        "means": "hurry on, and let no long greetings or needless delays hold you up"
+      },
+      "refs": [
+        "2 Kings 4:29"
+      ],
+      "evidence": "E. W. Bullinger calls this a hyperbolical command not to loiter over ceremonious greetings. John Calvin says Christ does not mean them to be so unkind as to greet no one, but to hasten past whatever would detain them. Matthew Henry says He would not have them rude, but going in haste, not slowed by needless ceremonies.",
+      "limit": "The words can also be heard as an everyday way of saying not to stop and talk.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 10:4",
+          "at": "Hyperbole, or Exaggeration, p. 428",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/428/mode/1up",
+          "quote": "is an hyperbolical command not to loiter or delay in ceremonious salutations (such as are common even to the present day).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 10:4",
+          "quote": "It indicates extreme haste ... Christ does not intend that his disciples shall be so unkind as not to deign to salute persons whom they meet, but bids them hasten forward, so as to pass by every thing that would detain them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 10:4",
+          "quote": "Not that Christ would have his ministers to be rude, morose, and unmannerly; but, (1.) They must go as men in haste, that had their particular places assigned them, where they must deliver their message, and in their way directly to those places must not hinder or retard themselves with needless ceremonies or compliments.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -2745,6 +3095,107 @@
       ]
     },
     {
+      "id": "luke-13-33-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Luke 13:33",
+      "strength": "widely agreed",
+      "short": "Jerusalem, where prophets are killed as if by right",
+      "about": "Warned that Herod wants to kill Him, Jesus says it is not admissible for a prophet to die anywhere but Jerusalem. The words can be heard as irony: Jerusalem had become the natural place for prophets to be killed, as if that were its right. In the next verse Jesus cries out over the city.",
+      "figure": {
+        "name": "Irony",
+        "part": "Divine Irony",
+        "ref": "Luke 13:33",
+        "words": "it is not admissible for a prophet to perish outside of Jerusalem",
+        "means": "that killing the prophets had become Jerusalem's own special work, so Herod's threat is empty"
+      },
+      "original": {
+        "note": "In Luke's Greek the verb is endechetai, found only here in the New Testament. With “not”, it says that a thing would not be fitting.",
+        "strong": [
+          "G1735"
+        ]
+      },
+      "refs": [
+        "Luke 13:31-32",
+        "Luke 13:34"
+      ],
+      "evidence": "E. W. Bullinger lists the last words under Divine Irony, clear from the cry over Jerusalem that follows. E. H. Plumptre (Ellicott's Commentary) hears a half-ironical force in the word for what cannot be. David Brown (Jamieson, Fausset and Brown) calls the message to Herod irony, and these words severe satire on the city.",
+      "limit": "Some also take the words plainly: only the high council, which sat at Jerusalem, could try a man as a false prophet.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 13:33",
+          "at": "Eironeia, or Irony: Divine Irony, p. 811",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/811/mode/1up",
+          "quote": "the last words are Ironical, as is clear from the solemn exclamation which follows in the next verse. ... To Jerusalem I must get: to die there: for Jerusalem is become the natural place for prophets to perish in. So you need not threaten me with death from Herod.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 13:33",
+          "quote": "The word used here for “it cannot be,” occurs in this passage only of the New Testament, and has a peculiar half-ironical force — “It is not meet, it would be at variance with the fitness of things, it is morally impossible.” Jerusalem had made the slaughter of the prophets a special prerogative, a monopoly, as has been said, of which none might rob her.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 13:31-33",
+          "quote": "Our Lord saw through both of them, and sends the cunning ruler a message couched in dignified and befitting irony. ... \"It would never do that,\" &c.--awful severity of satire this upon \"the bloody city!\" \"He seeks to kill me, does he? Ah! I must be out of Herod's jurisdiction for that. Go tell him I neither fly from him nor fear him, but Jerusalem is the prophets' slaughter-house.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-14-5-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Luke 14:5",
+      "strength": "widely agreed",
+      "short": "“Which of you” would not? The answer is no one",
+      "about": "Jesus has just healed a man on the Sabbath. He asks who among them would leave his son or ox in a pit that day. He is not asking to learn: the only answer is no one. If they rescue their own on the Sabbath, they cannot blame Him for healing a man.",
+      "refs": [
+        "Luke 14:3-6"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "Positive Affirmation",
+        "ref": "Luke 14:5",
+        "words": "Which of you whose son or ox falls into a pit on the Sabbath day will not immediately pull him out?",
+        "means": "no one: every one of them would pull his own son or ox out at once, even on the Sabbath"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Erotesis, questions not asked to gain information, and supplies the answer: no one. Matthew Henry says Jesus appeals to their own practice, to show them that in condemning Him they condemn themselves. Albert Barnes says He refuted the Pharisees in this way, and they had nothing to answer.",
+      "limit": "The writers quoted here read an ass or an ox, as the King James Version does. The question makes the same point with “son or ox.”",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 14:5",
+          "at": "Erotesis, or Interrogating: In Positive Affirmation, p. 947",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/947/mode/1up",
+          "quote": "“Which of you shall have an ass or an ox fallen into a pit, and will not straightway pull him out on the sabbath day?” (Luk 14:5 ). [No one].",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 14:1-6",
+          "quote": "He still answered their thoughts, and made them hold their peace for shame who before held their peace for subtlety, by an appeal to their own practice, as he had been used to do upon such occasions, that he might show them how in condemning him they condemned themselves: which of you shall have an ass or an ox fallen into a pit, by accident, and will not pull him out on the sabbath day",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 14:5",
+          "quote": "Which of you ... - In this way Jesus refuted the notion of the Pharisees. If it was lawful to save an ox on the Sabbath, it was also to save the life of a man. To this the Jews had nothing to answer.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "luke-14-8-parable",
       "kind": "figure",
       "form": "parable",
@@ -2947,6 +3398,36 @@
           "quote": "These expressions are not to be improperly pressed in order to obtain from them a spiritual signification. The general scope of the parable is to be learned from the connection, and may be thus expressed: 1. Every man who becomes a follower of Jesus should calmly and deliberately look at all the consequences of such an act and be prepared to meet them.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "luke-15-2-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Luke 15:2",
+      "strength": "some interpreters",
+      "short": "“Welcomes sinners”: a charge that is good news",
+      "about": "The Pharisees and scribes grumble that Jesus welcomes sinners and eats with them. Their words can be heard as irony: they are meant against Him, not as praise. Yet what they say is a most blessed truth for all who know that they are sinners.",
+      "figure": {
+        "name": "Irony",
+        "part": "Human Irony",
+        "ref": "Luke 15:2",
+        "words": "This man welcomes sinners",
+        "means": "a charge against Jesus, though the words tell a blessed truth for all who know they are sinners"
+      },
+      "evidence": "Bullinger lists the verse under human irony in Figures of Speech: the words were said in irony, yet they express a most blessed truth for all who know and feel themselves to be sinners.",
+      "limit": "Others hear open complaint more than irony: the Pharisees and scribes were offended that Jesus kept such company.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 15:2",
+          "at": "Eironeia, or Irony: Human Irony, p. 813",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/813/mode/1up",
+          "quote": "This was said in Irony, but it expresses a most blessed truth for all who know and feel themselves to be sinners.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3469,6 +3950,36 @@
       ]
     },
     {
+      "id": "luke-16-25-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "Luke 16:25",
+      "strength": "some interpreters",
+      "short": "“Child”: a family name, heard as a sharp reproof",
+      "about": "The rich man cries to “Father Abraham”, and Abraham answers him as “Child”. The word can be heard as irony: a sharp reproof to a man who, on this reading, had falsely boasted in his lifetime of being one of Abraham's sons. Heard this way, the name sets his false confidence before his eyes.",
+      "figure": {
+        "name": "Irony",
+        "ref": "Luke 16:25",
+        "words": "Child",
+        "means": "a sharp reproof to a man who falsely boasted that he was one of Abraham's sons"
+      },
+      "refs": [
+        "Luke 16:24"
+      ],
+      "evidence": "John Calvin says the word son appears to be used ironically, as a sharp and piercing reproof to the rich man, who in his lifetime had falsely boasted that he was one of the sons of Abraham.",
+      "limit": "Others hear pity and tenderness in the word, since Abraham does not disown the man; some note that he will not revile him even now.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 16:25",
+          "quote": "The word son appears to be used ironically, as a sharp and piercing reproof to the rich man, who falsely boasted in his lifetime that he was one of the sons of Abraham. It seems as if pain inflicted by a hot iron wounded his mind, when his hypocrisy and false confidence are placed before his eyes.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-16-25-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -3735,6 +4246,100 @@
           "quote": "In the parable Christ describes to us a widow, who obtained what she wanted from an unjust and cruel judge, because she did not cease to make earnest demands. ... The parties between whom the comparison is drawn are, indeed, by no means equal; for there is a wide difference between a wicked and cruel man and God, who is naturally inclined to mercy.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "luke-18-5-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Luke 18:5",
+      "strength": "commonly held",
+      "short": "“Wearing me out”: true of the judge, not of God",
+      "about": "The unjust judge says the widow is “wearing me out.” That can be true of a man. Carried over to God, it says more than is meant to the letter: prayer does not really wear Him out. God may not help all at once, but His people are to keep on asking and not lose heart.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Luke 18:5",
+        "words": "wearing me out",
+        "means": "said of God, more than is meant to the letter: He may let His people keep on asking before He helps"
+      },
+      "refs": [
+        "Luke 18:1",
+        "Luke 18:6-8"
+      ],
+      "evidence": "E. W. Bullinger lists the words under Hyperbole: true of a man, but a hyperbole as applied to God. John Calvin, on the whole parable, says God chooses to be, as it were, wearied out by prayers and so does not help all at once, though He is far different from the cruel judge and is by nature inclined to mercy.",
+      "limit": "The parable sets God over against the unjust judge, not beside him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 18:5",
+          "at": "Hyperbole, or Exaggeration, p. 426",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/426/mode/1up",
+          "quote": "“Lest by her continual coming she weary me.” True of man-but an Hyperbole as applied to God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 18:1-8",
+          "quote": "The leading truth conveyed is, that God does not all at once grant assistance to his people, because he chooses to be, as it were, wearied out by prayers ... there is a wide difference between a wicked and cruel man and God, who is naturally inclined to mercy.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "luke-18-8-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Luke 18:8",
+      "strength": "widely agreed",
+      "short": "Will He find faith? The question expects a No",
+      "about": "Jesus asks whether the Son of Man will find faith on earth when He comes. He is not in doubt. The question points to the answer No: faith will be scarce. Asked this way, it can also reprove His hearers, whom He has just taught to pray and not lose heart.",
+      "refs": [
+        "Luke 18:1"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Luke 18:8",
+        "words": "when the Son of Man comes, will He find faith on earth?",
+        "means": "no, hardly any: faith will be scarce on earth when He comes"
+      },
+      "evidence": "Matthew Henry says the question implies a strong negation. E. H. Plumptre (Ellicott's Commentary) says it plainly implies an answer in the negative. John Calvin says Christ foretells by these words that unbelievers will abound until He returns. Bede (Catena Aurea) says the elect will be scarce, and that the Lord speaks as if in doubt, not because He is but to reprove us.",
+      "limit": "Some of these writers say a few will believe, so the No does not mean none at all. Writers differ on which coming is meant: the judgment on Jerusalem, the last day, or both. Others hear only a question whether His followers will go on trusting Him in their trials.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 18:1-8",
+          "quote": "Now, when he comes, will he find faith on the earth? The question implies a strong negation: No, he will not; he himself foresees it. ... he will find but little faith in comparison with what one might expect.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 18:8",
+          "quote": "When the Son of man cometh, shall he find faith? — The question implies, it is obvious, an answer in the negative.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 18:8",
+          "quote": "Christ expressly foretells that, from his ascension to heaven till his return, unbelievers will abound; meaning by these words that, if the Redeemer does not so speedily appear, the blame of the delay will attach to men, because there will be almost none to look for him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 18:1-8",
+          "at": "Bede, Catena Aurea on Luke 18:1-8",
+          "url": "https://www.ecatholic2000.com/catena/untitled-79.shtml",
+          "quote": "so scarce will the elect be ... Our Lord speaks then as it were doubtfully, not that He really is in doubt, but to reprove us; just as we sometimes, in a matter of certainty, might use the words of doubt",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -4113,6 +4718,45 @@
       ]
     },
     {
+      "id": "luke-21-15-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Luke 21:15",
+      "strength": "some interpreters",
+      "short": "“Speech and wisdom”: read as one gift, wise words",
+      "about": "Jesus promises His followers “speech and wisdom” for the day they are brought before rulers because of Him. The two words can be read as one gift: wise speech, so wise that none of their enemies can answer it.",
+      "refs": [
+        "Luke 21:12"
+      ],
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "Luke 21:15",
+        "words": "speech and wisdom",
+        "means": "wise speech: such wisdom in what they say that no enemy can answer it"
+      },
+      "original": {
+        "note": "In Luke's Greek the first word is stoma, a mouth, put for what the mouth speaks.",
+        "strong": [
+          "G4750"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hendiadys: a mouth, which stands for speech, and a wise mouth too, that is, a wisdom of speech that no adversary can gainsay or resist.",
+      "limit": "Many writers take the words as two gifts: wisdom to know what to say, and the power to say it well.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 21:15",
+          "at": "Hendiadys, or Two for One: Nouns, p. 663",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/663/mode/1up",
+          "quote": "“For I will give you a mouth and wisdom ”: i.e., a mouth ( Metonymy , for speech), yes-and a wise mouth too; such wisdom of speech that “all your adversaries shall not be able to gainsay nor resist.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "luke-21-28-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4309,6 +4953,104 @@
           "quote": "“Cup” is put for its contents, as is clear from verse 20",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "luke-22-48-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Luke 22:48",
+      "strength": "widely agreed",
+      "short": "A question that lays bare what Judas is doing",
+      "about": "Jesus asks Judas if he is betraying the Son of Man “with a kiss.” He does not ask to find out, for nothing is hidden from Him. The question sets before Judas what he is doing: he has made a sign of love the signal for betrayal.",
+      "refs": [
+        "Luke 22:47"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Luke 22:48",
+        "words": "are you betraying the Son of Man with a kiss?",
+        "means": "a reproof: Judas is using a sign of friendship to hand over his Lord"
+      },
+      "evidence": "Albert Barnes says Jesus reproaches Judas here with severity. Matthew Henry hears in it that no plot could be hidden from Him, and that no token of love was ever so abused. Joseph Benson hears Him charge Judas with making the usual token of love the signal of his treachery. Ambrose (Catena Aurea) takes the words as a question, as if to stop the traitor with affection.",
+      "limit": "The writers differ on the tone: one hears a severe reproach, another a loving appeal meant to stop him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 22:48",
+          "quote": "Jesus with severity reproaches him for it. Every word is emphatic. ... Betrayest thou the Son of man \"with a kiss\" - the sign of friendship and affection employed in a base and wicked purpose ... Every word of this must have gone to the very soul of Judas.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 22:47-53",
+          "quote": "Must the Son of man be betrayed, as if any thing could be concealed from him, and a plot carried on against him unknown to him? ... Must the badge of friendship be the instrument of treachery? Was ever a love-token so desecrated and abused?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 22:47-48",
+          "quote": "Dost thou make my condescending kindness the occasion of thy base treachery, and use that as the signal of it, which, among men, is the usual token either of love or homage? ... And dost thou think that he can be imposed upon by this poor artifice?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 22:47-53",
+          "at": "Ambrose, Catena Aurea on Luke 22:47-53",
+          "url": "https://www.ecatholic2000.com/catena/untitled-83.shtml",
+          "quote": "It must be used I think by way of question, as if he arrests the traitor with a lover’s affection.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "luke-24-26-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "Luke 24:26",
+      "strength": "widely agreed",
+      "short": "The Christ had to suffer: a truth put as a question",
+      "about": "Two disciples thought the cross had ended their hope. The risen Jesus asks them a question that can only be answered yes: it was necessary. The Christ had to suffer these things first, and then enter His glory. Put as a question, the truth may come with greater force.",
+      "refs": [
+        "Luke 24:20-21",
+        "Luke 24:25-27"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "Luke 24:26",
+        "words": "Was it not necessary for the Christ to suffer these things and then to enter His glory?",
+        "means": "yes, it was necessary: the Christ had to suffer first and then enter His glory"
+      },
+      "evidence": "John Calvin says the sentence is put in the form of a question to present it with greater force. Matthew Henry says Jesus shows them by it that the sufferings were the appointed way to His glory: the cross, then the crown. Joseph Benson takes it as Jesus saying that the prophets declared the Messiah must suffer before He entered His glory.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 24:26",
+          "quote": "Luke has put this sentence in the form of a question, in order to present it with greater force; from which it may be inferred, that he employed arguments for showing the necessity of his death.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 24:13-35",
+          "quote": "He shows them that the sufferings of Christ ... were really the appointed way to his glory, and he could not go to it any other way ... Was it not decreed, and was not that decree declared, that the promised Messiah must first suffer and then reign, that he must go by his cross to his crown?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 24:25-27",
+          "quote": "What he reproved them for was their not understanding and believing the prophets, which, he said, declared that, before the Messiah should enter into his glory, he must suffer such things as they said their Master had suffered.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

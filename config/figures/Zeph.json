@@ -128,6 +128,49 @@
       ]
     },
     {
+      "id": "zephaniah-1-16-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "Zephaniah 1:16",
+      "strength": "commonly held",
+      "short": "Horn and cry, read as one loud alarm",
+      "about": "Two things are named and joined by “and”, a horn and a battle cry. They can be read as one: the loud blast of the trumpet that sounds the alarm. On that day it will sound against the fortified cities and their high towers.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "Zephaniah 1:16",
+        "words": "horn blast and battle cry",
+        "means": "read as one thing: the loud trumpet blast that sounds the alarm"
+      },
+      "original": {
+        "note": "In Hebrew the second word is teruah, used of the loud blast of a trumpet and also of a battle cry.",
+        "strong": [
+          "H8643"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hendiadys, two words for one thing, and reads the pair as an alarming trumpet. E. B. Pusey (Barnes’ Notes) explains the two words as the loud blast of the trumpet, which sounds alarm and causes it, and says the Hebrew word is used of the trumpet’s noise and then also of the battle cry.",
+      "limit": "Others take the words as two sounds, the enemy’s trumpet and the shout of the soldiers, and the BSB’s “battle cry” suits that reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zephaniah 1:16",
+          "at": "Hendiadys, or Two for One: Nouns, p. 661",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/661/mode/1up",
+          "quote": "“A day of trumpet and alarm ”: i.e. , of the trumpet, yes-and an alarming trumpet too.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Zephaniah 1:16",
+          "quote": "of the loud blast of the trumpet, which sounds alarm and causes it. The word is especially the shrill loud noise of the trumpet ... then also of the \"battle cry.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "zephaniah-2-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -300,6 +343,50 @@
           "quote": "he intimates, that all vigor is so relaxed by fear, that no member can perform its function. But by taking a part for the whole, he understands by the word hands, every other part of the body; for by the hands men perform their works. ... God’s Church would then be in such a state of quietness as to be able to discharge all its duties",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-17-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Zephaniah 3:17",
+      "strength": "widely agreed",
+      "short": "God's joy in His people, told as a man's joy",
+      "about": "The LORD is said to rejoice and sing over His people, as a man does over someone he dearly loves. He is spoken of in human words so that we can grasp how great His love for them is. Isaiah 62:5 likens His joy to that of a bridegroom over his bride.",
+      "refs": [
+        "Isaiah 62:5"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Zephaniah 3:17",
+        "words": "He will rejoice over you with singing",
+        "means": "God's great love for His people, told as a man's joy over one he loves"
+      },
+      "evidence": "Calvin: God takes on the character of men, for otherwise He could not fully show how much He loves us. C. F. Keil (Keil and Delitzsch): the words are drawn from man's way of showing love and transferred to God, to set forth His delight in His people. E. B. Pusey (Barnes' Notes): God speaks after the manner of men, and pictures His own love in the words of man's love.",
+      "limit": "All these writers say the words are taken from human love. They differ on what lies behind them: one says such feelings do not belong to God, another that love and joy are truly in Him, uncreated, and that ours are their shadow.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Zephaniah 3:16-17",
+          "quote": "he assumes the character of men; for except he thus speaks familiarly with us, he cannot fully show how much he loves us. ... He will exult over thee with joy These hyperbolic terms seem indeed to set forth something inconsistent, for what can be more alien to God’s glory than to exult like man when influenced by joy arising from love?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 3:17",
+          "quote": "The two clauses contain simply a description, drawn from man's mode of showing love, and transferred to God, to set forth the great satisfaction which the Lord has in His redeemed people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "Zephaniah 3:17",
+          "quote": "Hence, God speaks after the manner of men, of that which truly is in God. God joyeth \"with an uncreated joy\" over the works of His Hands or the objects of His Love, as man joyeth over the object of \"his\" love. ... He here pictures His own love in the words of man's love",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

@@ -1,6 +1,44 @@
 {
   "notes": [
     {
+      "id": "1-kings-1-21-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "1 Kings 1:21",
+      "strength": "commonly held",
+      "short": "“Rests with his fathers”: a gentle word for death",
+      "about": "Bathsheba speaks of what will happen once King David has died. She does not say the word: she says he “rests with his fathers.” The books of Kings go on to use the same gentle phrase to record the death of king after king, beginning with David himself.",
+      "figure": {
+        "name": "Euphemism",
+        "ref": "1 Kings 1:21",
+        "words": "rests with his fathers",
+        "means": "dies: death is spoken of gently, as a rest"
+      },
+      "refs": [
+        "1 Kings 2:10",
+        "1 Kings 11:43"
+      ],
+      "limit": "The phrase can hint that death is a rest and not the end, but by itself it does not say all that the New Testament tells of believers who sleep in Jesus. “With his fathers” may point to the tombs of the kings.",
+      "evidence": "George Rawlinson (Barnes’ Notes) calls the phrase a euphemism for death, which becomes the ordinary way of speaking in Kings and Chronicles. Alfred Barry (Ellicott) notes how constantly it records the death of the kings, and thinks it fair to find in it at least the beginning of a belief that death is rest and not extinction.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 1:21",
+          "quote": "Shall sleep - This euphemism for death, rare in the early Scriptures ... becomes in Kings and Chronicles the ordinary mode of speech",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 1:21",
+          "quote": "Here this phrase, so constantly used in the record of the death of the kings, occurs in these books for the first time. ... it seems not unreasonable to recognise in it, at least, a rudimentary belief in death as rest and not extinction.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-18-21-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -249,6 +287,42 @@
       ]
     },
     {
+      "id": "1-kings-2-2-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "1 Kings 2:2",
+      "strength": "commonly held",
+      "short": "“The way of all the earth” stands for dying",
+      "about": "David tells Solomon that he is dying, but he does not use the word. He speaks of going “the way of all the earth,” a road that everyone who lives on earth must take. Joshua says the same of himself in Joshua 23:14.",
+      "figure": {
+        "name": "Euphemism",
+        "ref": "1 Kings 2:2",
+        "words": "the way of all the earth",
+        "means": "death, the road that all people on earth must take"
+      },
+      "refs": [
+        "Joshua 23:14"
+      ],
+      "evidence": "Jamieson (Jamieson, Fausset and Brown) calls the words a beautiful and impressive periphrasis, a roundabout phrase, for death. Henry says that death is a way, the way of all mankind who live on earth, and not only the end of this life but a passage to a better one.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Kings 2:2",
+          "quote": "I go the way of all the earth--a beautiful and impressive periphrasis for death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "1 Kings 2:1-11",
+          "quote": "Death is a way; not only a period of this life, but a passage to a better. It is the way of all the earth, of all mankind who dwell on earth",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-2-11-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -328,6 +402,43 @@
           "quote": "Thy blood shall be upon thine own head - Thou knowest what to expect; if thou disobey my orders thou shalt certainly be slain, and then thou shalt be considered as a self-murderer; thou alone shalt be answerable for thy own death.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-3-7-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Kings 3:7",
+      "strength": "commonly held",
+      "short": "“A little child”: Solomon was new to ruling",
+      "about": "Praying at Gibeon, Solomon calls himself only a little child, though he was not a little child in years. The words say more than is meant literally: he was untried in ruling, so he asked God for an understanding heart to judge so great a people (3:9).",
+      "refs": [
+        "1 Kings 3:9"
+      ],
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Kings 3:7",
+        "words": "I am only a little child",
+        "means": "not his age but his inexperience: he was untried in governing a kingdom"
+      },
+      "evidence": "George Rawlinson (Barnes’ Notes) speaks of the hyperbole in the phrase little child, comparing Genesis 43:8 and Exodus 33:11. Robert Jamieson (Jamieson, Fausset and Brown) says Solomon meant not his age, for he had reached manhood, but that he was inexperienced in matters of government.",
+      "limit": "The passage does not give Solomon's age; one writer reckons that he must have been at least twenty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 3:7",
+          "quote": "on the hyperbole contained in the phrase \"little child,\" compare Gen 43:8 ; Exo 33:11 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Kings 3:7",
+          "quote": "I am but a little child--not in age, for he had reached manhood ( Kg1 2:9 ) and must have been at least twenty years old; but he was raw and inexperienced in matters of government.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -457,6 +568,80 @@
       ]
     },
     {
+      "id": "1-kings-9-13-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "1 Kings 9:13",
+      "strength": "commonly held",
+      "short": "Hiram’s question shows he scorns the gift",
+      "about": "Hiram has gone to see the towns Solomon gave him, and “he was not pleased with them” (verse 12). His question does not ask which towns they are. It says that he thinks little of them, though he still calls Solomon his brother, as kings did with one another.",
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Disparagements",
+        "ref": "1 Kings 9:13",
+        "words": "What are these towns you have given me, my brother?",
+        "means": "Hiram’s low opinion of the towns: they do not please him"
+      },
+      "refs": [
+        "1 Kings 9:12"
+      ],
+      "original": {
+        "note": "In Hebrew the question opens with mah, what, said here with scorn: what sort of towns are these?",
+        "strong": [
+          "H4100"
+        ]
+      },
+      "limit": "The question shows what Hiram thought of the towns, not that they were worthless. Some hold that the land was good but did not suit his people, who lived by trade.",
+      "evidence": "Bullinger lists the question among those asked in disparagement. Keil (Keil and Delitzsch) says the cities did not please Hiram and that his “what” is said in a contemptuous sense; he takes “my brother” as the usual form of address between princes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 9:13",
+          "at": "Erotesis, in Disparagements, pp. 954-955",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/955/mode/1up",
+          "quote": "In Disparagements ... “What cities are these which thou hast given me, my brother?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 9:10-14",
+          "quote": "these cities did not please Hiram. When he went out to see them, he said, \"What kind of cities are these (מה in a contemptuous sense) which thou hast given me, my brother?\" ... as a conventional expression used by princes in their intercourse with one another",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-10-5-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Kings 10:5",
+      "strength": "some interpreters",
+      "short": "“It took her breath away”: the queen amazed",
+      "about": "When the queen of Sheba saw Solomon’s wisdom, his house, his table, his servants and his offerings, it took her breath away. The words can be read as saying more than is meant literally, to show that she was dazed with astonishment at all she saw.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Kings 10:5",
+        "words": "it took her breath away",
+        "means": "she was dazed with astonishment at what she saw"
+      },
+      "evidence": "E. W. Bullinger lists the words under Hyperbole, and says they mean she was dazed or stupefied with astonishment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 10:5",
+          "at": "Hyperbole, or Exaggeration, p. 424",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/424/mode/1up",
+          "quote": "“There was no more spirit in her”: i.e., she was dazed or stupefied, as we say, with astonishment.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-10-11-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -485,6 +670,46 @@
           "quote": "“The navy of Hiram” is named, but Solomon is included; see 9:26, 27.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-10-27-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Kings 10:27",
+      "strength": "widely agreed",
+      "short": "Silver as common as stones in Jerusalem",
+      "about": "Under Solomon silver became as common in Jerusalem as stones, and cedar as plentiful as the sycamore of the foothills. The words say more than is meant literally, to show the great wealth that flowed into the capital in his reign.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Kings 10:27",
+        "words": "silver as common in Jerusalem as stones",
+        "means": "silver gathered in such great plenty that it seemed as ordinary as the stones"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) calls the words a strong hyperbole marking the great wealth of the capital under Solomon. C. F. Keil (Keil and Delitzsch) calls them a hyperbolical description of his vast stores of precious metals and costly wood. Joseph Benson calls them a hyperbolical expression for great plenty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 10:27",
+          "quote": "Made silver as stones - This strong hyperbole marks in the most striking way the great wealth and prosperity of the capital during Solomon's reign.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 10:26-27",
+          "quote": "The words of Kg1 10:27 , \"Solomon made silver like stones in Jerusalem, and cedars like the sycamores in the lowland for abundance,\" are a hyperbolical description of his collection of enormous quantities of precious metals and costly wood.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 10:27-28",
+          "quote": "The king made silver to be in Jerusalem as stones An hyperbolical expression, signifying a great plenty of it.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -663,6 +888,46 @@
           "quote": "What have I sinned , &c. Wherein have I so offended God, and thee his prophet, that thou shouldest inflict this punishment upon me, and thus expose me to certain ruin? For that he concluded would be the effect of such a message delivered by him to Ahab, as he shows by what follows.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-18-10-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Kings 18:10",
+      "strength": "widely agreed",
+      "short": "“No nation or kingdom” left unsearched",
+      "about": "Obadiah tells Elijah that there is no nation or kingdom where Ahab has not searched for him. The words say more than is meant literally: they mean the lands within Ahab's reach. They may also show how hard Ahab had hunted Elijah, and how much Obadiah feared.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Kings 18:10",
+        "words": "there is no nation or kingdom where my lord has not sent someone to search for you",
+        "means": "a wide search through the lands near Israel that were within Ahab’s reach"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) calls the words Oriental hyperbole, meaning the nations over which Ahab had influence. C. F. Keil (Keil and Delitzsch) calls them a hyperbole prompted by Obadiah's excitement and fear. Joseph Benson limits them to the lands near Israel, saying general expressions must often be understood so, and notes how eagerly Ahab sought Elijah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 18:10",
+          "quote": "There is no nation ... - This is expressed in the style of Oriental hyperbole. What Obadiah means is: \"there is no nation nor kingdom, of those over which he has influence, whither the king has not sent.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 18:9-11",
+          "quote": "Obadiah was afraid that the execution of this command might cost him his life, inasmuch as Ahab had sent in search of Elijah \"to every kingdom and every nation,\" - a hyperbole suggested by inward excitement and fear.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 18:9-10",
+          "quote": "There is no nation or kingdom, &c. Namely, near to his own, where he could in reason think Elijah had hid himself. We must often understand general expressions with such limitations. ... Such was the inveteracy and eagerness with which Ahab sought Elijah",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -880,6 +1145,44 @@
       ]
     },
     {
+      "id": "1-kings-20-10-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Kings 20:10",
+      "strength": "commonly held",
+      "short": "Ben-hadad’s boast: not a handful of dust each",
+      "about": "Ben-hadad swears that Samaria’s dust will not be enough to give each of his men a handful. The boast says more than is meant literally: his army is so great that resistance is useless, and he will leave the city in ruins. Ahab answers that one arming for battle should not boast (20:11).",
+      "refs": [
+        "1 Kings 20:11"
+      ],
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Kings 20:10",
+        "words": "if enough dust remains of Samaria for each of my men to have a handful",
+        "means": "a boast that his army was so vast that resisting it was vain, and a threat to leave the city in ruins"
+      },
+      "evidence": "E. W. Bullinger lists the verse, as the boasting of Ben-hadad, under Hyperbole, among Hyperbolical Hypotheses, impossible in themselves but used to express the greatness of the subject. George Rawlinson (Barnes' Notes) calls it a boast that the troops were too many to resist, and a threat too: once ruined, the city would not yield each soldier a handful of dust.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 20:10",
+          "at": "Hyperbole, or Exaggeration, p. 428",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/428/mode/1up",
+          "quote": "Sometimes we have Hyperbolical Hypotheses, which are impossible in themselves, but are used to express the greatness of the subject spoken of. ... 1Ki 20:10 . -“The boasting of Benhadad.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Kings 20:10",
+          "quote": "this phrase is undoubtedly a boast that the number of Ben-hadad's troops was such as to make resistance vain and foolish. ... Probably the exact meaning is, \"When your town is reduced to ruins, as it will be if you resist, the entire heap will not suffice to furnish a handful of dust to each soldier of my army, so many are they.\" There was a threat in the message as well as a boast.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-20-11-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -978,6 +1281,56 @@
       ]
     },
     {
+      "id": "1-kings-21-7-irony",
+      "kind": "figure",
+      "form": "irony",
+      "ref": "1 Kings 21:7",
+      "strength": "widely agreed",
+      "short": "“Do you not reign over Israel?”: Jezebel's taunt",
+      "about": "Ahab is king, yet he sulks because Naboth will not give up his vineyard. Jezebel asks him whether he reigns over Israel. She does not doubt it: she is mocking a king who lets one of his own people refuse him. Then she tells him to eat and be cheerful, for she will get him the vineyard.",
+      "refs": [
+        "1 Kings 21:4",
+        "1 Kings 21:6"
+      ],
+      "figure": {
+        "name": "Irony",
+        "ref": "1 Kings 21:7",
+        "words": "Do you not reign over Israel?",
+        "means": "a taunt: he is the king, but he is not acting like one if a subject can cross his will"
+      },
+      "original": {
+        "note": "In Hebrew the word for “you” (attah) stands first in the question, for emphasis.",
+        "strong": [
+          "H0859"
+        ]
+      },
+      "evidence": "Keil (Keil and Delitzsch) says the sentence is to be taken as an ironical question, with “you” placed first for emphasis. Alfred Barry (Ellicott) hears bitter irony and scornful wonder that Ahab lets a subject cross his will. Robert Jamieson (Jamieson, Fausset and Brown) calls it a sarcastic taunt, more an exclamation than a question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 21:7",
+          "quote": "\"Thou, dost thou now exercise royal authority over Israel.\" ... is placed first for the sake of emphasis, and the sentence is to be taken as an ironical question",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 21:7",
+          "quote": "First comes the bitter irony of the question, “Dost thou govern the kingdom of Israel, and yet suffer a subject to cross thy will?” expressing her scornful wonder",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Kings 21:7",
+          "quote": "This is not so much a question as an exclamation--a sarcastic taunt; \"A pretty king thou art! Canst not thou use thy power and take what thy heart is set upon?\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-22-11-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1025,6 +1378,32 @@
           "quote": "Zedekiah - made him horns of iron - This was in imitation of that sort of prophecy which instructed by significative actions. This was frequent among the prophets of the Lord.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-22-31-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "1 Kings 22:31",
+      "strength": "some interpreters",
+      "short": "Ben-hadad's order: make Ahab the chief target",
+      "about": "Ben-hadad tells his chariot commanders, “Do not fight with anyone, small or great, except the king of Israel.” The order says more than is meant literally. It means: make it your chief aim to kill or take the king of Israel.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "1 Kings 22:31",
+        "words": "Do not fight with anyone, small or great, except the king of Israel",
+        "means": "make the king of Israel the chief target of the battle: kill or take him above all"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says Ben-hadad gives the order in a hyperbolical style, as was common in the East, meaning that his men should make it their chief object to kill or take the king of Israel.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 22:31",
+          "quote": "Commanded - \"Had commanded.\" Ben-hadad delivers his order in the hyperbolical style common in the East. His meaning is, \"Make it your chief object to kill or take the king of Israel.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     }
