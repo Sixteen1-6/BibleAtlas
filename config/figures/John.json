@@ -54,6 +54,49 @@
       ]
     },
     {
+      "id": "john-1-1-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "John 1:1",
+      "strength": "commonly held",
+      "short": "In Greek, “God” comes first in the last line",
+      "about": "In John’s Greek the last line puts “God” first and “the Word” at the end, out of the usual order, and the order gives stress. On one reading the stress is on “the Word,” kept for the end as in the first line; on another it is on “God,” set first. Either way the line says that the Word was God.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "John 1:1",
+        "words": "the Word was God",
+        "means": "in Greek “God” stands first and “the Word” last, which gives emphasis"
+      },
+      "original": {
+        "note": "In John’s Greek the words are theos ēn ho logos: God, was, the Word. “The” stands before Word, which shows that the Word is the one spoken of.",
+        "strong": [
+          "G2316",
+          "G1510",
+          "G3056"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hyperbaton, or transposition: “the Word,” marked by its article as the subject, stands at the end of two of the clauses, and the stress is on it. J. A. Bengel says that when the predicate is placed before the subject there is an emphasis on that word, here “God,” and that the missing article does not weaken its meaning, the true God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:1",
+          "at": "Hyperbaton; or, Transposition, pp. 694-695",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/694/mode/1up",
+          "quote": "Here the subject, “the Word,” being defined by the article which is prefixed to it, can be placed at the end of two of the clauses: “In the beginning was the Word, and God the Word was” ... But in each case we are to put the stress on “ the Word.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "John 1:1",
+          "quote": "The absence of the Greek article, especially in the predicate, does not weaken its signification, as meaning the true God. ... Moreover, when the predicate is placed before the subject, there is an emphasis on the word",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/john/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-3-redundancy",
       "kind": "figure",
       "form": "redundancy",
@@ -770,6 +813,49 @@
           "on": "John 1:16",
           "quote": "Many interpretations of this phrase have been proposed. ... The meaning is, probably, simply that we have received through him \"abundance\" of grace or favor. The Hebrews, in expressing the superlative degree of comparison, used simply to repeat the word - thus, \"pits, pits,\" meaning many pits (Hebrew in Gen 14:10 ). So here grace for grace may mean \"much\" grace",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-1-16-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "John 1:16",
+      "strength": "widely agreed",
+      "short": "John counts himself in: “we have all received”",
+      "about": "The speaker says “we,” counting himself in with all who have received from Christ’s fullness. On one reading this is John the apostle, with the other apostles and all who truly believe. On another it is John the Baptist, who counts himself with the rest to make plain that no one is left out.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "John 1:16",
+        "words": "we have all",
+        "means": "John himself together with all the rest who receive from Christ"
+      },
+      "evidence": "John Calvin, who takes the speaker as John the Baptist, says he classes himself with the rest, to make it more evident that no man is excepted. Joseph Benson explains the words as I, John, the apostle, with the other apostles and all that truly believe in Him. Chrysostom, in the Catena Aurea of Thomas Aquinas, gives them to the disciple, speaking for the twelve and the whole body of the faithful.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 1:16",
+          "quote": "John classes himself with the rest, not for the sake of modesty, but to make it more evident that no man whatever is excepted. ... John the Baptist, that he may the more freely invite his disciples to come to Christ, declares that in him is laid up for all an abundance of the blessings of which they are destitute.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 1:16",
+          "quote": "for we all, that is, I, John, the apostle, and my brethren, the other apostles, and all that truly believe in him, have received from his fulness, from the plenitude of truth and grace which are in him, all the blessings we enjoy",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 1:16-17",
+          "at": "Chrysostom, Homilies on John 14",
+          "url": "https://www.ecatholic2000.com/catena/untitled-89.shtml",
+          "quote": "These are not the words of the forerunner, but of the disciple; as if he meant to say, We also the twelve, and the whole body of the faithful, both present and to come, have received of His fulness.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1934,6 +2020,53 @@
       ]
     },
     {
+      "id": "john-2-20-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "John 2:20",
+      "strength": "widely agreed",
+      "short": "Scorn at His word that He would raise the temple",
+      "about": "Jesus has said that He will raise “this temple” in three days. His hearers take Him to mean the building, which took forty-six years, and they answer with scorn, as if the thing were ridiculous. But He was speaking of the temple of His body (2:21).",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "John 2:20",
+        "words": "You are going to raise it up in three days",
+        "means": "scorn at the thought that He could do such a work in three days"
+      },
+      "refs": [
+        "John 2:19",
+        "John 2:21"
+      ],
+      "evidence": "Albert Barnes calls the words an expression of contempt: the thing, in their judgment, was ridiculous. John Calvin says that people ready to obey a Prophet sent by God would not have so disdainfully rejected what He had said. Theophylact, in the Catena Aurea of Thomas Aquinas, says they supposed that He spoke of the material temple, and scoffed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 2:20",
+          "quote": "This is an expression of contempt. Herod, with all his wealth and power, had been engaged in this work almost half a century. Can you, an obscure and unknown Galilean, accomplish it in three days? The thing, in their judgment, was ridiculous",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 2:20",
+          "quote": "This reply shows plainly enough what was their intention in asking a sign; for if they had been ready to obey, with reverence, a Prophet sent by God, they would not have so disdainfully rejected what he had said to them about the confirmation of his office.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 2:18-22",
+          "at": "Theophylact, Catena Aurea on John 2:18-22",
+          "url": "https://www.ecatholic2000.com/catena/untitled-90.shtml",
+          "quote": "The Jews, supposing that He spoke of the material temple, scoffed: Then said the Jews, Forty and six years was this temple in building, and will Thou rear it up in three days?",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-2-20-type",
       "kind": "figure",
       "form": "type",
@@ -2318,6 +2451,54 @@
           "on": "John 3:11",
           "quote": "The \"we\" and \"our\" are here used, though Himself only is intended, in emphatic contrast, probably, with the opening words of Nicodemus",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-3-11-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "John 3:11",
+      "strength": "widely agreed",
+      "short": "Jesus says “we,” joining others with Himself",
+      "about": "Jesus turns from “I tell you” to “we speak of what we know.” Many read Him as joining others with Himself: His disciples and those who preach the gospel with Him or, on one reading, all the prophets of God. They do not teach what they do not understand or what is doubtful.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "John 3:11",
+        "words": "we speak",
+        "means": "Jesus Himself together with others who speak and testify"
+      },
+      "limit": "Some read the plural as standing for the singular, Jesus speaking of Himself alone. And where others are joined with Him, they may be said to know only in their measure what He knows in fullness.",
+      "evidence": "Albert Barnes: Jesus includes Himself and those engaged with Him in preaching the gospel. Adam Clarke: I and my disciples. John Calvin: Christ with all the prophets of God, who deliver only what is certain; others, he notes, take the plural for the singular. H. W. Watkins (Ellicott’s Commentary): He apparently joins others with Himself, who spoke in their measure as He in fullness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 3:11",
+          "quote": "Jesus here speaks in the plural number, including himself and those engaged with him in preaching the gospel. ... We do not deliver doctrines which we do not practically understand.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "John 3:11",
+          "quote": "I and my disciples do not profess to teach a religion which we do not understand, nor exemplify in our conduct.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 3:11",
+          "quote": "others say that the plural number is used instead of the singular. For my own part, I have no doubt that Christ mentions himself in connection with all the prophets of God, and speaks generally in the person of all. ... Christ claims it as peculiar to himself and all the servants of God, that they deliver no doctrine but what is certain.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 3:11",
+          "quote": "He apparently joins others with Himself, — those who have spoken and known and testified, and whose testimony has been rejected by the Jews. ... In their measure and degree, as He in fulness, they spake what they knew, and testified what they had seen.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3271,6 +3452,44 @@
       ]
     },
     {
+      "id": "john-4-11-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "John 4:11",
+      "strength": "commonly held",
+      "short": "Her question about the water can be heard as scorn",
+      "about": "Jesus has offered living water, but the woman points out that He has nothing to draw with and that the well is deep. Her question can be heard as scorn: she does not think He can give what He promises. Jesus goes on to tell her of the water He gives (verses 13-14).",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "John 4:11",
+        "words": "Where then will You get this living water?",
+        "means": "scorn: she does not think He can give what He promises"
+      },
+      "refs": [
+        "John 4:10",
+        "John 4:13-14"
+      ],
+      "evidence": "Matthew Henry says she asks this scornfully: she only banters at what He said, not thinking Him able to give her any water. John Calvin says she disdains Christ and even mocks at Him, throwing out a jibe that means He promises more than He can accomplish.",
+      "limit": "Her words can also be heard as an honest question, since she calls Him “Sir.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "John 4:11",
+          "quote": "but little respect to what he said, which she does but banter. First, She does not think him capable of furnishing her with any water, no, not this in the well that is just at hand ... She asks scornfully, \"Whence hast thou this living water? I see not whence thou canst have it.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 4:11",
+          "quote": "Accordingly, this woman at first not only disdains Christ but even mocks at him. She understands quite well that Christ is speaking figuratively, but she throws out a jibe by a different figure, intending to say, that he promises more than he can accomplish.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-4-12-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -3496,6 +3715,54 @@
           "on": "John 4:22",
           "quote": "But the most glorious thing here is the reason assigned, for salvation is of the Jews--intimating to her that Salvation was ... something that had been revealed, prepared, deposited with a particular people, and must be sought in connection with, and as issuing from them",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-4-22-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "John 4:22",
+      "strength": "widely agreed",
+      "short": "“We worship”: Jesus counts Himself among the Jews",
+      "about": "Jesus says “we worship what we do know,” counting Himself among the Jews. The woman had called Him a Jew (verse 9), and He answers as one of them. He is Himself to be worshiped, yet here He takes His place with those who worship God.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "John 4:22",
+        "words": "we worship",
+        "means": "Jesus together with the Jews, among those who worship God"
+      },
+      "refs": [
+        "John 4:9",
+        "John 1:1"
+      ],
+      "evidence": "John Chrysostom, in the Catena Aurea of Thomas Aquinas, says He reckons Himself among the Jews, to meet the woman's idea of Him, though He is worshipped by all. Matthew Henry says He was pleased to reckon Himself among the worshippers of God, though He was a Son. Joseph Benson explains “we” as our Lord, His disciples and such Jews as were pious, who knew the God they worshipped.",
+      "limit": "Counting Himself among worshipers takes nothing away from who He is: the same Gospel says of Him that “the Word was God” (John 1:1).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 4:19-24",
+          "at": "Chrysostom, Homilies on John 33",
+          "url": "https://www.ecatholic2000.com/catena/untitled-92.shtml",
+          "quote": "He reckons Himself among the Jews, in condescension to the woman’s idea of Him; and says as if He were a Jewish prophet, We worship, though it is certain that He is the Being who is worshipped by all.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 4:22",
+          "quote": "Our Lord Jesus was pleased to reckon himself among the worshippers of God: We worship. Though he was a Son (and then are the children free), yet learned he this obedience, in the days of his humiliation. Let not the greatest of men think the worship of God below them, when the Son of God himself did not.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 4:22",
+          "quote": "We know what we worship ... Our Lord and his disciples, and such Jews as were pious, certainly knew the God they worshipped",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5958,6 +6225,61 @@
       ]
     },
     {
+      "id": "john-7-39-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "John 7:39",
+      "strength": "widely agreed",
+      "short": "John explains the living water: it is the Spirit",
+      "about": "Jesus had said that living water would flow from within whoever believes in Him (verse 38). John at once gives the meaning: He was speaking of the Holy Spirit, whom believers were later to receive. So the Bible itself explains what Jesus meant.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "John 7:39",
+        "words": "He was speaking about the Spirit",
+        "means": "the living water of verse 38 means the Holy Spirit"
+      },
+      "refs": [
+        "John 7:38"
+      ],
+      "evidence": "E. W. Bullinger, under Hermeneia; or, Interpretation, says the verse is added to interpret verse 38. Matthew Henry calls it the evangelist's exposition of the promise: the gifts, graces and comforts of the Spirit. Joseph Benson says the evangelist adds it by way of explication. Augustine, in the Catena Aurea of Thomas Aquinas, says the Evangelist explains what kind of drink it was.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 7:39",
+          "at": "Hermeneia; or, Interpretation, pp. 402-403",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/402/mode/1up",
+          "quote": "Joh 7:39 is added in order to interpret what had been said ... in verse 38",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 7:39",
+          "quote": "Here is the evangelist's exposition of this promise ... This spoke he of the Spirit: not of any outward advantages accruing to believers (as perhaps some misunderstood him), but of the gifts, graces, and comforts of the Spirit. See how scripture is the best interpreter of scripture.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 7:39",
+          "quote": "Accordingly the evangelist adds, by way of explication, this spake he of the Spirit Of the Holy Spirit's gifts and graces",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 7:37-39",
+          "at": "Augustine, Tractates on John 32",
+          "url": "https://www.ecatholic2000.com/catena/untitled-95.shtml",
+          "quote": "What kind of drink it was, to which our Lord invited them, the Evangelist next explains; But this He spake of the Spirit",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-7-39-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -6107,6 +6429,56 @@
           "quote": "In the pride of the certainty that no one in a position of power or authority had believed on Jesus, they ask the scornful question",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-7-52-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "John 7:52",
+      "strength": "widely agreed",
+      "short": "“Aren’t you also from Galilee?” A scornful taunt",
+      "about": "Nicodemus has asked whether the law convicts a man without hearing him (verse 51). The leaders knew that he was not from Galilee. Their question is a taunt, as if he had become a follower of the despised Galilean. They meet his fair question with scorn.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "John 7:52",
+        "words": "Aren’t you also from Galilee?",
+        "means": "a taunt: has he too become a follower of the despised Galilean?"
+      },
+      "refs": [
+        "John 7:50-51"
+      ],
+      "evidence": "Albert Barnes calls it an expression of contempt, asking if he too had become a follower of the despised Galilean; ridicule, he says, is not argument. David Brown (Jamieson, Fausset and Brown) calls it a taunt expressing their scorn. Joseph Benson says they asked it with an air of disdain. Adam Clarke says they knew he was no Galilean, and spoke by way of reproach because he took Jesus' part.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 7:52",
+          "quote": "Here is another expression of contempt. To be a Galilean was a term of the highest reproach. They knew well that he was not of Galilee, but they meant to ask whether he also had become a follower of the despised Galilean. Ridicule is not argument, and there is no demonstration in a gibe",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 7:52",
+          "quote": "thou of Galilee--in this taunt expressing their scorn of the party. Even a word of caution, or the gentlest proposal to inquire before condemning, was with them equivalent to an espousal of the hated One.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 7:52",
+          "quote": "they asked him, with an air of disdain and surprise mixed with fierceness, Art thou also of Galilee Art thou one of his party?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "John 7:52",
+          "quote": "They knew very well that he was not; but they spoke this by way of reproach. As if they had said, thou art no better than he is, as thou takest his part.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -6349,6 +6721,36 @@
           "source": "calvin",
           "on": "John 8:14",
           "quote": "Christ replies, that his testimony possesses sufficient credit and authority, because he is not a private person belonging to the great body of men, but holds a very different station. For when he says, that he knoweth whence he came, and whither he goeth, he thus excludes himself from the ordinary rank of men.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-8-16-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "John 8:16",
+      "strength": "some interpreters",
+      "short": "He can be read as correcting “I judge no one”",
+      "about": "Jesus has just said, “I judge no one” (verse 15). He then adds that if He does judge, His judgment is true, because He is not alone but with the Father. The added words can be read as a correction, so that He does not seem to give up His right to judge.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "John 8:16",
+        "words": "But even if I do judge",
+        "means": "He has not wholly given up His right to judge"
+      },
+      "refs": [
+        "John 8:15"
+      ],
+      "evidence": "John Calvin says Jesus adds this correction so that He may not appear to surrender His right entirely: His judgment has authority, because He does nothing but according to the Father's commandment.",
+      "limit": "It does not mean that Jesus had said anything false. The added words keep His first ones from being misunderstood.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 8:16",
+          "quote": "And if I judge, He adds this correction, that he may not appear entirely to surrender his right. If I judge, says he, my judgment is true, that is, it is entitled to authority. Now the authority arises from this consideration, that he does nothing but according to the commandment of the Father.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -6689,6 +7091,106 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "john-8-48-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "John 8:48",
+      "strength": "widely agreed",
+      "short": "“You are a Samaritan”: a name thrown in scorn",
+      "about": "Jesus has told these hearers that they do not belong to God (verse 47). They answer by calling Him a Samaritan and saying that He has a demon. “Samaritan” was used as a name of contempt, so their words are an insult. Jesus answers that He has no demon, but honors His Father (verse 49).",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "John 8:48",
+        "words": "You are a Samaritan",
+        "means": "a name of contempt and reproach, meant to shame Him"
+      },
+      "refs": [
+        "John 8:47",
+        "John 8:49"
+      ],
+      "evidence": "Albert Barnes calls it a term of contempt and reproach, with the force of a charge of heresy. David Brown (Jamieson, Fausset and Brown) calls the words intense and virulent scorn. Matthew Henry says they scornfully turned off their conviction with this, and that there was no worse name to call a man. John Calvin says they used the name to stamp a man with infamy.",
+      "limit": "The name may charge Him with false religion, or with being an enemy of their nation. Either way it is meant as an insult.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 8:48",
+          "quote": "This was a term of contempt and reproach. ... It had the force of charging him with being a heretic or a schismatic, because the Samaritans were regarded as such.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 8:48",
+          "quote": "Say we not well that thou art a Samaritan, and hast a devil?--What intense and virulent scorn!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 8:48",
+          "quote": "scornfully turned off the conviction with this: Say we not well that thou art a Samaritan, and hast a devil? ... That he was a Samaritan, that is, that he was an enemy to their church and nation, one that they hated and could not endure. ... you could not put a man into a worse name than to call him a Samaritan.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 8:48",
+          "quote": "The Jews reckoned the Samaritans to be apostates and corrupters of the Law; and therefore, whenever they wished to stamp a man with infamy, they called him a Samaritan. Having no crime more heinous, therefore, to reproach Christ with, they seize at random, and without judgment, this vulgar taunt.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-8-53-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "John 8:53",
+      "strength": "widely agreed",
+      "short": "“Who do You claim to be?” A question full of scorn",
+      "about": "Jesus has said that whoever keeps His word will never see death (verse 51). The Jews arguing with Him reply that Abraham and the prophets died, and ask who He claims to be. The question pours scorn on Him for claiming so much. Jesus goes on to tell them, “before Abraham was born, I am!” (verse 58).",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "John 8:53",
+        "words": "Who do You claim to be?",
+        "means": "scorn that someone they think so little of should claim so much"
+      },
+      "refs": [
+        "John 8:51",
+        "John 8:58"
+      ],
+      "evidence": "Albert Barnes says a question could scarcely imply more contempt and scorn: that a Nazarene should claim to keep His followers from dying. Matthew Henry says they asked it scornfully, as if He had been guilty of pride. Theophylact, in the Catena Aurea of Thomas Aquinas, hears them call Him a person of no account, a carpenter's son, taking glory to Himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 8:53",
+          "quote": "Or, who dost thou pretend to be? Although the greatest of the prophets have died, yet thou a Nazarene, a Samaritan, and a devil pretendest that thou canst keep thy followers from dying! It would have been scarcely possible to ask a question implying more contempt and scorn.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 8:53",
+          "quote": "They scornfully asked, Whom makest thou thyself? As if he had been guilty of pride and vain-glory",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 8:52-56",
+          "at": "Theophylact, Catena Aurea on John 8:52-56",
+          "url": "https://www.ecatholic2000.com/catena/untitled-96.shtml",
+          "quote": "As if to say, Thou a person of no account, a carpenter’s son of Galilee, to take glory to Thyself!",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Taken alone, the words could be a plain question. But the same speakers have just said that He has a demon (verse 52)."
     },
     {
       "id": "john-8-53-question",
@@ -7801,6 +8303,53 @@
       ]
     },
     {
+      "id": "john-11-14-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "John 11:14",
+      "strength": "widely agreed",
+      "short": "Jesus says plainly what He meant by sleep",
+      "about": "Jesus had said that Lazarus had fallen asleep, and the disciples thought He meant ordinary sleep (verses 11-13). Now He gives the meaning of His own words: “Lazarus is dead.” He puts it plainly because they had not understood Him.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "John 11:14",
+        "words": "Lazarus is dead",
+        "means": "what He meant when He said that Lazarus had fallen asleep"
+      },
+      "refs": [
+        "John 11:11-13"
+      ],
+      "evidence": "Matthew Henry says that what He had said darkly before He now says plainly, without a figure, explaining what went before. Augustine, in the Catena Aurea of Thomas Aquinas, says He declares His meaning openly. H. W. Watkins (Ellicott's Commentary) says His deeper words about sleep had conveyed no true meaning to them, so He uses words that fall short of it but are all they can understand.",
+      "limit": "His first words were not untrue: He was going there to wake Lazarus (verse 11).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "John 11:14",
+          "quote": "what he had before said darkly he now says plainly, and without a figure: Lazarus is dead ... See what a compassionate teacher Christ is, and how he condescends to those that are out of the way, and by his subsequent sayings and doings explains the difficulties of what went before.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 11:11-16",
+          "at": "Augustine, Tractates on John 49",
+          "url": "https://www.ecatholic2000.com/catena/untitled-99.shtml",
+          "quote": "He then declares His meaning openly: Then said Jesus unto them plainly, Lazarus is dead.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 11:14",
+          "quote": "The words of deeper truth, “Our friend Lazarus is fallen asleep,” have conveyed no true meaning to their minds. He uses words, therefore, which fall short of that truth, but are the only words which they can understand.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-11-21-pathos",
       "kind": "figure",
       "form": "pathos",
@@ -8516,6 +9065,50 @@
           "on": "John 12:25",
           "quote": "To make the meaning still more clear, the phrase in this world, which is but once expressed, ought to be twice repeated, so that the meaning may be, “They do not take the proper method of preserving their life who love it in this world, but, on the other hand, they truly know how to preserve their life who despise it in this world.”",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-12-27-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "John 12:27",
+      "strength": "widely agreed",
+      "short": "Jesus sets aside “save Me from this hour”",
+      "about": "Jesus is troubled at His coming death and speaks the words “Father, save Me from this hour.” At once He corrects them: this hour is the very reason He came. His dread of death was natural and without sin, and He chose to obey His Father.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "part": "where the retraction is absolute",
+        "ref": "John 12:27",
+        "words": "No, it is for this purpose that I have come",
+        "means": "He takes back the request to be saved from this hour, because this hour is the work He came to do"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epanorthosis, or correction, where the retraction is absolute: Jesus prays, then remembers the work He had come to do. Matthew Henry says that He presently corrects Himself and, as it were, recalls what He had said. John Calvin says that He suddenly corrects the wish that sorrow wrung from Him: He could dread death by nature, and yet desire to obey God.",
+      "limit": "The cited writers read “Father, save Me from this hour” as a prayer that He then corrects. The BSB prints it as a question, which He answers with “No.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "John 12:27",
+          "quote": "He presently corrects himself, and, as it were, recalls what he had said: But for this cause came I to this hour. Innocent nature got the first word, but divine wisdom and love got the last.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 12:27",
+          "quote": "he suddenly corrects that wish which his prodigious sorrow had wrung from him, and puts forth his hand, as it were, to pull himself back, that he may entirely acquiesce in the will of his Father. ... there is nothing to prevent Christ from having a natural dread of death, and yet desiring to obey God. ... hence he corrects himself by saying, For this cause came I into this hour.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 12:27",
+          "at": "Epanorthosis; or, Correction: Where the Retraction is Absolute, pp. 909-910",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/909/mode/1up",
+          "quote": "The Lord Jesus prays as perfect man, “Father, save me from this hour: [and then, remembering, as perfect God, the work which He had come to do, He adds] but for this cause came I unto this hour. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -11047,6 +11640,43 @@
           "on": "John 16:31",
           "quote": "As the disciples were too highly pleased with themselves, Christ reminds them that, remembering their weakness, they ought rather to confine themselves within their own little capacity. ... The question put by Christ is therefore ironical; as if he had said, “Do you boast as if you were full of faith? But the trial is at hand, which will disclose your emptiness.”",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-16-32-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "John 16:32",
+      "strength": "commonly held",
+      "short": "Left alone, yet not alone: the Father is with Him",
+      "about": "Jesus says that His disciples will scatter and leave Him all alone. At once He corrects it: He is not alone, because the Father is with Him. He is left alone by men, but not by God, so being forsaken may be seen to take nothing from His dignity.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "part": "where it is partial or relative",
+        "ref": "John 16:32",
+        "words": "Yet I am not alone",
+        "means": "He corrects “you will leave Me all alone”: that is true of men, but not of God"
+      },
+      "evidence": "John Calvin calls “Yet I am not alone” a correction, added to tell us that Christ, forsaken by men, loses nothing of His dignity, since God is on His side. E. W. Bullinger lists the verse under Epanorthosis, or correction, where it is partial or relative: Jesus is left alone with respect to men, but not with respect to God.",
+      "limit": "Earlier in the verse, “is coming and has already come” can be read as another correction of the same kind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 16:32",
+          "quote": "Yet I am not alone. This correction is added, in order to inform us that, when Christ is forsaken by men, he loses nothing of his dignity. ... When he says that the Father will be with me, the meaning is, that God will be on his side, so that he will have no need to borrow anything from men.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 16:32",
+          "at": "Epanorthosis; or, Correction: Where it is Partial or Relative, p. 910",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/910/mode/1up",
+          "quote": "“Behold, the hour cometh, yea, is now come, that ye shall be scattered, every man to his own home.” ... Then another Epanorthosis immediately follows:- “and shall leave me alone; [with respect to men, but not with respect to God. Therefore we have the Epanorthosis], and yet I am not alone, because the Father is with me. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

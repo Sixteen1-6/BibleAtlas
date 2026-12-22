@@ -2954,6 +2954,45 @@
       ]
     },
     {
+      "id": "zechariah-10-6-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Zechariah 10:6-12",
+      "strength": "some interpreters",
+      "short": "The promise comes back to “I will strengthen”",
+      "about": "The promise can be read as ending where it began. It opens with “I will strengthen the house of Judah,” and its last verse takes up the same words: “I will strengthen them in the LORD.” The close adds where their strength lies: in the LORD Himself, in whose name they will walk.",
+      "lines": [
+        {
+          "ref": "Zechariah 10:6",
+          "words": "I will strengthen the house of Judah",
+          "key": "strengthen"
+        },
+        {
+          "ref": "Zechariah 10:12",
+          "words": "I will strengthen them in the LORD,",
+          "key": "strengthen"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew each of the two verses opens with the same verb, gabar, “I will strengthen”; the closing verse adds “them” to it.",
+        "strong": [
+          "H1396"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that verse 12 brings the promise for Ephraim to a close with the thought that they will obtain strength in the Lord and walk in the power of His name, and that with its opening word the address reverts to its starting point in verse 6. He adds that naming the LORD points emphatically to Him, in whom Israel had its strength.",
+      "limit": "The return rests on one repeated verb, not a whole repeated sentence. The writer cited takes the closing promise as made to Ephraim, while the opening names the house of Judah and then the house of Joseph.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 10:11-12",
+          "quote": "in Zac 10:12 the promise for Ephraim is brought to a close with the general thought that they will obtain strength in the Lord, and walk in the power of His name. With וגבּרתּים the address reverts to its starting-point in Zac 10:6 . בּיהוה stands for בּי, to point emphatically to the Lord, in whom Israel as the people of God had its strength.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-10-8-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -3417,6 +3456,56 @@
           "source": "jfb",
           "on": "Zechariah 11:4-13",
           "quote": "Zechariah here represents typically Messiah, and performs in vision the actions enjoined: hence the language is in part appropriate to him, but mainly to the Antitype, Messiah. ... It is He who was sold for thirty pieces of silver ( Zac 11:12-13 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-11-13-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Zechariah 11:13",
+      "strength": "widely agreed",
+      "short": "“Throw it to the potter”: scorn for a paltry wage",
+      "about": "The flock has paid its shepherd thirty pieces of silver. The LORD says to throw the money to the potter, as a thing of no worth. The words show His contempt for so small a sum, and the reason stands beside them: it is the price “at which they valued me.”",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Zechariah 11:13",
+        "words": "Throw it to the potter",
+        "means": "cast the money away with contempt, as a worthless sum"
+      },
+      "refs": [
+        "Zechariah 11:12"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the LORD commands this miserable sum to be thrown to the potter, and takes the phrase as apparently a proverb for contemptuous treatment. E. B. Pusey (Barnes' Notes) says it is cast as a thing vile and rejected. Matthew Henry says it is thrown to the potter with disdain. A. R. Fausset (Jamieson, Fausset and Brown) calls it the despicable sum.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 11:12-14",
+          "quote": "Jehovah regards the wages paid to His shepherd as paid to Himself ... and commands the prophet to throw this miserable sum to the potter. ... The phrase \"throw to the potter\" (for the use of hishlı̄kh with 'el pers. compare Kg1 19:19 ) is apparently a proverbial expression for contemptuous treatment",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Zechariah 11:13",
+          "quote": "Cast it - As a thing vile and rejected, as torn flesh was to be cast to dogs",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Zechariah 11:4-14",
+          "quote": "The silver being no way proportionable to his worth, it is thrown to the potter with disdain",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Zechariah 11:13",
+          "quote": "Throw it to the temple potter, the most suitable person to whom to cast the despicable sum, plying his trade as he did in the polluted valley",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

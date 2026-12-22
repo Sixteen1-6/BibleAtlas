@@ -1569,6 +1569,44 @@
       ]
     },
     {
+      "id": "leviticus-18-2-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Leviticus 18:2-30",
+      "strength": "commonly held",
+      "short": "“I am the LORD your God” opens and closes the laws",
+      "about": "The LORD's commands in this chapter stand between the same words, “I am the LORD your God.” These words are set at the head and repeated at the very end. The repetition may add solemn weight to the commands between, and may remind Israel that keeping them is part of its covenant with Him.",
+      "lines": [
+        {
+          "ref": "Leviticus 18:2",
+          "words": "I am the LORD your God."
+        },
+        {
+          "ref": "Leviticus 18:30",
+          "words": "I am the LORD your God."
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says these words are placed at the head and repeated at the close, in verse 30, enforcing the command on the people as a covenant obligation. C. D. Ginsburg (Ellicott's Commentary) says this declaration introduced the group of laws, and its repetition at the end gives them peculiar solemnity.",
+      "limit": "The same words also come in verse 4, and the shorter “I am the LORD” in verses 5, 6 and 21, so they are not heard only at the two ends.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 18:1-4",
+          "quote": "By the words, \"I am Jehovah your God,\" which are placed at the head and repeated at the close ( Lev 18:30 ), the observance of the command is enforced upon the people as a covenant obligation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 18:30",
+          "quote": "I am the Lord your God. — This is the declaration with which this group of laws was introduced. Its repetition at the end imparts peculiar solemnity to these enactments.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-18-5-exhortation",
       "kind": "figure",
       "form": "exhortation",
@@ -2868,6 +2906,101 @@
           "on": "Leviticus 26:29-33",
           "quote": "Eating the flesh of their own children is mentioned first, as indicating the extremity of the misery and wretchedness in which the people would perish; and after this, the judgment, by which the nation would be brought to this extremity, is more minutely described in its four principal features",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-30-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Leviticus 26:30",
+      "strength": "widely agreed",
+      "short": "God's scorn for the idols: “lifeless remains”",
+      "about": "God warns that if Israel will not obey Him, He will heap their dead “on the lifeless remains of your idols.” The images are scorned as broken, dead things, and the Hebrew word for them is itself a word of contempt. His judgment shows how worthless those gods are.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Leviticus 26:30",
+        "words": "the lifeless remains of your idols",
+        "means": "the idols, scorned as lifeless, broken and contemptible things"
+      },
+      "original": {
+        "note": "In Hebrew the word for “idols” here is gillulim, a contemptuous word. It has been explained as clods, from a word meaning to roll, and also as dung.",
+        "strong": [
+          "H1544"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew word, literally clods, a contemptuous expression for idols. C. D. Ginsburg (Ellicott's Commentary) says nothing could show greater contempt for the idols and their worshippers than this picture. Joseph Benson renders it dung-hill idols, and says the idols may be meant as lifeless and contemptible carcasses.",
+      "limit": "The “lifeless remains” can also be read simply as the broken pieces of the images, with the scorn in the Hebrew word for “idols.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:27-30",
+          "quote": "\"And I give your carcases upon the carcases of your idols.\" גּלּלים, lit., clods, from גּלל to roll, a contemptuous expression for idols. With the idols the idolaters also were to perish, and defile with their corpses the images, which had also become corpses as it were, through their overthrow and destruction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Leviticus 26:30",
+          "quote": "By the destruction of these places of idolatrous worship, the Israelites would see how utterly worthless those deities were ... Nothing could show a greater contempt both for the idol-worshippers and the idols than the picture here given. ... their carcases will be mixed up with the shattered remains of their gods",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Leviticus 26:30",
+          "quote": "your dung-hill idols, from גלל galal, dung. ... Or this word may be made use of to signify that their idols, how specious soever, or glorious in their eyes, were in truth but lifeless and contemptible carcasses, and should be so far from helping them, that they should be thrown down and broken with them",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-26-30-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Leviticus 26:30",
+      "strength": "widely agreed",
+      "short": "Broken idols are spoken of as dead bodies",
+      "about": "God warns that the bodies of those who worship idols will be heaped on what is left of the idols. The broken pieces of wood or stone are given a word that belongs to the dead. It may also show that the idols, however fine they looked, were lifeless things that could not help anyone.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Leviticus 26:30",
+        "words": "lifeless remains",
+        "means": "the broken idols, spoken of as if they were corpses"
+      },
+      "original": {
+        "note": "In Hebrew the same word, peger, a corpse, is used of the people's dead bodies and of the idols.",
+        "strong": [
+          "H6297"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Catachresis, or incongruity: carcase is moved from flesh and blood to the fragments of an idol. C. F. Keil (Keil and Delitzsch) says the overthrown images had become corpses, as it were. Matthew Poole says the idols are called carcasses either to signify that they were lifeless, or to show that they could not help and would be broken with the people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 26:30",
+          "at": "Catachresis: Of two words, where the meanings are remotely akin, p. 675",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/675/mode/1up",
+          "quote": "“I will cast your carcases upon the carcases of your idols.” Here the word “carcase” is changed from its strictly correct application to flesh and blood, and its use applied to the fragments of wood or stone of an idol.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Leviticus 26:27-30",
+          "quote": "With the idols the idolaters also were to perish, and defile with their corpses the images, which had also become corpses as it were, through their overthrow and destruction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Leviticus 26:30",
+          "quote": "The carcasses of your idols; so he calls them, either to signify that their idols, how specious soever ... were in truth but lifeless and contemptible carcasses ... or to show that their idols should be so far from helping them, that they should be thrown down and broken with them",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/leviticus/26.htm",
           "retrieved": "2026-12-22"
         }
       ]

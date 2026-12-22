@@ -510,6 +510,49 @@
       ]
     },
     {
+      "id": "luke-1-37-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Luke 1:37",
+      "strength": "commonly held",
+      "short": "“No word” here can mean no thing at all",
+      "about": "The angel tells Mary that no word from God will ever fail. Luke's term usually means a word or saying, but here it can mean a thing, as one Hebrew term means both. Read that way, the angel says that nothing is impossible with God.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "Of one word, its meaning taken from another language",
+        "ref": "Luke 1:37",
+        "words": "word",
+        "means": "thing: nothing is impossible with God"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is rhēma, a word or saying. The Hebrew davar means both a word and a thing.",
+        "strong": [
+          "G4487"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Catachresis: rhema, word or saying, is used for thing, since the Hebrew davar has both meanings. John Calvin: a word often means a thing in the idiom of the Hebrew language, which the Evangelists followed though they wrote in Greek, so he explains it that nothing is impossible with God.",
+      "limit": "Taken in its strict sense, “word” gives another meaning: God will do what He has promised.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 1:37",
+          "at": "Catachresis: Of one word, where the Greek receives its real meaning by permutation from another language, p. 678",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/678/mode/1up",
+          "quote": "“For with God nothing shall be impossible.” Here, ῥῆμα (rheema), word or saying, is used for thing, the Hebrew דָּבָר (davar) having both meanings.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 1:37",
+          "quote": "If we choose to take ῥη̑μα, word, in its strict and native sense, the meaning is, that God will do what he hath promised ... But as a word often means a thing in the idiom of the Hebrew language, (which the Evangelists followed, though they wrote in Greek,) we explain it more simply, that nothing is impossible with God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-1-42-blessing",
       "kind": "figure",
       "form": "blessing",
@@ -1550,6 +1593,42 @@
           "at": "Ellipsis, When a Whole Clause is omitted in a Connected Passage, p. 54",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/54/mode/1up",
           "quote": "“And when eight days were accomplished for the circumcising of the child [then they circumcised him, and] his name was called JESUS.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-2-25-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Luke 2:25",
+      "strength": "some interpreters",
+      "short": "“Righteous” may be used here for a good man",
+      "about": "Luke calls Simeon righteous. The word strictly means righteous, but here it can be read in a more general way, of a good man, because one Hebrew word has both meanings.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "Of one word, its meaning taken from another language",
+        "ref": "Luke 2:25",
+        "words": "righteous",
+        "means": "a good man, on this reading"
+      },
+      "original": {
+        "note": "In Luke's Greek the word is dikaios, “righteous”. The Hebrew word tsaddiq can mean both righteous and a good man.",
+        "strong": [
+          "G1342"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Catachresis, lists this verse with Acts 10:22 and Luke 1:6: dikaios means strictly righteous, and is used generally for a good man, like the Hebrew word that has both meanings.",
+      "limit": "This is one reading. The word can also be taken in its full sense, as righteous before God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 2:25",
+          "at": "Catachresis: Of one word, where the Greek receives its real meaning by permutation from another language, p. 679",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/679/mode/1up",
+          "quote": "Luk 2:25. - δίκαιος (dikaios), which is an adjective, and means strictly righteous, is used generally for a good man, like the Heb., צַדִּיק (tzaddeek), which has both meanings.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -6297,6 +6376,36 @@
       ]
     },
     {
+      "id": "luke-13-26-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Luke 13:26",
+      "strength": "some interpreters",
+      "short": "The master of the house can be read as Jesus",
+      "about": "Jesus has just pictured a master of a house who shuts his door. Now those left outside say, “you taught in our streets,” words that fit Jesus Himself. Read this way, He leaves the picture and says plainly that He is the judge.",
+      "refs": [
+        "Luke 13:25"
+      ],
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Luke 13:26",
+        "words": "you taught in our streets",
+        "means": "the master of the house is Jesus Himself, the judge, on this reading"
+      },
+      "evidence": "John Calvin: Christ does not follow out His comparison, for after speaking about the master of a house He now states, without a figure, that He is Himself the judge; the words about teaching in their streets can apply to no one but Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 13:26",
+          "quote": "But he does not follow out his comparison: for, after having spoken about the master of a house, he now states, without a figure, that he is himself the judge; and indeed the words, thou hast taught in our streets, can apply to no one but himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The words can also be read as still part of the picture, spoken to the master of the house, who answers again in verse 27."
+    },
+    {
       "id": "luke-13-27-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -7087,6 +7196,45 @@
       ]
     },
     {
+      "id": "luke-14-33-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Luke 14:33",
+      "strength": "commonly held",
+      "short": "What “count the cost” means: to give up everything",
+      "about": "After the pictures of the tower and the king, Jesus says what they mean. To count the cost is to see that His disciple must give up everything he has. On one reading, a person gives up all when he prefers Christ to his own life and wishes, so that nothing turns him from the right way.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Luke 14:33",
+        "words": "give up everything he has",
+        "means": "what counting the cost means: that each one must give up all that he has"
+      },
+      "refs": [
+        "Luke 14:28-32"
+      ],
+      "evidence": "John Calvin says this clause shows what is meant by the calculation of expenses: they must forsake all, as those do who prefer Christ to their own life and wishes. Augustine, in the Catena Aurea of Thomas Aquinas, says Jesus here explained the comparisons: the cost of the tower and the strength of the ten thousand mean that each should forsake all that he has.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 14:33",
+          "quote": "This clause shows what is meant by the calculation of expenses, with which Christ enjoins his followers to begin: it is to lead them to consider that they must forsake all ... Those persons are said to forsake all who prefer Christ so greatly, both to their own life, and to all the wishes of the flesh, that nothing deters them from the right course.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 14:28-33",
+          "at": "Augustine, Catena Aurea on Luke 14:28-33",
+          "url": "https://www.ecatholic2000.com/catena/untitled-75.shtml",
+          "quote": "Now to what these comparisons refer, He on the same occasion sufficiently explained, when he said, So likewise whosoever he be of you that forsaketh not all that he hath, he cannot be my disciple. The cost therefore of building the tower, and the strength of the ten thousand against the king who has twenty thousand, mean nothing else than that each one should forsake all that he hath.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-14-35-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -7859,6 +8007,80 @@
           "G1063"
         ]
       }
+    },
+    {
+      "id": "luke-16-13-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Luke 16:13",
+      "strength": "commonly held",
+      "short": "The two masters are named: God and money",
+      "about": "Jesus begins with a servant who cannot serve two masters, and does not yet say who they are. The last sentence explains the first: the two masters are God and money. In between He gives the reason: the servant will hate one and love the other, or be devoted to one and despise the other.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Luke 16:13",
+        "words": "God and money",
+        "means": "the two masters meant in the first sentence"
+      },
+      "evidence": "E. W. Bullinger puts the verse under Hermeneia, or interpretation: the last clause interprets the first, showing that the two masters meant are God and Mammon, with the reason given between. Matthew Henry says the masters’ commands are as inconsistent as those of God and mammon, and that the matter is laid plainly before us in the last words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 16:13",
+          "at": "Hermeneia; or, Interpretation, pp. 402-403",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/402/mode/1up",
+          "quote": "Here the last clause interprets the first. ... showing that the two masters meant are God and Mammon; while, in B and B, the two-fold reason is given",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 16:13",
+          "quote": "No servant can serve two masters, whose commands are so inconsistent as those of God and mammon are. ... The matter is here laid plainly before us: Ye cannot serve God and mammon. So divided are their interests that their services can never be compounded.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-16-17-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Luke 16:17",
+      "strength": "some interpreters",
+      "short": "“Drop out” of the Law may mean to go unfulfilled",
+      "about": "Luke’s Greek word here usually means to fall. Said of a stroke of the Law, it may mean to go unfulfilled or be of no effect, as the LORD let none of Samuel’s words “fall to the ground” (1 Samuel 3:19). Heaven and earth would sooner pass away than the least word of God go unfulfilled.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "of one word, by foreign usage",
+        "ref": "Luke 16:17",
+        "words": "drop out",
+        "means": "not be fulfilled, or be of no effect"
+      },
+      "refs": [
+        "1 Samuel 3:19"
+      ],
+      "original": {
+        "note": "In Luke’s Greek the verb is piptein, to fall. The Hebrew verb for to fall is likewise used both of falling and of not being fulfilled.",
+        "strong": [
+          "G4098"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Catachresis, or incongruity: piptein, to fall or fail, is used for not to be fulfilled, or to be of no effect, and the Hebrew naphal has both meanings. He gives the sense: it is easier for heaven and earth to pass away than for one of the little crowns on the letters to fall, or for the minutest word of God not to be fulfilled.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 16:17",
+          "at": "Catachresis; or, Incongruity, p. 678",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/678/mode/1up",
+          "quote": "to fall or fail, is used for not to be fulfilled, or to be of no effect ... The Hebrew נָפַל (naphal) has both meanings. ... The meaning of the passage is that it is easier for heaven and earth to pass away, than for one of these Taagim, or little crowns to fall, or for the minutest word of God not to be fulfilled.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The word can also be taken in its own sense, of a stroke of the pen dropping out of what is written in the Law."
     },
     {
       "id": "luke-16-19-contrast",

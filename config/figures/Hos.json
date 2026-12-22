@@ -280,6 +280,40 @@
       ]
     },
     {
+      "id": "hosea-1-4-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Hosea 1:4",
+      "strength": "some interpreters",
+      "short": "Jezreel, not Israel: may be a word of contempt",
+      "about": "God has Hosea name his son Jezreel, a name that sounds much like Israel. It can be heard as a word of contempt for the kingdom of that day: on this reading the people had, by their own unfaithfulness, fallen from the honor of the name Israel, and so they are called by the name Jezreel instead.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Hosea 1:4",
+        "words": "Name him Jezreel",
+        "means": "on this reading, the kingdom of that day had fallen from the honor of the name Israel"
+      },
+      "original": {
+        "note": "In Hebrew the two names sound much alike: Yizre'el, Jezreel, and Yisra'el, Israel.",
+        "strong": [
+          "H3157",
+          "H3478"
+        ]
+      },
+      "evidence": "John Calvin points out how near the names Jezreel and Israel are. He says that the people had by their own treachery fallen from that honor and lost their first name, and that God then, by way of contempt, calls them Jezreelites and not Israelites.",
+      "limit": "The verse itself gives a reason for the name: the bloodshed at Jezreel, for which God would punish the house of Jehu. The note adds only how the name can sound beside the name Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 1:4",
+          "quote": "There is, as we see, much affinity between the names Jezreel and Israel. ... the people had, by their own perfidy, fallen from that honour, and lost their first name. God then, by way of contempt, calls them Jezreelites, and not Israelites.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-1-5-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -2081,6 +2115,46 @@
       ]
     },
     {
+      "id": "hosea-5-2-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Hosea 5:2",
+      "strength": "commonly held",
+      "short": "“Slaughter”: may be scorn for false sacrifice",
+      "about": "These words can be read of the sacrifices the rebels offered. The verse does not call them sacrifices, but says the rebels “are deep in slaughter.” On this reading the word is one of scorn: false worship is no true sacrifice, only butchery.",
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Hosea 5:2",
+        "words": "slaughter",
+        "means": "their sacrifices, scorned as mere butchery because the worship was false"
+      },
+      "original": {
+        "note": "In Hebrew the word comes from shachat, which can mean to kill or to sacrifice.",
+        "strong": [
+          "H7819"
+        ]
+      },
+      "evidence": "John Calvin says the prophet, in contempt and in scorn, calls their sacrificing by the word for killing, as though one should call the temple the shambles. A. R. Fausset (Jamieson, Fausset and Brown) says he does not speak of sacrificing, because their so-called sacrifices were butcheries, with nothing sacred about them, being to idols and not to the holy God.",
+      "limit": "The Hebrew is hard, and scholars differ: the words can also be taken of the killing of people. The note follows the reading that takes them of sacrifices.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 5:2",
+          "quote": "The verb שחט, shecheth, means, to kill, to sacrifice ... But though the Prophet spake of sacrifices, he no doubt called sacrificing, in contempt, killing: as though one should call the temple, the shambles ... they sacrificed not according to God’s command ... Hence it is, that in contempt and in scorn he calls their sacrificing, killing, or cutting the throat",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hosea 5:2",
+          "quote": "to . . . slaughter--He does not say \"to sacrifice,\" for their so-called sacrifices were butcheries rather than sacrifices; there was nothing sacred about them, being to idols instead of to the holy God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-5-3-redundancy",
       "kind": "figure",
       "form": "redundancy",
@@ -3114,6 +3188,42 @@
           "on": "Hosea 7:8",
           "quote": "Burned on one side, and dough on the other, and so good for nothing on either; always in one extreme or the other. An apt image of a character that is all inconsistency. Such were the ten tribes of the prophet's day; worshippers of Jehovah in profession, but adopting all the idolatries of the neighbouring nations",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-7-8-interpretation",
+      "kind": "figure",
+      "form": "interpretation",
+      "ref": "Hosea 7:8-9",
+      "strength": "commonly held",
+      "short": "The unturned cake, explained by the next verse",
+      "about": "“Ephraim is an unturned cake,” says verse 8, and verse 9 tells at once what is meant: “Foreigners consume his strength, but he does not notice.” The picture can be taken this way: as fire burns up a cake left unturned, so the nations have eaten away the strength of Israel.",
+      "figure": {
+        "name": "Hermeneia, or interpretation",
+        "ref": "Hosea 7:9",
+        "words": "Foreigners consume his strength",
+        "means": "the meaning of the unturned cake: foreigners have eaten away the strength of Israel"
+      },
+      "evidence": "E. W. Bullinger, under Hermeneia, or Interpretation, says verse 9 is the interpretation of verse 8. C. F. Keil (Keil and Delitzsch) says the figure of the cake is explained by verse 9: as the fire burns an ash-cake left unturned, so foreigners have consumed Israel's strength, partly by wars and partly by the heathen ways that came in with them.",
+      "limit": "The note keeps to how verse 9 explains the cake, and does not take up other readings of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hosea 7:8-9",
+          "at": "Hermeneia; or, Interpretation, p. 402",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/402/mode/1up",
+          "quote": "Here verse 9 is the interpretation of verse 8.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 7:8",
+          "quote": "Israel had thereby become a cake not turned. ... The meaning of this figure is explained by Hos 7:9 . As the fire will burn an ash-cake when it is left unturned, so have foreigners consumed the strength of Israel, partly by devastating wars, and partly by the heathenish nature which has penetrated into Israel in their train.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

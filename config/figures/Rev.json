@@ -248,6 +248,39 @@
       ]
     },
     {
+      "id": "revelation-1-12-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Revelation 1:12",
+      "strength": "some interpreters",
+      "short": "“To see the voice”: seeing what is heard",
+      "about": "John hears a voice behind him and turns “to see the voice”. A voice is heard, not seen, so “see” can be read as a word used in an unusual way, joined to what only the ear can take in. John turns to see the One who is speaking.",
+      "refs": [
+        "Revelation 1:10"
+      ],
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "Of two words, where the meanings are different",
+        "ref": "Revelation 1:12",
+        "words": "see the voice",
+        "means": "seeing is joined to a voice, which cannot be seen but only heard"
+      },
+      "evidence": "E. W. Bullinger, under Catachresis, of two words where the meanings are different, says seeing is joined here with what is invisible and only heard. He adds that “voice” is also put, by metonymy, for the person speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 1:12",
+          "at": "Catachresis; or, Incongruity: ii. Of two words, where the meanings are different, p. 677",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/677/mode/1up",
+          "quote": "Here “voice” is put by Metonymy ... for the person speaking. Apart from this, there is a Catachresis; seeing being joined with that which is invisible and only heard.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "“The voice” can also be read as standing for the One who is speaking. Then “see” keeps its usual sense."
+    },
+    {
       "id": "revelation-1-12-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -883,6 +916,38 @@
           "on": "Revelation 3:18",
           "quote": "There is, perhaps, a touch of irony here. How could the poor and naked buy? But the irony has no sting, for the counsel but recalled the invitation of the prophet to buy “without money and without price”",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-3-19-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Revelation 3:19",
+      "strength": "some interpreters",
+      "short": "“I” is first in the Greek: Jesus Himself rebukes",
+      "about": "Jesus says that He rebukes and disciplines those He loves. In John's Greek the word “I” stands first in the sentence, before the words about those He loves. This can be read as stress on Jesus Himself, whose dealings with all whom He loves are altogether unlike man's.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Revelation 3:19",
+        "words": "I rebuke",
+        "means": "the Greek puts “I” first in the sentence, for stress: it is Jesus who rebukes all whom He loves"
+      },
+      "original": {
+        "note": "In John's Greek the sentence opens with egō, “I”, and only then comes to those He loves. The English opens with “Those I love” instead.",
+        "strong": [
+          "G1473"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the “I” in the Greek stands first in the sentence emphatically, and explains it of Christ’s dealings, so altogether unlike man’s: in the case of all whom He loves, He rebukes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 3:19",
+          "quote": "I rebuke--The \"I\" in the Greek stands first in the sentence emphatically. I in My dealings, so altogether unlike man's, in the case of all whom I love, rebuke.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

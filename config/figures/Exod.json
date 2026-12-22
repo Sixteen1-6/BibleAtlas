@@ -1161,6 +1161,51 @@
       ]
     },
     {
+      "id": "exodus-5-2-contempt",
+      "kind": "figure",
+      "form": "contempt",
+      "ref": "Exodus 5:2",
+      "strength": "widely agreed",
+      "short": "“Who is the LORD”: Pharaoh's scorn for God",
+      "about": "Moses and Aaron bring Pharaoh the LORD's command, and he answers with a question full of scorn: who is this God, that a king should obey Him? The LORD Himself will answer it. When He stretches out His hand against Egypt, “the Egyptians will know that I am the LORD” (Exodus 7:5).",
+      "refs": [
+        "Exodus 5:1",
+        "Exodus 7:5"
+      ],
+      "figure": {
+        "name": "Exouthenismos, or contempt",
+        "ref": "Exodus 5:2",
+        "words": "Who is the LORD",
+        "means": "scorn for the God of Israel, as one whom Pharaoh need not obey"
+      },
+      "evidence": "Matthew Henry says Pharaoh speaks scornfully of the God of Israel, neither valuing nor fearing Him, and thinks it below him to obey. John Calvin says he wantonly scorns God and in mockery bandies back the name. Robert Jamieson (Jamieson, Fausset and Brown) says he judged this God by the misery of His worshippers, ranked Him low among the gods, and refused in a tone of insolence.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 5:1-2",
+          "quote": "How scornfully he speaks of the God of Israel: \"Who is Jehovah? I neither know him nor care for him, neither value him nor fear him:\" ... Shall I, that rule the Israel of God, obey the God of Israel? No, it is below me; I scorn to answer his summons.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 5:2",
+          "quote": "It is scarcely credible that there should be such madness in a mortal as, by thus wantonly scorning God, to fly, as it were, in the face of heaven! ... For his mockery, in scornfully bandying back the name of Jehovah, must be referred to the words of Moses",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 5:2",
+          "quote": "Pharaoh estimated the character and power of this God by the abject and miserable condition of the worshippers and concluded that He held as low a rank among the gods as His people did in the nation. ... in a tone of insolence, or perhaps profanity, rejected the request for the release of the Hebrew slaves.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Pharaoh also says that he does not know the LORD, and the name may have been new to him, so his words may be in part a plain question."
+    },
+    {
       "id": "exodus-5-3-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4940,6 +4985,33 @@
       ]
     },
     {
+      "id": "exodus-18-23-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Exodus 18:23",
+      "strength": "some interpreters",
+      "short": "“God so directs you”: Jethro may correct himself",
+      "about": "Jethro has told Moses how to share the work of judging, and now he adds a condition: God must direct it too. The words can be read as Jethro correcting himself. Read so, his advice is not taken back but limited: it is to be followed only if God approves, and must take nothing from God's authority.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Exodus 18:23",
+        "words": "God so directs you",
+        "means": "a limit he sets on his own advice: follow it only if God approves"
+      },
+      "evidence": "John Calvin says the words about God's command may be taken with the start of the verse, as if Jethro corrected himself and did not wish his counsel to be obeyed unless God approved. He adds that Jethro would have nothing granted to him that took away from God's supreme authority.",
+      "limit": "The words can also be read more widely: the lighter load will help Moses if he follows God's commands in all things.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 18:23",
+          "quote": "“and God command thee so,” may be taken in connection with the beginning of the verse, as if, in self-correction, Jethro made the limitation, that he did not wish his counsel to be obeyed, unless God should approve of it. Others extend it more widely ... Jethro declares that he would have nothing conceded to him, which should derogate from God’s supreme authority",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-19-6-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -5624,6 +5696,48 @@
           "on": "Exodus 20:16",
           "quote": "inasmuch as עד, gned, properly means a witness, it may be literally translated, “Thou shalt not answer a false witness against thy neighbor,” but then the particle as must be supplied.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-18-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Exodus 20:18",
+      "strength": "commonly held",
+      "short": "Thunder is seen: a word for sight used of sound",
+      "about": "Thunder is heard, not seen, yet the verse says the people witnessed it, with a word for seeing. A word for one sense is put in place of another, seeing for hearing. So what they heard at Sinai is told together with what they saw, the lightning and the smoking mountain.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "ref": "Exodus 20:18",
+        "words": "witnessed the thunder",
+        "means": "heard it: a word for seeing is used of a sound"
+      },
+      "original": {
+        "note": "In Hebrew the verb is raah, to see: the people “saw” the thunder.",
+        "strong": [
+          "H7200"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Catachresis, or incongruity, of two words where the meanings are different: seeing is joined to what was only heard. Matthew Poole says that they saw the thunderings means that they heard them, since one sense is often put for another.",
+      "limit": "The wording can also be explained as one verb made to go with two different things, what is seen and what is heard.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 20:18",
+          "at": "Catachresis: Of two words, where the meanings are different, p. 677",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/677/mode/1up",
+          "quote": "“And all the people saw the thunderings.” Here seeing is joined to what was only heard. But see under Zeugma, by which one verb is made to go with two different nouns.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 20:18",
+          "quote": "Saw the thunderings, i.e. heard them. One sense is oft put for another",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/20.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -8015,6 +8129,36 @@
       ]
     },
     {
+      "id": "exodus-34-9-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Exodus 34:9",
+      "strength": "some interpreters",
+      "short": "“Our iniquity”: Moses may count himself in",
+      "about": "Moses calls Israel a stiff-necked people, yet he asks the LORD to forgive “our iniquity and sin.” The word “our” can be read as taking in Moses himself: he speaks before God as one of the nation. He pleads for their pardon after the golden calf as a man who belongs to them.",
+      "refs": [
+        "Exodus 32:1"
+      ],
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Exodus 34:9",
+        "words": "our iniquity and sin",
+        "means": "the nation's sin, with Moses counting himself as one of the nation"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that in this prayer for the nation Moses spoke collectively, including himself in the nation in the presence of God, and that the reason he gave pointed to the corruption that had broken out in the worship of the golden calf.",
+      "limit": "The words do not say that Moses took part in making the golden calf. He was still on the mountain when the people asked for it (Exodus 32:1).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 34:9",
+          "quote": "he repeated his former intercession on behalf of the nation ... \"For it is a stiff-necked people; therefore forgive our iniquity and our sin, and make us the inheritance.\" Moses spoke collectively, including himself in the nation in the presence of God. The reason which he assigned pointed to the deep root of corruption that had broken out in the worship of the golden calf",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-34-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -8242,6 +8386,33 @@
         }
       ],
       "limit": "The words can also be read simply as a command: those with skill are to come and make what the LORD has commanded."
+    },
+    {
+      "id": "exodus-36-2-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Exodus 36:2",
+      "strength": "some interpreters",
+      "short": "Skilled men, but by the LORD's gift",
+      "about": "The verse first calls the craftsmen skilled, then adds that the LORD had gifted them. The added words can be read as correcting the first, so that the skill is seen as given to the men by God. Read this way, the verse honors the grace of God in their skill.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Exodus 36:2",
+        "words": "whom the LORD had gifted",
+        "means": "the skill just spoken of was given to them from above"
+      },
+      "evidence": "John Calvin says Moses first speaks of the workmen as skillful and then, by way of correction, adds that their understanding was given them from above. He says Moses has reason for so often exalting the grace of God's Spirit in the workmen's skill.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 36:2",
+          "quote": "It is not without reason that Moses so often exalts the grace of God’s Spirit in the ingenuity and artistic skill of the workmen. In the first place he speaks of them as skillful architects, and then, by way of correction, adds that they were furnished from above with such intelligence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The first words are not taken back: the men are still called skilled, and the verse only adds who gave them their skill."
     },
     {
       "id": "exodus-36-8-type",

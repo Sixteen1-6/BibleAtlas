@@ -57,6 +57,43 @@
       ]
     },
     {
+      "id": "romans-1-3-transposition",
+      "kind": "figure",
+      "form": "transposition",
+      "ref": "Romans 1:3-4",
+      "strength": "some interpreters",
+      "short": "“Jesus Christ our Lord” is held back to the end",
+      "about": "In verse 3 Paul speaks of God's Son without giving His name there. He tells first of His descent from David and His resurrection, and only then says “Jesus Christ our Lord.” The name belongs in sense with “His Son.” Held in suspense to the very end, it can be read as the words Paul stresses.",
+      "figure": {
+        "name": "Hyperbaton, or transposition",
+        "ref": "Romans 1:4",
+        "words": "Jesus Christ our Lord",
+        "means": "the name that belongs with “His Son” in verse 3, kept for the end to give it emphasis"
+      },
+      "original": {
+        "note": "In Paul's Greek the words Iēsou Christou tou kuriou hēmōn (“Jesus Christ our Lord”) stand last, after the resurrection from the dead, though they go in sense with huiou (“Son”) back in verse 3.",
+        "strong": [
+          "G5207",
+          "G2424",
+          "G5547",
+          "G2962"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Hyperbaton, or Transposition, says these words in sense follow the words “His Son,” but are held back in suspense to the very end of the clause, and that the A.V. (the King James Version) entirely loses the emphasis this gives.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 1:3",
+          "at": "Hyperbaton; or, Transposition, p. 695",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/695/mode/1up",
+          "quote": "Here, the A.V. ... entirely loses the emphasis of the Hyperbaton, by which the words “Jesus Christ our Lord” in sense follow the words “His Son,” but are held back in suspense to the very end of the clause.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-1-5-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -391,6 +428,69 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/832/mode/1up",
           "quote": "“ Spirit ” was used in various combinations by the Hebrews to denote the greatest degree of any mental quality. ... “Whom I serve with my spirit”: i.e., with the most fervent zeal.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-1-11-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Romans 1:11",
+      "strength": "some interpreters",
+      "short": "“To strengthen you” may soften what Paul has said",
+      "about": "Paul longs to give the believers at Rome some spiritual gift. The words that follow, “to strengthen you,” can be read as softening this. On this reading he does not mean that they still have to be taught the first lessons of the faith, but that he wants to help them further on.",
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Romans 1:11",
+        "words": "to strengthen you",
+        "means": "not teaching them from the beginning, but giving further help to people already taught in Christ"
+      },
+      "evidence": "John Calvin says Paul here modifies what he had said of imparting, lest he should seem to think them people still to be taught the first elements of religion, and that he wished to lend his aid so that those who had already made progress might be further assisted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 1:11",
+          "quote": "He modifies what he had said of imparting, lest he should seem to regard them such as were yet to be instructed in the first elements of religion, as though they were not hitherto rightly taught in Christ. He then says, that he wished so to lend his aid to them, that they who had for the most part made a proficiency, might be further assisted",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Paul does not take back what he said: he still longs to give them a spiritual gift. “To strengthen you” can also be read simply as the purpose of that gift."
+    },
+    {
+      "id": "romans-1-12-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Romans 1:12",
+      "strength": "commonly held",
+      "short": "Paul corrects himself: he hopes to gain from them",
+      "about": "Paul has just said he wants to give the believers at Rome a spiritual gift. At once he puts it another way, so that he does not seem to be the only one who gives and they the only ones who receive. He and they will help each other, for he hopes to gain from their faith too.",
+      "refs": [
+        "Romans 1:11"
+      ],
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Romans 1:12",
+        "words": "you and I may be mutually encouraged",
+        "means": "not Paul only giving and they only receiving, but each helping the other"
+      },
+      "evidence": "W. Sanday (Ellicott's Commentary) says Paul hastily draws back and corrects himself, not wishing to imply that he alone imparts and they only receive. John Calvin says Paul, not satisfied with his modest statement, qualifies it and shows that he wished to learn from them also, so that they might mutually benefit one another.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Romans 1:12",
+          "quote": "He is anxious to see them, that he may impart to them some spiritual gift. But no! He hastily draws back and corrects himself. He does not wish it to be implied that it is for him only to impart, and for them only to receive. ... his real meaning was that they should receive mutual comfort and edification.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 1:12",
+          "quote": "Being not satisfied with this modest statement, he qualifies it, and shows, that he did not so occupy the place of a teacher, but that he wished to learn also from them; as though he said, “I desire so to confirm you according to the measure of grace conferred on me, that your example may also add courage ... to my faith, and that we may thus mutually benefit one another.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2270,6 +2370,36 @@
           "on": "Romans 3:8",
           "quote": "Some such phrase as “Why should we say” must be supplied; “why” from the previous clause, “say” from that which follows. Or “(Why should we) not (do evil), as some persons slanderously affirm that we say, Let us do evil,” &c. The latter, perhaps, is best",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-9-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Romans 3:9",
+      "strength": "some interpreters",
+      "short": "Paul may be counting himself among the Jews",
+      "about": "When Paul told of the Jews' privileges he said “they” (Romans 3:2). Now, when he says they are no better than others, he says “we.” As a Jew himself, he can be read as standing with them here, so as not to give offense. Jews and Greeks alike are all under sin.",
+      "refs": [
+        "Romans 3:2"
+      ],
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Romans 3:9",
+        "words": "Are we any better?",
+        "means": "Paul puts himself among the Jews when he says they are no better than others, so as not to give offense"
+      },
+      "evidence": "John Calvin calls this a holy contrivance: when Paul ascribes pre-eminence to the Jews he speaks in the third person, but when he strips them of all things he puts himself among them, to avoid giving offense.",
+      "limit": "The question can also be read as coming from a Jew who objects to Paul's teaching, and then the “we” is his.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 3:9",
+          "quote": "Now mark the holy contrivance (sanctum artificium) which he adopts; for when he ascribes pre-eminency to them, he speaks in the third person; but when he strips them of all things, he puts himself among them, that he might avoid giving offense.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5994,6 +6124,57 @@
       ]
     },
     {
+      "id": "romans-7-23-incongruity",
+      "kind": "figure",
+      "form": "incongruity",
+      "ref": "Romans 7:23",
+      "strength": "widely agreed",
+      "short": "“Another law” means the ruling power of sin",
+      "about": "Paul says he sees “another law” at work in his body. A law is usually a rule given by someone with the right to command. Here the word is used in an unusual sense, for the power of sin and its evil desires, because sin rules in him with the force of a law.",
+      "figure": {
+        "name": "Catachresis, or incongruity",
+        "part": "Of two words, where the meanings are remotely akin",
+        "ref": "Romans 7:23",
+        "words": "another law",
+        "means": "the power of sin and its evil desires, which rule in him with the force of a law"
+      },
+      "evidence": "E. W. Bullinger, under Catachresis, says Paul calls sin “law” for the authority with which it rules. Joseph Benson says evil inclinations are so strong they may fitly be called another law. David Brown (Jamieson, Fausset and Brown) says “law” means an inward principle with the regularity of a law. John Calvin says the law of the members is lust, and only God's law is properly so called.",
+      "limit": "Sin is not a rightful law. The word speaks of the power sin has, not of any right to rule.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 7:23",
+          "at": "Catachresis; or, Incongruity: of two words, where the meanings are remotely akin, p. 676",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/676/mode/1up",
+          "quote": "He means that he sees sin: which, through the authority with which it rules his members, he calls, by Catachresis, “law.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 7:23",
+          "quote": "Another commanding, constraining power of evil inclinations and fleshly appetites, whose influence is so strong and constant, that it may be fitly called another law",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 7:23",
+          "quote": "the word \"law\" means an inward principle of action, good or evil, operating with the fixedness and regularity of a law. The apostle found two such laws within him; the one \"the law of sin in his members,\" ... that is, the sinful principle in the regenerate",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 7:21-23",
+          "quote": "The first is the law of God, which alone is properly so called ... he gives this name to that dominion which iniquity exercises over a man ... for the laws even of tyrants, however iniquitous they may be, are called laws, though not properly. To correspond with this law of sin he makes the law of the members, that is, the lust which is in the members",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-7-24-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -7525,6 +7706,35 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/224/mode/1up",
           "quote": "Here the figure is used to impress us with the wonderful possessions and privileges of Israel, “Who are Israelites; to whom pertaineth the adoption ... and the glory ... and the covenants ... and the giving of the Law, and the service of God ... and the promises.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-9-6-correction",
+      "kind": "figure",
+      "form": "correction",
+      "ref": "Romans 9:6",
+      "strength": "some interpreters",
+      "short": "Paul may be restraining his grief for Israel",
+      "about": "Paul has just told of his “deep sorrow and unceasing anguish” for his own people, Israel. With these words he can be read as qualifying what he has said, to hold his grief within bounds. He mourns for his people, but he does not mean that God's promise to Abraham has failed.",
+      "refs": [
+        "Romans 9:2-3"
+      ],
+      "figure": {
+        "name": "Epanorthosis, or correction",
+        "ref": "Romans 9:6",
+        "words": "It is not as though God’s word has failed",
+        "means": "his grief for Israel does not mean that God's promise to Abraham is void"
+      },
+      "evidence": "John Calvin says Paul had been carried away by the ardour of his wish, but now adds what may be viewed as somewhat qualifying what he had said, as though to restrain immoderate grief: his sorrow does not come from thinking God's promise to Abraham void.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 9:6",
+          "quote": "Paul had been carried away by the ardour of his wish ... he adds what may be viewed as somewhat qualifying what he had said, as though he would restrain immoderate grief. ... “That I deplore the destruction of my nation is not because I think the promise, given formerly by God to Abraham, is now void or abolished.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -11324,6 +11534,35 @@
         }
       ],
       "limit": "This is one reading of the phrase. The words can also be taken plainly, of the whole measure of Christ's blessing."
+    },
+    {
+      "id": "romans-16-2-inclusion",
+      "kind": "figure",
+      "form": "inclusion",
+      "ref": "Romans 16:2",
+      "strength": "some interpreters",
+      "short": "Paul counts himself among those Phoebe helped",
+      "about": "Paul asks the Romans to help Phoebe because she has helped many people, and he counts himself among them: “including me.” This can be read as a further appeal, to make his readers more willing to help her in her own need.",
+      "figure": {
+        "name": "Association, or inclusion",
+        "ref": "Romans 16:2",
+        "words": "including me",
+        "means": "Paul numbers himself among the many people whom Phoebe had helped"
+      },
+      "evidence": "John Calvin says courtesy requires that one naturally disposed to kindness should not be forsaken when in need of aid, and that Paul, to incline the Romans' minds the more, numbers himself among those whom Phoebe had assisted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 16:2",
+          "quote": "it is what courtesy requires, that he who is naturally disposed to kindness should not be forsaken when in need of aid, and to incline their minds the more, he numbers himself among those whom she had assisted.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Romans 16:1"
+      ]
     },
     {
       "id": "romans-16-3-metonymy",
