@@ -9,6 +9,7 @@ W = os.path.dirname(HERE)
 sys.path.insert(0, f'{W}/fig')
 import figpost
 NUM, parts, title, first, out, dest = sys.argv[1], sys.argv[2].split(','), *sys.argv[3:7]
+extra = f' {sys.argv[7]}' if len(sys.argv) > 7 else ''  # a sentence on leads from other hand-offs, or on what the notes rest on
 C = collections.Counter
 J = '/root/.claude/projects/-home-claude/8f2fa849-c61c-5244-bf9c-beef3d451f62/subagents/workflows'
 NAME = {'bullinger-fos': 'Bullinger', 'barnes': "Barnes' Notes", 'jfb': 'Jamieson, Fausset and Brown', 'keil-delitzsch': 'Keil and Delitzsch',
@@ -75,7 +76,7 @@ For the Layers thread, which owns `config/figures/` and `config/figure-forms.jso
 ## How it was checked
 
 1. First pass: {why}. They are listed with the reader's reason in `set-aside.json`, so they can be looked at again.
-2. A writer for each batch of 8 read the other {read} against the BSB verse, checked the quote, looked for more writers, and drafted {drafted} notes. The rest were dropped with a reason: the figure is not in the BSB's words, the writer names the verse only in passing, or a live note already says it.
+2. A writer for each batch of 8 read the other {read} against the BSB verse, checked the quote, looked for more writers, and drafted {drafted} notes. The rest were dropped with a reason: the figure is not in the BSB's words, the writer names the verse only in passing, or a live note already says it.{extra}
 3. A skeptic for each batch re-read every quote in its source, every claim against the quotes, the BSB words in the `figure` field and the strength against the writer count: {kept} kept ({kept - same} corrected, {same} unchanged), {drafted - kept} dropped.
 4. The third reader was skipped, as for the hand-offs before, because Layers re-reads every note before merging.
 5. Assembly (`assemble_every.py`): {tot('dropped_cites')} cites dropped, {tot('held')} notes held, {tot('needs_writer')} left without a writer, {tot('duplicates')} duplicates of a live or earlier note skipped, {tot('renamed')} renamed because the id was taken{od}. Details are in `report.json`.
