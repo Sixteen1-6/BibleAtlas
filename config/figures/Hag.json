@@ -1,6 +1,40 @@
 {
   "notes": [
     {
+      "id": "haggai-1-1-type",
+      "kind": "figure",
+      "form": "type",
+      "ref": "Haggai 1:1",
+      "strength": "some interpreters",
+      "short": "Governor and priest, read as a picture of Christ",
+      "about": "God's word comes to two leaders at once: Zerubbabel, the governor, of David's royal line, and Joshua, the high priest. Together they went on to rebuild the temple (verse 14). They can be read as pointing ahead to Christ, true King and true Priest, who raised the temple of His body.",
+      "figure": {
+        "name": "Type",
+        "ref": "Haggai 1:1",
+        "words": "Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest",
+        "means": "the leader from the royal line and the high priest, side by side, picturing Christ, who is both King and Priest"
+      },
+      "refs": [
+        "Haggai 1:14",
+        "Zechariah 3:8",
+        "Zechariah 6:11-13",
+        "Matthew 1:12",
+        "John 2:19-21"
+      ],
+      "evidence": "E. B. Pusey (Barnes' Notes) says Haggai addresses these two, one of the royal and one of the priestly line, as jointly responsible, and that together they are types of Christ, the true King and true priest, who by his resurrection raised again the true temple, his body.",
+      "limit": "Zechariah 3:8 calls Joshua and his companions a sign beside God's promise of the Branch, and Zechariah 6:11-13 crowns him and speaks of the Branch as a priest on a throne. The New Testament lists Zerubbabel among the ancestors of Jesus (Matthew 1:12) but does not itself call either man a type.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Haggai 1:1",
+          "quote": "Haggai addresses these two, the one of the royal, the other of the priestly, line, as jointly responsible for the negligence of the people; he addresses the people only through them. Together, they are types of Him, the true King and true priest, Christ Jesus, who by the resurrection raised again the true temple, His Body, after it had been destroyed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "haggai-1-9-opposite",
       "kind": "parallelism",
       "form": "opposite",
@@ -178,6 +212,52 @@
           "quote": "Hag 2:7 . -“I will shake all ( i.e. , people in all) nations",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "haggai-2-23-type",
+      "kind": "figure",
+      "form": "type",
+      "ref": "Haggai 2:23",
+      "strength": "widely agreed",
+      "short": "Zerubbabel, God's signet ring, points to Christ",
+      "about": "God calls Zerubbabel, governor of Judah and a son of David's house, His chosen servant, and promises to make him like His signet ring, kept close and highly prized. Many read him here as a type of Christ, who was born from his family line.",
+      "refs": [
+        "Haggai 2:21",
+        "Jeremiah 22:24",
+        "Matthew 1:12-13"
+      ],
+      "figure": {
+        "name": "Type",
+        "ref": "Haggai 2:23",
+        "words": "My servant, Zerubbabel son of Shealtiel",
+        "means": "Zerubbabel, chosen by God and prized like a signet ring, pointing ahead to Christ, his descendant, to whom the promise chiefly belongs"
+      },
+      "evidence": "Fausset (Jamieson, Fausset and Brown) names Zerubbabel the type and Messiah, his descendant, the Antitype, both prized by God as a signet ring is. Calvin says Zerubbabel was then a type of Christ, and that the promise, never fulfilled in his own person, applies to Christ. Benson calls him, as governor of Judah, the type of the Messiah, to whom these words chiefly belong.",
+      "limit": "Matthew 1:12-13 names Zerubbabel in the family line of Jesus, but the New Testament does not itself call him a type. The promise did honor Zerubbabel, but one writer says it was never fulfilled in his own person, and another that its words chiefly belong to the Messiah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Haggai 2:23",
+          "quote": "Being worn on the finger, it was an object of constant regard. In all which points of view the theocratic people, and their representative, Zerubbabel the type, and Messiah his descendant the Antitype, are regarded by God. ... Christ is the \"signet\" on God's hand: always in the Father's presence, ever pleasing in his sight.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Haggai 2:20-23",
+          "quote": "Since, then, Zerubbabel was at that time a type of Christ, God declares here that he would be to him as a signet — that is, that his dignity would be esteemed by him. ... But it is evident that this was never fulfilled in the person of Zerubbabel. It hence follows that it is to be applied to Christ.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Haggai 2:20-22",
+          "quote": "speak to Zerubbabel, governor of Judah The same title which is given to him chap. Hag 1:1 ; in which character he was the type of the Messiah, to whom the following words chiefly belong.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     }
