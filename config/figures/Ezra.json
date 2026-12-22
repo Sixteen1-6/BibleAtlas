@@ -145,6 +145,40 @@
       ]
     },
     {
+      "id": "ezra-4-9-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Ezra 4:9-11",
+      "strength": "some interpreters",
+      "short": "The senders are named, then the sentence restarts",
+      "about": "In the Aramaic the sentence opens with the senders: Rehum, Shimshai and a long list of peoples. Its verb waits until verse 11 and comes there in a new sentence, about the letter “they sent.” One reading is that so many were named to add weight to the charge against the Jews.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Ezra 4:11",
+        "words": "they sent",
+        "means": "the verb the list of names was waiting for, given only here, in a new sentence"
+      },
+      "original": {
+        "note": "In Aramaic verse 9 opens with edayin, “then,” and the names follow with no verb; shelachu, “they sent,” comes only in verse 11.",
+        "strong": [
+          "H0116",
+          "H7972"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb that belongs to “then” is lacking in verse 9 and follows in verse 11 as an anacoluthon, after the names in verses 9 and 10. He holds that the names all stood in the opening of the letter, to give weight to the accusation against the Jews.",
+      "limit": "This translation opens verse 9 with “From,” like the heading of a letter, so the break shows only in the Aramaic.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezra 4:9-11",
+          "quote": "The verb to אדין is wanting; this follows in Ezr 4:11 , but as an anacoluthon, after an enumeration of the names in Ezr 4:9 and Ezr 4:10 with שׁלחוּ. ... The names enumerated in Ezr 4:9 and Ezr 4:10 were undoubtedly all inserted in the superscription or preamble of the letter, to give weight to the accusation brought against the Jews.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ezra-4-10-words-left-out",
       "kind": "figure",
       "form": "words-left-out",

@@ -1,6 +1,103 @@
 {
   "notes": [
     {
+      "id": "revelation-1-3-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "Revelation 1:3",
+      "strength": "widely agreed",
+      "short": "A blessing on those who hear and obey",
+      "about": "John opens the book with a blessing on the one who reads it aloud and on those who hear and obey it. Reading and hearing are not enough by themselves: the blessing is for those who also keep what is written. Six more blessings follow later in the book.",
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "Revelation 1:3",
+        "words": "Blessed is",
+        "means": "a blessing pronounced on those who read, hear and keep the words of this book"
+      },
+      "refs": [
+        "Revelation 14:13",
+        "Revelation 16:15",
+        "Revelation 19:9",
+        "Revelation 20:6",
+        "Revelation 22:7",
+        "Revelation 22:14"
+      ],
+      "evidence": "E. W. Bullinger, under Benedictio, or Blessing, lists it first of the seven blessings in the Apocalypse. William Tong (Matthew Henry's Commentary): an apostolic benediction on those who duly regard this book; they must also keep it. Albert Barnes: a special blessing is pronounced on its reader. A. R. Fausset (Jamieson, Fausset and Brown): it attends him who reads or hears it so as to keep it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 1:3",
+          "at": "Benedictio; or, Blessing, pp. 919-920",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/919/mode/1up",
+          "quote": "The seven blessings in the Apocalypse. Rev 1:3 ; Rev 14:13 ; Rev 16:15 ; Rev 19:9 ; Rev 20:6 ; Rev 22:7 ; Rev 22:14 .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Revelation 1:3-8",
+          "quote": "We have here an apostolic benediction on those who should give a due regard to this divine revelation ... to all who either read or hear the words of the prophecy. ... It is not sufficient to our blessedness that we read and hear the scriptures, but we must keep the things that are written",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Revelation 1:3",
+          "quote": "The blessing which results from having in possession the revealed truth of God is not merely in reading it, or in hearing it: it results from the fact that the truth is properly regarded, and exerts a suitable influence over our lives. ... This is the only book in the Bible of which a special blessing is pronounced on him who reads it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Revelation 1:3",
+          "quote": "A special blessing attends him who reads or hears the apocalyptic \"prophecy\" with a view to keeping the things therein",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as a plain statement that such people are happy and highly favored. The verse does not spell out what the blessing will be."
+    },
+    {
+      "id": "revelation-1-4-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "Revelation 1:4",
+      "strength": "commonly held",
+      "short": "John greets the churches with a blessing",
+      "about": "John greets the seven churches by blessing them with grace and peace, as other letters of the apostles do. The blessing comes from God, from the seven Spirits and, in the next verse, from Jesus Christ. It can be read as given in the name of the whole Trinity, the seven Spirits being the Holy Spirit.",
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "Revelation 1:4",
+        "words": "Grace and peace to you",
+        "means": "the blessing John pronounces on the faithful in the seven churches"
+      },
+      "refs": [
+        "Revelation 1:5",
+        "Romans 1:7",
+        "1 Peter 1:2"
+      ],
+      "evidence": "William Tong (Matthew Henry's Commentary): John pronounces a blessing, grace and peace, on all the faithful in these churches; he blesses them in the name of God, of the whole Trinity, the Holy Spirit being called the seven spirits. Adam Clarke: a form of apostolical benediction often seen in the epistles before it; but he takes the seven spirits as seven angels, and not the Holy Spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Revelation 1:3-8",
+          "quote": "What the blessing is which he pronounces on all the faithful in these churches: Grace and peace, holiness and comfort. ... In whose name does the apostle bless the churches? In the name of God, of the whole Trinity; ... The Holy Spirit, called the seven spirits, not seven in number, nor in nature, but the infinite perfect Spirit of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Revelation 1:4",
+          "quote": "Grace be unto you - This form of apostolical benediction we have often seen in the preceding epistles. ... That seven Angels are here meant, and not the Holy Spirit, is most evident from the place, the number, and the tradition.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words are also a greeting, like those that open other letters of the apostles. Christians differ on the seven Spirits: some read them as the Holy Spirit, others as seven angels who stand before God's throne."
+    },
+    {
       "id": "revelation-1-5-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -228,6 +325,42 @@
           "on": "Exodus 28:1-5",
           "quote": "Four more, which were peculiar to the high priest, namely, the ephod, with the curious girdle of it, the breast-plate of judgment, the long robe ... These glorious garments were appointed ... That the priests might be types of Christ, who should offer himself without spot to God ... those holy garments signified the perfect purity that there is in the priesthood of Christ",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-1-16-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Revelation 1:16",
+      "strength": "some interpreters",
+      "short": "John may take up the picture afresh at “He held”",
+      "about": "John has been describing Christ's hair, eyes, feet and voice. In Greek he then goes on with “having”, which does not carry on that sentence. It can be read as John taking up the description again, however the sentence began, adding one separate stroke after another to the picture.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Revelation 1:16",
+        "words": "He held",
+        "means": "in Greek “having”: the description is taken up again, however the sentence was built"
+      },
+      "refs": [
+        "Revelation 1:14-15"
+      ],
+      "original": {
+        "note": "In Greek the verse goes on with “having” (echōn), where the English has “He held”.",
+        "strong": [
+          "G2192"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the Greek is “having”. In words he takes from another writer, he says that John takes up the description from time to time, irrespective of the construction, with separate strokes of the pencil.",
+      "limit": "The change of course is only in the Greek wording, which the English smooths. It takes nothing from what John saw.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 1:16",
+          "quote": "he had--Greek, \"having.\" John takes up the description from time to time, irrespective of the construction, with separate strokes of the pencil [ALFORD].",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4637,6 +4770,49 @@
           "on": "Revelation 22:18-19",
           "quote": "If any man shall add, there shall be added upon him plagues: if any man shall take away, from him shall be taken away blessings. Repayment in kind [talio].",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/revelation/22.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-22-21-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "Revelation 22:21",
+      "strength": "widely agreed",
+      "short": "The Bible's last verse is a blessing",
+      "about": "John closes the book with a blessing: that the grace of the Lord Jesus be with all the saints. The sacred writers often used it. With it the whole Bible ends, and it can be set beside the end of the Old Testament, whose last word is “curse”: the New Testament ends by blessing in the name of Jesus.",
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "Revelation 22:21",
+        "words": "The grace of the Lord Jesus",
+        "means": "the closing blessing, which asks for the grace of Christ to be with His people"
+      },
+      "refs": [
+        "Malachi 4:6"
+      ],
+      "evidence": "William Tong (Matthew Henry's Commentary): the apostolical benediction closes the whole, blessing God's people in the name of Christ. Albert Barnes: the usual benediction of the sacred writers. A. R. Fausset (Jamieson, Fausset and Brown): a closing benediction, Paul's mark in his Epistles, taken up by John; the Old Testament ended with a curse, the New ends with a blessing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Revelation 22:20-21",
+          "quote": "The apostolical benediction, which closes the whole: The grace of our Lord Jesus Christ be with you all, Amen. ... the Spirit of God teaches the apostle to bless his people in the name of Christ, and to beg from Christ a blessing for them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Revelation 22:21",
+          "quote": "The grace of our Lord Jesus Christ be with you all. Amen - The usual benediction of the sacred writers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Revelation 22:21",
+          "quote": "This closing benediction, Paul's mark in his Epistles, was after Paul's death taken up by John. The Old Testament ended with a \"curse\" in connection with the law; the New Testament ends with a blessing in union with the Lord Jesus.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

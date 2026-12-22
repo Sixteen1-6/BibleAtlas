@@ -215,6 +215,41 @@
       ]
     },
     {
+      "id": "1-john-1-1-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 John 1:1-3",
+      "strength": "some interpreters",
+      "short": "An opening broken off, then taken up again",
+      "about": "John begins with “That which was from the beginning” and what was heard, seen and touched. The sentence can be read as broken off by verse 2, which turns aside to the life that was revealed. Verse 3 takes it up again, repeating some of its words: “We proclaim to you what we have seen and heard.”",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 John 1:1",
+        "words": "That which was from the beginning",
+        "means": "the start of a sentence that is broken off by verse 2 and resumed in verse 3"
+      },
+      "original": {
+        "note": "In Greek, heorakamen (we have seen) and akekoamen (we have heard) stand in verse 1 and are repeated in verse 3, where apangellomen (we proclaim) follows them.",
+        "strong": [
+          "G3708",
+          "G0191",
+          "G0518"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the sentence begun in verse 1 is broken off by verse 2, which he calls parenthetic, and is resumed at verse 3 with the repetition of some words from verse 1.",
+      "limit": "The BSB rounds off verse 1 with “this is the Word of life”, so the break is plainer in the Greek than in its English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 1:1",
+          "quote": "The sentence begun in Jo1 1:1 is broken off by the parenthetic Jo1 1:2 , and is resumed at Jo1 1:3 with the repetition of some words from Jo1 1:1 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-1-3-regression",
       "kind": "figure",
       "form": "regression",
@@ -1276,6 +1311,45 @@
       ]
     },
     {
+      "id": "1-john-2-27-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 John 2:27",
+      "strength": "some interpreters",
+      "short": "Begins with “you”, then turns to “the anointing”",
+      "about": "The verse opens with “And as for you”, setting John's readers apart from those who would deceive them. In Greek the sentence can then be read as changing course: it goes on about the anointing, and only then comes back to “you do not need anyone to teach you.” So “you” stands out.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 John 2:27",
+        "words": "And as for you",
+        "means": "“you” is put first, but the sentence goes on about the anointing and takes “you” up again at “you do not need”"
+      },
+      "refs": [
+        "1 John 2:26"
+      ],
+      "original": {
+        "note": "In Greek the verse opens with kai humeis (and you), but the first main verb, menei (remains), belongs to chrisma (anointing). The main verb that goes with “you” is echete (you have), in “you do not need”.",
+        "strong": [
+          "G4771",
+          "G5545",
+          "G3306",
+          "G2192"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the Greek has “And you”, contrasting the believing readers with the seducers. The words stand prominent, the construction of the sentence that follows is altered, and no verb agrees with them until the words “need not”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:27",
+          "quote": "But--Greek, \"And you (contrasting the believing readers with the seducers; the words 'and you' stand prominent, the construction of the sentence following being altered, and no verb agreeing with 'and you' until 'need not') . . . the anointing,\" &c.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The Greek opens with only “and you.” The BSB's “And as for you” smooths the turn, so the change of course is plainer in the Greek than in the English."
+    },
+    {
       "id": "1-john-3-1-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -2147,6 +2221,33 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/103/mode/1up",
           "quote": "“And if we know that he hear us, whatsoever we ask [ according to his will ], we know that we have the petitions that we desired of him.” ... Here the words, “ according to His will ,” are to be supplied from the preceding verse.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-16-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "1 John 5:16",
+      "strength": "some interpreters",
+      "short": "A careful “I am not saying he should ask”",
+      "about": "John urges his readers to pray for a brother whose sin does not lead to death. Of the “sin that leads to death” he says only, “I am not saying he should ask regarding that sin.” This can be read as a delicate way of implying that it would not be proper to pray for such a sin to be forgiven.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "1 John 5:16",
+        "words": "I am not saying he should ask",
+        "means": "a delicate way of implying that it would not be proper to pray for the forgiveness of that sin"
+      },
+      "evidence": "Albert Barnes says it is implied in a most delicate way that it would not be proper to pray for the forgiveness of such a sin. He adds that John does not say a case would ever happen in which they would know certainly that it had been committed.",
+      "limit": "The words can also be taken plainly: John simply leaves that sin out of the prayer he has just urged. The verse does not name the sin, and it does not say that anyone would ever know for certain that it had been committed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 John 5:16",
+          "quote": "It is indeed implied in a most delicate way that it would not be proper to pray for the forgiveness of such a sin, but he does not say that a case would ever happen in which they would know certainly that the sin had been committed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

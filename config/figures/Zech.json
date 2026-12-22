@@ -1339,6 +1339,43 @@
       ]
     },
     {
+      "id": "zechariah-6-6-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Zechariah 6:6",
+      "strength": "some interpreters",
+      "short": "The sentence passes from a chariot to its horses",
+      "about": "The angel tells where the chariots go. In Hebrew he begins with the chariot that has the black horses, but the words that follow say the horses are going, not the chariot. The sentence changes course partway. It can be read as doing so because the meaning of the chariots lies in their horses.",
+      "figure": {
+        "name": "Anacoluthon",
+        "ref": "Zechariah 6:6",
+        "words": "is going",
+        "means": "in Hebrew this is said of the black horses, not of the chariot the sentence began with"
+      },
+      "refs": [
+        "Zechariah 6:2"
+      ],
+      "original": {
+        "note": "In Hebrew the verse starts from the chariot, as the one the black horses are in, and then says yotse'im, are going out, of the horses (susim).",
+        "strong": [
+          "H5483",
+          "H3318"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the construction in this verse breaks its sequence: the horses are made the subject of the going out, instead of the chariot with the black horses, because the significance of the chariots lay in the horses.",
+      "limit": "The change shows only in the Hebrew. The BSB smooths it, so that “the one with the black horses” is what goes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 6:6",
+          "quote": "The construction in Zac 6:6 is anakolouthic, the horses being made the subject in יצאים, instead of the chariot with black horses, because the significance of the chariots lay in the horses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-6-10-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1465,6 +1502,39 @@
       ]
     },
     {
+      "id": "zechariah-6-10-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Zechariah 6:10-11",
+      "strength": "some interpreters",
+      "short": "A command may break off, then be taken up again",
+      "about": "The LORD tells Zechariah to take something from the exiles. In Hebrew, before saying what, the sentence turns aside: he is to go that same day to Josiah's house. The next verse can be read as taking up the broken command and finishing it: “Take silver and gold.”",
+      "figure": {
+        "name": "Anacoluthon",
+        "ref": "Zechariah 6:10",
+        "words": "and go that same day",
+        "means": "these words can be read as breaking into the command to take, which the next verse takes up again, naming the silver and gold"
+      },
+      "original": {
+        "note": "In Hebrew verse 10 opens with laqoach, take, and names nothing to be taken. Verse 11 says take again, velaqachta, and there names the silver and gold.",
+        "strong": [
+          "H3947"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the first word for take has no object, that the sentence begun is interrupted by the words about going, and that the verb is resumed in verse 11, where the sentence is finished by bringing in the object. He calls this the simplest view.",
+      "limit": "“An offering” in verse 10 is supplied by the BSB, and with it the command can be read as whole. The Hebrew has no word there for what is to be taken.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 6:10-11",
+          "quote": "The object is wanting to the inf. absol. לקוח, which is used instead of the imperative; and the sentence which has been begun is interrupted by וּבאת וגו, so that the verb which stands at the head is resumed in the ולקחתּ of Zac 6:11 , and the sentence finished by the introduction of the object. This view is the simplest one.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zechariah-6-10-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1550,6 +1620,55 @@
           "source": "keil-delitzsch",
           "on": "Zechariah 6:12-15",
           "quote": "The crowning of Joshua the high priest with a royal crown, which did not properly belong to the high priest as such, as his headdress is neither called a crown ... nor formed part of the insignia of royal dignity and glory, had a typical significance. It pointed to a man who would sit upon his throne as both ruler and priest",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zechariah-6-12-working-out",
+      "kind": "figure",
+      "form": "working-out",
+      "ref": "Zechariah 6:12-13",
+      "strength": "widely agreed",
+      "short": "The promise to build is repeated and carried further",
+      "about": "The Branch, a name for the Messiah, will “build the temple of the LORD.” The next verse says so again and carries the promise further: He will be clothed in splendor, rule on His throne and be a priest there. The repeating is not empty; it gives weight to His work.",
+      "figure": {
+        "name": "Exergasia",
+        "ref": "Zechariah 6:13",
+        "words": "He will build the temple of the LORD",
+        "means": "the promise of verse 12 said again with emphasis, and then worked out in His splendor, His rule and His priesthood"
+      },
+      "evidence": "E. W. Bullinger prints both verses under Exergasia, or Working Out, and says the figure is enhanced here by its many ands. A. R. Fausset (Jamieson, Fausset and Brown) says the repeated clause gives emphasis to Messiah's work; E. B. Pusey (Barnes' Notes), that it shows a great thing is affirmed; C. F. Keil (Keil and Delitzsch), that it ties the work to the place He will occupy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zechariah 6:12-13",
+          "at": "Exergasia: or, Working Out, pp. 400-401",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/400/mode/1up",
+          "quote": "“Thus speaketh the Lord of hosts, saying: Behold, the man whose name is the BRANCH ... He shall build the temple of the Lord: Even He shall build the temple of the Lord: And He shall bear the glory, And shall sit and rule upon His throne; And He shall be a priest upon His throne: And the counsel of peace shall be between them.” Here, the figure is enhanced by Polysyndeton",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Zechariah 6:12-13",
+          "quote": "The repetition of the same clause ( Zac 6:13 ) gives emphasis to the statement as to Messiah's work.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Zechariah 6:13",
+          "quote": "The repetition shows that it is a great thing, which he affirms; \"and He,\" again emphatic, \"He,\" the same who shall build the temple of the Lord, \"He shall bear the glory.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zechariah 6:12-13",
+          "quote": "The repetition of this statement in Zac 6:13 is not useless, but serves, as the emphatic והוּא before this and the following sentence shows, to bring the work of the Tsemach into connection with the place He will occupy, in other words, to show the glory of the temple to be built.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

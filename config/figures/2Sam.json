@@ -1224,6 +1224,40 @@
       ]
     },
     {
+      "id": "2-samuel-6-21-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "2 Samuel 6:21",
+      "strength": "some interpreters",
+      "short": "David’s sentence may change course midway",
+      "about": "David answers Michal's scorn. In Hebrew he begins “before the LORD”, then adds that the LORD chose him over her father's house, which may humble her pride. That clause grows so long that the sentence can be read as leaving its opening behind and going on as if the clause were its first half.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "2 Samuel 6:21",
+        "words": "I will celebrate",
+        "means": "the sentence may go on here in a new way, as if the long clause before it had been its first half"
+      },
+      "original": {
+        "note": "In Hebrew the answer opens with “before the LORD” and has no verb there (“I was dancing” is supplied in English). After the long clause comes the verb, “I will celebrate”, with “and” joined to it, as if that clause were the first half of the sentence, and “before the LORD” is said again.",
+        "strong": [
+          "H6440",
+          "H7832"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the clause added to “before Jehovah” acquired, by its length, the power of the first half of the sentence, so that, strictly speaking, there is an anacoluthon. He adds that with the words about being chosen before her father David humbles the pride of the king’s daughter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 6:21",
+          "quote": "The copula vav before שׂהקתּי serves to introduce the apodosis, and may be explained in this way, that the relative clause appended to \"before Jehovah\" acquired the power of a protasis on account of its length; so that, strictly speaking, there is an anakolouthon ... With the words \"who chose me before thy father and all his house,\" David humbles the pride of the king's daughter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills in “I was dancing” and makes two whole sentences, so the turn is seen only in the Hebrew."
+    },
+    {
       "id": "2-samuel-7-1-first-last",
       "kind": "figure",
       "form": "first-last",
@@ -2195,6 +2229,43 @@
       ]
     },
     {
+      "id": "2-samuel-14-15-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "2 Samuel 14:15-17",
+      "strength": "commonly held",
+      "short": "Pleading for “me and my son”, she means Absalom",
+      "about": "The woman of Tekoa has just spoken of David's own banished son. Now, with high praise for the king, she pleads again for “me and my son”, as if that case were real. Yet she means Absalom, a hint at what it may not have been proper to say outright. David soon sees Joab's hand in it.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "2 Samuel 14:16",
+        "words": "me and my son",
+        "means": "her own plea, kept up as if it were real, while she means Absalom"
+      },
+      "refs": [
+        "2 Samuel 14:13",
+        "2 Samuel 14:18-19"
+      ],
+      "evidence": "Matthew Henry says she ends with high compliments to the king and, as if the case had been real, still pleads for herself and her son, yet meaning Absalom. Joseph Benson says she supposed David's case might be similar and so touch him in a tender part, though it was not proper to say so expressly, and thereby suggested that Israel's safety and comfort depended on Absalom's restoration.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Samuel 14:15-17",
+          "quote": "She concludes her address with high compliments to the king, and strong expressions of her assurance that he would do what was just and kind both in the one case and in the other ... for, as if the case had been real, still she pleads for herself and her son, yet meaning Absalom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Samuel 14:16",
+          "quote": "supposing that David's case might be similar, and therefore that this might touch him in a tender part, though it was not proper to say so expressly; and thereby suggesting, that the safety and comfort of the people of Israel depended on Absalom's restoration.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-14-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2354,6 +2425,36 @@
           "quote": "As if he had said, Thou art a wise man, fit to make observations on what is passing in Jerusalem, and to give me information thereof.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-16-2-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "2 Samuel 16:2",
+      "strength": "some interpreters",
+      "short": "“For the king’s household” may mean for the king",
+      "about": "David asks what the loaded donkeys are for. Ziba says they are for the king’s household, the young men and the weary. This can be read as the courtesy of giving to a great man: the gift is spoken of as for his people, as if not worthy of him, but it is meant for the king himself and so understood.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "2 Samuel 16:2",
+        "words": "for the king’s household",
+        "means": "said as if the gift were only for the king’s people, while it is meant for the king himself"
+      },
+      "refs": [
+        "2 Samuel 16:1"
+      ],
+      "evidence": "Adam Clarke says this is the Eastern way of speaking when anything is presented to a great man: it is said to be for the slaves of his servants, while it is intended for the sovereign himself and so understood. He calls it a high Eastern compliment, that the presents are not worthy of the king’s acceptance.",
+      "limit": "The words can also be taken just as they stand, as a plain account of who was to use each gift.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "2 Samuel 16:2",
+          "quote": "This is the Eastern method of speaking when any thing is presented to a great man: \"This and this is for the slaves of the servants of your majesty,\" when at the same time the presents are intended for the sovereign himself, and are so understood. It is a high Eastern compliment: These presents are not worthy of your acceptance; they are only fit for the slaves of your slaves.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

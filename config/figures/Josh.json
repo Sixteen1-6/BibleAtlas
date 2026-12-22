@@ -478,6 +478,32 @@
       ]
     },
     {
+      "id": "joshua-4-6-dialogismos",
+      "kind": "figure",
+      "form": "dialogismos",
+      "ref": "Joshua 4:6",
+      "strength": "some interpreters",
+      "short": "The children are given a question about the stones",
+      "about": "Joshua says the stones are to be a sign, and children of a later time are brought in to ask about them: “What do these stones mean to you?” That the children should stop to ask may show how much attention this memorial of the crossing deserves.",
+      "figure": {
+        "name": "Dialogismos, or dialogue",
+        "ref": "Joshua 4:6",
+        "words": "What do these stones mean to you?",
+        "means": "The children are brought in to ask, which may mark the stones as worth the greatest attention"
+      },
+      "evidence": "John Calvin says that when the children are introduced asking what the stones mean, it is intimated that this was a monument deserving of the greatest attention.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joshua 4:6",
+          "quote": "He intimates, accordingly, that it was a monument deserving of the greatest attention when he introduces the children asking, what mean these stones?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-4-18-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -562,6 +588,32 @@
           "source": "calvin",
           "on": "Joshua 4:19",
           "quote": "But the name of Gilgal is given to the first station by anticipation, for this new name was afterwards given to it by Joshua on the renewal of circumcision",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joshua-4-21-dialogismos",
+      "kind": "figure",
+      "form": "dialogismos",
+      "ref": "Joshua 4:21-22",
+      "strength": "some interpreters",
+      "short": "A question for the children, an answer for fathers",
+      "about": "At Gilgal Joshua gives both sides of a talk still to come. The children will ask, “What is the meaning of these stones?”, and their fathers are told what to answer: Israel crossed the Jordan on dry ground. In this way fathers may keep the memory of God's goodness alive among their children.",
+      "figure": {
+        "name": "Dialogismos, or dialogue",
+        "ref": "Joshua 4:21",
+        "words": "What is the meaning of these stones?",
+        "means": "The children of later days are brought in to ask, so that fathers can keep the memory of God's goodness alive among them"
+      },
+      "evidence": "John Calvin says Joshua showed the people how the stones would enable fathers to keep the memory of God's goodness alive among their children, and that he introduces the children asking about them, from which Calvin infers that the stones were set so as to draw notice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joshua 4:21-22",
+          "quote": "called the attention of the people to its use in enabling fathers to keep the memory of the divine goodness alive among their children. From his introducing the children asking, What mean these stones? we infer that they were arranged so as to attract the notice of spectators.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -1948,6 +2000,43 @@
         }
       ],
       "limit": "This is one reading. The verse itself does not say when the cities were assigned, and it can also be read as a plain record of what Manasseh was given."
+    },
+    {
+      "id": "joshua-17-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Joshua 17:11",
+      "strength": "some interpreters",
+      "short": "In Hebrew the list turns from towns to people",
+      "about": "The verse lists what Manasseh received. In Hebrew it first names Beth-shean and Ibleam as towns, then from Dor on it changes to the people living in each place. The writer may already have had in mind what comes next: Manasseh could not drive those people out.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Joshua 17:11",
+        "words": "Dor",
+        "means": "Here the Hebrew list changes course, from naming the towns to naming the people who live in them"
+      },
+      "refs": [
+        "Joshua 17:12-13"
+      ],
+      "original": {
+        "note": "In Hebrew the opening words mean that the towns were Manasseh's. At Dor the list changes to yoshvei, the inhabitants of, with the marker et before it, as if the opening words had meant that Manasseh received them.",
+        "strong": [
+          "H0853",
+          "H3427"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the construction changes at the inhabitants of Dor, so that there is an anacoluthon, and that the inhabitants are named instead of the towns because the historian already had in mind that the Manassites were unable to exterminate the Canaanites from them.",
+      "limit": "The BSB names the towns and their settlements but not the people in them, so the change is seen only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joshua 17:11",
+          "quote": "With דאר ואת־ישׁבי the construction changes, so that there is an anacolouthon ... The inhabitants are mentioned instead of the towns, because the historian had already the thought present in his mind, that the Manassites were unable to exterminate the Canaanites from the towns allotted to them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "joshua-17-15-anticipation",

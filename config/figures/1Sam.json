@@ -2257,6 +2257,40 @@
       ]
     },
     {
+      "id": "1-samuel-17-12-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 Samuel 17:12-15",
+      "strength": "some interpreters",
+      "short": "The sentence on David may start afresh in verse 15",
+      "about": "The account opens with David, then turns aside to his father Jesse and his older brothers. In the Hebrew the opening words can be read as left hanging: what David did is not told until verse 15, which starts afresh with him, going back and forth from Saul to tend his father's sheep.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 Samuel 17:12",
+        "words": "Now David was the son of a man named Jesse",
+        "means": "the opening about David, which can be read as left hanging while his father and brothers are described, until verse 15 starts afresh with him"
+      },
+      "original": {
+        "note": "In Hebrew no word stands for “was” here. The verse opens with David, son (ben) of that Ephrathite, and his own verb, going (halakh), comes only in verse 15.",
+        "strong": [
+          "H1121",
+          "H1980"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb and predicate do not follow till verse 15, so that the words stand here as an anacoluthon. He says verses 12 to 15 form one period expanded by parentheses, and that the writer started afresh with David in verse 15 and went on with what he had to say about him.",
+      "limit": "The BSB makes verse 12 a full sentence; the opening left hanging is seen in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 17:12-15",
+          "quote": "The verb and predicate do not follow till Sa1 17:15 ; so that the words occur here in the form of an anacolouthon. ... Sa1 17:12-15 form one period expanded by parentheses ... he started afresh with the subject ודוד in Sa1 17:15 , and proceeded with what he had to say concerning David",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-17-14-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -2985,6 +3019,43 @@
           "on": "1 Samuel 24:1-8",
           "quote": "Thus did he render good for evil to him from whom he had received evil for good, and was herein both a type of Christ, who saved his persecutors, and an example to all Christians not to be overcome of evil, but to overcome evil with good.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-24-9-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "1 Samuel 24:9",
+      "strength": "commonly held",
+      "short": "David courteously lays the blame on Saul's advisers",
+      "about": "The fault was Saul's own, but here David does not say so to his face. He asks instead why Saul listens to men who accuse him, courteously laying the blame on the king's advisers. The wrong is still spoken of, but with modesty and respect.",
+      "refs": [
+        "1 Samuel 22:9-10"
+      ],
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "1 Samuel 24:9",
+        "words": "the words of men",
+        "means": "what Saul's advisers say, courteously given the blame in place of Saul himself"
+      },
+      "evidence": "Matthew Henry says it is respect due to kings, if they do amiss, to charge it on those about them: David had reason to think Saul persecuted him from his own envy and malice, yet he courteously supposes that others put him on to do it. Matthew Poole says David prudently and modestly moves the fault from Saul to his followers and evil counsellors.",
+      "limit": "This does not mean David made the accusers up: Doeg the Edomite had already informed on him to Saul (1 Samuel 22:9-10).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 24:9",
+          "quote": "It is a piece of respect due to crowned heads, if they do amiss, to charge it upon those about them, who either advised them to it or should have advised them against it. David had reason enough to think that Saul persecuted him purely from his own envy and malice, yet he courteously supposes that others put him on to do it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 24:9",
+          "quote": "He prudently and modestly translates the fault from Saul to his followers and evil counsellors.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/24.htm",
           "retrieved": "2026-12-22"
         }
       ]

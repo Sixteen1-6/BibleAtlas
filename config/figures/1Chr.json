@@ -384,6 +384,42 @@
       ]
     },
     {
+      "id": "1-chronicles-8-8-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 Chronicles 8:8-9",
+      "strength": "some interpreters",
+      "short": "After an aside, the sentence may start again",
+      "about": "The sentence sets out to tell of the sons Shaharaim had in Moab, then turns aside to say that he had divorced Hushim and Baara. It can be read as leaving its beginning behind there and starting again, now with his wife Hodesh. On that reading the sons born in Moab are hers; their names come next.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 Chronicles 8:9",
+        "words": "His sons by his wife Hodesh",
+        "means": "the sentence begun in the verse before is taken up again here, after the aside about the two wives"
+      },
+      "refs": [
+        "1 Chronicles 8:10"
+      ],
+      "original": {
+        "note": "In Hebrew the verb for fathering children comes straight after Shaharaim’s name (holid), and after the aside it is said again (vayyoled). Only then do the names of the sons follow.",
+        "strong": [
+          "H3205"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words about the wives Shaharaim had sent away a parenthesis, by which the beginning of the main sentence is lost sight of, so that its verb is taken up again. He reads on: there he begat with Hodesh his wife, Jobab and the rest.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 8:8-9",
+          "quote": "he begat \"in the country of Moab after he had sent them, Hushim and Baara his wives, away; ... there begat he with Hodesh his wife, Jobab,\" etc. ... By this parenthesis, the beginning of the main sentence has been lost sight of, and the הוליד is taken up again in ויּולד.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This translation makes verse 8 a full sentence and verse 9 a heading for the names, so the fresh start shows only in the Hebrew. The words can also be read simply as two statements, one after the other."
+    },
+    {
       "id": "1-chronicles-9-33-type",
       "kind": "figure",
       "form": "type",
@@ -1615,6 +1651,43 @@
           "on": "1 Chronicles 28:11-21",
           "quote": "The temple must be a sacred thing and a type of Christ ... it must not be left to man's art or invention to contrive it, but must be framed by divine institution. Christ the true temple, the church the gospel temple, and heaven the everlasting temple, are all framed according to the divine councils",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-28-15-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "1 Chronicles 28:15",
+      "strength": "some interpreters",
+      "short": "At the lampstands the list changes its wording",
+      "about": "David hands over his plans, listing what they are for: the courts, the rooms, the priests, the gold and silver articles. At the lampstands the Hebrew drops that way of speaking and names the weight itself. It can be read as the weight he had in mind for them, not as a gift of the metal.",
+      "refs": [
+        "1 Chronicles 28:11-14"
+      ],
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "1 Chronicles 28:15",
+        "words": "the weight of the gold lampstands",
+        "means": "the list leaves its earlier wording and names the weight itself, on one reading the weight David had in mind"
+      },
+      "original": {
+        "note": "In Hebrew verse 14 still runs like the lines before it, la-zahav, “for the gold,” by weight; verse 15 opens instead with u-mishqal, “and weight.”",
+        "strong": [
+          "H4948",
+          "H2091"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the construction used up to this point is dropped with this verse. The usual view, he says, supplies the verb “gave” from verse 11. He holds that David gives Solomon only a pattern for the vessels, not the metal, and so joins the verse on as what David had in mind as weight for the golden lampstands and their lamps.",
+      "limit": "This translation already has “the weight of” in verse 14, so the change shows only in the Hebrew. Others carry “gave” down from verse 11, so that David gave Solomon the weight for the lampstands.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Chronicles 28:15",
+          "quote": "With Ch1 28:15 the construction hitherto employed is dropped. According to the usual supposition, the verb ויּתּן is to be supplied from Ch1 28:11 ... David here does not give Solomon the metal for the vessels, but ... only a תּבנית, pattern or model for them. ... to connect the verse thus: ... and (what he had in mind) as weight for the golden candlesticks and their lamps",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

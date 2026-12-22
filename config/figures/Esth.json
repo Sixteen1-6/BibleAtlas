@@ -1,6 +1,40 @@
 {
   "notes": [
     {
+      "id": "esther-1-3-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Esther 1:3-5",
+      "strength": "some interpreters",
+      "short": "Verse 5 may return to the feast of verse 3",
+      "about": "Verse 3 names the king’s feast, and verse 4 turns aside to the 180 days in which he showed his riches. Verse 5 goes on from those days and only then describes the feast. On this reading there is one feast, of seven days, and the break in the sentence is why some have seen a second one in verse 5.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Esther 1:5",
+        "words": "At the end of this time",
+        "means": "the words that go on from the 180 days of verse 4 and only then take up the feast of verse 3 again, on this reading"
+      },
+      "original": {
+        "note": "In Hebrew verse 4 hangs on verse 3 with be-har’oto, “when he showed,” and verse 5 goes on from it with u-vimlot, “and when” these days were full.",
+        "strong": [
+          "H7200",
+          "H4390"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the description of the feast does not follow until verse 5, where it is joined to the closing words of verse 4. He calls this link, following on the side clause of verse 4, an anacoluthon, and says it gave rise to the mistaken view that verse 5 speaks of a second banquet.",
+      "limit": "Others take verse 5 as a second feast, different from the one in verse 3. This translation begins new sentences at verses 4 and 5, so the break shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 1:3-5",
+          "quote": "the description of the banquet not following till Est 1:5 , where, however, it is joined to the concluding words of Est 1:4 ... The connection ... following upon the accessory clause, Est 1:4 , is anacoluthistic, and the anacoluthon has given rise to the misconception, by which Est 1:5 is understood to speak of a second banquet differing from the משׁתּה of Est 1:3",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "esther-1-13-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -137,6 +171,41 @@
       ]
     },
     {
+      "id": "esther-4-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Esther 4:11",
+      "strength": "some interpreters",
+      "short": "The person first, then one law for all",
+      "about": "In the Hebrew, Esther’s message names the person first, any man or woman, and says who is meant: one who goes in to the king without being called. Then the sentence changes course and the law becomes its subject: one and the same law for that person, death, unless the king holds out the scepter.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Esther 4:11",
+        "words": "one law applies",
+        "means": "where the sentence leaves the person it began with and states the law: one and the same for whoever comes unsummoned"
+      },
+      "original": {
+        "note": "In Hebrew the words for every man and woman come first and are left standing; two clauses with asher, “who,” follow, and then achat dato, one law concerning him.",
+        "strong": [
+          "H1881",
+          "H0259",
+          "H0834"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the man and woman stand first on their own, two relative clauses follow, and then comes a predicate that is an anacoluthon: one and the same law is for him, the one who appears unsummoned, namely to put him to death.",
+      "limit": "This translation puts the law before the person, so the change of course shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 4:11",
+          "quote": "with respect to every man or woman that shall come in unto the king, into the inner court, that is not called - one (the same) law (is) for him: to put (him) to death ... precede as nominativi absol.; these are followed by two relative clauses, which are succeeded by the anacoluthic predicate דּתו אחת: one and the same law is for him",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "esther-4-16-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -252,6 +321,40 @@
           "on": "Esther 5:3",
           "quote": "It shall be given thee to the half of the kingdom A usual form of speech among kings, when their hearts are enlarged and overflow with affection to others, or when they give persons the freest liberty to ask what they please. The meaning is, Nothing in reason shall be denied thee.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "esther-6-7-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Esther 6:7-9",
+      "strength": "some interpreters",
+      "short": "The man is named first, then left until verse 9",
+      "about": "Haman starts with the man, then leaves him to list what such an honor calls for: the king’s robe, the king’s horse, the crest and a noble prince. Only in verse 9 does he come back to the man, and by then he is the one to be robed. All that goes with the honor is listed beforehand.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Esther 6:9",
+        "words": "the man the king wants to honor",
+        "means": "the man named first in verse 7, taken up again only now, as the one to be robed"
+      },
+      "original": {
+        "note": "In Hebrew Haman opens with ish, “a man,” left standing on its own; verse 9 takes him up again as the one they are to clothe, et ha-ish, “the man.”",
+        "strong": [
+          "H0376",
+          "H3847"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the man stands first on his own in verse 7 and what is said of him does not follow until verse 9, where he is taken up again by an anacoluthon. The clauses between list beforehand all that belongs to such a mark of honor.",
+      "limit": "This translation opens with “For the man,” so he is left hanging less plainly than in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Esther 6:7-9",
+          "quote": "אישׁ, Est 6:7 , precedes absolutely, and the predicate does not follow till והלבּישׁוּ, Est 6:9 , where the preceding subject is now by an anacoluthon taken up in the accusative (את־האישׁ). Several clauses are inserted between, for the purpose of enumerating beforehand all that appertains to such a token of honour: a royal garment, a royal steed, a crown on the head",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

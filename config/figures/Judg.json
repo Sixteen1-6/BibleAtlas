@@ -815,6 +815,44 @@
       ]
     },
     {
+      "id": "judges-5-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Judges 5:11",
+      "strength": "some interpreters",
+      "short": "The first sentence may be dropped for a new one",
+      "about": "In Hebrew the verse opens with the voices at the watering places and gives them no verb. One reading is that the sentence is dropped there. We expect to hear that God's praise sounds out from them, but a new sentence starts instead: there His righteous acts are retold.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Judges 5:11",
+        "words": "There they shall recount",
+        "means": "Here the sentence already begun is dropped, and the thought takes a different turn"
+      },
+      "refs": [
+        "Judges 5:10"
+      ],
+      "original": {
+        "note": "In Hebrew the verse begins with miqqol, from the voice of, and gives that clause no verb. The words sham yetannu, there they recount, do not carry it straight on.",
+        "strong": [
+          "H6963",
+          "H8033",
+          "H8567"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the first clause has no verb and must be taken as an anacoluthon: we should expect to hear that the praise of the Lord's acts sounds forth, but the construction begun is relinquished and a different turn is given to the thought.",
+      "limit": "The verse is hard. The word for the singers is also read as archers, and the BSB joins the opening words to verse 10, as what the travelers are to ponder, so its English has no such break.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:11",
+          "quote": "The first clause, which has no verb ... must be connected with the following clause, and taken as an anakolouthon ... we should expect the continuation \"there is heard,\" or \"there sounds forth the praise of the acts of the Lord.\" Instead of that, the construction that was commenced is relinquished at יתנּוּ שׁם, and a different turn is given to the thought.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-5-16-irony",
       "kind": "figure",
       "form": "irony",
@@ -915,6 +953,51 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/523/mode/1up",
           "quote": "“O my soul, thou wilt tread down strength”: i.e. , tread thou down ... or, R.V. ... “march on.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-24-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "Judges 5:24",
+      "strength": "widely agreed",
+      "short": "Deborah blesses Jael after the curse on Meroz",
+      "about": "The song has just told of the curse on Meroz, which did not come to help the LORD. Now it turns to bless Jael, who struck down Sisera, Israel's enemy, though she was only a sojourner in Israel. A woman whose place was the tent is blessed above other women for the service she did there.",
+      "refs": [
+        "Judges 5:23",
+        "Judges 5:26"
+      ],
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "Judges 5:24",
+        "words": "Most blessed among women",
+        "means": "Deborah's blessing on Jael for striking down Sisera, set against the curse on Meroz"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says the blessing pronounced here stands in strong contrast with the curse of Meroz. Joseph Benson says the prophetess passes from that curse to the blessing of Jael, for her signal service in taking off Sisera, though she was only a sojourner in Israel. Matthew Henry says Jael in the tent wins as rich a blessing as Barak in the field.",
+      "limit": "This tells only that the song blesses Jael for the service she did Israel. It does not weigh every part of how she did it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 5:24",
+          "quote": "The blessing here pronounced is in strong contrast with the curse of Meroz.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 5:24",
+          "quote": "This is a beautiful and striking transition, whereby the prophetess passes from the curse pronounced by the command of the angel on the Merozites to the blessing of Jael, on whom she passes the finest encomium, because, though only a sojourner in Israel, she had done them most signal service in taking off Sisera, their most inveterate enemy.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 5:24",
+          "quote": "Blessed shall she be above women in the tent. Note, Those whose lot is cast in the tent, in a very low and narrow sphere of activity, if they serve God in that according to their capacity, shall in no wise lose their reward. Jael in the tent wins as rich a blessing as Barak in the field.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1485,6 +1568,45 @@
       ]
     },
     {
+      "id": "judges-9-24-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Judges 9:24",
+      "strength": "some interpreters",
+      "short": "The sentence may turn to God as the avenger",
+      "about": "The verse says why God set Abimelech and Shechem at odds: to punish the murder of the seventy. In the Hebrew the sentence can be read as changing course. It starts with the crime, which is to come on them; then someone is to lay the blood on the guilty, and that someone would be God Himself.",
+      "refs": [
+        "Judges 9:23"
+      ],
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Judges 9:24",
+        "words": "their blood be avenged",
+        "means": "where the sentence may change course, from the crime that is to come to God, who lays the blood on the guilty"
+      },
+      "original": {
+        "note": "In Hebrew the crime (chamas) is what is to come (bo), but the next verb, to lay (sum), needs someone who lays the blood (dam).",
+        "strong": [
+          "H2555",
+          "H0935",
+          "H7760",
+          "H1818"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb to lay brings an anacoluthon into the construction: it presupposes God as its subject and the blood as its object, while the wickedness is the subject of the verb to come. He gives the sense as: that the wickedness might come, and that God might lay the blood on Abimelech and on the lords of Shechem.",
+      "limit": "The BSB smooths the sentence; the change of course is seen in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 9:24",
+          "quote": "The introduction of לשׂוּם, however, brings an anakolouthon into the construction, since the transitive שׂוּם presupposes Elohim as the subject and דּמם as the object, whereas the parallel חמס is the subject to the intransitive לבוא: that the wickedness might come, and that God might lay the blood not only upon Abimelech, the author of the crime, but also upon the lords of Shechem",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-9-45-sign-that-stands-for-a-truth",
       "kind": "figure",
       "form": "sign-that-stands-for-a-truth",
@@ -1531,6 +1653,41 @@
           "source": "clarke",
           "on": "Judges 9:45",
           "quote": "The salt was not designed to render it barren, as some have imagined ... but as salt is an emblem of incorruption and perpetuity, it was no doubt designed to perpetuate the memorial of this transaction, and as a token that he wished this desolation to be eternal.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-10-11-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Judges 10:11-12",
+      "strength": "some interpreters",
+      "short": "The LORD's list of rescues may change course",
+      "about": "The LORD reminds Israel of His grace: enemy after enemy He saved them from. In the Hebrew the sentence can be read as starting with a list of those He rescued them from, then leaving it to tell how other enemies oppressed them and they cried out. Only then comes the word that He saved them.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Judges 10:12",
+        "words": "Sidonians, Amalekites, and Maonites oppressed you",
+        "means": "the list of those God saved them from is dropped here, and the saving is told afterwards, at the end"
+      },
+      "original": {
+        "note": "In Hebrew the first four enemies each have “from” (min) before them, but no verb of saving yet. The Sidonians come in without it, among those who oppressed (lachats), and saved (yasha) stands in the last clause.",
+        "strong": [
+          "H4480",
+          "H3905",
+          "H3467"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Lord first reminded them of the manifestations of His grace, and that there is an anacoluthon in the words of God: the construction begun with from Egypt is dropped at the Sidonians in verse 12, and the verb for saving, which answers to the beginning, is brought up afterwards.",
+      "limit": "The BSB smooths the words into one question; the change of course is seen in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 10:11-12",
+          "quote": "the Lord first of all reminded them of the manifestations of His grace ... There is an anakolouthon in the words of God. The construction which is commenced with ממּצרים is dropped at וגו וצידונים in Jdg 10:12 ; and the verb הושׁעתּי, which answers to the beginning of the clause, is brought up afterwards in the form of an apodosis with אתכם ואושׁיעה.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
