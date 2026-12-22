@@ -865,6 +865,33 @@
       ]
     },
     {
+      "id": "john-1-17-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 1:17",
+      "strength": "some interpreters",
+      "short": "John may be answering those who held to Moses",
+      "about": "On one reading, John meets an objection before anyone raises it. Moses was so honored among the Jews that they could hardly receive anything that differed from him. So John sets the two side by side, to show that the power of Christ is far greater than the ministry of Moses.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 1:17",
+        "words": "grace and truth came through Jesus Christ",
+        "means": "the answer to those who held to Moses: the power of Christ is far above the ministry of Moses"
+      },
+      "evidence": "John Calvin calls the verse an anticipation, by which the Evangelist meets an objection that was likely to arise, since the Jews esteemed Moses so highly that they could hardly receive anything that differed from him; he therefore shows how far the ministry of Moses was below the power of Christ.",
+      "limit": "The verse does not state the objection; this reading supposes it from the honor given to Moses. The words can also be read simply as explaining “grace upon grace” (verse 16). The note does not say that the law was against Christ or untrue.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 1:17",
+          "quote": "This is an anticipation, by which he meets an objection that was likely to arise; for so highly was Moses esteemed by the Jews that they could hardly receive anything that differed from him. The Evangelist therefore shows how far inferior the ministry of Moses was to the power of Christ.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-18-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -3298,6 +3325,43 @@
       ]
     },
     {
+      "id": "john-4-21-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "John 4:21",
+      "strength": "commonly held",
+      "short": "“The Father” shows what God is to His worshipers",
+      "about": "The woman spoke of “our fathers” and where they worshiped. Jesus speaks of worshiping “the Father”. On one reading the name shows how tender the gospel is: we worship God as His children. On another it teaches that He will be a common Father to people of every place and nation.",
+      "refs": [
+        "John 4:20"
+      ],
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "John 4:21",
+        "words": "the Father",
+        "means": "God, named as the Father of those who are called to worship Him"
+      },
+      "evidence": "Adam Clarke calls “the Father” an epithet that shows the mild, benignant and tender nature of the gospel, in which people are to consider themselves God's children. John Calvin says that by calling God Father Jesus seems to contrast Him with the fathers the woman had named, and to teach that God will be a common Father to all, without distinction of places or nations.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 4:21",
+          "quote": "Worship the Father - This epithet shows the mild, benignant, and tender nature of the Gospel dispensation. Men are called to worship their heavenly Father, and to consider themselves as his children.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 4:21",
+          "quote": "By calling God Father, he seems indirectly to contrast Him with the Fathers whom the woman had mentioned, and to convey this instruction, that God will be a common Father to all, so that he will be generally worshipped without distinction of places or nations.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "“The Father” is also a name Jesus often uses for God in this Gospel (John 5:19-23), so it can be read here simply as that name."
+    },
+    {
       "id": "john-4-21-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -3915,6 +3979,53 @@
       ]
     },
     {
+      "id": "john-5-28-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 5:28",
+      "strength": "widely agreed",
+      "short": "He meets their doubt with a greater wonder",
+      "about": "Jesus has said that the dead will hear His voice and live, and that He is given authority to judge. He knows His hearers will find this hard to believe, and meets their doubt before they speak. A greater proof is coming: all who are in their graves will hear His voice.",
+      "refs": [
+        "John 5:25-27"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 5:28",
+        "words": "Do not be amazed at this",
+        "means": "He foresees that they will think His claim beyond belief, and answers with the raising of all the dead"
+      },
+      "evidence": "Adam Clarke says He anticipates an objection, that this cannot be since He is a man, and answers that He shall do greater things and raise all the dead. Chrysostom, in the Catena Aurea of Thomas Aquinas, says He notices a strong obstacle to their believing in order to remove it. Matthew Henry: do not reject this as incredible, for a more amazing proof is coming.",
+      "limit": "The readings differ on what the doubt was. On two of them, the hearers thought Him only a man; these join the words about the Son of Man (verse 27) to this verse, though the BSB keeps them with verse 27. On the third, it was about the raising of the dead He had just spoken of.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 5:28",
+          "quote": "In this verse he anticipates an objection, as if they had said: \"This cannot be: thou art a man - thou wast born among us.\" Our Lord answers: Don't marvel at this, Because I am a man - for greater things than these shall be done by me ... by his almighty power, he shall raise all the dead",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 5:27-29",
+          "at": "Chrysostom, Homilies on John 39",
+          "url": "https://www.ecatholic2000.com/catena/untitled-93.shtml",
+          "quote": "As Christ’s hearers thought him a mere man, and as what He asserted of Himself was too high to be true of men ... there was a strong obstacle in the way of their believing, which our Lord notices in order to remove it: Marvel not, He says, that He is the Son of man: and then adds the reason why they should not marvel: For the hour is coming, in the which all that are in the graves shall hear",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 5:17-30",
+          "quote": "introduced with, \"Marvel not at this, which I have said of the first resurrection, do not reject it as incredible and absurd, for at the end of time you shall all see a more sensible and amazing proof of the power and authority of the Son of man.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-5-28-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -3951,6 +4062,47 @@
           "quote": "All that are in the graves - All the dead, of every age and nation. They are described as \"in the graves.\" Though many have turned to their native dust and perished from human view, yet God sees them ... it is equivalent to saying \"all the dead.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-5-31-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 5:31",
+      "strength": "commonly held",
+      "short": "He says first what they would say against Him",
+      "about": "Jesus has made high claims, and His hearers could answer that no one is believed on his own word alone. He says it before they do, and then names others who testify about Him: John, His works and the Father. The Pharisees do raise this objection later (John 8:13).",
+      "refs": [
+        "John 5:32-37",
+        "John 8:13-14"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 5:31",
+        "words": "My testimony is not valid",
+        "means": "the objection in their minds, that a man's word about himself is not to be relied on; He answers it with other witnesses"
+      },
+      "evidence": "Chrysostom, in the Catena Aurea of Thomas Aquinas, says He answers an objection, that no one who bears witness to himself is to be depended on, and puts forth three proofs: His works, the Father's testimony and John's preaching. H. W. Watkins (Ellicott's Commentary) says He meets the objection doubtless in their minds, and soon expressed in their words.",
+      "limit": "The words do not mean that what Jesus says of Himself is untrue. In John 8:14 He says, “Even if I testify about Myself, My testimony is valid.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 5:31-40",
+          "at": "Chrysostom, Homilies on John 40",
+          "url": "https://www.ecatholic2000.com/catena/untitled-93.shtml",
+          "quote": "He answers an objection: If I bear witness of Myself, My witness is not true. ... the Jews might say, We do not believe Thee, because no one who bears witness to himself is to be depended on. In answer then, he puts forth three clear and irrefragable proofs ... the works which He had done, the testimony of the Father, and the preaching of John",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 5:31",
+          "quote": "He can do nothing of Himself ( Joh 5:30 ), and does not even bear witness of Himself. If He did, it would be on technical grounds not to be credited. He meets the objection then doubtless in their minds, and soon expressed in their words. (Comp. Notes on Joh 8:13-18 .)",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4117,6 +4269,52 @@
           "on": "John 5:40",
           "quote": "To this testimony he annexes a reproof of their infidelity and wickedness in four instances; particularly, [1.] Their neglect of him and his doctrine ... Their estrangement from Christ was the fault not so much of their understandings as of their wills.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-5-41-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 5:41",
+      "strength": "widely agreed",
+      "short": "He is not seeking praise, though some might think so",
+      "about": "Jesus has named those who testify about Him, and has told His hearers that they refuse to come to Him for life. Some might suspect that He wants honor for Himself. He removes that suspicion before He goes on: He does not look for glory from men.",
+      "refs": [
+        "John 5:33-40"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 5:41",
+        "words": "I do not accept glory from men",
+        "means": "the answer to a suspicion that He sought His own glory: He does not want the praise of men"
+      },
+      "evidence": "Matthew Henry says the words come in as a parenthesis to obviate an objection, as if He sought His own glory. John Calvin says He begins this way that He may not be suspected of pleading His own cause. Chrysostom, in the Catena Aurea of Thomas Aquinas, says many might suspect Him of a desire for human glory, and therefore He says this.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "John 5:31-47",
+          "quote": "Those words ... I receive not honour from men, come in a parenthesis, to obviate an objection against him, as if he sought his own glory, and made himself the head of a party, in obliging all to come to him, and applaud him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 5:41",
+          "quote": "that he may not be suspected of pleading his own cause, he begins by saying that he does not care for the glory of men, and that it gives him no concern or uneasiness to see himself despised",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 5:41-47",
+          "at": "Chrysostom, Homilies on John 41",
+          "url": "https://www.ecatholic2000.com/catena/untitled-93.shtml",
+          "quote": "many, who did not see that His motive was to induce them to believe, might suspect Him of a desire for human glory, and therefore He says, I receive not honour from men: i. e. I do not want it.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4985,6 +5183,36 @@
       ]
     },
     {
+      "id": "john-6-57-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 6:57",
+      "strength": "some interpreters",
+      "short": "He may be answering that He takes nothing from God",
+      "about": "Jesus has said that whoever feeds on Him has eternal life. On one reading He now meets an objection: by making Himself the cause of life, He might seem to take from God what belongs to God. He answers that the living Father sent Him, and that He lives because of the Father.",
+      "refs": [
+        "John 6:54"
+      ],
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 6:57",
+        "words": "I live because of the Father",
+        "means": "the answer: the life He gives to others was given Him by the Father, so He takes nothing away from God"
+      },
+      "evidence": "John Calvin says Jesus meets an objection, since it might be thought that He took away from God what belonged to Him when He made Himself the cause of life; He is the Author of life in such a way as to acknowledge another who gave Him what He gives to others.",
+      "limit": "The verse does not state the objection; this reading supposes it. The note does not say that the Son is less than the Father.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 6:57",
+          "quote": "But he meets an objection, for it might be thought that he took away from God what belonged to him, when he made himself the cause of life. He makes himself, therefore, to be the Author of life, in such a manner, as to acknowledge that there was another who gave him what he administers to others.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-6-62-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -5261,6 +5489,36 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "john-7-17-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 7:17",
+      "strength": "some interpreters",
+      "short": "Can be read as answering an unspoken doubt",
+      "about": "Jesus has just said that His teaching comes from the One who sent Him. A hearer could object that they do not know He comes from God. On this reading He meets that objection before it is spoken: whoever wants to do God’s will “will know whether My teaching is from God.”",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 7:17",
+        "words": "he will know whether My teaching is from God",
+        "means": "the answer to hearers who could say they do not know He came from God: those ready to fear God will be able to tell"
+      },
+      "refs": [
+        "John 7:16"
+      ],
+      "evidence": "John Calvin says Christ anticipates the objections that might be made. Someone might readily have murmured that they did not know He had come from God, and Christ replies that sound judgment flows from reverence for God, so that those well disposed to fear Him will easily perceive whether what He preaches is true.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 7:17",
+          "quote": "He anticipates the objections that might be made. ... some one might readily have murmured against him in this manner: ... For we do not know that thou hast proceeded from him. ... Christ, therefore, replies that sound judgment flows from fear and reverence for God; so that, if their minds be well disposed to the fear of God, they will easily perceive if what he preaches be true or not.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not state the objection. The words can also be read simply as a promise to anyone who desires to do God's will."
     },
     {
       "id": "john-7-24-inflections",
@@ -8719,6 +8977,62 @@
       ]
     },
     {
+      "id": "john-13-33-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "John 13:33",
+      "strength": "widely agreed",
+      "short": "“Little children”: a tender name for the disciples",
+      "about": "As He tells the disciples that He will soon leave them, Jesus calls them “Little children.” The name does more than say whom He is speaking to. It adds tenderness: He speaks as a loving parent to children who are dear to Him.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "John 13:33",
+        "words": "Little children",
+        "means": "a tender name for the disciples, showing how dearly He loves them"
+      },
+      "refs": [
+        "1 John 2:1"
+      ],
+      "original": {
+        "note": "In John’s Greek the word is teknia, found nowhere else in the Gospels. John took it up himself and used it seven times in his first letter, as in 1 John 2:1.",
+        "strong": [
+          "G5040"
+        ]
+      },
+      "evidence": "Adam Clarke calls it an epithet, an expression of great tenderness such as a fond mother uses. John Calvin says that by this gentle appellation Christ shows He loves them very tenderly. Matthew Henry finds in it His tenderness and compassion, the affection of a father. David Brown (Jamieson, Fausset and Brown) calls it a term of endearment found nowhere else in the Gospels.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 13:33",
+          "quote": "It is an expression which implies great tenderness and affection, and such as a fond mother uses to her most beloved babes. Now that Judas was gone out, he could use this epithet without any restriction of meaning.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 13:33",
+          "quote": "In calling them little children, he shows, by that gentle appellation, that his reason for departing from them is not that he cares little about their welfare, for he loves them very tenderly.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 13:31-35",
+          "quote": "Little children. This compellation does not bespeak so much their weakness as his tenderness and compassion; he speaks to them with the affection of a father",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 13:33",
+          "quote": "From the height of His own glory He now descends, with sweet pity, to His \"little children,\" all now His own. This term of endearment, nowhere else used in the Gospels ... is appropriated by the beloved disciple himself, who no fewer than seven times employs it in his first Epistle.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-13-38-irony",
       "kind": "figure",
       "form": "irony",
@@ -10086,6 +10400,59 @@
           "quote": "Hour is put for a special time or season ... So Joh 5:28 ; Joh 16:2 ... 17:1.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-17-3-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "John 17:3",
+      "strength": "widely agreed",
+      "short": "“only true” sets God apart from false gods",
+      "about": "Praying to His Father, Jesus calls Him “the only true God.” The words “only” and “true” add to the name: they set Him apart from the false gods that people worship, which are no gods. Eternal life is to know Him, and Jesus Christ whom He sent.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "John 17:3",
+        "words": "only true",
+        "means": "sets the Father apart from all false gods, which are no gods"
+      },
+      "refs": [
+        "1 John 5:20"
+      ],
+      "evidence": "E. W. Bullinger, under “Epitheton; or, Epithet,” says true is an epithet, which distinguishes God from them who are no gods. John Calvin says two epithets are added, true and only, so that faith may tell God from the inventions of men. Albert Barnes and Matthew Henry say the words set Him against idols and false gods, and not against the Son.",
+      "limit": "The words set God apart from idols, not from the Son, of whom it is written, “He is the true God and eternal life” (1 John 5:20).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 17:3",
+          "at": "Epitheton; or, Epithet, p. 441",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/441/mode/1up",
+          "quote": "Here “true” is not a mere adjective qualifying God, but is an epithet ... Such epithets are used of God, not to qualify but to distinguish Him from them who are no gods.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 17:3",
+          "quote": "Two epithets are added, true and only; because, in the first place, faith must distinguish God from the vain inventions of men, and embracing him with firm conviction, must never change or hesitate; and, secondly, believing that there is nothing defective or imperfect in God, faith must be satisfied with him alone.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 17:3",
+          "quote": "The only God, in opposition to all false gods. What is said here is in opposition to idols, not to Jesus himself, who, in Jo1 5:20 , is called \"the true God and eternal life.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 17:1-5",
+          "quote": "God is here called the only true God, to distinguish him from the false gods of the heathen, which were counterfeits and pretenders, not from the person of the Son, of whom it is expressly said that he is the true God and eternal life",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -11567,6 +11934,47 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "john-21-25-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "John 21:25",
+      "strength": "commonly held",
+      "short": "John may answer any charge of writing with favor",
+      "about": "John was the disciple Jesus loved, so a reader might suspect that he wrote out of favor. His closing words can be read as the answer: “There are many more things that Jesus did.” John had much more he could have told and left it out, which shows that favor did not guide what he wrote.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "John 21:25",
+        "words": "many more things that Jesus did",
+        "means": "the answer to any suspicion of favor: there was much more to tell, and John left it out"
+      },
+      "refs": [
+        "John 21:20",
+        "John 21:24"
+      ],
+      "evidence": "John Calvin says that, lest anyone suspect partiality because Jesus loved him, John anticipates this objection by saying he has passed over more than he has written. John Chrysostom, in the Catena Aurea of Thomas Aquinas, says any who do not believe should consider these words: John has left much untold, and has often chosen to tell reproaches, so it is evident he has not written partially.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 21:25",
+          "quote": "Lest any one should view his narrative with suspicion, as if it had been written through partiality, because Jesus loved him, he anticipates this objection, by saying, that he has passed over more than he has written.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 21:24-25",
+          "at": "Chrysostom, Homilies on John 88",
+          "url": "https://www.ecatholic2000.com/catena/untitled-109.shtml",
+          "quote": "But if any believe not, let him consider what follows: And there are also many other things which Jesus did. If, when there were so many things to relate, I have not said so much as the other, and have selected often reproaches and contumelies in preference to other things, it is evident that I have not written partially.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not state the suspicion. The words can also be read simply as John's closing remark on how much more Jesus did."
     }
   ]
 }

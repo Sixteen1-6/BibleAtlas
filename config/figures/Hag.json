@@ -342,6 +342,55 @@
       ]
     },
     {
+      "id": "haggai-1-13-epithet",
+      "kind": "figure",
+      "form": "epithet",
+      "ref": "Haggai 1:13",
+      "strength": "widely agreed",
+      "short": "A title that says who sent Haggai",
+      "about": "Haggai is not only named here. He is also given a title, the messenger of the LORD. The added words say that the LORD sent him to make His will known, so he speaks with God's authority and not his own. Malachi 2:7 gives a priest the same title.",
+      "figure": {
+        "name": "Epitheton, or epithet",
+        "ref": "Haggai 1:13",
+        "words": "the messenger of the LORD",
+        "means": "sent by the LORD to make His will known, and so speaking with God's authority"
+      },
+      "refs": [
+        "Malachi 2:7"
+      ],
+      "original": {
+        "note": "In Hebrew the word is malakh, which can also mean an angel. Here it means a messenger.",
+        "strong": [
+          "H4397"
+        ]
+      },
+      "evidence": "C. F. Keil calls the word messenger, not angel, an epithet: Haggai was sent by Jehovah to make known His will, and Malachi 2:7 applies it to the priest. John Calvin calls it a title, and says he spoke not as a private individual but with authority derived from heaven. Adam Clarke says he was the Lord's messenger with the Lord's message, and so came with authority.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Haggai 1:13",
+          "quote": "The prophet is called מלאך in Hag 1:13 , i.e., messenger (not \"angel,\" as many in the time of the fathers misunderstood the word as meaning), as being sent by Jehovah to the people, to make known to them His will (compare Mal 2:7 , where the same epithet is applied to the priest).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Haggai 1:13",
+          "quote": "The word מלאך, malak, means a messenger ... priests, we know, are honored with this title ... he spake as a messenger of Jehovah in the message of Jehovah; that is, he spoke according to his calling, and not as a private individual, but as one who derived his authority from heaven",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Haggai 1:13",
+          "quote": "He was the Lord's messenger, and he came with the Lord's message, and consequently he came with authority.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "haggai-2-3-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -584,6 +633,33 @@
           "on": "Haggai 2:17",
           "quote": "Yet (And) ye turned you not to Me ... The words are elliptical, but express the entire absence of conversion, of any who turned to God.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "haggai-2-22-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "Haggai 2:22",
+      "strength": "some interpreters",
+      "short": "May answer how God's people could rise amid foes",
+      "about": "God says He will overturn the thrones and chariots of the nations. This can be read as meeting a doubt: with enemies on every side, how could the Jews rise to the honor promised them? The answer is that God would sooner let all the nations fall than leave His people in dishonor.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "ref": "Haggai 2:22",
+        "words": "I will overturn royal thrones",
+        "means": "on this reading, answers how God's people could rise to honor with enemies on every side"
+      },
+      "evidence": "John Calvin says the prophet adds this by way of anticipation. The Jews were surrounded by enemies, so how could they come to the dignity promised them unless God overturned the rest of the world? The prophet meets this objection: God would rather all the nations perish than leave His Church in dishonor.",
+      "limit": "The verse does not state the objection itself. It can also be read simply as telling more fully what the shaking in verse 21 will bring.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Haggai 2:20-23",
+          "quote": "by way of anticipation; for the Jews were surrounded on all sides by inveterate enemies ... How then could they emerge into that dignity which was then promised to them, except God overturned the rest of the world? But the Prophet here meets this objection, and briefly shows that God would rather that all the nations should perish, than that his Church should remain in that dishonorable state.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
