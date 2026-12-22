@@ -1394,6 +1394,46 @@
       ]
     },
     {
+      "id": "john-1-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 1:23",
+      "strength": "some interpreters",
+      "short": "“I am a voice”: more may be left unsaid",
+      "about": "Asked who he is, John the Baptist answers with a line from Isaiah. The Greek says only I, a voice; the BSB puts in “am”. The gap can also be filled out more fully, as one reading has it: he is the one of whom it is written, a voice of one calling in the wilderness.",
+      "refs": [
+        "Isaiah 40:3"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word contained in another word",
+        "ref": "John 1:23",
+        "words": "am",
+        "means": "“am”, a word left out in the Greek; on one fuller reading, am the one of whom it is written"
+      },
+      "original": {
+        "note": "In John's Greek the line begins egō phōnē, I, a voice, with no word for am between them.",
+        "strong": [
+          "G1473",
+          "G5456"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is contained in another word. He fills the line out so that the Baptist says he is the one of whom it is written, the voice of one crying in the wilderness.",
+      "limit": "Greek often leaves out the word for “am”, so the line is complete without more. The fuller filling is one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:23",
+          "at": "Ellipsis: where the omitted word is contained in another word, p. 67",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/67/mode/1up",
+          "quote": "“He said, I am the voice of one crying in the wilderness,” etc.: i.e., “I [am he of whom it is written] the voice of one crying in the wilderness.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-28-judgment",
       "kind": "figure",
       "form": "judgment",
@@ -6453,6 +6493,53 @@
           "url": "https://www.ecatholic2000.com/catena/untitled-94.shtml",
           "quote": "The mention of the time is not accidental, but meant to shew the strength of their love. They did not ... say, It is evening now, and night is coming on, but in the warmth of their love went into the ship.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-6-21-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 6:21",
+      "strength": "commonly held",
+      "short": "They were “willing to take Him”, and did",
+      "about": "John says the disciples were willing to take Jesus into the boat, and then that the boat reached the shore. That they did take Him in is not said, but can be understood. Matthew and Mark say that He did get into the boat.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a word contained in another word",
+        "ref": "John 6:21",
+        "words": "willing to take Him",
+        "means": "that they did take Him in is left unsaid, and can be understood from their being willing"
+      },
+      "refs": [
+        "Matthew 14:32",
+        "Mark 6:51"
+      ],
+      "original": {
+        "note": "In John’s Greek they were willing to receive Him into the boat, and no word is added to say that they did.",
+        "strong": [
+          "G2309",
+          "G2983"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where the omitted word is contained in another word, and supplies that they did receive Him. H. W. Watkins (Ellicott’s Commentary) says the Greek cannot mean more than that they were willing, but that they did receive Him is stated by Matthew and Mark, and is implied here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 6:21",
+          "at": "Ellipsis, Where the omitted Word is contained in another Word, p. 67",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/67/mode/1up",
+          "quote": "The Greek is:-“They were willing, then, to receive him into the ship, [and they did receive him].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 6:21",
+          "quote": "The Greek cannot mean more than, “Then they were willing to receive Him.” They are re-assured by His voice, and their fears cease. That they did receive Him into the ship is stated by St. Matthew and St. Mark, and is implied here.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -16602,6 +16689,49 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/271/mode/1up",
           "quote": "We have arranged the different forms of Polyptoton, as follows:- I. Verbs. 1. Verbs repeated in different moods and tenses. ... “And I have declared unto them thy name and will declare it.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-17-26-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "John 17:26",
+      "strength": "commonly held",
+      "short": "“I in them”: Christ, and His love with Him",
+      "about": "Jesus prays that the Father's love may be in His people, “and I in them.” The last words are short, and more can be understood with them. They can be filled out as: and I, and My love, may be in them. On this reading Jesus asks that He Himself, and His love with Him, may be in them.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Complex: both clauses involved",
+        "ref": "John 17:26",
+        "words": "I in them",
+        "means": "I, and My love, may be in them; “may be” and “My love” are left to be understood"
+      },
+      "original": {
+        "note": "In John's Greek “and I” is a single word, followed only by “in them”. No word for “may be” or “My love” stands with it.",
+        "strong": [
+          "G1473"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis where both clauses are involved, writes the ending out in full: he supplies the words, and my love, and says, may be in them, a second time. J. A. Bengel explains the love and I as the Father and His love, and Christ and His love.",
+      "limit": "This is one way to fill out the words. Read just as they stand, they ask that Christ Himself may be in His people, and this reading keeps that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 17:26",
+          "at": "Ellipsis, Complex: Where both Clauses are Involved, pp. 112-113",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/112/mode/1up",
+          "quote": "that the love wherewith thou hast loved me may be in them, and I [ and my love ] may be in them.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "John 17:26",
+          "quote": "the love—and I) i.e. Thou and Thy love; and I and My love.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/john/17.htm",
           "retrieved": "2026-12-22"
         }
       ]

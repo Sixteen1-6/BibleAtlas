@@ -596,6 +596,52 @@
       ]
     },
     {
+      "id": "2-samuel-3-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 Samuel 3:7",
+      "strength": "commonly held",
+      "short": "The speaker's name, Ish-bosheth, is left out",
+      "about": "Ish-bosheth asks Abner why he slept with Saul's concubine Rizpah. In Hebrew the question comes with no name for the one who asks it. It must be Ish-bosheth: he says “my father’s concubine”, and in the next verse Abner is furious over Ish-bosheth's accusation.",
+      "refs": [
+        "2 Samuel 3:8"
+      ],
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the subject",
+        "ref": "2 Samuel 3:7",
+        "words": "Ish-bosheth",
+        "means": "the name of the one who speaks to Abner is left out and must be understood: Ish-bosheth"
+      },
+      "original": {
+        "note": "In Hebrew, the words are only “and he said” to Abner, with no name for the one who spoke.",
+        "strong": [
+          "H0559"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the subject of said is omitted, and that Ishbosheth is to be supplied from 3:8 and from the expression my father. E. W. Bullinger, under Ellipsis, the omission of the nominative, says the next verse and 2 Samuel 21:8 make it clear that Ishbosheth is the word to be supplied.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 3:6-7",
+          "quote": "The subject to \"said\" is omitted in the apodosis; but it is evident from Sa2 3:8 , and the expression \"my father,\" that Ishbosheth is to be supplied.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 3:7",
+          "at": "Ellipsis: the omission of the nominative, p. 5",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/5/mode/1up",
+          "quote": "Here it is clear from the Sense of the next verse and 2Sa 21:8 that “ Ishbosheth ” is the word to be supplied, as is done in italics.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The gap is in the Hebrew. The BSB fills it by giving the name, Ish-bosheth."
+    },
+    {
       "id": "2-samuel-3-12-metonymy",
       "kind": "figure",
       "form": "metonymy",
