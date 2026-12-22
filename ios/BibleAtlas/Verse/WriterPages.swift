@@ -173,11 +173,12 @@ struct WriterPage: View {
 /// What a book is, who made it and where it can be read: its card on the site's Sources shelf.
 struct WriterBookPage: View {
     let shelf: String
+    var title = "About this book"
     @State private var book: WriterSource?
     @State private var failed = false
 
     var body: some View {
-        WriterPageFrame(title: "About this book") {
+        WriterPageFrame(title: title) {
             if let b = book {
                 VStack(alignment: .leading, spacing: 14) {
                     Text(b.title).font(.system(.title2, design: .serif, weight: .semibold)).accessibilityAddTraits(.isHeader)

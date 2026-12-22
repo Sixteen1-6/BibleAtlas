@@ -35,7 +35,7 @@ struct RootView: View {
         .background(Color("Page").ignoresSafeArea())
         .background { StatusBar(isLight: app.focus != nil && app.tab == .links && app.sheet == nil) }
         .accessibilityAction(.escape) { if covered { app.tab = .read } else { app.closeVerse() } }
-        .task(id: Asked(verse: app.focus, depth: app.depth, names: app.asked)) { await fill() }
+        .task(id: Asked(verse: app.focus, depth: app.depth, names: app.asked, isOpen: Commentary.shared.isOpen)) { await fill() }
         .onChange(of: phase) { if phase != .active { app.keep() } }
         // A zip or a recording opened from Files or Mail goes straight to the reader's own audio.
         .onOpenURL { url in
@@ -50,6 +50,7 @@ struct RootView: View {
             case .ownAudio: OwnAudioScreen()
             case .player: FullPlayer()
             case .settings: SettingsScreen()
+            case .chapter(let id, let place): ChapterSheet(id: id, place: place)
             }
         }
     }
@@ -60,6 +61,8 @@ struct RootView: View {
         let verse: Int?
         let depth: Depth
         let names: Set<VerseTab>
+        /// Some links are there only once commentary is open.
+        let isOpen: Bool
     }
 
     /// The bar comes in whole. If something is slow to load, it comes with a place kept
@@ -71,7 +74,7 @@ struct RootView: View {
             try? await Task.sleep(for: .milliseconds(300))
             if !Task.isCancelled, items?.verse != v { items = VerseItems(waitingFor: v, tabs: tabs) }
         }
-        let counts = await VerseCounts.of(v, tabs: tabs, in: atlas)
+        let counts = await VerseCounts.of(v, tabs: tabs, depth: app.depth, in: atlas)
         slow.cancel()
         guard !Task.isCancelled else { return }
         if let had = items, had.verse == v, had.counts == nil, had.tabs == tabs {
@@ -79,6 +82,8 @@ struct RootView: View {
         } else {
             items = VerseItems(counts, tabs: tabs)
         }
+        // More opens complete.
+        MoreFinder.shared.prepare(v, depth: app.depth, in: atlas)
     }
 }
 

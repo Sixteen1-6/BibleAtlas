@@ -10,8 +10,8 @@ struct VerseCounts: Equatable, Sendable {
     var words = false
     var writers = 0
 
-    static func of(_ v: Int, tabs: [VerseTab], in atlas: Atlas) async -> VerseCounts {
-        async let links = Task.detached(priority: .userInitiated) { atlas.links(of: v).count }.value
+    static func of(_ v: Int, tabs: [VerseTab], depth: Depth = .simple, in atlas: Atlas) async -> VerseCounts {
+        async let links = VerseLinks.of(v, depth: depth, in: atlas).all.count
         async let places = PlacesIndex.has(v, in: atlas)
         async let words = tabs.contains(.words) ? !OriginalWords.of(v, in: atlas).isEmpty : false
         async let writers = tabs.contains(.writers) ? WritersIndex.count(v, in: atlas) : 0

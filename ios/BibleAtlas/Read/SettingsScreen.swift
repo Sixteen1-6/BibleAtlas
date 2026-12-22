@@ -104,6 +104,13 @@ enum UsedSources {
         ("barnes-nt", "Albert Barnes on the New Testament."),
         ("kd-commentary", "C. F. Keil and Franz Delitzsch on the Old Testament."),
         ("jfb-commentary", "Robert Jamieson, A. R. Fausset and David Brown on the whole Bible."),
+        ("macula-hebrew", "Which Greek words of a quotation stand for which Hebrew words, from the Septuagint."),
+        ("theographic", "The people a verse names, and their families."),
+        ("tyndale-tbd", "When each chapter happened and when each book was written."),
+        ("aquifer-osn", "The study notes on a verse and the passage around it."),
+        ("freeman-customs", "James M. Freeman on the customs of Bible times."),
+        ("easton", "One of the two old Bible dictionaries."),
+        ("smith", "The other old Bible dictionary."),
     ]
 
     static func licensePage(_ license: String) -> URL? {
@@ -122,7 +129,7 @@ private struct SourcesPage: View {
                     if let s = app.atlas.meta.sources.first(where: { $0.id == used.id }) { credit(s, used.use) }
                 }
             } footer: {
-                Text("Bible Atlas puts these works in a form of its own and joins them verse by verse. Some parts are left out.").foregroundStyle(Color("Muted"))
+                Text("Bible Atlas puts these works in a form of its own and joins them verse by verse. Some parts are left out. A book that one note alone draws on is named under that note.").foregroundStyle(Color("Muted"))
             }
             .listRowBackground(Color("Surface"))
         }

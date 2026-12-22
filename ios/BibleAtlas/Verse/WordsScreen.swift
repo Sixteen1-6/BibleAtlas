@@ -9,12 +9,18 @@ struct WordsScreen: View {
     var body: some View {
         VerseSteps(verse: verse, tab: .words) {
             OriginalWordsPage(verse: verse)
-                .safeAreaInset(edge: .top, spacing: 0) {
-                    VerseTitle(verse: verse)
-                        .padding(.bottom, 10)
-                        .background { Color("Surface").ignoresSafeArea() }
-                }
+                .safeAreaInset(edge: .top, spacing: 0) { WordsTitle(verse: verse) }
         }
+    }
+}
+
+/// The same over its words, which scroll under it.
+struct WordsTitle: View {
+    let verse: Int
+    var body: some View {
+        VerseTitle(verse: verse)
+            .padding(.bottom, 10)
+            .background { Color("Surface").ignoresSafeArea() }
     }
 }
 

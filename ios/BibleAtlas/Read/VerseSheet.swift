@@ -1,10 +1,29 @@
-// The steps inside a verse's screens: a word or a theme, and the verses that hold it.
+// The steps inside a verse's screens: a word, a theme or a note, and the verses that hold it.
 
 import SwiftUI
 
 enum VerseStep: Hashable {
     case theme(Int)
+    /// A Hebrew or Greek word everywhere, by its root.
     case word(Int)
+    /// A verse word by word.
+    case words(Int)
+    /// A note on the verse, by its id, and the level it was opened at.
+    case note(String, at: Depth)
+    /// A note on a whole chapter.
+    case chapter(String, Place)
+    /// The layers of another verse, which lead to this one.
+    case layers(Int)
+    /// A person by their place in the list, and every verse that names them.
+    case person(Int), people(Int)
+    case entry(DictionaryBook, slug: String, name: String), dictionary(DictionaryBook)
+}
+
+/// Where the reader is among the steps of a screen.
+struct Way: Equatable {
+    var path: [VerseStep] = []
+    /// The pages that were taken deeper than the reader's level.
+    var asked: [VerseStep: Depth] = [:]
 }
 
 /// A verse's screen with steps inside it. The way back is at the foot of each, and
@@ -14,32 +33,70 @@ struct VerseSteps<Start: View>: View {
     let tab: VerseTab
     @ViewBuilder let start: Start
     @Environment(AppModel.self) private var app
-    @State private var path: [VerseStep] = []
+    @State private var way = Way()
+
+    var body: some View {
+        StepStack(verse: verse, way: $way) { start }
+            .onChange(of: way, initial: true) { app.ways[tab] = way }
+            .onChange(of: app.again) { if app.tab == tab { way = Way() } }
+            // Back from a verse that was followed from a page: it is open where it was.
+            .onChange(of: app.tab, initial: true) {
+                guard app.tab == tab, let kept = app.stays[verse]?.way else { return }
+                app.stays[verse]?.way = nil
+                withTransaction(\.disablesAnimations, true) { way = kept }
+            }
+    }
+}
+
+/// Pages that lead on to one another, for a verse or a chapter.
+struct StepStack<Start: View>: View {
+    let verse: Int
+    @Binding var way: Way
+    @ViewBuilder let start: Start
 
     var body: some View {
         GeometryReader { g in
             let end = AboveBar(end: g.frame(in: .global).maxY)
-            NavigationStack(path: $path) {
+            NavigationStack(path: $way.path) {
                 start
                     .modifier(end)
                     .toolbar(.hidden, for: .navigationBar)
-                    .navigationDestination(for: VerseStep.self) { step in
-                        Group {
-                            switch step {
-                            case .theme(let j): ThemePage(theme: j)
-                            case .word(let r): WordPage(root: r)
-                            }
-                        }
-                        .modifier(end)
-                    }
+                    .background { SwipesBack() }
+                    .navigationDestination(for: VerseStep.self) { StepPage(step: $0, verse: verse, way: $way).modifier(end) }
             }
         }
-        .onChange(of: app.again) { if app.tab == tab { path = [] } }
-        // Back from a verse that was followed from a list: the list is open where it was.
-        .onAppear {
-            guard let step = app.stays[verse]?.step, app.tab == tab else { return }
-            app.stays[verse]?.step = nil
-            withTransaction(\.disablesAnimations, true) { path = [step] }
+    }
+}
+
+struct StepPage: View {
+    let step: VerseStep
+    let verse: Int
+    @Binding var way: Way
+
+    var body: some View {
+        page
+            .environment(\.asked, way.asked[step] ?? opened)
+            .environment(\.steps, StepKeys(step: step, way: $way))
+    }
+
+    private var opened: Depth { if case .note(_, let d) = step { d } else { .simple } }
+
+    @ViewBuilder private var page: some View {
+        switch step {
+        case .theme(let j): ThemePage(theme: j)
+        case .word(let r): WordPage(root: r)
+        case .words(let v):
+            OriginalWordsPage(verse: v)
+                .safeAreaInset(edge: .top, spacing: 0) { WordsTitle(verse: v) }
+                .safeAreaInset(edge: .bottom, spacing: 0) { BackBar(color: "Surface") }
+                .toolbar(.hidden, for: .navigationBar)
+        case .note(let id, _): VerseNotes.note(id)?.page(verse)
+        case .chapter(let id, let p): (VerseNotes.note(id) as? any ChapterNote)?.page(p)
+        case .layers(let v): LayersPage(verse: v)
+        case .person(let i): PersonPage(index: i, verse: verse)
+        case .people(let i): PersonVerses(index: i)
+        case .entry(let b, let slug, let name): DictionaryEntryPage(book: b, slug: slug, name: name)
+        case .dictionary(let b): DictionaryBookPage(book: b)
         }
     }
 }
@@ -58,11 +115,30 @@ private struct AboveBar: ViewModifier {
     }
 }
 
+/// A swipe from the edge goes back on the pages without a bar at their top too:
+/// hiding that bar turns the phone's own gesture off.
+private struct SwipesBack: UIViewControllerRepresentable {
+    final class Probe: UIViewController, UIGestureRecognizerDelegate {
+        override func viewDidAppear(_ animated: Bool) {
+            super.viewDidAppear(animated)
+            guard let swipe = navigationController?.interactivePopGestureRecognizer else { return }
+            swipe.delegate = self
+            swipe.isEnabled = true
+        }
+        func gestureRecognizerShouldBegin(_: UIGestureRecognizer) -> Bool {
+            guard let n = navigationController else { return false }
+            return n.viewControllers.count > 1 && n.transitionCoordinator == nil
+        }
+    }
+    func makeUIViewController(context: Context) -> Probe { Probe() }
+    func updateUIViewController(_: Probe, context: Context) {}
+}
+
 /// What a word or a theme is, over the verses that hold it.
 struct PassageList<Content: View>: View {
     let title: String
     /// The name and the address of the site's own page on it.
-    let more: String, address: URL
+    var more: String?, address: URL?
     /// Whether every row is there to be gone back to.
     let ready: Bool
     @ViewBuilder let content: Content
@@ -88,7 +164,9 @@ struct PassageList<Content: View>: View {
             }
         }
         .background(Color("Surface"))
-        .safeAreaInset(edge: .bottom, spacing: 0) { SiteBar(name: more, address: address) }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if let more, let address { SiteBar(name: more, address: address) } else { BackBar(color: "Surface") }
+        }
         .navigationTitle(title)
         .navigationBarTitleDisplayMode(.inline)
     }

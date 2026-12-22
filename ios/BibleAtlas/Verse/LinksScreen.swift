@@ -16,10 +16,23 @@ enum VerseLinks {
         }
     }
 
-    /// The strongest `count`, in Bible order, and where the strongest of all is among them.
-    static func steps(_ all: [Link], _ count: Int) -> (links: [Link], strongest: Int) {
-        let links = all.prefix(count).sorted { $0.verse < $1.verse }
+    /// The strongest `count`, and those of a kind however strong, in Bible order, and
+    /// where the strongest of all is among them.
+    static func steps(_ all: [Link], _ count: Int, kinds: [Int: LinkKind] = [:]) -> (links: [Link], strongest: Int) {
+        let links = all.enumerated().filter { $0.offset < count || kinds[$0.element.verse] != nil }.map(\.element).sorted { $0.verse < $1.verse }
         return (links, links.firstIndex { $0.verse == all.first?.verse } ?? 0)
+    }
+
+    /// Every link of a verse, strongest first, then the passages that only its kinds name
+    /// (where the same thing is told again is often no cross-reference). A passage of a
+    /// kind is whole: "Mark 2:1–12", not its first verse.
+    static func of(_ v: Int, depth: Depth, in atlas: Atlas) async -> (all: [Link], kinds: [Int: LinkKind]) {
+        let found = await LinkKinds.passages(v, depth: depth, in: atlas)
+        let list = await Task.detached(priority: .userInitiated) { atlas.links(of: v) }.value
+        let spans = Dictionary(uniqueKeysWithValues: found.map { ($0.passage.lowerBound, $0.passage.count) }), linked = Set(list.map(\.verse))
+        let all = list.map { l in spans[l.verse].map { Link(verse: l.verse, span: max($0, l.span), votes: l.votes) } ?? l }
+            + found.filter { !linked.contains($0.passage.lowerBound) }.map { Link(verse: $0.passage.lowerBound, span: $0.passage.count, votes: 0) }
+        return (all, Dictionary(uniqueKeysWithValues: found.map { ($0.passage.lowerBound, $0.kind) }))
     }
 
     /// A passage's words, whole unless it is very long.
@@ -39,7 +52,11 @@ struct LinksScreen: View {
     /// Every link of `of`, strongest first; nothing until they are found.
     @State private var all: [Link]?
     @State private var of: Int?
+    /// Those with a color of their own: quoted here, the same event and so on.
+    @State private var kinds: [Int: LinkKind] = [:]
     @State private var links: [Link] = []
+    /// How many are lit before the rest are asked for.
+    @State private var few = 0
     @State private var at = 0
     @State private var everything = false
     @State private var grown: CGFloat = 0
@@ -59,7 +76,7 @@ struct LinksScreen: View {
                     VStack(alignment: .leading, spacing: 8) {
                         header.padding(.horizontal, 20).padding(.top, 10)
                         if found?.isEmpty == true { Spacer(minLength: 0) }
-                        LinkCard(links: found == nil ? [] : links, at: at, none: found?.isEmpty == true, room: nil, step: step, read: read)
+                        LinkCard(links: found == nil ? [] : links, kinds: found == nil ? [:] : kinds, fromNew: atlas.isNewTestament(verse), at: at, none: found?.isEmpty == true, room: nil, step: step, read: read)
                     }
                     .frame(width: min(g.size.width * 0.48, 420))
                 }
@@ -67,7 +84,7 @@ struct LinksScreen: View {
                 VStack(spacing: 0) {
                     header.padding(.horizontal, 20).padding(.top, 8)
                     map
-                    LinkCard(links: found == nil ? [] : links, at: at, none: found?.isEmpty == true, room: g.size.height, step: step, read: read)
+                    LinkCard(links: found == nil ? [] : links, kinds: found == nil ? [:] : kinds, fromNew: atlas.isNewTestament(verse), at: at, none: found?.isEmpty == true, room: g.size.height, step: step, read: read)
                 }
             }
         }
@@ -78,7 +95,7 @@ struct LinksScreen: View {
         }
         .sensoryFeedback(.selection, trigger: ticks)
         .task(id: verse) { await find() }
-        .onChange(of: app.depth) { gather(keeping: lit?.verse) }
+        .onChange(of: NoteReading(depth: app.depth, isOpen: Commentary.shared.isOpen)) { Task { await findAgain() } }
     }
 
     // MARK: The parts
@@ -108,6 +125,8 @@ struct LinksScreen: View {
         case 0: return "Where it is in the Bible."
         case 1: return "1 linked verse."
         case links.count: return "\(n) linked verses. Slide your thumb to light each one."
+        // Those of a kind are lit too, however strong.
+        case _ where found != nil && links.count > VerseLinks.first(app.depth): return "\(links.count) of its \(n) links. Slide your thumb to light each one."
         default: return "\(found == nil ? 14 : links.count) strongest links. Slide your thumb to light each one."
         }
     }
@@ -118,10 +137,10 @@ struct LinksScreen: View {
             let mine = found == nil ? [] : links
             ZStack(alignment: .topLeading) {
                 LinksGlow(plan: plan)
-                LinksArcs(atlas: atlas, plan: plan, verse: verse, links: mine).equatable().opacity(grown >= 1 ? 1 : 0)
-                if let lit { LitArc(atlas: atlas, plan: plan, verse: verse, to: lit.verse, grown: grown) }
-                LinksLine(atlas: atlas, plan: plan, links: mine).equatable()
-                LinksNames(atlas: atlas, plan: plan, verse: verse, lit: lit, arrived: grown >= 1)
+                LinksArcs(atlas: atlas, plan: plan, verse: verse, links: mine, kinds: kinds).equatable().opacity(grown >= 1 ? 1 : 0)
+                if let lit { LitArc(atlas: atlas, plan: plan, verse: verse, to: lit.verse, kind: kinds[lit.verse], grown: grown) }
+                LinksLine(atlas: atlas, plan: plan, links: mine, kinds: kinds).equatable()
+                LinksNames(atlas: atlas, plan: plan, verse: verse, lit: lit, kind: lit.flatMap { kinds[$0.verse] }, arrived: grown >= 1)
             }
             .contentShape(Rectangle())
             .gesture(touch(plan))
@@ -145,12 +164,12 @@ struct LinksScreen: View {
     private var spoken: String {
         guard found != nil else { return "" }
         guard let lit else { return "No linked verses" }
-        return "\(atlas.label(lit.verse, span: lit.span)), \(at + 1) of \(links.count). \(VerseLinks.words(lit, in: atlas))"
+        return "\(atlas.label(lit.verse, span: lit.span)), \(kinds[lit.verse].map { "\($0.words(fromNew: atlas.isNewTestament(verse))), " } ?? "")\(at + 1) of \(links.count). \(VerseLinks.words(lit, in: atlas))"
     }
 
     /// The rest of the links, one tap away, as under the site's list.
     @ViewBuilder private var more: some View {
-        if let n = found?.count, n > VerseLinks.first(app.depth) {
+        if let n = found?.count, n > few {
             Button {
                 everything.toggle()
                 gather(keeping: lit?.verse)
@@ -210,14 +229,14 @@ struct LinksScreen: View {
     private func find() async {
         guard of != verse else { return }
         let v = verse, atlas = atlas
-        let list = await Task.detached(priority: .userInitiated) { atlas.links(of: v) }.value
+        let list = await VerseLinks.of(v, depth: app.depth, in: atlas)
         guard !Task.isCancelled else { return }
         grown = still ? 1 : 0
         // Back from a link that was followed: the map is as it was left.
         let stay = app.stays[v]
         app.stays[v]?.link = nil
         everything = stay?.link != nil && stay?.everyLink == true
-        all = list
+        (all, kinds) = list
         of = v
         gather(keeping: stay?.link)
         guard !still else { return }
@@ -226,9 +245,18 @@ struct LinksScreen: View {
         withAnimation(.easeOut(duration: 0.55)) { grown = 1 }
     }
 
+    /// The level changed, or commentary was opened: there may be more kinds of link.
+    private func findAgain() async {
+        let v = verse, list = await VerseLinks.of(v, depth: app.depth, in: atlas)
+        guard of == v, v == verse else { return }
+        (all, kinds) = list
+        gather(keeping: lit?.verse)
+    }
+
     /// Light as many as are asked for, staying on the same link when it is still among them.
     private func gather(keeping lit: Int?) {
-        let s = VerseLinks.steps(all ?? [], everything ? .max : VerseLinks.first(app.depth))
+        let s = VerseLinks.steps(all ?? [], everything ? .max : VerseLinks.first(app.depth), kinds: kinds)
+        few = everything ? VerseLinks.steps(all ?? [], VerseLinks.first(app.depth), kinds: kinds).links.count : s.links.count
         links = s.links
         at = lit.flatMap { v in s.links.firstIndex { $0.verse == v } } ?? s.strongest
     }
@@ -262,6 +290,9 @@ private struct ThumbRing: View {
 /// map above it never moves.
 private struct LinkCard: View {
     let links: [Link]
+    let kinds: [Int: LinkKind]
+    /// The verse these are links of is in the New Testament.
+    let fromNew: Bool
     let at: Int
     let none: Bool
     /// The screen's height, or nil beside the map, where the card fills its side.
@@ -280,6 +311,8 @@ private struct LinkCard: View {
                 VStack(alignment: .leading, spacing: 0) { name(lit); count(lit) }
             }
             .accessibilityElement(children: .combine)
+            // One line for every link of a verse that has any, so that the card keeps its height.
+            if !kinds.isEmpty { kind(lit).padding(.top, 2) }
             words(lit).padding(.top, 6)
             if !none {
                 HStack(spacing: 8) {
@@ -304,6 +337,18 @@ private struct LinkCard: View {
             .font(.headline).foregroundStyle(Color.accentColor)
             .lineLimit(1).minimumScaleFactor(0.7)
             .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+    }
+
+    /// What the passage is to this verse, in its arc's color.
+    private func kind(_ lit: Link?) -> some View {
+        let k = lit.flatMap { kinds[$0.verse] }
+        return HStack(alignment: .firstTextBaseline, spacing: 7) {
+            if let k { KindDot(kind: k) }
+            Text(lit == nil ? " " : k?.words(fromNew: fromNew) ?? "Linked passage").font(.subheadline).foregroundStyle(Color(k == nil ? "Muted" : "Ink"))
+                .lineLimit(1).minimumScaleFactor(0.7).fixedSize(horizontal: false, vertical: true)
+        }
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+        .accessibilityElement(children: .combine)
     }
 
     @ViewBuilder private func count(_ lit: Link?) -> some View {
@@ -333,7 +378,8 @@ private struct LinkCard: View {
             // The key has the focus, so the new link is said for it.
             guard UIAccessibility.isVoiceOverRunning, links.indices.contains(at + by) else { return }
             let l = links[at + by]
-            AccessibilityNotification.Announcement("\(app.atlas.label(l.verse, span: l.span)). \(VerseLinks.words(l, in: app.atlas))").post()
+            let k = kinds[l.verse].map { "\($0.words(fromNew: fromNew)). " } ?? ""
+            AccessibilityNotification.Announcement("\(app.atlas.label(l.verse, span: l.span)). \(k)\(VerseLinks.words(l, in: app.atlas))").post()
         } label: { Image(systemName: icon) }
             .buttonStyle(BigKey())
             .buttonRepeatBehavior(.enabled)

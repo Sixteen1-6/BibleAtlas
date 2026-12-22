@@ -10,6 +10,8 @@ final class AppModel {
         case ownAudio
         case player
         case settings
+        /// A note on a whole chapter.
+        case chapter(String, Place)
         var id: String {
             switch self {
             case .books: "books"
@@ -17,6 +19,7 @@ final class AppModel {
             case .ownAudio: "ownAudio"
             case .player: "player"
             case .settings: "settings"
+            case .chapter(let id, _): id
             }
         }
     }
@@ -82,12 +85,16 @@ final class AppModel {
         var link: Int?, everyLink = false
         var journey: String?, stop = 0
         var writer: Int?
-        /// The word or theme that was open, and the row of its list that was followed.
-        var step: VerseStep?, row: Int?
+        /// The pages that were open, one over the other, and the row of a list that was followed.
+        var way: Way?, row: Int?
+        /// How deep the list of the verse's notes was unfolded.
+        var unfolded: Depth?
     }
 
     /// By verse: its screens take it up again on the way back.
     @ObservationIgnored var stays: [Int: Stay] = [:]
+    /// The pages open on each of the verse's screens.
+    @ObservationIgnored var ways: [VerseTab: Way] = [:]
     /// The first verse in view on the page. Nothing is drawn from it.
     @ObservationIgnored var top: Int?
     @ObservationIgnored private var left: Spot?
@@ -155,6 +162,9 @@ final class AppModel {
         if focus == v { return closeVerse() }
         tab = .read
         asked = []
+        ways = [:]
+        // Looked at anew, it starts as every verse does.
+        stays[v]?.unfolded = nil
         focus = v
     }
 
@@ -176,6 +186,13 @@ final class AppModel {
         tab = t
     }
 
+    /// The page of one of a verse's notes, from its mark in the text.
+    func open(note id: String, on v: Int) {
+        if focus != v { tap(v) }
+        stays[v, default: .init()].way = Way(path: [.note(id, at: .simple)])
+        go(.more)
+    }
+
     // MARK: Going places
 
     func open(_ p: Place) { show(p, nil) }
@@ -183,6 +200,7 @@ final class AppModel {
     /// Close what is open and show this verse in its chapter. From another verse's
     /// screens the reader is still looking at verses, so this one is then in focus.
     func open(verse v: Int) {
+        if let focus, focus != v, let way = ways[tab], !way.path.isEmpty { stays[focus, default: .init()].way = way }
         remember(leavingFor: atlas.place(of: v), verse: v)
         show(atlas.place(of: v), Arrival(verse: v), focus: focus == nil ? nil : v)
     }
@@ -190,8 +208,8 @@ final class AppModel {
     /// The same from a row in the list of a word or a theme, which the way back then opens at.
     func open(verse v: Int, from step: VerseStep, row: Int) {
         if let focus, focus != v {
-            stays[focus, default: .init()].step = step
-            stays[focus]?.row = row
+            stays[focus, default: .init()].row = row
+            if ways[tab]?.path.last != step { ways[tab] = Way(path: [step]) }
         }
         open(verse: v)
     }
@@ -204,6 +222,7 @@ final class AppModel {
 
     private func show(_ p: Place, _ a: Arrival?, focus v: Int? = nil, tab t: VerseTab = .read, asked names: Set<VerseTab> = []) {
         guard atlas.isPlace(p) else { return }
+        if focus != v { ways = [:] }
         focus = v
         asked = names
         tab = shows(t) ? t : .read

@@ -62,16 +62,18 @@ struct ChapterPage: View {
         let range = atlas.verses(in: place)
         let book = text ?? Kept.book(place.book)
         let rows = book?.chapters[place.chapter - 1]
+        // Its marks and lines come with the words: nothing moves afterwards.
+        let ready = (rows != nil || plain) && PageNotes.shared.isReady
         ScrollViewReader { proxy in
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
                     ChapterHead(place: place)
-                    if rows != nil || plain {
+                    if ready {
+                        ChapterLines(place: place)
                         LazyVStack(alignment: .leading, spacing: 6) {
                             ForEach(range, id: \.self) { v in
                                 let i = v - range.lowerBound
-                                VerseRow(verse: v, number: i + 1, english: atlas.bsb[v], lines: rows?[i].lines ?? [], light: light)
-                                    .accessibilityFocused($heard, equals: v)
+                                VerseRow(verse: v, number: i + 1, english: atlas.bsb[v], lines: rows?[i].lines ?? [], isLayered: PageNotes.shared.marks.contains(v), light: light, heard: $heard)
                             }
                             // Inside, so that it keeps clear of the last verse when the page
                             // opens partway down and the heights above are still guesses.
@@ -105,13 +107,15 @@ struct ChapterPage: View {
                     light.freeUntil = .now + 8
                 }
             }
-            .background { Guide(place: place, range: range, light: light, ready: rows != nil || plain, proxy: proxy) { heard = $0 } rested: { settle() } turned: { turned(proxy, $0) } }
+            .background { Guide(place: place, range: range, light: light, ready: ready, proxy: proxy) { heard = $0 } rested: { settle() } turned: { turned(proxy, $0) } }
         }
         .background(Color("Page"))
         .task {
+            async let notes: Void = PageNotes.shared.load(atlas)
             do {
                 text = try await Self.load(place.book, atlas)
             } catch { plain = true }
+            await notes
             // A swipe into the next book must find its words ready too.
             for step in [1, -1] {
                 if let next = atlas.chapter(place, step: step), next.book != place.book { _ = try? await Self.load(next.book, atlas) }
@@ -235,12 +239,22 @@ struct VerseRow: View {
     let number: Int
     let english: String
     let lines: [PoetryLine]
+    var isLayered = false
     let light: PageLight
+    var heard: AccessibilityFocusState<Int?>.Binding
     @Environment(AppModel.self) private var app
     @Environment(\.dynamicTypeSize) private var typeSize
     @ScaledMetric(relativeTo: .caption) private var gutter: CGFloat = 23
 
     var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            row
+            if isLayered { LayersMark(verse: verse).padding(.leading, typeSize.isAccessibilitySize ? 0 : gutter + 6) }
+        }
+        .background { VerseGlow(verse: verse, light: light) }
+    }
+
+    private var row: some View {
         Button(action: open) {
             Group {
                 if typeSize.isAccessibilitySize {
@@ -256,13 +270,13 @@ struct VerseRow: View {
             .padding(.vertical, 6)
         }
         .buttonStyle(RowStyle())
-        .background { VerseGlow(verse: verse, light: light) }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Verse \(number). \(english.isEmpty ? omittedVerse : english)")
         .accessibilityHint("Shows its links, places and more along the bottom")
         .accessibilityAddTraits(.isButton)
         .modifier(InFocus(verse: verse))
         .accessibilityAction(.default, open)
+        .accessibilityFocused(heard, equals: verse)
     }
 
     static let tapped = "tappedVerse"

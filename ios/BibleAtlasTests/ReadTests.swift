@@ -368,7 +368,7 @@ final class ReadTests: XCTestCase {
         app.goBack()
         XCTAssertEqual(app.focus, v)
         XCTAssertEqual(app.tab, .more)
-        XCTAssertEqual(app.stays[v]?.step, .theme(3))
+        XCTAssertEqual(app.stays[v]?.way?.path, [.theme(3)])
         XCTAssertEqual(app.stays[v]?.row, ~there)
     }
 

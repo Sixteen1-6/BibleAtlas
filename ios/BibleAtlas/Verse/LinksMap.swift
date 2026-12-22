@@ -221,34 +221,41 @@ struct LinksGlow: View {
 
 // MARK: The verse's links
 
-/// An arc for each link, at rest.
+/// An arc for each link, at rest. Those of a kind have its color, and an echo is dashed.
 struct LinksArcs: View, Equatable {
     let atlas: Atlas
     let plan: LinksPlan
     let verse: Int
     let links: [Link]
+    let kinds: [Int: LinkKind]
 
-    static func == (a: Self, b: Self) -> Bool { a.plan == b.plan && a.verse == b.verse && a.links.elementsEqual(b.links) { $0.verse == $1.verse } }
+    static func == (a: Self, b: Self) -> Bool { a.plan == b.plan && a.verse == b.verse && a.kinds == b.kinds && a.links.elementsEqual(b.links) { $0.verse == $1.verse } }
 
     var body: some View {
         // Hundreds together are each drawn fainter, as on the site.
         let strength = links.count > 100 ? 0.4 : links.count > 40 ? 0.6 : 0.8
         Canvas { ctx, _ in
-            for l in links {
+            for l in links where kinds[l.verse] == nil {
                 ctx.stroke(plan.arc(verse, l.verse), with: .color(MapColor.arc(min(verse, l.verse), in: atlas).opacity(strength)), lineWidth: links.count > 100 ? 1.2 : 1.7)
+            }
+            // Over the rest, and never fainter for their number.
+            for l in links {
+                guard let k = kinds[l.verse] else { continue }
+                ctx.stroke(plan.arc(verse, l.verse), with: .color(k.onMap.opacity(0.95)), style: StrokeStyle(lineWidth: k.isDashed ? 1.6 : 2, dash: k.isDashed ? [4, 4] : []))
             }
         }
         .accessibilityHidden(true)
     }
 }
 
-/// The Bible itself: a bar for each book, the names of its parts, and a gold dot where each link ends.
+/// The Bible itself: a bar for each book, the names of its parts, and a dot where each link ends, gold unless it is of a kind.
 struct LinksLine: View, Equatable {
     let atlas: Atlas
     let plan: LinksPlan
     let links: [Link]
+    let kinds: [Int: LinkKind]
 
-    static func == (a: Self, b: Self) -> Bool { a.plan == b.plan && a.links.elementsEqual(b.links) { $0.verse == $1.verse } }
+    static func == (a: Self, b: Self) -> Bool { a.plan == b.plan && a.kinds == b.kinds && a.links.elementsEqual(b.links) { $0.verse == $1.verse } }
 
     private static let names = ["law": "Law", "history": "History", "wisdom": "Poetry", "major-prophets": "Prophets", "minor-prophets": "Prophets", "gospels": "Gospels", "acts": "Acts", "pauline": "Letters", "general": "Letters", "apocalyptic": "Revelation"]
 
@@ -274,8 +281,9 @@ struct LinksLine: View, Equatable {
                 under = y + size.height / 2
             }
             let r: CGFloat = links.count > 40 ? 2.8 : 3.6
-            for l in links {
-                ctx.fill(Path(ellipseIn: CGRect(x: x - r, y: plan.y(l.verse) - r, width: 2 * r, height: 2 * r)), with: .color(MapColor.lamp))
+            // Those of a kind last, or a neighbor's gold would cover them.
+            for l in links.filter({ kinds[$0.verse] == nil }) + links.filter({ kinds[$0.verse] != nil }) {
+                ctx.fill(Path(ellipseIn: CGRect(x: x - r, y: plan.y(l.verse) - r, width: 2 * r, height: 2 * r)), with: .color(kinds[l.verse]?.onMap ?? MapColor.lamp))
             }
         }
         .dynamicTypeSize(...DynamicTypeSize.xLarge)
@@ -289,10 +297,11 @@ struct LitArc: View {
     let plan: LinksPlan
     let verse: Int
     let to: Int
+    let kind: LinkKind?
     let grown: CGFloat
 
     var body: some View {
-        let arc = plan.arc(verse, to), color = MapColor.arc(min(verse, to), in: atlas)
+        let arc = plan.arc(verse, to), color = kind?.onMap ?? MapColor.arc(min(verse, to), in: atlas), isDashed = kind?.isDashed == true
         ZStack {
             // Set apart from the arcs it lies among.
             Grown(arc: arc, by: grown).stroke(MapColor.top.opacity(0.6), style: StrokeStyle(lineWidth: 7.5, lineCap: .butt, lineJoin: .round))
@@ -300,7 +309,7 @@ struct LitArc: View {
             ForEach([(13.0, 0.07), (9.0, 0.12), (6.0, 0.22)], id: \.0) { width, light in
                 Grown(arc: arc, by: grown).stroke(color.opacity(light), style: StrokeStyle(lineWidth: width, lineCap: .round, lineJoin: .round))
             }
-            Grown(arc: arc, by: grown).stroke(color, style: StrokeStyle(lineWidth: 3.6, lineCap: .round, lineJoin: .round))
+            Grown(arc: arc, by: grown).stroke(color, style: StrokeStyle(lineWidth: 3.6, lineCap: isDashed ? .butt : .round, lineJoin: .round, dash: isDashed ? [7, 6] : []))
         }
         .accessibilityHidden(true)
     }
@@ -322,6 +331,7 @@ struct LinksNames: View {
     let plan: LinksPlan
     let verse: Int
     let lit: Link?
+    let kind: LinkKind?
     /// The lit verse is named once its arc has reached it.
     let arrived: Bool
     @ScaledMetric(relativeTo: .subheadline) private var pill: CGFloat = 26
@@ -344,7 +354,7 @@ struct LinksNames: View {
                     .frame(width: room, height: line, alignment: .leading)
                     .offset(x: x + 14, y: at)
                     .opacity(arrived ? 1 : 0)
-                dot(MapColor.arc(min(verse, lit.verse), in: atlas)).offset(x: x - 8.75, y: to - 8.75).opacity(arrived ? 1 : 0)
+                dot(kind?.onMap ?? MapColor.arc(min(verse, lit.verse), in: atlas)).offset(x: x - 8.75, y: to - 8.75).opacity(arrived ? 1 : 0)
             }
             dot(MapColor.lamp).offset(x: x - 8.75, y: y - 8.75)
             Text(atlas.label(verse))
