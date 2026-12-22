@@ -16,7 +16,7 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.environ.get('BIBLEATLAS_REPO', os.path.abspath(os.path.join(HERE, '..', '..', '..', '..')))
 # The built data (atlas build), the forms, and the catalogue's hand-off files.
-D = os.environ.get('SEEN_DATA', f'{REPO}/web/public/data')
+D = os.environ.get('SEEN_DATA') or next((d for d in [os.path.join(HERE, '..', 'data', 'site')] if os.path.isdir(d)), f'{REPO}/web/public/data')  # a copy beside the tools is read first, so a build at the same time does not take the text away
 WORK = os.environ.get('SEEN_WORK', '/mnt/project-files/bible-atlas/figures/every/work')
 meta = json.load(open(f'{D}/meta.json', encoding='utf-8'))
 lem = json.load(open(f'{D}/lemmas.json', encoding='utf-8'))
