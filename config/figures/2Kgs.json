@@ -135,6 +135,45 @@
       ]
     },
     {
+      "id": "2-kings-2-17-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Kings 2:17",
+      "refs": [
+        "2 Kings 2:16"
+      ],
+      "strength": "some interpreters",
+      "short": "“Send them”: an order that may mean permission",
+      "about": "Elisha has said, “Do not send them,” but the sons of the prophets press him until he says, “Send them.” The words have the form of an order. They can be read as permission: the sons of the prophets may send the men.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Kings 2:17",
+        "part": "Command for permission",
+        "words": "Send them",
+        "means": "permission: you may send them"
+      },
+      "original": {
+        "note": "In Hebrew, the single word “send” stands here, in the form used to give an order to more than one person.",
+        "strong": [
+          "H7971"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the word under Heterosis of Moods, the imperative for the subjunctive, and gives its sense as: ye may send.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Kings 2:17",
+          "at": "Heterosis of Moods, Imperative for Subjunctive, p. 515",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/515/mode/1up",
+          "quote": "“Send”: i.e., ye may send.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken just as they stand, as Elisha telling them to send the men."
+    },
+    {
       "id": "2-kings-2-23-irony",
       "kind": "figure",
       "form": "irony",
@@ -263,6 +302,45 @@
           "quote": "the Baal prophets (comp. 1Ki 18:19 ) and false prophets of Jehovah ( 1Ki 22:6 ; 1Ki 22:11 ). Elisha’s sarcasm indicates that the former had not been wholly rooted out.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-3-16-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Kings 3:16",
+      "strength": "commonly held",
+      "short": "“Dig”: the name of the act, used as an order",
+      "about": "Elisha gives the LORD’s order: “Dig this valley full of ditches.” The Hebrew does not use the usual form for an order there. It has only the name of the action, “making”, and that stands for the order. It may make the order more forceful.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Kings 3:16",
+        "words": "Dig",
+        "means": "an order: the name of the action stands where a command is expected"
+      },
+      "original": {
+        "note": "In Hebrew, the word behind “Dig” is the common word for “make”, in a form that only names the action (“making”).",
+        "strong": [
+          "H6213"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the Hebrew word is an infinitive standing for the imperative. C. J. Ball (Ellicott’s Commentary) calls it an infinitive, equivalent to an energetic imperative.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 3:15-17",
+          "quote": "Make this valley full of trenches (עשׂה, inf. abs. for the imperative; for גּבים גּבים see Ges. 108, 4)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 3:16",
+          "quote": "Make. — Right (infinitive, equivalent to an energetic imperative)",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -928,6 +1006,74 @@
           "quote": "This is spoken ironically: as much as to say, You may look upon me as a very wicked man, for rebelling against my master and killing him: but look here; see, your chief men, the confidants and favourites of Joram, have slain seventy of his sons committed to their custody!",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-11-2-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Kings 11:2",
+      "refs": [
+        "2 Chronicles 22:11"
+      ],
+      "strength": "some interpreters",
+      "short": "“Hide”: a form for men, perhaps used of women",
+      "about": "Jehosheba puts Joash and his nurse in a bedroom to hide him from Athaliah. The Hebrew says that “they hid” him, in the form used for men. On one reading, “they” are Jehosheba and the nurse, so the form for men stands for the form for women.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Kings 11:2",
+        "words": "hide",
+        "means": "“they hid”: the form for men, which can be read as standing for the form for women"
+      },
+      "original": {
+        "note": "In Hebrew, the word behind “hide” says “they hid”, and its form is the one used for men.",
+        "strong": [
+          "H5641"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes “they” as Jehosheba and the nurse, and says that the masculine is used in the place of the feminine, as is often the case.",
+      "limit": "“They” can also be taken as Jehosheba and her husband Jehoiada. Then the form for men is the one to be expected. 2 Chronicles 22:11 says that “she hid Joash”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 11:2",
+          "quote": "they (Jehosheba and the nurse) concealed him ... The masculine is used in the place of the feminine, as is frequently the case.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-11-15-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Kings 11:15",
+      "strength": "some interpreters",
+      "short": "“Put to the sword”: can be read as an act’s name",
+      "about": "Jehoiada orders the commanders to bring Athaliah out and to kill anyone who follows her. For “put to the sword” the Hebrew does not use the form for an order that it has in “Bring her out”. It can be read as only the name of the action, standing for the order.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Kings 11:15",
+        "words": "put to the sword",
+        "means": "an order to kill: the name of the action stands where a command is expected"
+      },
+      "original": {
+        "note": "In Hebrew, the word behind “put” can be read as “putting to death”, a form that only names the action. “With the sword” follows it.",
+        "strong": [
+          "H4191"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the Hebrew word for slaying is an infinitive used instead of the imperative.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 11:15",
+          "quote": "Jehoiada then commanded the captains ... to lead out Athaliah between the ranks, and to slay every one who followed her, i.e., who took her part (המת, inf. abs. instead of imperative)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

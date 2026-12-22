@@ -236,6 +236,43 @@
       ]
     },
     {
+      "id": "mark-2-4-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Mark 2:4",
+      "strength": "some interpreters",
+      "short": "“Lowered”: Mark's Greek says “they lower”",
+      "about": "The men open the roof and lower the paralyzed man on his mat. Mark is telling what was already done, yet his word here is “they lower”, as if they were letting him down now. It can be read as what is happening now put for what was already done.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Present for past",
+        "ref": "Mark 2:4",
+        "words": "lowered",
+        "means": "they did let him down: already done, though spoken of as happening now"
+      },
+      "original": {
+        "note": "In Mark's Greek the word is chalōsin, “they lower”, which speaks of now, while “uncovered” just before it speaks of what was already done.",
+        "strong": [
+          "G5465",
+          "G0648"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under his heading The Present for the Past: the words say that they are letting down the bed, and mean that they did let it down.",
+      "limit": "The wording changes nothing in what happened, and the note does not claim to know why Mark put it this way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 2:4",
+          "at": "Heterosis of the Tenses, The Present for the Past, pp. 520-521",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/520/mode/1up",
+          "quote": "“They are letting down the bed”: i.e. , they did let down.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "mark-2-19-hypocatastasis",
       "kind": "figure",
       "form": "hypocatastasis",
@@ -436,6 +473,52 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/139/mode/1up",
           "quote": "In the Textus Receptus the “and” is omitted, but it is inserted both in the A.V. ... and R.V. ... It reads, in spite of this, as though the “and” were an addition to the text. Without it there is an Asyndeton, and a forcible conclusion flowing from it.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "mark-3-4-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Mark 3:4",
+      "refs": [
+        "Mark 3:2"
+      ],
+      "strength": "commonly held",
+      "short": "“Lawful” can be read as “more lawful”",
+      "about": "Jesus asks which is lawful on the Sabbath, to do good or to do evil. The word is only “lawful”, but the question sets two acts side by side. It can be read as asking which is more lawful: the good He would do, or the evil of those who were watching Him.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plain word for one that compares",
+        "ref": "Mark 3:4",
+        "words": "lawful",
+        "means": "more lawful: to do good rather than to do evil"
+      },
+      "original": {
+        "note": "In Mark's Greek the question has only exestin, “it is lawful”, with no word for “more”.",
+        "strong": [
+          "G1832"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under his heading The Positive for the Comparative, explains the question as more lawful to do good than to do evil, the evil being that His enemies were watching Him. Joseph Benson says Jesus asked whether it was not more lawful to do good than to do evil: for Him to save lives than for them to plot His death.",
+      "limit": "The words do not mean that it is ever lawful to do evil. The question is also heard as saying that to leave good undone is itself to do evil.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 3:4",
+          "at": "Heterosis of Degree, The Positive for the Comparative, p. 526",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/526/mode/1up",
+          "quote": "“Is it lawful to do good on the sabbath-days or to do evil?”: i.e. , more lawful to do good than to do evil. The evil His enemies did on the sabbath was in watching Him.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Mark 3:4",
+          "quote": "he appealed to the dictates of their own minds, whether it was not more lawful to do good on the sabbath days , than to do evil; to save life , than to kill. He meant, more lawful for him to save men's lives, than for them to plot his death without the least provocation.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

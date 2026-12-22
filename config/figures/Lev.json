@@ -458,6 +458,39 @@
       ]
     },
     {
+      "id": "leviticus-6-18-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Leviticus 6:18",
+      "strength": "some interpreters",
+      "short": "“Will become holy” can be read as an order",
+      "about": "The verse says that anything touching these offerings “will become holy”. The words say what will be. One reading takes them as an order about who may touch the offerings: none but the priests, who were anointed for this.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "Leviticus 6:18",
+        "words": "will become holy",
+        "means": "on this reading, an order: none but the priests may touch the offerings"
+      },
+      "original": {
+        "note": "In Hebrew the last word of the verse is yiqdash, “will be holy”, in a form usually used for what is not yet done. The words before it can speak of a person or of a thing that touches.",
+        "strong": [
+          "H6942"
+        ]
+      },
+      "evidence": "John Calvin says Moses seems to him to prescribe that none but the priests should touch the offering, since the sons of Aaron were anointed so that they alone might touch what was consecrated to God. Therefore, he says, the verb in the future tense is put for the imperative.",
+      "limit": "This is one reading. Others take the words as they stand: whatever touches the offerings becomes holy by touching them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Leviticus 6:18",
+          "quote": "in this passage Moses seems to me to prescribe that none but the priests should touch the minha. ... For we know that the sons of Aaron were anointed with this object, that they alone might be allowed to touch whatever was consecrated to God. Therefore the verb in the future tense is put for the imperative.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "leviticus-6-25-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -725,6 +758,42 @@
           "on": "Leviticus 6:25-26",
           "quote": "The flesh of the victim, which represented the sinner for whom atonement was now made, was to be solemnly, and most exclusively, appropriated by those who were appointed to mediate between the sinner and the Lord. The far-reaching symbolism of the act met its perfect fulfillment in the One Mediator who took our nature upon Himself.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "leviticus-11-2-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Leviticus 11:2",
+      "strength": "some interpreters",
+      "short": "“These ones”: one beast may stand for many",
+      "about": "God tells Israel which animals they may eat. The Hebrew speaks of a single living thing, “this”, where the English has “these ones”. It can be read as one named for many: these are the beasts Israel may eat.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Singular for plural",
+        "ref": "Leviticus 11:2",
+        "words": "these ones",
+        "means": "the many beasts Israel may eat, spoken of in Hebrew as one"
+      },
+      "original": {
+        "note": "In Hebrew the words are zot hachayyah, “this” and “the living thing”: one is named, where the English has “these ones”.",
+        "strong": [
+          "H2063",
+          "H2416"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under The Singular for the Plural. He gives the words as, this is the beast which ye shall eat, and explains them: these are the beasts.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 11:2",
+          "at": "Heterosis of Number: The Singular for the Plural, pp. 528-529",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/528/mode/1up",
+          "quote": "“This is the beast which ye shall eat”: i.e., these are the beasts, as in A.V.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1499,6 +1568,42 @@
           "retrieved": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "leviticus-19-24-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Leviticus 19:24",
+      "strength": "some interpreters",
+      "short": "“Praises” in Hebrew can speak of great praise",
+      "about": "In a tree’s fourth year all its fruit is set apart to the LORD as “a praise offering”. The Hebrew word says praises, more than one. It can be read as many named for one, to speak of the great praise and glory of the LORD.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "Leviticus 19:24",
+        "words": "praise offering",
+        "means": "the great praise and glory of the LORD, spoken of in Hebrew as “praises”"
+      },
+      "original": {
+        "note": "In Hebrew the word is hillulim, “praises”: more than one, where the English has one praise offering.",
+        "strong": [
+          "H1974"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under The Plural for the Singular: he gives the Hebrew as holiness of praises to the Lord, and explains that in the fourth year the fruit was counted as holy to the great praise and glory of Jehovah.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Leviticus 19:24",
+          "at": "Heterosis of Number: The Plural for the Singular, p. 529",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/529/mode/1up",
+          "quote": "Heb. (margin), it shall be “holiness of praises to the Lord”: i.e., the fruit of a young tree was not to be eaten for three years, but in the fourth year it was to be counted as holy to the great praise and glory of Jehovah.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The word can also be taken as it stands, of more than one praise given to the LORD."
     },
     {
       "id": "leviticus-20-9-synecdoche",
