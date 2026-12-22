@@ -1,6 +1,296 @@
 {
   "notes": [
     {
+      "id": "1-john-1-1-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "1 John 1:1",
+      "strength": "some interpreters",
+      "short": "“Which we have”: three clauses begin alike",
+      "about": "Clause after clause begins “which we have”, and the verse itself opens “That which was.” The same word coming back again and again is read as stressing, very solemnly, what the letter is about, and as giving it a stately opening.",
+      "lines": [
+        {
+          "ref": "1 John 1:1",
+          "words": "which we have heard,",
+          "key": "which we have"
+        },
+        {
+          "ref": "1 John 1:1",
+          "words": "which we have seen with our own eyes,",
+          "key": "which we have"
+        },
+        {
+          "ref": "1 John 1:1",
+          "words": "which we have gazed upon and touched with our own hands",
+          "key": "which we have"
+        }
+      ],
+      "refs": [
+        "1 John 1:3"
+      ],
+      "original": {
+        "note": "In John's Greek one small word, ho (“that which”), opens the verse and each of these three clauses. It comes a fifth time at the start of verse 3.",
+        "strong": [
+          "G3739"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists these verses under Anaphora, clauses that begin alike. He counts the Greek pronoun five times, the fifth in verse 3, and says the repeating stresses with great solemnity the subject of the letter, which opens in so stately a manner.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:1-3",
+          "at": "Anaphora, or Like Sentence-Beginnings, p. 205",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/205/mode/1up",
+          "quote": "“That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon ... That which we have seen and heard declare we unto you.” This five-fold repetition of the pronoun ὃ (ho), which, emphasizes with great solemnity the subject of the epistle which is opened thus in so stately a manner.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-1-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "1 John 1:1",
+      "strength": "commonly held",
+      "short": "Heard, seen, gazed upon, touched: surer each step",
+      "about": "The four verbs rise from hearing to seeing, from seeing to an earnest gaze, and from gazing to touch. Each is a closer and surer proof than the one before, and touch, the last, may be named to show that the Son of God truly came as a man and did not only seem to.",
+      "lines": [
+        {
+          "ref": "1 John 1:1",
+          "words": "which we have heard,",
+          "key": "heard"
+        },
+        {
+          "ref": "1 John 1:1",
+          "words": "which we have seen with our own eyes,",
+          "key": "seen"
+        },
+        {
+          "ref": "1 John 1:1",
+          "words": "which we have gazed upon",
+          "key": "gazed upon"
+        },
+        {
+          "ref": "1 John 1:1",
+          "words": "and touched with our own hands",
+          "key": "touched"
+        }
+      ],
+      "original": {
+        "note": "In John's Greek “gazed upon” is a different word from “seen”, and it is read as the stronger of the two: a steady, earnest look.",
+        "strong": [
+          "G2300",
+          "G3708"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the four verbs a series rising in gradation: sight convinces more than hearing, and touch more than sight. Albert Barnes says the third verb seems meant to be stronger than the second, and that John goes beyond sight, which might be called a mere appearance, to touch, which could not be.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 1:1",
+          "quote": "heard . . . seen . . . looked upon . . . handled--a series rising in gradation. Seeing is a more convincing proof than hearing of; handling, than even seeing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 1:1",
+          "quote": "The word used here seems designed to be more emphatic or intensive than the one occurring before. ... It was not merely that he had been seen by the eye, for then it might be pretended that this was a mere appearance ... and, lastly, that he had been actually touched and handled, showing that it could not have been a mere appearance",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-1-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 John 1:1",
+      "strength": "widely agreed",
+      "short": "“That which” can mean “Him who”: the Son",
+      "about": "John opens with “That which,” as if he spoke of a thing. The words can be read as “Him who”: Jesus, the Word of life, the Son who was from the beginning, and whom John had heard, seen and touched.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Word for a thing, used of a person",
+        "ref": "1 John 1:1",
+        "words": "That which",
+        "means": "on one reading, Him who was from the beginning, Jesus Christ, though the Greek word is one for a thing"
+      },
+      "refs": [
+        "1 John 2:13",
+        "John 1:1",
+        "John 1:14"
+      ],
+      "original": {
+        "note": "In Greek the first word is ho, “that which,” the form used for a thing, where the form for a man would be hos, “he who.”",
+        "strong": [
+          "G3739"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech), under The Neuter for the Masculine or Feminine, reads the words as Him who was. Adam Clarke takes them as Jesus Christ, who was from eternity. A. R. Fausset (Jamieson, Fausset and Brown) says they answer to “Him that is” in 2:13, and that John speaks here of the personal incarnate Word, not of Christ's teaching.",
+      "limit": "The words can also be read more widely, of all that was seen and heard of Him. Either way John has Jesus Christ in view, who became flesh and was seen and touched. The wording does not make Him less than a person.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:1",
+          "at": "Heterosis, the Neuter for the Masculine or Feminine, p. 534",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/534/mode/1up",
+          "quote": "“That which was from the beginning,” etc.: i.e., Him who was.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 1:1",
+          "quote": "That which was from the beginning - That glorious personage, Jesus Christ the Lord, Who was from eternity; him, being manifested in the flesh, we have heard proclaim the doctrine of eternal life",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 1:1",
+          "quote": "That which was--not \"began to be,\" but was essentially (Greek, \"een,\" not \"egeneto\") before He was manifested ( Jo1 1:2 ); answering to \"Him that is from the beginning\" ( Jo1 2:13 ) ... This proves against Socinians he is here speaking of the personal incarnate Word, not of Christ's teaching from the beginning of His official life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-5-metaphor",
+      "kind": "figure",
+      "form": "metaphor",
+      "ref": "1 John 1:5",
+      "strength": "widely agreed",
+      "short": "“God is light”: perfectly pure, with nothing dark",
+      "about": "John says that God is light. The picture shows what God is like: He is perfectly pure and wise, with no sin or ignorance in Him at all. What light is to the world around us, God is to the soul.",
+      "figure": {
+        "name": "Metaphor",
+        "ref": "1 John 1:5",
+        "words": "God is light",
+        "means": "God's perfect purity and wisdom, with no sin or ignorance in Him"
+      },
+      "evidence": "E. W. Bullinger lists the verse where God is spoken of as light, and calls it a wondrous metaphor. Adam Clarke: an emblem of God's purity, perfection and goodness; He is to the soul what light is to the world. Albert Barnes: an emblem of purity and knowledge; in God is no sin or ignorance. A. R. Fausset (Jamieson, Fausset and Brown): God is in the spiritual world what light is in the natural.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:5",
+          "at": "Anthropopatheia, or Condescension, p. 896",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/896/mode/1up",
+          "quote": "God is spoken of as Light. 1Jn 1:5. It would require a volume to investigate and carry out all that is taught by this wondrous Metaphor.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 1:5",
+          "quote": "Light is the purest, the most subtile, the most useful, and the most diffusive of all God's creatures; it is, therefore, a very proper emblem of the purity, perfection, and goodness of the Divine nature. God is to human soul, what the light is to the world",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 1:5",
+          "quote": "Light, in the Scriptures, is the emblem of purity, truth, knowledge, prosperity, and happiness ... He is perfectly pure, without any admixture of sin. He has all knowledge, with no admixture of ignorance on any subject.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 1:5",
+          "quote": "What light is in the natural world, that God, the source of even material light, is in the spiritual, the fountain of wisdom, purity, beauty, joy, and glory. ... no ignorance, error, untruthfulness, sin, or death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-8-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "1 John 1:8-10",
+      "strength": "commonly held",
+      "short": "From fooling ourselves to calling God a liar",
+      "about": "Denying our sin gets worse step by step. If we say we have no sin, we deceive ourselves. If we say we have not sinned, we go a step further and make God a liar, since His word says that all are sinners. The climb may start at verse 6, with “we lie.”",
+      "lines": [
+        {
+          "ref": "1 John 1:8",
+          "words": "If we say we have no sin, we deceive ourselves,",
+          "key": "deceive ourselves"
+        },
+        {
+          "ref": "1 John 1:10",
+          "words": "If we say we have not sinned, we make Him out to be a liar,",
+          "key": "liar"
+        }
+      ],
+      "refs": [
+        "1 John 1:6"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it a gradation: we lie in verse 6, we deceive ourselves in verse 8, and worst of all we make Him a liar in verse 10. John Calvin says that in verse 10 John goes still further: those who claim to be pure blaspheme God and accuse Him of falsehood.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 1:10",
+          "quote": "we make him a liar--a gradation; Jo1 1:6 , \"we lie\"; Jo1 1:8 , \"we deceive ourselves\"; worst of all, \"we make Him a liar,\" by denying His word that all men are sinners",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 1:10",
+          "quote": "He goes still further, that they who claim purity for themselves blaspheme God. For we see that he everywhere represents the whole race of man as guilty of sin. Whosoever then tries to escape this charge carries on war with God, and accuses him of falsehood",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-10-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 1:10",
+      "strength": "some interpreters",
+      "short": "“Make Him out to be a liar” may name an attempt",
+      "about": "John writes that if we say we have not sinned, “we make Him out to be a liar.” The words can be read as speaking of a thing tried as if it were done: as far as it lies in us, we attempt to make God a liar. Much the same words come in 1 John 5:10.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Active verbs, for the design or attempt",
+        "ref": "1 John 1:10",
+        "words": "make Him out to be a liar",
+        "means": "we attempt, as far as it lies in us, to make God a liar"
+      },
+      "original": {
+        "note": "In Greek the words are simply that we make Him a liar.",
+        "strong": [
+          "G4160",
+          "G5583"
+        ]
+      },
+      "refs": [
+        "1 John 5:10"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Idioma, where active verbs express the agent's design or attempt to do anything, even though the thing was not actually done. He gives the sense here as attempting, so far as in us lies, to make God a liar, and points to 1 John 5:10 as well.",
+      "limit": "This is one reading of the words. They do not say that God could in fact be made a liar.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 1:10",
+          "at": "Idioma; or, Idiom: Idiomatic usages of Verbs, pp. 821-822",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/821/mode/1up",
+          "quote": "The Hebrews used active verbs to express the agent’s design or attempt to do anything, even though the thing was not actually done ... We have the same usage in the New Testament. ... “We make him ( i.e. , we attempt so far as in us lies to make him) a liar.” (See also chapter 5:10)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-2-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -71,6 +361,87 @@
           "quote": "“Not for ours only, but also for the whole world”: i.e., for all people; without distinction. See Metonymy of the Subject.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 2:2",
+      "strength": "commonly held",
+      "short": "“The sins of” is carried over from “our sins”",
+      "about": "Jesus is the atoning sacrifice for our sins, and “also for the sins of the whole world.” In the Greek the words “the sins of” are left out the second time: John writes only that it is for the whole world as well. They are carried over from “our sins,” just before.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of repeated words",
+        "ref": "1 John 2:2",
+        "words": "the sins of",
+        "means": "words the Greek leaves out before “the whole world,” carried over from “our sins” earlier in the verse"
+      },
+      "original": {
+        "note": "In John's Greek the word for sins comes only once in this verse, in “our sins.” The last part has no word for it, and says only: for the whole world.",
+        "strong": [
+          "G0266",
+          "G2889"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse where an omission is supplied by repeating a word or words out of the preceding clause, and says the words are correctly repeated from there. Albert Barnes (Barnes' Notes) says the phrase “the sins of” is not in the original, but is not improperly supplied, since the connection demands it.",
+      "limit": "This note is only about the missing words. Christians differ on how “the whole world” is meant here, and the missing words do not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:2",
+          "at": "The Ellipsis of Repetition, Nouns and Pronouns, p. 80",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/80/mode/1up",
+          "quote": "“He is the propitiation for our sins: and not for ours only, but also for the sins of the whole world.” ... The words here are correctly repeated from the preceding clause. The contrast is between “ours” and “the world.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 2:2",
+          "quote": "But also for the sins of the whole world - The phrase \"the sins of\" is not in the original, but is not improperly supplied, for the connection demands it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "1 John 2:3-6",
+      "strength": "some interpreters",
+      "short": "To know Him, to be in Him, to abide in Him",
+      "about": "Three sayings about the believer and Christ can be read as going up by steps: we know Him, we are in Him, we abide in Him. The thought then grows from knowledge to fellowship, and from fellowship to a faithfulness that lasts.",
+      "lines": [
+        {
+          "ref": "1 John 2:3",
+          "words": "By this we can be sure that we have come to know Him",
+          "key": "know Him"
+        },
+        {
+          "ref": "1 John 2:5",
+          "words": "By this we know that we are in Him",
+          "key": "in Him"
+        },
+        {
+          "ref": "1 John 2:6",
+          "words": "Whoever claims to abide in Him must walk as Jesus walked.",
+          "key": "abide in Him"
+        }
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says verse 5 does not merely repeat the knowing of verse 3 but expands it, and gives, following an earlier commentator, a gradation through verses 3, 5 and 6: knowledge, fellowship, abiding constancy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:5",
+          "quote": "Not merely repeating the proposition, Jo1 2:3 , ... but expanding the \"know Him\" of Jo1 2:3 , into ... \"we are in Him.\" ... There is a gradation: Jo1 2:3 , \"know Him\"; Jo1 2:5 , \"we are in Him\"; Jo1 2:6 , \"abideth in Him\"; respectively, knowledge, fellowship, abiding constancy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -184,6 +555,39 @@
           "quote": "In Jo1 2:12-13 , the apostle uses the word γράφω graphō - I write - in relation to children, fathers, and young men; in the passage before us, and in the next verse, he again addresses children, fathers, and young men, and in relation to the two latter, he says ἔγραψα egrapsa - \"I have written.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-13-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 2:13",
+      "strength": "some interpreters",
+      "short": "“I have written” may speak from the reader's side",
+      "about": "John says “I am writing” twice and then “I have written,” yet he may mean this same letter each time. By the time a reader received it, the writing would be past. On this reading “I have written” looks at the letter from the reader's side, and “I am writing” from John's own.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "1 John 2:13",
+        "words": "I have written",
+        "means": "this same letter, spoken of as already written, as it would be when the reader received it"
+      },
+      "original": {
+        "note": "In Greek the same word changes from “I write” to “I wrote,” as of something already done.",
+        "strong": [
+          "G1125"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the words refer not to a former letter but to this one. He calls it an idiom to put the past tense, regarding the time from the reader's point of view, since the writing would be past when he should receive it. With “I write” John speaks from his own point of view.",
+      "limit": "This is one reading of why John changes from “I am writing” to “I have written.” The change has also been taken to point back to something he wrote before.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 John 2:13",
+          "quote": "The \"I wrote\" refers not to a former Epistle, but to this Epistle. It was an idiom to put the past tense, regarding the time from the reader's point of view; when he should receive the Epistle the writing would be past. When he uses \"I write,\" he speaks from his own point of view.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -386,6 +790,42 @@
       ]
     },
     {
+      "id": "1-john-2-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 2:19",
+      "strength": "some interpreters",
+      "short": "“Their departure” is left unsaid in the Greek",
+      "about": "John says these people “went out from us,” and that “their departure” made it clear they did not belong. In the Greek his last sentence leaves their going out unsaid: “but,” he writes, so that it might be made plain. The missing words can be understood from the start of the verse: they went out.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of repeated words",
+        "ref": "1 John 2:19",
+        "words": "their departure",
+        "means": "the Greek leaves this out; “they went out” can be understood from the start of the verse"
+      },
+      "original": {
+        "note": "In John's Greek the last sentence has no word for leaving. After “but” it goes straight on to say: so that it might be made plain.",
+        "strong": [
+          "G2443",
+          "G5319"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse where omitted words are supplied by repeating them out of a preceding clause, and says the Authorized Version correctly supplies that they went out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:19",
+          "at": "The Ellipsis of Repetition, Connected Words out of a Preceding Clause, pp. 103-104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/103/mode/1up",
+          "quote": "Here the Ellipsis is correctly supplied in the A.V. ... “ they went out .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-20-type",
       "kind": "figure",
       "form": "type",
@@ -427,6 +867,99 @@
           "on": "1 John 2:20",
           "quote": "when he says that they had an unction from the Holy One, he alludes, no doubt, to the ancient types. The oil by which the priests were anointed was obtained from the sanctuary ... he was anointed by the Father, that he might pour forth on us a manifold abundance from his own fullness. ... we are not otherwise made partakers of the Spirit than through Christ",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-26-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 2:26",
+      "strength": "widely agreed",
+      "short": "“Trying to deceive you”: tried, not done",
+      "about": "John writes about people who are “trying to deceive” his readers. His own words speak of them simply as deceiving the readers, as if the thing they try were being done. This need not mean that the readers had really been led away.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Active verbs, for the design or attempt",
+        "ref": "1 John 2:26",
+        "words": "trying to deceive",
+        "means": "trying to lead the readers into error"
+      },
+      "original": {
+        "note": "In Greek there is no separate word for trying: the words speak of those who deceive you, or lead you astray.",
+        "strong": [
+          "G4105"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Idioma, where active verbs express the design or attempt to do a thing: those that would, or that try to, deceive you. Albert Barnes says John does not mean that they had actually seduced them, but that there was danger that they might be led into error. A. R. Fausset (Jamieson, Fausset and Brown) reads the words as trying to seduce or lead into error.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:26",
+          "at": "Idioma; or, Idiom: Idiomatic usages of Verbs, pp. 821-822",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/821/mode/1up",
+          "quote": "The Hebrews used active verbs to express the agent’s design or attempt to do anything, even though the thing was not actually done ... “These things have I written unto you concerning them that seduce (or deceive) you”: i.e. , that would, or that try to, deceive you.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 2:26",
+          "quote": "The word \"seduce\" means to lead astray; and it here refers to those who would seduce them ... The apostle does not mean that they had actually seduced them, for he states in the following verse that they were yet safe; but he refers to the fact that there was danger that they might be led into error.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 2:26",
+          "quote": "seduce you--that is, are trying to seduce or lead you into error.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-1-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 3:1",
+      "strength": "commonly held",
+      "short": "To “be called” God's children can mean to be them",
+      "about": "John marvels that we should “be called” children of God. To be called a thing can be a way of saying that one is that thing. Read so, the words mean that we should be God's children. John then says it outright: “And that is what we are!”",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special idiomatic usages of nouns and verbs",
+        "ref": "1 John 3:1",
+        "words": "be called",
+        "means": "to be God's children"
+      },
+      "original": {
+        "note": "In Greek the word is the one for calling or naming, and “we are” follows it as a statement of its own.",
+        "strong": [
+          "G2564",
+          "G1510"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech among special idiomatic usages: to be called is used of being acknowledged, accounted, or simply of being. Albert Barnes says the meaning is that we should be the sons of God, the word called being often used in the sense of to be.",
+      "limit": "The words can also be taken as being acknowledged or accounted children of God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:1",
+          "at": "Idioma; or, Idiom: Special idiomatic usages of Nouns and Verbs, pp. 829-830",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/829/mode/1up",
+          "quote": "To be called is used of being acknowledged, accounted , or simply of being . ... “That we should be called the sons of God.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 3:1",
+          "quote": "That we should be called the sons of God - That is, that we should \"be\" the sons of God - the word \"called\" being often used in the sense of \"to be.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -475,6 +1008,210 @@
       ]
     },
     {
+      "id": "1-john-3-5-same",
+      "kind": "parallelism",
+      "form": "same",
+      "ref": "1 John 3:5-8",
+      "strength": "some interpreters",
+      "short": "Why Christ came, said again in other words",
+      "about": "John can be read here as saying one thing twice, in other words: Christ appeared to take away sins, and He was revealed to destroy the works of the devil. Read this way, the two go together: where Christ puts forth His power, He drives off the devil as well as sin.",
+      "lines": [
+        {
+          "ref": "1 John 3:5",
+          "words": "But you know that Christ appeared to take away sins,",
+          "key": "take away"
+        },
+        {
+          "ref": "1 John 3:8",
+          "words": "This is why the Son of God was revealed, to destroy the works of the devil.",
+          "key": "destroy"
+        }
+      ],
+      "pairs": [
+        [
+          "appeared",
+          "revealed"
+        ],
+        [
+          "sins",
+          "works of the devil"
+        ]
+      ],
+      "evidence": "John Calvin says that in verse 8 John repeats in other words what he had said before, that Christ came to take away sins. He adds that wherever Christ puts forth His power He puts the devil to flight as well as sin, so those in whom sin reigns cannot be counted among His members.",
+      "limit": "Verses 5 and 8 may also be read as giving two purposes: one now, taking sins away in grace, and one still to come, destroying the devil's works in power.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 3:8",
+          "quote": "He repeats in other words what he had before said, that Christ came to take away sins. Hence two conclusions are to be drawn, that those in whom sin reigns cannot be reckoned among the members of Christ, and that they can by no means belong to his body; for wherever Christ puts forth his own power, he puts the Devil to flight as well as sin.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-6-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 John 3:6",
+      "strength": "commonly held",
+      "short": "“Has seen Him or known Him” can speak of now",
+      "about": "John says that no one who goes on sinning has seen Him or known Him. The words are about the past, but they can be read as speaking of now: the one who goes on in sin does not see Him and does not know Him.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for present",
+        "ref": "1 John 3:6",
+        "words": "has seen Him or known Him",
+        "means": "on one reading, sees Him or knows Him now, though the words speak of the past"
+      },
+      "original": {
+        "note": "In Greek both words, heōraken and egnōken, are in the form for what has already been done: has seen, has known.",
+        "strong": [
+          "G3708",
+          "G1097"
+        ]
+      },
+      "evidence": "Adam Clarke says it is very likely that John here puts the past for the present: he who sins against God does not see Him, nor know Him. E. W. Bullinger (Figures of Speech), under The Past for the Present, gives the sense as seeth Him not, neither knoweth Him.",
+      "limit": "This is one reading. The words can also be taken just as they stand, of someone who has never truly seen Him or known Him. The note does not settle whether such a person once knew Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 John 3:6",
+          "quote": "It is very likely that here he puts, after the manner of the Hebrew, the preterite for the present: He who sins against God doth not see him, neither doth he know him",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:6",
+          "at": "Heterosis, the Past for the Present, p. 518",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/518/mode/1up",
+          "quote": "“Whosoever sinneth hath not seen him, neither known him”: i.e., seeth Him not, neither knoweth Him.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-7-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 3:7",
+      "strength": "some interpreters",
+      "short": "“Practices righteousness” can mean a way of living",
+      "about": "John says that the one who “practices righteousness” is righteous. On one reading, to do righteousness is a way of speaking about how a person lives: walking and living willingly, earnestly and joyfully as one whom God has justified.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special idiomatic usages of nouns and verbs",
+        "ref": "1 John 3:7",
+        "words": "practices righteousness",
+        "means": "willingly, earnestly and joyfully walking and living as one whom God has justified"
+      },
+      "original": {
+        "note": "In Greek the words are the one doing righteousness, with a word that means to do or to make.",
+        "strong": [
+          "G4160",
+          "G1343"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech among special idiomatic usages of nouns and verbs, where to do justice or righteousness is used for willingly, earnestly and joyfully walking and living as one whom God has justified.",
+      "limit": "This is one writer's reading. The words can also be taken plainly, of doing what is right. Christians differ on how being justified and living rightly belong together, and this note does not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:7",
+          "at": "Idioma; or, Idiom: Special idiomatic usages of Nouns and Verbs, p. 828",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/828/mode/1up",
+          "quote": "“ To do justice or righteousness ” is used for willingly, earnestly and joyfully walking and living as one whom God has justified. 1Jn 3:7",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-7-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 John 3:7",
+      "strength": "some interpreters",
+      "short": "“Righteousness,” then “righteous”: one root",
+      "about": "John says “righteousness,” then “righteous,” then “righteous” again of Christ. In Greek, as in English, these are one root in two forms. The one who does what is right is righteous, as Christ is.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "1 John 3:7",
+        "words": "practices righteousness is righteous",
+        "means": "a noun, then its own adjective: one root in two forms"
+      },
+      "original": {
+        "note": "In Greek the noun is dikaiosune, righteousness, and the adjective is dikaios, righteous, both from one root.",
+        "strong": [
+          "G1343",
+          "G1342"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, the figure in which one word comes back in other inflections, and marks righteousness, righteous and righteous as the repeated word. He gives the words only, and does not explain their force there.",
+      "limit": "This note is only about the repeated word. It does not claim that doing right is what makes a person righteous.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:7",
+          "at": "Polyptoton, or Many Inflections, pp. 271-272",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/271/mode/1up",
+          "quote": "“Little children, let no man deceive you; he that doeth righteousness is righteous, even as He is righteous. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-8-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 3:8",
+      "strength": "commonly held",
+      "short": "“Has been sinning”: then, and still now",
+      "about": "John says the devil “has been sinning from the very start.” The Greek is shorter: it says that from the beginning the devil sins. More can be understood than is said: he sinned from the beginning, and he still goes on sinning.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of connected words",
+        "ref": "1 John 3:8",
+        "words": "has been sinning",
+        "means": "he sinned from the beginning and still sins; the Greek leaves “and still sins” unsaid"
+      },
+      "original": {
+        "note": "In John's Greek there is one word here for the devil's sinning, and it speaks of the present: from the beginning the devil sins. No second word says that he still does.",
+        "strong": [
+          "G0264",
+          "G0746"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse where certain connected words are omitted in the same member of a passage, and adds in brackets that the devil still sins. J. A. Bengel (Gnomon) calls the wording an abbreviated expression: the devil has sinned from the beginning, is the cause of all sins, and still goes on sinning.",
+      "limit": "Others find the same sense in the one word for sinning just as it stands, with nothing left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:8",
+          "at": "Absolute Ellipsis, When Certain Connected Words are omitted in the same Member of a Passage, pp. 51-52",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/51/mode/1up",
+          "quote": "“The devil sinneth from the beginning [and still sinneth ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 3:8",
+          "quote": "An abbreviated expression: that is, has sinned from the beginning, and is the cause of all sins, and still goes on sinning",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/3.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-3-10-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -497,6 +1234,126 @@
           "quote": "Neither he who loveth not his brother. ... Hence this clause is added instead of an explanation. But I have already stated the reason why the whole of righteousness is included in brotherly love. The love of God holds, indeed, the first place; but as on it depends love towards men, it is often, as a part for the whole, comprehended under it, and also the latter under the former.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 3:10",
+      "strength": "some interpreters",
+      "short": "“Not of God” can be read as not born of God",
+      "about": "John says that anyone who does not practice righteousness “is not of God”: he is not one of God's children. The words can also be filled out from verse 9, which speaks of being “born of God.” On that reading “born” is left out here and understood: such a person is not born of God.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a repeated word",
+        "ref": "1 John 3:10",
+        "words": "not of God",
+        "means": "can be filled out as not born of God, with “born” carried over from verse 9"
+      },
+      "refs": [
+        "1 John 3:9"
+      ],
+      "original": {
+        "note": "In John's Greek this verse says only that such a person is not of God (ek, “from” or “out of”). It has no word for “born,” though verse 9 does.",
+        "strong": [
+          "G1537"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse where an omitted verb is to be repeated from a preceding clause, and puts the word born in brackets, taking it from verse 9.",
+      "limit": "The words also make good sense just as they stand, with nothing added.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:10",
+          "at": "The Ellipsis of Repetition, Where the omitted Verb is to be repeated from a preceding clause, p. 93",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/93/mode/1up",
+          "quote": "“Whosoever doeth not righteousness is not [ born ] of God,” from verse 9.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-17-meiosis",
+      "kind": "figure",
+      "form": "meiosis",
+      "ref": "1 John 3:17",
+      "strength": "some interpreters",
+      "short": "Goods held back, set beside a life laid down",
+      "about": "Verse 16 says Jesus laid down His life for us, and that we ought to do the same for our brothers. Here far less is asked: a share of “earthly possessions,” the means of living. The one who will not part even with that shows, by contrast, how great true love is.",
+      "refs": [
+        "1 John 3:16"
+      ],
+      "figure": {
+        "name": "Meiosis",
+        "ref": "1 John 3:17",
+        "words": "earthly possessions",
+        "means": "the mere means of living, a small thing beside a life laid down, so that true love is seen the greater"
+      },
+      "original": {
+        "note": "In Greek the words are ton bion tou kosmou, the life of the world, that is, the means of living the world gives.",
+        "strong": [
+          "G0979",
+          "G2889"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Meiosis (a belittling) and says its force is seen beside verse 16: here is a man who will not lay down his life, and will not even part with the means of supporting it, a contrast to the true love known in Christ’s laying down His life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:17",
+          "at": "Meiosis, or A Be-Littleing, pp. 158-159",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/158/mode/1up",
+          "quote": "The force of the Meiosis is seen when we compare this with verse 16, “We ought to lay down our lives for the brethren.” But here is a man who will not only not lay down his life (ψυχή), psyche, but will not even part with the means of supporting it. What a contrast to true love! Hereby know we LOVE, because HE laid down His life for us.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 3:20",
+      "strength": "commonly held",
+      "short": "Words may be left out before “God is greater”",
+      "about": "Even if our hearts condemn us, “God is greater than our hearts.” The Greek can be read as leaving words out just before this. One way to fill them in is “we know”: we know that God is greater. Another is “it is”: when our hearts condemn us, it is because God is greater.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "1 John 3:20",
+        "words": "God is greater",
+        "means": "words may be left out before this: “we know” that God is greater, or “it is” because God is greater"
+      },
+      "original": {
+        "note": "In John's Greek a small word, hoti, which can mean “that” or “because,” comes twice in this verse: at the start, and again before “God is greater.”",
+        "strong": [
+          "G3754"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse where the finite verb is wanting, and meets the difficulty by supplying we know before the second Greek hoti. A. R. Fausset (Jamieson, Fausset and Brown) fills the gap with it is, before because God is greater, and says a similar ellipsis occurs in Paul's letters to the Corinthians.",
+      "limit": "The BSB goes straight on to “God is greater” and fills nothing in. Others join this verse to verse 19 in a way that leaves nothing out. Some hear comfort in the verse and others a warning, and this note does not decide between them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:20",
+          "at": "The Omission of Verbs and Participles, When the Verb Finite is wanting, p. 32",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/32/mode/1up",
+          "quote": "The difficulty is met by supplying the ellipsis before the second ὅτι , and translating it “that,” ... “For if our heart condemn us [ we know ] that God is greater than our heart.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 3:20",
+          "quote": "Therefore translate, \"Because ... if our heart condemn ... us (it is) because God is greater than our heart and knoweth all things.\" ... A similar ellipsis (\"it is\") occurs in Co1 14:27 ; Co2 1:6 ; Co2 8:23 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -585,6 +1442,145 @@
       ]
     },
     {
+      "id": "1-john-4-8-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 John 4:8",
+      "strength": "commonly held",
+      "short": "“Does not know” is a past word in the Greek",
+      "about": "Whoever does not love does not know God. In Greek John uses a word for the past: he did not know God. It can speak of now, and it can also reach further back: he does not know God, and he never knew Him.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for present",
+        "ref": "1 John 4:8",
+        "words": "does not know",
+        "means": "does not know God now, or never knew Him, though the Greek word is one for the past"
+      },
+      "original": {
+        "note": "In Greek the word is egnō, “knew,” a form for the past: such a person did not know God.",
+        "strong": [
+          "G1097"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech), under The Aorist for the Present, explains knew not as knoweth not, or never knew. A. R. Fausset (Jamieson, Fausset and Brown) says the Greek means that he not only does not know God now but never knew Him.",
+      "limit": "The word can be read of now, of never having known God, or of both together.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 4:8",
+          "at": "Heterosis, the Aorist for the Present, p. 520",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/520/mode/1up",
+          "quote": "“He that loveth not, knew not (i.e., knoweth not, or never knew) God.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 4:8",
+          "quote": "knoweth not--Greek aorist: not only knoweth not now, but never knew, has not once for all known God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-4-19-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 John 4:19",
+      "strength": "some interpreters",
+      "short": "“First” can mean before we loved Him",
+      "about": "We love because God loved us first. “First” can be read here as “before”: He loved us before we loved Him.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "First of all, put for before",
+        "ref": "1 John 4:19",
+        "words": "first",
+        "means": "before we loved Him"
+      },
+      "original": {
+        "note": "In Greek the word is prōtos, “first,” the word for what comes first of all. Here it can be read as the word for what comes before another.",
+        "strong": [
+          "G4413"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech), under The Superlative for the Comparative, explains the words as meaning before we loved Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 4:19",
+          "at": "Heterosis, the Superlative for the Comparative, pp. 527-528",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/527/mode/1up",
+          "quote": "“We love Him because He first loved us”: i.e., before we loved Him.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. “First” can also be taken just as it stands: He was the first to love."
+    },
+    {
+      "id": "1-john-5-4-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 John 5:4",
+      "strength": "widely agreed",
+      "short": "“Everyone” is “everything” in the Greek",
+      "about": "Everyone born of God overcomes the world. In Greek John says “everything,” a word for things, though he means persons, as verse 1 shows. The wider word can take in all of them, whoever they are.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Word for a thing, used of persons",
+        "ref": "1 John 5:4",
+        "words": "everyone",
+        "means": "every person born of God, though the Greek word is one for things"
+      },
+      "refs": [
+        "1 John 5:1"
+      ],
+      "original": {
+        "note": "In Greek the word is pan, “everything,” where the form for a man would be pas, “everyone.”",
+        "strong": [
+          "G3956"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) says persons are meant, but the word is neuter for the new nature and because men and women are included. Joseph Benson says it is neuter to comprehend all sorts of persons. A. R. Fausset (Jamieson, Fausset and Brown) says it expresses all the regenerate as one body. Adam Clarke says the neuter is put for the masculine.",
+      "limit": "The reasons given for the word differ: to take in people of every sort, to speak of all believers as one body, or to point to the new nature they are given.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:4",
+          "at": "Heterosis, the Neuter for the Masculine or Feminine, p. 534",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/534/mode/1up",
+          "quote": "“For whatsoever (neut.) is begotten of God.” That this refers to persons is clear from verses 1-5: but it is put neuter both on account of the spiritual or new nature which is referred to (spirit being neuter), as well as from the fact that both men and women are included.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 5:4",
+          "quote": "An expression which implies the most unlimited universality, (the word used by the apostle being παν, the neuter gender, to comprehend all sorts of persons, males and females, old and young, Jews and Gentiles, freemen and slaves,)",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 5:4",
+          "quote": "whatsoever--Greek, \"all that is begotten of God.\" The neuter expresses the universal whole, or aggregate of the regenerate, regarded as one collective body",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 5:4",
+          "quote": "Whatsoever is born of God - Παν το γεγεννημενον· Whatsoever (the neuter for the masculine) is begotten of God: overcometh the world.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-john-5-4-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -624,6 +1620,283 @@
           "quote": "And this is the victory that overcometh the world The grand means of overcoming it; even our faith The faith which is the evidence of things not seen",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-6-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 5:6",
+      "strength": "some interpreters",
+      "short": "“Came” may take in all of Christ’s coming",
+      "about": "The verse says Jesus Christ came by water and blood. The simple word “came” can be read as saying more than that He arrived: it may stand for everything that belongs to His coming into the world.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "1 John 5:6",
+        "words": "came",
+        "means": "everything that belongs to Christ’s coming into the world"
+      },
+      "refs": [
+        "Matthew 11:3",
+        "1 John 4:2-3"
+      ],
+      "original": {
+        "note": "In Greek the word is elthōn, “having come”, from the everyday verb for coming.",
+        "strong": [
+          "G2064"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Special idiomatic usages of Nouns and Verbs, says the simple verb “to come” is used for all that pertains to Christ’s advent, and lists this verse with Matthew 11:3 and 1 John 4:2-3.",
+      "limit": "This is one writer's reading of the word “came” only. The word can also be taken plainly, of His coming itself. The note does not say what the water and the blood stand for.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:6",
+          "at": "Special idiomatic usages of Nouns and Verbs, p. 827",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/827/mode/1up",
+          "quote": "“ To come ”: where the simple verb is used for all that pertains to Christ’s advent. Mat 11:3. 1Jn 4:2-3; 1Jn 5:6.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-8-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 John 5:8",
+      "strength": "commonly held",
+      "short": "“These three” has the form used for persons",
+      "about": "John names three witnesses: the Spirit, the water and the blood. In Greek the word for each has the form often used for things, yet “these three” has the form used for persons. On one reading persons are meant; on another, the three are spoken of as if they were persons, because they testify.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Form for persons, with words for things",
+        "ref": "1 John 5:8",
+        "words": "these three",
+        "means": "the three witnesses, spoken of as persons, though the Greek words for them have the form often used for things"
+      },
+      "refs": [
+        "1 John 5:7",
+        "John 16:13"
+      ],
+      "original": {
+        "note": "In Greek pneuma, hudōr and haima (Spirit, water, blood) all have the form often used for things, but hoi treis, “these three,” has the form for persons, as do the words for “three that testify” in verse 7.",
+        "strong": [
+          "G4151",
+          "G5204",
+          "G0129",
+          "G5140"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) says that because persons are meant the pronoun is masculine, though the other words are neuter. J. A. Bengel, on verse 7, says the three words are neuter but the three bearing witness are masculine: this is properly said of persons only, and by personification they are described just as though they were persons.",
+      "limit": "This is a point of wording, open to more than one reading. It casts no doubt on the Holy Spirit being a Person (see John 16:13), and it is the same with or without the longer wording of verses 7 and 8 that some Bibles have.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:8",
+          "at": "Heterosis, the Neuter for the Masculine or Feminine, p. 534",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/534/mode/1up",
+          "quote": "“There are three that bear witness in earth, the spirit (neut.), and the water (neut.), and the blood (neut.), and these (masc.) three are one.” Because persons are meant, the pronoun is masculine, though the other words are neuter.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 John 5:7",
+          "quote": "all of the neuter gender in Greek, that is, the spirit, the water, and the blood, are τρεῖς μαρτυροῦντες, in the masculine gender ... To be bearing witness is properly applied to persons only: and the fact that three are described, by personification, as bearing witness on earth, just as though they were persons",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_john/5.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 5:15",
+      "strength": "some interpreters",
+      "short": "“Whatever we ask,” in keeping with God's will",
+      "about": "John says God hears us “in whatever we ask.” Verse 14 has just set the limit: “according to His will.” Verse 15 does not repeat those words, but they can be understood here too. “Whatever we ask” then means whatever we ask in keeping with God's will.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of repeated words",
+        "ref": "1 John 5:15",
+        "words": "whatever we ask",
+        "means": "can be filled out as whatever we ask in keeping with God's will, a limit left unsaid here and taken from verse 14"
+      },
+      "refs": [
+        "1 John 5:14"
+      ],
+      "original": {
+        "note": "In John's Greek this verse repeats the words for asking and hearing from verse 14, but not the words that mean “according to His will.”",
+        "strong": [
+          "G0154",
+          "G0191"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse where omitted words are supplied by repeating them out of a preceding clause, and says the words about God's will are to be supplied here from the preceding verse.",
+      "limit": "The verse also makes good sense just as it stands, since verse 14 has already set the limit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:15",
+          "at": "The Ellipsis of Repetition, Connected Words out of a Preceding Clause, pp. 103-104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/103/mode/1up",
+          "quote": "“And if we know that he hear us, whatsoever we ask [ according to his will ], we know that we have the petitions that we desired of him.” ... Here the words, “ according to His will ,” are to be supplied from the preceding verse.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 5:16",
+      "strength": "commonly held",
+      "short": "The Greek does not name who “will give life”",
+      "about": "When a believer sees his brother commit a sin not leading to death, he should ask, and God “will give life.” The Greek does not name the giver. It says only that he will give life, and leaves the reader to understand that “he” is God.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the subject",
+        "ref": "1 John 5:16",
+        "words": "God",
+        "means": "the one who gives life, whom the Greek leaves unnamed"
+      },
+      "original": {
+        "note": "In John's Greek the word God is not in this verse. It says only that the one who sees will ask, and “he will give” life.",
+        "strong": [
+          "G0154",
+          "G1325"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under the omission of the nominative and supplies God as the one who gives life. Albert Barnes (Barnes' Notes) explains the words as meaning that God shall give life.",
+      "limit": "The BSB fills the gap with the word “God.” Others take “he” to be the one who prays, as the means by which God gives life to his brother.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:16",
+          "at": "The Omission of Nouns and Pronouns, The Omission of the Nominative, pp. 7-8",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/7/mode/1up",
+          "quote": "“If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life, etc.,” i.e. , “[ God ] shall give him life.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 5:16",
+          "quote": "And he shall give him life for them that sin not unto death - That is, God shall give life, and he shall be saved from the eternal death to which he was exposed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-18-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 John 5:18",
+      "strength": "widely agreed",
+      "short": "To “touch” here means to do harm",
+      "about": "The verse says the evil one cannot touch anyone born of God. To “touch” here is a way of saying to hurt or harm. Psalm 105:15 sets touching and harming side by side: “Do not touch My anointed ones! Do no harm to My prophets!”",
+      "figure": {
+        "name": "Idioma",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "1 John 5:18",
+        "words": "touch",
+        "means": "hurt or harm"
+      },
+      "refs": [
+        "Psalm 105:15"
+      ],
+      "original": {
+        "note": "In Greek the word is haptetai, “touches”, used here for doing harm.",
+        "strong": [
+          "G0681"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse, with Psalm 105:15, where “to touch” is put for to hurt or do any harm to. Albert Barnes says the word is used here in the sense of harm or injure. A. R. Fausset (Jamieson, Fausset and Brown) explains the touching here as touching so as to hurt him. John Calvin refers it to a deadly wound.",
+      "limit": "One of the writers cited takes the harm more narrowly, as a deadly wound, since the children of God still face Satan’s assaults.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:18",
+          "at": "Special idiomatic usages of Nouns and Verbs, p. 827",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/827/mode/1up",
+          "quote": "“ To touch ” for to hurt or to do any harm to. ... Psa 105:15 ... 1Jn 5:18.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 5:18",
+          "quote": "The word \"toucheth\" (ἅπτεται haptetai) is used here in the sense of harm or injure.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 5:18",
+          "quote": "that wicked one toucheth him not--so as to hurt him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 5:18",
+          "quote": "For when he says, that he is not touched by that wicked one, reference is made to a deadly wound; for the children of God do not remain untouched by the assaults of Satan, but they ward off his strokes by the shield of faith",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 John 5:19",
+      "strength": "commonly held",
+      "short": "“The power of” is left for the reader to fill in",
+      "about": "The verse says the whole world is under “the power of the evil one.” John’s Greek is shorter: the whole world lies in the evil one. “The power of” is not written, but it can be filled in, and the sense is that the world lies in his power.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "1 John 5:19",
+        "words": "the power of",
+        "means": "not written in the Greek, but understood: the world lies in the power of the evil one"
+      },
+      "original": {
+        "note": "In Greek, John writes that the whole world lies in the evil one. No word for “power” stands in the verse.",
+        "strong": [
+          "G2749",
+          "G4190"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under the omission of other connected words, supplies “the power of” before the wicked one. A. R. Fausset (Jamieson, Fausset and Brown) gives the Greek as lying in the wicked one, and fills it out as lying in his power and abiding in him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:19",
+          "at": "Ellipsis, The Omission of Other Connected Words, pp. 25-26",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
+          "quote": "The Ellipsis must be supplied thus:-“The whole World lieth in [the power of] the wicked one.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 John 5:19",
+          "quote": "rather, \"lieth in the wicked one,\" as the Greek is translated in Jo1 5:18 ... The world lieth in the power of, and abiding in, the wicked one, as the resting-place and lord of his slaves",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

@@ -216,6 +216,45 @@
       ]
     },
     {
+      "id": "1-peter-2-6-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Peter 2:6",
+      "strength": "some interpreters",
+      "short": "“It stands” in Scripture: in Greek, “it contains”",
+      "about": "Peter brings in words from Isaiah 28:16 by saying “it stands in Scripture.” In Greek he writes “it contains.” That can be read as standing for “it is contained”: there is such a passage in Scripture.",
+      "refs": [
+        "Isaiah 28:16"
+      ],
+      "figure": {
+        "name": "Heterosis",
+        "part": "Active for passive",
+        "ref": "1 Peter 2:6",
+        "words": "it stands",
+        "means": "on one reading, “it contains” said for “it is contained”: there is such a passage in Scripture"
+      },
+      "original": {
+        "note": "In Greek, Peter's word means “it contains.” The BSB gives the sense with “it stands.”",
+        "strong": [
+          "G4023"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under the active for the passive: literally, it contains, meaning that there is a passage in the Scripture.",
+      "limit": "This is one reading. The word can also be taken just as it stands: what is written in Scripture contains the words Peter goes on to quote.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 2:6",
+          "at": "Heterosis of Forms and Voices: Active for Passive, pp. 512-513",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/512/mode/1up",
+          "quote": "“Wherefore also it is contained in the Scriptures,” lit., it contains: i.e., there is a passage in the Scripture.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-peter-2-9-type",
       "kind": "figure",
       "form": "type",
@@ -281,6 +320,56 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/157/mode/1up",
           "quote": "Rom 10:19. -“I will provoke you to jealousy by them that are no people.” ... a non-people. So 1Pe 2:10: “Which in time past were not a people,” οὐ λαός ... our own word “nothing” is literally a non-thing, i.e., a thing which has no existence at all. ... Such were we Gentiles. But through grace, “a people” is now being taken out from among all nations",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-2-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 2:23",
+      "strength": "widely agreed",
+      "short": "The original does not say what Jesus entrusted",
+      "about": "When He suffered, Jesus made no threats but entrusted Himself to Him who judges justly. Peter’s own wording says that He entrusted, and does not name what. The gap can be filled with “Himself”, or with His cause.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the object, after the verb",
+        "ref": "1 Peter 2:23",
+        "words": "Himself",
+        "means": "in the original, what He entrusted is left unsaid: it can be read as Himself, or as His cause"
+      },
+      "original": {
+        "note": "In Greek Peter writes only “entrusted” (paradidōmi, to hand over), with no word for what was handed over.",
+        "strong": [
+          "G3860"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, the omission of the object, and says it is a question whether to supply “himself” or “his cause”. John Calvin says the word cause is not expressed but is obviously understood. A. J. Mason (Ellicott’s Commentary) says the Greek does not express the object of the verb, and so he supplies only “it”, nothing so definite as “Himself” or “His cause”.",
+      "limit": "The gap is filled in more than one way: “Himself”, His cause, or simply “it”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 2:23",
+          "at": "Ellipsis: The Omission of the Object or Accusative, etc., after the verb, p. 17",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/17/mode/1up",
+          "quote": "“But committed himself to him that judgeth righteously.” Here the omitted accusative is supplied, but it is a question whether it ought to be “ himself,” or rather as in the margin both of A.V. ... and R.V. ... “ his cause.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Peter 2:23",
+          "quote": "But committed himself, or, his cause. The word cause is not expressed, but it is obviously understood.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 2:23",
+          "quote": "As the Greek does not express the grammatical object of the verb, it is better not to supply one so definite as “Himself” or “His cause,” rather, “but would leave it to Him that judgeth righteously.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -371,6 +460,322 @@
       ]
     },
     {
+      "id": "1-peter-2-24-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "1 Peter 2:24",
+      "strength": "commonly held",
+      "short": "His stripes, the marks of blows, bring healing",
+      "about": "Stripes are the marks a beating leaves, and a beating wounds. Yet Peter says, “By His stripes you are healed.” The words seem to clash, yet they are true: Christ “bore our sins in His body on the tree,” so that their guilt might be taken away from us.",
+      "figure": {
+        "name": "Paradox",
+        "ref": "1 Peter 2:24",
+        "words": "By His stripes you are healed",
+        "means": "the blows Christ suffered make us whole: He bore the guilt of our sins in His body, so that it might be taken away from us"
+      },
+      "refs": [
+        "Isaiah 53:5"
+      ],
+      "original": {
+        "note": "In Peter's Greek the word for “stripes” is singular: a stripe, the mark of a blow.",
+        "strong": [
+          "G3468"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words a paradox, yet true, and says Christ offered the guilt of our sins on the cross, so that it might be taken away from us. A. J. Mason (Ellicott) also says they form a paradox. He says the stripes are more than the scourging alone, and that what Christ bore had served a beneficial purpose.",
+      "limit": "The stripes may mean more than the whipping alone. The healing is read here as the healing of the soul from sin.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Peter 2:24",
+          "quote": "Christ offered in it the guilt of our sins upon the cross, as upon the altar of God, that it might be expiated in Him, and so taken away from us. ... by whose stripes--Greek, \"stripe.\" ye were healed--a paradox, yet true.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 2:24",
+          "quote": "make the good and ill-used servants feel, when the weals were smarting on their backs, that the Righteous Servant of Jehovah had borne the same, and that it had served a beneficial purpose, as they knew to their everlasting gratitude. Of course the “stripes” (in the original singular number, and literally weal) do not refer merely to the scourging. The words form a paradox.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-2-25-simile",
+      "kind": "figure",
+      "form": "simile",
+      "ref": "1 Peter 2:25",
+      "strength": "widely agreed",
+      "short": "Like sheep that had wandered off",
+      "about": "Peter likens his readers’ life before Christ to sheep that have strayed: away from the shepherd, lost and in danger. Now they have returned to Christ, “the Shepherd and Overseer” of their souls, who watches over them. Peter takes the picture from Isaiah 53:6.",
+      "figure": {
+        "name": "Simile",
+        "ref": "1 Peter 2:25",
+        "words": "like sheep going astray",
+        "means": "people who had wandered from the right way into error and sin, with no shepherd to keep them from danger"
+      },
+      "refs": [
+        "Isaiah 53:6"
+      ],
+      "evidence": "E. W. Bullinger names it a simile, where the stray sheep returns to the shepherd. A. J. Mason (Ellicott) calls it the simile of the sheep. Albert Barnes says the figure is plain: a flock with no shepherd, open to danger. Adam Clarke says they were like stray sheep in ignorance and sin; John Calvin, wandering until Christ brings us back; Joseph Benson, out of the way of truth and safety.",
+      "limit": "One writer says “returned” means only that they turned round, not that they had once been in the Shepherd’s care and left it. Another says the stress is on the going astray, not on the word “sheep.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 2:25",
+          "at": "Simile, or Resemblance, p. 728",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/728/mode/1up",
+          "quote": "Here we have Simile , which stands in marked contrast to the Proverb in 2Pe 2:22 , as to the “sow.” Both the stray sheep and the washed sow “return.” But the one returns to the shepherd, and the other to the mire.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 2:25",
+          "quote": "your consciences and memories tell you that you were as far gone in wilful error as any Gentiles, and needed as complete a conversion. ... The shepherd and bishop of your souls. — Undoubtedly this means Christ. The first of the two titles is of course suggested by the simile of the sheep.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Peter 2:25",
+          "quote": "The figure is plain. We were like a flock without a shepherd. We had wandered far away from the true fold, and were following our own paths. We were without a protector, and were exposed to every kind of danger.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Peter 2:25",
+          "quote": "ye were like stray sheep, in the wilderness of ignorance and sin, till Christ, the true and merciful Shepherd, called you back from your wanderings, by sending you the Gospel of his grace.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Peter 2:25",
+          "quote": "he indeed compares us to sheep ... The meaning then is, that we are all going astray from the way of salvation, and proceeding in the way of ruin, until Christ brings us back from this wandering. ... for all who are not ruled by Christ, are wandering like lost sheep in the ways of error.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Peter 2:25",
+          "quote": "From their pastures, their shepherd, and his flock, and exposed to want and the danger of being lost in the wilderness, or destroyed by wild beasts; ye were wandering out of the way of truth and duty, of safety, holiness, and happiness, into the by-paths of error and sin",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-3-7-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Peter 3:7",
+      "strength": "commonly held",
+      "short": "“Honor” can mean care and support as well",
+      "about": "Husbands are told to treat their wives “with honor.” In Hebrew, honoring someone could mean supporting them as well as respecting them. “Honor” can be read that way here: a husband honors his wife by providing for her. Honoring widows in 1 Timothy 5:3-4 can be read in the same way.",
+      "refs": [
+        "1 Timothy 5:3-4"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "1 Peter 3:7",
+        "words": "honor",
+        "means": "on this reading, supporting a wife and providing for her, as well as respecting her"
+      },
+      "original": {
+        "note": "In Greek the words are, word for word, giving honor (timē). On this reading they follow Hebrew, where to honor someone could take in feeding and supporting them.",
+        "strong": [
+          "G5092"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under special idiomatic usages of nouns and verbs, says honor in Hebrew is used of nourishment and maintenance, and takes it here as nourishing and supporting the wife. Adam Clarke says the word for honor signifies maintenance as well as respect, and explains it as maintaining and providing for the wife.",
+      "limit": "This is one reading. Others take “honor” here in its usual sense, as respect, and the verse gives a reason for respect: wives are “fellow heirs” of the gift of life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 3:7",
+          "at": "Idioma, or Idiom: special idiomatic usages of Nouns and Verbs, p. 830",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/830/mode/1up",
+          "quote": "“ Honour ” has a wide range of meaning in Hebrew, and is used of nourishment, maintenance. ... “Honour widows that are really widows,”: i.e., maintain them out of the funds of the church ... “Giving honour unto the wife as unto the weaker vessel”: i.e., nourishing and supporting her, etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Peter 3:7",
+          "quote": "Giving honor unto the wife - Using your superior strength and experience in her behalf, and thus honouring her by becoming her protector and support. But the word τιμη honor, signifies maintenance as well as respect; - maintain, provide for the wife.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-3-10-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Peter 3:10",
+      "strength": "commonly held",
+      "short": "“Life” here can mean a life worth living",
+      "about": "The verse speaks of someone who “would love life and see good days.” “Life” here can mean more than being alive. It can mean a life worth living, one that goes well and that a person is glad to live. Peter is quoting Psalm 34:12.",
+      "refs": [
+        "Psalm 34:12",
+        "1 Peter 3:14"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "1 Peter 3:10",
+        "words": "life",
+        "means": "not only being alive, but having a life worth living"
+      },
+      "original": {
+        "note": "In Greek the word is zōē, the plain word for life. On one reading Peter keeps a Hebrew way of speaking, in which to live could mean to flourish and prosper.",
+        "strong": [
+          "G2222"
+        ]
+      },
+      "evidence": "E. W. Bullinger, among words used in the New Testament according to Hebrew idiom, says that to live is used of having all that makes life worth living, flourishing and prospering, and that the word life has the same usage here. A. J. Mason (Ellicott) says Peter asks who cares to have a life worth having, one that makes a man glad to live: a life of unruffled happiness.",
+      "limit": "One of the two writers cited finds this fuller sense only in Peter’s words, and takes Psalm 34:12 itself as speaking of long life. The note does not claim that such a life has no trouble in it: Peter goes on to speak of those who “suffer for what is right” (1 Peter 3:14).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 3:10",
+          "at": "Idioma, or Idiom: special idiomatic usages of Nouns and Verbs, p. 829",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/829/mode/1up",
+          "quote": "Certain Adjectives or Nouns used in the New Testament, according to Hebrew idiom, in a sense peculiar to themselves ... “ To live ” is used not merely of being alive, or having life, but of having all that makes life worth living, flourishing and prospering. ... The word “life” has also the same usage, Psa 34:12 (13). 1Pe 3:10 , as it has also in our English idiom.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 3:10",
+          "quote": "The Psalmist had asked merely, “What man is he that lusteth to live ?” and he promises merely long life to self-restraint. The Apostle asks, Who cares to have a life worth having, a life which makes a man glad to live? This is the “blessing” spoken of in 1Pe 3:9 — not simply everlasting life, but a life of unruffled happiness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-3-12-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "1 Peter 3:12",
+      "strength": "widely agreed",
+      "short": "The Lord's “eyes”: His care over the righteous",
+      "about": "Peter takes up Psalm 34: the Lord's eyes are on the righteous. Eyes are a human part, spoken of God so that we can understand Him. Here they tell of His favor and His care: He watches over His people for their good.",
+      "refs": [
+        "Psalm 34:15"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "1 Peter 3:12",
+        "words": "the eyes of the Lord",
+        "means": "the Lord's favor toward the righteous and His constant care of them"
+      },
+      "evidence": "E. W. Bullinger places the verse where eyes are used of God's grace and favour. Albert Barnes says God's eyes are on all people, but this language describes continual guardianship and care. Adam Clarke says the righteous man is always under God's notice, care and protection. A. R. Fausset (Jamieson, Fausset and Brown) says the eyes imply favorable regard.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 3:12",
+          "at": "Anthropopatheia, or Condescension, p. 875",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/875/mode/1up",
+          "quote": "Eyes are used of God’s grace and favour. ... So 1Pe 3:12.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Peter 3:12",
+          "quote": "That is, he is their Protector. His eyes are indeed on all people, but the language here is that which describes continual guardianship and care.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Peter 3:12",
+          "quote": "That is, He is continually under God's notice and his care; God continually watches for him and watches over him, and he is under his constant protection.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Peter 3:12",
+          "quote": "The Lord's eyes are ever over them for good. ... The eyes imply favorable regard",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-3-15-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Peter 3:15",
+      "strength": "widely agreed",
+      "short": "To “sanctify Christ” is to honor Him as holy",
+      "about": "Peter tells believers to “sanctify Christ as Lord” in their hearts. Word for word, to sanctify is to make holy, but no one can make the Lord holy: He already is. Said of Him, it means to regard and honor Him as holy. It can also be read as setting Him high above all else that we respect.",
+      "refs": [
+        "Isaiah 8:13"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "1 Peter 3:15",
+        "words": "sanctify",
+        "means": "to regard and honor Him as holy, not to make Him holy"
+      },
+      "original": {
+        "note": "In Greek the word is hagiazō, to make holy. The same thing is said of the LORD in Isaiah 8:13, where the BSB has “regard as holy”.",
+        "strong": [
+          "G0037"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under special idiomatic usages of nouns and verbs, asks how we can sanctify God except by setting Him high above all else we respect. Albert Barnes says it cannot mean to make Him holy, but to regard Him as holy. A. R. Fausset (Jamieson, Fausset and Brown) says to honor as holy. A. J. Mason (Ellicott) says to recognize His full holiness and treat Him with due awe.",
+      "limit": "Two of the four writers cited speak here of sanctifying God, as older English Bibles have “the Lord God” in this verse. The other two read “Christ,” as the BSB does.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 3:15",
+          "at": "Idioma, or Idiom: special idiomatic usages of Nouns and Verbs, p. 831",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/831/mode/1up",
+          "quote": "How can we “sanctify God,” as in ... 1Pe 3:15 , except by setting Him high above and apart from every other object of respect and veneration?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Peter 3:15",
+          "quote": "What is meant by our sanctifying the Lord God? It cannot mean to make him holy, for he is perfectly holy, whatever may be our estimate of him ... The meaning therefore must be, that we should regard him as holy in our estimate of him, or in the feelings which we have toward him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Peter 3:15",
+          "quote": "sanctify--hallow; honor as holy, enshrining Him in your hearts. ... Translate, \"Sanctify Christ as Lord.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 3:15",
+          "quote": "the right reading here is, But sanctify the Lord the Christ in your hearts. ... But what is meant by “sanctifying” Him? ... so to “sanctify” Him means to recognise, in word and deed, His full holiness, and therefore to treat Him with due awe.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-peter-3-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -453,6 +858,46 @@
       ]
     },
     {
+      "id": "1-peter-3-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 3:20",
+      "strength": "commonly held",
+      "short": "Going into the ark is left unsaid",
+      "about": "Eight people, Peter says, were saved “In the ark.” His Greek has “into which” here, and the step of going in is left unsaid. Filled out, the sense is that by getting into the ark these few were saved.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Peter 3:20",
+        "words": "In the ark",
+        "means": "the going in is left unsaid and must be understood: by getting into the ark they were saved"
+      },
+      "original": {
+        "note": "In Greek the words are eis hēn, “into which”, and there is no word beside them for entering.",
+        "strong": [
+          "G1519",
+          "G3739"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) gives the literal sense as “into which”, and supplies in parentheses the words by having entered. A. J. Mason (Ellicott) gives the literal word as whereinto, and explains it as by getting into it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Peter 3:20",
+          "quote": "wherein--literally, \"(by having entered) into which.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 3:20",
+          "quote": "Wherein. — Literally, whereinto — i.e., by getting into which.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-peter-3-21-type",
       "kind": "figure",
       "form": "type",
@@ -501,6 +946,37 @@
           "quote": "the water through which Noah was saved is said in the present day (“now,” as opposed to “in the days of Noe”) to save us … it foreshadowed something which does as a fact save us. … so Noe’s safe passage through the Flood is a type of baptism, because it was a regeneration of humanity",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-4-1-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "1 Peter 4:1",
+      "refs": [
+        "Romans 6:7",
+        "Galatians 2:20"
+      ],
+      "strength": "some interpreters",
+      "short": "“Done with sin”: words that read like a saying",
+      "about": "Peter tells believers to arm themselves with the resolve Christ had in suffering. If to suffer in the body here means to die, his reason reads like a saying: a dead man sins no more. So a believer who has died to this world with Christ should be done with sin. Compare Romans 6:7.",
+      "figure": {
+        "name": "Proverb",
+        "ref": "1 Peter 4:1",
+        "words": "anyone who has suffered in his body is done with sin",
+        "means": "a dead man sins no more; so one who has died with Christ to this world is to be finished with sin"
+      },
+      "evidence": "Albert Barnes (Barnes' Notes) takes suffering in the flesh here to mean dying, and says the expression has a proverbial aspect: a dead man will sin no more in this life. So a Christian who is dead to this world, crucified with Christ, may be expected to cease from sin. He compares Romans 6:7.",
+      "limit": "The verse does not mark the words as a proverb. Others read them of suffering in this life, which turns a person away from sin, rather than of death.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Peter 4:1",
+          "quote": "Compare the notes at Rom 6:7. To \"suffer in the flesh\" is to die. The expression here has a proverbial aspect, and seems to have meant something like this: \"when a man is dead, he will sin no more;\" referring of course to the present life. So if a Christian becomes dead in a moral sense - dead to this world, dead by being crucified with Christ ... he may be expected to cease from sin.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -571,6 +1047,134 @@
           "quote": "abominable--\"nefarious,\" \"lawless idolatries,\" violating God's most sacred law; not that all Peter's readers (see on Pe1 1:1 ) walked in these, but many, namely, the Gentile portion of them.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-4-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 4:11",
+      "strength": "commonly held",
+      "short": "“One conveying” fills a gap in the Greek",
+      "about": "Peter says anyone who speaks should do it “as one conveying the words of God.” His Greek is shorter: if anyone speaks, as words of God. The rest is left to be filled in: on one reading, he should speak as fits one speaking God's words; on another, as God's words require.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "1 Peter 4:11",
+        "words": "one conveying",
+        "means": "words are left out and must be understood: as fits one speaking God's words, or, on another reading, as God's words require"
+      },
+      "original": {
+        "note": "In Greek, after “If anyone speaks” come only the words for “as”, “words” and “God”. No word there says what he should do.",
+        "strong": [
+          "G5613",
+          "G3051",
+          "G2316"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech under the heading for a verb that is wanting, supplies the word require in brackets after the oracles of God. A. R. Fausset (Jamieson, Fausset and Brown) gives the Greek as oracles of God, without the article, and supplies in parentheses the words becomes one speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 4:11",
+          "at": "When the Verb Finite is wanting, pp. 31-32",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/31/mode/1up",
+          "quote": "If any man speak, let him speak, as the oracles of God [ require ].",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Peter 4:11",
+          "quote": "The Greek has no article: \"as oracles of God.\" ... But the context suits better thus, \"Let him speak as (becomes one speaking) oracles OF GOD.\" His divinely inspired words are not his own, but God's",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-5-3-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Peter 5:3",
+      "strength": "some interpreters",
+      "short": "Many “heritages” may stand for one: God's people",
+      "about": "Elders are not to lord it over those entrusted to them. In Greek the word is “heritages,” as if there were many. It can be read as standing for one great heritage: God's own people, over whom no man has a right to act as lord.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "1 Peter 5:3",
+        "words": "those entrusted to you",
+        "means": "on one reading, God's people, His one great heritage, spoken of as many"
+      },
+      "original": {
+        "note": "In Greek, Peter's word can be put as “heritages,” many, not one, where the BSB has “those entrusted to you.”",
+        "strong": [
+          "G2819"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the plural for the singular. He explains the heritages as God's great heritage, and says the great point is that God's people are His great inheritance, over which no man has a right to assume lordship or headship.",
+      "limit": "This is one reading. The word can also be taken as truly many: the separate churches, each in the care of its own elders, which fits the BSB's “those entrusted to you.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 5:3",
+          "at": "Heterosis of Number: The Plural for the Singular, p. 531",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/531/mode/1up",
+          "quote": "“Not as being lords over God’s heritages”: i.e., great heritage. ... The great point is that God’s People are His great inheritance; and that no man has a right to assume lordship or headship over it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-5-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 5:13",
+      "strength": "widely agreed",
+      "short": "The word “church” is left unsaid in the Greek",
+      "about": "Peter sends greetings from “The church in Babylon.” His Greek does not have the word church. It says only that the one in Babylon, chosen together with his readers, greets them. The reader is left to fill in who that is, and a church is most likely meant.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Peter 5:13",
+        "words": "The church",
+        "means": "the word church is not in the Greek and is most likely to be understood: a church sends the greeting"
+      },
+      "original": {
+        "note": "In Greek the greeting comes simply from the one in Babylon. The word suneklektē, “chosen together with you”, has a form that could be used of a church or of a woman.",
+        "strong": [
+          "G4899",
+          "G0897"
+        ]
+      },
+      "evidence": "Albert Barnes says the words “church that is” are not in the original, which might refer to a church or a female, but that church seems confirmed. A. J. Mason (Ellicott) says it simply has the co-elect one in Babylon, and finds a church much more natural. Joseph Benson says church is not in the original, and that Peter probably left it out as a common word, easily supplied.",
+      "limit": "Some have taken the words to mean a Christian woman, perhaps Peter's wife, rather than a church.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Peter 5:13",
+          "quote": "the words \"church that is\" not being in the original. The Greek is, ... and might refer to a church, or to a female. Wall, Mill, and some others, suppose that the reference is to a Christian woman, perhaps the wife of Peter himself ... But the Arabic, Syriac, and Vulgate, as well as the English versions, supply the word \"church.\" This interpretation seems to be confirmed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 5:13",
+          "quote": "In the original it simply stands “the co-elect one ... in Babylon.” ... it seems therefore much more natural to suppose that the salutation is from this church of “Babylon” to her sister churches in the provinces of Asia Minor.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Peter 5:13",
+          "quote": "The word church is not in the original, but it is supplied in the Syriac, Vulgate, and other ancient versions, and by Œcumenius. Probably, as Beza observes, Peter omitted it as being a word of common use, which, in such a connection, would be easily supplied in the reader's mind.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

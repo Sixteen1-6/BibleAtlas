@@ -36,12 +36,15 @@
 //! Output, under `web/public/data/`:
 //! - `extras/structure.json`: `{format, kinds, rows}`. `kinds[id]` is `{label,
 //!   about}`; each row is `{id, kind, short, r, b}`: `r` the verse ranges the
-//!   line shows under (the passage, or a foil's sides), `b` the books whose
-//!   files hold the structure.
+//!   line shows under (a note's `at`), `b` the books whose files hold the
+//!   structure.
 //! - `extras/structure/<Book>.json`: `{format, notes}`, every structure that
-//!   touches the book. A note is `{id, kind, v, end, r, strength, writers,
-//!   short, about, members?, sides?, evidence, limit?, checked, cites}`. A
-//!   member is `{mark, s, e, v, at, t, tie?}`: its verses, the verse its words
+//!   touches the book. A note is `{id, kind, v, end, r, at, strength,
+//!   writers, short, about, members?, sides?, evidence, limit?, checked, cites}`. `r`
+//!   is the whole passage (or a foil's sides), which the map outlines, and `at`
+//!   the verses the note sits under: the ones its members' words are in, so
+//!   bookends show at the two ends and not on every verse between (a foil or
+//!   an echo sits under all its sides' verses). A member is `{mark, s, e, v, at, t, tie?}`: its verses, the verse its words
 //!   are in, their UTF-16 offset there and the words. A side is `{who, label,
 //!   r, w}`, `w` its quoted words as `{v, at, t}`. Cites are as in figures.
 
@@ -212,6 +215,9 @@ fn structure(c: &mut Check, s: &Structure, ids: &mut BTreeSet<String>) -> Option
     let foil = s.kind == "foil" || s.kind == "echo";
     let mut named: Vec<(u32, u32)> = Vec::new();
     let mut ranges: Vec<(u32, u32)> = Vec::new();
+    // The verses the note sits under: each member's own words, never the verses
+    // that only lie between; a foil or an echo sits under its sides' verses.
+    let mut marked: BTreeSet<u32> = BTreeSet::new();
     let mut out_members = Vec::new();
     let mut out_sides = Vec::new();
 
@@ -253,6 +259,7 @@ fn structure(c: &mut Check, s: &Structure, ids: &mut BTreeSet<String>) -> Option
             }
             named.extend(&rs);
             ranges.extend(&rs);
+            marked.extend(rs.iter().flat_map(|&(a, z)| a..=z));
             out_sides.push(json!({ "who": side.who, "label": side.label, "r": rs.iter().map(|&(a, z)| [a, z]).collect::<Vec<_>>(), "w": words }));
         }
     } else {
@@ -304,6 +311,7 @@ fn structure(c: &mut Check, s: &Structure, ids: &mut BTreeSet<String>) -> Option
                 x["tie"] = json!(t);
             }
             named.push(mr);
+            marked.insert(v);
             out_members.push(x);
         }
         for (k, (tie, words)) in &groups {
@@ -402,7 +410,7 @@ fn structure(c: &mut Check, s: &Structure, ids: &mut BTreeSet<String>) -> Option
     books.sort_unstable();
     let mut out = json!({
         "id": s.id, "kind": s.kind, "v": v, "end": end, "r": ranges.iter().map(|&(a, z)| [a, z]).collect::<Vec<_>>(),
-        "strength": s.strength, "writers": writers.len(), "short": s.short, "about": s.about,
+        "at": crate::extra_patterns::runs(&marked), "strength": s.strength, "writers": writers.len(), "short": s.short, "about": s.about,
         "evidence": s.evidence, "checked": s.checked, "cites": cites,
     });
     if !out_members.is_empty() {
@@ -457,7 +465,7 @@ pub fn build(root: &Path, src: &Sources) -> Result<Vec<(String, Vec<u8>)>, Strin
     for (x, books) in &notes {
         *counts.entry(x["kind"].as_str().unwrap_or_default().to_string()).or_default() += 1;
         rows.push(json!({
-            "id": x["id"], "kind": x["kind"], "short": x["short"], "r": x["r"],
+            "id": x["id"], "kind": x["kind"], "short": x["short"], "r": x["at"],
             "b": books.iter().map(|&b| BOOKS[b as usize].osis).collect::<Vec<_>>(),
         }));
         for &b in books {
@@ -513,6 +521,11 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
                 })
         })
     });
+    // Pinned: Ecclesiastes' bookends show at 1:2 and 12:8 and nowhere between.
+    let ec = BOOKS.iter().position(|b| b.osis == "Eccl").unwrap_or(0) as u8;
+    let ends = [d.vz.index(ec, 1, 2), d.vz.index(ec, 12, 8)];
+    let only_ends = rows.iter().any(|r| r["id"] == "ecclesiastes-bookends" && r["r"] == json!(ends.map(|v| [v, v])));
+    out.push((only_ends, "structure: Ecclesiastes' bookends show only at 1:2 and 12:8".to_string()));
     out.push((pinned, "structure: Psalm 8's bookends found at 8:1 and 8:9".to_string()));
     Ok(out)
 }

@@ -1,6 +1,78 @@
 {
   "notes": [
     {
+      "id": "judges-1-7-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Judges 1:7",
+      "strength": "some interpreters",
+      "short": "“Scraps under my table”: may be a saying",
+      "about": "Adoni-bezek says that seventy kings he had maimed “gathered the scraps under my table.” The words can be read as a proverbial way of saying they were brought down to the lowest servitude, like dogs fed under a table. Now he is brought as low himself, and he owns that God has repaid him.",
+      "figure": {
+        "name": "Proverb",
+        "ref": "Judges 1:7",
+        "words": "gathered the scraps under my table",
+        "means": "they were reduced to the lowest servitude, like dogs fed on what falls under their owner's table"
+      },
+      "evidence": "Adam Clarke thinks this was a proverbial mode of expression for being reduced to the meanest servitude, since it is not at all likely that seventy kings were fed under one king's table as dogs are fed in the houses of the poor. He says the king now feels himself brought to the state to which he had brought others.",
+      "limit": "The verse does not mark the words as a saying. Others take them as a picture of shameful treatment, or as a plain account of what the captive kings were made to do.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 1:7",
+          "quote": "I think this was a proverbial mode of expression, to signify reduction to the meanest servitude; for it is not at all likely that seventy kings ... were placed under the table of the king of Bezek, and there fed; as in the houses of poor persons the dogs are fed ... He now feels himself reduced to that state to which he had cruelly reduced others.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-2-1-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 2:1",
+      "strength": "commonly held",
+      "short": "“I brought you up”: in Hebrew, as if still to come",
+      "about": "The angel of the LORD reminds Israel, “I brought you up out of Egypt.” In Hebrew the word has a form often used for what is still to come, though it stands here for what was already done. On one reading, it looks back to when God first said it, before the rescue had happened.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Future for past",
+        "ref": "Judges 2:1",
+        "words": "I brought you up",
+        "means": "already done, though told in a form often used for what is still to come"
+      },
+      "original": {
+        "note": "In Hebrew the word is a'aleh, in a form often used for what is still to come. The words after it, “led you” and “I said,” are told as already done.",
+        "strong": [
+          "H5927",
+          "H0935",
+          "H0559"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Heterosis of the Tenses, the future for the past: I shall make you go up means I made you go up, past when the angel spoke, future when Jehovah said it. C. F. Keil (Keil and Delitzsch) finds it very striking that the imperfect stands here in the place of the perfect, since the address goes on in the historical tense. He explains it by the form that follows.",
+      "limit": "The form is explained in two ways: by the time when God first said it, or as brought about by the word that comes right after it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 2:1",
+          "at": "Heterosis of the Tenses, the future for the past, pp. 522-523",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/522/mode/1up",
+          "quote": "“I shall make ( i.e. , I made) you to go up out of Egypt and shall bring ( i.e. , have brought) you into the land which I sware unto your fathers.” When the angel spake this it was past: when Jehovah said it, it was future.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 2:1",
+          "quote": "There is something very striking in the use of the imperfect אעלה in the place of the perfect (cf. Jdg 6:8 ), as the substance of the address and the continuation of it in the historical tense ואביא and ואמר require the preterite. The imperfect is only to be explained on the supposition that it is occasioned by the imperf. consec. which follows immediately afterwards",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-9-6-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -262,6 +334,42 @@
       ]
     },
     {
+      "id": "judges-2-22-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Judges 2:22",
+      "refs": [
+        "Judges 2:21"
+      ],
+      "strength": "commonly held",
+      "short": "God's “test” of Israel can be read in human terms",
+      "about": "The LORD says He will use the nations left in the land to test Israel. The words can be read as spoken in human terms, as a father or master who doubts a son or servant puts him to the proof. On one reading, the test was not for God to learn what Israel was, but for Israel to learn it.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Judges 2:22",
+        "words": "I will test",
+        "means": "God's trying of Israel by the nations left among them, told as if He had yet to learn whether they would keep His way"
+      },
+      "evidence": "Adam Clarke says the words are spoken after the manner of men, the metaphor being a master or father who distrusts a servant or son and so places him that his conduct may give proofs of his fidelity. Matthew Henry says the Canaanites were left to prove Israel, not that God might know them, but that they might know themselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 2:22",
+          "quote": "These words are spoken after the manner of men; and the metaphor is taken from the case of a master or father, who distrusts the fidelity or obedience of his servant or son, and places him in such circumstances that, by his good or evil conduct, he may justify his suspicions, or give him proofs of his fidelity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 2:6-23",
+          "quote": "These remnants of the Canaanites were left to prove Israel ... whether they would keep the way of the Lord or not; not that God might know them, but that they might know themselves.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-3-1-type",
       "kind": "figure",
       "form": "type",
@@ -324,6 +432,209 @@
       ]
     },
     {
+      "id": "judges-3-15-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Judges 3:15",
+      "strength": "widely agreed",
+      "short": "“Left-handed”: in Hebrew, shut of his right hand",
+      "about": "The verse calls Ehud “left-handed.” The Hebrew phrase says that he was shut of his right hand. Many read it as meaning that he was hindered in the use of that hand, perhaps through disease or lack of use, and so used his left. This is the man the LORD raised up as a deliverer.",
+      "refs": [
+        "Judges 20:16"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "Judges 3:15",
+        "words": "left-handed",
+        "means": "hindered in the use of his right hand, and so using his left"
+      },
+      "original": {
+        "note": "In Hebrew, word for word, he is a man shut of his right hand. The same phrase is used of the seven hundred slingers in Judges 20:16.",
+        "strong": [
+          "H0334",
+          "H3027",
+          "H3225"
+        ]
+      },
+      "evidence": "Matthew Henry: the Hebrew phrase intimates little or no use of his right hand, through disease or disuse. C. F. Keil (Keil and Delitzsch): hindered in its use, in all probability through want of use from his youth. F. W. Farrar (Ellicott's Commentary): helpless with it; the word is rightly “shut”. Adam Clarke: lame in it, and so obliged to use his left, though most take it otherwise.",
+      "limit": "Many others, with the old Greek translation, take the phrase of a man who could use both hands equally well.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 3:15",
+          "quote": "the Hebrew phrase, that he was shut of his right hand, intimates that, either through disease or disuse, he made little or no use of that, but of his left hand only",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 3:15",
+          "quote": "\"A man shut with regard to his right hand,\" i.e., hindered in the use of his right hand, not necessarily crippled, but in all probability disabled through want of use from his youth upwards.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 3:15",
+          "quote": "as the writer adds, “was helpless with his right hand ” ... Lefthanded — Marg., “Shut of his right hand.” ... The Hebrew ittêr, however, is correctly rendered “shut” in the margin of our version ... and cannot possibly mean “ambidextrous.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Judges 3:15",
+          "quote": "a man lame in his right hand, and therefore obliged to use his left. The Septuagint render it ανδρα αμφοτεροδεξιον, an ambidexter, a man who could use both hands alike. ... This is not the sense of the original, but it is the sense in which most interpreters understand it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-4-11-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 4:11",
+      "strength": "some interpreters",
+      "short": "“Had moved away” may mean Heber left for good",
+      "about": "Heber the Kenite had left the rest of the Kenites and pitched his tent near Kedesh. In Hebrew the word is put as “separated,” which tells the state he was in, where a word for a finished act might be expected. It can be read as showing that he had left them for good.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "Judges 4:11",
+        "words": "had moved away",
+        "means": "“separated,” a state, in place of a finished act, which may show that he had left them for good"
+      },
+      "original": {
+        "note": "In Hebrew the word is nifrad, “separated,” in a form that tells the state Heber was in.",
+        "strong": [
+          "H6504"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Hebrew word is a participle, used in the place of the perfect, the form for a finished act, to indicate that the separation was a permanent one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 4:11",
+          "quote": "there follows in Jdg 4:11 a statement that Heber the Kenite had separated himself from his tribe ... נפרד with Kametz is a participle, which is used in the place of the perfect, to indicate that the separation was a permanent one.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-4-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Judges 4:15",
+      "strength": "some interpreters",
+      "short": "“Routed with the sword” may say two things at once",
+      "about": "The verse says the LORD routed Sisera and his army with the sword. The Hebrew word for “routed” means to throw into confusion, and no word for striking stands beside the sword. It can be read as two acts told in one: the LORD threw them into confusion, and He struck them down.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Judges 4:15",
+        "words": "routed with the sword",
+        "means": "threw into confusion and struck down with the sword: the striking is left unsaid and can be understood"
+      },
+      "original": {
+        "note": "In Hebrew the word for “routed” (hamam) speaks of throwing into confusion. The sword is named after it, with no word for striking or killing in between.",
+        "strong": [
+          "H2000",
+          "H2719"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that this verb joined with the edge of the sword is to be taken as a constructio praegnans, a wording that holds more than it says. He gives the full sense: Jehovah threw Sisera and his army into confusion and, like a terrible champion fighting in front of Israel, smote him without quarter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 4:15",
+          "quote": "the combination of this verb with the expression \"with the edge of the sword\" is to be taken as constructio praegnans, in the sense: Jehovah threw Sisera and his army into confusion, and, like a terrible champion fighting in front of Israel, smote him without quarter",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Judges 5:6",
+      "strength": "commonly held",
+      "short": "The Hebrew says only that the roads “ceased”",
+      "about": "In those days the highways were deserted, and travelers kept to the byways. The Hebrew says only that the roads “ceased”, and leaves us to add what they ceased to be. On one reading they ceased to be safe; on another, they ceased to be roads at all, or to be walked on.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied from a contrary word",
+        "ref": "Judges 5:6",
+        "words": "were deserted",
+        "means": "the roads ceased: ceased to be safe, on one reading; ceased to be roads, or to be walked on, on another"
+      },
+      "original": {
+        "note": "In Hebrew the words about the highways are only two: “ceased” (chadal) and “roads”. No word says what the roads ceased to be.",
+        "strong": [
+          "H2308",
+          "H0734"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the Hebrew as the highways ceased, puts it under Ellipsis, where the word is to be supplied from a contrary word, and fills it out by the contrary words that follow, about the byways: the highways ceased to be safe. C. F. Keil (Keil and Delitzsch) gives it as the paths ceased, and supplies: to be paths, or to be trodden by men.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:6",
+          "at": "Ellipsis, where the omitted word is to be supplied from a contrary word, p. 59",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/59/mode/1up",
+          "quote": "The Heb. is literally “In the days of Jael the high-ways ceased” (as in verse 7). ... But the Ellipsis when supplied by the contrary words which follow makes all clear:-“In the days of Jael, the highways ceased [ to be safe ], and the travellers walked through by-ways.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:6",
+          "quote": "lit., \"the paths ceased,\" sc., to be paths, or to be trodden by men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-8-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 5:8",
+      "strength": "some interpreters",
+      "short": "“They chose”: in Hebrew, as if still to come",
+      "about": "Deborah sings of what brought on Israel's trouble: “they chose new gods.” In Hebrew the word has a form often used for what is still to come, “will choose.” It can be read as standing for what Israel had already done when the trouble came: they had turned to idols.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Future for past",
+        "ref": "Judges 5:8",
+        "words": "they chose",
+        "means": "“will choose,” as if still to come, standing for what Israel had already done"
+      },
+      "original": {
+        "note": "In Hebrew the word is yivchar, which can be put “he will choose.” “He” is read here as Israel, spoken of as one.",
+        "strong": [
+          "H0977"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Heterosis of the Tenses, the future for the past: he will choose new gods means he, that is Israel, chose them. He says Deborah is speaking of the cause of the affliction that had fallen upon the people, namely idolatry.",
+      "limit": "Scholars differ over this line: some old translations take it to say that God chose something new.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:8",
+          "at": "Heterosis of the Tenses, the future for the past, pp. 522-523",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/522/mode/1up",
+          "quote": "“He ( i.e. , Israel) will choose ( i.e. , he chose) new Gods.” For Deborah is speaking of the cause of the affliction which had fallen upon the People: viz. , idolatry.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-5-16-irony",
       "kind": "figure",
       "form": "irony",
@@ -350,6 +661,81 @@
           "quote": "The question, Why satest thou, or remainedst thou sitting between the hurdles? i.e., in the comfortable repose of a shepherd's life, is an utterance of amazement; and the irony is very apparent in the next clause, to hear the bleating of the flocks, i.e., the piping of the shepherds, instead of the blast of the war-trumpets.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-20-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Judges 5:20",
+      "strength": "commonly held",
+      "short": "The stars join the battle against Sisera",
+      "about": "Deborah's song says the stars fought against Sisera from their courses, as if they too had joined the battle. This can be read as a picture of a great storm by which God routed Sisera's army (Judges 4:15).",
+      "refs": [
+        "Judges 4:15",
+        "Judges 5:21"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Judges 5:20",
+        "words": "the stars fought",
+        "means": "probably a great storm, told as though the stars themselves fought against Sisera"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) thinks in all probability of a terrible storm by which God threw the enemy into confusion, poetically described as though the stars had left their courses to fight for the Lord. Adam Clarke says probably some thunderstorm, or a great flood of the river Kishon, took place, which in poetic language was attributed to the stars.",
+      "limit": "The help from heaven was real; the figure is only in saying that the stars fought. The song does not name a storm, so that part is likely, not certain, and a flood of the river Kishon (verse 21) is also suggested.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 5:20",
+          "quote": "the natural phenomenon by which God threw the enemy into confusion. In all probability we have to think of a terrible storm, with thunder and lightning and hail, or the sudden bursting of a cloud, which is poetically described as though the stars of heaven had left their courses to fight for the Lord and His kingdom upon earth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Judges 5:20",
+          "quote": "the stars in their orbits fought against Sisera; probably some thunder storm, or great inundation from the river Kishon, took place at that time, which in poetic language was attributed to the stars.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-21-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 5:21",
+      "strength": "some interpreters",
+      "short": "“March on”: the Hebrew may be “you will march”",
+      "about": "In the middle of her song Deborah speaks to her own soul: “March on, O my soul, in strength!” In Hebrew the word has a form often used for what is still to come, “you will march.” It can be read as standing for an order, “march on,” as the BSB gives it.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Future for order",
+        "ref": "Judges 5:21",
+        "words": "March on",
+        "means": "“you will march,” standing for an order: march on, or tread down"
+      },
+      "original": {
+        "note": "In Hebrew the word is tidrekhi, which can be put “you will march” or “you will tread.” The BSB gives it as an order.",
+        "strong": [
+          "H1869"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Heterosis of the Tenses, the future for the imperative: O my soul, thou wilt tread down strength means tread thou down. He also gives the Revised Version's rendering, march on.",
+      "limit": "The word can also be taken as itself a call to act, not one form put for another. On another reading Deborah looks back on the victory: her soul has trodden down a strong enemy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:21",
+          "at": "Heterosis of the Tenses, the future for the imperative, pp. 523-524",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/523/mode/1up",
+          "quote": "“O my soul, thou wilt tread down strength”: i.e. , tread thou down ... or, R.V. ... “march on.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -508,6 +894,43 @@
       ]
     },
     {
+      "id": "judges-6-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Judges 6:22",
+      "strength": "some interpreters",
+      "short": "Gideon’s cry may leave his plea for life unsaid",
+      "about": "Gideon cries out because he has seen the angel of the LORD face to face. His words can be read as shortened by his distress, with a plea left unsaid: have mercy on me, or I shall die. In the next verse the LORD answers him: “Do not be afraid, for you will not die.”",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Judges 6:22",
+        "words": "Oh no, Lord GOD!",
+        "means": "a cry that can be filled out as: have mercy on me, or else I shall die"
+      },
+      "refs": [
+        "Judges 6:23"
+      ],
+      "original": {
+        "note": "In Hebrew the cry “Alas, Lord GOD!” is followed by small linking words and then “I have seen”. No plea for mercy and no word for dying stands in the verse.",
+        "strong": [
+          "H0162",
+          "H7200"
+        ]
+      },
+      "evidence": "Adam Clarke calls this an elliptical sentence, a natural expression of the distressed state of Gideon’s mind, and fills it out: have mercy on me, else I shall die, because I have seen an angel of Jehovah face to face. He adds that Gideon is alarmed on this account and prays for his life.",
+      "limit": "This is one reading, and scholars differ. Others see nothing left out here: the cry is whole as it stands, and the words after it tell why he is alarmed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Judges 6:22",
+          "quote": "This is an elliptical sentence, a natural expression of the distressed state of Gideon's mind: as if he had said, Have mercy on me, O Lord God! else I shall die; because I have seen an angel of Jehovah face to face. ... On this account Gideon is alarmed, and prays for his life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-6-25-type",
       "kind": "figure",
       "form": "type",
@@ -630,6 +1053,69 @@
       ]
     },
     {
+      "id": "judges-10-16-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Judges 10:16",
+      "refs": [
+        "Judges 10:13",
+        "Job 23:13"
+      ],
+      "strength": "widely agreed",
+      "short": "God “could no longer bear” their misery: His pity",
+      "about": "God had refused to save Israel again (Judges 10:13). When they put away their foreign gods, He could no longer bear their misery. The words tell of His pity in human terms, and can be likened to a father's compassion for his child. God Himself had not changed; His love now moved to help them.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Human Affections and Feelings: Sorrow and Grief",
+        "ref": "Judges 10:16",
+        "words": "could no longer bear",
+        "means": "God's compassion on His suffering people, which now moved to help them, told as a human feeling"
+      },
+      "original": {
+        "note": "In Hebrew the words say that the LORD's soul grew impatient because of Israel's troubles.",
+        "strong": [
+          "H7114",
+          "H5315",
+          "H5999"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Anthropopatheia, where grief is spoken of God so that we can comprehend Him. Matthew Henry: no grief or change in God, who shows His goodness as a father's compassion. C. F. Keil (Keil and Delitzsch): God could look on no longer and had to help; no change in His nature, but His love shown. Joseph Benson: He acted like one who felt their sufferings.",
+      "limit": "The words do not mean that God changed in Himself (Job 23:13). One reading adds that Israel's misery could not break in on God's own joy, and that the words set out His goodness to His people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 10:16",
+          "at": "Anthropopatheia, Human Affections and Feelings: Sorrow and Grief, p. 882",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/882/mode/1up",
+          "quote": "Human affections and feelings are attributed to God: not that He has such feelings; but, in infinite condescension, He is thus spoken of in order to enable us to comprehend Him. ... Sorrow and Grief are attributed to God. ... Jdg 10:16 . -“His soul was grieved for the misery of Israel.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Judges 10:10-18",
+          "quote": "Not that there is any grief in God (he has infinite joy and happiness in himself, which cannot be broken in upon by either the sins or the miseries of his creatures), nor that there is any change in God: he is in one mind, and who can turn him? ... he is pleased to represent his goodness to them by the compassions of a father towards his children",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 10:14-16",
+          "quote": "Jehovah could no longer look down upon the misery of Israel; He was obliged to help. The change in the purpose of God does not imply any changeableness in the divine nature; it simply concerns the attitude of God towards His people, or the manifestation of the divine love to man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 10:16",
+          "quote": "upon their repentance and reformation he turned away his anger, had compassion upon them on account of their miseries, and acted toward them like one that felt their sufferings.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-10-17-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -700,6 +1186,129 @@
           "quote": "a “Then the children of Ammon b were gathered together, c and encamped in Gilead. a And the children of Israel b assembled themselves together, c and encamped in Mizpeh.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "judges-11-34-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 11:34",
+      "strength": "commonly held",
+      "short": "“Besides her”: in Hebrew, “besides him”",
+      "about": "Jephthah's daughter was his only child: “he had no son or daughter besides her.” In Hebrew this is “besides him,” where “besides her” is expected. “Him” stands here for “her,” the daughter just mentioned. It may be that the writer had the thought of a “child” in mind.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "Judges 11:34",
+        "words": "besides her",
+        "means": "in Hebrew “besides him,” standing for “besides her,” the daughter just mentioned"
+      },
+      "original": {
+        "note": "In Hebrew the word is mimmennu, “besides him.” “Besides her” would be mimmennah.",
+        "strong": [
+          "H4480"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the word stands for besides her, the daughter just mentioned: the masculine is used for the feminine because the idea of child was before the author's mind. F. W. Farrar (Ellicott) says the Hebrew is literally beside him, and that this is only a Hebrew idiom, found also in Zechariah 8:10.",
+      "limit": "The word can also be read “from him”: Jephthah had no other child of his own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 11:34",
+          "quote": "it stands ... for ממּנּה, \"besides her,\" the daughter just mentioned-the masculine being used for the feminine as the nearest and more general gender, simply because the idea of \"child\" was floating before the author's mind.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 11:34",
+          "quote": "The “beside her” is, literally, beside him; but this is only ... a Hebrew idiom, which is also found in Zec 8:10 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-12-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Judges 12:6",
+      "strength": "some interpreters",
+      "short": "“Could not”: the Hebrew may leave out “his heart”",
+      "about": "The man of Ephraim said “Sibboleth” because he could not pronounce the word correctly. The Hebrew wording is short, and can be filled out with “his heart”, as in 2 Chronicles 12:14, where a king “did not set his heart”. Read so, the man did not take care to say the word right.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Judges 12:6",
+        "words": "could not",
+        "means": "did not set his heart to it, or did not take care: “his heart” is left out and can be understood"
+      },
+      "refs": [
+        "2 Chronicles 12:14"
+      ],
+      "original": {
+        "note": "In Hebrew the words are, one by one: and not he set to speak so. The word for “set” (kun) is the one used with “heart” in 2 Chronicles 12:14, but here no word for “heart” is written.",
+        "strong": [
+          "H3559",
+          "H1696"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) translates that the man said Sibboleth, not taking care to pronounce it correctly. He says the Hebrew verb is used elliptically for the longer wording with “heart”: to direct his heart to anything, pay heed.",
+      "limit": "This is one reading of a short Hebrew wording. The BSB takes it that the man was not able to say the word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 12:6",
+          "quote": "\"and if he said, Sibboleth, not taking care to pronounce it correctly, they laid hold of him and put him to death at the fords of the Jordan.\" ... הכין is used elliptically for לב הכין, to direct his heart to anything, pay heed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-12-7-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 12:7",
+      "strength": "commonly held",
+      "short": "In Hebrew, “cities” stands for one of the cities",
+      "about": "Jephthah died and was buried in one of the cities of Gilead. The Hebrew has only the word “cities,” with nothing for “one of.” The word for many stands for a single one of them, and the verse does not say which.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for one of many",
+        "ref": "Judges 12:7",
+        "words": "one of the cities",
+        "means": "a single city of Gilead, told with the word for many"
+      },
+      "refs": [
+        "Genesis 19:29"
+      ],
+      "original": {
+        "note": "In Hebrew the word is “cities,” more than one, with no word for “one of.”",
+        "strong": [
+          "H5892"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where the plural is put for one of many, and notes that “one of” is supplied. Matthew Poole says the Hebrew has “in the cities,” the plural number put for the singular, and compares the cities where Lot lived.",
+      "limit": "The old Greek and Latin translations speak here of his own city instead. The note follows the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 12:7",
+          "at": "Heterosis of Number: the plural put for one of many, p. 532",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/532/mode/1up",
+          "quote": "Sometimes the plural is put for an indefinite number, or for one of many ... In this latter case the word “one” is to be supplied by Ellipsis. ... Here the words “ one of ” are supplied in italics.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Judges 12:7",
+          "quote": "In one of the cities, Heb. in the cities; the plural number put for the singular, as Genesis 19:29, where Lot is said to dwell in the cities, i.e. one of the cities",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/judges/12.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -862,6 +1471,36 @@
       ]
     },
     {
+      "id": "judges-14-18-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Judges 14:18",
+      "refs": [
+        "Judges 14:15-17"
+      ],
+      "strength": "some interpreters",
+      "short": "“Plowed with my heifer”: they had used his wife",
+      "about": "Samson tells the men they did not solve his riddle by themselves. “If you had not plowed with my heifer” reads as a proverbial saying: they got at his secret through his own wife. They had threatened her, she pressed him until he told her, and she told them the answer (14:15-17).",
+      "figure": {
+        "name": "Proverb",
+        "ref": "Judges 14:18",
+        "words": "If you had not plowed with my heifer",
+        "means": "you got the answer through my wife, who gave my secret away, and not by your own wit"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Samson saw through the whole thing and answered with a proverbial saying whose meaning is perfectly clear. He adds that Samson's wife had betrayed his secret to her countrymen.",
+      "limit": "The text does not say that the saying was already in use, and others call it simply a metaphor from farming. Some hear in it a charge that his wife had been unfaithful to him; the verse does not say so.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 14:18-19",
+          "quote": "But Samson saw through the whole thing, and replied, \"If ye had not ploughed with my heifer, ye had not hit upon (guessed) my riddle,\"-a proverbial saying, the meaning of which is perfectly clear. ... against his wife, who had betrayed his secret to her countrymen",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-15-13-type",
       "kind": "figure",
       "form": "type",
@@ -922,6 +1561,41 @@
           "on": "Judges 15:9-17",
           "quote": "When the Spirit of the Lord came upon him, his cords were loosed ... This typified the resurrection of Christ by the power of the Spirit of holiness. In it he loosed the bands of death, and its cords, the grave-clothes, fell from his hands without being loosed, as Lazarus's were, because it was impossible that the mighty Saviour should be holden of them",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-16-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Judges 16:2",
+      "strength": "some interpreters",
+      "short": "“Let us wait”: words the Hebrew leaves unsaid",
+      "about": "The men of Gaza keep quiet at the city gate all night, planning to kill Samson at daybreak. In the Hebrew they say only “until dawn,” and then that they will kill him. The waiting itself can be read as left unsaid: they can wait until then.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Judges 16:2",
+        "words": "Let us wait",
+        "means": "the waiting itself is left unsaid: they will wait until dawn, and then kill him"
+      },
+      "original": {
+        "note": "In Hebrew, their words go straight from “until” and the light of the morning to killing him. No word for waiting stands between them.",
+        "strong": [
+          "H5704",
+          "H0216",
+          "H1242",
+          "H2026"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) gives their words as till the dawning of the morning, marks “we can wait” as words to be supplied, and then goes on to the killing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 16:2",
+          "quote": "but they kept themselves quiet during the night, saying, \"Till the dawning (אור, infin.) of the morning,\" sc., we can wait, \"then will we kill him.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1000,6 +1674,97 @@
       ]
     },
     {
+      "id": "judges-19-3-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Judges 19:3",
+      "strength": "widely agreed",
+      "short": "“Speak kindly”: in Hebrew, speak to her heart",
+      "about": "The husband goes after the woman who left him, “to speak kindly to her and bring her back.” The Hebrew says that he went to speak to her heart. To speak to someone’s heart is a way of saying to speak in a kind and friendly way, here so that the two might be reconciled.",
+      "refs": [
+        "Genesis 34:3",
+        "Hosea 2:14"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "Judges 19:3",
+        "words": "speak kindly to her",
+        "means": "to speak to her in a kind and friendly way"
+      },
+      "original": {
+        "note": "In Hebrew, word for word, he went to speak to her heart. The same wording lies behind “spoke to her tenderly” in Genesis 34:3, and behind “speak to her tenderly” in Hosea 2:14, where the LORD is the one who speaks.",
+        "strong": [
+          "H1696",
+          "H3820"
+        ]
+      },
+      "evidence": "Matthew Henry: he spoke friendly or comfortably, as the Hebrew phrase of speaking to the heart commonly signifies. Robert Jamieson (Jamieson, Fausset and Brown): in a kindly and affectionate manner. C. F. Keil (Keil and Delitzsch): to talk to her in a friendly manner and reconcile her. F. W. Farrar (Ellicott's Commentary): to bring about a kindly reconciliation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Judges 19:3",
+          "quote": "He spoke friendly to her, or comfortably (for so the Hebrew phrase of speaking to the heart commonly signifies)",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Judges 19:3",
+          "quote": "to speak friendly unto her--Hebrew, \"speak to her heart,\" in a kindly and affectionate manner, so as to rekindle her affection.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Judges 19:3",
+          "quote": "\"to speak to her to the heart,\" i.e., to talk to her in a friendly manner (see Gen 34:3 ), and to reconcile her to himself again",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Judges 19:3",
+          "quote": "To speak friendly unto her. — Literally, to speak to her heart — i.e., to bring about a kindly reconciliation",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-20-1-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Judges 20:1",
+      "refs": [
+        "Judges 20:3",
+        "Judges 20:14",
+        "1 Samuel 3:20",
+        "2 Samuel 3:10"
+      ],
+      "strength": "some interpreters",
+      "short": "“From Dan to Beersheba”: a phrase for all Israel",
+      "about": "Dan lay at the northern end of the land and Beersheba at the southern. “From Dan to Beersheba” reads as a common saying for all Israel, found again in 1 Samuel 3:20 and 2 Samuel 3:10. Gilead, across the Jordan, may be named here to show that the whole people, in the widest sense, took part.",
+      "figure": {
+        "name": "Proverb",
+        "ref": "Judges 20:1",
+        "words": "from Dan to Beersheba",
+        "means": "all Israel, from one end of the land to the other"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says that in the writer's time the words were a proverbial expression for all Israel. He adds that Gilead, meaning all the tribes across the Jordan, is named partly to show that the whole congregation in its widest meaning took part in the council, and partly because of Jabesh-Gilead.",
+      "limit": "The passage does not itself mark the words as a saying. They are a set phrase, not a proverb that teaches a lesson. They do not mean that every person came: the tribe of Benjamin heard of the gathering (20:3) and came out to fight against the other tribes (20:14).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 20:1",
+          "quote": "in the writer's time, from Dan to Beer-sheba was a proverbial expression for all Israel ... With the land of Gilead - Meaning all the trans-Jordanic tribes; mentioned particularly, both to show that the whole congregation of the children of Israel, in its widest meaning, took part in the council, and also because of Jabesh-Gilead",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-20-16-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -1032,6 +1797,42 @@
           "quote": "Every one could sling stones at an hair breadth, and not miss; an hyperbolical expression, signifying that they could do this with great exactness. There are many parallel instances in historians of persons that could throw stones or shoot arrows with great certainty ... so as seldom or never to miss",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/judges/20.htm",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "judges-21-25-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Judges 21:25",
+      "strength": "some interpreters",
+      "short": "In Hebrew, “did” can be read “will do”",
+      "about": "The book of Judges closes by saying that everyone did what was right in his own eyes. In Hebrew the word for “did” can be read “will do.” On this reading, a form often used for what is still to come stands for what was done in those days.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Future for past",
+        "ref": "Judges 21:25",
+        "words": "did",
+        "means": "what people did in those days, told in a form that can be read “will do”"
+      },
+      "original": {
+        "note": "In Hebrew the word for “did” has the form often used for what is still to come: “will do.”",
+        "strong": [
+          "H6213"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under The Future for the Past: he gives the Hebrew as “will do,” and explains that it means “did.”",
+      "limit": "Hebrew also uses this form for what was done again and again, so it can be read as saying that people kept on doing this.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 21:25",
+          "at": "Heterosis of the Tenses: The Future for the Past, pp. 522-523",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/522/mode/1up",
+          "quote": "“Each man will do (i.e., did) what was right in his own eyes.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

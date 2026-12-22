@@ -1,6 +1,82 @@
 {
   "notes": [
     {
+      "id": "amos-1-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 1:2",
+      "strength": "commonly held",
+      "short": "The pastures mourn as people do",
+      "about": "The pastures are spoken of as if they could mourn as people do. Their mourning can be read as the grief of the people who live there, giving a sadness to the place itself, when the LORD roars from Zion. Isaiah 24:4 speaks of the earth mourning in a like way.",
+      "refs": [
+        "Isaiah 24:4"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Amos 1:2",
+        "words": "the pastures of the shepherds mourn",
+        "means": "on one reading, the mourning of the people who live there, which gives a sadness to the place itself"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words poetical personification: the people who live there will mourn, which gives a sadness to the very places. E. W. Bullinger, under Personification, Inanimate things, lists the verse as an example like the mourning earth of Isaiah 24:4.",
+      "limit": "The verse itself says only that the pastures mourn; that this is the grief of the people who live there is one reading of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 1:2",
+          "quote": "habitations . . . mourn--poetical personification. Their inhabitants shall mourn, imparting a sadness to the very habitations.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 1:2",
+          "at": "Prosopopoeia: inanimate things, p. 866",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "Isa 24:4 . -“The earth mourneth.” ... Similar examples are seen in verse 7; 33:9. ... Amo 1:2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-3-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Amos 1:3",
+      "strength": "some interpreters",
+      "short": "In Hebrew it is “him”, but a thing may be meant",
+      "about": "God says of Damascus, “I will not revoke My judgment”. In Hebrew, what He will not revoke is “it”, in the form used for “him”. The word can be read as standing for a thing, not a person: the punishment threatened in the verses that follow.",
+      "refs": [
+        "Amos 1:4-5"
+      ],
+      "figure": {
+        "name": "Heterosis",
+        "ref": "Amos 1:3",
+        "words": "My judgment",
+        "means": "the punishment threatened next: the form for “him” stands where a thing is meant"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “revoke” ends in “it”, in the form used for “him”; no word for “judgment” stands in the line.",
+        "strong": [
+          "H7725"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the reference is to the punishment threatened afterwards, and that the masculine stands here in the place of the neuter.",
+      "limit": "This is one reading, and a point of the Hebrew wording only.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:3",
+          "quote": "The reference is to the punishment threatened afterwards, where the masculine stands in the place of the neuter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-4-4-irony",
       "kind": "figure",
       "form": "irony",
@@ -348,6 +424,74 @@
       ]
     },
     {
+      "id": "amos-2-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 2:2",
+      "strength": "some interpreters",
+      "short": "Moab can be read as one person who will die",
+      "about": "Dying is what a person does, but here it is said of the whole nation of Moab. It can be read as the nation pictured as one person, who will die amid the tumult of war.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Amos 2:2",
+        "words": "Moab will die",
+        "means": "the nation of Moab, spoken of as if it were one person"
+      },
+      "original": {
+        "note": "In Hebrew the word is the verb for dying, said here of Moab; this can be explained by the nation being pictured as a person.",
+        "strong": [
+          "H4191"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the use of the word for dying of Moab is to be explained on the supposition that the nation is personified, and that the tumult is the tumult of war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:2",
+          "quote": "The application of the term מת to Moab is to be explained on the supposition that the nation is personified. שׁאון signifies war tumult",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-2-4-numbers",
+      "kind": "figure",
+      "form": "numbers",
+      "ref": "Amos 2:4",
+      "strength": "commonly held",
+      "short": "Three sins, then four: now Judah is charged too",
+      "about": "The LORD speaks of three transgressions of Judah, then four, as He did of each nation before. The numbers are not an exact count of the sins: they tell of a great many. Judah is charged in the same words as the nations around it.",
+      "refs": [
+        "Amos 1:3"
+      ],
+      "figure": {
+        "name": "Numerical saying",
+        "ref": "Amos 2:4",
+        "words": "three transgressions of Judah, even four",
+        "means": "a great many sins, not an exact count"
+      },
+      "evidence": "Adam Clarke says the three and four may be taken to any latitude here, since Judah lived in continual hostility to God from David to Uzziah. C. F. Keil (Keil and Delitzsch), on Amos 1:3, says that in the case of every people the numbers only show that the sins were many, and that their exact number has no bearing on the matter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Amos 2:4",
+          "quote": "We may take the three and four here to any latitude; for this people lived in continual hostility to their God, from the days of David to the time of Uzziah, under whom Amos prophesied.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:3",
+          "quote": "In the formula, which is repeated in the case of every people, \"for three transgressions, and for four,\" the numbers merely serve to denote the multiplicity of the sins, the exact number of which has no bearing upon the matter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-2-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -503,6 +647,40 @@
       ]
     },
     {
+      "id": "amos-2-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Amos 2:13",
+      "strength": "some interpreters",
+      "short": "The cart crushes, but what it crushes is left unsaid",
+      "about": "The LORD says He is about to crush Israel “as with a cart full of grain.” In the Hebrew wording the cart itself does the crushing, but what it crushes is not said. It can be understood as the ground the cart is driven over. The likeness is in the pressure.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Amos 2:13",
+        "words": "a cart full of grain",
+        "means": "what the cart crushes is left unsaid; it can be understood as the ground over which the cart is driven"
+      },
+      "original": {
+        "note": "In Hebrew, the word for crushing comes twice, first of the LORD and then of the cart. The second time, nothing is named as being crushed.",
+        "strong": [
+          "H5781",
+          "H5699"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the object of the second verb, the thing the cart presses, is wanting, but may easily be supplied from the thought: the ground over which the cart is driven. He takes the comparison to be with the pressure of a full cart, and does not carry it so far that the LORD must answer to the cart.",
+      "limit": "This follows the BSB's sense, in which the LORD crushes Israel. The likeness need not mean that the LORD Himself stands for the cart.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:13",
+          "quote": "The comparison instituted here to the pressure of a cart filled with sheaves, does not warrant the conclusion that Jehovah must answer to the cart; the simile is not to be carried out to this extent. The object to תּעיק is wanting, but may easily be supplied from the thought, namely, the ground over which the cart is driven.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-3-2-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -583,6 +761,58 @@
           "quote": "and he mentions one thing in particular ... that they accumulated much wealth by plunder and robbery. The Israelites were no doubt guilty of many other crimes; but by stating a part for the whole, he mentions one thing which includes other things, and intimates, that the people were wholly given to all kinds of crimes",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Amos 3:11",
+      "strength": "widely agreed",
+      "short": "“An enemy”: the Hebrew leaves his coming unsaid",
+      "about": "The LORD warns that an enemy will surround the land. The Hebrew wording is shorter and more abrupt: an enemy, and that all around the land. That he will come is left to be understood. The abrupt words may tell how suddenly he would come and hem in the whole land.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of a verb",
+        "ref": "Amos 3:11",
+        "words": "will surround",
+        "means": "what the enemy will do is left unsaid; it can be understood that he will come, against the land on every side"
+      },
+      "original": {
+        "note": "In Hebrew, the line has only the words for an enemy, and around, and the land. No word says that he comes.",
+        "strong": [
+          "H6862",
+          "H5439",
+          "H0776"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, when the verb finite is wanting, would supply shall come. E. B. Pusey (Barnes' Notes) puts in there shall be, gives the literal words without it, and says the abruptness tells how suddenly that enemy should come. C. F. Keil (Keil and Delitzsch) calls it an aposiopesis, and fills it out: the enemy will come and attack the land on all sides.",
+      "limit": "The wording can also be called a sentence broken off short (aposiopesis). Either way, the reader must supply that the enemy comes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 3:11",
+          "at": "Ellipsis, When the Verb Finite is wanting, pp. 29-30",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/29/mode/1up",
+          "quote": "an adversary there shall be , etc.” So the R.V. ... But “an adversary shall come ,” would be better.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 3:11",
+          "quote": "\"An adversary\" there shall be, \"even round about the land;\" literally, \"An enemy, and around the land!\" The prophets speaks, as seeing him. The abruptness tells how suddenly that enemy should come, and hem in the whole land on all sides.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 3:11",
+          "quote": "The threat is introduced in the form of an aposiopesis. צר, enemy, וּסביב הארץ, and indeed round about the land ... i.e., will come, attack the land on all sides, and take possession of it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1013,6 +1243,101 @@
       ]
     },
     {
+      "id": "amos-4-11-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Amos 4:11",
+      "strength": "commonly held",
+      "short": "A saying for a narrow escape: snatched from a blaze",
+      "about": "The LORD overthrew some of His people as He overthrew Sodom and Gomorrah. Those who were left were “like a firebrand snatched from a blaze,” a saying for a very narrow escape: a burning stick pulled out just before the fire consumes it. Even so, they did not return to Him.",
+      "refs": [
+        "Zechariah 3:2"
+      ],
+      "figure": {
+        "name": "Proverb",
+        "ref": "Amos 4:11",
+        "words": "like a firebrand snatched from a blaze",
+        "means": "a very narrow escape from being wholly destroyed"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the phrase is proverbial for a narrow escape from utter extinction, and compares Zechariah 3:2. Joseph Benson calls it a proverbial expression, used by sacred and other authors alike, for a narrow escape out of imminent danger.",
+      "limit": "The verse does not call the words a saying. Zechariah 3:2 uses the same picture of one man, the high priest Joshua.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 4:11",
+          "quote": "as a firebrand plucked out of . . . burning--(Compare Isa 7:4 ; Zac 3:2 ). The phrase is proverbial for a narrow escape from utter extinction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 4:11",
+          "quote": "And ye were as a firebrand plucked out of the burning Those that remained very narrowly escaped. A proverbial expression, used both by sacred and profane authors, to signify a narrow escape out of imminent danger.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 5:2",
+      "strength": "widely agreed",
+      "short": "The kingdom of Israel spoken of as a young woman",
+      "about": "Amos mourns the kingdom of Israel as if it were one young woman, fallen on her own land with no one to raise her up. Other passages speak of cities and nations as women too. Her fall can be read as a picture of the overthrow of the kingdom.",
+      "figure": {
+        "name": "Personification",
+        "part": "Kingdoms, Countries, and States",
+        "ref": "Amos 5:2",
+        "words": "Virgin Israel",
+        "means": "the people of the kingdom of Israel, spoken of as one young woman"
+      },
+      "original": {
+        "note": "In Hebrew the phrase names Israel itself as the virgin; it does not mean a young woman from Israel.",
+        "strong": [
+          "H1330",
+          "H3478"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): a poetical personification of a kingdom's people; her fall is a figure for its overthrow. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary): a feminine personification. E. B. Pusey (Barnes' Notes): Scripture seems to speak of cities as women, so she is pictured as fallen. E. W. Bullinger: Personification, Cities and Villages are spoken of as Daughters.",
+      "limit": "Why Israel is called “virgin” is read in different ways: as unconquered, as tenderly guarded, or for grace and beauty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:2",
+          "quote": "נפל, to fall, denotes a violent death ( Sa2 1:19 , Sa2 1:25 ), and is here a figure used to denote the overthrow or destruction of the kingdom. The expression virgin Israel (an epexegetical genitive, not \"of Israel\") rests upon a poetical personification of the population of a city or of a kingdom, as a daughter, and wherever the further idea of being unconquered is added, as a virgin",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Amos 5:2",
+          "quote": "“ Virgin” is a feminine designation of Israel poetically expressive of grace and beauty. Comp. the epithet “daughter of Zion,” nations and cities being represented by a feminine personification.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 5:2",
+          "quote": "He calls her tenderly, \"the virgin of Israel,\" ... But Scripture seems to speak of cities, as women, because in women tenderness is most seen; they are most tenderly guarded ... More pitiable, for their tenderness and delicacy, is the distress of women. And so he pictures her as already fallen",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 5:2",
+          "at": "Prosopopoeia: Kingdoms, Countries, and States; Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... “Virgin of Israel.” So chap. 18:13, and Amo 5:2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-5-4-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -1096,6 +1421,56 @@
           "quote": "Lest he break out like fire in the house of Joseph That is, the kingdom of the ten tribes, the chief whereof was Ephraim the son of Joseph.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-8-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Amos 5:8",
+      "strength": "widely agreed",
+      "short": "“Darkness”: the deepest dark, the shadow of death",
+      "about": "God turns “darkness into dawn”. The Hebrew word here is the one in Psalm 23:4, “the valley of the shadow of death”. It is a way of naming the deepest darkness, beyond that of a common night, and God turns even this into morning.",
+      "refs": [
+        "Psalm 23:4"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "Amos 5:8",
+        "words": "darkness",
+        "means": "the deepest darkness, beyond that of a common night"
+      },
+      "original": {
+        "note": "In Hebrew the word is tsalmavet, long read as two words joined, shadow and death.",
+        "strong": [
+          "H6757"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the shadow of death a Hebraism for the densest darkness. C. F. Keil (Keil and Delitzsch) explains it as thick darkness, never the regular gloom of night but an appalling gloom. E. B. Pusey (Barnes' Notes) says it is strictly the darkness of death or the grave, and always makes darkness more intense, beyond any mere darkness.",
+      "limit": "Scholars differ on whether the word was first made from the words for shadow and death or simply meant darkness. The note does not settle what kind of darkness is meant here, such as a terrible night or deep trouble.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 5:8",
+          "quote": "shadow of death--Hebraism for the densest darkness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:4-9",
+          "quote": "And He also turns the darkest night into morning, and darkens the day into night again. ... tsalmâveth, the shadow of death, i.e., thick darkness, never denotes the regularly recurring gloominess of night, but the appalling gloom of night",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 5:8",
+          "quote": "This is no mere alternation of night and day ... The \"shadow of death\" is strictly the darkness of death, or of the grave ... The word is united with darkness, physical, moral, mental, but always as intensifying it, beyond any mere darkness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1462,6 +1837,52 @@
       ]
     },
     {
+      "id": "amos-6-3-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Amos 6:3",
+      "strength": "widely agreed",
+      "short": "“You dismiss the day”: only in their own minds",
+      "about": "Amos tells these people that they “dismiss the day of calamity”. The wording is of putting that day far away. But they do so only in their own minds: they cannot remove the day itself. On one reading they would be rid of it if they could; on another they tell themselves that it is far off.",
+      "figure": {
+        "name": "Idiom",
+        "ref": "Amos 6:3",
+        "words": "dismiss",
+        "means": "put the day of calamity away only in wish or thought: want it gone, or count it far off"
+      },
+      "original": {
+        "note": "In Hebrew the verb is one for putting something far off, and here it is said of a day.",
+        "strong": [
+          "H5077"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the Hebrew idiom expresses how they would put the day off if they could, although they could not remove the day itself. C. F. Keil (Keil and Delitzsch) says the verb here signifies not to put far away but to regard as far off. A. R. Fausset (Jamieson, Fausset and Brown) says they put it far off in their imagination.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 6:3",
+          "quote": "They bade that day as it were, be gone. The Hebrew idiom expresses, how they would put it off, if they could ... although they could not remove the day itself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 6:2-3",
+          "quote": "These princes fancy that the evil day, i.e., the day of misfortune or of judgment and punishment, is far away (מנדּים, piel of נדה = נדד, to be far off, signifies in this instance not to put far away, but to regard as far off)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 6:3",
+          "quote": "Ye persuade yourselves that \"the evil day\" foretold by the prophets is \"far off,\" though they declare it near ... Ye in your imagination put it far off",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-6-6-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1596,6 +2017,40 @@
       ]
     },
     {
+      "id": "amos-7-9-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Amos 7:9",
+      "strength": "commonly held",
+      "short": "God will “rise up” against the king's house",
+      "about": "God says He will rise up against the house of Jeroboam. The words can be read as human language, as of a man who has been still and then gets up against his enemy. They tell of God beginning to carry out His judgment on the king's family.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Amos 7:9",
+        "words": "rise up",
+        "means": "God's beginning to carry out His judgment on the king's family"
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says God speaks here after the manner of people who, having been still, arise against the one they are set against. John Calvin explains the words as God saying that He will begin to execute His judgment on the king's offspring.",
+      "limit": "Only one of the two writers says that God speaks here in the way men speak; the other explains what the rising up means.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 7:9",
+          "quote": "I will rise against the house of Jeroboam with the sword - God speaks after the manner of people, who, having been still, arise against the object of their enmity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 7:9",
+          "quote": "Against the house of Jeroboam I will rise up with the sword; that is, “I will begin to execute my judgment on the offspring of the king himself; though I may spare him, yet his posterity shall not escape my hand.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-7-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1647,6 +2102,46 @@
       ]
     },
     {
+      "id": "amos-7-10-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Amos 7:10",
+      "strength": "commonly held",
+      "short": "“Conspired against you”: a word for binding",
+      "about": "Amaziah the priest tells the king that Amos “has conspired against you”. The word he uses is one for binding. Said of a man and “against” a king, it means that he has plotted, and it can be read as saying that he has banded others together against him.",
+      "figure": {
+        "name": "Idiom",
+        "ref": "Amos 7:10",
+        "words": "conspired against you",
+        "means": "plotted against the king; on one reading, banded others together against him"
+      },
+      "original": {
+        "note": "In Hebrew the verb is one that means to bind. With “against you” beside it, it is used of a plot.",
+        "strong": [
+          "H7194"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says a conspiracy cannot be of one man: the word by its force signifies banded, and the idiom, that he banded others together against the king. John Calvin says the Hebrew verb is to bind but, by a metaphor, signifies to conspire.",
+      "limit": "These are Amaziah's words, his charge against Amos, and the note does not say that the charge was true. One reading calls the wording an idiom, the other a metaphor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Amos 7:10",
+          "quote": "For a \"conspiracy\" cannot be of one man. The word, by its force, signifies \"banded;\" the idiom, that he \"banded\" others \"together against\" ... the king.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 7:10",
+          "quote": "Behold, he says to the king, he has conspired against thee קשר, kosher, is to bind, but, by a metaphor, it signifies to conspire: Conspired then has Amos against thee.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-7-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1691,6 +2186,100 @@
       ]
     },
     {
+      "id": "amos-8-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Amos 8:4",
+      "strength": "some interpreters",
+      "short": "“Do away with the poor”: a word may be carried over",
+      "about": "Amos speaks to those “who trample the needy, who do away with the poor of the land.” The Hebrew wording of the second line gives only the aim, to put an end to the poor. On one reading, the first line's word for what they do is understood again here: they gape to destroy the poor.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Amos 8:4",
+        "words": "who do away with",
+        "means": "what these people do is not said again here; on one reading, the first line's word is understood: they gape to destroy the poor"
+      },
+      "original": {
+        "note": "In Hebrew, the second line has only the words for putting an end to the poor of the land, with no word for who does it. The first line's word, “trample” in the BSB, can also be read as panting or gaping after someone.",
+        "strong": [
+          "H7602",
+          "H7673"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes the first line of those who greedily pant for the poor man, and says that this same word is to be repeated in thought in the second clause: they gape to destroy the quiet in the land.",
+      "limit": "This is one reading. The BSB takes the first line's word as “trample,” and supplies “who” in the second line.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:4",
+          "quote": "those who greedily pant for the poor man ... This is affirmed in the second clause of the verse, in which שׁאפים is to be repeated in thought before להשׁבּית: they gape to destroy the quiet in the land",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-7-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Amos 8:7",
+      "strength": "widely agreed",
+      "short": "God will “never forget”: He will surely punish",
+      "about": "God says He will never forget what these men have done. Forgetting is a human act, spoken here of God: to forget a sin would be to leave it unpunished. So He will surely remember their deeds and punish them. Hosea 8:13 says both: He “will remember their iniquity and punish their sins.”",
+      "refs": [
+        "Hosea 8:13"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Human Actions",
+        "ref": "Amos 8:7",
+        "words": "never forget",
+        "means": "that God will surely remember their sins and will not leave them unpunished"
+      },
+      "evidence": "E. W. Bullinger, under human actions attributed to God: He will surely remember and punish. C. F. Keil (Keil and Delitzsch): to forget a sin is to leave it unpunished. John Calvin: none of their works will be passed by unpunished. Joseph Benson: God is said to remember sins when He punishes them. A. R. Fausset (Jamieson, Fausset and Brown): not passed by without punishing, as in Hosea 8:13.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 8:7",
+          "at": "Anthropopatheia, Human Actions, pp. 886-887",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/886/mode/1up",
+          "quote": "Human Actions are attributed to God. ... “I will never forget any of their works”: i.e., I will surely remember them and punish them for them.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 8:7",
+          "quote": "By overlooking such sins, or leaving them unpunished, He would deny His glory in Israel. שׁכח, to forget a sin, i.e., to leave it unpunished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Amos 8:7",
+          "quote": "He says, I shall never forget all your works, that is, none of your works shall be passed by unpunished.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 8:7",
+          "quote": "Surely I will never forget any of their works God is said to remember men's sins when he punishes them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 8:7",
+          "quote": "never forget--not pass by without punishing (Amo 8:2; Hos 8:13; Hos 9:9).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-8-7-understatement",
       "kind": "figure",
       "form": "understatement",
@@ -1714,6 +2303,33 @@
           "source": "henry",
           "on": "Amos 8:7",
           "quote": "He swears, Surely I will never forget any of their works, but upon all occasions they shall be remembered against them, for more is implied than is expressed. I will never forget them is as much as to say, I will never forgive them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-8-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 8:8",
+      "strength": "some interpreters",
+      "short": "The land can be read as at odds with its people",
+      "about": "The land that will quake can be read as a kind of personification: it is given no voice, but it is pictured as at odds with the people who live on it, and unable to stay quiet while it holds them.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Amos 8:8",
+        "words": "the land quake",
+        "means": "the land, pictured as unable to stay quiet while it holds people it is at odds with"
+      },
+      "evidence": "John Calvin says that, though the prophet gives the land no outcry or speech, it is yet a sort of personification: the land must make a tumult while it bears such people, since there was no agreement between them.",
+      "limit": "The words can also be read simply of the land shaking under God’s judgment, and the picture does not rule out a real earthquake.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:8",
+          "quote": "when all reason and equity is confounded, how, he says, can the land do otherwise than make a tumult? And though the Prophet ascribes not here either clamor or speech to the land; it is yet a sort of personification, when he says that the earth must necessarily make a tumult, while it sustains such inhabitants; for between them there was no agreement.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -1927,6 +2543,53 @@
           "quote": "Now, of places in a manner accessible, he contrasts Mount Carmel, which rises abruptly out of the sea, with depths of that ocean which it overhangs. ... Carmel, as the western extremity of the land, projecting into the sea, was the last place which a fugitive would reach. If he found no safety there, there was none in his whole land. Nor was there by sea",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-9-4-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Amos 9:4",
+      "strength": "widely agreed",
+      "short": "God's eyes fixed on His people to punish them",
+      "about": "God says He will fix His eyes on His people for harm. The words speak of Him in human terms, though nothing is ever hidden from Him. They tell of His close watch over His people, here not to protect them but to punish their sins.",
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Amos 9:4",
+        "words": "fix My eyes",
+        "means": "God's close watch over His people, here to punish them and not to protect them"
+      },
+      "evidence": "John Calvin: God's eye would be on them not to protect but to punish; nothing is hidden from Him, but Scripture speaks after the manner of men. E. B. Pusey (Barnes' Notes) likens it to a man setting his eye on a man with purpose of evil. C. F. Keil (Keil and Delitzsch): special superintendence, to punish. Matthew Henry: God takes notice of their sins and takes all opportunities to punish.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 9:4",
+          "quote": "the eye of God would be upon them, not indeed in his wonted manner to protect them, as he had done from the beginning, but, on the contrary, to accumulate punishment on punishment ... not that anything is hid or concealed from him, but the Scripture speaks after the manner of men.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 9:4",
+          "quote": "But, as man \"sets his eye\" on man, watching him and with purpose of evil, so God's Eye is felt to be on man in displeasure, when sorrow and calamity track him and overtake him",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 9:4",
+          "quote": "For God has fixed His eye upon them, i.e., has taken them under His special superintendence (cf. Jer 39:12); not, however, to shelter, to protect, and to bless, but לרעה, for evil, i.e., to punish them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Amos 9:4",
+          "quote": "God will set his eyes upon them for evil, and not for good. His eyes are in every place, are upon all men and upon all the ways of men, upon some for good, to show himself strong on their behalf, but upon others for evil, to take notice of their sins ... and take all opportunities of punishing them for their sins.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

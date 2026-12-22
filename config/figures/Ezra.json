@@ -1,6 +1,87 @@
 {
   "notes": [
     {
+      "id": "ezra-1-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ezra 1:6",
+      "strength": "some interpreters",
+      "short": "“Freewill offerings”: what for is left unsaid",
+      "about": "The neighbors gave valuables in addition to all the freewill offerings. This verse does not say what the offerings were for. It can be filled out from the king's words in verse 4, which speak of “a freewill offering for the house of God in Jerusalem”.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Ezra 1:6",
+        "words": "freewill offerings",
+        "means": "what was freely offered; “for the house of God” is left unsaid here and can be understood from verse 4"
+      },
+      "original": {
+        "note": "In Hebrew the verse ends with the verb nadab: all that was freely offered. The words for the house of God, which stand in verse 4, are not repeated.",
+        "strong": [
+          "H5068"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the Hebrew words meaning “for the house of God” must, according to Ezra 1:4, be supplied mentally here, and compares Ezra 2:68.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezra 1:6",
+          "quote": "האלהים לבית must, according to Ezr 1:4 , be supplied mentally; comp. Ezr 2:68",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Ezra 1:4",
+        "Ezra 2:68"
+      ]
+    },
+    {
+      "id": "ezra-2-62-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ezra 2:62",
+      "strength": "commonly held",
+      "short": "Unclean, and so put out: the second is unsaid",
+      "about": "These men could not find their family records, so they were kept from serving as priests. The Hebrew is shorter: they were polluted from the priesthood. Read this way, that they were put out of it is left to be understood, and the BSB says so with “excluded”.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word contained in another word",
+        "ref": "Ezra 2:62",
+        "words": "excluded",
+        "means": "put out of the priesthood; the Hebrew leaves this unsaid after “polluted”"
+      },
+      "original": {
+        "note": "In Hebrew the verb is gaal, to pollute or defile, followed by min, from: they were polluted from the priesthood. No word for putting out stands there.",
+        "strong": [
+          "H1351",
+          "H4480",
+          "H3550"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, where the omitted word is contained in another word, gives the literal Hebrew as polluted from the priesthood and fills it out as polluted and put from it. C. F. Keil (Keil and Delitzsch) gives the same short wording, explains it as excluded from the priesthood as polluted or unclean, and calls the construction significant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezra 2:62",
+          "at": "Ellipsis: Where the omitted Word is contained in another Word, p. 64",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/64/mode/1up",
+          "quote": "The Heb., as given in the margin, reads literally, “Therefore they were polluted from the priesthood.” ... a more correct translation of the figure would be: “Therefore they were polluted [ and put ] from the priesthood.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezra 2:62",
+          "quote": "They were declared to be polluted from the priesthood, i.e., they were excluded from the priesthood as polluted or unclean. The construction of the Pual יגאלוּ with מן is significant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The Hebrew verb can also be taken by itself to mean shut out as unclean, and then no word is left out."
+    },
+    {
       "id": "ezra-3-3-type",
       "kind": "figure",
       "form": "type",
@@ -29,6 +110,76 @@
           "on": "Ezra 3:3-5",
           "quote": "Having begun, they kept up the continual burnt-offering ... morning and evening ... The daily lamb typified the Lamb of God, whose righteousness must be our confidence in all our prayers.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ezra-4-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ezra 4:10",
+      "strength": "some interpreters",
+      "short": "“Elsewhere”: “in the cities” may be meant again",
+      "about": "The letter names peoples settled in the cities of Samaria “and elsewhere west of the Euphrates”. The Aramaic says only: and the rest beyond the River. The words “in the cities”, or at least “in”, can be carried over from the phrase before: and in the rest of that territory.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Ezra 4:10",
+        "words": "elsewhere",
+        "means": "can be read as in the rest of the territory, or in its cities, with “in” or “in the cities” left unsaid"
+      },
+      "original": {
+        "note": "In Aramaic, the language of this letter, the words for in the city (qiryah) stand before Samaria. The last words have nothing like them: they say only, and the rest (shear) beyond the River.",
+        "strong": [
+          "H7149",
+          "H7606"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that “in the cities”, or at least the word for “in”, must be supplied from the phrase before: in the rest of the territory, or in the cities of the rest of the territory, on this side of Euphrates.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezra 4:10",
+          "quote": "\"In the cities,\" or at least the preposition ב, must be supplied from the preceding בּקריה before נהרה עבר שׁאר: and in the rest of the territory, or in the cities of the rest of the territory, on this side of Euphrates.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read as the rest of the people living beyond the River, and then nothing is left out."
+    },
+    {
+      "id": "ezra-5-1-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Ezra 5:1",
+      "strength": "some interpreters",
+      "short": "“Over them”: may mean, they were God's own people",
+      "about": "Haggai and Zechariah prophesied to the Jews “in the name of the God of Israel, who was over them.” The last words can be read as a way of saying that they were God's people, with His name called upon them. Jeremiah says to God in the same way, “I bear Your name” (Jeremiah 15:16).",
+      "refs": [
+        "Jeremiah 15:16"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "Ezra 5:1",
+        "words": "over them",
+        "means": "that they were God's people, with His name called upon them"
+      },
+      "original": {
+        "note": "In Aramaic, the language of this part of Ezra, the wording is “upon them.” In the same way, the Hebrew of Jeremiah 15:16 says that God's name is called upon Jeremiah.",
+        "strong": [
+          "H5922"
+        ]
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) takes the words as the name of the God of Israel, which was upon them. He says that the prophets spoke to the Jews as being God's people, or, in Hebrew phrase, as having God's name called upon them, and points to Jeremiah 15:16.",
+      "limit": "This is one reading. The words can also be taken of God Himself, who was over His people, and not of His name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Ezra 5:1",
+          "quote": "\"in the name of the God of Israel, which was upon them.\" The two prophets addressed the Jews, in respect of their being God's people, or, in Hebrew phrase (see the Jer 15:16 margin), \"having God's name called upon them.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -139,6 +290,41 @@
       ]
     },
     {
+      "id": "ezra-9-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ezra 9:13",
+      "strength": "some interpreters",
+      "short": "What God held back is left unsaid",
+      "about": "Ezra says that God has “punished us less than our iniquities deserve”. That is how the BSB fills out the sense. The Hebrew says that He held back, beneath their iniquity, and does not say what He held back. It can be filled out from the words around it as the punishment they deserved.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Ezra 9:13",
+        "words": "punished us less",
+        "means": "God held back the punishment they deserved; what He held back is left unsaid, to be understood from the words around it"
+      },
+      "original": {
+        "note": "In Hebrew the verb is chasak, to hold back: You have held back, beneath our iniquity. No word says what was held back.",
+        "strong": [
+          "H2820",
+          "H4295",
+          "H5771"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the missing object must be supplied from the context: God withheld the punishment we deserved, and so punished us less than our iniquities deserved. He adds that older expositors completed the sense with Thy anger (iram tuam).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Ezra 9:13",
+          "quote": "the missing object must be supplied from the context: Thou hast withheld that, all of which should have come upon us, i.e., the punishment we deserved, or, as older expositors completed the sense, iram tuam. מעוננוּ למטּה, infra delicta nostra, i.e., Thou hast punished us less than our iniquities deserved.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "What is unsaid has also been filled out as God's anger: He held back His anger."
+    },
+    {
       "id": "ezra-9-14-question",
       "kind": "figure",
       "form": "question",
@@ -187,6 +373,81 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "ezra-10-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ezra 10:14",
+      "strength": "some interpreters",
+      "short": "“In this matter” may mean until it is carried out",
+      "about": "Each man is to come at a set time, until God's anger “in this matter is turned away from us”. The Hebrew has “until” twice: until His anger is turned away, until this matter. The second stops there. It can be filled out as: until this matter is carried out.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a verb",
+        "ref": "Ezra 10:14",
+        "words": "in this matter",
+        "means": "on one reading, until this matter is carried out; “is carried out” is left unsaid"
+      },
+      "original": {
+        "note": "In Hebrew the word ad, until, stands twice: until the anger of our God is turned back from us, until this matter (dabar). No word for carrying it out follows.",
+        "strong": [
+          "H5704",
+          "H1697"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, when the verb finite is wanting, gives the last clause with “until” twice and supplies “be carried out” after “this matter”. He says that this lets the other words in the verse be taken literally.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezra 10:14",
+          "at": "Ellipsis: When the Verb Finite is wanting, p. 27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "The Hebrew of the last clause reads, “Until ( עַד ) the fierce wrath of our God be turned back from us, until ( עַד ) this matter [ be carried out ].” This filling up of the Ellipsis enables us to take the other words in the verse literally.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The BSB joins the last words to God's anger, “in this matter”, and then nothing is left out."
+    },
+    {
+      "id": "ezra-10-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ezra 10:19",
+      "strength": "some interpreters",
+      "short": "“They presented”: the Hebrew has no word for it",
+      "about": "The men pledged to send their wives away, and for their guilt “they presented a ram from the flock”. The Hebrew is shorter: and guilty, a ram of the flock for their guilt. No word says what they did with the ram, and “they offered” can be understood.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a verb",
+        "ref": "Ezra 10:19",
+        "words": "they presented",
+        "means": "they offered; the word for offering is left unsaid and can be understood"
+      },
+      "original": {
+        "note": "In Hebrew the words run: and guilty (ashem), a ram (ayil) of the flock for their guilt (ashmah). No word for offering stands there.",
+        "strong": [
+          "H0818",
+          "H0352",
+          "H0819"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, when the verb finite is wanting, quotes the verse with “they offered” filled in, and says that here the missing verb is properly supplied.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ezra 10:19",
+          "at": "Ellipsis: When the Verb Finite is wanting, pp. 27-28",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "“And being guilty, they offered a ram of the flock for their trespass.” Here the Ellipsis of the verb is properly supplied.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills the gap with “they presented”. To supply a word for offering is one reading of the short Hebrew wording."
     }
   ]
 }

@@ -1,6 +1,59 @@
 {
   "notes": [
     {
+      "id": "1-kings-1-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 1:6",
+      "strength": "widely agreed",
+      "short": "“born next after Absalom”: his mother is left out",
+      "about": "Adonijah was “born next after Absalom.” The Hebrew says that she bore him after Absalom, but not who she is. The reader must understand his mother, Haggith, who is named in the verse before. Absalom's mother was Maacah (2 Samuel 3:3-4).",
+      "refs": [
+        "1 Kings 1:5",
+        "2 Samuel 3:3-4"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "words": "born",
+        "means": "that his mother, Haggith, bore him: the Hebrew says “she bore” and leaves out who she is",
+        "ref": "1 Kings 1:6"
+      },
+      "original": {
+        "note": "In Hebrew, the last words say only that she bore him after Absalom. She is not named there, and there is no word for mother.",
+        "strong": [
+          "H3205"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under Ellipsis, supplied by repeating a word out of the preceding clause, and puts in Haggith. George Rawlinson (Barnes' Notes) says that Haggith bore him, and that the words in italics (“his mother”) are not in the original. C. F. Keil (Keil and Delitzsch) says that the one who bore him is left indefinite: his mother is implied in the verb itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 1:6",
+          "at": "Ellipsis, supplied by repeating a word out of the Preceding Clause, p. 71",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/71/mode/1up",
+          "quote": "“And [ Haggith ] bare him after Absalom.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Kings 1:6",
+          "quote": "His mother ... - i. e. Haggith bare Adonijah after Maacah bare Absalom ... The words in italics are not in the original",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 1:6",
+          "quote": "The subject to ילדה is left indefinite, because it is implied in the idea of the verb itself: \"she bare,\" i.e., his mother",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-1-21-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -37,6 +90,42 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "1-kings-1-33-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Kings 1:33",
+      "refs": [
+        "1 Kings 1:32"
+      ],
+      "strength": "some interpreters",
+      "short": "“Your lord” in Hebrew: a form for many, for one king",
+      "about": "David tells Zadok, Nathan and Benaiah to take his servants with them. In the Hebrew they are the servants of “your lord”, with “lord” in the form for many, though David means himself alone. It can be read as a form that marks a king’s majesty.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "1 Kings 1:33",
+        "words": "my servants",
+        "means": "the servants of “your lord”: the form for many, used of David alone"
+      },
+      "original": {
+        "note": "In Hebrew, the king speaks of the servants of “your lord”, and the word for “lord” has the form used for many.",
+        "strong": [
+          "H0113"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew word for “their lord” a plural of majesty that refers to David alone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 1:32-40",
+          "quote": "David then sent for Zadok, Nathan, and Benaiah, and directed them to fetch the servants of their lord (אדניכם, a pluralis majestatis, referring to David alone)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB has “my servants,” so this form does not show in English. Hebrew often uses the same form for one master, so it may be no more than the usual way of speaking."
     },
     {
       "id": "1-kings-1-39-type",
@@ -325,6 +414,88 @@
       ]
     },
     {
+      "id": "1-kings-1-40-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Kings 1:40",
+      "strength": "some interpreters",
+      "short": "Joyful with joy: gladness with hardly a limit",
+      "about": "When Solomon is made king, the people play flutes and rejoice “with such a great joy”. In Hebrew each of these is joined with a noun of its own root: they piped with pipes, and were joyful with joy. The doubling can show how great their gladness was: it had hardly any limit.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "1 Kings 1:40",
+        "words": "playing flutes and rejoicing with such a great joy",
+        "means": "that the people's joy had hardly any limit"
+      },
+      "original": {
+        "note": "In Hebrew two pairs stand side by side, each from one root: “piped with pipes”, and joyful with a great joy.",
+        "strong": [
+          "H2490",
+          "H2485",
+          "H8056",
+          "H8057"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs joined with a noun of the same root. He marks both pairs, the piping with pipes and the rejoicing with joy, and says the people's joy scarcely knew bounds.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 1:40",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“The people piped with pipes, and rejoiced with great joy ”: i.e., their joy scarcely knew bounds.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-1-52-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "1 Kings 1:52",
+      "strength": "commonly held",
+      "short": "Not one hair will fall: a saying for no harm at all",
+      "about": "Adonijah had tried to be king and now fears for his life. Solomon answers with what reads as a common saying: not a single hair of his will fall to the ground. It means he will not be hurt at all, if he proves worthy. The same saying is used of Jonathan (1 Samuel 14:45) and in 2 Samuel 14:11.",
+      "refs": [
+        "1 Kings 1:50-51",
+        "1 Samuel 14:45",
+        "2 Samuel 14:11",
+        "Luke 21:18",
+        "Acts 27:34"
+      ],
+      "figure": {
+        "name": "Proverb",
+        "part": "Very probably already in use as proverbial expressions",
+        "ref": "1 Kings 1:52",
+        "words": "not a single hair of his will fall to the ground",
+        "means": "he will not be hurt at all"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) calls it a proverbial expression, meaning that he will suffer no hurt at all. Bullinger lists the verse under Parœmia, or Proverb, among sayings very probably already in use, with 1 Samuel 14:45, 2 Samuel 14:11, Luke 21:18 and Acts 27:34.",
+      "limit": "The Bible does not call these words a proverb. One of the writers says only that they were very probably already in use as a saying.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 1:52",
+          "quote": "This was a proverbial expression, meaning \"he shall suffer no hurt at all.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 1:52",
+          "at": "Parœmiœ which, though not quoted as such, were very probably already in use as proverbial expressions, p. 759",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/759/mode/1up",
+          "quote": "Parœmiœ which, though not quoted as such, were very probably already in use as proverbial expressions ... “There shall not an hair of your head perish,” etc. (Luk 21:18 . Act 27:34 ; and, in the Old Testament, 1Sa 14:45 . 2Sa 14:11 . 1Ki 1:52",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-2-2-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -396,6 +567,40 @@
           "quote": "Seven years reigned he in Hebron More precisely, seven years and six months; ( 2Sa 5:5 ;) but smaller numbers are often omitted in Scripture computations, and only the larger noticed.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-2-19-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 2:19",
+      "strength": "some interpreters",
+      "short": "“stood up to greet her”: can mean he went to her",
+      "about": "Solomon honored his mother when she came to him: he “stood up to greet her.” The Hebrew says that he rose to meet her, and does not say that he went. It can be read as a short way of saying that he rose and went to meet her.",
+      "figure": {
+        "name": "Ellipsis",
+        "words": "stood up to greet her",
+        "means": "on this reading, that he rose up and went to meet her: his going is left out and is understood",
+        "ref": "1 Kings 2:19"
+      },
+      "original": {
+        "note": "In Hebrew, the verse says that the king rose to meet her. No word for going stands between the rising and the meeting.",
+        "strong": [
+          "H6965",
+          "H7122"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that Solomon received Bathsheba with the reverence due to the queen-mother. He calls the words about his rising to meet her a pregnant expression for his rising up and going to meet her.",
+      "limit": "This is one reading. The words also make sense as they stand, and the verse does not say how far the king went.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 2:19",
+          "quote": "When Bathsheba came to Solomon, he received her with the reverence due to the queen-mother: \"he rose up to meet her\" (a pregnant expression for \"he rose up and went to meet her\"), made a low bow, then sat upon his throne again",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -512,6 +717,130 @@
       ]
     },
     {
+      "id": "1-kings-3-7-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "1 Kings 3:7",
+      "strength": "commonly held",
+      "short": "“Go out or come in”: a saying for leading a people",
+      "about": "Solomon tells God he does not know how to go out or come in. This was a common way of speaking of a leader’s work, managing the people’s affairs. He is saying he does not yet know how to govern. In 2 Chronicles 1:10 he uses the same Hebrew verbs, and there the BSB says “lead this people.”",
+      "refs": [
+        "1 Kings 3:9",
+        "2 Chronicles 1:10"
+      ],
+      "figure": {
+        "name": "Proverb",
+        "ref": "1 Kings 3:7",
+        "words": "not knowing how to go out or come in",
+        "means": "not knowing how to manage affairs and govern the people"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the expression is proverbial for the active conduct of affairs. Benson, on the same prayer as told in 2 Chronicles 1:10, calls it a proverbial speech for governing the people both at home and abroad, in peace and war.",
+      "limit": "The text does not call the words a saying. Another reading takes them as a picture of a small child who cannot yet go out and come in without help.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 3:7",
+          "quote": "How to go out or come in - This expression is proverbial for the active conduct of affairs.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Chronicles 1:10",
+          "quote": "That I may go out and come in before this people This is a proverbial speech for governing the people both at home and abroad, in peace and war.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-3-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 3:12",
+      "strength": "commonly held",
+      "short": "“another like you”: another king, on one reading",
+      "about": "God tells Solomon that there has never been, and never will be, another like him. The Hebrew leaves out who is compared with him. It can be filled out as another king, since the Hebrew of the next verse speaks of kings. 1 Kings 10:23 also sets him above “all the kings of the earth.”",
+      "refs": [
+        "1 Kings 3:13",
+        "1 Kings 10:23",
+        "1 Kings 4:31"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word supplied from what follows",
+        "words": "another",
+        "means": "another king, on this reading: a word for king is left out here and is supplied from the next verse",
+        "ref": "1 Kings 3:12"
+      },
+      "original": {
+        "note": "In Hebrew, the words say that none like him has been before him, and that none like him will arise after him. No word for man or king is there.",
+        "strong": [
+          "H3644",
+          "H1961",
+          "H6965"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where the omitted word is supplied out of a succeeding clause: among the kings, words that follow in verse 13; he points also to 10:23. Adam Clarke says that it means no king, either in Israel or among the nations, as the following verse explains.",
+      "limit": "This is one reading, and scholars differ. The verse itself does not say king, and it can also be taken of all people: 1 Kings 4:31 says that Solomon “was wiser than all men.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 3:12",
+          "at": "Ellipsis, supplied out of a Succeeding Clause, p. 104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "“Lo, I have given thee a wise and understanding heart; so that there was none like thee before thee, neither after thee shall any arise like unto thee,” i.e., among the kings , which words follow in verse 13. See also 10:23.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Kings 3:12",
+          "quote": "None like thee before thee - That is, no king, either in Israel or among the nations, as the following verse explains.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-3-22-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 3:22",
+      "strength": "some interpreters",
+      "short": "“So they argued”: they may have kept on talking",
+      "about": "Each woman says that the living child is hers, and the verse ends, “So they argued before the king.” The Hebrew says only that they spoke before the king. It can be filled out to say that they talked very much, or kept on talking, beyond the few words given here.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "words": "argued",
+        "means": "on this reading, that they talked very much, or kept on talking: the Hebrew says only that they spoke",
+        "ref": "1 Kings 3:22"
+      },
+      "original": {
+        "note": "In Hebrew, the last words say only that they spoke before the king. No word tells how much they said.",
+        "strong": [
+          "H1696"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, the omission of other connected words. He says it is not to be supposed that two women would keep to the few concise words of the verse. He gives the last words literally as saying that they talked before the king, and fills them out: they talked very much, or kept talking.",
+      "limit": "This is one reading. The verse itself does not say how long the two women spoke.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 3:22",
+          "at": "Ellipsis, the Omission of Other Connected Words, p. 20",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/20/mode/1up",
+          "quote": "It is not to be supposed that two women ... would confine themselves to the few concise words of verse 22! ... Literally it reads-“and they talked before the king,” i.e. , “they talked [ very much ] or kept talking before the king.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-4-25-type",
       "kind": "figure",
       "form": "type",
@@ -546,6 +875,47 @@
           "on": "Micah 4:4",
           "quote": "Such had been Israel's lot in the peaceful days of Solomon ... the peace of whose times had already been made the image of the Gospel",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-4-29-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "1 Kings 4:29",
+      "strength": "commonly held",
+      "short": "“Like the sand”: a saying for too much to count",
+      "about": "Sand on the seashore was a common saying for a number or an amount too great to count. Here it is used of the wide understanding God gave Solomon. The same saying is used of the people of Judah and Israel in 1 Kings 4:20, and of Joseph’s stored grain in Genesis 41:49.",
+      "refs": [
+        "1 Kings 4:20",
+        "Genesis 41:49"
+      ],
+      "figure": {
+        "name": "Proverb",
+        "part": "Very probably already in use as proverbial expressions",
+        "ref": "1 Kings 4:29",
+        "words": "like the sand on the seashore",
+        "means": "so great that it cannot be counted or measured"
+      },
+      "evidence": "Keil (Keil and Delitzsch) calls it a proverbial expression for a multitude past numbering, or great abundance, used here of Solomon's broad understanding. Bullinger lists the verse under Parœmia, or Proverb, among sayings very probably already in use, and says the sand was used proverbially for a vast multitude that could not be numbered.",
+      "limit": "The text does not call the words a saying. They are also read as overstatement (hyperbole), more being said than is meant to the letter. Others see a different picture: as the sand on the shore holds in a great sea, so Solomon's mind held an ocean of knowledge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 4:29",
+          "quote": "a comprehensive understanding, as sand by the sea-shore, - a proverbial expression for an innumerable multitude, or great abundance",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 4:29",
+          "at": "Parœmiœ which, though not quoted as such, were very probably already in use as proverbial expressions, p. 758",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/758/mode/1up",
+          "quote": "“As the sand of the sea,” or “as the sand.” This was used proverbially, in order to express a vast multitude that could not be numbered. ... 1Ki 4:20 ; 1Ki 4:29",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -617,6 +987,49 @@
           "source": "keil-delitzsch",
           "on": "2 Samuel 7:8-11",
           "quote": "David, the man of war, was not to build the temple; but that was to be reserved for Solomon, the man of peace, the type of the Prince of Peace",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-7-47-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 7:47",
+      "strength": "commonly held",
+      "short": "“unweighed”: a word the Hebrew leaves out",
+      "about": "Solomon left all the bronze articles “unweighed, because there were so many.” The Hebrew says only that he left them all, because there were so very many. The reader must understand that he did not weigh them. The next sentence, about the weight of the bronze, may show this.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a verb",
+        "words": "unweighed",
+        "means": "that he did not weigh them: the Hebrew says only that he left them, and the weighing is understood",
+        "ref": "1 Kings 7:47"
+      },
+      "original": {
+        "note": "In Hebrew, the first sentence says that Solomon left all the articles, for their very great number. It has no word for weighing. The word for weight comes only in the second sentence.",
+        "strong": [
+          "H5117",
+          "H4948"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, when the infinitive of the verb is wanting, and fills it out: Solomon omitted to weigh. C. F. Keil (Keil and Delitzsch) says that the verb does not mean he laid the vessels down, but that he let them lie, that is, unweighed, as the added clause about the weight of the brass clearly shows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 7:47",
+          "at": "Ellipsis, when the Infinitive of the verb is wanting, p. 36",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/36/mode/1up",
+          "quote": "“And Solomon left all the vessels unweighed because they were exceeding many,” i.e. , and Solomon omitted to weigh , etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 7:47",
+          "quote": "ויּנּח does not mean he laid them down ... but he let them lie, i.e., unweighed, as the additional clause, \"the weight of the brass was not ascertained,\" clearly shows.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -747,6 +1160,66 @@
           "source": "ellicott",
           "on": "1 Kings 8",
           "quote": "Solomon, and he alone, stands forth, both as the representative of the people before God in sacrifice and prayer, and as the representative of God in blessing and exhortation of the people. He is for the time king, priest, and prophet, in one — in this a type of the true “Son of David,” the true “Prince of Peace.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-8-27-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Kings 8:27",
+      "strength": "widely agreed",
+      "short": "“The highest heaven”: the heavens of the heavens",
+      "about": "Solomon says that “heaven, the highest heaven” cannot contain God. In Hebrew the highest heaven is called the heavens of the heavens. The word, set upon itself, names heaven at its highest and widest. If even that cannot hold God, the temple Solomon has built cannot.",
+      "refs": [
+        "Deuteronomy 10:14"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated in different numbers",
+        "ref": "1 Kings 8:27",
+        "words": "heaven, the highest heaven",
+        "means": "the highest heaven, or the heavens in their widest reach"
+      },
+      "original": {
+        "note": "In Hebrew one word comes three times here: the heavens, and the heavens of the heavens.",
+        "strong": [
+          "H8064"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under Polyptoton, among nouns repeated in another number, and takes them as the highest heaven. Joseph Benson says the highest heaven is called this for its eminence and its wide reach. C. F. Keil (Keil and Delitzsch) and Alfred Barry (Ellicott) explain the doubled words as the heavens in their widest extent.",
+      "limit": "The writers put the weight in slightly different places: on the highest heaven, or on the heavens in their whole extent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 8:27",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "The heaven and heaven of heavens cannot contain thee ... i.e., the highest heaven.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 8:27-28",
+          "quote": "behold, the heaven and the heaven of heavens (i.e., the heavens in their widest extent, cf. Deu 10:14) cannot contain Thee",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 8:27",
+          "quote": "nay, the third and highest, therefore most extensive heaven, called, for its eminence and comprehensiveness, the heaven of heavens, cannot contain thee",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 8:27",
+          "quote": "“the heaven of heavens” — the heaven, that is, in all its vastest extent — “cannot contain;”",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -1034,6 +1507,87 @@
       ]
     },
     {
+      "id": "1-kings-11-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 11:6",
+      "strength": "some interpreters",
+      "short": "“follow”: a word for walking may be left out",
+      "about": "Unlike his father David, Solomon did not follow the LORD completely. The Hebrew says that he did not “fill” after the LORD, and has no word for walking. It can be read as a short way of saying that he did not fully walk after the LORD.",
+      "refs": [
+        "Numbers 14:24",
+        "Numbers 32:11-12"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "words": "follow",
+        "means": "on this reading, that he did not fully walk after the LORD: the word for walking is left out and is understood",
+        "ref": "1 Kings 11:6"
+      },
+      "original": {
+        "note": "In Hebrew, the words are “fill” and “after the LORD,” with no word for walking or going. Numbers 14:24 has the same short wording about Caleb, who did follow Him.",
+        "strong": [
+          "H4390",
+          "H0310"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew words a pregnant expression, one that stands for the same words with the Hebrew for walking put in. He says it is the same in Numbers 14:24 and 32:11-12.",
+      "limit": "This is one reading of the wording. That Solomon did not follow the LORD completely is said plainly by the verse itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 11:5-7",
+          "quote": "יי אהרי מלּא, a pregnant expression for יי אח ללכת מלּא, as in Num 14:24 ; Num 32:11-12 , etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-11-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 11:25",
+      "strength": "commonly held",
+      "short": "The Hebrew leaves out the word “did”",
+      "about": "Rezon was Israel’s enemy all through Solomon’s days, and this came on top of the trouble caused by Hadad. The Hebrew stops short: the trouble which Hadad, with no word for what he did. The reader fills it in from the sense: the trouble that Hadad did, or brought.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the verb",
+        "ref": "1 Kings 11:25",
+        "words": "caused by",
+        "means": "The word “did” is left out in the Hebrew: the trouble that Hadad did, or brought."
+      },
+      "original": {
+        "note": "In Hebrew, the words are the trouble (raah) which Hadad, and nothing after his name says that he did it or brought it.",
+        "strong": [
+          "H7451",
+          "H1908"
+        ]
+      },
+      "evidence": "E. W. Bullinger places the verse under Ellipsis, when the verb finite is wanting, and fills it out: the mischief that Hadad did, that is, wrought or brought upon him. C. F. Keil (Keil and Delitzsch) calls the Hebrew words for which Hadad an abbreviated expression, to which the word for did may easily be supplied, as the old Greek translation supplies it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 11:25",
+          "at": "Ellipsis: when the verb finite is wanting, p. 27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "“And he was an adversary to Israel all the days of Solomon, beside the mischief that Hadad did ,” i.e. , that Hadad wrought or brought upon him .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 11:23-25",
+          "quote": "and that with (beside) the mischief which Hadad did ... הדד אשׁר is an abbreviated expression, to which עשׂה may easily be supplied, as it has been by the lxx",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-11-30-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1124,6 +1678,37 @@
       ]
     },
     {
+      "id": "1-kings-12-10-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "1 Kings 12:10",
+      "strength": "some interpreters",
+      "short": "“My little finger”: a saying about greater power",
+      "about": "Rehoboam’s young friends tell him to answer the people with words that read as a saying: his little finger is thicker than his father’s waist. As far as the one is thicker than the other, so far would his power go beyond Solomon’s, and he would use it to work and tax them harder.",
+      "refs": [
+        "1 Kings 12:4",
+        "1 Kings 12:11"
+      ],
+      "figure": {
+        "name": "Proverb",
+        "ref": "1 Kings 12:10",
+        "words": "My little finger is thicker than my father’s waist!",
+        "means": "my power over you is far greater than my father’s was"
+      },
+      "evidence": "Clarke calls the words a proverbial mode of expression. As much as the thigh is thicker than the little finger, he says, so much does Rehoboam's power exceed his father's, and he will use it in the same proportion to employ and tax the people.",
+      "limit": "The text does not call these words a proverb. Others explain them as a figure for greater power without calling them a common saying.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 Kings 12:10",
+          "quote": "A proverbial mode of expression: \"My little finger is thicker than my father's thigh.\" As much as the thigh surpasses the little finger in thickness, so much does my power exceed that of my father; and the use that I shall make of it, to employ and tax you, shall be in proportion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-13-2-apostrophe",
       "kind": "figure",
       "form": "apostrophe",
@@ -1167,6 +1752,194 @@
           "on": "1 Kings 13:2",
           "quote": "He cried against the altar And consequently against all the worship performed at it. O altar, altar He directs his speech against the altar, because the following signs were to be wrought upon it.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-6-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 14:6",
+      "strength": "commonly held",
+      "short": "“Bad news”: the Hebrew says only “hard”",
+      "about": "Ahijah tells Jeroboam’s wife that he is sent to her with bad news. The Hebrew says only that he is sent to her “hard.” What is hard, and what he must do with it, are left out. It can be filled out as sent to tell her hard things. The LORD had told him what to say (verse 5).",
+      "refs": [
+        "1 Kings 14:5"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the verb",
+        "ref": "1 Kings 14:6",
+        "words": "with bad news",
+        "means": "The Hebrew says only “hard.” Left out is what he was sent to tell her: hard things, or a hard saying."
+      },
+      "original": {
+        "note": "In Hebrew, he says he is sent to her qashah, “hard,” and stops there, with no word for news or things and none for telling or bringing.",
+        "strong": [
+          "H7971",
+          "H7186"
+        ]
+      },
+      "evidence": "E. W. Bullinger places the verse under Ellipsis, when the verb finite is wanting. He gives the Hebrew as sent to thee hard, and supplies to tell thee, or to bring thee, or to prophesy to thee, hard things. C. F. Keil (Keil and Delitzsch) says Ahijah was entrusted with a hard saying to her, and takes the one Hebrew word for hard as equal to two words, a hard vision.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:6",
+          "at": "Ellipsis: when the verb finite is wanting, p. 27",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/27/mode/1up",
+          "quote": "The Hebrew is, “I am sent to thee hard.” The Ellipsis may thus be supplied: “I am sent to thee [ to tell thee, or to bring thee , or to prophesy to thee ] hard [ things ]. See verse 5.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 14:6",
+          "quote": "he addressed her by her name, charged her with her disguise of herself, and told her that he was entrusted with a hard saying to her. קשׁה (cf., Kg1 12:13 ) is equivalent to קשׁה חזוּת",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-14-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 14:14",
+      "strength": "widely agreed",
+      "short": "“Yes, even today!” leaves words unsaid",
+      "about": "The prophet says God will raise up a king to cut off Jeroboam’s house, then adds, “yes, even today!” The Hebrew has only “and what?” and “even now.” It can be filled out as: but what do I say? Even now the king is raised up, or the judgment is at hand.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "1 Kings 14:14",
+        "words": "yes, even today",
+        "means": "Left out is “do I say?” and what is true even now: the king is already raised up, or the judgment is at hand."
+      },
+      "original": {
+        "note": "In Hebrew, the verse ends with three short words, u-meh gam attah: and what? even now. No word is there for “do I say,” or for what is true now.",
+        "strong": [
+          "H4100",
+          "H1571",
+          "H6258"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, and C. F. Keil (Keil and Delitzsch) supply do I say after but what, and has He raised him up after even now. Alfred Barry (Ellicott's Commentary) gives but what say I, the judgment is even now at hand, as perhaps the sense. Matthew Poole supplies what do I say, and says the king is already raised in some sort, being now alive though not yet in power.",
+      "limit": "The meaning of these last words has been much disputed, and they have been explained in many ways. This is one way to fill them out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:14",
+          "at": "Ellipsis: supplied by repeating a word or words out of the preceding clause, p. 84",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/84/mode/1up",
+          "quote": "“but what [ do I say ]? even now [ has he raised him up ]:” for Baasha, who was to cut off the house of Jeroboam, had even then been born.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 14:14",
+          "quote": "but what (sc., do I say)? even now,\" sc., has He raised him up. This appears to be the simplest explanation of the last words of the verse, of which very various interpretations have been given.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 14:14",
+          "quote": "The exact meaning of these words has been much disputed. ... On the whole, perhaps, our version gives a not improbable rendering, and a simple and striking sense — “in that day; but what say I? the judgment is even now at hand.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Kings 14:14",
+          "quote": "But what? but what do I say, he shall raise, as it were a thing to be done at a great distance of time? he hath already raised him in some sort; the man is now in being, if not in power, who shall do this",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_kings/14.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 14:15",
+      "strength": "commonly held",
+      "short": "“As a reed is shaken”: a step is left unsaid",
+      "about": "The LORD will strike Israel as a reed is shaken in the water. A step between the blow and the reed is left out, in the Hebrew and in the BSB alike: He will strike Israel so that it is shaken, as the reed is. The picture that follows gives the reader the missing word.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word from a succeeding clause",
+        "ref": "1 Kings 14:15",
+        "words": "as a reed is shaken",
+        "means": "Left out before these words is what the blow does: it shakes Israel, so that it sways like the reed."
+      },
+      "original": {
+        "note": "In Hebrew, the words go straight from strike Israel to as the reed sways in the water. No word between them says that Israel is shaken.",
+        "strong": [
+          "H5221",
+          "H5110",
+          "H7070"
+        ]
+      },
+      "evidence": "E. W. Bullinger places the verse under Ellipsis, where the omitted word is to be supplied out of a succeeding clause, and supplies shaking him before as a reed is shaken. C. F. Keil (Keil and Delitzsch) calls it an abbreviated phrase for this: Jehovah will smite Israel in such a manner that it will sway to and fro like a reed in the water moved by a strong wind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:15",
+          "at": "Ellipsis: where the omitted word is to be supplied out of a succeeding clause, p. 104",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/104/mode/1up",
+          "quote": "“For the Lord shall smite Israel, [ shaking him ] as a reed is shaken in the water.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 14:15-18",
+          "quote": "\"Jehovah will smite Israel, as the reed shakes in the water,\" is an abbreviated phrase for: Jehovah will smite Israel in such a manner that it will sway to and fro like a reed in the water moved by a strong wind, which has not a sufficiently firm hold to resist the violence of the storm.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-14-16-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Kings 14:16",
+      "strength": "some interpreters",
+      "short": "“caused Israel to commit”: he was behind their sin",
+      "about": "The prophet says that Jeroboam sinned and “has caused Israel to commit” sins as well. In Hebrew one word says that he made them sin. It can be read as a way of saying that he was the cause of their sin: he set up the two golden calves in Bethel and Dan.",
+      "refs": [
+        "1 Kings 12:28-30"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "The occasion of a thing’s being done",
+        "ref": "1 Kings 14:16",
+        "words": "has caused Israel to commit",
+        "means": "he was the cause of Israel’s sin, by setting up the two calves in Bethel and Dan"
+      },
+      "original": {
+        "note": "In Hebrew one word, a form of the word for sinning, says that he made Israel sin. Just before it, another form of the same word tells of Jeroboam’s own sinning.",
+        "strong": [
+          "H2398"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words among those that express not the doing of a thing but the occasion of its being done. He explains that Jeroboam was the cause of Israel’s sin by setting up the two calves in Bethel and Dan.",
+      "limit": "This is one reading of the wording. It does not make Jeroboam’s guilt any less, and it does not excuse the people who followed him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 14:16",
+          "at": "Active verbs are used to express, not the doing of a thing, but the occasion of a thing’s being done, p. 824",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/824/mode/1up",
+          "quote": "Jeroboam “made Israel to sin”: i.e., was the cause of Israel’s sin by setting up the two calves in Bethel and Dan.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1374,6 +2147,39 @@
           "quote": "Thrown down thine altars - Endeavoured, as much as they possibly could, to abolish thy worship, and destroy its remembrance from the land.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-19-13-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "1 Kings 19:13",
+      "strength": "some interpreters",
+      "short": "“What are you doing here”: God asks as men ask",
+      "about": "The LORD asks Elijah why he is there, as a man asks who does not know. But the LORD knows, so the question can be read as God speaking in human terms. In the same way He asked Adam, “Where are you?” (Genesis 3:9), though He knew. He had put this question to Elijah before (1 Kings 19:9).",
+      "refs": [
+        "1 Kings 19:9",
+        "Genesis 3:9"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Human Actions",
+        "ref": "1 Kings 19:13",
+        "words": "What are you doing here, Elijah?",
+        "means": "a question asked as if the LORD did not know, though He does"
+      },
+      "evidence": "E. W. Bullinger lists this question to Elijah under the heading that not knowing, the opposite of knowledge, is attributed to God. Of the first question he lists there, the one to Adam, he says that the Lord knew, and that it was put to make Adam know and realize his changed condition.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 19:13",
+          "at": "Anthropopatheia, Human Actions: Not Knowing, p. 884",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/884/mode/1up",
+          "quote": "Not Knowing, the opposite of knowledge, is attributed to God. ... The Lord knew; but the question is put to make Adam know and realise his changed condition. ... “What doest thou here, Elijah?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1598,6 +2404,49 @@
       ]
     },
     {
+      "id": "1-kings-20-34-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Kings 20:34",
+      "strength": "commonly held",
+      "short": "“Ahab replied”: the Hebrew leaves this out",
+      "about": "Ben-hadad offers his terms, and Ahab answers that he will let him go by this treaty. The Hebrew passes from one king’s words to the other’s without naming the new speaker. “Ahab replied” has to be understood: the “said” that opens the verse is to be repeated.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "1 Kings 20:34",
+        "words": "Ahab replied",
+        "means": "The words “said Ahab” are left out in the Hebrew and must be understood before his answer."
+      },
+      "original": {
+        "note": "In Hebrew, “said” (amar) comes once in this verse, at its start, before Ben-hadad’s words. Ahab’s answer simply begins “and I,” with no speaker named.",
+        "strong": [
+          "H0559",
+          "H0589"
+        ]
+      },
+      "evidence": "E. W. Bullinger places Then said Ahab under Ellipsis, supplied by repeating a word out of the preceding clause: the verb must be repeated. C. F. Keil (Keil and Delitzsch) says that before the Hebrew for “and I” we must supply in thought the words and Ahab said.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 20:34",
+          "at": "Ellipsis: supplied by repeating a word or words out of the preceding clause, p. 82",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/82/mode/1up",
+          "quote": "“Then said Ahab .” The verb must be repeated from the preceding clause.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 20:34",
+          "quote": "\"And I,\" said Ahab, \"will let thee go upon a covenant\" (a treaty on oath), and then made a covenant with him, giving him both life and liberty. Before ואני we must supply in thought אחאב ויּאמר.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-20-39-parable",
       "kind": "figure",
       "form": "parable",
@@ -1750,6 +2599,106 @@
       ]
     },
     {
+      "id": "1-kings-22-20-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "1 Kings 22:20",
+      "strength": "widely agreed",
+      "short": "The LORD asks for counsel, told in human terms",
+      "about": "In Micaiah's vision the LORD asks who will entice Ahab, as if He sought advice. The words speak of God after the manner of men. He is never at a loss and needs no counselor (Romans 11:34). The scene shows that He had already resolved that Ahab should fall at Ramoth-gilead.",
+      "refs": [
+        "1 Kings 22:19",
+        "1 Kings 22:22",
+        "Romans 11:34"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "1 Kings 22:20",
+        "words": "Who will entice Ahab",
+        "means": "the LORD's settled purpose that Ahab should fall at Ramoth-gilead, told as if He sought advice"
+      },
+      "evidence": "Matthew Henry says the matter is represented after the manner of men: God, who had determined Ahab's fall, is never at a loss and need not consult angels. Joseph Benson calls it a symbolical representation of what the Lord had resolved. Robert Jamieson (Jamieson, Fausset and Brown), following an earlier writer, says God is represented as consulting, as princes do, and that this is not literal.",
+      "limit": "The words do not make God the author of the lie that Ahab's prophets told. His word to the spirit in 1 Kings 22:22 can be read as leave given, not as a command to deceive.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Kings 22:19-23",
+          "quote": "the God of heaven had determined he should fall at Ramoth-Gilead ... This matter is here represented after the manner of men. We are not to imagine that God is ever put upon new counsels, or is ever at a loss for means whereby to effect his purposes, nor that he needs to consult with angels, or any creature, about the methods he should take, nor that he is the author of sin",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 22:20",
+          "quote": "This is not to be understood grossly, as if God were at a loss to find out an expedient to accomplish his own designs ... But this is a symbolical representation, to signify that the Lord resolved to suffer Ahab to be deceived and perish at Ramoth-Gilead",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Kings 22:20-22",
+          "quote": "as earthly princes do nothing of importance without asking the advice of their counsellors, God is represented as consulting about the fate of Ahab. This prophetic language must not be interpreted literally, and the command must be viewed as only a permission to the lying spirit",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-22-22-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Kings 22:22",
+      "refs": [
+        "1 Kings 22:23"
+      ],
+      "strength": "widely agreed",
+      "short": "“Go and do it”: a command read as permission",
+      "about": "In Micaiah’s vision a spirit offers to deceive Ahab through his prophets, and the LORD answers, “Go and do it.” The words have the form of a command. Many read them as permission: the LORD lets the spirit do what it has offered to do.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "1 Kings 22:22",
+        "part": "Command for permission",
+        "words": "Go and do it",
+        "means": "can be read as permission: the spirit may go and do it"
+      },
+      "original": {
+        "note": "In Hebrew, as in English, the words for “go” and “do” have the form of a command.",
+        "strong": [
+          "H3318",
+          "H6213"
+        ]
+      },
+      "evidence": "Joseph Benson says this is not a command, but only a permission. E. W. Bullinger lists the words under Heterosis of Moods, the imperative for the subjunctive: thou mayest go, and do it. Adam Clarke says they are no more than that God has permitted the spirit of lying to influence the prophets.",
+      "limit": "This is one reading. Others hold that these words, and “the LORD has put a lying spirit” in 1 Kings 22:23, say more than that God gave permission: He sent the deception as a judgment on Ahab. Christians differ on how to describe God’s rule over such a spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Kings 22:20-22",
+          "quote": "Go forth, and do so This is not a command, but only a permission. If we suppose this to be any thing more than a symbolical vision, we must say God permitted this evil spirit to follow his own inclinations",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 22:22",
+          "at": "Heterosis of Moods, Imperative for Subjunctive, p. 515",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/515/mode/1up",
+          "quote": "“Go forth, and do so”: i.e., thou mayest go, and do it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Kings 22:22",
+          "quote": "Go forth, and do so - This is no more than, \"God has permitted the spirit of lying to influence the whole of thy prophets; and he now, by my mouth, apprises thee of this, that thou mayest not go and fall at Ramoth-gilead.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-22-24-type",
       "kind": "figure",
       "form": "type",
@@ -1805,6 +2754,46 @@
           "quote": "Commanded - \"Had commanded.\" Ben-hadad delivers his order in the hyperbolical style common in the East. His meaning is, \"Make it your chief object to kill or take the king of Israel.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-22-47-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "1 Kings 22:47",
+      "strength": "some interpreters",
+      "short": "No king in Edom, only a deputy as king",
+      "about": "The word king stands in the opening words of the verse and again in its closing words: there was no king in Edom, and a deputy served as king. The word at both ends closes the short statement like a circle, which may call attention to it.",
+      "lines": [
+        {
+          "ref": "1 Kings 22:47",
+          "words": "And there was no king in Edom;",
+          "key": "king"
+        },
+        {
+          "ref": "1 Kings 22:47",
+          "words": "a deputy served as king.",
+          "key": "king"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the word is melek, “king”: the verse opens with it, joined to “and”, and it is also the last word. The BSB opens with “And there was no king” instead.",
+        "strong": [
+          "H4428"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, where the same word begins and ends a sentence; he words it so that king stands at its start and at its end. He says the figure marks what is said as one complete circle and calls attention to its solemnity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 22:47",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "Epanadiplosis; or, Encircling ... the same word is repeated both at the beginning and at the end of a sentence ... it marks what is said as being comprised in one complete circle, thus calling our attention to its solemnity ... A king there was not in Edom; a deputy was king",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

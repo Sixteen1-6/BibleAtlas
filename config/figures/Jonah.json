@@ -1,6 +1,39 @@
 {
   "notes": [
     {
+      "id": "jonah-1-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Jonah 1:2",
+      "strength": "commonly held",
+      "short": "Nineveh’s wickedness comes up before the Judge",
+      "about": "Nineveh’s wickedness is spoken of as if it could go up to heaven and come before God, the Judge. On one reading it stands there to bear witness against itself and those it has led astray; on another it appeals to Him for sentence against the oppressor.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Jonah 1:2",
+        "words": "its wickedness has come up before Me",
+        "means": "the evil done in Nineveh, as if it came before God the Judge: to bear witness, on one reading; to appeal for His sentence, on another"
+      },
+      "evidence": "Adam Clarke calls it a personification of evil, which goes up from earth to heaven and stands before the supreme Judge to bear witness against itself and those it has seduced. E. B. Pusey (Barnes' Notes) says God represents Himself as the great Judge on His throne in heaven, to whom man's wickedness against man goes up, appealing for His sentence against the oppressor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Jonah 1:2",
+          "quote": "Their wickedness is come up before me - This is a personification of evil. It ascends from earth to heaven; and stands before the Supreme Judge, to bear witness against its own delinquency, and that of the persons whom it has seduced.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Jonah 1:2",
+          "quote": "God represents Himself, the Great Judge, as sitting on His Throne in heaven, Unseen but All-seeing, to whom the wickedness and oppressiveness of man against man \"goes up,\" appealing for His sentence against the oppressor.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jonah-1-5-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -84,6 +117,49 @@
       ]
     },
     {
+      "id": "jonah-1-10-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Jonah 1:10",
+      "strength": "commonly held",
+      "short": "“Even more afraid”: they feared a great fear",
+      "about": "When Jonah tells the sailors whom he is fleeing, they are “even more afraid.” Behind these words a verb takes its own noun: they feared with a great fear. The pair shows how deep the fear went. It can be taken as a serious dread of the God of Israel, not a passing fright.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "a verb with its own noun",
+        "ref": "Jonah 1:10",
+        "words": "even more afraid",
+        "means": "they feared with a great fear: the men were very much afraid"
+      },
+      "original": {
+        "note": "In Hebrew the verb yare, to fear, takes its own noun yirah, fear: the men feared a great fear.",
+        "strong": [
+          "H3372",
+          "H3374"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the words among verbs joined to a noun of the same root: literally, they feared with great fear. John Calvin says that by these words Jonah means the men were so struck that they saw the God of Israel to be a righteous judge: a serious dread, unlike the fear of unbelievers, which soon passes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jonah 1:10",
+          "at": "Polyptoton, Verbs with cognate noun, p. 277",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/277/mode/1up",
+          "quote": "“Then were the men exceedingly afraid.” Lit., feared with great fear.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Jonah 1:10",
+          "quote": "Jonah, by saying here that they feared with great fear, means that they were so smitten, that they really perceived that the God of Israel was a righteous judge ... it was a great fear, which, as I have said, must be considered as serious dread, since the fear which the unbelieving have soon vanishes.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jonah-1-12-type",
       "kind": "figure",
       "form": "type",
@@ -154,6 +230,32 @@
       ]
     },
     {
+      "id": "jonah-2-7-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Jonah 2:7",
+      "strength": "some interpreters",
+      "short": "Jonah’s prayer can be read as a messenger to God",
+      "about": "As his life was fading away, Jonah remembered the LORD and prayed. His prayer can be read as if it were a person: a messenger who goes from the one in distress, enters the temple of God and stands before Him.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Jonah 2:7",
+        "words": "My prayer went up to You",
+        "means": "Jonah’s prayer, pictured as a messenger who goes from him in his distress to stand before God"
+      },
+      "evidence": "Adam Clarke says that prayer is personified here, and is represented as a messenger who goes from the distressed, enters the temple of God and stands before Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Jonah 2:7",
+          "quote": "My prayer came in unto thee - Here prayer is personified, and is represented as a messenger going from the distressed, and entering into the temple of God, and standing before him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "jonah-3-3-type",
       "kind": "figure",
       "form": "type",
@@ -190,6 +292,43 @@
           "on": "Jonah 3:3",
           "quote": "Jonah and his Antitype alike appeared low and friendless among their hearers; both victims to death for God's wrath against sin, both preaching repentance. ... As Jonah's restoration gave hope of God's placability to Nineveh, so Christ's resurrection assures us God is fully reconciled to man by Christ's death.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jonah-3-5-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Jonah 3:5",
+      "strength": "some interpreters",
+      "short": "The Hebrew says simply “great” and “small”",
+      "about": "All Nineveh put on sackcloth, “from the greatest of them to the least.” The Hebrew has only the plain words, “great” and “small.” They can be read as standing for the greatest one among them and the smallest.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "“Great” for “greatest”",
+        "ref": "Jonah 3:5",
+        "words": "the greatest of them to the least",
+        "means": "the plain words “great” and “small,” read as the greatest one among them and the smallest"
+      },
+      "original": {
+        "note": "In Hebrew the words are “their great” and “their small,” with nothing added to say “most.”",
+        "strong": [
+          "H1419",
+          "H6996"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words in Figures of Speech under The Positive for the Superlative: from their great one, that is, the greatest one among them, to their small, that is, smallest, one.",
+      "limit": "This is one reading. The plain words can also be taken just as they stand: the great and the small among them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Jonah 3:5",
+          "at": "Heterosis of Degree: The Positive for the Superlative, p. 527",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/527/mode/1up",
+          "quote": "“From their great one (i.e., the greatest one among them) to their small (i.e., smallest) one.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

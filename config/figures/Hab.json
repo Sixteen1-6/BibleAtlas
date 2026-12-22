@@ -1,6 +1,68 @@
 {
   "notes": [
     {
+      "id": "habakkuk-1-5-turns",
+      "kind": "parallelism",
+      "form": "turns",
+      "ref": "Habakkuk 1:5",
+      "strength": "some interpreters",
+      "short": "Look and be amazed, then the reason for each",
+      "about": "Four lines take turns. The third gives the reason for the first: they are to look, because the LORD is about to do a work. The fourth gives the reason for the second: they are to be astounded, because the work is an amazing or a terrible one, past believing even when told.",
+      "lines": [
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "Look at the nations and observe—",
+          "mark": "A",
+          "key": "Look"
+        },
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "be utterly astounded!",
+          "mark": "B",
+          "key": "astounded"
+        },
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "For I am doing a work in your days",
+          "mark": "A'",
+          "key": "work"
+        },
+        {
+          "ref": "Habakkuk 1:5",
+          "words": "that you would never believe even if someone told you.",
+          "mark": "B'",
+          "key": "never believe"
+        }
+      ],
+      "pairs": [
+        [
+          "Look",
+          "work"
+        ],
+        [
+          "astounded",
+          "never believe"
+        ]
+      ],
+      "original": {
+        "note": "In Hebrew the second line is one verb said twice, in two forms, which strengthens it to the highest degree of amazement.",
+        "strong": [
+          "H8539"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the two clauses of the verse's second half correspond to the two clauses of its first half: they are to look round because Jehovah is about to perform a work, and to be amazed or terrified because this work is an amazing or a terrible one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 1:5",
+          "quote": "The combination of the kal, tâmâh, with the hiphil of the same verb serves to strengthen it, so as to express the highest degree of amazement ... The two clauses of the second hemistich correspond to the two clauses of the first half ... They are to look round, because Jehovah is about to perform a work; they are to be amazed, or terrified, because this work is an amazing or a terrible one.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-1-5-type",
       "kind": "figure",
       "form": "type",
@@ -171,6 +233,40 @@
       ]
     },
     {
+      "id": "habakkuk-1-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Habakkuk 1:13",
+      "strength": "some interpreters",
+      "short": "“Who” can be understood before “cannot tolerate”",
+      "about": "The prophet tells God that His eyes are too pure to look on evil, and that He cannot tolerate wrongdoing. The second part can also be read with a “who” left out, as part of the way God is addressed: You who cannot bear to look on it. Then comes the question: why does He tolerate the faithless?",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Habakkuk 1:13",
+        "words": "You cannot tolerate",
+        "means": "“who” can be understood here: God is addressed as the One who cannot look on, that is, cannot tolerate, such wrong"
+      },
+      "original": {
+        "note": "In Hebrew, the second part says only: and to look at wrong You are not able. The word for “who” is not written; on this reading it is supplied in thought.",
+        "strong": [
+          "H3201",
+          "H5027"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) takes the opening words, with the two parts that depend on them, as an address to God. In the second part, he says, the word for “who” must be supplied in thought: who cannot look upon, that is, cannot tolerate, the distress the wicked prepare for others.",
+      "limit": "This is one reading. The BSB adds no “who”: it gives the words as a plain statement about God. Either way they say the same of Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 1:13",
+          "quote": "טהור עינים, with the two clauses dependent upon it, stands as a vocative ... In the second clause the infinitive construction passes over into the finite verb, as is frequently the case; so that אשׁר must be supplied in thought: who canst not look upon, i.e., canst not tolerate, the distress which the wicked man prepares for others.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-1-14-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -208,6 +304,153 @@
           "quote": "This strange fact is depicted still further in Hab 1:14-16 in figures taken from the life of a fisherman. The men are like fishes, whom the Chaldaean collects together in his net ... the hook, the net, and the fishing net ... refer to all the means which the Chaldaeans employ in order to subdue and destroy the nations. ... In the last clause the figure passes over into a literal address.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-3-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Habakkuk 2:3",
+      "strength": "commonly held",
+      "short": "“It will surely come”: the verb said twice",
+      "about": "God tells Habakkuk to wait for the vision, “since it will surely come.” The word surely stands for a verb said twice: coming it will come. The doubling adds force to the promise: though the vision seems to linger, what God has said will be fulfilled in due time.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "Habakkuk 2:3",
+        "words": "surely come",
+        "means": "coming it will come: the promise will certainly be fulfilled, however long it seems to linger"
+      },
+      "original": {
+        "note": "In Hebrew the verb bo, to come, is said twice, bo yabo: coming it will come.",
+        "strong": [
+          "H0935"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the vision will surely take place, the infinitive of the verb being set beside it to add force. John Calvin gives the words as coming it will come, and explains them: however it may be, God, who is truth itself, will accomplish His promises, and the fulfilment will come in due time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 2:1-3",
+          "quote": "wait for it, for it will surely take place (the inf. abs. בּוא to add force, and בּוא applying to the fulfilment of the prophecy",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Habakkuk 2:2-3",
+          "quote": "He again repeats the same thing, coming it will come; that is, however it may be, God, who is not only true, but truth itself, will accomplish his own promises. The fulfillment, then, of the promise will take place in due time.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Habakkuk 2:3",
+      "strength": "some interpreters",
+      "short": "In Hebrew, what the vision does is left unsaid",
+      "about": "The vision awaits its appointed time. In Hebrew the word for what the vision does is left out: it says only that the vision is still for an appointed time. It can be filled out as “is deferred”, which the words that follow imply. The verse goes on: “Though it lingers, wait for it”.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Supplied out of a succeeding clause",
+        "ref": "Habakkuk 2:3",
+        "words": "awaits",
+        "means": "the word is left out in Hebrew and can be filled out as “is deferred”: the vision is put off until its appointed time"
+      },
+      "original": {
+        "note": "In Hebrew, “still” and “vision” are followed at once by the “appointed time”, with no word between them for “awaits”.",
+        "strong": [
+          "H5750",
+          "H2377",
+          "H4150"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse among those where the omitted word is to be supplied out of a succeeding clause. He puts “is deferred” in brackets after “the vision”, and says that this word is clearly implied in the sentence that follows.",
+      "limit": "This is one way to fill the gap. The words also make sense with only “is” added: the vision is still for an appointed time. Put off does not mean in doubt, since the same verse says the vision “will surely come”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Habakkuk 2:3",
+          "at": "Ellipsis, Where the omitted word is to be supplied out of a Succeeding Clause, pp. 105-106",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/105/mode/1up",
+          "quote": "“For the vision [ is deferred ] for an appointed time,” which word is clearly implied in the following sentence.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-4-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Habakkuk 2:4",
+      "strength": "some interpreters",
+      "short": "“His soul is not upright”: perhaps, not at rest",
+      "about": "The LORD says of the proud one that “his soul is not upright”. On one reading this is a Hebrew way of saying that his mind has no calm: a soul is called right when it is settled and tranquil, and not right when confused thoughts pull it about.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Habakkuk 2:4",
+        "words": "his soul is not upright",
+        "means": "on this reading, his mind has no calm, but is pulled about by confused thoughts"
+      },
+      "original": {
+        "note": "In Hebrew the verb is yashar, to be right or upright, and the soul is said not to be right “in him”.",
+        "strong": [
+          "H3474",
+          "H5315"
+        ]
+      },
+      "evidence": "John Calvin takes the prophet to say that those who think themselves well fortified have no calmness of mind. He says that the Hebrews call the soul right when it continues in a tranquil state, and not right in us when confused thoughts distract us.",
+      "limit": "This is one reading and rests on one writer. The words can also be taken plainly: the soul of the proud one is not right before God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Habakkuk 2:4",
+          "quote": "the Prophet says that there is no calmness of mind possessed by those who deem themselves well fortified ... for the Hebrews say that the soul is made right when we acquiesce in a thing and continue in a tranquil state of mind; but when confused thoughts distract us, then they say that our soul is not right in us.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-6-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Habakkuk 2:6",
+      "strength": "some interpreters",
+      "short": "“He shall say,” though all of them may be meant",
+      "about": "All the nations the conqueror gathered to himself (verse 5) will take up a taunt against him. In Hebrew, after “all of these,” the word for speaking is “he shall say,” as if there were one speaker. One can be read here as standing for many: the whole world would mock him.",
+      "refs": [
+        "Habakkuk 2:5"
+      ],
+      "figure": {
+        "name": "Heterosis",
+        "ref": "Habakkuk 2:6",
+        "words": "speaking",
+        "means": "all of them saying it, though the Hebrew word speaks of one: “he shall say”"
+      },
+      "original": {
+        "note": "In Hebrew the word is “he shall say,” of one speaker, though “all of these” take up the taunt.",
+        "strong": [
+          "H0559"
+        ]
+      },
+      "evidence": "John Calvin says that all these would at length take up taunts, that the verb in “he shall say” has a change of number which does not obscure the sense, and that this is a taunt by which the whole world would deride those haughty tyrants.",
+      "limit": "The Hebrew can also be taken as “someone will say,” with no one speaker in view.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Habakkuk 2:6",
+          "quote": "all these would at length take up against them parables and taunts; and what would be said everywhere would be this ... And he shall say. There is a change of number in this verb, but it does not obscure the sense. ... what is found here is a taunt, by which the whole world would deride those haughty tyrants",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -497,6 +740,80 @@
       ]
     },
     {
+      "id": "habakkuk-2-10-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Habakkuk 2:10",
+      "strength": "commonly held",
+      "short": "“You” is left out before “forfeiting”",
+      "about": "The one who builds his house by unjust gain has cut off many peoples, and in doing so he is forfeiting his own life. In Hebrew the last words have no “you” to say who does this; it is left to be understood. By what he does to others, he brings ruin on himself.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Habakkuk 2:10",
+        "words": "forfeiting",
+        "means": "“you are” is left out and understood: you are throwing away your own life by what you do to others"
+      },
+      "refs": [
+        "Habakkuk 2:9"
+      ],
+      "original": {
+        "note": "In Hebrew, the word behind “forfeiting” stands with no word for “you” beside it. Only “your” follows, joined to the word for “life”.",
+        "strong": [
+          "H2398",
+          "H5315"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says that the man who planned to cut off many was, by one and the same act, forfeiting his own soul, and that the pronoun is omitted here. C. F. Keil (Keil and Delitzsch) reads it as spoken to “you” although the Hebrew word for “you” is not there: you throw away your own life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Habakkuk 2:10",
+          "quote": "He consulted to cut off many people and was thereby (though he did not know it) by one and the same act, \"guilty of and forfeiting his OWN soul\" Pro 8:36 . The contemporaneousness of the act is expressed by the participle; the pronoun is omitted as in Hab 1:5",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 2:10",
+          "quote": "and sinnest against thy soul thereby, i.e., bringest retribution upon thyself, throwest away thine own life. On the use of the participle in the sense of the second person without אתּה, see at Hab 1:5 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB adds no “you” at this place either. Its “forfeiting” leans on the “You” that opens the verse."
+    },
+    {
+      "id": "habakkuk-2-11-proverb",
+      "kind": "figure",
+      "form": "proverb",
+      "ref": "Habakkuk 2:11",
+      "strength": "some interpreters",
+      "short": "“The stones will cry out”: reads as a saying",
+      "about": "Stones crying out may already have been a common saying. Here the stones and rafters of the house cry out because of the wrong done in building it, or for vengeance because they were gained by robbery. Jesus uses the same picture in another way in Luke 19:40.",
+      "figure": {
+        "name": "Proverb",
+        "ref": "Habakkuk 2:11",
+        "words": "the stones will cry out from the wall",
+        "means": "the building itself cries out over the wrong by which it was built"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the crying of stones an apparently proverbial expression, used in a different way in Luke 19:40. He says the stone and the beam cry because of the wickedness done in the building, or for vengeance, since they were stolen or bought with stolen goods.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 2:11",
+          "quote": "The stone out of the wall and the spar out of the woodwork will cry, sc. because of the wickedness which thou hast practised in connected with thy buildings ( Hab 1:2 ), or for vengeance ( Gen 4:10 ), because they have been stolen, or obtained from stolen property. The apparently proverbial expression of the crying of stones is applied in a different way in Luk 19:40 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse itself does not call the words a saying; they only seem to be one.",
+      "refs": [
+        "Luke 19:40"
+      ]
+    },
+    {
       "id": "habakkuk-2-13-same",
       "kind": "parallelism",
       "form": "same",
@@ -552,6 +869,42 @@
       ]
     },
     {
+      "id": "habakkuk-2-15-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Habakkuk 2:15",
+      "strength": "some interpreters",
+      "short": "The act is named, the doer left unsaid",
+      "about": "The woe is on one who gives his neighbors drink “until they are drunk.” In Hebrew these words only name the act, “to make drunk,” without saying who does it. They can be read as a plain statement of what the man does: he makes his neighbor drunk as well.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Naming an act for stating it",
+        "ref": "Habakkuk 2:15",
+        "words": "they are drunk",
+        "means": "a plain statement of what the man does: he also makes his neighbor drunk"
+      },
+      "original": {
+        "note": "In Hebrew the words run: and also to make drunk. They do not say who does it.",
+        "strong": [
+          "H0637",
+          "H7937"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Infinitive for Indicative, and takes the words, to make him drunk, to mean: and makest him drunken also.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Habakkuk 2:15",
+          "at": "Infinitive for Indicative, pp. 516-517",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/516/mode/1up",
+          "quote": "“To make him drunk”: i.e., and makest him drunken also",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-2-15-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -588,6 +941,39 @@
           "quote": "English Version keeps up the metaphor better. It is not enough for thee to be \"drunken\" thyself, unless thou canst lead others into the same state. The thing meant is, that the Chaldean king, with his insatiable desires (a kind of intoxication), allured neighboring states into the same mad thirst for war to obtain booty, and then at last exposed them to loss and shame",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-16-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Habakkuk 2:16",
+      "strength": "some interpreters",
+      "short": "Shame that may be to come, said as already done",
+      "about": "The plunderer “will be filled with shame instead of glory.” In Hebrew this is put as if it had already happened. On one reading it was still to come, and the prophet speaks of it as done to show that it is certain, a common way of speaking among the prophets.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "Habakkuk 2:16",
+        "words": "will be filled",
+        "means": "spoken of in Hebrew as already done; on one reading it was still to come, and is put this way to show that it is certain"
+      },
+      "original": {
+        "note": "In Hebrew the word has the form used for what is already done: you have been filled.",
+        "strong": [
+          "H7646"
+        ]
+      },
+      "evidence": "John Calvin says the prophet refers here not to what had taken place but to things future, and that the past tense was meant to express certainty, a common mode of speaking with the prophets. He takes the shame as the reproaches of the many whom the king ruined.",
+      "limit": "The Hebrew can also be taken of what he had already done, filling himself with shameful deeds. The shame can be read as his own or as that of the many he ruined.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Habakkuk 2:16",
+          "quote": "while he was seeking his own glory he was satiated with the reproaches of many; for many perished on his account ... for the Prophet refers not here to what had taken place, but he speaks of things future; and the past tense of verbs was intended to express certainty; and we know that this was a common mode of speaking with the Prophets.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -676,6 +1062,43 @@
       ]
     },
     {
+      "id": "habakkuk-3-2-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Habakkuk 3:2",
+      "strength": "some interpreters",
+      "short": "“I have heard the report”: I heard Your hearing",
+      "about": "Habakkuk begins, “O LORD, I have heard the report of You.” In Hebrew the verb and its noun share one root, as if he said, I have heard Your hearing: what is heard of God, His fame. The BSB does not show the repeated word.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "a verb with its own noun",
+        "ref": "Habakkuk 3:2",
+        "words": "I have heard the report of You",
+        "means": "I have heard Your hearing: what is heard of God, His fame"
+      },
+      "original": {
+        "note": "In Hebrew the verb shama, to hear, stands beside its own noun shema, a hearing or report: I have heard Your hearing.",
+        "strong": [
+          "H8085",
+          "H8088"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the words among verbs joined to a noun of the same root. He gives the Hebrew as I have heard hearing of thee, and explains it as I have heard thy fame.",
+      "limit": "What the prophet heard is also read as God's own message to him, the words God gave him to hear.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Habakkuk 3:2",
+          "at": "Polyptoton, Verbs with cognate noun, p. 278",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/278/mode/1up",
+          "quote": "“O Lord, I have heard thy speech, and was afraid.” Hebrew, I have heard hearing of thee, i.e., I have heard thy fame.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-3-2-same",
       "kind": "parallelism",
       "form": "same",
@@ -718,6 +1141,47 @@
           "quote": "There is special emphasis in the use of בּקרב שׁנים twice, and the fact that in both instances it stands at the head. ... The repetition of בּקרב שׁנים is expressive of the earnest longing with which the congregation of the Lord looks for the tribulation to end. The object to תּודיע ... answering to the imperative in the parallel clause, may easily be supplied from the previous clause.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-3-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Habakkuk 3:2",
+      "strength": "commonly held",
+      "short": "In Hebrew, what to make known is left unsaid",
+      "about": "The prophet asks God to revive His deeds in these years, and to make them known. In Hebrew the second request has no word for “them”: it does not say what God is to make known. The reader fills it in from the words just before: God's own work.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Habakkuk 3:2",
+        "words": "make them known",
+        "means": "“them” is left out in Hebrew and understood from the words before: make Your work known"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “make known” has nothing after it to say what. The word for “revive”, in the request before, does carry its own “it”, meaning God's work.",
+        "strong": [
+          "H3045",
+          "H2421",
+          "H6467"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the object of “make known”, that is, what is to be made known, may easily be supplied from the clause before. A. R. Fausset (Jamieson, Fausset and Brown) supplies it in brackets as “Thy work”, and takes the prayer to be that God would show in very deed that this is His work.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 3:2",
+          "quote": "The object to תּודיע, which is to be taken in an optative sense, answering to the imperative in the parallel clause, may easily be supplied from the previous clause.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Habakkuk 3:2",
+          "quote": "make known--Made it (Thy work) known by experimental proof; show in very deed, that this is Thy work.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -771,6 +1235,52 @@
           "quote": "But he returns again to that dread which he had entertained on account of God’s voice in those terrific threatening which we before referred to. ... He had already said at the beginning, “Lord, I have heard thy voice; I feared.” He now repeats the same thing",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-3-3-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Habakkuk 3:3",
+      "strength": "commonly held",
+      "short": "“Covered”: may be still to come, told as done",
+      "about": "Habakkuk says of God, “His glory covered the heavens.” On one reading this was still to come when he prayed. In Hebrew the verse first says that God will come, then tells the rest as if already done. Telling it so may show faith laying hold of what God will do as if it were already here.",
+      "refs": [
+        "Deuteronomy 33:2"
+      ],
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for future",
+        "ref": "Habakkuk 3:3",
+        "words": "covered",
+        "means": "can be read as: will cover, spoken of as already done though it was still to come"
+      },
+      "original": {
+        "note": "In Hebrew the verse first says that God “comes” or “will come”, in a form used for what is still to come. Then it says His glory “has covered” the heavens and His praise “has filled” the earth, as if already done.",
+        "strong": [
+          "H0935",
+          "H3680",
+          "H4390"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes): Habakkuk speaks now in the past, now in the future; the past might be a prophetic past, and all that follows the opening words, however spoken, was part of that future. A. C. Jennings (Ellicott's Commentary): the scene is really future, brought by faith's grasp into the present; some verbs are in the past, the prophetic perfect, with the force of a present.",
+      "limit": "Other Christian readers take the verse as looking back to God's coming at Sinai (Deuteronomy 33:2), so that “covered” tells of what was already past.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Habakkuk 3:3-15",
+          "quote": "In the description itself which follows, he now speaks in the past, now in the future; of which times the future might be a vivid present; and the past a prophetic past. As a key to the whole, he says, \"God shall come,\" indicating that all which follows, however spoken, was a part of that future.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Habakkuk 3:3-15",
+          "quote": "They all refer to a scene really future, but brought by the grasp of faith into the immediate present. In the Hebrew some of these verbs are in the future tense, others in the past used with the force of a present, the “prophetic perfect” as it is sometimes termed.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1179,6 +1689,57 @@
       ]
     },
     {
+      "id": "habakkuk-3-10-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Habakkuk 3:10",
+      "strength": "widely agreed",
+      "short": "The deep is given a voice and hands",
+      "about": "The deep waters are spoken of as a person. Their roar is the deep's voice, and their rising waves are its hands. On one reading the deep is showing that it obeys God, who opened a way through the sea for His people. On another, its noise and waves are like a cry and hands lifted up to God.",
+      "refs": [
+        "Exodus 14:21-22"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Habakkuk 3:10",
+        "words": "The deep roared with its voice and lifted its hands on high",
+        "means": "the noise of the waters and the rising waves; on one reading the deep showing that it obeys God, on another a cry to Him"
+      },
+      "evidence": "John Calvin calls it a striking personification: with voice and raised hands the abyss testified its obedience. A. R. Fausset (Jamieson, Fausset and Brown) also names personification, nature testifying its obedience. Adam Clarke: the waves are poetically represented as the sea's hands. E. B. Pusey (Barnes' Notes): the noise was as a cry to God, the waves like hands lifted to Him.",
+      "limit": "The voice and hands of the deep are a picture, but God truly parted the sea for His people (Exodus 14:21-22).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Habakkuk 3:10",
+          "quote": "It is a striking personification; for though the abyss is void of intelligence, and it cannot speak, yet the Prophet says, that the abyss with its voice and uplifted hands testified its obedience, when God would have his people to pass through to the promised land.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Habakkuk 3:10",
+          "quote": "its billows lifted on high by the tempest. Personification. As men signify by voice or gesture of hand that they will do what they are commanded, so these parts of nature testified their obedience to God's will",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Habakkuk 3:10",
+          "quote": "\"It uttered its voice.\" The separation of the waters occasioned a terrible noise. \"And it lifted up its hands on high.\" Its waters, being separated, stood in heaps on the right hand and left. These heaps or waves are poetically represented here as the hands of the sea.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Habakkuk 3:10",
+          "quote": "The noise of the waves ... was as a cry to God; the waves, as they swelled, were like hands lifted up to Him, and stricken one against the other.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "habakkuk-3-13-building",
       "kind": "parallelism",
       "form": "building",
@@ -1229,6 +1790,54 @@
           "quote": "for He has come forth to save His people and His anointed one. ... rescue, salvation, is construed the second time with an accusative like an inf. constr. ... The anointed of God is not the chosen, consecrated nation ... is the divinely-appointed king of Israel; not, however, this or that historical king ... but the Davidic king absolutely, including the Messiah",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-3-13-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Habakkuk 3:13",
+      "strength": "widely agreed",
+      "short": "“You went forth”: may tell of a rescue still to come",
+      "about": "Habakkuk tells God, “You went forth for the salvation of Your people,” as if it were already done. Many read it as what God would yet do, seen beforehand as finished.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for future",
+        "ref": "Habakkuk 3:13",
+        "words": "went forth",
+        "means": "can be read as: will go forth to save, spoken of as already done though it was still to come"
+      },
+      "original": {
+        "note": "In Hebrew the word is yatsa, to go out, in the form used for what is already done: “have gone out”.",
+        "strong": [
+          "H3318"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): the past forms are prophetic, describing the future in spirit as having already occurred. A. C. Jennings (Ellicott's Commentary): a scene really future, some verbs being the prophetic perfect. E. B. Pusey (Barnes' Notes): the past might be a prophetic past, and all that follows in the description, however spoken, was a part of that future.",
+      "limit": "Other Christian readers take the words simply as telling what God had already done for His people in the days of Moses and Joshua.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Habakkuk 3:13-15",
+          "quote": "The perfects in Hab 3:13-15 are prophetic, describing the future in spirit as having already occurred. יצא, referring to the going out of God to fight for His people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Habakkuk 3:3-15",
+          "quote": "They all refer to a scene really future, but brought by the grasp of faith into the immediate present. In the Hebrew some of these verbs are in the future tense, others in the past used with the force of a present, the “prophetic perfect” as it is sometimes termed.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Habakkuk 3:3-15",
+          "quote": "In the description itself which follows, he now speaks in the past, now in the future; of which times the future might be a vivid present; and the past a prophetic past. As a key to the whole, he says, \"God shall come,\" indicating that all which follows, however spoken, was a part of that future.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

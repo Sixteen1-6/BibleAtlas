@@ -1,6 +1,66 @@
 {
   "notes": [
     {
+      "id": "zephaniah-1-2-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "Zephaniah 1:2-3",
+      "strength": "widely agreed",
+      "short": "“I will sweep away,” three times over",
+      "about": "Three times a line opens with the LORD's own threat to sweep away. The first covers everything; the next two spell it out, man and beast, then birds and fish. God's word stands before each part, and saying it three times may show how solemn the threat is and how surely it will be carried out.",
+      "lines": [
+        {
+          "ref": "Zephaniah 1:2",
+          "words": "I will completely sweep away",
+          "key": "sweep away"
+        },
+        {
+          "ref": "Zephaniah 1:3",
+          "words": "I will sweep away man and beast;",
+          "key": "sweep away"
+        },
+        {
+          "ref": "Zephaniah 1:3",
+          "words": "I will sweep away the birds of the air,",
+          "key": "sweep away"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the verb of all three lines is asef, I will make an end. In verse 2 a second word much like it in sound, asof, stands before it and strengthens it: completely.",
+        "strong": [
+          "H5486",
+          "H0622"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the threat, three times repeated, under Anaphora: it shows how solemn it is and how certain to be carried out. C. F. Keil (Keil and Delitzsch) says verse 3 spells out everything, the verb being repeated before its two main members. E. B. Pusey (Barnes' Notes) says that before each part of creation the prophet sets God's solemn word, as God's own act.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zephaniah 1:2-3",
+          "at": "Anaphora, or Like Sentence-Beginnings, pp. 201-202",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/201/mode/1up",
+          "quote": "“ I will consume ,” three times repeated, indicates the solemnity of the threatening and the certainty of its execution.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 1:2-3",
+          "quote": "Kōl, everything, is specified in Zep 1:3 : men and cattle, the birds of heaven, and the fishes of the sea; the verb 'âsēph being repeated before the two principal members.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Zephaniah 1:2-3",
+          "quote": "Then he goes through the whole creation as it was made, pairing \"man and beast,\" which Moses speaks of as created on the sixth day, and the creation of the fifth day, \"the fowls of the heaven and the fishes of the sea;\" and before each he sets the solemn word of God, \"I will end,\" as the act of God Himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zephaniah-1-2-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -175,6 +235,40 @@
           "on": "Zephaniah 1:7",
           "quote": "On a day of sacrifice great feasts were made upon the sacrifices; so the inhabitants of Judah and Jerusalem shall be feasted upon by their enemies the Chaldeans; these are the guests God has prepared and invited",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-1-9-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Zephaniah 1:9",
+      "strength": "some interpreters",
+      "short": "“Their master”: a word for many that may mean one",
+      "about": "The LORD will punish those “who fill the house of their master with violence and deceit.” The Hebrew word behind “master” has the form for more than one. It can be read as naming one master, the king, with that fuller form used as a mark of majesty.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "Zephaniah 1:9",
+        "words": "their master",
+        "means": "can be read as one master, the king, though the word has the form for more than one"
+      },
+      "original": {
+        "note": "In Hebrew the word is adon, a lord or master. It stands here in the form for more than one, “their lords”, which can be used of a single lord.",
+        "strong": [
+          "H0113"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) reads the word as their lord, that is, the king, and not as their lords, and calls the form a plural of majesty, as in 1 Samuel 26:16 and 2 Samuel 2:5.",
+      "limit": "Other Christian readers take the word of several masters, the princes these men served, or take the one master to be an idol whose temple is meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 1:9",
+          "quote": "אדניהם, of their lord, i.e., of the king, not \"of their lords:\" the plural is in the pluralis majestatis, as in Sa1 26:16 ; Sa2 2:5 , etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -361,6 +455,46 @@
       ]
     },
     {
+      "id": "zephaniah-2-13-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Zephaniah 2:13",
+      "strength": "commonly held",
+      "short": "God's hand stretched out to judge Assyria",
+      "about": "God is said to stretch out His hand against the north. A hand is a human part, spoken here of God: the words mean that He will put forth His power and send His judgment on Assyria and Nineveh. Zephaniah 1:4 speaks of His hand against Judah in the same way.",
+      "refs": [
+        "Zephaniah 1:4"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Zephaniah 2:13",
+        "words": "stretch out His hand",
+        "means": "God's putting forth His power to send judgment on Assyria"
+      },
+      "evidence": "E. W. Bullinger lists the verse, with Zephaniah 1:4, under the parts and members of man spoken of God: to stretch forth the hand is to send judgments upon. John Calvin: God would go farther with His judgments, even to Nineveh and all the Assyrians, and the extension of the hand means that He would put forth His power when needful.",
+      "limit": "“He” is read here as the LORD, whose sword is named in the verse before.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zephaniah 2:13",
+          "at": "Anthropopatheia, Parts and Members of Man, pp. 879-880",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/879/mode/1up",
+          "quote": "To stretch forth the hand ... i.e., to send judgments upon. ... Zep 1:4; Zep 2:13",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Zephaniah 2:13",
+          "quote": "He will extend his hand to the north; that is, God will not complete his judgments on the Ethiopians; but he will go farther, even to Nineveh and to all the Assyrians. ... And the extension of the hand means as though he said, that his own time is known to the Lord, and that he would put forth his power when needful.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zephaniah-2-13-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -463,6 +597,178 @@
           "quote": "Pinnōth, the battlements of the fortress-walls and towers ( Zep 1:16 ), stand per synecdochen for castles or fortifications. Chūtsōth are not streets of the city, but roads, and stand synecdochically for the flat country.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-7-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Zephaniah 3:7",
+      "strength": "widely agreed",
+      "short": "“Surely you will fear Me”: God speaks as a man might",
+      "about": "After cutting off other nations (verse 6), God said that Jerusalem would surely fear Him and accept correction. He speaks as a man might, of what could have been expected of her. It was not that He did not know what was to come, and He was not deceived.",
+      "refs": [
+        "Zephaniah 3:6"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Zephaniah 3:7",
+        "words": "Surely you will fear Me",
+        "means": "what might have been expected of Jerusalem after God had judged others"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): God speaks after the manner of men, not as though ignorant of what would happen, but of what one might have expected. John Calvin: God assumes the character of man, yet was not deceived; so He shows how inexcusable the Jews were. Joseph Benson: He speaks after the manner of men, of the effect it was reasonable to conclude His judgments would have had.",
+      "limit": "On one reading God speaks this way to show how inexcusable the people were, who had despised all His warnings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Zephaniah 3:7",
+          "quote": "God speaks after the manner of men in condescension to man's infirmity; not as though God was ignorant of the future contingency, but in their sense, Surely one might have expected ye would under such circumstances repent",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Zephaniah 3:6-7",
+          "quote": "Here God assumes the character of man, as he does often elsewhere ... all things, as we know, are before his eyes. Hence God was not deceived, as though something had happened beyond his expectation ... he undertakes here the character of man; for he could not otherwise have sufficiently expressed how inexcusable the Jews were who had despised all his warnings.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Zephaniah 3:6-7",
+          "quote": "God is here introduced as speaking after the manner of men, and signifying what effect it was reasonable to conclude the execution of his judgments upon the ten tribes would have had upon the inhabitants of Jerusalem",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-7-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Zephaniah 3:7",
+      "strength": "some interpreters",
+      "short": "Jerusalem's people may be pictured as one woman",
+      "about": "God speaks to the people of Jerusalem and then speaks of “her dwelling place.” The words can be read as picturing the people as one woman, the daughter of Zion, as in verse 14: “Sing for joy, O Daughter of Zion.” Her dwelling place is then the city of Jerusalem, where they live.",
+      "refs": [
+        "Zephaniah 3:14"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Zephaniah 3:7",
+        "words": "her dwelling place",
+        "means": "the city of Jerusalem, the home of its people, who are spoken of as the daughter of Zion"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the words are addressed to the inhabitants of Jerusalem personified as the daughter of Zion, and that her dwelling is the city of Jerusalem, not the temple.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 3:7",
+          "quote": "The words are addressed to the inhabitants of Jerusalem personified as the daughter of Zion ( Zep 3:11 ); and מעונהּ, her dwelling, is the city of Jerusalem, not the temple, which is called the dwelling-place of Jehovah indeed, but never the dwelling-place of the nation, or of the inhabitants of Jerusalem.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-9-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Zephaniah 3:9",
+      "strength": "widely agreed",
+      "short": "God changes impure lips into “pure lips”",
+      "about": "God says, “I will restore pure lips to the peoples”. The Hebrew says that He will turn to them a pure lip. The same turn of phrase is used of Saul, when “God changed Saul’s heart” (1 Samuel 10:9). It speaks of a change: God makes what was impure pure, so that they can call on His name.",
+      "refs": [
+        "1 Samuel 10:9"
+      ],
+      "figure": {
+        "name": "Idioma",
+        "ref": "Zephaniah 3:9",
+        "words": "restore pure lips",
+        "means": "change what was impure, their lips or their language, into what is pure"
+      },
+      "original": {
+        "note": "In Hebrew the verb is haphak, to turn, and “lips” is one word for a lip. In 1 Samuel 10:9 the same verb is used: God turned to Saul another heart.",
+        "strong": [
+          "H2015",
+          "H8193"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) explains the words as changing an impure language and giving a pure one, and compares the Hebrew idiom of 1 Samuel 10:9. E. B. Pusey (Barnes' Notes) calls it a real conversion, as was said of Saul. C. F. Keil (Keil and Delitzsch) also explains it by that verse: God purifies the nations' sinful lips, that is, He converts them.",
+      "limit": "The writers differ on “lips”: one reads the word as language, another says it is not language but the lips by which a man speaks the thoughts of his heart.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Zephaniah 3:9",
+          "quote": "turn to the people a pure language--that is, changing their impure language I will give to them again a pure language (literally, \"lip\"). Compare for this Hebrew idiom, Sa1 10:9 , Margin.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Zephaniah 3:9",
+          "quote": "\"a pure language,\" literally, \"a purified lip.\" It is a real conversion, as was said of Saul at the beginning Sa1 10:9 ; \"God\" (literally) \"turned to him another heart.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 3:9-10",
+          "quote": "must be explained according to Sa1 10:9 ... God turns to the nations a pure lip, by purifying their sinful lips, i.e., He converts them, that they may be able to call upon Him with pure lips. Lip does not stand for language, but is mentioned as the organ of speech, by which a man expresses the thoughts of his heart",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-10-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Zephaniah 3:10",
+      "strength": "widely agreed",
+      "short": "“My scattered people”: a daughter, in the Hebrew",
+      "about": "God speaks of worshipers from beyond the rivers of Cush as “My scattered people”. In the Hebrew they are the “daughter” of His scattered ones. No single woman is meant. It can be read as a Hebrew way of naming a people, God's scattered ones taken together.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Zephaniah 3:10",
+        "words": "My scattered people",
+        "means": "the people God has scattered, taken together as one company"
+      },
+      "original": {
+        "note": "In Hebrew the words are bat putsai: bat is “daughter”, and putsai is “My scattered ones”.",
+        "strong": [
+          "H1323",
+          "H6327"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the daughter of My dispersed a Hebrew idiom for God's dispersed people. C. F. Keil (Keil and Delitzsch) explains it as the crowd or congregation made up of the LORD's dispersed. John Calvin takes it as the gathered assembly of the miserable exiles.",
+      "limit": "The writers cited take these scattered people to be Israel, but the verse itself does not name them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Zephaniah 3:10",
+          "quote": "The Israelites are meant, called \"the daughter of My dispersed,\" a Hebrew idiom for My dispersed people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 3:9-10",
+          "quote": "the daughter of my dispersed ones (pūts, part. pass.), i.e., the crowd or congregation consisting of the dispersed of the Lord, the members of the Israelitish congregation of God scattered about in all the world.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Zephaniah 3:10",
+          "quote": "Hence by the daughter of the dispersed he means the gathered assembly of the miserable exiles, who for a time were considered as having lost their name, so as not to be counted as the people of Israel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

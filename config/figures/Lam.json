@@ -144,6 +144,148 @@
       ]
     },
     {
+      "id": "lamentations-1-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:1",
+      "strength": "widely agreed",
+      "short": "Jerusalem is pictured as a widow left alone",
+      "about": "The city is spoken of as a woman who was once great and is now a widow, left alone in sorrow. The picture shows Jerusalem after she had lost her king and her people. In verse 2 she weeps in the night with no one to comfort her.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:1",
+        "words": "has become a widow",
+        "means": "Jerusalem, her king and people lost, pictured as a woman left alone in sorrow"
+      },
+      "refs": [
+        "Lamentations 1:2"
+      ],
+      "original": {
+        "note": "In Hebrew the city has become “like a widow”, so the words state it as a likeness.",
+        "strong": [
+          "H0490"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Jerusalem is personified as a woman and, for her many people, viewed as the mother of a multitude of children. Joseph Benson says she is represented as a weeping woman sitting alone, having lost her king and people. Adam Clarke: she is as a widow, having lost her king; cities bereaved of king and princes are represented as widows, and childless.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:1",
+          "quote": "\"She sits solitary\" (cf. Jer 15:17 ) is intensified by \"she has become like a widow.\" ... Jerusalem is personified as a woman, and, with regard to its numerous population, is viewed as the mother of a great multitude of children.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 1:1",
+          "quote": "Jerusalem is here represented as a weeping female, sitting solitary on the ground without any attendant or comforter, the multitude of her inhabitants being dispersed or destroyed. ... Thus Jerusalem, having lost her king and people, and being forsaken of her God, who was in a peculiar sense a husband to her, is here represented as sitting alone in that pensive melancholy condition.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 1:1",
+          "quote": "Become as a widow - Having lost her king. Cities are commonly described as the mothers of their inhabitants, the kings as husbands, and the princes as children. When therefore they are bereaved of these, they are represented as widows, and childless.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 1:1",
+      "strength": "commonly held",
+      "short": "One “How” can carry on through the whole verse",
+      "about": "The verse opens with “How”, a cry over the lonely city. The word is not said again in the lines that follow, but it can be understood there too: how the great one has become a widow, how the princess has become a slave! Read so, each line shares the cry of the first.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Lamentations 1:1",
+        "words": "has become a slave",
+        "means": "the word “how” is left out here and can be understood from the start of the verse: how the princess has become a slave!"
+      },
+      "original": {
+        "note": "In Hebrew the word for “how”, ekhah, stands once, as the first word of the verse, and not again before the widow or the slave.",
+        "strong": [
+          "H0349"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, says the word How is frequently left out in Lamentations and to be supplied by repetition, and he gives this verse, with how before both the widow and the tributary. A. R. Fausset (Jamieson, Fausset and Brown), giving another writer's rendering as better balanced, has how in brackets before the princess.",
+      "limit": "The lines can also be read as plain statements, as they stand here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:1-2",
+          "at": "Ellipsis: Where the Omission is to be supplied by Repeating a word or words out of the Preceding Clause, p. 95",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/95/mode/1up",
+          "quote": "the word very frequently occurs in the book of Lamentations; and its Ellipsis or omission is frequently to be supplied by repetition. ... How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:1",
+          "quote": "the members of each sentence are better balanced in antithesis, thus, \"how is she that was great among the nations become as a widow! (how) she who was princess among the provinces ... become tributary!\" [MAURER].",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-4-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:4",
+      "strength": "widely agreed",
+      "short": "The empty roads to Zion are said to mourn",
+      "about": "Roads have no feelings, yet the roads to Zion are said to mourn. They lie empty, because no one travels them any more to the appointed feasts. Giving the roads this grief shows how desolate the place has become.",
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Lamentations 1:4",
+        "words": "The roads to Zion mourn",
+        "means": "the roads to Zion lie deserted, no longer traveled by people going to the feasts"
+      },
+      "evidence": "E. W. Bullinger, under Inanimate things, says this most elegant personification graphically describes the desolation. Adam Clarke calls it a fine one: the roads, no longer frequented, are represented as shedding tears. John Calvin says the words are figurative, giving feeling to what is inanimate. C. F. Keil (Keil and Delitzsch) says mourning means, in plain language, desolate and deserted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:4",
+          "at": "Prosopopoeia: inanimate things, pp. 866-867",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "“The ways of Zion do mourn,” ... This most elegant Prosopopœia graphically describes the desolation.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 1:4",
+          "quote": "The ways of Zion do mourn - A fine prosopopoeia. The ways in which the people trod coming to the sacred solemnities, being now no longer frequented, are represented as shedding tears",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 1:4",
+          "quote": "He then says that the ways of Sion mourned, because none came to the feasts. The words are figurative, for we know that feelings belong not to ways; but the Prophet ascribes feeling to what is inanimate. And this sort of personification is more emphatical than if he had introduced the people as mourning.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:4",
+          "quote": "These are \"mourning,\" i.e., in plain language, desolate, deserted, because there are no longer any going up to Jerusalem to observe the feasts.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -181,6 +323,119 @@
           "quote": "The reason why the priests and the virgins are here conjoined ... is, that lamentation is made over the cessation of the religious feasts. ... נגות (Niphal of יגה) is used here, as in Zep 2:13 , of sorrow over the cessation of the festivals. Following the arbitrary rendering, ἀγόμενοι, of the lxx, ... \"carried captive.\" ... this rendering does not harmonize with the parallelism of the clauses",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-7-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:7",
+      "strength": "some interpreters",
+      "short": "The city itself may be pictured as remembering",
+      "about": "In her trouble Jerusalem thinks back to the treasures she once had. The name can be read as the city itself, pictured as a person, the Daughter of Zion (verse 6), and not as the whole number of those carried away.",
+      "refs": [
+        "Lamentations 1:6"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:7",
+        "words": "Jerusalem remembers",
+        "means": "the sorrowing city itself, pictured as the Daughter of Zion, thinking of her lost glory"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the loss of her magnificence brings back to the sorrowing city, in her trouble, the former days of her departed glory, and that Jerusalem here is not the totality of those carried away but the city personified as the daughter of Zion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:7",
+          "quote": "The loss of all her magnificence ( Lam 1:7 ) brings to the remembrance of the sorrowing city, in her trouble, the former days of her now departed glory. \"Jerusalem\" is not the totality of those who are carried away ... but the city personified as the daughter of Zion",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-8-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:8",
+      "strength": "widely agreed",
+      "short": "Jerusalem pictured as a woman put to shame",
+      "about": "Jerusalem is spoken of as a woman put to shame. Others have seen her nakedness, and she groans and turns away. The picture can be read as the city's sins come to light, and her shame before those who look on.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:8",
+        "words": "they have seen her nakedness; she herself groans and turns away",
+        "means": "Jerusalem in her sin, pictured as a woman put to shame before those who look on"
+      },
+      "original": {
+        "note": "In Hebrew the word behind “an object of scorn” can be read as the term for a woman set apart as unclean under the law.",
+        "strong": [
+          "H5206"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Jerusalem is personified as an unclean woman, her nakedness being her sins come to light, and turns away for shame. E. H. Plumptre (Ellicott's Commentary) says she would turn her back like a woman exposed to the gaze of scorners. A. R. Fausset (Jamieson, Fausset and Brown) says she is treated like a stripped courtesan and turns as modest women do from shame.",
+      "limit": "On one reading her nakedness is her sins come to light. On another it is both her sin and its punishment. On a third it is the shameful way others have treated her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:8",
+          "quote": "here it is transferred to Jerusalem, personified as such an unclean woman, and therefore shunned. ... The nakedness of Jerusalem means her sins and vices that have now come to the light. She herself also, through the judgment that has befallen her, has come to see the infamy of her deeds, sighs over them, and turns away for shame",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 1:8",
+          "quote": "The verb is used technically for the separation of a woman under ceremonial defilement; and the daughter of Zion in her sin and shame is compared (as in Lam 1:17 ) to such a woman. The figure is continued with a startling boldness. Like a woman exposed to the gaze of scorners, Jerusalem would fain turn her back upon those who exult in the twofold nakedness of her sin and of its punishment.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:8",
+          "quote": "is removed--as a woman separated from the congregation of God for legal impurity, which is a type of moral impurity. ... her nakedness--They have treated her as contumeliously as courtesans from whom their clothes are stripped. turneth backward--as modest women do from shame",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-9-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Lamentations 1:9",
+      "strength": "some interpreters",
+      "short": "Many “wonders” may stand for one great wonder",
+      "about": "Jerusalem has fallen, and her downfall is called “astounding.” The Hebrew word there is “wonders,” as if there were many. It can be read as many named for one: her fall was a great wonder.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "Lamentations 1:9",
+        "words": "astounding",
+        "means": "a great wonder, though the Hebrew word is “wonders”"
+      },
+      "original": {
+        "note": "In Hebrew the word is “wonders,” in the form for many, set right after the word for coming down.",
+        "strong": [
+          "H6382",
+          "H3381"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Heterosis of Number, where the plural is put for the singular, and explains wonders as a great wonder.",
+      "limit": "The word can also be read simply as telling how she fell: in an astonishing way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:9",
+          "at": "Heterosis of Number: The Plural for the Singular, p. 530",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/530/mode/1up",
+          "quote": "“Wonders”: i.e. , a great wonder.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -226,6 +481,47 @@
           "quote": "the enemy's forcing his way into the sanctuary ... as an unheard of act of sacrilege, because גּוים were not to enter even into the קהל of Jahveh. ... the last step in a climax ... spreading his hand over all her precious things, - he hath even forced his way into the sanctuary of the Lord. ... the spreading out of the hands ... cannot be understood of the plundering of the temple.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-12-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:12",
+      "strength": "widely agreed",
+      "short": "The ruined city calls to all who pass by",
+      "about": "Jerusalem herself speaks here, as a woman grieving over what has befallen her. She calls on strangers passing by to look and see whether any sorrow is like hers. Her grief is over what the LORD has brought on the city in His anger.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:12",
+        "words": "Is this nothing to you, all you who pass by?",
+        "means": "the ruined city itself, spoken of as a woman grieving over her fate"
+      },
+      "evidence": "R. Payne Smith (Barnes' Notes) calls this the lament of the city, personified as a woman in grief over her fate. Joseph Benson says Jerusalem is still represented as a woman in misery, sitting by the wayside and calling to travelers. E. H. Plumptre (Ellicott's Commentary), on verse 9, says the dramatic personation, with Zion speaking, begins systematically at this verse.",
+      "limit": "These words are often applied to the sufferings of Christ. The note speaks only of the city whose lament they are.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Lamentations 1:12",
+          "quote": "The lamentation of the city, personified as a woman in grief over her fate.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 1:12",
+          "quote": "The prophet speaks in the name of Jerusalem, or of the Jewish Church, still represented as a woman in misery, sitting by the way-side, and calling to travellers that passed by to have compassion on her",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 1:9",
+          "quote": "The words are not those of the prophet, but of Zion, anticipating the dramatic personation which begins systematically at Lam 1:12 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -316,6 +612,46 @@
       ]
     },
     {
+      "id": "lamentations-1-20-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:20",
+      "strength": "commonly held",
+      "short": "Death itself may be pictured at work indoors",
+      "about": "Outside, the sword bereaves; inside, there is death. Death can be read here as if it were a person, acting for itself indoors while the sword kills outside. It stands for the pestilence, and on one reading for famine as well.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:20",
+        "words": "there is death",
+        "means": "pestilence, and on one reading famine as well, killing people indoors"
+      },
+      "original": {
+        "note": "In Hebrew the words are “as death”. The “as” can be read as making the word stronger: death itself.",
+        "strong": [
+          "H4194"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) reads it as death itself, personified, in the form of famine and pestilence. Joseph Benson says death here means the pestilence: death acting, as it were, in its own proper person, and not through something else, as when a person is slain by the sword.",
+      "limit": "The words can also be taken plainly, of people dying indoors, with no person pictured. One reading takes death here as the pestilence alone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:20",
+          "quote": "The \"as\" does not modify, but intensifies. \"Abroad the sword bereaveth, at home as it were death itself\" (personified), in the form of famine and pestilence",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 1:20",
+          "quote": "By death , in this clause, the pestilence is meant, as in Jer 15:2 , where see the note: death acting, as it were, in propria persona , in its own proper person, and not by the instrumentality of another, as when a person is slain by the sword.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -348,6 +684,60 @@
           "quote": "it is not only poetical, but alphabetical, all except the 5th chapter, as some of David's psalms are; each verse begins with a several letter in the order of the Hebrew alphabet, the first aleph, the second beth, &c. … which was a help to memory (it being designed that these mournful ditties should be got by heart)",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-1-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Lamentations 2:1",
+      "strength": "widely agreed",
+      "short": "God's “footstool”: the sign of His presence given up",
+      "about": "God is spoken of in human terms, as one who sits enthroned with a footstool at His feet. Many take the footstool to be the ark of the covenant (1 Chronicles 28:2 names the two together); it can also be read as the temple. In His anger God gave up the very place where He had shown His presence.",
+      "refs": [
+        "1 Chronicles 28:2"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Circumstances attributed to God",
+        "ref": "Lamentations 2:1",
+        "words": "His footstool",
+        "means": "the ark of the covenant, or on another reading the temple, where God gave tokens of His presence"
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia: the ark is spoken of as God's footstool. Matthew Henry: the ark was His footstool, the most sacred symbol of His presence. Joseph Benson: the ark, where the divine glory appeared as if enthroned on the mercy seat. John Calvin: by a very suitable metaphor the temple, where God gave tokens of His presence, is called His footstool.",
+      "limit": "Interpreters differ on whether the footstool here is the ark or the whole temple.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:1",
+          "at": "Anthropopatheia, Circumstances attributed to God, p. 892",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/892/mode/1up",
+          "quote": "The Ark of the Covenant is spoken of as His footstool. 1Ch 28:2 ... Lam 2:1.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Lamentations 2:1-9",
+          "quote": "The ark was God's footstool, under the mercy-seat, between the cherubim; this was of all others the most sacred symbol of God's presence ... there the Shechinah rested, and with an eye to this Israel was often protected and saved; but now he remembered not his footstool.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 2:1",
+          "quote": "Hath not spared even the ark itself, the footstool of the shekinah , or divine glory, which was wont to appear, sitting, as it were, enthroned upon the mercy-seat, between the cherubim",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:1",
+          "quote": "And the Temple, by a very suitable metaphor, is called the footstool of God. ... It was the house of God, because the faithful found by experience that he was there present; as, then, God gave tokens of his presence ... But that the faithful might not fix their minds on the visible sanctuary ... the Temple was called the footstool of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -391,6 +781,170 @@
           "quote": "I am content with the first explanation, that God had clouded the daughter of Zion in his wrath; and then follows an explanation, that he had cast her from heaven to the earth. So then God covered with darkness his people, when he drew them down from the high dignity which they had for a time enjoyed.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:1",
+      "strength": "commonly held",
+      "short": "The city is called the “Daughter of Zion”",
+      "about": "Jerusalem is spoken of here as a daughter. The cloud of God's anger covers her, and it can be read as a dark veil that the hand of His judgment draws over her, hiding her completely.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Lamentations 2:1",
+        "words": "the Daughter of Zion",
+        "means": "the city of Zion, spoken of as a daughter"
+      },
+      "evidence": "E. W. Bullinger lists the name here under his heading Cities and Villages are spoken of as Daughters, a part of his chapter on personification. Adam Clarke says women in eastern countries wear veils, and that Zion is here represented as veiled by the hand of God's judgment, the veil being a dark cloud that entirely obscures her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:1",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... Lam 2:1 , etc.-The “daughter of Zion.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 2:1",
+          "quote": "The women in the eastern countries wear veils, and often very costly ones. Here, Zion is represented as being veiled by the hand of God's judgment. And what is the veil? A dark cloud, by which she is entirely obscured.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:2",
+      "strength": "some interpreters",
+      "short": "Judah is spoken of as a daughter",
+      "about": "Judah is a land with its cities, yet here it is called a daughter. The name can be read as a figure in which cities are spoken of as if they were persons, like the Daughter of Zion in verse 1.",
+      "refs": [
+        "Lamentations 2:1"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Lamentations 2:2",
+        "words": "the Daughter of Judah",
+        "means": "Judah and its cities, spoken of as a daughter"
+      },
+      "evidence": "E. W. Bullinger lists the daughter of Judah in this verse, next to the daughter of Zion in verse 1, under his heading Cities and Villages are spoken of as Daughters, a part of his chapter on personification.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:2",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... Lam 2:1 , etc.-The “daughter of Zion.” Lam 2:2 . -The “daughter of Judah.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-3-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Lamentations 2:3",
+      "strength": "widely agreed",
+      "short": "God's “right hand” withdrawn: His help taken away",
+      "about": "God draws back His right hand as the enemy comes near. The right hand, a human part spoken of God, stands here for His protection and help. He had kept His people before; now He leaves them without His help against their enemies. Psalm 74:11 also asks why He withdraws His right hand.",
+      "refs": [
+        "Psalm 74:11"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "ref": "Lamentations 2:3",
+        "words": "His right hand",
+        "means": "God's protection and help of His people"
+      },
+      "evidence": "John Calvin says the prophet speaks figuratively: God's right hand means His protection. R. Payne Smith (Barnes' Notes): its drawing back is the withdrawal of the special Providence that used to protect the chosen people. C. F. Keil (Keil and Delitzsch): He withdrew His assistance in the struggle. A. R. Fausset (Jamieson, Fausset and Brown): He withdrew the help He gave before.",
+      "limit": "Some have read this as Israel's own right hand, turned back by God; in the BSB it is the LORD's.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:3",
+          "quote": "The first clause, then, declares, that God would not be the deliverer of his people as formerly, because they had forsaken him. But he speaks figuratively, that God had drawn back his right hand; and God’s right hand means his protection, as it is well known.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 2:3",
+          "quote": "The drawing back of God's right hand signifies the withdrawal of that special Providence which used to protect the chosen people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:3",
+          "quote": "God drew back His hand before the enemy, i.e., He withdrew from the people His assistance in the struggle against the enemy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 2:3",
+          "quote": "God has withdrawn the help which He before gave them. Not as HENDERSON, \"He has turned back his (Israel's) right hand\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Lamentations 2:3",
+      "strength": "commonly held",
+      "short": "Strength gone, help withdrawn, then fire",
+      "about": "The verse can be read as three rising steps. Israel’s horn, its power to resist, is cut off; then God draws back the right hand that used to help; then He burns among them like a fire. It was hard to lose His help, and harder still to have Him against them.",
+      "lines": [
+        {
+          "ref": "Lamentations 2:3",
+          "words": "In fierce anger He has cut off every horn of Israel",
+          "key": "horn"
+        },
+        {
+          "ref": "Lamentations 2:3",
+          "words": "and withdrawn His right hand at the approach of the enemy.",
+          "key": "right hand"
+        },
+        {
+          "ref": "Lamentations 2:3",
+          "words": "He has burned in Jacob like a flaming fire that consumes everything around it.",
+          "key": "fire"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the three members of the verse make a climax: power to resist taken away, aid withdrawn, and the burning that had to follow. John Calvin says it was grievous to be left without God's help, but that a second and harder thing is added, that He came armed against His people, and the picture of fire makes it far more dreadful.",
+      "limit": "Not everyone counts three steps. Some count two: the help withdrawn, and then the fire.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:3",
+          "quote": "The three members of Lam 2:3 contain a climax: deprivation of the power to resist; the withdrawal of aid; the necessary consequence of which was the burning like a flame of fire.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:3",
+          "quote": "But there is a second thing added, even that God’s hand burned like fire. Now it was in itself a grievous thing that the people had been so rejected by God, that no help could be expected from him; but it was still a harder thing, that he went forth armed to destroy his people. ... when he compared God’s right hand to fire which burned ... it was a much more dreadful thing",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -648,6 +1202,35 @@
       ]
     },
     {
+      "id": "lamentations-2-13-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:13",
+      "strength": "some interpreters",
+      "short": "The city is spoken to as a virgin daughter",
+      "about": "The lament speaks to the ruined city, asking how to console her. Two names, virgin and daughter, are joined in one, and they can be read as a figure in which a city is spoken of as if it were a person.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Lamentations 2:13",
+        "words": "Virgin Daughter of Zion",
+        "means": "the city of Zion, spoken of as a virgin and a daughter"
+      },
+      "evidence": "E. W. Bullinger, under his heading Cities and Villages are spoken of as Daughters, a part of his chapter on personification, says that virgin and daughter are sometimes combined, and lists this verse among the places.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:13",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... Sometimes “virgin” and “daughter” are combined. ... Lam 2:13",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-16-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -754,6 +1337,60 @@
       ]
     },
     {
+      "id": "lamentations-2-18-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:18",
+      "strength": "widely agreed",
+      "short": "Zion’s wall is told to weep like a mourner",
+      "about": "The wall of Jerusalem is spoken to as if it were a person in mourning, and is told to let its tears run down. A wall cannot weep. It stands here for the ruined city and its people, and the picture shows how great their grief is.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 2:18",
+        "words": "O wall of the Daughter of Zion, let your tears run down",
+        "means": "the ruined city with its people, called on to weep as though its wall were a human mourner"
+      },
+      "evidence": "John Calvin: a personification, since walls cannot shed tears; the wall is the whole city. A. R. Fausset (Jamieson, Fausset and Brown): personified, a part put for the whole city. Joseph Benson: a prosopopoeia, the wall including city and people. C. F. Keil (Keil and Delitzsch): the wall for the city and its people, the tears for great grief. E. H. Plumptre (Ellicott): as though a human mourner.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:18",
+          "quote": "But by stating a part for the whole, he includes under the word wall, the whole city, as it is well known. And yet there is still a personification, for neither houses, nor walls, nor gates, nor streets, could shed tears; but Jeremiah could not, except by this hyperbolical language, sufficiently express the extent of their cry.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 2:18",
+          "quote": "Personified. \"Their heart,\" that is, the Jews'; while their heart is lifted up to the Lord in prayer, their speech is addressed to the \"wall\" (the part being put for the whole city). ... The wall is called on to weep for its own ruin and that of the city.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 2:18",
+          "quote": "so here the ruined wall, including the ruined city and its inhabitants, is called upon, by a beautiful prosopopœia, to mourn and weep over the desolations of that place which God had chosen for his peculiar residence",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:18",
+          "quote": "such personification is not without analogy. ... it is not the wall simply as such that is considered, but everything besides connected with it, so that the wall is named instead of the city with its inhabitants ... The expression, \"Let tears run down like a stream,\" is a hyperbole used to indicate the exceeding greatness of the grief.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 2:18",
+          "quote": "Yet more boldly their cry is an appeal to the “wall” of Zion ... to take up its lamentation, as though it were a human mourner.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-18-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -791,6 +1428,40 @@
           "quote": "As the wall and rampart are said to lament, ( Lam 2:8 ,) because their ruins were objects of lamentation; so here the ruined wall, including the ruined city and its inhabitants, is called upon, by a beautiful prosopopœia, to mourn and weep over the desolations of that place which God had chosen for his peculiar residence",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-20-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Lamentations 2:20",
+      "strength": "some interpreters",
+      "short": "“Their” offspring: a form used of men, for women",
+      "about": "The prayer asks the LORD whether women should eat their own children. In Hebrew the word for “their” has the form used of men, though the women are meant. This change is found fairly often in Hebrew.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Masculine for feminine",
+        "ref": "Lamentations 2:20",
+        "words": "their",
+        "means": "the women’s, though the Hebrew has the form used of men"
+      },
+      "original": {
+        "note": "In Hebrew “their” is an ending on the word for offspring, which is literally fruit, and that ending has the form used of men.",
+        "strong": [
+          "H6529"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the Hebrew word has the masculine ending instead of the feminine, as pretty frequently happens, and that the fruit of the women’s bodies is meant.",
+      "limit": "This note claims no special meaning for the change.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:20",
+          "quote": "פּרים has the masc. instead of the fem. suffix, as pretty frequently happens. The fruit of their bodies is meant",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -838,6 +1509,72 @@
           "quote": "He now mentions some things calculated to produce horror, and thus to obtain pardon from God, Should women eat their own fruit? ... He then says, that it was by no means right, that mothers should eat their own children",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-1-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Lamentations 3:1",
+      "strength": "some interpreters",
+      "short": "“Has seen” may stand for “I have seen”",
+      "about": "The speaker says “I am the man.” The Hebrew then goes on with “he,” not “I”: he has seen affliction. The English “has seen” keeps this. It can be read as “he” standing for “I”: I have seen it.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Third person for first",
+        "ref": "Lamentations 3:1",
+        "words": "has seen",
+        "means": "I have seen, though the Hebrew says “he has seen”"
+      },
+      "original": {
+        "note": "In Hebrew there is no word for “who” here; the words run: I am the man, he has seen affliction.",
+        "strong": [
+          "H7200"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Heterosis of Person and Number, where the third person is put for the first or second, and explains he hath seen as I have seen.",
+      "limit": "The words can also be taken just as they stand, as the English has them: “the man who has seen affliction”. This note does not settle whether the man is the prophet himself or speaks for his people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:1",
+          "at": "Heterosis of Person and Number (Verbs): The Third person for the First or Second, pp. 524-525",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/524/mode/1up",
+          "quote": "“I am the man, he hath ( i.e. , I have) seen affliction.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 3:1",
+      "strength": "some interpreters",
+      "short": "One suffering man may stand for a whole nation",
+      "about": "The poem opens with one man who says he has seen affliction under God’s wrath. He can be read as more than a single person: a whole people, spoken of as if it were one man.",
+      "figure": {
+        "name": "Personification",
+        "part": "A whole Nation is spoken of as a Man",
+        "ref": "Lamentations 3:1",
+        "words": "I am the man",
+        "means": "on this reading, a whole people, spoken of as if it were one man"
+      },
+      "evidence": "E. W. Bullinger puts the verse under Personification, where a whole nation is spoken of as a man, and says that by this figure a people is personified. He notes that the words are generally taken of Christ, and thinks that reading wrong.",
+      "limit": "This is one reading. The words can also be taken plainly, as one man telling of his own sufferings, and they have often been applied to Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:1",
+          "at": "Prosopopoeia: a whole Nation is spoken of as a Man, pp. 867-868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/867/mode/1up",
+          "quote": "“I am the man that hath seen affliction … He hath led me,” etc. This is generally but wrongly taken of Christ. It is the figure by which a People is personified.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1075,6 +1812,42 @@
       ]
     },
     {
+      "id": "lamentations-3-22-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Lamentations 3:22",
+      "strength": "some interpreters",
+      "short": "“Loving devotion”: perhaps many for one great mercy",
+      "about": "The verse says we are not consumed because of the LORD's “loving devotion.” In Hebrew that word is in the form for many, as if it said “loving devotions.” Here the many can be read as put for one, to say that His mercy is great.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "Lamentations 3:22",
+        "words": "loving devotion",
+        "means": "great mercy, spoken of as if it were many"
+      },
+      "original": {
+        "note": "In Hebrew, the word behind “loving devotion” is in the form for many. On this reading it stands for one great mercy.",
+        "strong": [
+          "H2617"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under The Plural for the Singular, says this is done when great excellence or magnitude is denoted, and explains the mercies here as great mercy.",
+      "limit": "The many can also be read as the many acts in which God shows His mercy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:22",
+          "at": "Heterosis of Number: The Plural for the Singular, p. 530",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/530/mode/1up",
+          "quote": "This is so put when great excellence or magnitude is denoted. ... “It is of the Lord’s mercies”: i.e., great mercy.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-23-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1100,6 +1873,116 @@
           "quote": "The Morning is put for a more lengthened period or continuous time ... The Lord’s mercies and compassions are “new every morning”: i.e. , always and continually new.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-25-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "Lamentations 3:25-27",
+      "strength": "widely agreed",
+      "short": "In Hebrew, three verses in a row open with “good”",
+      "about": "In Hebrew each of these three verses begins with the same word, “good.” First the LORD Himself is good; then it is good for a person to wait quietly for His salvation, and good to bear the yoke while young. The word said three times over adds weight to the thought.",
+      "lines": [
+        {
+          "ref": "Lamentations 3:25",
+          "words": "The LORD is good to those who wait for Him, to the soul who seeks Him.",
+          "key": "good"
+        },
+        {
+          "ref": "Lamentations 3:26",
+          "words": "It is good to wait quietly for the salvation of the LORD.",
+          "key": "good"
+        },
+        {
+          "ref": "Lamentations 3:27",
+          "words": "It is good for a man to bear the yoke while he is still young.",
+          "key": "good"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew tov, “good,” is the very first word of all three verses; the BSB keeps it in each opening line, a few words in.",
+        "strong": [
+          "H2896"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says “good” repeated at the head of the three verses heightens the effect. R. Payne Smith (Barnes' Notes) says each begins in Hebrew with good, and the basic thought comes first, that the LORD is good. E. H. Plumptre (Ellicott's Commentary) says good is the first word of all three, said of the LORD's nature, then of what in man its showing depends on.",
+      "limit": "In this poem each letter of the Hebrew alphabet begins three verses in a row, so these three share a first letter by design. The note is about the whole word, said three times.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Lamentations 3:25",
+          "quote": "The repetition of \"good\" at the beginning of each of the three verses heightens the effect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 3:25",
+          "quote": "In these three verses, each beginning in the Hebrew with the word good, we have first the fundamental idea that Yahweh Himself is good, and if good to all, then especially is He so to those who being in adversity can yet wait in confidence upon His mercy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 3:25",
+          "quote": "The alliterative form of the Hebrew makes “good” the first word of this and the two following verses, the adjective being predicated, first of the essential character of Jehovah, and then of the conditions in man on which the manifestation of that character depends.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-28-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Lamentations 3:28-30",
+      "strength": "widely agreed",
+      "short": "Silence, face in the dust, then the offered cheek",
+      "about": "These verses climb from the easier to the harder. First a man sits silent under God’s discipline; next he bows his face to the dust and still hopes; last and hardest, he patiently takes blows and insults from other people.",
+      "lines": [
+        {
+          "ref": "Lamentations 3:28",
+          "words": "Let him sit alone in silence,",
+          "key": "silence"
+        },
+        {
+          "ref": "Lamentations 3:29",
+          "words": "Let him bury his face in the dust—",
+          "key": "dust"
+        },
+        {
+          "ref": "Lamentations 3:30",
+          "words": "Let him offer his cheek to the one who would strike him;",
+          "key": "cheek"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) finds a gradation in the three verses: silence, bowing under God's hand, then bearing abuse from men. R. Payne Smith (Barnes' Notes) calls the offered cheek the harder task, since many who submit to God resent wrongs from men. E. H. Plumptre (Ellicott's Commentary) says the submission reaches its highest point there.",
+      "limit": "Some take the silence and the face in the dust as one act, so that the climb has two steps, not three.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:28-30",
+          "quote": "Let him sit solitary, as becomes those in sorrow ... and be silent, without murmuring ... \"Let him put his mouth in the dust,\" i.e., humbly bow beneath the mighty hand of God. ... Let him also learn patiently to bear abuse and reviling from men. ... There is a certain gradation in the three verses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 3:28-30",
+          "quote": "This reverential silence is described Lam 3:29, as putting the mouth in the dust, and so lying prostrate before the Deity; while Lam 3:30 the harder task is imposed of bearing contumely with meekness ... Many who submit readily to God are indignant when the suffering comes through men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 3:30",
+          "quote": "The submission enjoined reaches its highest point — a patience like that of Job 16:10 ... It was harder to accept the Divine chastisement when it came through human agents.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1238,6 +2121,81 @@
       ]
     },
     {
+      "id": "lamentations-3-41-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 3:41",
+      "strength": "some interpreters",
+      "short": "“Saying” may be left out before the prayer",
+      "about": "The people are called to lift “our hearts and hands to God in heaven”, and the next verse is at once a prayer: “We have sinned and rebelled”. No word joins the two. On one reading “saying” is left out and to be understood, so that the call leads into the words to be prayed.",
+      "refs": [
+        "Lamentations 3:42"
+      ],
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of verbs",
+        "ref": "Lamentations 3:41",
+        "words": "in heaven",
+        "means": "after these words “saying” is left out and can be understood, leading into the prayer of the next verse"
+      },
+      "original": {
+        "note": "In Hebrew the verse ends with “in the heavens”, and no word for “saying” follows before the prayer begins.",
+        "strong": [
+          "H8064"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, in The Omission of Verbs and Participles, and supplies the missing word, saying, in brackets at its end.",
+      "limit": "This is one reading. The prayer can also be taken to follow straight on the call to pray, with no word missing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:41",
+          "at": "Ellipsis: The Omission of Verbs and Participles, pp. 34-35",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/34/mode/1up",
+          "quote": "“Let us lift up our heart with our hands unto God in the heavens, [saying].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-48-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Lamentations 3:48",
+      "strength": "some interpreters",
+      "short": "“My eyes”: one eye in Hebrew, perhaps for his eyes",
+      "about": "Streams of tears flow from the prophet's eyes over the ruin of his people. In Hebrew he says “my eye,” naming only one. The one can be read as standing for his eyes, which flowed down like rivers.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Singular for plural",
+        "ref": "Lamentations 3:48",
+        "words": "my eyes",
+        "means": "the prophet's eyes, though the Hebrew names only one"
+      },
+      "refs": [
+        "Lamentations 3:49"
+      ],
+      "original": {
+        "note": "In Hebrew, the word behind “my eyes” is one: my eye. The next verse has the same word, again only one.",
+        "strong": [
+          "H5869"
+        ]
+      },
+      "evidence": "John Calvin says there is a change of number when the prophet says that his eye descends, and gives the meaning as his eyes flowing down as rivers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 3:48",
+          "quote": "And there is a change of number when he says, “My eye descends;” ... The meaning is, that his eyes descended or flowed down as rivers.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-3-52-type",
       "kind": "figure",
       "form": "type",
@@ -1264,6 +2222,40 @@
           "source": "jfb",
           "on": "Lamentations 3:52",
           "quote": "without cause-- ( Psa 69:4 ; Psa 109:3-4 ). Type of Messiah ( Joh 15:25 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-53-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Lamentations 3:53",
+      "strength": "some interpreters",
+      "short": "The throwing down can be read as left unsaid",
+      "about": "The sufferer says his enemies dropped him alive into a pit. The Hebrew says it more tightly: they were destroying his life in the pit. The throwing itself can be read as left unsaid, for the reader to supply: they sought to destroy his life when they threw him in.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Lamentations 3:53",
+        "words": "dropped",
+        "means": "the throwing down, which can be understood though the Hebrew does not say it: they sought to destroy his life when they threw him into the pit"
+      },
+      "original": {
+        "note": "In Hebrew the line says that they were destroying, or cutting off, his life in the pit. It has no word for throwing him down into it.",
+        "strong": [
+          "H6789",
+          "H0953",
+          "H2416"
+        ]
+      },
+      "evidence": "C. F. Keil calls the line a pregnant construction, that they were destroying (cutting off) his life down into the pit, and fills it out: they sought to destroy his life when they hurled him down into the pit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 3:53",
+          "quote": "צמתוּ בבּור, \"they were destroying (cutting off) my life down into the pit,\" is a pregnant construction, and must be understood de conatu: \"they sought to destroy my life when they hurled me down into the pit, and cast stones on me,\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1454,6 +2446,42 @@
       ]
     },
     {
+      "id": "lamentations-4-4-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Lamentations 4:4",
+      "strength": "some interpreters",
+      "short": "No one to break bread for the children",
+      "about": "Little children beg for bread, but no one gives them any. The Hebrew says that no one breaks it for them. Breaking bread can be a way of speaking of eating food, as in a meal. Read in that way, the words say that no one gives these children a meal.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Breaking of Bread",
+        "ref": "Lamentations 4:4",
+        "words": "gives them any",
+        "means": "breaking bread, which can be read as a way of speaking of eating food as in a meal"
+      },
+      "original": {
+        "note": "In Hebrew the verse says, word for word, that there is no one breaking for them. The bread is named just before.",
+        "strong": [
+          "H6566"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the Hebrew idiom of breaking bread, which he says means to partake of food, as in a meal. He says the phrase arose because bread was made in round cakes that were always broken and not cut.",
+      "limit": "This is one reading. The words can also be taken just as they stand, of breaking up bread and sharing it out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 4:4",
+          "at": "Idioma; or, Idiom: Breaking of Bread, p. 839",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/839/mode/1up",
+          "quote": "To break bread ... is the literal rendering of the Hebrew idiom ... and it means to partake of food, and is used of eating as in a meal. ... bread was made ... in round cakes about as thick as the thumb. These were always broken, and not cut. Hence the origin of the phrase to break bread. ... Lam 4:4 .-“The young children ask bread, and no man breaketh it unto them.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-4-7-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -1481,6 +2509,66 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "lamentations-4-16-anthropopatheia",
+      "kind": "figure",
+      "form": "anthropopatheia",
+      "ref": "Lamentations 4:16",
+      "strength": "widely agreed",
+      "short": "“The presence of the LORD”: His face, in anger",
+      "about": "The Hebrew word behind “presence” means “face.” God's face is spoken of in human terms: a man's face shows his anger, and here the LORD's face stands for His anger, which has scattered them. Psalm 34:16 speaks of the face of the LORD in the same way, against those who do evil.",
+      "refs": [
+        "Psalm 34:16"
+      ],
+      "figure": {
+        "name": "Anthropopatheia",
+        "part": "Parts and Members of Man",
+        "ref": "Lamentations 4:16",
+        "words": "The presence",
+        "means": "the LORD's face, standing here for His anger"
+      },
+      "original": {
+        "note": "In Hebrew “presence” is panim, the word for the face.",
+        "strong": [
+          "H6440"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Anthropopatheia, reads the face of the Lord in Psalm 34:16 as His anger, as in this verse. A. R. Fausset (Jamieson, Fausset and Brown): literally the face, which by its expression manifests anger. C. F. Keil (Keil and Delitzsch): His face, in this connection His angry look, has scattered them. E. H. Plumptre (Ellicott): the face as the symbol of wrath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 4:16",
+          "at": "Anthropopatheia, Parts and Members of Man, pp. 873-874",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/873/mode/1up",
+          "quote": "“The face of the Lord is against them that do evil” (i.e., the anger of the Lord, as in 21:9 and Lam 4:16.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 4:16",
+          "quote": "anger--literally, \"face\"; it is the countenance which, by its expression, manifests anger ( Psa 34:16 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 4:16",
+          "quote": "This was the judgment of God. His face (i.e., in this connection, His angry look; cf. Lev 17:10 ; Psa 21:10 ) has scattered them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 4:16",
+          "quote": "The anger of the Lord. — Literally, the face, as the symbol of wrath.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The picture of a face is there in the Hebrew. The BSB gives its sense with “presence”, so it does not show in the English."
     },
     {
       "id": "lamentations-4-17-same",
@@ -1680,6 +2768,39 @@
           "on": "Lamentations 4:21",
           "quote": "A strong irony. The cup also shall pass through unto thee - Thou who hast triumphed in our disasters shalt shortly have enough of thy own.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-4-22-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Lamentations 4:22",
+      "strength": "some interpreters",
+      "short": "“Will punish”: to come, but may be spoken of as done",
+      "about": "The prophet tells Edom that God “will punish” its iniquity. In Hebrew the word has a form usually used for what is already done. It can be read as speaking of what was still to come as if it were past, in order to confirm what he foretells.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for future",
+        "ref": "Lamentations 4:22",
+        "words": "will punish",
+        "means": "spoken of as already done, though it was still to come"
+      },
+      "original": {
+        "note": "In Hebrew, the word behind “will punish” has a form usually used for what is already done: He has punished. On this reading it speaks of what was still to come.",
+        "strong": [
+          "H6485"
+        ]
+      },
+      "evidence": "John Calvin says the word is in the past tense, though the prophet speaks of what was future, and that the prophets usually speak of an event as already past in order to confirm the prediction.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 4:22",
+          "quote": "He will visit, which is, indeed, in the past tense, he hath visited, but he speaks of what was future. According to the usual manner of the prophets, in order to confirm the prediction, he speaks of the event as already past, He has visited the iniquity of the daughter of Edom",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

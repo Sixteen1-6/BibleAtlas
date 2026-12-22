@@ -1,6 +1,49 @@
 {
   "notes": [
     {
+      "id": "1-thessalonians-2-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 2:11",
+      "strength": "some interpreters",
+      "short": "In Paul's Greek, what the father does is left unsaid",
+      "about": "Paul says that he and his friends treated each believer as a father treats his own children. Paul's Greek does not say what the father does. The words he uses next for their own care can be read of the father too: he encourages, comforts and urges his children.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of repeated words",
+        "ref": "1 Thessalonians 2:11",
+        "words": "treats",
+        "means": "what the father does is left unsaid; it can be read as encouraging, comforting and urging his children"
+      },
+      "refs": [
+        "1 Thessalonians 2:12"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are only: as a father his own children. No word stands there for “treats”. The words for encouraging, comforting and urging come next, said of what Paul and his friends did.",
+        "strong": [
+          "G3962",
+          "G5043",
+          "G3870",
+          "G3888",
+          "G3143"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under ellipsis, among omissions supplied by repeating words out of the clause before. He says all three verbs are to be understood of the father: he exhorts, comforts and charges his children.",
+      "limit": "This is one way to fill the gap. The BSB fills it with one general word, “treats”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 2:11",
+          "at": "Ellipsis, Where the Omission is to be supplied by REPEATING a word or words out of the Preceding Clause, pp. 89-90",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/89/mode/1up",
+          "quote": "Here all three verbs are to be understood, i.e., “as a father [exhorteth, and comforteth, and chargeth] his children.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-2-11-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -72,6 +115,226 @@
           "quote": "His Church here, for that is the kingdom of God among men; and his glory hereafter, for that is the state to which the dispensations of grace in his Church lead. The words, how ever, may be a hendiadys, and signify his glorious kingdom.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-2-13-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Thessalonians 2:13",
+      "strength": "commonly held",
+      "short": "God's own word, heard through men's preaching",
+      "about": "Paul thanks God for how the Thessalonians received “the word of God that you heard from us”. His own wording is “word of hearing”, which can be read as a Hebrew way of speaking for the word that is heard when it is preached. Men spoke it, but the people accepted it as “the true word of God”.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "1 Thessalonians 2:13",
+        "words": "the word of God that you heard",
+        "means": "God's word, preached by men and so heard"
+      },
+      "refs": [
+        "Hebrews 4:2"
+      ],
+      "original": {
+        "note": "In Paul's Greek, the words are “word of hearing”, followed by “from us” and “of God”. The same two words, word and hearing, stand behind “the message they heard” in Hebrews 4:2.",
+        "strong": [
+          "G3056",
+          "G0189"
+        ]
+      },
+      "evidence": "John Calvin says the expression means simply the word of God preached by man, and faults Erasmus for a rendering that did not heed the Hebrew idiom. Joseph Benson gives the words literally as the word of hearing, meaning the word God has appointed to be heard through preaching, and compares the same expression in Hebrews 4:2.",
+      "limit": "That this is a Hebrew way of speaking is one reading of the wording. Another simply gives the words as they stand and says what they mean.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Thessalonians 2:13",
+          "quote": "As to the expression, the word of the preaching of God, it means simply, as I have rendered it, the word of God preached by man. ... There is a mistake on the part of Erasmus in rendering it, “the word of the hearing of God,” as if Paul meant that God had been manifested. He afterwards changed it thus, “the word by which you learned God,” for he did not advert to the Hebrew idiom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Thessalonians 2:13",
+          "quote": "literally, the word of hearing of God; the word which God hath appointed to be heard through our preaching. Accordingly, the same expression, λογον ακοης, ( Heb 4:2 ,) is rendered by our translators, the word preached.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-2-16-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Thessalonians 2:16",
+      "strength": "widely agreed",
+      "short": "Full wrath still ahead, spoken of as already come",
+      "about": "Paul says of those who hindered the gospel that “the utmost wrath has come upon them.” The words speak of it as already here, though its full weight was still to come. The judgment was so sure and so near that it could be spoken of as done.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "1 Thessalonians 2:16",
+        "words": "has come",
+        "means": "a judgment still to come in full, spoken of as already here because it was sure and near"
+      },
+      "original": {
+        "note": "In Paul's Greek, the word behind “has come” is worded as a thing already done, as it is in English.",
+        "strong": [
+          "G5348"
+        ]
+      },
+      "refs": [
+        "Romans 11:1-5"
+      ],
+      "evidence": "Joseph Benson says the past time is put for the present, or rather for the future, and the punishment was at hand. Albert Barnes says the wrath had not been poured out in the extreme degree, but the destruction was so certain that it might be spoken of as a fact. A. R. Fausset (Jamieson, Fausset and Brown) says the past tense expresses the speedy certainty of the stroke.",
+      "limit": "Some add that God's displeasure was already on them then, and that the wrath had already begun. Paul does not mean that God has rejected all His people: there is still “a remnant chosen by grace” (Romans 11:1-5).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Thessalonians 2:16",
+          "quote": "But, as Macknight observes, the past time is here put for the present, or rather for the future, as is plain from this, that the wrath of God had not yet fallen on the Jewish nation in the full sense here expressed. The apostle only speaks of their punishment as at hand",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Thessalonians 2:16",
+          "quote": "This cannot mean that the wrath of God had been then actually poured out upon them in the extreme degree referred to ... but ... that they were the objects even then of his displeasure, and that their destruction was so certain that it might be spoken of as an indubitable fact.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Thessalonians 2:16",
+          "quote": "\"wrath has (so the Greek) come upon (overtaken unexpectedly; the past tense expressing the speedy certainty of the divinely destined stroke) them to the uttermost\" ... The past tense implies that the fullest visitation of wrath was already begun.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-3-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 3:1",
+      "strength": "commonly held",
+      "short": "What Paul could no longer bear is left unsaid",
+      "about": "Paul says that “we could bear it no longer”, and so Timothy was sent. Paul's Greek does not name what was so hard to bear; the BSB puts in only “it”. The word to be understood is anxiety: their worry for the believers in Thessalonica. Verse 5 leaves it unsaid in the same way.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the object",
+        "ref": "1 Thessalonians 3:1",
+        "words": "it",
+        "means": "the thing to be borne is left unsaid: their anxiety for the believers in Thessalonica"
+      },
+      "refs": [
+        "1 Thessalonians 3:2",
+        "1 Thessalonians 3:5"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are only: no longer bearing. The word is stegō, to hold out or bear, and nothing after it says what they bore.",
+        "strong": [
+          "G3371",
+          "G4722"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the object after the verb. He supplies “our anxiety” and says the same ellipsis occurs in verse 5. Joseph Benson says some such word as anxiety is necessary to be supplied, because the next verse shows Paul's great concern for the Thessalonians.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 3:1",
+          "at": "Ellipsis, The Omission of the Object or Accusative, etc., after the verb, p. 14",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/14/mode/1up",
+          "quote": "Here στέγω (stegō) means to hold out, to bear, to endure, and must have the accusative supplied:-“Wherefore, when we could no longer bear [our anxiety], etc.” The same Ellipsis occurs in verse 5, where it must be similarly supplied.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Thessalonians 3:1",
+          "quote": "Or bear, rather, namely, our anxiety on your account. ... Some such word as anxiety is necessary to be supplied, because it appears from the following verse, that the apostle was at this time under great concern lest the Thessalonians should have been moved from the faith of the gospel",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-3-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 3:7",
+      "strength": "some interpreters",
+      "short": "“The news of” may be left out before “your faith”",
+      "about": "In their distress Paul and his friends were reassured “because of your faith”. The verse does not say how they came to know of that faith. It can be filled out as the news of their faith. The verse before tells of that news: Timothy had just returned with it.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "1 Thessalonians 3:7",
+        "words": "your faith",
+        "means": "on one reading words are left out before it: the news received of your faith"
+      },
+      "refs": [
+        "1 Thessalonians 3:6"
+      ],
+      "original": {
+        "note": "In Paul's Greek the comfort came “through your faith” (dia, through, and pistis, faith). No word for news stands there, and the BSB does not add one.",
+        "strong": [
+          "G1223",
+          "G4102"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of other connected words. He supplies the missing words before “your faith”: the news received of it.",
+      "limit": "This is one way to fill out the words. They can also be read just as they stand, of their faith itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 3:7",
+          "at": "Ellipsis, The Omission of Other Connected Words, p. 25",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
+          "quote": "“Therefore, brethren, we were comforted over you in all our affliction and distress by your faith,” i.e., “by [the news received of] your faith.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-4-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 4:1",
+      "strength": "some interpreters",
+      "short": "More and more of what? Paul's Greek leaves it unsaid",
+      "about": "Paul asks the believers to live in a way that pleases God, as they already do, and to “do so all the more”. His Greek says only that they should abound more. What they should abound in is left unsaid. It can be filled out as that same way of living. Verse 10 has the same Greek words again.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "1 Thessalonians 4:1",
+        "words": "do so",
+        "means": "what they are to abound in is left unsaid; it can be understood as the life that pleases God"
+      },
+      "refs": [
+        "1 Thessalonians 4:10"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are only: that you may abound more. The word is perisseuō, to abound, and nothing after it says in what. The BSB fills the gap with “do so”.",
+        "strong": [
+          "G4052",
+          "G3123"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of other connected words. After the charge to abound more and more he supplies “therein”, that is, in how they ought to walk and to please God. He points to verse 10 as well.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 4:1",
+          "at": "Ellipsis, The Omission of Other Connected Words, p. 25",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
+          "quote": "“As ye have received of us how ye ought to walk and to please God, so ye would abound more and more [therein].” See also verse 10.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -272,6 +535,88 @@
       ]
     },
     {
+      "id": "1-thessalonians-4-15-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Thessalonians 4:15",
+      "strength": "widely agreed",
+      "short": "“We” may mean those who are living when Jesus comes",
+      "about": "Paul writes of “we who are alive and remain” until the Lord comes. “We” can be read as the Christians who will be living on that day. On this reading, Paul speaks as if he were one of them, without saying that he himself will be.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "1 Thessalonians 4:15",
+        "words": "we who are alive",
+        "means": "can be read as the Christians who will be living when the Lord comes"
+      },
+      "original": {
+        "note": "In Paul's Greek, “we” is a word of its own, followed by “the living” and “the remaining”. The BSB keeps the “we”.",
+        "strong": [
+          "G3165",
+          "G2198",
+          "G4035"
+        ]
+      },
+      "evidence": "Adam Clarke says that by “we” the apostle does not mean himself and his readers, but the Christians found on earth when Christ comes. John Calvin says Paul, by speaking in the first person, makes himself as it were one of those who will live until the last day. Joseph Benson calls such words figures of speech, not to be understood of the writers, who class themselves with others.",
+      "limit": "This is one reading. Others take “we” to include Paul himself, who may have hoped to live to see that day, without claiming to know when it would be.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 Thessalonians 4:15",
+          "quote": "By the pronoun we the apostle does not intend himself, and the Thessalonians to whom he was then writing; he is speaking of the genuine Christians which shall be found on earth when Christ comes to judgment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Thessalonians 4:15",
+          "quote": "by speaking in the first person he makes himself, as it were, one of the number of those who will live until the last day, he means by this to arouse the Thessalonians to wait for it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Thessalonians 4:15",
+          "quote": "such expressions as these, we who are alive , ( 1Th 4:15 ,) ... are not to be understood of the writers themselves: they are mere figures of speech used by the best authors to draw their readers' attention ... without intending to represent themselves either as of the number, or of the character, of the persons with whom they class themselves.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-4-15-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Thessalonians 4:15",
+      "strength": "some interpreters",
+      "short": "“Are alive” can mean “will be alive” that day",
+      "about": "Paul speaks of “we who are alive and remain until the coming of the Lord”. The words sound as if they were about people living now. They can be read as a Hebrew way of speaking, which says what is still to come as if it were so already: those who will be alive when the Lord comes.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "1 Thessalonians 4:15",
+        "words": "who are alive",
+        "means": "who will be alive when the Lord comes"
+      },
+      "original": {
+        "note": "In Paul's Greek, the words are “we, the living”. “Living” is said as of now, not as of a time still to come.",
+        "strong": [
+          "G2198"
+        ]
+      },
+      "evidence": "John Calvin says that Paul, by speaking in the first person, makes himself as it were one of those who will live until the last day, and that with “who are alive” he uses the present tense instead of the future, in accordance with the Hebrew idiom.",
+      "limit": "This is one reading of the wording. The note does not set a time for the Lord's coming, or say that Paul was sure he would live to see it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Thessalonians 4:15",
+          "quote": "by speaking in the first person he makes himself, as it were, one of the number of those who will live until the last day ... When, however, he says, we that are alive, he makes use of the present tense instead of the future, in accordance with the Hebrew idiom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-5-2-simile",
       "kind": "figure",
       "form": "simile",
@@ -321,6 +666,62 @@
           "retrieved": "2026-11-14"
         }
       ]
+    },
+    {
+      "id": "1-thessalonians-5-5-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "1 Thessalonians 5:5",
+      "strength": "widely agreed",
+      "short": "“Sons of the light”: people given light",
+      "about": "Paul calls believers “sons of the light and sons of the day”. This is a Hebrew way of speaking: sons of the light are people who have been given light. It may also say that they are like the light, as a son is like his father. So the Day of the Lord need not take them by surprise.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "1 Thessalonians 5:5",
+        "words": "sons of the light",
+        "means": "people who have been given light"
+      },
+      "original": {
+        "note": "In Paul's Greek, the words are “sons of light” and “sons of day”: “son” is joined to a thing, not to a father's name.",
+        "strong": [
+          "G5207",
+          "G5457",
+          "G2250"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it a Hebrew idiom: as sons resemble their fathers, so believers are light in character. Albert Barnes calls it a Hebraism for the enlightened children of God; John Calvin, a Hebrew idiom for those furnished with light; A. J. Mason (Ellicott), a Hebrew poetical turn for close, living connection with a thing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Thessalonians 5:5",
+          "quote": "Ye have no reason for fear, or for being taken by surprise, by the coming of the day of the Lord: \"For ye are all sons (so the Greek) of light and sons of day\"; a Hebrew idiom, implying that as sons resemble their fathers, so you are in character light (intellectually and morally illuminated in a spiritual point of view)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Thessalonians 5:5",
+          "quote": "The phrase\" children of light\" is a Hebraism, meaning that they were the enlightened children of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Thessalonians 5:4-5",
+          "quote": "He calls them children of light, in accordance with the Hebrew idiom, as meaning — furnished with light; as also children of the day, meaning — those who enjoy the light of day.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Thessalonians 5:5",
+          "quote": "The expression is an enthusiastic Hebrew poetical turn for intimate vital connection with anything ... So “children of the light” are persons to whom darkness is an alien thing, whose natures have a kinship, an intuitive responsiveness for whatever may be called “light.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Readers explain the words in more than one way: as people given light, as people like the light in character, or as people closely bound to the light by nature."
     },
     {
       "id": "1-thessalonians-5-14-no-ands",
