@@ -1,7 +1,7 @@
 """parse.py: the form (tense, person, number, gender, state) of every Hebrew, Aramaic or Greek word of a BSB verse, from STEPBible's tagged texts (CC BY), so that a reader can check what a note says of a form.
 forms(book, c, v, words) -> lines, one per word; words is the app's own word list of the verse."""
-import collections, glob, re, sys, unicodedata
-R = glob.glob('/home/claude/bibleatlas/data/raw/STEPBible-Data@*')[0]
+import collections, glob, os, re, unicodedata
+R = glob.glob(os.environ.get('BIBLEATLAS_REPO', '.') + '/data/raw/STEPBible-Data@*')[0]
 T, X = collections.defaultdict(list), {}
 def load():
     for f in glob.glob(R + '/Morphology codes/*.txt'):
