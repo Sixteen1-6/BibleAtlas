@@ -12,20 +12,20 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/ho
 import { useSignalEffect } from '@preact/signals';
 import { type Atlas, chapterName, label, linkCount, locate, rangeLabel, shortName } from '../../data/atlas';
 import { passageAt, passages } from '../../data/layers';
-import { readChapters } from '../../data/reading';
+import { forgetRead, readChapters } from '../../data/reading';
 import { getVerse, isVerseLoaded } from '../../data/text';
 import { tourRoad } from '../../data/tours';
 import { atLeast } from '../../depth';
 import { ArcField, edgeInstances } from '../../gl/arcs';
 import { UPRIGHT_BASELINE, clampView, toScreen, uprightArc, verseX } from '../../gl/layout';
 import * as S from '../../state';
-import { COLOR_MODES, KIND_COLOR, LEVELS, roadGold, useSize, verseEdges } from '../AtlasMap';
+import { COLOR_MODES, KIND_COLOR, LEVELS, Legend, roadGold, useSize, verseEdges } from '../AtlasMap';
 import { ARC, GENRE, SPECTRUM } from '../colors';
 import { NOT_LOADED, OMITTED } from '../common';
 import { links } from '../Connections';
 import { type LinkKind, kindLinks } from '../mapKinds';
 import { DOWNWARD, TUNE, UP } from './icons';
-import { follow, lit } from './state';
+import { follow, lit, showLit } from './state';
 
 interface Stop {
   v: number;
@@ -43,6 +43,8 @@ interface Shown {
   from: number | null;
   /** A road's or tour's verses, joined in order. */
   road: boolean;
+  /** With a verse open and something else lit, the button to the other of the two. */
+  other: string | null;
 }
 
 const KIND_WORDS: Record<LinkKind, string> = { fulfil: 'Prophecy and fulfilment', quote: 'Quotation', echo: 'Echo', parallel: 'Told again' };
@@ -72,8 +74,13 @@ function chapterStops(a: Atlas): Stop[] {
 
 function shownNow(a: Atlas): Shown {
   const one = (v: number): Stop => ({ v, span: 1 });
+  const v = S.selected.value;
+  const m = S.marks.value;
+  const g = S.groupEdges.value;
   const p = S.path.value ?? tourRoad.value;
-  if (p) {
+  const onLit = v === null || showLit.value;
+  const back = v === null ? null : label(a, v, true);
+  if (p && onLit) {
     const tour = 'tour' in p;
     const last = p.verses[p.verses.length - 1];
     return {
@@ -83,10 +90,10 @@ function shownNow(a: Atlas): Shown {
       stops: Array.from(p.verses, one),
       from: null,
       road: true,
+      other: back,
     };
   }
-  const v = S.selected.value;
-  if (v !== null) {
+  if (v !== null && !(onLit && (m || g))) {
     const list = links(a, v)
       .filter((l) => l.votes > 0)
       .sort((x, y) => x.v - y.v);
@@ -97,10 +104,9 @@ function shownNow(a: Atlas): Shown {
       stops: list,
       from: v,
       road: false,
+      other: S.path.value ? 'The path' : p ? 'The tour' : m || g ? 'What is lit' : null,
     };
   }
-  const m = S.marks.value;
-  const g = S.groupEdges.value;
   if (m || g) {
     let verses = m ? Array.from(m.verses) : [];
     if (g && (g.color || !m)) {
@@ -112,10 +118,11 @@ function shownNow(a: Atlas): Shown {
     verses.sort((x, y) => x - y);
     const theme = a.themes.find((t) => t.id === S.theme.value);
     const root = /^root:(\d+)$/.exec(m?.label ?? '')?.[1];
-    const title = theme ? theme.name : root ? a.lemmas.gloss[Number(root)].replace(/`/g, '') : 'Lit on the map';
-    return { key: `g${title}${verses.length}`, title, sub: `${verses.length.toLocaleString()} verses, from first to last.`, stops: verses.map(one), from: null, road: false };
+    const said = m && !/^[a-z]+:/.test(m.label) ? m.label : null;
+    const title = theme && m?.label === `theme:${theme.id}` ? theme.name : root ? a.lemmas.gloss[Number(root)].replace(/`/g, '') : (said ?? theme?.name ?? 'Lit on the map');
+    return { key: `g${title}${verses.length}`, title, sub: `${verses.length.toLocaleString()} verses, from first to last.`, stops: verses.map(one), from: null, road: false, other: back };
   }
-  return { key: 'all', title: 'The whole Bible', sub: `Every link, from Genesis to Revelation. Slide to see each chapter.${pinch()}`, stops: chapterStops(a), from: null, road: false };
+  return { key: 'all', title: 'The whole Bible', sub: `Every link, from Genesis to Revelation. Slide to see each chapter.${pinch()}`, stops: chapterStops(a), from: null, road: false, other: null };
 }
 
 /** Where the spectrum stands at a place in the Bible (as the shader mixes it). */
@@ -183,7 +190,6 @@ export function LinksMap({ a }: { a: Atlas }) {
   const words = useWords(a, here);
   const [tune, setTune] = useState(false);
 
-  const box = useRef<HTMLDivElement>(null);
   const sky = useRef<HTMLDivElement>(null);
   const run = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -241,11 +247,24 @@ export function LinksMap({ a }: { a: Atlas }) {
     f.setRun(band.top, band.len);
     f.request(true);
   }, [w, h, band, gen]);
-  useSignalEffect(() => field.current?.setView(S.view.value));
-  useSignalEffect(() => field.current?.setOptions({ minVotes: S.minVotes.value, colorMode: S.arcColor.value }));
+  // The signals are read first: the field may not be there yet.
+  useSignalEffect(() => {
+    const now = S.view.value;
+    field.current?.setView(now);
+  });
+  useSignalEffect(() => {
+    const now = { minVotes: S.minVotes.value, colorMode: S.arcColor.value };
+    field.current?.setOptions(now);
+  });
+  // Close on some other stretch of the Bible: something new is seen whole.
+  useEffect(() => {
+    const now = S.view.peek();
+    const seen = (v: number) => xs[v] >= now.offset && xs[v] <= now.offset + 1 / now.scale;
+    if (now.scale > 1.01 && !(shown.from !== null && seen(shown.from)) && !(here && seen(here.v))) S.view.value = { scale: 1, offset: 0 };
+  }, [shown.key]);
 
   // What is drawn bright: as on the wide map, or the lit chapter's verse on the whole map.
-  const p = S.path.value ?? tourRoad.value;
+  const p = shown.road ? (S.path.value ?? tourRoad.value) : null;
   const group = S.groupEdges.value;
   const lone = shown.key === 'all' && lit.value.key === 'all' ? here?.v : undefined;
   useEffect(() => {
@@ -352,6 +371,16 @@ export function LinksMap({ a }: { a: Atlas }) {
     },
   };
 
+  /** Put out what is lit. An open verse stays open, and its own links show. */
+  const clear = () => {
+    if (S.selected.peek() === null) return S.clearAll();
+    showLit.value = false;
+    S.path.value = null;
+    S.marks.value = null;
+    S.groupEdges.value = null;
+    S.theme.value = null;
+  };
+
   // ------------------------------------------------------------ the drawing over the sky
 
   const foot = band.top + band.len;
@@ -373,13 +402,16 @@ export function LinksMap({ a }: { a: Atlas }) {
   const tagW = tag.length * 7.4 + 18;
   // The open verse's name and the lit link's stay apart where the two are close.
   const near2 = shown.from !== null && Math.abs(hereY - fromY) < 26;
-  const tagY = near2 ? fromY + (hereY >= fromY ? 27 : -27) : hereY;
+  const tagY = near2 ? fromY + (hereY >= fromY || fromY - 27 < band.top ? 27 : -27) : hereY;
+
+  // Only links with at least one net vote are ever drawn (ui/AtlasMap.tsx).
+  const drawable = a.meta.counts.crossReferencesPositive ?? a.xDst.length;
 
   const l = here && locate(a, here.v);
   const chapter = l ? `${chapterName(a.books[l.book])} ${l.chapter}` : '';
 
   return (
-    <div class="ph-map" ref={box}>
+    <div class="ph-map">
       <div class="ph-sky" ref={sky}>
         <canvas key={gen} class="arcs" ref={canvas} role="img" aria-label="The links on a map of the whole Bible, Genesis at the top and Revelation at the bottom" />
         <svg class="ph-over" width={w} height={h} aria-hidden="true">
@@ -408,7 +440,7 @@ export function LinksMap({ a }: { a: Atlas }) {
           {[...unseen].map((u) => (
             <path key={`l${u}`} class="ph-kind echo" d={bend(fromY, y(u))} stroke={ARC.lamp} opacity={0.7} />
           ))}
-          {S.path.value &&
+          {p && !('tour' in p) &&
             stops.slice(1).map((s, i) => <path key={`p${s.v}`} class="ph-road" d={bend(y(stops[i].v), y(s.v))} stroke={gold} opacity={i === at - 1 || i === at ? 1 : 0.55} />)}
           {here && shown.from !== null && <path class="ph-lit" d={bend(fromY, hereY)} stroke={lamp} />}
           {shown.from !== null && inside(fromY) && (
@@ -442,8 +474,8 @@ export function LinksMap({ a }: { a: Atlas }) {
               List
             </button>
           )}
-          {S.anythingLit.value && shown.from === null && (
-            <button type="button" class="ph-chip" onClick={() => S.clearAll()}>
+          {S.anythingLit.value && shown.from === null && !(p && 'tour' in p) && (
+            <button type="button" class="ph-chip" onClick={clear}>
               Clear
             </button>
           )}
@@ -471,15 +503,36 @@ export function LinksMap({ a }: { a: Atlas }) {
                 ))}
               </div>
             )}
+            {atLeast('deep') && <Legend a={a} mode={S.arcColor.value} />}
+            <p class="ph-counts">
+              {S.visibleEdges.value.toLocaleString()} of {drawable.toLocaleString()} links shown
+              {atLeast('deep') && a.xDst.length > drawable && `, ${(a.xDst.length - drawable).toLocaleString()} voted down`}
+              {read.length > 0 && (
+                <>
+                  {' · '}
+                  {read.length.toLocaleString()} {read.length === 1 ? 'chapter' : 'chapters'} read{' '}
+                  <button type="button" onClick={() => confirm('Forget the chapters you have read in this browser?') && forgetRead()}>
+                    Forget
+                  </button>
+                </>
+              )}
+            </p>
           </div>
         )}
       </header>
       <div class="ph-run" ref={run} {...onMap}>
-        {view.scale > 1.01 && (
-          <button type="button" class="ph-chip ph-reset" onPointerDown={(e) => e.stopPropagation()} onClick={() => (S.view.value = { scale: 1, offset: 0 })}>
-            Whole Bible
-          </button>
-        )}
+        <span class="ph-chips" onPointerDown={(e) => e.stopPropagation()}>
+          {shown.other && (
+            <button type="button" class="ph-chip" onClick={() => (showLit.value = !showLit.peek())}>
+              {shown.other}
+            </button>
+          )}
+          {view.scale > 1.01 && (
+            <button type="button" class="ph-chip" onClick={() => (S.view.value = { scale: 1, offset: 0 })}>
+              Whole Bible
+            </button>
+          )}
+        </span>
         {error && (
           <p class="ph-error" role="alert">
             The map could not start.{' '}

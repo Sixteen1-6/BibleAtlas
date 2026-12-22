@@ -26,7 +26,7 @@ import { type AnyExtra, EXTRAS, extraById } from './registry';
 import { Peek } from './Peek';
 import { Shell } from './Sheet';
 import { peek, peeks, places, unpeek } from './peek';
-import { PAGES } from '../phone/state';
+import { PAGES, lend } from '../phone/state';
 import type { ChapterRef, NoteLine, VerseLink, VerseRef } from './types';
 
 /** Chapter lines shown before "and N more". */
@@ -412,7 +412,7 @@ function PanelHost({ a }: { a: Atlas }) {
     if (!x) return closeExtra('dismiss');
     // A shared link opens as deep as the panel it points at; a reader who
     // switches to a lighter level sees the panel go with its note.
-    if (!visible) return o.fromLink ? deepen(x.level ?? 'simple') : closeExtra('dismiss');
+    if (!visible) return !o.fromLink ? closeExtra('dismiss') : S.phone.peek() && PAGES.has(o.id) ? lend(x.level ?? 'simple') : deepen(x.level ?? 'simple');
     ensureData(x, a);
     if (s?.state === 'failed' || (ready && !applies)) closeExtra('dismiss');
   }, [o, x, visible, s, ready, applies, a]);

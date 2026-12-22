@@ -23,7 +23,7 @@ import { Bar } from './Bar';
 import { LinksMap } from './LinksMap';
 import { BackPill, Picker, ReadHead, useSwipe } from './Read';
 import { CLOSE, RIGHT } from './icons';
-import { openTab, pickerOpen, screen } from './state';
+import { newlyLit, openLit, openTab, pickerOpen, screen, trail } from './state';
 
 export interface PhoneProps {
   a: Atlas;
@@ -52,7 +52,7 @@ function VerseWords({ a, v }: { a: Atlas; v: number }) {
         {row[1].map((w, i) =>
           w[5] & FLAG.otherEditions ? null : (
             <li key={i}>
-              <button type="button" disabled={w[3] < 0} data-lr={w[3] >= 0 ? w[3] : undefined} onClick={() => S.openRoot(w[3], v, i)}>
+              <button type="button" disabled={w[3] < 0} data-lr={w[3] >= 0 ? w[3] : undefined} onClick={() => S.step(() => S.openRoot(w[3], v, i))}>
                 <span class={`ph-o ${hebrew ? 'he' : 'gr'}`} lang={hebrew ? 'hbo' : 'grc'}>
                   {w[0]}
                 </span>
@@ -75,7 +75,7 @@ function Study({ a, tab, tabs, panel }: Omit<PhoneProps, 'options'>) {
   const words = tab === 'word' && S.study.value === null && v !== null;
   const row = tabs.filter(([id]) => id !== 'connections' && id !== 'word');
   // What the panels light on the map is a tap away, as the map is not in sight here.
-  const onMap = tab !== 'connections' && (S.path.value !== null || S.groupEdges.value !== null || S.marks.value !== null);
+  const onMap = S.path.value !== null || S.groupEdges.value !== null || S.marks.value !== null;
   return (
     <>
       <aside class="study">
@@ -98,22 +98,14 @@ function Study({ a, tab, tabs, panel }: Omit<PhoneProps, 'options'>) {
           </div>
         )}
         {tab === 'word' && !words && v !== null && (
-          <button type="button" class="ph-allwords" onClick={() => (S.study.value = null)}>
+          <button type="button" class="ph-allwords" onClick={() => S.stepBack((h) => h.get('tab') === 'word' && !h.has('w'), () => (S.study.value = null))}>
             ‹ All the words of {label(a, v)}
           </button>
         )}
         {words ? <VerseWords a={a} v={v} /> : panel}
       </aside>
       {onMap && (
-        <button
-          type="button"
-          class="ph-pill"
-          onClick={() => {
-            // The open verse's own links would show instead of what was lit.
-            if (S.path.peek() === null) S.selected.value = null;
-            openTab('connections');
-          }}
-        >
+        <button type="button" class="ph-pill" onClick={openLit}>
           See it on the map
         </button>
       )}
@@ -172,7 +164,6 @@ export function Phone({ a, tab, tabs, panel, options }: PhoneProps) {
   const wheel = S.mapMode.value === 'wheel' && atLeast('study');
   const map = tab === 'connections' && S.linksView.value === 'map';
   const swipe = useSwipe(a);
-  const over = useRef<HTMLDivElement>(null);
 
   // Opening the text puts the screen over it away, and coming back finds the map afresh.
   useEffect(() => {
@@ -186,9 +177,14 @@ export function Phone({ a, tab, tabs, panel, options }: PhoneProps) {
           <ReadHead a={a} />
           <Reader a={a} />
           <BackPill a={a} />
+          {reading && newlyLit.value && trail.value === null && (
+            <button type="button" class="ph-pill" onClick={openLit}>
+              See it on the map
+            </button>
+          )}
         </div>
         {!reading && (
-          <div class="ph-screen" ref={over} data-sky={map}>
+          <div class="ph-screen" data-sky={map}>
             {!map ? (
               <Study a={a} tab={tab} tabs={tabs} panel={panel} />
             ) : wheel ? (
@@ -205,8 +201,8 @@ export function Phone({ a, tab, tabs, panel, options }: PhoneProps) {
             )}
           </div>
         )}
-        <OwnAudioHost a={a} />
       </div>
+      <OwnAudioHost a={a} />
       <Bar a={a} />
       {S.viewMenu.value && <Menu tabs={tabs} options={options} />}
       {pickerOpen.value && <Picker a={a} />}

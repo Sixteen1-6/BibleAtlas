@@ -209,6 +209,14 @@ export function WordSky({ a, root, verse }: { a: Atlas; root: number; verse?: nu
   const limit = Math.min(rows.length, shown?.key === key ? shown.n : FIRST);
   const next = limit < SECOND ? Math.min(rows.length, SECOND) : rows.length;
   const where = label(a, verse);
+  // A phone's map is a screen of its own (ui/phone): the echoes are lit on it, not drawn over it.
+  const phone = S.phone.value;
+  const name = `Echoes of ${where}`;
+  const marked = phone && S.marks.value?.label === name;
+  const light = () => {
+    S.groupEdges.value = null;
+    S.marks.value = marked ? null : { verses: Uint32Array.from([verse, ...found.sky.echoes]).sort(), label: name };
+  };
 
   return (
     <section class="ws-echoes" ref={section} aria-labelledby={`ws-h-${root}`}>
@@ -236,8 +244,8 @@ export function WordSky({ a, root, verse }: { a: Atlas; root: number; verse?: nu
           </button>
         )}
         {deep && (
-          <button class="btn more ws-draw" aria-pressed={on} aria-disabled={!canDraw} onClick={() => canDraw && setDrawFor(on ? null : key)}>
-            {!canDraw ? 'Switch the map to Arcs to draw echoes' : on ? 'Hide echoes on the map' : 'Draw these echoes on the map'}
+          <button class="btn more ws-draw" aria-pressed={on || marked} aria-disabled={!canDraw && !phone} onClick={() => (phone ? light() : canDraw && setDrawFor(on ? null : key))}>
+            {!canDraw && !phone ? 'Switch the map to Arcs to draw echoes' : on || marked ? 'Hide echoes on the map' : 'Draw these echoes on the map'}
           </button>
         )}
       </div>

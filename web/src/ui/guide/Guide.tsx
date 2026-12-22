@@ -14,6 +14,7 @@
 import { createPortal } from 'preact';
 import { useId, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Atlas } from '../../data/atlas';
+import * as S from '../../state';
 import { type Stage, openStage } from './scene';
 import { type Part, type Stop, buildParts } from './stops';
 
@@ -165,7 +166,9 @@ const CLOSE = (
 );
 
 export function Guide({ a, onClose }: { a: Atlas; onClose: () => void }) {
-  const parts = useMemo(buildParts, []);
+  // The two layouts have stops of their own.
+  const phone = S.phone.value;
+  const parts = useMemo(buildParts, [phone]);
   const all = useMemo<Place[]>(() => parts.flatMap((part) => part.stops.map((stop, k) => ({ part, stop, k }))), [parts]);
   /** The stop on screen, or the welcome, or the list of parts. */
   const [at, setAt] = useState<number | 'hello' | 'parts'>('hello');
@@ -183,7 +186,18 @@ export function Guide({ a, onClose }: { a: Atlas; onClose: () => void }) {
   const stage = useRef<Stage | null>(null);
   const id = useId();
 
-  const here = typeof at === 'number' ? all[at] : null;
+  // The screen was turned and the layout changed: the same stop, as the other layout has it.
+  const kept = useRef({ all, id: '' });
+  if (kept.current.all !== all) {
+    const was = kept.current.id;
+    kept.current.all = all;
+    if (typeof at === 'number') {
+      const same = all.findIndex((p) => p.stop.id === was);
+      setAt(same >= 0 ? same : Math.min(at, all.length - 1));
+    }
+  }
+  const here = typeof at === 'number' ? (all[at] ?? null) : null;
+  if (here) kept.current.id = here.stop.id;
   const last = at === all.length - 1;
   /** The end of the first part, where a newcomer may well stop. */
   const pause = here !== null && here.part === parts[0] && here.k === here.part.stops.length - 1;
@@ -289,7 +303,7 @@ export function Guide({ a, onClose }: { a: Atlas; onClose: () => void }) {
       window.clearInterval(timer);
       window.removeEventListener('resize', look);
     };
-  }, [at]);
+  }, [at, phone]);
 
   const onEnter = (e: KeyboardEvent) => {
     if (e.key !== 'Enter' || (e.target as HTMLElement)?.closest?.('button, a') || at === 'parts') return;
@@ -333,7 +347,7 @@ export function Guide({ a, onClose }: { a: Atlas; onClose: () => void }) {
         </h2>
         {at === 'hello' && (
           <p id={`${id}-b`} class="gd-body">
-            The Bible often points to itself: one passage quotes, echoes or answers another. This map draws each of those links as an arc. The basics take a minute, and you can go
+            The Bible often points to itself: one passage quotes, echoes or answers another. {phone ? 'Bible Atlas' : 'This map'} draws each of those links as an arc. The basics take a minute, and you can go
             on from there to see everything the app can do.
           </p>
         )}

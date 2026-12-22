@@ -4,7 +4,7 @@
 
 .app.ph {
   --bar: calc(62px + env(safe-area-inset-bottom, 0px));
-  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr) auto auto;
   overflow: clip;
 }
 .ph-stage {
@@ -12,7 +12,7 @@
   overflow: clip;
   min-height: 0;
   display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr);
 }
 .ph-read,
 .ph-screen {
@@ -24,16 +24,19 @@
   position: relative;
 }
 .ph-read[data-under='true'],
-.ph-read[data-under='true'] .depthhint {
+.ph-read[data-under='true'] .depthhint,
+.ph-stage[inert] .depthhint {
   visibility: hidden;
 }
 .ph-screen {
   z-index: 1;
   background: var(--surface);
 }
-.ph-stage .oa-bar {
+.app.ph > .oa-bar {
   grid-row: 2;
-  z-index: 2;
+}
+.app.ph > .ph-bar {
+  grid-row: 3;
 }
 
 /* ------------------------------------------------------------ the bar */
@@ -48,7 +51,6 @@
   background: var(--surface);
   border-top: 1px solid var(--line);
   position: relative;
-  z-index: 20;
 }
 .ph-item {
   flex: 1 1 0;
@@ -410,10 +412,34 @@
   z-index: 1;
   min-height: 0;
 }
-.ph-reset {
+.ph-chips {
   position: absolute;
   right: 14px;
   top: 0;
+  display: grid;
+  justify-items: end;
+  gap: 8px;
+}
+.ph-counts {
+  flex-basis: 100%;
+}
+.ph-maphead .ph-counts {
+  margin: 0;
+  font-size: 13px;
+}
+.ph-counts button {
+  padding: 6px 4px;
+  border: 0;
+  background: none;
+  color: var(--lamp);
+  font: inherit;
+  text-decoration: underline;
+}
+.ph-tunes .legend {
+  flex-basis: 100%;
+  gap: 4px 10px;
+  font-size: 12px;
+  color: #b9c0dc;
 }
 .ph-error {
   position: absolute;
@@ -932,4 +958,11 @@
   .xt-page {
     inset: 0 0 calc(50px + env(safe-area-inset-bottom, 0px));
   }
+}
+/* The player's bar stays in reach under these screens. */
+.app.ph > .oa-bar {
+  height: 58px;
+}
+body:has(.app.ph > .oa-bar) .xt-page {
+  bottom: calc(120px + env(safe-area-inset-bottom, 0px));
 }

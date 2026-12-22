@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 06:47 UTC, against `main` at `2707a67` (the merge of #219, cited hand-off 49), with #220, #221 and #222 (cited hand-off 50, cited hand-off 51 and definitions for 14 figures) open and this PR built on them. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 18:20 UTC, against `main` at `49e9ce7` (the merge of #224, the clear sky page), with this PR (the phone layout) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for a second writer for two frame notes (from layers-frames-second-writer), or a
-#   later merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #222
+#   expect the merge of the phone layout PR (from claude/project-thread-gc6ge9), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, 49e9ce7 (#224, the sky page's panels and
+#   67 stories), the merge of #223 (a second writer for two frame notes) and the merges of #222
 #   (definitions for 14 figures, from layers-figure-definitions), #221 (cited hand-off 51, from layers-figures-h51)
 #   and #220 (cited hand-off 50, from layers-figures-h50), 2707a67 (the merge of #219, cited hand-off 49), dea227e
 #   (#218, cited hand-off 48), 40be549 (#217, cited hand-off 47), 33df1d6 (#216, cited hand-off 46), 948f1f1 (#215,
@@ -52,7 +53,8 @@ gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id that PR's Pages run prints (a local build of layers-frames-second-writer with
+#   expect the id the Pages run of #224 printed (a build of 49e9ce7 in a cloud container gave "8c9c5321edcd"); the
+#   phone layout changes no data. Before it, the id #223's Pages run printed (a local build of layers-frames-second-writer with
 #   layers-figure-definitions on 2707a67 gave "ca2dcddaf58d", "15808 checks passed"); before it, the ids the Pages
 #   runs of #222, #221, #220, #219, #218, #217, #216, #215, #214, #213, #212, #211, #202, #210, #209, #208, #207,
 #   #206, #205, #204, #203, #201, #200, #199, #198, #197, #196, #195, #194, #193, #192, #191, #186, #190, #189,
@@ -85,7 +87,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (a second writer for two frame notes, `ca2dcddaf58d` by a local build of `layers-frames-second-writer` with `layers-figure-definitions` on `2707a67`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (#224, the 67 stories, `8c9c5321edcd` by a build of `49e9ce7`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -107,6 +109,14 @@ Terms used throughout:
 - **Ask** means "Ask the Bible".
 
 ## 0. State on 2026-12-22
+
+**The phone version is laid out like the iPhone app (from `claude/project-thread-gc6ge9`, after #224).** Shubhanshu, 2026-12-22: "could the mobile version of th website be done like the app?" On a screen 900 pixels wide or narrower the site now shows one thing at a time over a bar at the foot. The wide layout is unchanged. Site code only, so the build id stays the one #224 made.
+- **Where it is.** `web/src/ui/phone/`: `Phone.tsx` (the layout), `Bar.tsx`, `Read.tsx`, `LinksMap.tsx`, `Cards.tsx` (the writers' cards), `state.ts` and `phone.css`. `App.tsx` draws `Phone` in place of its wide layout when `S.phone` is true, and hands it the same controls and panels, so a new tab, setting or extra shows in both without more work.
+- **The bar.** With a verse open: Read, Links, Places (only when the verse names one), Writers, Words. With none: the chapters on either side, Map, Themes. Everything else is behind the "..." button.
+- **The links map stands upright**, Genesis at the top, in the wide map's colours (`ArcField` takes `upright`). A thumb on the round pad or on the map lights one link at a time, and the card reads it. What is lit from elsewhere (a theme, a person's verses, a path, a tour) shows on the same map, with a button between it and the open verse's own links.
+- **Levels are lent.** Words needs Study and Writers needs Deep. The bar opens them from any level, and the level goes back to the reader's own when that screen closes (`lend` in `state.ts`). The commentary notice still comes first.
+- **Addresses.** `pane=study`, `list` or `read` says which screen a phone has open. Links without it work as before. Opening a screen over the text is a history entry, so a phone's Back returns to the text.
+- **Checks to repeat after a change here:** 390x844, 375x667, 320x568 and 844x390, light and dark, and the wide layout at 1440x900. "Show me around" has its phone wording in `ON_PHONE` in `web/src/ui/guide/stops.ts`.
 
 **A clear sky page, and 67 stories to fly (from `claude/project-thread-v8jkvh`, after #223).** Shubhanshu, 2026-12-22: "ib thin the right side is cltuuter ing it no? should it look cleaner and those settgisn of showw should be more hiidden nd is there more storeis to fly thoguh or no?" On /sky/ the long list at the right is now two buttons. "Stories" opens a panel with three kinds (Whole Bible, Lives, Journeys); "Show" holds the kinds of light and the parts of the Bible. Both start closed and close once a story or a star is chosen. The stories went from 11 to 67:
 - **The guided tours are fuller, and there is a sixth.** Shubhanshu on the Lamb: "ib thohgt there was more for the story no?" It has 34 verses (was 9), from Genesis 4:4 to Revelation 22:3; the other four have 25 to 34 (were 8 to 12). "The Day of Atonement and the scapegoat" is new, after "what about the scapegoat part". They are in `config/tours.json`, so the main site's guided tours have them too. A tour may now have 36 steps (was 16); the cross-reference rule is unchanged. Barabbas (Matthew 27:17-26), whom Shubhanshu asked about, passes that rule through Isaiah 53 and 1 Peter 3:18. No cross-reference joins the goats of Leviticus 16 to him, and nothing on the page says he is one of them.

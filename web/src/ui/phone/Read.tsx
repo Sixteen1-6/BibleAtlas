@@ -48,7 +48,7 @@ export function BackPill({ a }: { a: Atlas }) {
   if (!t || screen.value !== 'read') return null;
   return (
     <button type="button" class="ph-pill" onClick={goBack}>
-      ‹ Back to {label(a, t.from)}
+      ‹ Back to {t.from === null ? 'the map' : label(a, t.from)}
     </button>
   );
 }
@@ -95,6 +95,18 @@ export function Picker({ a }: { a: Atlas }) {
     return () => d.close();
   }, []);
   const chosen = book === null ? null : a.books[book];
+  // Each list opens at the place the reader is, or at its top, and keeps the focus.
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    const d = box.current!;
+    d.querySelector('.ph-sheetbody')!.scrollTop = 0;
+    d.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest' });
+    d.querySelector<HTMLElement>('.ph-back, [aria-current]')?.focus({ preventScroll: true });
+  }, [book]);
   return (
     <dialog
       class="ph-sheet ph-picker"

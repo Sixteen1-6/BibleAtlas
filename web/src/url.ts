@@ -7,10 +7,11 @@
 
 import { effect } from '@preact/signals';
 import { type Atlas, locate, verseIndex } from './data/atlas';
-import { TAB_DEPTH, deepen } from './depth';
+import { type Depth, TAB_DEPTH, atLeast, deepen, depth } from './depth';
 import * as S from './state';
 import { extraFromHash, extraToHash } from './ui/extras/open';
 import { askFromHash, askToHash } from './ui/ask/ask';
+import { borrowed, ownLevel, screen } from './ui/phone/state';
 import { chosenRoad, pickLinkedRoad } from './ui/Roads';
 
 function osis(a: Atlas, v: number): string {
@@ -27,10 +28,14 @@ export function fromOsis(a: Atlas, s: string): number | null {
   return verseIndex(a, book, ch, vs);
 }
 
-export function restoreFromHash(a: Atlas): void {
+/** Returns the reader's own level, which the address may have deepened. */
+export function restoreFromHash(a: Atlas): Depth {
   const h = new URLSearchParams(location.hash.slice(1));
+  const own = ownLevel();
+  // A phone's address with the text open: a word or a theme it still names is under it, and asks for no level.
+  const text = S.phone.peek() && h.get('pane') === 'read';
+  const pane = h.get('pane');
   if (S.phone.peek()) {
-    const pane = h.get('pane');
     S.mobilePane.value = pane === 'study' || pane === 'list' ? 'study' : 'read';
     S.linksView.value = pane === 'list' ? 'list' : 'map';
   }
@@ -53,18 +58,18 @@ export function restoreFromHash(a: Atlas): void {
       const wp = Number(h.get('wp'));
       const pos = verse !== undefined && Number.isInteger(wp) && wp >= 0 && h.has('wp') ? wp : undefined;
       S.study.value = { root, verse, pos };
-      deepen('study');
+      if (!text) deepen('study');
     }
-  }
+  } else if (S.phone.peek() && h.get('tab') === 'word') S.study.value = null; // the list of the verse's words
   const t = h.get('t');
   const th = t ? a.themes.find((x) => x.id === t) : undefined;
   if (th) {
     S.theme.value = th.id;
     // A broad word's theme shows from Study on, as it does everywhere else.
-    if (th.level === 'study') deepen('study');
+    if (th.level === 'study' && !text) deepen('study');
   }
   const tab = h.get('tab') as S.Tab | null;
-  if (tab && tab in TAB_DEPTH) {
+  if (tab && tab in TAB_DEPTH && !(text && !atLeast(TAB_DEPTH[tab]))) {
     S.tab.value = tab;
     // A shared link opens as deep as the view it points at; the Sources
     // shelf opens at any level.
@@ -75,6 +80,13 @@ export function restoreFromHash(a: Atlas): void {
   if (h.has('p')) pickLinkedRoad(Number(h.get('road')));
   extraFromHash(h);
   askFromHash(h);
+  borrowForWords(own);
+  return own;
+}
+
+/** On a phone the words borrow their level for as long as they are open. */
+export function borrowForWords(own: Depth): void {
+  if (S.phone.peek() && screen.peek() === 'words' && depth.peek() !== own) borrowed(own, depth.peek());
 }
 
 const SHELF_ID = /^[a-z0-9-]{1,64}$/;

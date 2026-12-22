@@ -213,6 +213,8 @@ export function openSources(work?: string | null, term?: string | null): void {
 
 /** Set while `step` runs. */
 let stepping = false;
+/** Set while a phone's screen takes the place of an extra's panel, which had added an entry. */
+let reusing = false;
 /** The history entries steps added, the latest last: the address each was
  * taken from, and the one it made. */
 const steps: { from: string; to: string }[] = [];
@@ -224,6 +226,17 @@ export function step(change: () => void): void {
     batch(change);
   } finally {
     stepping = false;
+  }
+}
+
+/** Make a change in the current history entry, which something that has just
+ * closed had added, as the step that Back can undo. */
+export function stepInPlace(change: () => void): void {
+  reusing = true;
+  try {
+    batch(change);
+  } finally {
+    reusing = false;
   }
 }
 
@@ -240,6 +253,10 @@ export function writeAddress(next: string): void {
     return;
   }
   steps.push({ from: location.hash, to: next });
+  if (reusing) {
+    history.replaceState(history.state, '', next);
+    return;
+  }
   history.pushState(history.state, '', next);
 }
 

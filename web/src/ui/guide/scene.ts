@@ -21,6 +21,7 @@ import { askOpen, closeAsk } from '../ask/ask';
 import { accepted } from '../commentary/state';
 import { closeExtra, openPanel } from '../extras/open';
 import { extraById } from '../extras/registry';
+import { showLit } from '../phone/state';
 import { lightTheme } from '../ThemeThread';
 
 export interface Scene {
@@ -147,6 +148,7 @@ export function openStage(a: Atlas): Stage {
       S.shelfRead.value = null;
       S.mobilePane.value = s.pane ?? 'read';
       S.linksView.value = s.list ? 'list' : 'map';
+      showLit.value = false;
       if (s.zoom && v !== null) {
         const scale = s.zoom;
         S.view.value = { scale, offset: Math.min(Math.max(0, v / a.n - 0.5 / scale), 1 - 1 / scale) };

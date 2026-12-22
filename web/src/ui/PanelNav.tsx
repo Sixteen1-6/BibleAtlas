@@ -91,7 +91,7 @@ function go(step: -1 | 1): void {
   if (!h.has('v')) S.selected.value = null;
   if (!h.has('tab')) S.tab.value = 'connections';
   // On a phone the panel is a screen of its own, and stays open.
-  history.replaceState(history.state, '', `#${list[to]}${S.phone.peek() ? '&pane=study' : ''}`);
+  history.replaceState(history.state, '', `#${list[to]}${S.phone.peek() ? `&pane=${S.linksView.peek() === 'list' && (h.get('tab') ?? 'connections') === 'connections' ? 'list' : 'study'}` : ''}`);
   window.dispatchEvent(new HashChangeEvent('hashchange'));
 }
 

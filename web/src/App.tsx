@@ -3,12 +3,13 @@ import { useEffect, useState } from 'preact/hooks';
 import { type Atlas, DATA_BASE, loadAtlas, needEnglish, needRoots } from './data/atlas';
 import { loadLayers } from './data/layers';
 import { ESV_ENABLED } from './data/esv';
-import { TAB_DEPTH, atLeast } from './depth';
+import { type Depth, TAB_DEPTH, atLeast } from './depth';
 import { Engine } from './engine/client';
 import * as S from './state';
-import { fromOsis, opensStudy, pathFromHash, restoreFromHash, syncHash } from './url';
+import { borrowForWords, fromOsis, opensStudy, pathFromHash, restoreFromHash, syncHash } from './url';
 import { AtlasMap } from './ui/AtlasMap';
 import { Phone } from './ui/phone/Phone';
+import { openRead } from './ui/phone/state';
 import { Connections } from './ui/Connections';
 import { DepthControl } from './ui/Depth';
 import { Hubs, Paths, Themes } from './ui/Explore';
@@ -138,10 +139,20 @@ async function bringTheRest(atlas: Atlas): Promise<void> {
   setTimeout(() => needEnglish(atlas).catch(() => {}), 1000);
 }
 
-/** After restoreFromHash: light a linked theme's thread, find a linked path,
- *  and on a phone open the Explore pane when the link points at a study view. */
-async function followLink(atlas: Atlas, eng: Engine, p: [number, number] | null, linked: boolean): Promise<void> {
+/** Whether a phone opens the address's study view over the text. Asked before
+ *  the address is written again, which says which screen is open. */
+function opensOver(): boolean {
   const h = new URLSearchParams(location.hash.slice(1));
+  return !h.has('pane') && opensStudy(h);
+}
+
+/** After restoreFromHash: light a linked theme's thread, find a linked path,
+ *  and on a phone (`over`) open the study view the link points at. */
+async function followLink(atlas: Atlas, eng: Engine, p: [number, number] | null, over: boolean, own: Depth): Promise<void> {
+  if (over) {
+    S.mobilePane.value = 'study';
+    borrowForWords(own);
+  }
   const t = S.theme.value;
   if (t) await lightTheme(atlas, t, 'thread', { keepSelection: true });
   if (p) {
@@ -153,7 +164,6 @@ async function followLink(atlas: Atlas, eng: Engine, p: [number, number] | null,
       console.warn('Could not restore the linked path', e);
     }
   }
-  if (linked && !h.has('pane') && opensStudy(h)) S.mobilePane.value = 'study';
 }
 
 export function App() {
@@ -173,7 +183,7 @@ export function App() {
         S.engine.value = eng;
         // Read everything from the link before the address bar starts syncing.
         const linked = location.hash.length > 1;
-        restoreFromHash(atlas);
+        const own = restoreFromHash(atlas);
         if (!linked && S.welcome.value === 'show') {
           const first = fromOsis(atlas, FIRST_VERSE);
           if (first !== null) {
@@ -184,14 +194,16 @@ export function App() {
         }
         void bringTheRest(atlas);
         const p = pathFromHash(atlas);
+        const over = opensOver();
         stop = syncHash(atlas);
-        await followLink(atlas, eng, p, linked);
+        await followLink(atlas, eng, p, over, own);
         startPanelNav();
         // A link pasted into the same tab only changes the hash; follow it.
         window.addEventListener('hashchange', () => {
           const target = pathFromHash(atlas);
-          restoreFromHash(atlas);
-          void followLink(atlas, eng, target, true);
+          const over = opensOver();
+          const own = restoreFromHash(atlas);
+          void followLink(atlas, eng, target, over, own);
         });
       })
       .catch((e: Error) => setError(e.message));
@@ -239,6 +251,8 @@ export function App() {
         S.viewMenu.value = false;
       } else if (e.key === 'Escape' && S.panelWide.value && !S.paletteOpen.value) {
         S.panelWide.value = false;
+      } else if (e.key === 'Escape' && !S.paletteOpen.value && S.phone.peek() && S.mobilePane.peek() === 'study') {
+        openRead(); // on a phone, the open screen closes first
       } else if (e.key === 'Escape' && !S.paletteOpen.value) {
         S.clearAll();
       }
@@ -292,7 +306,7 @@ export function App() {
         {THEME_ICON[S.pageTheme.value]}
         <span class="optlabel">{THEME_NAME[S.pageTheme.value]}</span>
       </button>
-      {!S.panelWide.value && (
+      {(S.phone.value || !S.panelWide.value) && (
         <button
           class="iconbtn themebtn sharebtn"
           onClick={() => {
@@ -340,14 +354,10 @@ export function App() {
       <GuideHost a={a} />
     </>
   );
-  if (S.phone.value)
-    return (
-      <>
-        <Phone a={a} tab={tab} tabs={tabs} panel={panel} options={options} />
-        {over}
-      </>
-    );
-  return (
+  // Both layouts share this one place, so turning a phone does not restart the tour or close search.
+  const page = S.phone.value ? (
+    <Phone a={a} tab={tab} tabs={tabs} panel={panel} options={options} />
+  ) : (
     <div class="app" data-map={S.mapShown.value === 'hide' || S.panelWide.value ? 'hide' : 'show'}>
       <header class="topbar">
         <div class="brand">
@@ -404,7 +414,12 @@ export function App() {
         </aside>
         <OwnAudioHost a={a} />
       </main>
-      {over}
     </div>
+  );
+  return (
+    <>
+      {page}
+      {over}
+    </>
   );
 }

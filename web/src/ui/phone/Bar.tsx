@@ -75,9 +75,15 @@ function VerseBar({ a, v, on }: { a: Atlas; v: number; on: Screen }) {
           onClick={(el) => openPage('voices', v, el, 'deep', true)}
         />
       )}
-      <Item name="Words" icon={WORDS} on={on === 'words'} about="The Hebrew or Greek words of this verse" onClick={() => ((S.study.value = null), openTab('word'))} />
+      <Item name="Words" icon={WORDS} on={on === 'words'} about="The Hebrew or Greek words of this verse" onClick={() => openWords()} />
     </>
   );
+}
+
+/** The list of the verse's words, from wherever the reader is. */
+function openWords(): void {
+  S.study.value = null;
+  openTab('word');
 }
 
 function ChapterBar({ a, on }: { a: Atlas; on: Screen }) {
@@ -96,7 +102,7 @@ function ChapterBar({ a, on }: { a: Atlas; on: Screen }) {
         <Item name="Read" icon={READ} on={false} onClick={openRead} />
       )}
       <Item name="Map" icon={LINKS} on={on === 'links'} about="Every link on one map" onClick={() => openTab('connections')} />
-      <Item name="Themes" icon={THEMES} on={on === 'more'} onClick={() => openTab('themes')} />
+      <Item name="Themes" icon={THEMES} on={on === 'more' && S.tab.value === 'themes'} onClick={() => openTab('themes')} />
       {on === 'read' && (
         <button type="button" class="ph-item ph-turn" disabled={!after} onClick={() => openChapter(after)} aria-label={after ? `On to ${name(after)}` : 'The Bible ends here'}>
           {RIGHT}

@@ -62,7 +62,7 @@ export const COLOR_MODES: [ArcColorMode, string][] = [
   ['genre', 'Genre'],
 ];
 
-function Legend({ a, mode }: { a: Atlas; mode: ArcColorMode }) {
+export function Legend({ a, mode }: { a: Atlas; mode: ArcColorMode }) {
   if (mode === 'spectrum') {
     return (
       <span class="legend">
