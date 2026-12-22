@@ -1,0 +1,324 @@
+/* The reader's own things (ui/mine): the row under a verse, their note, the
+   line on a day a verse comes back, and the windows. Built from the app's own
+   colours, so light and dark both follow. Every class starts with mine-. */
+
+.mine-row {
+  margin-top: 10px;
+  font: 13.5px/1.45 var(--font-ui);
+}
+.ph .verse .mine-row {
+  margin-left: -26px;
+}
+.mine-note {
+  margin-bottom: 10px;
+  padding: 8px 12px 10px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  background: var(--surface-2);
+}
+.mine-note p,
+.mine-text {
+  margin: 3px 0 0;
+  font: 15px/1.5 var(--font-ui);
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.mine-edit {
+  margin-bottom: 10px;
+}
+.mine-edit textarea {
+  display: block;
+  width: 100%;
+  min-height: 84px;
+  max-height: 50vh;
+  padding: 10px 12px;
+  border: 1px solid var(--muted);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--ink);
+  /* 16px, or an iPhone zooms the page in. */
+  font: 16px/1.5 var(--font-ui);
+  resize: vertical;
+  field-sizing: content;
+}
+.mine-act {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 8px;
+}
+.mine-where {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.mine-link {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mine-undo {
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+.mine-mark {
+  margin-left: 6px;
+  padding: 2px 4px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  line-height: 0;
+  vertical-align: -1px;
+}
+.mine-due {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 760px;
+  margin: 0 auto 16px;
+  padding: 8px 8px 8px 14px;
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+  font: 14px/1.4 var(--font-ui);
+}
+.mine-due span {
+  flex: 1;
+}
+.mine-x {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+}
+.mine-x:hover {
+  color: var(--ink);
+}
+
+/* ------------------------------------------------------------ the windows */
+
+.mine-win {
+  width: min(600px, calc(100% - 32px));
+  max-width: none;
+  max-height: min(760px, calc(100dvh - 48px));
+  margin: auto;
+  padding: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 15px/1.5 var(--font-ui);
+}
+.mine-win[open] {
+  display: flex;
+}
+.mine-win::backdrop {
+  background: rgba(6, 10, 22, 0.6);
+}
+.mine-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 12px 4px 24px;
+}
+.mine-head h2 {
+  margin: 0;
+  font: 600 20px/1.3 var(--font-read);
+}
+.mine-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px 24px 24px;
+}
+.mine-say {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+.mine-verse {
+  margin: 0;
+  font: 23px/1.75 var(--font-read);
+}
+.mine-line {
+  display: block;
+}
+.mine-in {
+  padding-left: 1.2em;
+}
+.mine-title {
+  font-size: 0.72em;
+  font-style: italic;
+  color: var(--muted);
+}
+/* A hidden word keeps its place and its length; only its letters are gone. */
+.mine-blank {
+  display: inline-block;
+  min-width: 0.6em;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid var(--muted);
+  border-radius: 3px 3px 0 0;
+  background: var(--surface-2);
+  color: transparent;
+  font: inherit;
+  line-height: 1.2;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.mine-blank:hover {
+  border-bottom-color: var(--accent);
+}
+.mine-blank[data-seen='true'] {
+  border-bottom-color: var(--accent);
+  background: none;
+  color: var(--accent);
+}
+.mine-credit {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.mine-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 14px;
+}
+.mine-dots i {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+}
+.mine-dots i[data-on='true'] {
+  background: var(--accent);
+}
+.mine-go {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.mine-main,
+.mine-second {
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font: 500 15px var(--font-ui);
+}
+.mine-main {
+  width: min(100%, 320px);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 16px;
+}
+.mine-second:hover {
+  color: var(--ink);
+}
+.mine-body h3 {
+  margin: 14px 0 4px;
+  font: 600 13px var(--font-ui);
+  color: var(--muted);
+}
+.mine-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mine-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.mine-ref {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: 600 16px var(--font-ui);
+  text-align: left;
+}
+.mine-ref:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mine-when {
+  font-size: 13px;
+  color: var(--muted);
+}
+.mine-acts {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+}
+.mine-text {
+  flex-basis: 100%;
+}
+.mine-foot {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.mine-foot p {
+  margin: 0 0 10px;
+}
+@media (pointer: coarse) {
+  .mine-win :is(.btn, .mine-link, .mine-ref),
+  .mine-act :is(.btn, .mine-link),
+  .mine-due .btn {
+    min-height: 44px;
+  }
+  .mine-x {
+    width: 44px;
+    height: 44px;
+  }
+}
+@media (max-width: 900px) {
+  .mine-win {
+    width: 100%;
+    max-width: 620px;
+    max-height: calc(100dvh - 44px - env(safe-area-inset-top, 0px));
+    margin: auto auto 0;
+    border-width: 0;
+    border-radius: 20px 20px 0 0;
+  }
+  .mine-head {
+    padding-left: 20px;
+  }
+  /* The verse and its buttons on one line, when it comes back under them. */
+  .mine-when {
+    order: 1;
+    flex-basis: 100%;
+  }
+  .mine-body {
+    padding: 4px 20px calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
+/* The pencil's room in the header comes from the line about the links, not from the search box. */
+@media (max-width: 1500px) {
+  .topbar:has(.mine-open) .brand small {
+    display: none;
+  }
+}

@@ -124,7 +124,7 @@ export function buildParts(): Part[] {
     {
       id: 'reading',
       name: 'Reading',
-      about: 'Chapters, translations, when a chapter happened',
+      about: 'Chapters, translations, learning by heart, your own notes',
       stops: [
         {
           id: 'chapter',
@@ -145,6 +145,20 @@ export function buildParts(): Part[] {
           body: 'At the end of a chapter, a line says when its events took place and when it was written, with the sources behind each date.',
           scene: { verse: 'Exod.14.21' },
           light: ['.reader .tp-when', '.reader .copyright'],
+        },
+        {
+          id: 'memorize',
+          title: 'Learn a verse by heart',
+          body: `${tap} Memorize under an open verse and read it out loud. A few words are hidden, then more, until you can say it all. The verse comes back the next day, a few days later, a week later, then once a month.`,
+          scene: { verse: 'John.3.16' },
+          light: ['.reader [data-mine="memorize"]', '.reader .verse.sel'],
+        },
+        {
+          id: 'own-notes',
+          title: 'Write your own notes',
+          body: `${tap} Add a note to write down what you see in a verse. A small pencil then marks it in the text. ${inMenu ? 'The “...” menu' : 'A pencil at the top'} lists your notes and the verses you are memorizing. They are kept only in this browser.`,
+          scene: { verse: 'John.3.16' },
+          light: ['.reader [data-mine="note"]', '.reader .verse.sel'],
         },
         {
           id: 'translation',
