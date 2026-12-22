@@ -344,7 +344,7 @@ input:focus-visible {
     top: auto;
     right: 8px;
     left: 8px;
-    bottom: 34px;
+    bottom: 42px;
     flex-direction: row;
     overflow-x: auto;
     padding: 4px;
@@ -370,7 +370,7 @@ input:focus-visible {
   }
   .sk-card {
     left: 8px;
-    bottom: 34px;
+    bottom: 42px;
     width: calc(100vw - 16px);
     max-height: 42vh;
     z-index: 2;
@@ -595,4 +595,17 @@ input:focus-visible {
   :root:not([data-theme]) .sk-kind {
     filter: brightness(0.48) saturate(1.4);
   }
+}
+
+/* The Hebrew, Aramaic and Greek behind a noun. */
+.sk-words {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.sk-words [lang] {
+  font-family: 'Literata', Georgia, serif;
+  font-size: 17px;
 }

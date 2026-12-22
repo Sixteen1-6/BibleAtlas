@@ -1,4 +1,4 @@
-// The people, places and themes of the sky page, and how everything on it is
+// The people, places, themes, events and nouns of the sky page, and how everything on it is
 // connected: a name to the verses that use it, names to each other through
 // the verses they share (and people through their families), and verses to
 // verses through the cross-references.
@@ -9,19 +9,21 @@
 // extra's index (extras/real-map.json). Themes: the map's own themes.
 // Events: Theographic too, each at the verse where its telling starts
 // (extras/real-map/events.json); its years are disputed and are not shown.
+// Nouns: every Hebrew, Aramaic and Greek noun under its English name, from
+// STEPBible's grammar tags and glosses (CC BY 4.0; extras/nouns.json).
 
 import { type Atlas, DATA_BASE, label } from '../data/atlas';
 import { fetchRetry } from '../data/fetch';
 import { themeVerses } from '../data/thread';
 import type { Stars } from './layout';
 
-export type Kind = 'person' | 'place' | 'theme' | 'event';
-export const KINDS: readonly Kind[] = ['person', 'place', 'theme', 'event'];
+export type Kind = 'person' | 'place' | 'theme' | 'event' | 'noun';
+export const KINDS: readonly Kind[] = ['person', 'place', 'theme', 'event', 'noun'];
 
-export const KIND_LABEL: Record<Kind, string> = { person: 'Person', place: 'Place', theme: 'Theme', event: 'Event' };
-export const KIND_PLURAL: Record<Kind, string> = { person: 'People', place: 'Places', theme: 'Themes', event: 'Events' };
+export const KIND_LABEL: Record<Kind, string> = { person: 'Person', place: 'Place', theme: 'Theme', event: 'Event', noun: 'Noun' };
+export const KIND_PLURAL: Record<Kind, string> = { person: 'People', place: 'Places', theme: 'Themes', event: 'Events', noun: 'Nouns' };
 /** Each kind's colour on the sky and in the lists. */
-export const KIND_COLOR: Record<Kind, string> = { person: '#ffb08a', place: '#7fd4ff', theme: '#ffd27a', event: '#c3a6ff' };
+export const KIND_COLOR: Record<Kind, string> = { person: '#ffb08a', place: '#7fd4ff', theme: '#ffd27a', event: '#c3a6ff', noun: '#c9e58c' };
 
 export interface Noun {
   kind: Kind;
@@ -32,6 +34,8 @@ export interface Noun {
   verses: Uint32Array;
   /** Theme id, for a theme. */
   id?: string;
+  /** A noun's Hebrew, Aramaic and Greek words, by root index. */
+  roots?: number[];
   /** Family, by noun index (people only). */
   family?: { father: number[]; mother: number[]; partners: number[]; children: number[]; siblings: number[] };
 }
@@ -63,15 +67,21 @@ interface EventsFile {
   events: [string, number, number][];
 }
 
+interface NounsFile {
+  /** [name, roots] */
+  nouns: [string, number[]][];
+}
+
 /** "Mission to Corinth, 1&2 Thess Written": the letters' dates are a view, not the event. */
 const LETTERS = /[,/]\s*[1-3&]+ \w+ Written$/;
 
 export async function loadNouns(a: Atlas): Promise<Nouns> {
-  const [pf, rf, ef] = await Promise.all([
+  const [pf, rf, ef, nf] = await Promise.all([
     getJson<PeopleFile>(a, 'extras/people.json'),
     getJson<PlacesFile>(a, 'extras/real-map.json'),
-    // The sky still opens without its events.
+    // The sky still opens without its events or its nouns.
     getJson<EventsFile>(a, 'extras/real-map/events.json').catch((): EventsFile => ({ events: [] })),
+    getJson<NounsFile>(a, 'extras/nouns.json').catch((): NounsFile => ({ nouns: [] })),
   ]);
   const list: Noun[] = [];
 
@@ -143,6 +153,20 @@ export async function loadNouns(a: Atlas): Promise<Nouns> {
     list.push({ kind: 'event', name, label: name, verses: Uint32Array.of(v) });
   }
 
+  // Nouns: the verses of every word a name gathers.
+  const seen = new Int32Array(a.n).fill(-1);
+  for (const [name, roots] of nf.nouns) {
+    const vs: number[] = [];
+    for (const r of roots)
+      for (let k = a.lOff[r]; k < a.lOff[r + 1]; k++) {
+        const v = a.lVerse[k];
+        if (seen[v] === list.length) continue;
+        seen[v] = list.length;
+        vs.push(v);
+      }
+    if (vs.length) list.push({ kind: 'noun', name, label: name, verses: Uint32Array.from(vs).sort(), roots });
+  }
+
   // Names that are alike: the one named most keeps the plain name, the others
   // read "Abdon (Judges 12:13)", by their first verse. A person and a place
   // of one name are told apart by their kind.
@@ -179,7 +203,7 @@ export function placeNouns(st: Stars, nouns: Nouns): { pos: Float32Array; size: 
   const pos = new Float32Array(m * 3);
   const size = new Float32Array(m);
   const color = new Float32Array(m * 3);
-  const lift: Record<Kind, number> = { person: 0.16, place: -0.16, theme: 0.32, event: 0.24 };
+  const lift: Record<Kind, number> = { person: 0.16, place: -0.16, theme: 0.32, event: 0.24, noun: -0.34 };
   nouns.list.forEach((x, i) => {
     let sx = 0;
     let sy = 0;
@@ -262,6 +286,12 @@ export function tiesOf(nouns: Nouns, i: number): Tie[] {
     });
 }
 
+/** How much of their verses two names share, 0 to 1: a common word like "day"
+ *  shares verses with everything, and says little. */
+export function closeness(nouns: Nouns, i: number, t: Tie): number {
+  return t.shared / Math.sqrt(Math.max(1, nouns.list[i].verses.length) * Math.max(1, nouns.list[t.noun].verses.length));
+}
+
 /** Verses two nouns share. */
 export function sharedVerses(nouns: Nouns, i: number, j: number): number[] {
   const a = nouns.list[i].verses;
@@ -288,11 +318,13 @@ export interface Step {
   family?: string;
 }
 
+const isLarge = (k: Kind) => k === 'theme' || k === 'noun';
+
 /**
  * The shortest chain from one thing to another through what the page knows:
  * a name to a verse that uses it, a verse to a verse it is linked to (links
- * readers voted up), a person to their family. Themes are large, so going
- * through one costs three steps: a chain prefers people, places and links.
+ * readers voted up), a person to their family. Themes and nouns are large, so
+ * going through one costs three steps: a chain prefers people, places and links.
  */
 export function findPath(a: Atlas, nouns: Nouns, from: number, to: number): Step[] | null {
   const n = a.n;
@@ -326,11 +358,11 @@ export function findPath(a: Atlas, nouns: Nouns, from: number, to: number): Step
         }
         for (let k = nouns.nounOff[u]; k < nouns.nounOff[u + 1]; k++) {
           const j = nouns.nounAt[k];
-          relax(u, n + j, nouns.list[j].kind === 'theme' ? 3 : 1, 1);
+          relax(u, n + j, isLarge(nouns.list[j].kind) ? 3 : 1, 1);
         }
       } else {
         const x = nouns.list[u - n];
-        const cost = x.kind === 'theme' ? 3 : 1;
+        const cost = isLarge(x.kind) ? 3 : 1;
         for (const v of x.verses) relax(u, v, cost, 0);
         const f = x.family;
         if (f) for (const j of [...f.father, ...f.mother, ...f.partners, ...f.children, ...f.siblings]) relax(u, n + j, 1, 3);
