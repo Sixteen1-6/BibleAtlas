@@ -1,0 +1,60 @@
+// Bundles the server into one file, dist/bible-atlas-mcp.mjs.
+//
+// The lookups, search and themes are the site's own code (web/src/data), so
+// both always give the same results. Three things differ from the browser: the
+// site's download function is swapped for src/files.ts, which reads a short
+// list of open files from disk, and the Rust engine and Strong's dictionaries are
+// packed into the bundle.
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { build } from 'esbuild';
+
+const here = (p) => fileURLToPath(new URL(p, import.meta.url));
+
+if (!existsSync(here('../web/src/engine/atlas.wasm'))) {
+  console.error('web/src/engine/atlas.wasm is missing. Run "make wasm" first.');
+  process.exit(1);
+}
+
+/** Strong's Hebrew and Greek dictionaries, from the pinned copy "make data" downloads. */
+function strongs() {
+  const src = JSON.parse(readFileSync(here('../sources.json'), 'utf8')).sources.find((s) => s.id === 'strongs');
+  const all = {};
+  for (const file of Object.values(src.files)) {
+    const path = here(`../data/raw/strongs@${src.commit.slice(0, 10)}/${file}`);
+    if (!existsSync(path)) throw new Error(`${path} is missing. Run "make data" first.`);
+    const text = readFileSync(path, 'utf8');
+    // The file is "var name = {...}; module.exports = name;".
+    Object.assign(all, JSON.parse(text.slice(text.indexOf('{"'), text.lastIndexOf('}') + 1)));
+  }
+  return JSON.stringify(all);
+}
+
+await build({
+  entryPoints: [here('src/main.ts')],
+  outfile: here('dist/bible-atlas-mcp.mjs'),
+  bundle: true,
+  platform: 'node',
+  format: 'esm',
+  target: 'node22',
+  loader: { '.wasm': 'binary' },
+  define: { 'import.meta.env.BASE_URL': '"/"' },
+  legalComments: 'eof',
+  // Some of the SDK's dependencies are CommonJS and call require().
+  banner: { js: "#!/usr/bin/env node\nimport { createRequire as atlasRequire } from 'node:module';\nconst require = atlasRequire(import.meta.url);" },
+  plugins: [
+    {
+      name: 'strongs',
+      setup(b) {
+        b.onResolve({ filter: /^atlas:strongs$/ }, () => ({ path: 'strongs', namespace: 'atlas' }));
+        b.onLoad({ filter: /.*/, namespace: 'atlas' }, () => ({ contents: strongs(), loader: 'json' }));
+      },
+    },
+    {
+      name: 'files-from-disk',
+      setup(b) {
+        b.onResolve({ filter: /^\.\/fetch$/ }, (args) => (args.importer.startsWith(here('../web/src/data/')) ? { path: here('src/files.ts') } : undefined));
+      },
+    },
+  ],
+});

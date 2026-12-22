@@ -176,6 +176,10 @@ To review themes before they ship, `themes-review` prints each theme's Hebrew an
 cargo run --release -p atlas-cli -- themes-review --group nature
 ```
 
+## Ask from an assistant
+
+[mcp/](mcp/README.md) is a read-only MCP server, so an assistant such as Claude can look up verses, cross-references, original words and themes, and search the text, each with its source. It runs on your own computer.
+
 ## How it is checked
 
 `atlas build` refuses to run if any source file no longer matches its recorded SHA-256. `atlas verify` then checks the output, including:
