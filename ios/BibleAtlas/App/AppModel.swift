@@ -77,6 +77,8 @@ final class AppModel {
         var focus: Int?
         var tab = VerseTab.read
         var asked: Set<VerseTab> = []
+        /// The page about the whole chapter that was open over it.
+        var note: String?
     }
 
     /// Where on a verse's screens the reader was when a verse was followed from them.
@@ -95,6 +97,11 @@ final class AppModel {
     @ObservationIgnored var stays: [Int: Stay] = [:]
     /// The pages open on each of the verse's screens.
     @ObservationIgnored var ways: [VerseTab: Way] = [:]
+    /// The pages open over a chapter: now, by chapter when a verse was followed from them,
+    /// and those the next one opens at.
+    @ObservationIgnored var chapterWay: Way?
+    @ObservationIgnored private var chapterStays: [Place: Way] = [:]
+    @ObservationIgnored private(set) var chapterBack: Way?
     /// The first verse in view on the page. Nothing is drawn from it.
     @ObservationIgnored var top: Int?
     @ObservationIgnored private var left: Spot?
@@ -186,11 +193,18 @@ final class AppModel {
         tab = t
     }
 
-    /// The page of one of a verse's notes, from its mark in the text.
+    /// The page of one of a verse's notes, from its mark in the text, where its way back leads.
     func open(note id: String, on v: Int) {
+        let home = focus == v ? Way.Home.verse : .page
         if focus != v { tap(v) }
-        stays[v, default: .init()].way = Way(path: [.note(id, at: .simple)])
+        stays[v, default: .init()].way = Way(path: [.note(id, at: .simple)], home: home)
         go(.more)
+    }
+
+    /// The page of a note on a whole chapter.
+    func open(chapterNote id: String, on p: Place) {
+        chapterBack = nil
+        sheet = .chapter(id, p)
     }
 
     // MARK: Going places
@@ -201,7 +215,12 @@ final class AppModel {
     /// screens the reader is still looking at verses, so this one is then in focus.
     func open(verse v: Int) {
         if let focus, focus != v, let way = ways[tab], !way.path.isEmpty { stays[focus, default: .init()].way = way }
-        remember(leavingFor: atlas.place(of: v), verse: v)
+        var note: String?
+        if case .chapter(let id, let p)? = sheet, p == place {
+            note = id
+            chapterStays[p] = chapterWay
+        }
+        remember(leavingFor: atlas.place(of: v), verse: v, note: note)
         show(atlas.place(of: v), Arrival(verse: v), focus: focus == nil ? nil : v)
     }
 
@@ -233,10 +252,10 @@ final class AppModel {
         keep()
     }
 
-    private func remember(leavingFor p: Place, verse v: Int? = nil) {
-        // In the same chapter only a verse in focus is worth a way back: its links are.
-        guard p != place || (focus != nil && focus != v) else { return }
-        trail = trail.suffix(9) + [Spot(place: place, verse: verseOnPage(place), focus: focus, tab: tab, asked: asked)]
+    private func remember(leavingFor p: Place, verse v: Int? = nil, note: String? = nil) {
+        // In the same chapter only a page over the text is worth a way back: a verse's own, or the chapter's.
+        guard p != place || note != nil || (focus != nil && focus != v) else { return }
+        trail = trail.suffix(9) + [Spot(place: place, verse: verseOnPage(place), focus: focus, tab: tab, asked: asked, note: note)]
         landed = p
     }
 
@@ -245,6 +264,10 @@ final class AppModel {
         guard let s = trail.popLast() else { return }
         landed = s.place
         show(s.place, s.verse.map { Arrival(verse: $0, quiet: true) }, focus: s.focus, tab: s.tab, asked: s.asked)
+        if let note = s.note {
+            chapterBack = chapterStays[s.place]
+            sheet = .chapter(note, s.place)
+        }
     }
 
     func turn(_ step: Int) {

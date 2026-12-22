@@ -1,5 +1,5 @@
 // The page of a verse's layers. Simple opens on one note with the rest a tap
-// away; Study shows every one with its Hebrew or Greek words; Deep adds what is
+// away, under it; Study shows every one with its Hebrew or Greek words; Deep adds what is
 // behind each, the writers it rests on and where to read them.
 
 import SwiftUI
@@ -13,14 +13,13 @@ struct LayersPage: View {
     @State private var failed = false
     @State private var tries = 0
     /// At Simple: every note was asked for.
-    @State private var all = false
+    @Stays("all") private var all = false
+    /// The line of the verse's plays on words, when they are among its layers.
+    @State private var plays: String?
 
     private struct Need: Equatable { let isOpen: Bool, tries: Int }
 
-    private var shown: [LayerCard] {
-        guard let passage else { return [] }
-        return all || depth >= .study ? passage.cards : passage.cards.isEmpty ? [] : [passage.cards[passage.lead]]
-    }
+    private var shown: [LayerCard] { passage?.shown(all: all, depth) ?? [] }
 
     var body: some View {
         let isOpen = Commentary.shared.isOpen
@@ -50,6 +49,7 @@ struct LayersPage: View {
         let atlas = app.atlas
         let got = await Task.detached(priority: .userInitiated) { try? LayerShelf.passage(m, atlas) }.value
         guard !Task.isCancelled else { return }
+        if await WordplayNote.isInLayers(verse, atlas) { plays = await WordplayNote().line(verse, depth: depth, in: atlas) }
         passage = got
         failed = got == nil
     }
@@ -62,6 +62,8 @@ struct LayersPage: View {
             if cards.count < passage.cards.count {
                 Button { all = true } label: { Text("See all \(passage.cards.count) layers").frame(maxWidth: .infinity) }
                     .buttonStyle(BigKey(main: true))
+            } else if let plays {
+                NavigationLink(value: VerseStep.note(WordplayNote().id, at: .simple)) { NoteLinkRow(name: plays) }.buttonStyle(.plain)
             }
         } else if failed { trouble }
     }
@@ -90,7 +92,7 @@ private struct LayerView: View {
             Text(card.text).scripture(scale: 0.9).foregroundStyle(Color("Ink"))
             let words = depth >= .study ? card.roots : []
             if !card.refs.isEmpty || !words.isEmpty {
-                PassageKeys(keys: card.refs) { ForEach(words, id: \.self) { WordKey(root: $0) } }
+                PassageKeys(keys: card.refs, in: card.text) { ForEach(words, id: \.self) { WordKey(root: $0) } }
             }
             if depth >= .deep { deep }
         }

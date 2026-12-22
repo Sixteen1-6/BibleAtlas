@@ -40,8 +40,13 @@ struct NoteRow: Identifiable, Equatable, Sendable {
     /// The level it opens at: the reader's own, or the first that has something to say.
     var depth = Depth.simple
 
-    /// The title over the line, unless the line says it already ("People: Isaiah").
-    var name: String? { line.localizedCaseInsensitiveContains(title) ? nil : title }
+    /// The title over the line, unless the line says it already: "People: Isaiah",
+    /// "A study note on this verse", or "In Bible times: ..." of "Life in Bible times".
+    var name: String? {
+        let words = title.split(separator: " "), one = title.hasSuffix("s") ? String(title.dropLast()) : title
+        let said = [one] + (words.count > 3 ? [words.dropFirst().joined(separator: " ")] : [])
+        return said.contains { line.localizedCaseInsensitiveContains($0) } ? nil : title
+    }
 }
 
 /// What More shows on a verse at a level.
@@ -54,6 +59,27 @@ struct VerseMore: Sendable {
     let counts: VerseCounts
     /// What each deeper level adds on this verse, where it adds something.
     let deeper: [(depth: Depth, rows: [NoteRow])]
+    /// Its strongest link, where no note leads on to another passage: at every level, so a deeper one takes nothing away.
+    var link: Link?
+
+    /// What a level past the reader's own adds: its notes, and the key it adds to the bar.
+    struct Step: Equatable {
+        let depth: Depth
+        let rows: [NoteRow]
+        var tab: VerseTab?
+
+        /// "Original words, People and Study notes"
+        var names: String { VerseMore.list((tab.map { [$0 == .words ? "Original words" : "Christian writers"] } ?? []) + rows.map(\.title)) }
+    }
+
+    /// What there is past a level, level by level, and none that would open empty.
+    func steps(past depth: Depth) -> [Step] {
+        Depth.allCases.filter { $0 > depth }.compactMap { d in
+            let rows = deeper.first { $0.depth == d }?.rows ?? []
+            let tab = [VerseTab.words, .writers].first { $0.depth == d && counts.has($0) }
+            return rows.isEmpty && tab == nil ? nil : Step(depth: d, rows: rows, tab: tab)
+        }
+    }
 
     /// Whole lines before the groups.
     static let leading = 2
@@ -62,6 +88,27 @@ struct VerseMore: Sendable {
         let lead = Array(rows.filter { $0.group == .bible }.prefix(leading))
         let groups = NoteGroup.allCases.map { g in (g, rows.filter { r in r.group == g && !lead.contains { $0.id == r.id } }) }
         return (lead, groups.filter { !$0.1.isEmpty })
+    }
+
+    /// The quotation and the fulfilment of one other passage are one row, which opens the
+    /// quotation; its page leads on to the prophecy's.
+    @MainActor static func joined(_ rows: [NoteRow]) -> [NoteRow] {
+        guard let q = rows.firstIndex(where: { $0.id == QuotesNote().id }), let p = rows.firstIndex(where: { $0.id == PropheciesNote().id }),
+              rows[q].depth == rows[p].depth, let line = one(rows[q].line, rows[p].line) else { return rows }
+        var out = rows
+        out[q] = NoteRow(id: rows[q].id, title: rows[q].title, line: line, group: rows[q].group, depth: rows[q].depth)
+        out.remove(at: p)
+        return out
+    }
+
+    /// "Quoted and fulfilled in Matthew 1:23", of the two lines that say so apart. Nil when they name different passages.
+    static func one(_ quoted: String, _ fulfilled: String) -> String? {
+        for (q, f, both) in [("Quoted in ", "Fulfilled in ", "Quoted and fulfilled in "), ("Quoting ", "Fulfilling ", "Quoting and fulfilling ")] {
+            guard quoted.hasPrefix(q), fulfilled.hasPrefix(f) else { continue }
+            let there = quoted.dropFirst(q.count), same = fulfilled.dropFirst(f.count)
+            if there == same || there.hasPrefix("\(same), echo") || there.hasPrefix("\(same), with ") { return both + there }
+        }
+        return nil
     }
 
     /// "Study notes, People and 2 more"
@@ -119,7 +166,7 @@ struct VerseMore: Sendable {
         async let facts = VerseFacts.of(v, in: atlas)
         async let counts = VerseCounts.of(v, tabs: VerseItems.order, depth: depth, in: atlas)
         // A note with nothing to say at this level is asked at the next, to know what is deeper.
-        let rows = await withTaskGroup(of: (Int, NoteRow?).self) { group in
+        var rows = await withTaskGroup(of: (Int, NoteRow?).self) { group in
             for (i, note) in notes.enumerated() {
                 group.addTask { @MainActor in
                     for d in Depth.allCases where d >= max(depth, note.depth) {
@@ -132,8 +179,14 @@ struct VerseMore: Sendable {
             for await (i, row) in group { out[i] = row }
             return out.compactMap { $0 }
         }
+        rows = VerseMore.joined(rows)
+        // The same note twice: the page of the layers leads on to the plays on words.
+        if rows.contains(where: { $0.id == LayersNote().id }), rows.contains(where: { $0.id == WordplayNote().id }), await WordplayNote.isInLayers(v, atlas) {
+            rows.removeAll { $0.id == WordplayNote().id }
+        }
         let (lead, groups) = VerseMore.arranged(rows.filter { $0.depth == depth })
         let deeper = Depth.allCases.filter { $0 > depth }.map { d in (d, rows.filter { $0.depth == d }) }.filter { !$0.1.isEmpty }
-        return VerseMore(lead: lead, groups: groups, themes: await facts.themes, counts: await counts, deeper: deeper)
+        let link = lead.isEmpty ? await VerseLinks.of(v, depth: depth, in: atlas).all.first : nil
+        return VerseMore(lead: lead, groups: groups, themes: await facts.themes, counts: await counts, deeper: deeper, link: link)
     }
 }

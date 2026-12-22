@@ -19,6 +19,13 @@ struct WordplayNote: ChapterNote {
     func line(_ v: Int, depth: Depth, in atlas: Atlas) async -> String? { await Self.data.get(atlas)?.lines[v] }
     func page(_ v: Int) -> AnyView { AnyView(WordplayPage(verse: v, title: title)) }
 
+    /// Whether the play that its line names is one of the verse's layers of meaning: the same
+    /// note, word for word. The layers' page then leads on to the plays.
+    static func isInLayers(_ v: Int, _ atlas: Atlas) async -> Bool {
+        guard let plays = await data.get(atlas)?.plays[v], let here = await LayersNote.index()?.passage(at: v) else { return false }
+        return plays.first?.home == here.span.from
+    }
+
     func line(_ p: Place, depth: Depth, in atlas: Atlas) async -> String? { await Self.poems.get(atlas)?.poems[p]?.line }
     func page(_ p: Place) -> AnyView { AnyView(PoemPage(chapter: p, title: title)) }
 }
@@ -150,6 +157,9 @@ struct WordplayData: Sendable {
         self.lines = lines
         walk = stops.keys.sorted()
     }
+
+    /// The stop the walk starts at from a verse: its own, or the next one.
+    func start(from v: Int) -> Int? { walk.firstIndex(of: v) ?? around(v, stop: nil).after ?? around(v, stop: nil).before }
 
     /// Where the walk goes from here. `stop` is the one that is up, or nil on a verse's
     /// own plays, from which a stop that would show the same plays again is passed over.
@@ -310,7 +320,6 @@ struct WordplaySounds: Sendable {
 
 enum WordplayWords {
     static let source = "Notes from this app's Layers of meaning, checked against STEPBible's Hebrew and Greek, CC BY 4.0."
-    static let foot = "Commentary, not God’s Word"
     static let poemLead = "Each part of this poem starts with the next letter of the Hebrew alphabet, from aleph to tav, like a poem written from A to Z."
     static let poemHint = "Tap a letter to read its verse. English cannot keep the pattern, so a translation hides it."
     static let poemChecked = "Each letter is the first letter of its line in the Hebrew text of STEPBible’s TAHOT, checked when the app is built."

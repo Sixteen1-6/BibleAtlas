@@ -3,7 +3,7 @@ import XCTest
 @testable import BibleAtlas
 
 /// The More key's list: the site's notes in the site's order, and how they are set out.
-@MainActor final class NotesTests: XCTestCase {
+@MainActor final class NotesTests: PageTestCase {
     /// Every extra of the site that is a note here: id, title, level, and whether
     /// it is commentary (web/src/ui/extras/*.extra.tsx, by their order and then their id).
     private static let site: [(String, String, Depth, Bool)] = [
@@ -75,7 +75,103 @@ import XCTest
         func name(_ title: String, _ line: String) -> String? { NoteRow(id: "x", title: title, line: line, group: .words).name }
         XCTAssertNil(name("People", "People: Isaiah"))
         XCTAssertNil(name("Old Bible dictionaries", "In old Bible dictionaries"))
+        XCTAssertNil(name("Study notes", "A study note on this verse"))
+        XCTAssertNil(name("Life in Bible times", "In Bible times: Swaddling Clothes Manger Inn"))
         XCTAssertEqual(name("Quotations", "Quoting Isaiah 40:3"), "Quotations")
+    }
+
+    /// One other passage that a verse is both quoted and fulfilled in is one row, and only
+    /// when the two lines name the same one.
+    func testAQuotationAndItsFulfilmentAreOneRow() async throws {
+        XCTAssertEqual(VerseMore.one("Quoted in Matthew 1:23", "Fulfilled in Matthew 1:23"), "Quoted and fulfilled in Matthew 1:23")
+        XCTAssertNil(VerseMore.one("Quoted in Matthew 1:23", "Fulfilled in Luke 1:31"))
+        XCTAssertNil(VerseMore.one("Quoted in Matthew 1:2", "Fulfilled in Matthew 1:23"))
+        XCTAssertNil(VerseMore.one("Quoting Isaiah 7:14", "Fulfilled in Isaiah 7:14"))
+        let a = try await AtlasTests.atlas(), isaiah = a.verse(Place(book: 22, chapter: 7), 14)
+        let more = await MoreFinder(notes: VerseNotes.all).find(isaiah, depth: .simple, in: a), rows = more.lead + more.groups.flatMap(\.rows)
+        XCTAssertEqual(rows.map(\.id), ["quotes", "layers"])
+        XCTAssertEqual(rows.first?.line, "Quoted and fulfilled in Matthew 1:23")
+    }
+
+    /// The best known verses with no note at Simple open on their strongest link.
+    func testNoVerseOpensEmpty() async throws {
+        let a = try await AtlasTests.atlas(), finder = MoreFinder(notes: VerseNotes.all)
+        for (b, c, n) in [(42, 3, 16), (18, 23, 1), (44, 8, 28), (49, 4, 13), (19, 3, 5)] {
+            let v = a.verse(Place(book: b, chapter: c), n), more = await finder.find(v, depth: .simple, in: a)
+            XCTAssertTrue(more.lead.isEmpty && more.groups.isEmpty, a.label(v))
+            let link = try XCTUnwrap(more.link, a.label(v)), all = await VerseLinks.of(v, depth: .simple, in: a).all
+            XCTAssertEqual(link.verse, all.first?.verse, a.label(v))
+            XCTAssertFalse(more.steps(past: .simple).isEmpty, a.label(v))
+            // A deeper level adds to it, and takes nothing away.
+            let study = await finder.find(v, depth: .study, in: a)
+            XCTAssertTrue(study.link != nil || !study.lead.isEmpty, a.label(v))
+        }
+    }
+
+    /// The page that is gone back to is as far down as it was, with what was unfolded on it.
+    func testTheWayBackIsToTheSamePlace() async throws {
+        Commentary.shared.finish()
+        let (app, window) = try await shown()
+        defer { window.isHidden = true }
+        let isaiah = app.atlas.verse(Place(book: 22, chapter: 7), 14)
+        app.open(app.atlas.place(of: isaiah))
+        app.open(note: "layers", on: isaiah)
+        try await press("See all 7 layers")
+        _ = try await find("Plain meaning")
+        func scrolls(_ v: UIView) -> [UIScrollView] { ((v as? UIScrollView).map { [$0] } ?? []) + v.subviews.flatMap(scrolls) }
+        /// The page is the longest thing on the screen but the text.
+        func page() -> UIScrollView? { scrolls(window).filter { $0.contentSize.height > 2000 && $0.window != nil }.last }
+        try await drawn()
+        let down = CGPoint(x: 0, y: 1500), before = try XCTUnwrap(page())
+        before.setContentOffset(down, animated: false)
+        try await drawn()
+        XCTAssertEqual(before.contentOffset.y, down.y, accuracy: 1)
+        app.open(verse: 0)
+        try await drawn()
+        app.goBack()
+        try await until("the page is not where it was") { page().map { $0 !== before && abs($0.contentOffset.y - down.y) < 2 } ?? false }
+        XCTAssertFalse(isThere("See all 7 layers"))
+    }
+
+    /// From its mark in the text a note leads back to the text, as it was before.
+    func testBackFromAMarkIsTheText() async throws {
+        let (app, window) = try await shown()
+        defer { window.isHidden = true }
+        let isaiah = app.atlas.verse(Place(book: 22, chapter: 7), 14)
+        app.open(app.atlas.place(of: isaiah))
+        try await drawn()
+        for lit in [false, true] {
+            if lit { app.tap(isaiah) }
+            app.open(note: "layers", on: isaiah)
+            try await until("the note was not opened") { app.ways[.more]?.path == [.note("layers", at: .simple)] }
+            try await drawn()
+            try await press("Back")
+            try await until("the text did not come back") { app.tab == .read }
+            XCTAssertEqual(app.focus, lit ? isaiah : nil)
+            try await drawn()
+        }
+    }
+
+    /// A verse followed from a page about the whole chapter leads back to that page, in the same chapter too.
+    func testAVerseFromAChaptersPageLeadsBackToIt() async throws {
+        let (app, window) = try await shown()
+        defer { window.isHidden = true }
+        let psalm = Place(book: 18, chapter: 119), first = app.atlas.verses(in: psalm).lowerBound
+        app.open(psalm)
+        try await drawn()
+        for (note, p, v) in [("wordplay", psalm, first + 96), ("aramaic", Place(book: 26, chapter: 3), first)] {
+            app.open(p)
+            app.open(chapterNote: note, on: p)
+            try await until("the page was not opened") { app.chapterWay != nil }
+            app.open(verse: v)
+            XCTAssertNil(app.sheet)
+            XCTAssertEqual(app.trail.last?.note, note)
+            app.goBack()
+            XCTAssertEqual(app.place, p)
+            XCTAssertEqual(app.sheet, .chapter(note, p))
+            app.sheet = nil
+            try await drawn()
+        }
     }
 
     func testTheNamesOfWhatIsDeeper() {
@@ -157,6 +253,7 @@ import XCTest
         let window = UIWindow(windowScene: scene)
         window.rootViewController = UIHostingController(rootView: RootView().environment(app).environment(Player.shared))
         window.isHidden = false
+        self.window = window
         return (app, window)
     }
 

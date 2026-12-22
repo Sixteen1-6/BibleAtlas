@@ -37,7 +37,7 @@ struct ChapterLines: View {
         VStack(alignment: .leading, spacing: 0) {
             WhenRow(place: place)
             if let l = PageNotes.shared.lines[place] {
-                ChapterLine(line: l.line, hint: "More about how this chapter is written") { app.sheet = .chapter(l.note, place) }
+                ChapterLine(line: l.line, hint: "More about how this chapter is written") { app.open(chapterNote: l.note, on: place) }
             }
         }
         .padding(.top, -12)
@@ -75,11 +75,18 @@ struct ChapterSheet: View {
     let id: String
     let place: Place
     @Environment(AppModel.self) private var app
-    @State private var way = Way()
+    @State private var way: Way
+
+    init(id: String, place: Place, way: Way) {
+        self.id = id
+        self.place = place
+        _way = State(initialValue: way)
+    }
 
     var body: some View {
         let verse = app.atlas.verses(in: place).lowerBound
         StepStack(verse: verse, way: $way) { StepPage(step: .chapter(id, place), verse: verse, way: $way) }
+            .onChange(of: way, initial: true) { app.chapterWay = way }
             .presentationDragIndicator(.visible)
     }
 }

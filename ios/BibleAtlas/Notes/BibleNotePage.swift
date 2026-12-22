@@ -16,6 +16,11 @@ enum BibleNote: Sendable, Hashable {
         }
     }
 
+    /// What a page is from, short of Deep: the site's line also names what only Deep shows.
+    func credit(_ source: String) -> String {
+        source.range(of: ", and at Deep").map { source[..<$0.lowerBound] + "." } ?? source
+    }
+
     /// The page's parts, without the original words or, at Deep, with them.
     func blocks(_ v: Int, _ how: NoteReading, _ atlas: Atlas, words: Bool) async throws -> [NoteBlock] {
         switch self {
@@ -35,16 +40,18 @@ struct BibleNotePage: View {
     @State private var blocks: [NoteBlock] = []
     /// Nothing of it is left at this level, or with commentary closed again.
     @State private var gone = false
+    /// More has one row for the quotation and its fulfilment: this page then leads to the other.
+    @State private var isFulfilled = false
     @State private var failed = false
     @State private var tries = 0
     @State private var asking = false
 
     private struct Need: Equatable {
-        let how: NoteReading, tries: Int
+        let note: BibleNote, verse: Int, how: NoteReading, tries: Int
     }
 
     private var source: String? {
-        for case .source(let s) in blocks { return s }
+        for case .source(let s) in blocks { return depth >= .deep ? s : note.credit(s) }
         return nil
     }
 
@@ -57,11 +64,14 @@ struct BibleNotePage: View {
             ForEach(blocks.indices, id: \.self) { i in
                 NoteBlockView(block: blocks[i], next: steps.deepen, ask: { asking = true })
             }
+            if isFulfilled {
+                NavigationLink(value: VerseStep.note(PropheciesNote().id, at: depth)) { NoteLinkRow(name: BibleNote.prophecies.title) }.buttonStyle(.plain)
+            }
         }
         .modifier(NoteLinks())
         .background { if gone { GoBack() } }
         .commentaryNotice(isPresented: $asking)
-        .task(id: Need(how: NoteReading(depth: depth, isOpen: Commentary.shared.isOpen), tries: tries)) { await load() }
+        .task(id: Need(note: note, verse: verse, how: NoteReading(depth: depth, isOpen: Commentary.shared.isOpen), tries: tries)) { await load() }
     }
 
     private func load() async {
@@ -74,6 +84,8 @@ struct BibleNotePage: View {
             guard !made.isEmpty else { gone = true; return }
             blocks = made
         }
+        guard note == .quotes, let quoted = await QuotesNote().line(v, depth: how.depth, in: atlas), let fulfilled = await PropheciesNote().line(v, depth: how.depth, in: atlas) else { return }
+        isFulfilled = VerseMore.one(quoted, fulfilled) != nil
     }
 }
 
@@ -222,7 +234,7 @@ private struct NoteBlockView: View {
         case .card(let c): NoteCardView(card: c)
         case .compare(let t): ParallelTextsView(texts: t, next: next)
         case .says(let v, let name, let words):
-            Text(WriterText.set([.verses(v, v, name), .words(": \(words)")], cut: false)).scripture(scale: 0.9)
+            Text(WriterText.set([.verses(v, v, name), .words(": \(words)")], cut: false)).scripture(scale: 0.9).tint(Color("LinkBlue"))
                 .foregroundStyle(Color("Ink")).fixedSize(horizontal: false, vertical: true)
         case .writers(let how, let cites):
             VStack(alignment: .leading, spacing: 14) {
@@ -249,7 +261,7 @@ private struct NoteBlockView: View {
         case .sub(let s): Text(s).font(.subheadline.weight(.semibold)).foregroundStyle(Color("Ink")).accessibilityAddTraits(.isHeader)
         case .text(let runs, let unsure):
             VStack(alignment: .leading, spacing: 6) {
-                Text(WriterText.set(runs, cut: false)).font(.body).lineSpacing(3).foregroundStyle(Color("Ink")).fixedSize(horizontal: false, vertical: true)
+                Text(WriterText.set(runs, cut: false)).font(.body).lineSpacing(3).foregroundStyle(Color("Ink")).tint(Color("LinkBlue")).fixedSize(horizontal: false, vertical: true)
                 if let unsure { UnsurePiece(unsure) }
             }
         case .pairs(let p): WordPairsView(pairs: p)
@@ -363,7 +375,7 @@ private struct NoteItemsView: View {
     var body: some View {
         LazyVStack(alignment: .leading, spacing: 0) {
             ForEach(items.indices, id: \.self) { i in
-                Text(WriterText.set(items[i].runs, cut: false)).font(.subheadline).lineSpacing(3).foregroundStyle(Color("Ink"))
+                Text(WriterText.set(items[i].runs, cut: false)).font(.subheadline).lineSpacing(3).foregroundStyle(Color("Ink")).tint(Color("LinkBlue"))
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                     .padding(.vertical, 2)
@@ -378,7 +390,7 @@ private struct NoteItemsView: View {
 private struct NoteListView: View {
     let name: String
     let lists: [NoteList]
-    @State private var isOpen = false
+    @Stays("list") private var isOpen = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -409,8 +421,8 @@ private struct NoteListView: View {
 private struct ParallelTextsView: View {
     let texts: ParallelTexts
     let next: (Depth) -> Void
-    @State private var at = 0
-    @State private var isWhole = false
+    @Stays("at") private var at = 0
+    @Stays("whole") private var isWhole = false
 
     var body: some View {
         let other = texts.others.indices.contains(at) ? texts.others[at] : texts.others.first

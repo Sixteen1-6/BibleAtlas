@@ -28,8 +28,9 @@ private struct DictionaryFrame<Content: View>: View {
             .frame(maxWidth: .infinity)
         }
         .scrollDismissesKeyboard(.immediately)
+        .keepsPlace()
         .background(Color("Page"))
-        .safeAreaInset(edge: .bottom, spacing: 0) { BackBar() }
+        .noteFoot()
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -41,13 +42,17 @@ struct DictionaryEntryPage: View {
     @Environment(AppModel.self) private var app
     @State private var got: Result<OldDictionary.Entry, Error>?
     @State private var tries = 0
-    @State private var allRefs = false
+    @Stays("refs") private var allRefs = false
 
     var body: some View {
         DictionaryFrame(title: (try? got?.get().name) ?? name, under: "\(book.title), \(book.year)", source: OldDictionary.credit) {
             AfterNotice(line: book.from, button: "Show the entry") {
                 StudyLoading(got: got) { tries += 1 } content: { e in
-                    ForEach(e.text.indices, id: \.self) { StudyWords(words: WriterText.set(e.text[$0], cut: false)) }
+                    ForEach(e.text.indices, id: \.self) { k in
+                        let (words, spans) = OldDictionary.keyed(e.text[k])
+                        StudyWords(words: WriterText.set(words, cut: false))
+                        if !spans.isEmpty { PassageKeys(spans: spans, in: "\(k)") }
+                    }
                     if depth == .deep, !e.refs.isEmpty {
                         StudyFold(name: e.refsName, isOpen: $allRefs) {
                             StudyWords(words: refs(e))
@@ -103,8 +108,8 @@ struct DictionaryBookPage: View {
     let book: DictionaryBook
     @State private var rows: Result<[OldDictionary.Row], Error>?
     @State private var tries = 0
-    @State private var query = ""
-    @State private var letter: String?
+    @Stays("query") private var query = ""
+    @Stays("letter") private var letter: String? = nil
 
     var body: some View {
         let asked = query.trimmingCharacters(in: .whitespacesAndNewlines)

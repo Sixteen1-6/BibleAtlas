@@ -151,7 +151,7 @@ final class NotesWordsTests: XCTestCase {
         if d < .study, !langs.isEmpty { out.append("deeper\tstudy See the \(pieceList(langs)) words") }
         func key(_ name: String, _ to: Int?) -> String { "[\(to.map { "stop \($0)" } ?? "none")|\(name)]" }
         out.append("walk\t\(key("Previous", walk.before))Wordplay walk\(walk.number > 0 ? ": \(walk.number) of \(data.walk.count)" : "")\(key("Next", walk.after))")
-        return out + ["foot\t\(w.foot)", "source\t\(w.source)"]
+        return out + ["foot\t\(AfterNotice<EmptyView>.reminder)", "source\t\(w.source)"]
     }
 
     private static func poem(_ p: WordplayData.Poem, _ d: Depth, _ x: All) -> [String] {
@@ -215,7 +215,7 @@ final class NotesWordsTests: XCTestCase {
             }
             out += others.first.map { passage($0, d) }
             if !others.rest.isEmpty {
-                out.append(open ? "all\t\(others.rest.map { "[go \($0)|\(x.a.label($0))]" }.joined(separator: " · "))" : "person\t[set|\(p.every(others.rest.count))]")
+                out.append(open ? "all\t\(others.rest.map { "[go \($0)|\(x.a.label($0))]" }.joined(separator: " · "))" : "person\t[set|\(p.every("\(others.rest.count)"))]")
             }
         }
         if d >= .deep { out.append("how\t\(w.how) [source theographic|\(w.about)]") }

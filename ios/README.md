@@ -4,7 +4,7 @@ A native SwiftUI app over the site's own data. Reading, search, links, places an
 
 Tap a verse and the bar is about that verse: Read, Links, Places, Writers, Words, More. Only what the verse has is there. Every screen has one shape: a picture above, a card with large keys under the thumb, the bar below. The levels are the site's (`web/src/depth.ts`) and start at Simple; Study adds Words and journeys, Deep adds Writers. A deeper part asked for by name in More opens for that verse only: the level changes nowhere but at its own switch.
 
-More is a list of what else the verse has: its strongest links in the Bible as whole lines, then the rest by group, its themes, and one quiet row for what the next level adds, which unfolds in place on that verse only. A page can go deeper than the level too, and only that page does (`PageDepth`).
+More is a list of what else the verse has: its strongest links in the Bible as whole lines, then the rest by group, its themes, and one quiet row for what the next level adds, which unfolds in place on that verse only. A page can go deeper than the level too, and only that page does (`PageDepth`). Where no note leads to another passage, the verse's strongest link stands there in its own words, so More never opens empty. The level's own switch is one tap away in the quiet line at its foot, which holds still while the list changes.
 
 ## Run it
 
@@ -24,7 +24,8 @@ More is a list of what else the verse has: its strongest links in the Bible as w
   - Writers: the notes the site shows, in the same words and order. They open only after the two-page commentary notice (`CommentaryNotice`), as on the site; anything else that is commentary, links to it included, must go behind it too.
 - `BibleAtlas/Notes`: the notes on a verse. `VerseNotes` lists them in the site's order; a note is a line under a verse, or nothing, and a page (`VerseNote`, in `Note.swift`). `MoreFinder` asks them all before More opens.
   - The pages and what they lead to are the cases of `VerseStep` (`VerseSheet.swift`), so that Back is always at the foot, above the bar, a swipe from the edge goes back too, and a verse opened from a page leads back to that page. Add a case for a new page rather than a link with a page inside it.
-  - What people wrote about the Bible stays behind the commentary notice: a note's own page shows the site's closed words and the key to the notice (`AfterNotice`).
+  - A page that is gone back to is as it was left (`LeftPages.swift`): its scroll view has `keepsPlace()`, and what the reader opens or picks on it is `@Stays` rather than `@State`.
+  - What people wrote about the Bible stays behind the commentary notice: a note's own page shows the site's closed words (`AfterNotice`), with the key to the notice at its foot by the thumb (`noteFoot`).
   - `PageNotes` holds what the page itself shows of them: the Layers mark on a verse, and under a chapter's title when it happened and whether it is an alphabet poem or partly in Aramaic.
 - `BibleAtlas/Search`: the site's search (`web/src/data/search.ts`, `fold.ts`) in Swift, tested against it.
 - `BibleAtlas/Audio`: "Your own audio". `AudioShelf` is where a voice for everyone would plug in; none is included.
@@ -42,6 +43,8 @@ These tests hold the app to the site's own code on every verse or chapter, by a 
 | `layers` | `LayersTests` | `web/src/ui/Layers.tsx`, "Often asked", "Hard passages" |
 | `study` | `StudyTests` | the extras for study notes, customs and the old dictionaries, `web/src/ui/Dictionary.tsx` |
 | `when` | `WhenTests` | `web/src/ui/ChapterWhen.tsx`, `web/src/data/eras.ts` |
+
+Those tests hold the words. `NotePagesTests` puts the pages of the same fixtures on the screen and holds them to showing those words at each level, nothing of a deeper one, and no commentary before the notice; a new page of commentary needs a verse to be tried on there.
 
 To open a debug build at a verse: launch it with `-debugVerse 26136 -debugTab links -depth deep` (a verse is its number from 0 for Genesis 1:1), and `-placesStop 9` for a stop of its journey.
 

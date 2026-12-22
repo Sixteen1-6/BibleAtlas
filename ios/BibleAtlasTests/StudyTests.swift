@@ -214,6 +214,15 @@ final class StudyTests: XCTestCase {
         for v in has.sorted() { for l in try OldDictionary.listings(v, a) where slugs[l.book]?.contains(l.slug) != true { XCTFail("\(l.id) on \(a.label(v))") } }
     }
 
+    /// A passage named by a number alone is a key with its whole name, and the words stay as they are.
+    func testANumberAloneIsNotALink() async throws {
+        let a = try await AtlasTests.atlas(), from: [WriterRun] = [.verses(26136, 26136, "John 3:16"), .words(", "), .verses(26137, 26137, "17"), .words(", "), .verses(26138, 26139, "18-19")]
+        let (words, spans) = OldDictionary.keyed(from)
+        XCTAssertEqual(words.map(\.length), from.map(\.length))
+        XCTAssertEqual(spans.map(a.label), ["John 3:17", "John 3:18–19"])
+        XCTAssertEqual(words.filter { if case .verses = $0 { true } else { false } }.count, 1)
+    }
+
     func testTheirSourcesAreCredited() async throws {
         let a = try await AtlasTests.atlas()
         for id in ["aquifer-osn", "freeman-customs", "easton", "smith"] {

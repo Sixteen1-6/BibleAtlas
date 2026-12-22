@@ -238,7 +238,7 @@ private struct AskedView: View {
                 }
                 if !card.helps.isEmpty {
                     head("Passages that help")
-                    PassageKeys(spans: card.helps)
+                    PassageKeys(spans: card.helps, in: card.question)
                 }
                 if !card.pages.isEmpty {
                     head("Read more")
@@ -271,7 +271,7 @@ private struct AskedView: View {
             }
             .accessibilityElement(children: .combine)
             Text(v.text).scripture(scale: 0.9).foregroundStyle(Color("Ink"))
-            if !v.refs.isEmpty { PassageKeys(spans: v.refs) }
+            if !v.refs.isEmpty { PassageKeys(spans: v.refs, in: v.text) }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(16)

@@ -96,7 +96,7 @@ struct CustomsPage: View {
     @State private var got: Result<[Customs.Entry], Error>?
     @State private var tries = 0
     /// The long entries that are open in full.
-    @State private var open: Set<Int> = []
+    @Stays("open") private var open: Set<Int> = []
 
     var body: some View {
         NotePage(verse: verse, title: "Life in Bible times", source: Customs.source) {

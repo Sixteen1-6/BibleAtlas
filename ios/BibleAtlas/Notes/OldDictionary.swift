@@ -151,6 +151,20 @@ enum OldDictionary {
         return Entry(name: name, text: WriterNote.paragraphs(runs), refs: refs, twin: twin)
     }
 
+    /// The words of a paragraph, and the passages it names by a verse's number alone, as
+    /// "John 3:16, 17, 18" does. A number is too small for a thumb and does not say which
+    /// chapter it is of, so it stays plain words, and its passage is a key under them.
+    static func keyed(_ runs: [WriterRun]) -> (words: [WriterRun], spans: [NoteSpan]) {
+        var spans: [NoteSpan] = []
+        let words = runs.map { r -> WriterRun in
+            guard case .verses(let from, let to, let s) = r, s.allSatisfy({ $0.isNumber || $0 == "-" || $0 == "–" }) else { return r }
+            let span = NoteSpan(from: from, to: max(from, to))
+            if !spans.contains(span) { spans.append(span) }
+            return .words(s)
+        }
+        return (words, spans)
+    }
+
     // MARK: Finding one
 
     /// An entry in a dictionary's list of names.

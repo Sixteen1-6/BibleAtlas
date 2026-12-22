@@ -9,7 +9,7 @@ struct ThemePage: View {
 
     var body: some View {
         let t = app.atlas.themes[theme]
-        PassageList(title: "Theme", more: "More on this theme", address: app.atlas.address(theme: theme), ready: !verses.isEmpty) {
+        PassageList(more: "More on this theme", address: app.atlas.address(theme: theme), ready: !verses.isEmpty) {
             Text(t.name).font(.title.weight(.semibold)).fontDesign(.serif).foregroundStyle(Color("Ink"))
                 .accessibilityAddTraits(.isHeader)
             Text(t.blurb).font(.body).foregroundStyle(Color("Muted"))

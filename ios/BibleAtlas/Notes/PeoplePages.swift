@@ -105,7 +105,7 @@ private struct PersonView: View {
         }
         ForEach(others.first, id: \.self) { VersePiece($0) }
         if !others.rest.isEmpty {
-            NavigationLink(person.every(others.rest.count), value: VerseStep.people(index)).buttonStyle(PieceKey())
+            NavigationLink(person.every(others.rest.count.formatted(.number.locale(Locale(identifier: "en_US")))), value: VerseStep.people(index)).buttonStyle(PieceKey())
         }
     }
 }
@@ -155,7 +155,7 @@ struct PersonVerses: View {
     @State private var person: PeopleData.Person?
 
     var body: some View {
-        PassageList(title: "Person", ready: person != nil) {
+        PassageList(ready: person != nil) {
             if let person {
                 Text(person.name).font(.title.weight(.semibold)).fontDesign(.serif).foregroundStyle(Color("Ink"))
                     .accessibilityAddTraits(.isHeader)

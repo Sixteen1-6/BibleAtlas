@@ -183,7 +183,7 @@ struct StudyNotesPage: View {
     @State private var got: Result<StudyNotes.Page, Error>?
     @State private var tries = 0
     /// The passage notes the reader opened or closed.
-    @State private var turned: [Int: Bool] = [:]
+    @Stays("turned") private var turned: [Int: Bool] = [:]
 
     var body: some View {
         NotePage(verse: verse, title: "Study notes", source: StudyNotes.source) {

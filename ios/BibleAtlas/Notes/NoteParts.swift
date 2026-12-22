@@ -122,8 +122,15 @@ final class NotePacks: @unchecked Sendable {
     func json(_ name: String) throws -> Any { try JSONSerialization.jsonObject(with: file(name)) }
 }
 
+/// The key to the commentary notice a page shows at its foot, by the thumb.
+struct ClosedKey: PreferenceKey {
+    static let defaultValue: String? = nil
+    static func reduce(value: inout String?, nextValue: () -> String?) { value = value ?? nextValue() }
+}
+
 /// People's words about the Bible: until the reader has finished the notice, the
-/// site's closed line and its button in their place; then the words, and the reminder.
+/// site's closed line in their place, with its button at the foot of the page
+/// (`noteFoot`); then the words, and the reminder.
 struct AfterNotice<Content: View>: View {
     let line: String
     let button: String
@@ -148,11 +155,18 @@ struct AfterNotice<Content: View>: View {
                 .padding(.top, 4)
             } else {
                 Text(line).scripture(scale: 0.9).foregroundStyle(Color("Ink")).fixedSize(horizontal: false, vertical: true)
-                Button { asking = true } label: { Text(button).frame(maxWidth: .infinity) }
-                    .buttonStyle(BigKey(main: true))
+                    .preference(key: ClosedKey.self, value: button)
             }
         }
-        .commentaryNotice(isPresented: $asking) { finished in if finished { atStart = true } }
+        .commentaryNotice(isPresented: $asking)
+        .onChange(of: Commentary.shared.isOpen) { _, isOpen in
+            guard isOpen else { return }
+            // Once the notice is off the screen.
+            Task {
+                try? await Task.sleep(for: .milliseconds(700))
+                atStart = true
+            }
+        }
     }
 }
 
@@ -174,9 +188,19 @@ struct PassageKey: Hashable, Sendable {
 struct PassageKeys<Extra: View>: View {
     let keys: [PassageKey]
     @ViewBuilder let extra: () -> Extra
-    @State private var open: Int?
+    @Stays private var open: Int?
+    /// The name of what opens, for the page to bring it into view.
+    @State private var name = UUID().uuidString
+    @Environment(\.reveal) private var reveal
     @Environment(AppModel.self) private var app
     @Environment(\.accessibilityReduceMotion) private var still
+
+    /// `part` is the part of the page they are in: two parts can name the same passages.
+    init(keys: [PassageKey], in part: String, @ViewBuilder extra: @escaping () -> Extra) {
+        self.keys = keys
+        self.extra = extra
+        _open = Stays(wrappedValue: nil, "passage of \(part)")
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -187,7 +211,7 @@ struct PassageKeys<Extra: View>: View {
             if let i = open, keys.indices.contains(i) {
                 let k = keys[i]
                 PassageWords(span: k.span, kind: k.about, note: k.isDashed ? PassageKey.dashed : nil, fill: "SurfaceRaised")
-                    .id(i)
+                    .id("\(name) \(i)")
                     .transition(still ? .identity : .opacity)
             }
         }
@@ -195,7 +219,10 @@ struct PassageKeys<Extra: View>: View {
 
     private func key(_ i: Int) -> some View {
         let k = keys[i], on = open == i, name = app.atlas.label(k.span)
-        return Button { withAnimation(still ? nil : .snappy(duration: 0.2)) { open = on ? nil : i } } label: {
+        return Button {
+            withAnimation(still ? nil : .snappy(duration: 0.2)) { open = on ? nil : i }
+            if !on { reveal?("\(self.name) \(i)") }
+        } label: {
             HStack(alignment: .firstTextBaseline, spacing: 3) {
                 if k.quote != nil { Text("“").font(.system(.body, design: .serif, weight: .bold)).foregroundStyle(Color.accentColor) }
                 Text(name).font(.subheadline.weight(.medium)).foregroundStyle(Color("LinkBlue"))
@@ -214,8 +241,8 @@ struct PassageKeys<Extra: View>: View {
 }
 
 extension PassageKeys where Extra == EmptyView {
-    init(spans: [NoteSpan]) {
-        self.init(keys: spans.map { PassageKey(span: $0) }) { EmptyView() }
+    init(spans: [NoteSpan], in part: String) {
+        self.init(keys: spans.map { PassageKey(span: $0) }, in: part) { EmptyView() }
     }
 }
 

@@ -35,7 +35,7 @@ struct PeopleData: Sendable {
             let all = verses.filter { $0 != v }
             return (Array(all.prefix(3)), Array(all.dropFirst(3)))
         }
-        func every(_ rest: Int) -> String { "Every verse that names \(short) (\(rest) more)" }
+        func every(_ rest: String) -> String { "Every verse that names \(short) (\(rest) more)" }
 
         /// The family as it is named, only what there is.
         var kin: [(name: String, people: [Int])] { zip(PeopleData.kinds, family).filter { !$1.isEmpty }.map { ($0, $1) } }

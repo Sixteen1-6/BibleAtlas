@@ -69,41 +69,80 @@ extension EnvironmentValues {
 struct StepKeys: Equatable {
     var step: VerseStep?
     var way: Binding<Way>?
+    /// How this page was left, to come back to.
+    var left: LeftPage?
 
     /// Takes this page to a deeper level.
     func deepen(_ d: Depth) { if let step { way?.wrappedValue.asked[step] = d } }
     /// Goes on to a Hebrew or Greek word from inside a text.
     func openWord(_ r: Int) { way?.wrappedValue.path.append(.word(r)) }
 
-    static func == (a: Self, b: Self) -> Bool { a.step == b.step && (a.way == nil) == (b.way == nil) }
+    static func == (a: Self, b: Self) -> Bool { a.step == b.step && (a.way == nil) == (b.way == nil) && a.left === b.left }
 }
 
 /// The way back at the foot of a page, by the thumb. On its own, so that a page is
 /// not made again each time the way back is.
-struct BackBar: View {
+struct BackBar<Keys: View>: View {
     var color = "Page"
+    /// The page's own keys, over it.
+    @ViewBuilder var keys: Keys
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        Button { dismiss() } label: { Text("Back").frame(maxWidth: .infinity) }
-            .buttonStyle(BigKey())
-            .frame(maxWidth: 640)
-            .padding(.horizontal, 20)
-            .padding(.vertical, 8)
-            .frame(maxWidth: .infinity)
-            .background { Color(color).ignoresSafeArea() }
+        VStack(spacing: 8) {
+            keys
+            Button { dismiss() } label: { Text("Back").frame(maxWidth: .infinity) }
+                .buttonStyle(BigKey())
+        }
+        .frame(maxWidth: 640)
+        .padding(.horizontal, 20)
+        .padding(.vertical, 8)
+        .frame(maxWidth: .infinity)
+        .background { Color(color).ignoresSafeArea() }
+    }
+}
+
+extension BackBar where Keys == EmptyView {
+    init(color: String = "Page") { self.init(color: color) { EmptyView() } }
+}
+
+extension View {
+    /// The foot of a note's page: the way back, and over it the key to the commentary
+    /// notice while the page waits for it (AfterNotice).
+    func noteFoot() -> some View { noteFoot { EmptyView() } }
+    func noteFoot(@ViewBuilder keys: @escaping () -> some View) -> some View { modifier(NoteFoot(keys: keys)) }
+}
+
+private struct NoteFoot<Keys: View>: ViewModifier {
+    let keys: () -> Keys
+    @State private var closed: String?
+    @State private var asking = false
+
+    func body(content: Content) -> some View {
+        content
+            .onPreferenceChange(ClosedKey.self) { name in MainActor.assumeIsolated { closed = name } }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                BackBar {
+                    if let closed {
+                        Button { asking = true } label: { Text(closed).frame(maxWidth: .infinity) }.buttonStyle(BigKey(main: true))
+                    } else { keys() }
+                }
+            }
+            .commentaryNotice(isPresented: $asking)
     }
 }
 
 /// The frame of every note's page: the verse, the note, and its source at the end.
 /// The way back stays by the thumb.
-struct NotePage<Content: View>: View {
+struct NotePage<Content: View, Keys: View>: View {
     let verse: Int
     let title: String
     /// The chapter, when the page is about all of it.
     var chapter: Place?
     var source: String?
     @ViewBuilder let content: () -> Content
+    /// Keys of its own over the way back.
+    @ViewBuilder let keys: () -> Keys
     @Environment(AppModel.self) private var app
 
     var body: some View {
@@ -127,9 +166,16 @@ struct NotePage<Content: View>: View {
             .padding(.vertical, 20)
             .frame(maxWidth: .infinity)
         }
+        .keepsPlace()
         .background(Color("Page"))
-        .safeAreaInset(edge: .bottom, spacing: 0) { BackBar() }
+        .noteFoot(keys: keys)
         .toolbar(.hidden, for: .navigationBar)
+    }
+}
+
+extension NotePage where Keys == EmptyView {
+    init(verse: Int, title: String, chapter: Place? = nil, source: String? = nil, @ViewBuilder content: @escaping () -> Content) {
+        self.init(verse: verse, title: title, chapter: chapter, source: source, content: content) { EmptyView() }
     }
 }
 

@@ -122,6 +122,7 @@ struct OriginalWordsPage: View {
             .padding(.horizontal, 20)
             .padding(.bottom, 24)
         }
+        .keepsPlace()
         .background(Color("Surface"))
         .task { words = await OriginalWords.of(verse, in: app.atlas) }
     }
@@ -162,7 +163,7 @@ struct WordPage: View {
 
     var body: some View {
         let l = app.atlas.lemmas
-        PassageList(title: "Word", more: "More on this word", address: app.atlas.address(root: root), ready: !verses.isEmpty) {
+        PassageList(more: "More on this word", address: app.atlas.address(root: root), ready: !verses.isEmpty) {
             Text(l.word[root]).font(.largeTitle).fontDesign(.serif).foregroundStyle(Color("Ink"))
                 .accessibilityAddTraits(.isHeader)
             Text([OriginalWords.aloud(l.translit[root]), app.atlas.language(ofRoot: root)].filter { !$0.isEmpty }.joined(separator: " · "))

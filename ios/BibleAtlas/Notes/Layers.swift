@@ -126,6 +126,13 @@ struct LayerPassage: Sendable {
     private let source: String
     private let reviewed: [String]
 
+    /// What the page shows. At Simple one note, and the others under it when they are
+    /// asked for, so that the one that was read stays where it is.
+    func shown(all: Bool, _ depth: Depth) -> [LayerCard] {
+        guard depth < .study, cards.indices.contains(lead) else { return cards }
+        return [cards[lead]] + (all ? cards.indices.filter { $0 != lead }.map { cards[$0] } : [])
+    }
+
     /// Said of them all, at Deep.
     func about(_ shown: [LayerCard]) -> String {
         "\(source) Each note names the writers it rests on, with a link to read each one. "

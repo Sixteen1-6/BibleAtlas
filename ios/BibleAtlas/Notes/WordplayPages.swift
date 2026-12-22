@@ -1,4 +1,4 @@
-// The pages behind the wordplay lines: a verse's plays and names, with the walk
+// The pages behind the wordplay lines: a verse's plays and names, the walk
 // through every one in the Bible, and an alphabet poem.
 
 import SwiftUI
@@ -9,72 +9,85 @@ struct WordplayPage: View {
     @Environment(AppModel.self) private var app
     @State private var data: WordplayData?
     @State private var failed = false
-    @State private var asking = false
-    /// The walk's stop that is up, or nil for this verse's own plays.
-    @State private var stop: Int?
 
     var body: some View {
-        ScrollViewReader { scroll in
-            NotePage(verse: here, title: title, source: data == nil ? nil : WordplayWords.source) {
-                if let data {
-                    if Commentary.shared.isOpen { notes(data) } else { closed(data) }
-                } else {
-                    WaitingPiece(failed: failed)
+        NotePage(verse: verse, title: title, source: data == nil ? nil : WordplayWords.source) {
+            if let data {
+                let plays = data.plays[verse] ?? []
+                WordplayNotes(plays: plays, here: verse, data: data) {
+                    if let stop = data.start(from: verse) {
+                        NavigationLink(value: VerseStep.walk(stop)) { NoteLinkRow(name: "Wordplay walk: all \(data.walk.count) places, one by one") }.buttonStyle(.plain)
+                    }
                 }
+            } else {
+                WaitingPiece(failed: failed)
             }
-            // A stop on the walk starts at the top of its page.
-            .onChange(of: stop) { scroll.scrollTo(here, anchor: .bottom) }
         }
-        .commentaryNotice(isPresented: $asking)
         .task {
             data = await WordplayNote.data.get(app.atlas)
             failed = data == nil
         }
     }
+}
 
-    private var here: Int { stop.flatMap { data?.walk[$0] } ?? verse }
+/// The plays of a verse, once the commentary notice has been finished.
+private struct WordplayNotes<More: View>: View {
+    let plays: [WordplayData.Play]
+    let here: Int
+    let data: WordplayData
+    /// The verse's own words are over them.
+    var isShown = false
+    @ViewBuilder let more: More
 
-    @ViewBuilder private func closed(_ data: WordplayData) -> some View {
-        let words = WordplayWords.closed(data.plays[verse] ?? [])
-        LeadPiece(words.line)
-        Button { asking = true } label: { Text(words.button).frame(maxWidth: .infinity) }.buttonStyle(BigKey(main: true))
-    }
-
-    @ViewBuilder private func notes(_ data: WordplayData) -> some View {
-        let plays = (stop == nil ? data.plays[verse] : data.stops[here]) ?? []
-        // On the walk, the verse itself comes first: the reader has not seen it yet.
-        if stop != nil { VersePiece(here).id(here) }
-        LeadPiece(WordplayWords.lead(plays, data.said))
-        ForEach(plays, id: \.id) { p in
-            WordplayCard(play: p, here: here, sounds: data.said, shown: stop != nil)
+    var body: some View {
+        let closed = WordplayWords.closed(plays), langs = data.said.languages(plays)
+        AfterNotice(line: closed.line, button: closed.button) {
+            LeadPiece(WordplayWords.lead(plays, data.said))
+            ForEach(plays, id: \.id) { WordplayCard(play: $0, here: here, sounds: data.said, shown: isShown) }
+            if !langs.isEmpty { DeeperPiece(.study, "See the \(pieceList(langs)) words") }
+            more
         }
-        let langs = data.said.languages(plays)
-        if !langs.isEmpty { DeeperPiece(.study, "See the \(pieceList(langs)) words") }
-        walk(data)
-        VStack(alignment: .leading, spacing: 0) {
-            Text(WordplayWords.foot).font(.footnote).foregroundStyle(Color("Muted"))
-            QuietKey("See the notice again") { asking = true }
-        }
-        .padding(.top, 6)
     }
+}
 
-    private func walk(_ data: WordplayData) -> some View {
-        let w = data.around(verse, stop: stop)
-        return VStack(spacing: 8) {
-            Text("Wordplay walk\(w.number > 0 ? ": \(w.number) of \(data.walk.count)" : "")").font(.footnote).foregroundStyle(Color("Muted"))
-            HStack(spacing: 10) {
-                key("Previous", w.before, data)
-                key("Next", w.after, data)
+/// The walk through every play on words in the Bible, a verse at a time. Its keys stand
+/// still at the foot, so a thumb can tap on.
+struct WordplayWalkPage: View {
+    @Stays private var stop: Int
+    @Environment(AppModel.self) private var app
+    @Environment(\.steps) private var steps
+    @State private var data: WordplayData?
+
+    init(from: Int) { _stop = Stays(wrappedValue: from, "stop") }
+
+    var body: some View {
+        if let data {
+            let here = data.walk[stop], to = data.around(here, stop: stop)
+            NotePage(verse: here, title: "Wordplay walk", source: WordplayWords.source) {
+                HintPiece("\(to.number) of \(data.walk.count)")
+                VersePiece(here)
+                WordplayNotes(plays: data.stops[here] ?? [], here: here, data: data, isShown: true) { EmptyView() }
+            } keys: {
+                HStack(spacing: 8) {
+                    key("Previous", to.before, data)
+                    key("Next", to.after, data)
+                }
             }
+            // Each stop starts at the top of its page.
+            .id(stop)
+        } else {
+            Color("Page").ignoresSafeArea()
+                .toolbar(.hidden, for: .navigationBar)
+                .task { data = await WordplayNote.data.get(app.atlas) }
         }
-        .frame(maxWidth: .infinity)
-        .padding(.top, 14)
-        .overlay(alignment: .top) { Color("Hairline").frame(height: 1) }
-        .padding(.top, 6)
     }
 
     private func key(_ name: String, _ to: Int?, _ data: WordplayData) -> some View {
-        Button { if let to { stop = to } } label: { Text(name).frame(maxWidth: .infinity) }
+        Button {
+            guard let to else { return }
+            steps.left?.toTop()
+            stop = to
+        } label: { Text(name).frame(maxWidth: .infinity) }
             .buttonStyle(BigKey())
             .disabled(to == nil)
             .accessibilityHint(to.map { app.atlas.label(data.walk[$0]) } ?? "")

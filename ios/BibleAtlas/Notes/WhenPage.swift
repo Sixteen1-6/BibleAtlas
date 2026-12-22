@@ -41,7 +41,8 @@ struct WhenPage: View {
                 Text(ChapterWhen.framing).font(.subheadline).foregroundStyle(Color("Muted")).padding(.top, 12)
                 WhenPicture(timeline: when.timeline).padding(.top, 20)
                 if !when.happened.isEmpty {
-                    WhenHead("When it happened")
+                    // It is the page's own title when there is only this.
+                    if when.dates.isEmpty { Color.clear.frame(height: 20) } else { WhenHead("When it happened") }
                     card { WhenLines(lines: when.happened) }
                 }
                 if !when.dates.isEmpty { written }
@@ -61,7 +62,7 @@ struct WhenPage: View {
     }
 
     @ViewBuilder private var written: some View {
-        WhenHead("When it was written")
+        if when.era == nil { Color.clear.frame(height: 20) } else { WhenHead("When it was written") }
         VStack(spacing: 12) {
             ForEach(Array((all ? when.dates[...] : when.dates.prefix(ChapterWhen.few)).enumerated()), id: \.offset) { _, d in
                 card { WhenLines(lines: d.lines) }

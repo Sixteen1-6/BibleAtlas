@@ -82,6 +82,16 @@ import XCTest
         }
     }
 
+    /// Asked for all of them, the one that was read stays first and none is lost.
+    func testTheLayerThatWasReadStaysWhereItIs() async throws {
+        let a = try await AtlasTests.atlas(), index = try LayerShelf.index.get(), v = a.verse(Place(book: 22, chapter: 7), 14)
+        let p = try LayerShelf.passage(XCTUnwrap(index.passage(at: v)), a), one = p.shown(all: false, .simple), all = p.shown(all: true, .simple)
+        XCTAssertEqual(one.map(\.text), [p.cards[p.lead].text])
+        XCTAssertEqual(all.first?.text, one.first?.text)
+        XCTAssertEqual(all.map(\.text).sorted(), p.cards.map(\.text).sorted())
+        XCTAssertEqual(p.shown(all: false, .study).map(\.text), p.cards.map(\.text))
+    }
+
     func testAFewPassagesWordForWord() async throws {
         let a = try await AtlasTests.atlas(), f = try Self.fixtures(), index = try LayerShelf.index.get()
         XCTAssertEqual(f.layers.kept.count, 12)

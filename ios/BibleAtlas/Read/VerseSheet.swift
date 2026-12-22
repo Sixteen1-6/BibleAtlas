@@ -10,6 +10,8 @@ enum VerseStep: Hashable {
     case words(Int)
     /// A note on the verse, by its id, and the level it was opened at.
     case note(String, at: Depth)
+    /// The walk through every play on words in the Bible, from one of its stops.
+    case walk(Int)
     /// A note on a whole chapter.
     case chapter(String, Place)
     /// The layers of another verse, which lead to this one.
@@ -21,9 +23,17 @@ enum VerseStep: Hashable {
 
 /// Where the reader is among the steps of a screen.
 struct Way: Equatable {
+    /// Where the first page was opened from, when that was the text: its way back leads there.
+    enum Home { case page, verse }
+
     var path: [VerseStep] = []
     /// The pages that were taken deeper than the reader's level.
     var asked: [VerseStep: Depth] = [:]
+    var home: Home?
+    /// How each of the pages was left. It goes with the way, so a page that is gone back to is as it was.
+    let left = LeftPages()
+
+    static func == (a: Self, b: Self) -> Bool { a.path == b.path && a.asked == b.asked && a.home == b.home && a.left === b.left }
 }
 
 /// A verse's screen with steps inside it. The way back is at the foot of each, and
@@ -39,6 +49,12 @@ struct VerseSteps<Start: View>: View {
         StepStack(verse: verse, way: $way) { start }
             .onChange(of: way, initial: true) { app.ways[tab] = way }
             .onChange(of: app.again) { if app.tab == tab { way = Way() } }
+            // Opened from the text, the first page leads back to the text.
+            .onChange(of: way.path) { old, new in
+                guard let home = way.home, new.isEmpty, !old.isEmpty else { return }
+                way = Way()
+                if home == .verse { app.tab = .read } else { app.closeVerse() }
+            }
             // Back from a verse that was followed from a page: it is open where it was.
             .onChange(of: app.tab, initial: true) {
                 guard app.tab == tab, let kept = app.stays[verse]?.way else { return }
@@ -59,11 +75,19 @@ struct StepStack<Start: View>: View {
             let end = AboveBar(end: g.frame(in: .global).maxY)
             NavigationStack(path: $way.path) {
                 start
+                    .environment(\.steps, StepKeys(way: $way, left: way.left.start))
+                    // A swipe back to the text does not show the list on its way.
+                    .opacity(way.home == nil ? 1 : 0)
                     .modifier(end)
                     .toolbar(.hidden, for: .navigationBar)
                     .background { SwipesBack() }
-                    .navigationDestination(for: VerseStep.self) { StepPage(step: $0, verse: verse, way: $way).modifier(end) }
+                    .navigationDestination(for: VerseStep.self) {
+                        // On each page too: one that is opened at once comes up without the start ever being seen.
+                        StepPage(step: $0, verse: verse, way: $way).modifier(end).background { SwipesBack() }
+                    }
             }
+            // Opened anew, a page starts as it always does.
+            .onChange(of: way.path) { old, new in Set(old).subtracting(new).forEach(way.left.forget) }
         }
     }
 }
@@ -72,11 +96,20 @@ struct StepPage: View {
     let step: VerseStep
     let verse: Int
     @Binding var way: Way
+    /// Its own from when it opens, also while it is on its way out.
+    @State private var left: LeftPage
+
+    init(step: VerseStep, verse: Int, way: Binding<Way>) {
+        self.step = step
+        self.verse = verse
+        _way = way
+        _left = State(initialValue: way.wrappedValue.left.page(step))
+    }
 
     var body: some View {
         page
             .environment(\.asked, way.asked[step] ?? opened)
-            .environment(\.steps, StepKeys(step: step, way: $way))
+            .environment(\.steps, StepKeys(step: step, way: $way, left: left))
     }
 
     private var opened: Depth { if case .note(_, let d) = step { d } else { .simple } }
@@ -91,6 +124,7 @@ struct StepPage: View {
                 .safeAreaInset(edge: .bottom, spacing: 0) { BackBar(color: "Surface") }
                 .toolbar(.hidden, for: .navigationBar)
         case .note(let id, _): VerseNotes.note(id)?.page(verse)
+        case .walk(let i): WordplayWalkPage(from: i)
         case .chapter(let id, let p): (VerseNotes.note(id) as? any ChapterNote)?.page(p)
         case .layers(let v): LayersPage(verse: v)
         case .person(let i): PersonPage(index: i, verse: verse)
@@ -136,7 +170,6 @@ private struct SwipesBack: UIViewControllerRepresentable {
 
 /// What a word or a theme is, over the verses that hold it.
 struct PassageList<Content: View>: View {
-    let title: String
     /// The name and the address of the site's own page on it.
     var more: String?, address: URL?
     /// Whether every row is there to be gone back to.
@@ -149,7 +182,7 @@ struct PassageList<Content: View>: View {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 0) { content }
                     .padding(.horizontal, 20)
-                    .padding(.bottom, 24)
+                    .padding(.vertical, 20)
             }
             .onChange(of: ready, initial: true) {
                 guard ready, let v = app.focus, let row = app.stays[v]?.row else { return }
@@ -167,8 +200,7 @@ struct PassageList<Content: View>: View {
         .safeAreaInset(edge: .bottom, spacing: 0) {
             if let more, let address { SiteBar(name: more, address: address) } else { BackBar(color: "Surface") }
         }
-        .navigationTitle(title)
-        .navigationBarTitleDisplayMode(.inline)
+        .toolbar(.hidden, for: .navigationBar)
     }
 }
 

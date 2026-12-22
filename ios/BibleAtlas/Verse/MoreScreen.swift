@@ -1,5 +1,5 @@
-// What else there is on a tapped verse: its notes, its themes, how deep to go,
-// and the website's fuller page. As on the site (VerseExtras.tsx), the
+// What else there is on a tapped verse: its notes, its themes, what the next level
+// has, and the website's fuller page. As on the site (VerseExtras.tsx), the
 // strongest links in the Bible come first as whole lines, then the rest by group.
 
 import SwiftUI
@@ -7,32 +7,36 @@ import SwiftUI
 struct MoreScreen: View {
     let verse: Int
     @Environment(AppModel.self) private var app
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
     @State private var more: VerseMore?
     /// The level whose notes were asked for on this verse, past the reader's own.
     @State private var unfolded: Depth?
     @State private var site = false
+    @State private var levels = false
 
     var body: some View {
-        GeometryReader { screen in
-            VerseSteps(verse: verse, tab: .more) {
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 0) {
-                        head
-                        // All at once: no row moves under a thumb.
-                        if let more {
-                            notes(more)
-                            Spacer(minLength: 24)
-                            card(more).frame(maxWidth: .infinity)
+        VerseSteps(verse: verse, tab: .more) {
+            VStack(spacing: 0) {
+                GeometryReader { room in
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 0) {
+                            head.fixedSize(horizontal: false, vertical: true)
+                            Spacer(minLength: 18)
+                            // All at once: no row moves under a thumb. Its rows are never pressed together.
+                            if let more { notes(more).fixedSize(horizontal: false, vertical: true) }
                         }
+                        // By the thumb when there is room.
+                        .frame(minHeight: room.size.height)
                     }
-                    // The card is by the thumb when there is room, and scrolls with the rest when not.
-                    .frame(minHeight: screen.size.height, alignment: .top)
+                    .scrollBounceBehavior(.basedOnSize)
+                    .keepsPlace()
                 }
-                .scrollBounceBehavior(.basedOnSize)
-                .background(Color("Page"))
+                foot
             }
+            .background(Color("Page"))
         }
         .sheet(isPresented: $site) { FullAtlas(name: "More on the website", address: app.atlas.address(verse)) }
+        .sheet(isPresented: $levels) { DepthSheet() }
         .onAppear {
             if more == nil { more = MoreFinder.shared.kept(verse, app.depth) }
             unfolded = app.stays[verse]?.unfolded
@@ -52,6 +56,8 @@ struct MoreScreen: View {
             Text(text.isEmpty ? omittedVerse : text)
                 .scripture(scale: 0.85)
                 .foregroundStyle(Color(text.isEmpty ? "Muted" : "Ink"))
+                // The reader has just come from it: at the largest sizes it would fill the screen.
+                .lineLimit(isLargeType ? 2 : nil)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 20)
                 .padding(.top, 6)
@@ -63,11 +69,13 @@ struct MoreScreen: View {
     // MARK: The notes
 
     private func notes(_ m: VerseMore) -> some View {
-        VStack(alignment: .leading, spacing: 20) {
-            if !m.lead.isEmpty {
+        let steps = m.steps(past: app.depth)
+        return VStack(alignment: .leading, spacing: 20) {
+            if !m.lead.isEmpty || m.link != nil {
                 VStack(alignment: .leading, spacing: 8) {
                     Heading(NoteGroup.bible.name).padding(.leading, 4)
                     ForEach(m.lead) { r in key(r, lead: true).background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface"))) }
+                    if let l = m.link { strongest(l) }
                 }
             }
             ForEach(m.groups, id: \.group) { g, rows in
@@ -79,24 +87,37 @@ struct MoreScreen: View {
                 .padding(.top, g == .bible ? -12 : 0)
             }
             if !m.themes.isEmpty { ThemeKeys(themes: m.themes).padding(.leading, 4) }
-            ForEach(m.deeper.filter { $0.depth <= unfolded ?? .simple }, id: \.depth) { d, rows in
-                VStack(alignment: .leading, spacing: 8) {
-                    Heading("More at \(d.name)").padding(.leading, 4)
-                    card(rows)
+            ForEach(steps.filter { $0.depth <= unfolded ?? .simple }, id: \.depth) { s in
+                VStack(alignment: .leading, spacing: 0) {
+                    Button { unfold(steps.last { $0.depth < s.depth }?.depth) } label: {
+                        HStack(spacing: 8) {
+                            Heading("More at \(s.depth.name)")
+                            Image(systemName: "chevron.up").font(.caption.weight(.semibold)).foregroundStyle(Color("Muted")).accessibilityHidden(true)
+                        }
+                        .padding(.leading, 4)
+                    }
+                    .buttonStyle(RowStyle(inset: 0))
+                    .accessibilityHint("Folds it again")
+                    card(s.rows, tab: s.tab, m.counts)
                 }
             }
-            if let next = m.deeper.first(where: { $0.depth > unfolded ?? .simple }) { deeper(next.depth, next.rows.map(\.title)) }
+            if let next = steps.first(where: { $0.depth > unfolded ?? .simple }) { deeper(next) }
         }
         .padding(.horizontal, 16)
-        .padding(.top, 18)
+        .padding(.bottom, 16)
         .frame(maxWidth: 640, alignment: .leading)
         .frame(maxWidth: .infinity)
     }
 
-    private func card(_ rows: [NoteRow]) -> some View {
+    /// `tab` is the key of the bar that comes with these notes' level: it opens on this verse.
+    private func card(_ rows: [NoteRow], tab: VerseTab? = nil, _ counts: VerseCounts? = nil) -> some View {
         VStack(spacing: 0) {
+            if let tab {
+                Button { app.go(tab) } label: { face(nil, tab == .words ? "Its original words, one by one" : counts?.writers == 1 ? "What a Christian writer wrote" : "What \(counts?.writers ?? 0) Christian writers wrote") }
+                    .buttonStyle(RowStyle(inset: 0))
+            }
             ForEach(rows) { r in
-                if r.id != rows.first?.id { Color("Hairline").frame(height: 1).padding(.leading, 16) }
+                if tab != nil || r.id != rows.first?.id { Color("Hairline").frame(height: 1).padding(.leading, 16) }
                 key(r, lead: false)
             }
         }
@@ -105,35 +126,55 @@ struct MoreScreen: View {
 
     /// People's words about the Bible wait on their own page, behind the notice.
     private func key(_ r: NoteRow, lead: Bool) -> some View {
-        NavigationLink(value: VerseStep.note(r.id, at: r.depth)) {
-            HStack(spacing: 12) {
-                VStack(alignment: .leading, spacing: 2) {
-                    if let name = r.name { Text(name).font(.footnote).foregroundStyle(Color("Muted")) }
-                    Text(r.line)
-                        .font(lead ? .body.weight(.semibold) : .body)
-                        .foregroundStyle(Color("Ink"))
-                }
-                .multilineTextAlignment(.leading)
-                .fixedSize(horizontal: false, vertical: true)
-                Spacer(minLength: 0)
-                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Color("Muted")).accessibilityHidden(true)
-            }
-            .padding(.horizontal, 16)
-            .padding(.vertical, 10)
-            .frame(minHeight: 56)
-        }
-        .buttonStyle(RowStyle(inset: 0))
-        .accessibilityElement(children: .combine)
+        NavigationLink(value: VerseStep.note(r.id, at: r.depth)) { face(r.name, r.line, lead: lead) }
+            .buttonStyle(RowStyle(inset: 0))
+            .accessibilityElement(children: .combine)
     }
 
-    /// One quiet row for what the next level has on this verse. A tap shows it here, on
-    /// this verse only: the level itself changes at its own switch.
-    private func deeper(_ d: Depth, _ names: [String]) -> some View {
-        Button { unfold(d) } label: {
+    private func face(_ name: String?, _ line: String, lead: Bool = false) -> some View {
+        HStack(spacing: 12) {
+            VStack(alignment: .leading, spacing: 2) {
+                if let name { Text(name).font(.footnote).foregroundStyle(Color("Muted")) }
+                Text(line)
+                    .font(lead ? .body.weight(.semibold) : .body)
+                    .foregroundStyle(Color("Ink"))
+            }
+            .multilineTextAlignment(.leading)
+            .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Color("Muted")).accessibilityHidden(true)
+        }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 10)
+        .frame(minHeight: 56)
+    }
+
+    /// Where no note leads to another passage, the one most linked with the verse, in its own words.
+    private func strongest(_ l: Link) -> some View {
+        Button { app.open(verse: l.verse) } label: {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Its strongest link").font(.footnote).foregroundStyle(Color("Muted"))
+                Text(app.atlas.label(l.verse, span: l.span)).font(.headline).foregroundStyle(Color("LinkBlue"))
+                Text(VerseLinks.words(l, in: app.atlas)).scripture(scale: 0.85).foregroundStyle(Color("Ink")).lineLimit(isLargeType ? 3 : 6)
+            }
+            .multilineTextAlignment(.leading)
+            .fixedSize(horizontal: false, vertical: true)
+            .noteCard()
+            .contentShape(RoundedRectangle(cornerRadius: 18))
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .combine)
+        .accessibilityHint("Opens it on the page")
+    }
+
+    /// One quiet row for what the next level has on this verse, its words and writers with
+    /// it. A tap shows it here, on this verse only: the level itself changes at its own switch.
+    private func deeper(_ s: VerseMore.Step) -> some View {
+        Button { unfold(s.depth) } label: {
             HStack(spacing: 12) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("\(d.name) has more on this verse").font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor)
-                    Text(VerseMore.list(names)).font(.footnote).foregroundStyle(Color("Muted"))
+                    Text("\(s.depth.name) has more on this verse").font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor)
+                    Text(s.names).font(.footnote).foregroundStyle(Color("Muted"))
                 }
                 .multilineTextAlignment(.leading)
                 .fixedSize(horizontal: false, vertical: true)
@@ -157,72 +198,60 @@ struct MoreScreen: View {
 
     // MARK: How deep, and the website
 
-    private func card(_ m: VerseMore) -> some View {
-        VStack(alignment: .leading, spacing: 0) {
-            Heading("How deep to go").padding(.bottom, 8)
-            DepthKeys(counts: m.counts)
-            // A deeper part of this verse, by name: it opens on this verse, and the level stays.
-            let deeper = [VerseTab.words, .writers].filter { !app.shows($0) && m.counts.has($0) }
-            if !deeper.isEmpty {
-                ViewThatFits(in: .horizontal) {
-                    HStack(spacing: 8) { keys(deeper) }
-                    VStack(spacing: 8) { keys(deeper) }
+    /// One quiet line that holds still under the list, whatever the list does.
+    private var foot: some View {
+        HStack(spacing: 8) {
+            Button { levels = true } label: {
+                HStack(spacing: 6) {
+                    Text("Level: \(app.depth.name)")
+                    Image(systemName: "chevron.up.chevron.down").font(.caption2.weight(.semibold)).accessibilityHidden(true)
                 }
-                .padding(.top, 12)
+                .frame(minHeight: 44).contentShape(Rectangle())
             }
-            Button { site = true } label: { Text("More on the website").frame(maxWidth: .infinity) }
-                .buttonStyle(BigKey())
-                .padding(.top, 8)
+            .accessibilityHint("How deep to go")
+            Spacer(minLength: 0)
+            Button { site = true } label: { Text("More on the website").frame(minHeight: 44).contentShape(Rectangle()) }
                 .accessibilityHint("This verse on everyversemap.com")
         }
-        .bottomCard()
-    }
-
-    private func keys(_ tabs: [VerseTab]) -> some View {
-        ForEach(tabs, id: \.self) { t in
-            Button { app.go(t) } label: {
-                Text(t == .words ? "See its words" : "See its writers").frame(maxWidth: .infinity)
-            }
-            .buttonStyle(BigKey())
-        }
+        .buttonStyle(.plain)
+        .font(.subheadline.weight(.medium))
+        .foregroundStyle(Color("Muted"))
+        .lineLimit(1).minimumScaleFactor(0.7)
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+        .padding(.horizontal, 20)
+        .frame(maxWidth: 640)
+        .frame(maxWidth: .infinity)
+        .overlay(alignment: .top) { Color("Hairline").frame(height: 1) }
     }
 }
 
-/// Simple, Study and Deep side by side, with what the one that is on adds.
-private struct DepthKeys: View {
-    let counts: VerseCounts
-    @Environment(AppModel.self) private var app
+/// The level's switch, one tap from the list it changes.
+private struct DepthSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @State private var height: CGFloat = 400
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 4) {
-                ForEach(Depth.allCases, id: \.self) { d in
-                    let on = app.depth == d
-                    Button { app.depth = d } label: {
-                        Text(d.name)
-                            .font(.body.weight(on ? .semibold : .medium)).lineLimit(1).minimumScaleFactor(0.7)
-                            .foregroundStyle(on ? Color.accentColor : Color("Muted"))
-                            .frame(maxWidth: .infinity, minHeight: 46)
-                            .background { if on { Capsule().fill(Color("AccentSoft")) } }
-                            .contentShape(Capsule())
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityAddTraits(on ? .isSelected : [])
-                    .accessibilityHint(d.about)
-                }
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                Text("How deep to go").font(.title2.weight(.semibold)).fontDesign(.serif).foregroundStyle(Color("Ink")).accessibilityAddTraits(.isHeader)
+                DepthSwitch()
+                Button { dismiss() } label: { Text("Done").frame(maxWidth: .infinity) }.buttonStyle(BigKey())
             }
-            .padding(3)
-            .background(Capsule().fill(Color("SurfaceRaised")))
-            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-            Text(app.depth.about + (app.depth == .deep && counts.writers == 0 ? " None wrote on this verse." : ""))
-                .font(.subheadline).foregroundStyle(Color("Muted"))
-                .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: 640)
+            .padding(.horizontal, 20)
+            .padding(.top, 28)
+            .padding(.bottom, 12)
+            .frame(maxWidth: .infinity)
+            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height = $0 }
         }
-        .sensoryFeedback(.selection, trigger: app.depth)
+        .scrollBounceBehavior(.basedOnSize)
+        .presentationDetents([.height(height)])
+        .presentationDragIndicator(.visible)
+        .presentationBackground(Color("Surface"))
     }
 }
 
-/// Simple, Study or Deep, each with what it adds. In Settings.
+/// Simple, Study or Deep, each with what it adds: the one place the level changes. In Settings, and one tap from More.
 struct DepthSwitch: View {
     @Environment(AppModel.self) private var app
 

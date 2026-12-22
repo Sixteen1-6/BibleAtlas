@@ -50,7 +50,7 @@ struct RootView: View {
             case .ownAudio: OwnAudioScreen()
             case .player: FullPlayer()
             case .settings: SettingsScreen()
-            case .chapter(let id, let place): ChapterSheet(id: id, place: place)
+            case .chapter(let id, let place): ChapterSheet(id: id, place: place, way: app.chapterBack ?? Way())
             }
         }
     }
@@ -132,7 +132,7 @@ private struct BackKey: View {
 
     var body: some View {
         Button { app.goBack() } label: {
-            Label("Back to \(to.focus.map { app.atlas.label($0) } ?? app.atlas.title(to.place))", systemImage: "arrow.uturn.backward")
+            Label("Back to \(to.note.flatMap { VerseNotes.note($0)?.title } ?? to.focus.map { app.atlas.label($0) } ?? app.atlas.title(to.place))", systemImage: "arrow.uturn.backward")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Color("Ink"))
                 .lineLimit(1)
