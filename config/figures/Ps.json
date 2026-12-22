@@ -3185,6 +3185,42 @@
       ]
     },
     {
+      "id": "psalm-8-1-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Psalm 8:1",
+      "strength": "commonly held",
+      "short": "The psalm opens with a cry of wonder at God's name",
+      "about": "David does not begin by explaining God's greatness. He cries out: “O LORD, our Lord, how majestic is Your name in all the earth!” The cry voices wonder and praise, and it can show that what God has done is more than words can tell. The psalm closes with the same words.",
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Psalm 8:1",
+        "words": "how majestic is Your name in all the earth!",
+        "means": "David's wonder and praise at how great God's name is in all the earth"
+      },
+      "refs": [
+        "Psalm 8:9"
+      ],
+      "evidence": "Calvin says David begins with an exclamation, where one would usually first describe a thing, and so owns that he cannot recount God's works. Fausset (Jamieson, Fausset and Brown) says the psalmist gives vent to his admiration of God's perfections, and closes the psalm with the terms of admiration with which it opened.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 8:1",
+          "quote": "It is, however, strange why he begins the psalm with an exclamation, when the usual way is first to give an account of a thing ... But if we remember what is said in other passages of Scripture, respecting the impossibility of expressing in words the works of God, we will not be surprised that David, by this exclamation, acknowledges himself unequal to the task of recounting them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 8:1-9",
+          "quote": "The Psalmist gives vent to his admiration of God's manifested perfections ... the writer closes this brief but pregnant and sublime song of praise with the terms of admiration with which it was opened.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-8-1-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -3865,6 +3901,36 @@
       ]
     },
     {
+      "id": "psalm-14-4-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Psalm 14:4",
+      "strength": "some interpreters",
+      "short": "An outburst at evildoers who “never learn”",
+      "about": "The LORD has looked down and found no one who does good. Then comes, “Will the workers of iniquity never learn?” It can be heard as God's own outburst of indignation: they devour His people as lightly as they eat bread, and they will not call on Him.",
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Psalm 14:4",
+        "words": "Will the workers of iniquity never learn?",
+        "means": "God's indignation at people who devour His people and refuse to call on Him"
+      },
+      "refs": [
+        "Psalm 14:2-3"
+      ],
+      "evidence": "Delitzsch (Keil and Delitzsch) calls the words a divine outburst of indignation, which the psalmist hears, clothed in the form of a question. He says it is aimed at the sinners in Israel, who think it no more wrong to devour the people than to eat bread.",
+      "limit": "The words have the form of a question; the cry is heard in their tone. Some take them as David's own words, not God's.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 14:4",
+          "quote": "The divine outburst of indignation which the psalmist hears here, is applicable to the sinners in Israel. ... That which is here clothed in the form of a question ... who think that they are not doing anything more sinful, - indeed rather what is justifiable, irreproachable and lawful to them, - than when they are eating bread",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-14-4-question",
       "kind": "figure",
       "form": "question",
@@ -4391,6 +4457,46 @@
           "source": "jfb",
           "on": "Psalm 18:49",
           "quote": "his deliverances and victories were typical of the more illustrious triumphs of David's greater Son.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-18-46-exclamation",
+      "kind": "figure",
+      "form": "exclamation",
+      "ref": "Psalm 18:46",
+      "strength": "commonly held",
+      "short": "“The LORD lives”: a cry of joy after rescue",
+      "about": "Near the end of his song of rescue David cries, “The LORD lives, and blessed be my Rock!” The words state a truth, but they are read as a joyful cry of praise: by all He has done for David, the LORD has shown Himself to be the living, true God.",
+      "figure": {
+        "name": "Exclamation",
+        "ref": "Psalm 18:46",
+        "words": "The LORD lives",
+        "means": "joy and praise that the LORD has shown Himself the living God by all His acts of rescue"
+      },
+      "original": {
+        "note": "In Hebrew the same words are also the form of an oath; here they are read as praise.",
+        "strong": [
+          "H2416",
+          "H3068"
+        ]
+      },
+      "evidence": "Albert Barnes calls the words a joyful exclamation in view of all the deliverances God had given the psalmist, by which God had shown Himself to be the living and true God. Franz Delitzsch (Keil and Delitzsch) says the clause makes a statement but is read with the accent of an exclamation, as in an oath, and is here an utterance of praise.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 18:46",
+          "quote": "It is a joyful exclamation in view of all that God had done; of all the deliverances which he had performed for the author of the psalm. In the remembrance of all this the psalmist says that God had shown himself to be the living, that is, the true God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 18:46-48",
+          "quote": "חי ה (vivus Jahve) is meant as a predicate clause, but is read with the accent of an exclamation just as in the formula of an oath, which is the same expression; and in the present instance it has a doxological meaning. ... There are three doxological utterances drawn from the events which have just been celebrated in song.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
