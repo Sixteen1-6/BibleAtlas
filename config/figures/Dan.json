@@ -72,6 +72,40 @@
       "limit": "The BSB does not show the gap. Its one “they” covers both parts: “they looked healthier and better nourished”."
     },
     {
+      "id": "daniel-2-16-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Daniel 2:16",
+      "strength": "some interpreters",
+      "short": "From what the king should do to what Daniel will do",
+      "about": "Daniel's request starts with what the king should do: give him time. It can be read as then changing course to what Daniel will do: give the interpretation. On this reading the second part explains the first: he asks for time not to live longer, but to be able to explain the dream.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Daniel 2:16",
+        "words": "so that he could give him the interpretation",
+        "means": "the sentence turns here from the king, who should give time, to Daniel, who will show the interpretation"
+      },
+      "original": {
+        "note": "In Aramaic the request first says that the king would give him time (zeman), and then goes on with a plain “and”: and the interpretation, to show to the king.",
+        "strong": [
+          "H2166",
+          "H2324"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the construction is changed here because another subject had to be brought in: the king should give him time, and Daniel will show the interpretation. He adds that Daniel asks for time not that he might live longer, but that he might be able to interpret the dream.",
+      "limit": "The BSB joins the two parts with “so that”, which makes the turn smoother in English. The words can also be read as one plain request: time in which to show the interpretation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 2:16",
+          "quote": "The change of the construction is caused by the circumstance that in the last passage another subject needed to be introduced: The king should give him time, and Daniel will show the interpretation. ... Daniel asks for the granting of a space, not that he might live longer, but that he might be able to interpret the dream to the king.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-2-18-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -781,6 +815,36 @@
           "on": "Daniel 3:25",
           "quote": "בר אלהין bar elahin signifies a son of the gods, that is, a Divine person or angel; and so the king calls him in Dan 3:28 : \"God hath sent his Angel, and delivered his servants.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-4-1-dialogismos",
+      "kind": "figure",
+      "form": "dialogismos",
+      "ref": "Daniel 4:1-3",
+      "refs": [
+        "Daniel 4:28"
+      ],
+      "strength": "some interpreters",
+      "short": "The king is heard speaking for himself",
+      "about": "The chapter opens in the king's own voice, writing to “the people of every nation and language”. This can be read as Daniel bringing the king in to speak; later he tells in his own name what happened to the king. So the humbled king himself bears witness to God before all his peoples.",
+      "figure": {
+        "name": "Dialogismos, or dialogue",
+        "ref": "Daniel 4:1",
+        "words": "King Nebuchadnezzar",
+        "means": "the king himself, brought in to speak here instead of Daniel telling it for him"
+      },
+      "evidence": "John Calvin says Daniel here speaks in the person of the king: he introduces the king of Babylon as speaking, and then speaks in his own name. He says Daniel recited this edict to show the king so subdued that he confessed the God of Israel to be the only God and bore witness to this among all people under his sway.",
+      "limit": "The edict is the king's own, which Daniel records; it is not a speech made up for him. Some take the whole chapter as the king's words, even where it calls him “he”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 4:1",
+          "quote": "Daniel, therefore, here, speaks in the person of the king; he afterwards narrates what happened to the king ... Daniel introduces the king of Babylon as speaking — then speaks in his own name ... Daniel recited this edict, to shew the king so subdued at length, as to confess the God of Israel to be the only God, and to bear witness to this among all people under his sway.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3908,6 +3972,33 @@
           "quote": "that are truly godly and righteous, shall shine as the brightness of the firmament ... and especially those shall be thus glorious who are wise to win souls ... such shall shine as the stars ... This seems chiefly to refer to the teachers of divine truth, and especially to those who confirm their doctrine by their sufferings and example: such shall undoubtedly receive a distinguished reward",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-3-working-out",
+      "kind": "figure",
+      "form": "working-out",
+      "ref": "Daniel 12:3",
+      "strength": "some interpreters",
+      "short": "One promise to the wise may be said in two ways",
+      "about": "The verse can be read as one promise said twice. The wise, who shine like the heavens, are named again as “those who lead many to righteousness” and shine like the stars. On this reading the second wording opens out the first: to be wise is to submit to God and to care for others' salvation.",
+      "figure": {
+        "name": "Exergasia, or working out",
+        "ref": "Daniel 12:3",
+        "words": "those who lead many to righteousness will shine like the stars",
+        "means": "the wise and their glory, spoken of a second time in other words"
+      },
+      "evidence": "John Calvin says the angel repeats the same thing in other words: he now speaks of stars, having used the brightness of the firmament in the same sense, and names those who justify others instead of those endued with understanding. True prudence, he says, is submitting ourselves to God and also carefully promoting the salvation of our brethren.",
+      "limit": "Others read the second half as going further, with a greater glory for those who turn many to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 12:3",
+          "quote": "He repeats the same thing in other words, and now speaks of stars, having formerly used the phrase, the brightness of the firmament, in the same sense; and instead of “those who are endued with understanding,” he says, those who shall have justified ... true prudence to consist in submitting ourselves to God ... and ... carefully promoting the salvation of our brethren.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

@@ -1936,6 +1936,54 @@
       ]
     },
     {
+      "id": "romans-3-1-dialogismos",
+      "kind": "figure",
+      "form": "dialogismos",
+      "ref": "Romans 3:1",
+      "strength": "widely agreed",
+      "short": "A Jew can be heard asking the question",
+      "about": "Paul has just said that a man “is not a Jew because he is one outwardly”. Here, instead of raising the objection himself, he can be read as bringing in a Jew to ask it: what, then, does a Jew gain? In verse 2 Paul answers, “Much in every way.” The talk between the two can be followed to verse 9.",
+      "refs": [
+        "Romans 2:25-29",
+        "Romans 3:2",
+        "Romans 3:9"
+      ],
+      "figure": {
+        "name": "Dialogismos, or dialogue",
+        "ref": "Romans 3:1",
+        "words": "What, then, is the advantage of being a Jew?",
+        "means": "asked in the voice of a Jew who objects to what Paul has just said"
+      },
+      "evidence": "Adam Clarke calls the first nine verses a dialogue between the apostle and a Jew, and marks who speaks. Joseph Benson says the reasonings before were contrary to the prejudices of the Jews, and one of that nation is here introduced objecting. E. W. Bullinger, under Antimetathesis; or, Dialogue, finds apparently a dialogue in chapter 3, and gives the Jew this question.",
+      "limit": "Paul does not name a speaker. The words can also be read as Paul himself asking the question he expects to hear.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Romans 3:1-9",
+          "quote": "As the nine first verses are a dialogue between the apostle and a Jew, I shall prefix the speakers to their respective questions and answers, to make the whole the more intelligible to the reader.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 3:1",
+          "quote": "The foregoing reasonings being contrary to the prejudices of the Jews, one of that nation is here introduced objecting, If our being the children of Abraham, members of the church of God, and heirs of the promises, will procure us no favour at the judgment",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:1",
+          "at": "Antimetathesis; or, Dialogue, pp. 898-899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "we have apparently a dialogue in chapter 3, as Macknight has pointed out. Thus:- Jew . “What advantage then hath the Jew? or what profit is there of circumcision?” Apostle . “Much every way: chiefly, because that unto them were committed the oracles of God.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-3-1-prolepsis",
       "kind": "figure",
       "form": "prolepsis",
@@ -3545,6 +3593,60 @@
       ]
     },
     {
+      "id": "romans-5-12-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Romans 5:12",
+      "strength": "widely agreed",
+      "short": "A comparison begun here, finished at verse 18",
+      "about": "Paul begins a comparison, “just as sin entered the world through one man”, but its other half, about Christ, does not come here. He turns aside to explain, in verses 13 to 17, and finishes it only at verse 18: “so also one act of righteousness brought justification and life”.",
+      "refs": [
+        "Romans 5:13-17",
+        "Romans 5:18"
+      ],
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Romans 5:12",
+        "words": "just as sin entered the world through one man",
+        "means": "the first half of a comparison, whose other half, about Christ, is put off until verse 18"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) finds a digression where Paul should finish his sentence, and the comparison finished at verse 18. Albert Barnes says its other part, on Christ, is deferred for explanations. W. Sanday (Ellicott's commentary) says grace and life ought to have answered it. E. W. Bullinger says the sense seems broken off at the end of verse 12, but is resumed at verse 18.",
+      "limit": "The words “so also death was passed on to all men” may look like the answer, but they still belong to the first half, about Adam. The comparison is put off, not dropped: verse 18 completes it. Some find the answer sooner, in verse 14 or verse 15.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 5:12",
+          "quote": "Here we should have expected the apostle to finish his sentence, in some such way as this: \"Even so, by one man righteousness has entered into the world, and life by righteousness.\" But, instead of this, we have a digression, extending to five verses, to illustrate the important statement of Rom 5:12 ; and it is only at Rom 5:18 that the comparison is resumed and finished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 5:12",
+          "quote": "This is the form of a comparison. But the other part of the comparison's deferred to Rom 5:18 . The connection evidently requires us to understand the other part of the comparison of the work of Christ. In the rapid train of ideas in the mind of the apostle, this was deferred to make room for explanations Rom 5:13-17 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 5:12",
+          "quote": "The rapidity with which ideas of this kind throng into his brain is such as to break the even flow and structure of his sentence. As by one man. — This clause, “As by one man sin and death entered,” ought to have been answered by “So by one Man grace and life entered.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 5:12",
+          "at": "Anacoluthon; or, Non-sequence, pp. 723-724",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/723/mode/1up",
+          "quote": "This is usually given as an example of what appears to be an Anacoluthon; because the sense seems broken off at the end of verse 12: but the structure of the passage shows us the connection, and where the sense or argument is resumed. Many suppose that this is verse 15; but the Correspondence of subjects shows that it must be verse 18.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-5-12-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -3662,6 +3764,44 @@
           "on": "Romans 5:14",
           "quote": "After the similitude ... - In the same way; in like manner. The expression \"after the similitude\" is an Hebraism, denoting in like manner, or as.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-5-14-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Romans 5:14",
+      "strength": "commonly held",
+      "short": "A hint of the half left unsaid in verse 12",
+      "about": "In verse 12 Paul began a comparison, “just as sin entered the world through one man”, and left its other half unsaid. Here he says of Adam, “He is a pattern of the One to come.” The words hint at that half, and can be read as put in its place: so by one man, Christ, came righteousness and life.",
+      "refs": [
+        "Romans 5:12",
+        "Romans 5:18"
+      ],
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Romans 5:14",
+        "words": "He is a pattern of the One to come",
+        "means": "a hint at the other half of the comparison, about Christ, which was left out in verse 12"
+      },
+      "evidence": "John Calvin says this sentence is put instead of a second clause, since only one part of the comparison is expressed, an instance of anacoluthon; it means that by one man righteousness returned, and life through righteousness. W. Sanday (Ellicott's commentary) says the words hint at the parallelism omitted in verse 12, Adam's sin and its effects being the type of Christ's death and its effects.",
+      "limit": "These words do not state the other half outright. Verse 18 gives the comparison in full.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 5:14",
+          "quote": "This sentence is put instead of a second clause; for we see that one part only of the comparison is expressed, the other is omitted — an instance of what is called anacoluthon You are then to take the meaning as though it was said, “as by one man sin entered into the whole world, and death through sin, so by one man righteousness returned, and life through righteousness.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 5:14",
+          "quote": "There is thus hinted at the parallelism which was omitted in Rom 5:12 . Adam was the type of Christ, his sin and its effects the type of Christ’s death and its effects.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -10989,6 +11129,87 @@
       ]
     },
     {
+      "id": "romans-15-15-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "Romans 15:15",
+      "strength": "widely agreed",
+      "short": "Paul courteously calls his teaching a “reminder”",
+      "about": "Paul has written boldly to the Romans on some points, yet he calls what he wrote a “reminder.” He speaks as one calling to mind what they already know, not as a master giving orders. It is a gentle and modest way of giving instruction.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "Romans 15:15",
+        "words": "reminder",
+        "means": "his instruction, put gently as a calling to mind of what they already know"
+      },
+      "evidence": "Albert Barnes says putting them in mind was a delicate way of communicating instruction, without a spirit of dictation. W. Sanday (Ellicott) calls it a delicate expression: Paul is merely reminding them of what they knew. John Calvin says Paul speaks so as to show his modesty, and denies that he took the part of a teacher, but that of an admonisher.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 15:15",
+          "quote": "As putting you in mind - Greek, Calling to your \"remembrance,\" or \"reminding\" you ... This was a delicate way of communicating instruction. The apostles presumed that all Christians were acquainted with the great doctrines of religion; but they did not command, enjoin, or assume a spirit; of dictation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 15:15",
+          "quote": "As putting you in mind. — Another delicate expression. The Apostle has not been telling them of something that they did not know before, but merely reminding them of what they knew.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 15:15",
+          "quote": "that he might more fully show his modesty, he says, by way of concession, that he acted boldly in interposing in a matter which they themselves were able to do ... Besides, he denies that he had assumed the part of a teacher, but that of an admonisher",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-15-24-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "Romans 15:24",
+      "strength": "commonly held",
+      "short": "A gentle hint that he would gladly stay longer",
+      "about": "Paul hopes to enjoy the Romans’ company “for a while” on his way to Spain. The softened words let his affection show: he does not expect to have enough of them, and he would like more of their company than he can hope for.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "Romans 15:24",
+        "words": "for a while",
+        "means": "only in part: a gentle way of saying he could not have enough of their company"
+      },
+      "original": {
+        "note": "In Paul's Greek the words are apo merous, “in part”: he speaks of being filled with their company only in part.",
+        "strong": [
+          "G0575",
+          "G3313",
+          "G1705"
+        ]
+      },
+      "evidence": "Albert Barnes calls it a very tender and delicate expression, as though Paul could not be fully satisfied with their company, or could not hope to enjoy it as fully and as long as he could desire. W. Sanday (Ellicott) says Paul will not have it supposed that he could have enough of them, and so qualifies his words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 15:24",
+          "quote": "Somewhat - Greek, \"In part.\" As though he could not be \"fully\" satisfied with their company, or could not hope to enjoy their society as fully and as long as he could desire. This is a very tender and delicate expression.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 15:24",
+          "quote": "Somewhat filled. — Another characteristic touch. The Apostle will not allow it to be supposed that he could have enough of the society of the Roman Church. He therefore qualifies his expression, “somewhat filled,” or “satisfied,” “satisfied if only in part.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-15-26-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -11172,6 +11393,46 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/62/mode/1up",
           "quote": "the fact that ὰλλήλους (alleelous) is masculine, and the undoubted and overwhelming testimony of the Primitive Church, necessitate an Ellipsis ... The Ellipsis understood is:-“Salute one another [men and women respectively] with a holy kiss.” The Apostolical Constitutions (Cent. III.) say:-“Let the men salute one another (masc.), and the women one another (fem.), with a kiss.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-16-25-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "Romans 16:25-27",
+      "strength": "commonly held",
+      "short": "Praise begun, broken off, then taken up in new words",
+      "about": "Paul begins, “Now to Him who is able to strengthen you,” then turns aside to tell of the mystery now made known. In verse 27 he takes up the praise again in new words: “to the only wise God.” It opens with God’s power and ends with His wisdom, which the plan of the gospel displays.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "ref": "Romans 16:27",
+        "words": "to the only wise God",
+        "means": "the praise begun in verse 25, taken up again after the words between and now naming God's wisdom"
+      },
+      "original": {
+        "note": "In Paul's Greek the word hō, “to whom,” stands before “glory” in verse 27, so the praise is taken up afresh there. The BSB leaves the word out and lets the sentence run on.",
+        "strong": [
+          "G3739"
+        ]
+      },
+      "evidence": "Albert Barnes says Paul here resumes the doxology that the parenthesis had interrupted, and brings in God's wisdom because this plan displayed it. David Brown (Jamieson, Fausset and Brown) gives the Greek literally as “to whom be,” in the sense of to Him, I say; the praise begins with the power that could do all this and closes with the wisdom that planned it.",
+      "limit": "The Greek “to whom” comes right after “Jesus Christ,” so it can also be read of Him; this note does not settle that. A few Greek copies leave it out, and scholars differ on whether it belongs. Either way, verse 27 takes up the praise begun in verse 25.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 16:27",
+          "quote": "The apostle here resumes the doxology which had been interrupted by the parenthesis. The attribute of \"wisdom\" is here brought into view, because it had been particularly displayed in this plan which was now revealed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 16:27",
+          "quote": "literally, \"to whom be\"; that is, \"to Him, I say, be the glory for ever. Amen.\" At its outset, this is an ascription of glory to the power that could do all this; at its close it ascribes glory to the wisdom that planned and that presides over the gathering of a redeemed people out of all nations.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

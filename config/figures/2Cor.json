@@ -754,6 +754,50 @@
       ]
     },
     {
+      "id": "2-corinthians-2-5-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "2 Corinthians 2:5",
+      "strength": "widely agreed",
+      "short": "“Anyone”: a gentle way to speak of one man",
+      "about": "Paul does not name the man who caused the grief, often taken to be the man of 1 Corinthians 5:1. He says only “anyone,” though they may well have known whom he meant. Speaking so generally is a mild and gentle way to mention someone they are now to forgive and comfort (2 Corinthians 2:7).",
+      "refs": [
+        "1 Corinthians 5:1",
+        "2 Corinthians 2:7"
+      ],
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "2 Corinthians 2:5",
+        "words": "anyone",
+        "means": "the one man who had caused the grief, spoken of gently, without his name"
+      },
+      "evidence": "Albert Barnes says the allusion to the man is very delicately done: Paul does not name him, and makes the remark general to be as tender and kind as possible, though they would know whom he meant. A. R. Fausset (Jamieson, Fausset and Brown) calls the “any” a delicate way of referring to him. John Calvin says Paul speaks of him somewhat mildly when he says “if any one.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 2:5",
+          "quote": "There is doubtless here an allusion to the incestuous person. But it is very delicately done. He does not mention him by name. ... He makes his remark general, that it might be as tender and kind to the offending brother as possible. They would know whom he meant",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Corinthians 2:5",
+          "quote": "The \"any\" is a delicate way of referring to the incestuous person.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 2:5",
+          "quote": "At the same time he speaks of that person, too, somewhat mildly, when he says, if any one — not affirming the thing, but rather leaving it in suspense.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-2-9-prolepsis",
       "kind": "figure",
       "form": "prolepsis",
@@ -2626,6 +2670,56 @@
           "on": "2 Corinthians 5:5",
           "quote": "Now he that hath wrought us for Or to , this longing for immortality; is God For none but God, none less than the Almighty, could have wrought this in us;",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-5-6-non-sequence",
+      "kind": "figure",
+      "form": "non-sequence",
+      "ref": "2 Corinthians 5:6-8",
+      "strength": "widely agreed",
+      "short": "A sentence left open, then begun again",
+      "about": "In Greek, Paul begins with “being confident” (verse 6), turns aside to speak of being away from the Lord and walking by faith, and does not finish that sentence. In verse 8 he takes up the same word in a new way, “We are confident,” and goes on to the wish to be at home with the Lord.",
+      "figure": {
+        "name": "Anacoluthon, or non-sequence",
+        "part": "the construction suddenly changes",
+        "ref": "2 Corinthians 5:8",
+        "words": "We are confident",
+        "means": "the sentence begun in verse 6 and left unfinished starts again here in another form"
+      },
+      "original": {
+        "note": "In Paul's Greek, verse 6 opens with “being confident” (tharrountes), and that sentence is not completed. Verse 8 begins again with the same verb as a plain statement, “we are confident” (tharroumen). The BSB makes verse 6 a full sentence.",
+        "strong": [
+          "G2292"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says Paul digresses on the word confident and resumes it in a different form, as an assertion. E. H. Plumptre (Ellicott's Commentary) says the sentence is not completed, but begun again with the same verb in verse 8. E. W. Bullinger, under Anacoluthon, or Non-sequence, says the change is from participles to finite verbs.",
+      "limit": "The repeated “confident” may instead be a Hebrew way of adding emphasis.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Corinthians 5:6",
+          "quote": "He had intended to have made the verb to this nominative, \"we are willing\" (rather, \"well content\"), but digressing on the word \"confident\" ( Co2 5:6-7 ), he resumes the word in a different form, namely, as an assertion: \"We are confident and well content.\" \"Being confident . . . we are confident\" may be the Hebraic idiom of emphasis",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Corinthians 5:6",
+          "quote": "The Greek construction is participial: being therefore always confident; the sentence not being completed, but begun again with the same verb in 2Co 5:8 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "2 Corinthians 5:6-8",
+          "at": "Anacoluthon; or, Non-sequence, p. 722",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/722/mode/1up",
+          "quote": "Here the change is from participles to finite verbs: ... Being confident then always ... (for by faith we are walking, not by sight). We are confident, however, and are content rather",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5917,6 +6011,36 @@
       ]
     },
     {
+      "id": "2-corinthians-11-17-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "2 Corinthians 11:17",
+      "strength": "some interpreters",
+      "short": "Paul's admission can be a hint about others",
+      "about": "Paul admits that in boasting like this he is not speaking as the Lord would. He says it only of himself, but the admission can be read as a delicate hint: the boasting of the false apostles (verse 13) is far from the Lord's way.",
+      "refs": [
+        "2 Corinthians 11:13"
+      ],
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "2 Corinthians 11:17",
+        "words": "I am not speaking as the Lord would",
+        "means": "said of himself, but it can be a hint that the boasting of the false apostles is not the Lord's way"
+      },
+      "evidence": "Albert Barnes says Paul admitted that what he said was not in exact accordance with the spirit of the Lord Jesus, and that in admitting this he probably designed a delicate hint that all their boasting was a wide departure from that spirit.",
+      "limit": "This does not make the verse any less God's word. The words can be read as saying that boasting is not ordinarily the Lord's way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 11:17",
+          "quote": "Paul admitted that what he said was not in exact accordance with the spirit of the Lord Jesus; and in admitting this he designed probably to administer a delicate hint that all their boasting was a wide departure from that spirit.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-11-19-irony",
       "kind": "figure",
       "form": "irony",
@@ -6399,6 +6523,43 @@
       ]
     },
     {
+      "id": "2-corinthians-12-13-politeness",
+      "kind": "figure",
+      "form": "politeness",
+      "ref": "2 Corinthians 12:13",
+      "strength": "commonly held",
+      "short": "A delicate hint about support they had not given",
+      "about": "Paul says the Corinthians fell short of other churches only in this, that he was not a burden to them, and he asks their pardon. He does not say outright that they had given nothing toward his needs. His delicate words can be heard as hinting at it, and at the privilege of giving such help.",
+      "figure": {
+        "name": "Asteismos, or politeness",
+        "ref": "2 Corinthians 12:13",
+        "words": "I was not a burden to you",
+        "means": "a delicate hint that they had not given toward his needs, and that giving is a privilege"
+      },
+      "refs": [
+        "2 Corinthians 11:8"
+      ],
+      "evidence": "Albert Barnes calls the verse a mixture of sarcasm and irony, with a delicate insinuation that they had not contributed to Paul's needs and an intimation that it was a privilege to contribute. Adam Clarke calls it a fine, forcible, yet delicate stroke: it was their duty and interest to have supported their apostle, as other churches had done, and to do so is the churches' privilege.",
+      "limit": "The verse is also read as irony. This note is only about the hint in Paul's words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 12:13",
+          "quote": "This verse contains a striking mixture of sarcasm and irony ... There is a delicate insinuation that they had not contributed to his needs ... an intimation that it was a privilege to contribute to the support of the gospel",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "2 Corinthians 12:13",
+          "quote": "This is a fine, forcible, yet delicate stroke. It was your duty and your interest to have supported your apostle; other Churches have done so: I did not require this from you ... It is the privilege of the Churches of Christ to support the ministry of his Gospel among them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-12-16-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -6677,6 +6838,53 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/812/mode/1up",
           "quote": "the pronoun ἑαυτούς (heautous), yourselves, is placed at the beginning of the sentence ... shows the emphasis which is to be placed upon it, and tells us that this is the serious irony of a grieved heart, and not a general command. ... The answer to this question, thus ironically put, would prove them to be the seals of his ministry, and the real proof of his apostleship.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-13-14-blessing",
+      "kind": "figure",
+      "form": "blessing",
+      "ref": "2 Corinthians 13:14",
+      "strength": "widely agreed",
+      "short": "Paul ends his letter by blessing them all",
+      "about": "Paul closes his letter with a blessing, which is also a prayer: may the grace of Christ, the love of God and the fellowship of the Holy Spirit be with them all. It shows his desire for their good, and it names the three Persons, Son, Father and Holy Spirit, together.",
+      "figure": {
+        "name": "Benedictio, or blessing",
+        "ref": "2 Corinthians 13:14",
+        "words": "be with all of you",
+        "means": "Paul's desire that the grace, love and fellowship he names may come to every one of them"
+      },
+      "evidence": "Albert Barnes: the apostolic benediction, properly a prayer, a desire that these favors may descend on all. John Calvin: Paul closes with a prayer, desiring these things for them. A. R. Fausset (Jamieson, Fausset and Brown): the benediction that proves the Trinity. E. H. Plumptre (Ellicott): a benediction fuller than any other in the New Testament, naming the three Divine Persons.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 13:14",
+          "quote": "This verse contains what is usually called the apostolic benediction ... It is properly a prayer ... It is the expression of a desire that the favors here referred to may descend on all for whom they are thus invoked.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 13:14",
+          "quote": "He closes the Epistle with a prayer, which contains three clauses, in which the sum of our salvation consists. In the first place, he desires for them the grace of Christ; secondly, the love of God; and, thirdly, the communion of the Spirit",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "2 Corinthians 13:14",
+          "quote": "The benediction which proves the doctrine of the Divine Trinity in unity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Corinthians 13:14",
+          "quote": "the Epistle which has been, almost to the very close, the most agitated and stormy of all that came from St. Paul’s pen, should end with a benediction which, as being fuller than any other found in the New Testament, was adopted from a very early period in the liturgies of many Eastern churches ... The order of the names of the three Divine Persons is itself significant.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
