@@ -578,6 +578,11 @@ class Check:
                 fields.append(('limit', n['limit']))
             if 'original' in n:
                 fields.append(('original note', n['original'].get('note', '')))
+            if n.get('figure'):
+                g = n['figure']
+                fields += [('figure name', g.get('name', '')), ('figure part', g.get('part') or ''), ('figure means', g.get('means', ''))]
+            for sd in n.get('sides') or []:
+                fields += [('side who', sd.get('who', '')), ('side label', sd.get('label', ''))]
             for field, s in fields:
                 try:
                     qs = quotes(s or '')

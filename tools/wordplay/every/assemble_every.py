@@ -59,7 +59,7 @@ def span(n):
     return (n['kind'], n['form'], fc.resolve(n['ref']), tuple(sorted(x['who'] for x in n.get('sides', []))))
 
 
-report = {'batches': {}, 'dropped_cites': [], 'held': [], 'needs_writer': [], 'duplicates': [], 'renamed': [], 'originals_dropped': [], 'unfinished': []}
+report = {'batches': {}, 'dropped_cites': [], 'held': [], 'needs_writer': [], 'duplicates': [], 'renamed': [], 'originals_dropped': [], 'unfinished': [], 'fixed': []}
 
 FIGWORDS = {}
 
@@ -96,6 +96,7 @@ for p in JPATHS:
 RES = figpost.journal_results([p for p in JPATHS if os.path.exists(p)])
 # batches whose checked.json came from a skeptic that returned, in a run whose journal is gone (the container was lost)
 FILES_OK = set(jload(f'{H}/files-ok.json')) if os.path.exists(f'{H}/files-ok.json') else set()
+FIXES = jload(f'{HERE}/fixes.json').get(NN, {}) if os.path.exists(f'{HERE}/fixes.json') else {}
 new, recs_all, seen_ids = [], [], set(live)
 for b in batches:
     k = b['key']
@@ -105,6 +106,9 @@ for b in batches:
     if not stage and k in FILES_OK and os.path.exists(f'{d}/checked.json'):
         stage = 'check-file'
         RES[f'{stage}:{k}'] = jload(f'{d}/checked.json')
+    if not stage and (RES.get(f'write:{k}') or {}).get('notes') == []:
+        report['batches'][k] = {'stage': 'write', 'notes': 0}  # the writer dropped every candidate, so no skeptic ran
+        continue
     if not stage:
         report['unfinished'].append(k)
         continue
@@ -113,6 +117,12 @@ for b in batches:
     for n in notes:
         n = json.loads(json.dumps(n))
         n.pop('n', None)
+        for path, value in FIXES.get(n['id'], {}).items():  # small corrections of wording the build refuses, by hand (fixes.json)
+            at, keys = n, path.split('.')
+            for key in keys[:-1]:
+                at = at[key]
+            report['fixed'].append({'batch': k, 'note': n['id'], 'field': path, 'was': at.get(keys[-1]), 'now': value})
+            at[keys[-1]] = value
         n['checked'] = n['checked'] if fc.date_ok(n.get('checked')) else TODAY
         kept, recs = [], []
         # a Bullinger cite whose printed page is still 0, or stands out of order in the book, holds the whole note

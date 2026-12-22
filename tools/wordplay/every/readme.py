@@ -45,6 +45,8 @@ body = lambda n: json.dumps({k: n.get(k) for k in ('short', 'about', 'figure', '
 for p in parts:
     R = figpost.journal_results([q for q in (f'{J}/{x}/journal.jsonl' for x in load(f'{HERE}/h{p}/runs.json')) if os.path.exists(q)])
     for k in r['assembler'][p]['batches']:
+        if not r['assembler'][p]['batches'][k]['notes'] and not os.path.exists(f'{HERE}/h{p}/work/{k}/checked.json'):
+            continue
         d = load(f'{HERE}/h{p}/work/{k}/draft.json')['notes']
         c = (R.get(f'check:{k}') or load(f'{HERE}/h{p}/work/{k}/checked.json'))['notes']
         db = {n['id']: body(n) for n in d}
