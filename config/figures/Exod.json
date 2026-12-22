@@ -885,6 +885,43 @@
       ]
     },
     {
+      "id": "exodus-8-9-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 8:9",
+      "refs": [
+        "Judges 7:2"
+      ],
+      "strength": "some interpreters",
+      "short": "“Saying” can be filled in after “over me”",
+      "about": "Moses gives Pharaoh the honor over him, and at once asks when he should pray for the frogs to go. The Hebrew has no word to join the two. The word “saying” can be filled in, and then the honor is that of setting the time: Pharaoh may say when Moses is to pray.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Exodus 8:9",
+        "words": "have the honor over me",
+        "means": "“saying” can be understood after these words: the honor Pharaoh takes is that of setting the time for Moses to pray"
+      },
+      "original": {
+        "note": "In Hebrew, the words for taking the honor over Moses are followed at once by “when”, with no “saying” between them. Judges 7:2 has the same word for taking honor, with “saying” after it.",
+        "strong": [
+          "H6286",
+          "H4970"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the expression elliptical and says that “saying” is to be supplied, as in Judges 7:2. He explains it as Pharaoh taking on himself the glory of determining the time when Moses would remove the plague through his prayer.",
+      "limit": "This is one reading. The words can also be taken as they stand in the BSB, with a new question after them and nothing filled in.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 8:7-9",
+          "quote": "\"Glorify thyself over me, when I shall entreat for thee,\" i.e., take the glory upon thyself of determining the time when I shall remove the plague through my intercession. The expression is elliptical, and ... (saying) is to be supplied, as in Jdg 7:2 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-8-17-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -1194,6 +1231,46 @@
       ]
     },
     {
+      "id": "exodus-10-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 10:11",
+      "strength": "commonly held",
+      "short": "Who drove them out is left unsaid",
+      "about": "Pharaoh’s talk with Moses and Aaron ends with the two of them being driven out. The Hebrew says that someone drove them out, but leaves out who it was. On one reading it was the royal servants who were there, which was clear without saying. On another it was the angry Pharaoh himself.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "Exodus 10:11",
+        "words": "were driven",
+        "means": "who drove them out is left unsaid: the royal servants who were there, on one reading, or Pharaoh himself, on another"
+      },
+      "original": {
+        "note": "In Hebrew, the wording is that “he”, or “one”, drove them out, and no name stands beside it to say who.",
+        "strong": [
+          "H1644"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) renders it as “one” drove them forth and says the subject is not expressed, because it is clear enough that the royal servants present did it. John Calvin says it is usual in Hebrew to omit the antecedent and then to supply it, and has no doubt that it was Pharaoh who grew angry and drove Moses out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 10:8-11",
+          "quote": "ויגרשׁ: \"one drove them forth;\" the subject is not expressed, because it is clear enough that the royal servants who were present were the persons who drove them away.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 10:11",
+          "quote": "“He drove them away from Pharaoh’s presence,” some take it indefinitely, and understand “some one of his dependents;” but, since it is usual in Hebrew to omit the antecedent, and then to supply it in the place of the relative, I have no doubt that Pharaoh, perceiving Moses not to be contented with half of them, grew angry, and drove him out with renewed menaces",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB leaves it unsaid too: it says only that Moses and Aaron “were driven” out, and not by whom."
+    },
+    {
       "id": "exodus-10-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1400,6 +1477,52 @@
           "source": "keil-delitzsch",
           "on": "Exodus 11:7",
           "quote": "The dog points its tongue to growl and bite. The thought expressed in this proverb, which occurs again in Jos 10:21 and Judith 11:19, was that Israel would not suffer the slightest injury, either in the case of \"man or beast.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-12-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 12:4",
+      "strength": "commonly held",
+      "short": "What they are to share, the lamb, is left unsaid",
+      "about": "A household too small for a whole lamb is to share with the nearest neighbor. The Hebrew says that the man and his neighbor are to “take”, but not what: the lamb, already named, is left for the reader to understand. The BSB has “share” in place of “take”, and does not fill the gap.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word repeated from the clause before",
+        "ref": "Exodus 12:4",
+        "words": "share",
+        "means": "the lamb is what they take together, though the wording leaves it unsaid here"
+      },
+      "refs": [
+        "Exodus 12:3"
+      ],
+      "original": {
+        "note": "In Hebrew the words say that he and his neighbor are to take, and no word there says what they take.",
+        "strong": [
+          "H3947",
+          "H7934"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under omissions to be supplied by repeating a word out of the preceding clause: what they take is the lamb from verse 3. C. F. Keil (Keil and Delitzsch) supplies a lamb in brackets after the word take.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 12:4",
+          "at": "Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause, pp. 70-71",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/70/mode/1up",
+          "quote": "“Let him and his neighbour next unto his house take it,” i.e., the lamb from verse 3.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 12:4",
+          "quote": "\"let him (the house-father) and his nearest neighbour against his house take (sc., a lamb) according to the calculation of the persons.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -1794,6 +1917,43 @@
       ]
     },
     {
+      "id": "exodus-13-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 13:3",
+      "strength": "some interpreters",
+      "short": "The haste behind this command may be left unsaid",
+      "about": "Moses says the LORD brought them out by the strength of His hand, then forbids anything leavened. How the two belong together is not said here. The words can be filled out: He brought you out in such haste that no leavened bread could or should be eaten.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Exodus 13:3",
+        "words": "nothing leavened shall be eaten",
+        "means": "on one reading, the haste is left unsaid: the LORD brought them out in such haste that no leavened bread could or should be eaten"
+      },
+      "refs": [
+        "Deuteronomy 16:3"
+      ],
+      "original": {
+        "note": "In Hebrew this part is three words, which say only that leaven shall not be eaten. No word there speaks of haste.",
+        "strong": [
+          "H0398",
+          "H2557"
+        ]
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) calls the words elliptical and paraphrases the meaning: the LORD brought them out in such haste that there could or should be no leavened bread eaten.",
+      "limit": "This is one reading. The BSB does not fill the gap, and the words also stand on their own as a plain command. Deuteronomy 16:3 names the haste.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Exodus 13:3",
+          "quote": "There shall no leavened bread, &c.--The words are elliptical, and the meaning of the clause may be paraphrased thus:--\"For by strength of hand the Lord brought you out from this place, in such haste that there could or should be no leavened bread eaten.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-13-9-metaphor",
       "kind": "figure",
       "form": "metaphor",
@@ -1975,6 +2135,48 @@
           "retrieved": "2026-11-01"
         }
       ]
+    },
+    {
+      "id": "exodus-13-15-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 13:15",
+      "strength": "some interpreters",
+      "short": "The word “beasts” may be left out here",
+      "about": "The father says he sacrifices to the LORD the firstborn male of every womb. The wording does not say here that these are animals. It can be filled out with the word “beasts”. The verse goes on to say that he redeems all the firstborn of his sons.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word supplied from related words",
+        "ref": "Exodus 13:15",
+        "words": "the firstborn male of every womb",
+        "means": "on one reading, the firstborn males of the beasts, with the word for beasts left to be understood"
+      },
+      "refs": [
+        "Exodus 13:12"
+      ],
+      "original": {
+        "note": "In Hebrew the words run: all that opens the womb, the males. No word for beasts stands with them, though one comes earlier in the verse.",
+        "strong": [
+          "H6363",
+          "H7358",
+          "H2145",
+          "H0929"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under omissions where the word is to be supplied from analogous, or related words, and adds the word beasts in brackets after the word all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 13:15",
+          "at": "Ellipsis, where the omitted word is to be supplied from analogous, or related words, p. 61",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/61/mode/1up",
+          "quote": "“Therefore I sacrifice to the Lord all [ beasts ],” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The Hebrew has no word for “beasts” at this place, and the BSB does not add one."
     },
     {
       "id": "exodus-13-21-type",
@@ -3003,6 +3205,47 @@
       ]
     },
     {
+      "id": "exodus-18-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 18:11",
+      "strength": "commonly held",
+      "short": "“He did this” fills a gap left in the Hebrew",
+      "about": "Jethro now knows that the LORD is greater than all other gods. The last part of the verse in Hebrew does not say what the LORD did, and the BSB fills the gap with “He did this”. On one reading, He proved Himself great in that very matter; on another, He repaid the Egyptians for their cruelty.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Exodus 18:11",
+        "words": "He did this",
+        "means": "what the LORD did: He proved Himself great, on one reading; He repaid the Egyptians for their cruelty, on another"
+      },
+      "original": {
+        "note": "In Hebrew the last part runs: for in the matter in which they dealt proudly against them. No word there says what the LORD did.",
+        "strong": [
+          "H1697",
+          "H2102"
+        ]
+      },
+      "evidence": "John Calvin says the last clause is unfinished: the principal verb is wanting, to express that God repaid the Egyptians the just wages of their cruelty. C. F. Keil (Keil and Delitzsch) joins the clause to the word great, or to words understood and supplied in thought, that He has proved Himself great by the affair.",
+      "limit": "The gap can be filled in more than one way. The last words can also be joined to “greater” in the first half of the verse.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 18:11",
+          "quote": "The latter clause of verse (11) is unfinished; for it stands thus, “According to the word (or reason) wherein they dealt proudly against them;” thus the principal verb is wanting to express that God repaid the Egyptians the just wages of their cruelty;",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 18:11",
+          "quote": "אשׁר בּדּבר is not dependent upon ידעתּי, but upon גּדול ... or upon הגדּיל understood, which is to be supplied in thought after the second כּי: \"That He has proved Himself great by the affair in which they (the Egyptians) dealt proudly against them (the Israelites).\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-18-13-type",
       "kind": "figure",
       "form": "type",
@@ -3566,6 +3809,41 @@
       ]
     },
     {
+      "id": "exodus-20-16-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 20:16",
+      "strength": "some interpreters",
+      "short": "A small word, “as”, may be left unsaid",
+      "about": "The command forbids bearing false witness. The word behind “witness” can be taken as the person who speaks. Read that way, a small word is left out and must be understood, “as”: no one may answer as a false witness against a neighbor.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Exodus 20:16",
+        "words": "false witness",
+        "means": "on one reading, as a false witness, with the word “as” left to be understood"
+      },
+      "original": {
+        "note": "In Hebrew the words run in this order: you shall not answer against your neighbor a witness of falsehood. No word for “as” stands there.",
+        "strong": [
+          "H6030",
+          "H5707",
+          "H8267"
+        ]
+      },
+      "evidence": "John Calvin says the Hebrew word properly means a witness, so that the command may be literally translated as not answering a false witness against a neighbor, but then the particle as must be supplied.",
+      "limit": "This is one reading. The BSB takes the word as the testimony given, and then nothing needs to be supplied.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 20:16",
+          "quote": "inasmuch as עד, gned, properly means a witness, it may be literally translated, “Thou shalt not answer a false witness against thy neighbor,” but then the particle as must be supplied.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-22-13-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -4058,6 +4336,48 @@
           "on": "Exodus 24:13",
           "quote": "Joshua was a type of Christ, and (as the learned bishop Pearson well observes) Moses takes him with him into the mount, because without Jesus, in whom are hid all the treasures of wisdom and knowledge, there is no looking into the secrets of heaven, nor approaching the glorious presence of God.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-25-4-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 25:4",
+      "strength": "commonly held",
+      "short": "“Goat hair”: the Hebrew says only “goats”",
+      "about": "Goat hair is one of the gifts to be brought for the tabernacle. The Hebrew names only goats. The word “hair” is left out there and must be understood, and the BSB fills it in.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Exodus 25:4",
+        "words": "goat hair",
+        "means": "goats' hair, though the Hebrew has only the word for goats"
+      },
+      "refs": [
+        "Exodus 26:7"
+      ],
+      "original": {
+        "note": "In Hebrew the word is izzim, goats. No word for hair stands with it.",
+        "strong": [
+          "H5795"
+        ]
+      },
+      "evidence": "Adam Clarke says the word means goats but is used here elliptically for goats' hair. C. F. Keil (Keil and Delitzsch) gives the word as goats, here goats' hair.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Exodus 25:4",
+          "quote": "Goats' hair - עזים izzim, goats, but used here elliptically for goats' hair.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 25:4",
+          "quote": "עזים goats, here goats' hair (τρίχες αἰγείαι, lxx).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5389,6 +5709,46 @@
           "quote": "Nor graven, nor any other, as it plainly appears both from the nature of the things, and from many parallel scriptures; but he mentions molten, because their late idol was of that kind.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/34.htm",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-34-25-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Exodus 34:25",
+      "strength": "some interpreters",
+      "short": "“Offer the blood”: pouring out may be left unsaid",
+      "about": "The blood of a sacrifice is not to be offered along with anything leavened. The Hebrew speaks of killing, but what it names is the blood. It can be filled out as two acts in one: killing the sacrifice and pouring out its blood.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a word contained in another word",
+        "ref": "Exodus 34:25",
+        "words": "offer",
+        "means": "on one reading, to slay the sacrifice and pour out its blood, with the pouring out left unsaid"
+      },
+      "refs": [
+        "Exodus 23:18"
+      ],
+      "original": {
+        "note": "In Hebrew the word behind “offer” means to slaughter, and the blood is what it is said of. No word for pouring out stands there, and the BSB adds none.",
+        "strong": [
+          "H7819",
+          "H1818"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse, with Exodus 23:18, under omissions where the omitted word is contained in another word. He fills up the gap by adding pour out after slay, which he says keeps the literal meaning of the other words as well as the sense of the verse.",
+      "limit": "This is one reading. Exodus 23:18 gives the same command with another Hebrew word, one for sacrificing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 34:25",
+          "at": "Ellipsis, where the omitted word is contained in another word, the one combining the two significations, p. 63",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/63/mode/1up",
+          "quote": "The filling up of the Ellipsis preserves the literal signification of the other words as well as the sense of the verse, thus:-“Thou shalt not slay [ and pour out ] the blood of my sacrifice upon leavened bread.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
