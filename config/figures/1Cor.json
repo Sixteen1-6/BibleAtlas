@@ -138,6 +138,36 @@
       ]
     },
     {
+      "id": "1-corinthians-1-10-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 Corinthians 1:10",
+      "strength": "some interpreters",
+      "short": "One appeal, two ways: “no divisions” and “united”",
+      "about": "Paul asks that there be no divisions among them, then puts the same appeal the other way round: that they be united in mind and conviction. The second half can seem extra, but saying it both ways can be read as stressing the appeal and calling special attention to it.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "of Sentences",
+        "ref": "1 Corinthians 1:10",
+        "words": "united in mind and conviction",
+        "means": "the call for no divisions, put the other way round to stress it and call attention to it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm, among sentences where the sense is put first positively and then negatively, or the other way round. He says this greatly emphasizes the original statement and calls very special attention to it.",
+      "limit": "The two halves can also be taken as steps, each with its own work: once strife is put away, harmony follows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 1:10",
+          "at": "Pleonasm; or, Redundancy, pp. 417-418",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/417/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “That there be no divisions among you; but that ye be perfectly joined together in the same mind and in the same judgment.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-corinthians-1-13-question",
       "kind": "figure",
       "form": "question",
@@ -11273,6 +11303,56 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/899/mode/1up",
           "quote": "Here, an objector is singled out: perhaps the actual words of a known person are quoted and dealt with.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-15-35-prolepsis",
+      "kind": "figure",
+      "form": "prolepsis",
+      "ref": "1 Corinthians 15:35-36",
+      "strength": "widely agreed",
+      "short": "“But someone will ask”: an objection and its answer",
+      "about": "Paul has argued that the dead will rise. Now he voices the objection himself, as a question from someone else: how are they raised, and with what kind of body? Then he answers it, beginning with the seed, which does not come to life unless it dies.",
+      "figure": {
+        "name": "Prolepsis (Occupatio)",
+        "part": "Aperta, or open: the objection stated and answered",
+        "ref": "1 Corinthians 15:35",
+        "words": "But someone will ask",
+        "means": "Paul brings in an objector and states his objection to the resurrection, so as to answer it"
+      },
+      "evidence": "E. W. Bullinger lists these verses under Aperta, the kind of Prolepsis in which the objection is stated and the answer also given. Albert Barnes says an objection will be made, and the apostle meets it. John Calvin says Paul brings forward an objection in the person of another. Simon Browne (Matthew Henry’s Commentary) says the apostle comes now to answer a principal objection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Corinthians 15:35-36",
+          "at": "Prolepsis (Occupatio); Aperta, pp. 981-982",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/981/mode/1up",
+          "quote": "This use of the figure is so called, because not only is the objection anticipated; but it is stated, and the answer also is given. ... “But some man will say, How are the dead raised up? and with what body do they come? Thou foolish man! that which thou sowest is not quickened, except it die.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Corinthians 15:35",
+          "quote": "An objection will be made to the statement that the dead will be raised. This verse commences the second part of the chapter, in which the apostle meets the objections to the argument.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Corinthians 15:35",
+          "quote": "Paul, with the view of removing entirely this appearance of absurdity, makes use of an anhypophora, that is, he brings forward by way of objection, in the person of another, what appears at first view to be at variance with the doctrine of a resurrection.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Corinthians 15:35",
+          "quote": "The apostle comes now to answer a plausible and principal objection against the doctrine of the resurrection of the dead, concerning which observe the proposal of the objection: Some man will say, How are the dead raised up? And with what body do they come?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

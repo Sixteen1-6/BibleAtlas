@@ -1135,6 +1135,44 @@
       ]
     },
     {
+      "id": "ecclesiastes-7-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ecclesiastes 7:11",
+      "strength": "some interpreters",
+      "short": "“Is good” may be meant of the inheritance too",
+      "about": "The verse says that wisdom, “like an inheritance,” is good. In Hebrew the word “good” is said only once, of wisdom, and nothing more is said of the inheritance. The word can be read as meant a second time: wisdom is good, as an inheritance is good.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Ecclesiastes 7:11",
+        "words": "like an inheritance",
+        "means": "“is good” is left out and can be understood again: as an inheritance is good"
+      },
+      "original": {
+        "note": "In Hebrew the word for “good,” tovah, stands once, at the start of the verse, and is not said again after “an inheritance.” The word behind “like” is im, which also means “with.”",
+        "strong": [
+          "H2896",
+          "H5973",
+          "H5159"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause. He takes the Hebrew word for “with” in the sense of like or as, and translates so that “is good” is said of the inheritance as well as of wisdom.",
+      "limit": "This is one reading, and the BSB does not fill the gap. The Hebrew word behind “like” also means “with,” so the line can be read as saying that wisdom together with an inheritance is good.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 7:11-12",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 100",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/100/mode/1up",
+          "quote": "We must take עִם ( im ), with , in its idea of accompaniment, in common with, i.e., like or as ... and translate:- “Wisdom is good, as an inheritance is good , and more excellent to them that see the sun”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-7-12-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2189,6 +2227,44 @@
         }
       ],
       "limit": "Six more verses follow in the book, and verse 13 gives “the conclusion of the matter”: to fear God and keep His commandments."
+    },
+    {
+      "id": "ecclesiastes-12-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Ecclesiastes 12:11",
+      "strength": "some interpreters",
+      "short": "“The words” may be meant of the masters too",
+      "about": "The words of the wise are like goads, and “the anthologies of the masters” are like nails driven firmly in. In Hebrew “words” is said only once, of the wise. On one reading it is meant again of the masters: their words too are like nails, teaching that is firmly settled.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated word",
+        "ref": "Ecclesiastes 12:11",
+        "words": "the anthologies of the masters",
+        "means": "“the words” is left out and can be understood again: the words of the masters"
+      },
+      "original": {
+        "note": "In Hebrew the word for “words,” divrei, stands once, before “the wise,” and is not said again before the masters. The word the BSB renders “anthologies” is asuppot, “collections.”",
+        "strong": [
+          "H1697",
+          "H1167",
+          "H0627"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Ellipsis, where the omission is to be supplied by repeating a word or words out of the preceding clause. He puts “the words” in brackets before the masters of the assemblies, and takes these as leaders who put forward firmly established principles and settled teaching.",
+      "limit": "This is one reading. It takes the Hebrew word behind “anthologies” as gatherings of people, led by the masters; the BSB takes it as gathered sayings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 12:11",
+          "at": "Ellipsis, Where the Omission is to be supplied by repeating a word or words out of the Preceding Clause, p. 74",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/74/mode/1up",
+          "quote": "The structure shows us at once how the Ellipsis should be filled up. ... and as tent-pegs well fixed, ... are [ the words ] of the masters of the assemblies. ... we have the words of those who are the leaders of assemblies, propounding firmly established principles and settled teaching.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     }
   ]
 }
