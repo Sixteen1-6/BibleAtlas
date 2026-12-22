@@ -6,6 +6,7 @@
 
 import { englishParts } from '../../web/src/data/align';
 import { type Atlas, type Theme, label, langName, locate, rangeLabel, versesWithRoot } from '../../web/src/data/atlas';
+import { type Forms, type Relation, getForms, relation } from '../../web/src/data/forms';
 import { getLex } from '../../web/src/data/lex';
 import { describeMorph } from '../../web/src/data/morph';
 import { searchEnglish, searchRoots } from '../../web/src/data/search';
@@ -14,6 +15,8 @@ import { themeWordsIn, themesThroughLinks, verseThemes } from '../../web/src/dat
 import { themeThread, themeVerses } from '../../web/src/data/thread';
 import { describeVariant } from '../../web/src/data/variants';
 import { Ask, type Bible, type Range, narrow, parseRefs, parseWithin, rangeName } from './atlas';
+import { people, placeIndex, subjectVerses, subjects, subjectsAt, syriac } from './facts';
+import { named } from './names';
 import { STRONGS } from './strongs';
 import { DATASETS, type Dataset, type Sources, credit } from './sources';
 
@@ -27,67 +30,109 @@ const MAX_SPAN = 3;
 /** The BSB leaves a few verses to a footnote (Matthew 17:21). */
 const OMITTED = '(The BSB does not include this verse in its main text; some manuscripts add it.)';
 
-const count = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
-const text = (b: Bible, v: number) => b.bsb[v] || OMITTED;
-const quote = (b: Bible, v: number) => `${label(b.a, v)}  ${text(b, v)}`;
+export const count = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
+export const text = (b: Bible, v: number) => b.bsb[v] || OMITTED;
+export const quote = (b: Bible, v: number) => `${label(b.a, v)}  ${text(b, v)}`;
 
-function each(r: Range): number[] {
+export function each(r: Range): number[] {
   return Array.from({ length: r[1] - r[0] + 1 }, (_, i) => r[0] + i);
 }
 
 /** Every verse of some ranges once, in the order asked for. */
-function versesOf(ranges: Range[]): number[] {
+export function versesOf(ranges: Range[]): number[] {
   return [...new Set(ranges.flatMap(each))];
 }
 
-const names = (a: Atlas, ranges: Range[]) => ranges.map((r) => rangeName(a, r)).join('; ');
+export const names = (a: Atlas, ranges: Range[]) => ranges.map((r) => rangeName(a, r)).join('; ');
 
-function keepWithin(b: Bible, within: string | undefined): { ok: (v: number) => boolean; name: string } {
+/** "within" would otherwise be passed over without a word. */
+export const ONLY_NAMED = (what: string) => `"within" goes with the name of a ${what}. To ask about one part of the Bible, give it as the reference alone.`;
+
+export function keepWithin(b: Bible, within: string | undefined): { ok: (v: number) => boolean; name: string } {
   if (!within) return { ok: () => true, name: '' };
   const ranges = parseWithin(b, within);
+  return { ok: (v) => ranges.some(([x, y]) => v >= x && v <= y), name: ` in ${partName(b, ranges)}` };
+}
+
+/** The name of a part of the Bible as parseWithin reads it. */
+export function partName(b: Bible, ranges: Range[]): string {
   const nt = b.a.books.find((k) => k.testament === 'NT')!.start;
   const [f, t] = ranges[0];
   const whole = ranges.length > 1 ? '' : f === 0 && t === nt - 1 ? 'the Old Testament' : f === nt && t === b.a.n - 1 ? 'the New Testament' : '';
-  return { ok: (v) => ranges.some(([x, y]) => v >= x && v <= y), name: ` in ${whole || names(b.a, ranges)}` };
+  return whole || names(b.a, ranges);
 }
 
 // ---------------------------------------------------------------- verses
 
-export function verses(b: Bible, s: Sources, q: { reference: string }): string {
+const OLDER = {
+  KJV: "the King James Version (1769). This copy prints the name of God as Lord, where the printed KJV has LORD",
+  ASV: 'the American Standard Version (1901)',
+};
+
+export async function verses(b: Bible, s: Sources, q: { reference: string; context: number; translation: 'BSB' | 'KJV' | 'ASV' }): Promise<string> {
   const ranges = parseRefs(b, q.reference);
-  const all = versesOf(ranges);
+  // Verses around a passage stay inside its book.
+  const wide = ranges.map(([f, t]): Range => {
+    const k = b.a.books[b.a.verseBook[f]];
+    const last = b.a.books[b.a.verseBook[t]];
+    return [Math.max(k.start, f - q.context), Math.min(last.start + last.chapters.reduce((x, y) => x + y, 0) - 1, t + q.context)];
+  });
+  const all = versesOf(wide);
   const shown = all.slice(0, MAX_VERSES);
-  const out = [names(b.a, ranges), '', ...shown.map((v) => quote(b, v))];
+  const older = q.translation === 'BSB' ? null : await b.older(q.translation);
+  const out = [`${names(b.a, ranges)}${q.context ? `, with ${count(q.context, 'verse')} on each side` : ''}${q.translation === 'BSB' ? '' : `, in ${OLDER[q.translation]}`}`, '', ...shown.map((v) => (older ? `${label(b.a, v)}  ${older[v] || `(The ${q.translation} does not include this verse in its main text.)`}` : quote(b, v)))];
   if (all.length > shown.length) out.push('', `These are the first ${shown.length} of ${count(all.length, 'verse')}. Ask again from ${label(b.a, all[shown.length])} for more.`);
-  return [...out, '', credit(s, { bsb: 'Bible text' })].join('\n');
+  return [...out, '', credit(s, { [q.translation.toLowerCase() as Dataset]: 'Bible text' })].join('\n');
 }
 
 // ---------------------------------------------------------------- cross-references
 
-interface Link {
+export interface Link {
+  /** The verse asked about, or the first of the linked passage it is in. */
   from: number;
+  fromSpan: number;
   to: number;
   span: number;
   votes: number;
 }
 
-/** Every passage linked to some verses, either way, each once with its best votes. */
-function linksOf(a: Atlas, vs: number[]): Link[] {
+/** For each verse inside a linked passage but not its first: those links. */
+const insideOf = new WeakMap<Atlas, Map<number, number[]>>();
+
+function linksInto(a: Atlas): Map<number, number[]> {
+  let at = insideOf.get(a);
+  if (!at) {
+    at = new Map();
+    for (let e = 0; e < a.xDst.length; e++) {
+      for (let v = a.xDst[e] + 1; v < a.xDst[e] + a.xSpan[e]; v++) {
+        const l = at.get(v);
+        if (l) l.push(e);
+        else at.set(v, [e]);
+      }
+    }
+    insideOf.set(a, at);
+  }
+  return at;
+}
+
+/** Every passage linked to some verses, either way, each once with its most
+ *  votes. A verse and a passage that starts with it are two links, each with
+ *  its own votes. */
+export function linksOf(a: Atlas, vs: number[]): Link[] {
   const own = new Set(vs);
-  const best = new Map<number, Link>();
+  const best = new Map<string, Link>();
   const add = (l: Link) => {
     if (own.has(l.to)) return;
-    const had = best.get(l.to);
-    if (!had) best.set(l.to, l);
-    // A link listed from this side says how many verses the passage has.
-    else best.set(l.to, { ...(l.votes > had.votes ? l : had), span: Math.max(l.span, had.span) });
+    const key = `${l.to} ${l.span}`;
+    const had = best.get(key);
+    if (!had || l.votes > had.votes) best.set(key, l);
   };
+  const into = linksInto(a);
   for (const v of vs) {
-    for (let e = a.xOff[v]; e < a.xOff[v + 1]; e++) add({ from: v, to: a.xDst[e], span: a.xSpan[e], votes: a.xVotes[e] });
-    for (let i = a.xInOff[v]; i < a.xInOff[v + 1]; i++) {
-      const e = a.xInEdge[i];
-      add({ from: v, to: a.xSrc[e], span: 1, votes: a.xVotes[e] });
-    }
+    for (let e = a.xOff[v]; e < a.xOff[v + 1]; e++) add({ from: v, fromSpan: 1, to: a.xDst[e], span: a.xSpan[e], votes: a.xVotes[e] });
+    const back = (e: number) => add({ from: a.xDst[e], fromSpan: a.xSpan[e], to: a.xSrc[e], span: 1, votes: a.xVotes[e] });
+    for (let i = a.xInOff[v]; i < a.xInOff[v + 1]; i++) back(a.xInEdge[i]);
+    for (const e of into.get(v) ?? []) back(e);
   }
   return [...best.values()].sort((x, y) => y.votes - x.votes || x.to - y.to);
 }
@@ -98,7 +143,7 @@ export function crossReferences(b: Bible, s: Sources, q: { reference: string; wi
   const vs = versesOf(ranges);
   if (vs.length > MAX_VERSES) throw new Ask(`That is ${count(vs.length, 'verse')}. Ask for the links of ${MAX_VERSES} verses or fewer at a time.`);
   const inside = keepWithin(b, q.within);
-  const all = linksOf(a, vs).filter((l) => l.votes >= q.min_votes && inside.ok(l.to));
+  const all = linksOf(a, vs).filter((l) => l.votes >= q.min_votes && each([l.to, l.to + l.span - 1]).some(inside.ok));
   const shown = all.slice(0, q.limit);
   const out = [names(a, ranges)];
   if (vs.length === 1) out.push(text(b, vs[0]));
@@ -107,7 +152,7 @@ export function crossReferences(b: Bible, s: Sources, q: { reference: string; wi
   else {
     out.push(`${count(all.length, 'linked passage')}${inside.name}, strongest first${shown.length < all.length ? ` (the first ${shown.length} are shown)` : ''}. The votes are OpenBible.info readers' votes for a link, less the votes against it.`, '');
     for (const l of shown) {
-      out.push(`${rangeLabel(a, l.to, l.span)}  [${count(l.votes, 'vote')}${vs.length > 1 ? `, linked to ${label(a, l.from)}` : ''}]`);
+      out.push(`${rangeLabel(a, l.to, l.span)}  [${count(l.votes, 'vote')}${vs.length > 1 || l.fromSpan > 1 ? `, linked to ${rangeLabel(a, l.from, l.fromSpan)}` : ''}]`);
       const n = Math.min(l.span, MAX_SPAN);
       for (let k = 0; k < n; k++) out.push(`  ${l.span > 1 ? `${locate(a, l.to + k).chapter}:${locate(a, l.to + k).verse}  ` : ''}${text(b, l.to + k)}`);
       if (l.span > n) out.push(`  (the first ${n} of ${l.span} verses)`);
@@ -172,7 +217,7 @@ function wordNumbers(ns: number[]): string {
   return `${ns.length === 1 ? 'word' : 'words'} ${runs.map(([x, y]) => (x === y ? `${x}` : `${x} to ${y}`)).join(', ')}`;
 }
 
-export async function originalWords(b: Bible, s: Sources, q: { reference: string }): Promise<string> {
+export async function originalWords(b: Bible, s: Sources, q: { reference: string; syriac: boolean }): Promise<string> {
   const { a } = b;
   const ranges = parseRefs(b, q.reference);
   const all = versesOf(ranges);
@@ -204,16 +249,47 @@ export async function originalWords(b: Bible, s: Sources, q: { reference: string
     });
     for (const [what, ns] of differ) out.push(`Manuscripts differ at ${wordNumbers(ns)}. ${ns.length > 1 ? 'For each of these: ' : ''}${what}`);
     if (left) out.push('The BSB words are left out where the links between the languages look out of place.');
+    const syr = q.syriac ? await syriac(a, v) : null;
+    if (syr) {
+      used['dsc-peshitta'] = 'Syriac text';
+      out.push(
+        `In Syriac, a dialect of Aramaic: ${syr.text}`,
+        `Its letters, roughly: ${syr.sound}`,
+        `This is a later translation made from the Greek${syr.later ? ', from a Syriac version later than the Peshitta (probably the 500s or 600s; which version is debated)' : ', the Peshitta (around AD 350 to 450)'}, not the words as first spoken.${syr.unproofed ? ' The digital copy has not been fully proofread.' : ''} It can divide verses a few words differently.`,
+      );
+    } else if (q.syriac) out.push(greek ? 'The Syriac has no text for this verse.' : 'The Syriac here is the New Testament only.');
     out.push('');
   }
   if (all.length > shown.length) out.push(`These are the first ${shown.length} of ${count(all.length, 'verse')}. Ask again from ${label(a, all[shown.length])} for more.`, '');
   return [...out, credit(s, { bsb: 'Bible text', ...used })].join('\n');
 }
 
+/** Most forms and relatives of a word listed. */
+const MAX_FORMS = 12;
+const MAX_KIN = 15;
+
+/** A word's relatives: [the word, how it is related, uses in all its senses]. */
+function family(a: Atlas, forms: Forms | null): [number, Relation, number][] {
+  const rows = new Map<string, [number, Relation, number]>();
+  for (const [root, how, head] of forms?.r ?? []) {
+    // Each other sense of the word itself is a line; a relative's senses are one.
+    const at = how === 'n' ? root : head;
+    const row = rows.get(`${how}${at}`) ?? [at, how, 0];
+    row[2] += a.lemmas.count[root];
+    rows.set(`${how}${at}`, row);
+  }
+  return [...rows.values()];
+}
+
 export async function wordStudy(b: Bible, s: Sources, q: { word: string; within?: string; limit: number }): Promise<string> {
   const { a } = b;
   const L = a.lemmas;
   const hits = searchRoots(a, q.word, 9);
+  // Hebrew's rough h is written ch here, and often h elsewhere ("hesed").
+  if (/^h[a-z]+$/i.test(q.word.trim())) {
+    const rough = searchRoots(a, `c${q.word.trim().toLowerCase()}`, 9).filter((r) => !hits.includes(r));
+    if (rough.length && (!hits.length || L.count[rough[0]] > L.count[hits[0]])) hits.unshift(...rough);
+  }
   if (!hits.length) throw new Ask(`No Hebrew, Aramaic or Greek word matches "${q.word}". Try a Strong's number (G0026), a short English meaning ("love"), its sound in English letters ("agape") or its own letters (ἀγάπη).`);
   const name = (r: number) => `${L.word[r]} (${L.translit[r]}) "${L.gloss[r]}", ${langName(L, r)}, Strong's ${L.key[r]}`;
   const [r, ...others] = hits;
@@ -231,6 +307,14 @@ export async function wordStudy(b: Bible, s: Sources, q: { word: string; within?
   if (strong) out.push('', `Strong's dictionary, number ${strong.n}: ${strong.entry}`, ...(strong.kjv ? [`King James words for it: ${strong.kjv}`] : []));
   // Only entries marked as Abbott-Smith's: STEPBible filled a few gaps from elsewhere.
   if (/\(AS\)$/.test(abbott)) out.push('', "Abbott-Smith's lexicon:", abbott.replace(/\s*\(AS\)$/, ''));
+  const forms = await getForms(a, r);
+  if (forms && forms.f.length > 1) {
+    const lang = L.lang[r];
+    const shown = forms.f.slice(0, MAX_FORMS);
+    out.push('', `Its forms, most used first${shown.length < forms.f.length ? ` (${shown.length} of ${forms.f.length})` : ''}:`, ...shown.map(([w, code, n]) => `- ${w}, ${count(n, 'time')}: ${describeMorph(code, lang, L.key[r])}`));
+  }
+  const kin = family(a, forms);
+  if (kin.length) out.push('', 'Its family:', ...kin.slice(0, MAX_KIN).map(([head, how, n]) => `- ${name(head)}: ${relation(how, L.lang[head])}, used ${count(n, 'time')}`), ...(kin.length > MAX_KIN ? [`- and ${kin.length - MAX_KIN} more`] : []));
   if (q.limit && vs.length) {
     const shown = vs.slice(0, q.limit);
     out.push('', `Verses that use it${inside.name}${shown.length < vs.length ? ` (the first ${shown.length} of ${vs.length.toLocaleString('en-US')}, in Bible order)` : ''}:`, ...shown.map((v) => quote(b, v)));
@@ -239,9 +323,10 @@ export async function wordStudy(b: Bible, s: Sources, q: { word: string; within?
   const used: Partial<Record<Dataset, string>> = { [greek ? 'tagnt' : 'tahot']: 'The word and its uses' };
   // A word kept in Hebrew or Aramaic can stand in either testament.
   if (every.some((v) => (a.books[a.verseBook[v]].testament === 'NT') !== greek)) used[greek ? 'tahot' : 'tagnt'] = 'The word and its uses';
-used[greek ? 'tbesg' : 'tbesh'] = 'Short meanings';
+  used[greek ? 'tbesg' : 'tbesh'] = 'Short meanings';
   if (/\(AS\)$/.test(abbott)) used.tbesg = "Short meanings, and the entry abridged from G. Abbott-Smith's lexicon (1922)";
-  if (strong) used.strongs = "Strong's dictionary entry";
+  if (strong) used.strongs = kin.length ? "Strong's dictionary entry, and the word's family" : "Strong's dictionary entry";
+  else if (kin.length) used.strongs = "The word's family";
   if (q.limit && vs.length) used.bsb = 'Bible text';
   return [...out, '', credit(s, used)].join('\n');
 }
@@ -249,12 +334,12 @@ used[greek ? 'tbesg' : 'tbesh'] = 'Short meanings';
 // ---------------------------------------------------------------- themes
 
 /** Where a theme comes from, said wherever themes are shown. */
-const THEME_NOTE = "A theme is a set of Hebrew, Aramaic and Greek words chosen by Bible Atlas; its verses are every verse that uses one of them. It is a way to find verses, not a teaching about them.";
+export const THEME_NOTE = "A theme is a set of Hebrew, Aramaic and Greek words chosen by Bible Atlas; its verses are every verse that uses one of them. It is a way to find verses, not a teaching about them.";
 
-const THEME_LISTS = 'Bible Atlas (config/themes.json). https://github.com/Sixteen1-6/BibleAtlas';
+export const THEME_LISTS = 'Theme word lists: Bible Atlas (config/themes.json)';
 
-const themeSources = (s: Sources, more: Partial<Record<Dataset, string>> = {}) =>
-  credit(s, { tahot: 'Hebrew and Aramaic words', tagnt: 'Greek words', ...more }).replace('Sources:', `Sources:\n- Theme word lists: ${THEME_LISTS}`);
+export const themeSources = (s: Sources, more: Partial<Record<Dataset, string>> = {}) =>
+  credit(s, { tahot: 'Hebrew and Aramaic words', tagnt: 'Greek words', ...more }, THEME_LISTS);
 
 const reach = (a: Atlas, t: Theme) => count(themeVerses(a, t).length, 'verse');
 
@@ -304,6 +389,7 @@ function oneTheme(b: Bible, s: Sources, q: { theme: string; within?: string; lim
   const { a } = b;
   const want = q.theme.trim().toLowerCase();
   const exact = a.themes.find((t) => t.id === want || t.name.toLowerCase() === want);
+  if (!want) throw new Ask('Give the name of a theme, or call themes with nothing to see them all.');
   const near = exact ? [exact] : a.themes.filter((t) => t.name.toLowerCase().includes(want));
   if (!near.length) throw new Ask(`There is no theme called "${q.theme}". Call themes with nothing to see them all, or use search to look for the word itself.`);
   if (near.length > 1) throw new Ask(`Several themes match "${q.theme}": ${near.map((t) => t.name).join(', ')}. Ask for one of them by name.`);
@@ -336,14 +422,81 @@ function oneTheme(b: Bible, s: Sources, q: { theme: string; within?: string; lim
 
 export async function themes(b: Bible, s: Sources, q: { reference?: string; theme?: string; within?: string; limit: number }): Promise<string> {
   if (q.reference && q.theme) throw new Ask('Give a reference or a theme, not both. To see a theme inside one part of the Bible, give the theme and "within".');
+  if (q.within && !q.theme) throw new Ask(ONLY_NAMED('theme'));
   if (q.reference) return themesOfVerse(b, s, q.reference);
   if (q.theme) return oneTheme(b, s, { ...q, theme: q.theme });
   return listThemes(b, s);
 }
 
+// ---------------------------------------------------------------- Nave's subjects
+
+const NAVES_NOTE = "Nave's Topical Bible (1896) is one man's index of the Bible by subject. A verse is under a subject because he cited it there.";
+
+/** Most verses a subject's own list opens with. */
+const MAX_TOP = 5;
+
+export async function topics(b: Bible, s: Sources, q: { topic?: string; reference?: string; within?: string; limit: number }): Promise<string> {
+  const { a } = b;
+  if (!q.topic === !q.reference) throw new Ask('Give a topic ("Forgiveness") or a reference ("Matthew 6:14"), one of the two.');
+  if (q.reference) {
+    if (q.within) throw new Ask(ONLY_NAMED('topic'));
+    const ranges = parseRefs(b, q.reference);
+    const vs = versesOf(ranges);
+    if (vs.length > MAX_VERSES) throw new Ask(`That is ${count(vs.length, 'verse')}. Ask for the topics of ${MAX_VERSES} verses or fewer at a time.`);
+    const by = await subjectsAt(a, vs);
+    const shown = by.slice(0, Math.max(q.limit, 1));
+    const out = [`${names(a, ranges)}: ${by.length ? `${count(by.length, 'subject')} in Nave's${shown.length < by.length ? ` (the first ${shown.length} are shown)` : ''}` : 'no subject listed'}. Only subjects about an idea are given here, not people or places, and mostly those that cite the verse closely, so he may cite it under others. ${NAVES_NOTE}`];
+    if (by.length) out.push('', ...shown.map((t) => `- ${t.name} (${vs.length > 1 ? `${count(t.at.size, 'verse')} here, ` : ''}${count(t.verses, 'verse')} in the Bible${t.passage ? '; through a longer passage' : ''})`));
+    return [...out, '', credit(s, { naves: 'Subjects and the verses they cite' })].join('\n');
+  }
+  const all = await subjects();
+  const nameOf = (t: (typeof all)[number]) => [t.name];
+  const found = named(all, nameOf, q.topic!, 1);
+  if (!found.length) {
+    const start = q.topic!.trim().toLowerCase().slice(0, 4);
+    const close = all.filter((t) => t.name.toLowerCase().startsWith(start)).slice(0, 15);
+    throw new Ask(`Nave's has no subject called "${q.topic}".${close.length ? ` Close ones: ${close.map((t) => t.name).join('; ')}.` : ''} Try another word for it, or themes, or search.`);
+  }
+  const [t] = found.sort((x, y) => y.verses - x.verses);
+  const rest = [...new Set([...found, ...named(all, nameOf, q.topic!, 4)])].filter((x) => x !== t);
+  const inside = keepWithin(b, q.within);
+  const { verses, top } = await subjectVerses(t.i);
+  const vs = verses.filter(inside.ok);
+  const shown = vs.slice(0, q.limit);
+  const out = [`${t.name}: ${count(verses.length, 'verse')}. ${NAVES_NOTE}`];
+  if (q.limit && !q.within && vs.length > shown.length && top.length) out.push('', 'Those with the most cross-references:', ...top.slice(0, MAX_TOP).map((v) => quote(b, v)));
+  if (q.limit) out.push('', vs.length ? `Its verses${inside.name}${shown.length < vs.length ? ` (the first ${shown.length} of ${vs.length.toLocaleString('en-US')}, in Bible order)` : ''}:` : `None of its verses are${inside.name}.`, ...shown.map((v) => quote(b, v)));
+  if (rest.length) out.push('', `Other subjects that match: ${rest.slice(0, 30).map((x) => `${x.name} (${x.verses})`).join('; ')}${rest.length > 30 ? `; and ${rest.length - 30} more` : ''}`);
+  return [...out, '', credit(s, { naves: 'Subjects and the verses they cite', bsb: 'Bible text' })].join('\n');
+}
+
 // ---------------------------------------------------------------- search
 
+/** The other tools that know a name or subject someone searched for. */
+async function elsewhere(b: Bible, query: string): Promise<string[]> {
+  const [who, where, topic] = await Promise.all([people(), placeIndex(b.a), subjects()]);
+  const out: string[] = [];
+  const persons = named(who.all, (p) => [p.name], query, 3, 3);
+  if (persons.length) out.push(`people: ${persons.length > 1 ? `${persons.length} people of that name` : persons[0].name}`);
+  const spots = named(where.names.map((_, i) => i), (i) => [where.names[i], ...(where.aka.get(i) ?? [])], query, 1, 1);
+  if (spots.length) out.push(`places: ${spots.length > 1 ? `${spots.length} places of that name` : where.names[spots[0]]}`);
+  const theme = named(b.a.themes, (t) => [t.name], query, 1, 1);
+  if (theme.length) out.push(`themes: ${theme.map((t) => t.name).join(', ')}`);
+  const subject = named(topic, (t) => [t.name], query, 1, 1);
+  if (subject.length) out.push(`topics: ${subject.map((t) => t.name).join(', ')}`);
+  return out;
+}
+
 export async function search(b: Bible, s: Sources, q: { query: string; within?: string; limit: number }): Promise<string> {
+  if (/\d/.test(q.query)) {
+    let ref = '';
+    try {
+      ref = names(b.a, parseRefs(b, q.query));
+    } catch (e) {
+      if (!(e instanceof Ask)) throw e;
+    }
+    if (ref) throw new Ask(`"${q.query}" is a reference (${ref}), and search looks for words. Use verses for its text, or overview for everything about it.`);
+  }
   const extra = await b.extra();
   const inside = keepWithin(b, q.within);
   const cut = q.within ? narrow(b.a, extra, parseWithin(b, q.within)) : { a: b.a, extra };
@@ -354,6 +507,7 @@ export async function search(b: Bible, s: Sources, q: { query: string; within?: 
   else {
     out.push(`${r.total ? `${count(r.total, 'verse')}${inside.name} ${r.total === 1 ? 'has' : 'have'} every word of "${q.query}", or a form of it` : `No verse${inside.name} has every word of "${q.query}"; these come closest`}. Best matches first:`, '');
     r.verses.forEach((v, i) => {
+      if (r.total && i === r.total) out.push('', 'These have only some of the words:');
       const via = r.via[i] ? `  [its wording in the ${r.via[i]} is closest to the search]` : '';
       if (r.spans[i] > 1) out.push(`${rangeLabel(b.a, v, r.spans[i])}  ${each([v, v + r.spans[i] - 1]).map((x) => text(b, x)).join(' ')}${via}`);
       else out.push(`${quote(b, v)}${via}`);
@@ -361,6 +515,8 @@ export async function search(b: Bible, s: Sources, q: { query: string; within?: 
   }
   for (const [typed, read] of r.guesses) out.push('', `"${typed}" is not in the text, so it was read as ${read.join(' or ')}.`);
   if (r.unknown.length && r.verses.length) out.push('', `Not found${inside.name}: ${r.unknown.join(', ')}.`);
+  const more = await elsewhere(b, q.query);
+  if (more.length) out.push('', `Other tools know this name or subject. ${more.join('; ')}.`);
   return [...out, '', credit(s, { bsb: 'Bible text', kjv: 'Wording searched, not shown', asv: 'Wording searched, not shown' })].join('\n');
 }
 
@@ -372,7 +528,7 @@ export function sources(b: Bible, s: Sources): string {
     const x = s[id];
     out.push('', x.title, `  By: ${x.by}`, `  License: ${x.license}`, `  Credit: ${x.attribution}`, `  Citation: ${x.citation}`, `  This copy: ${x.copy}`);
   }
-  out.push('', 'Theme word lists', `  By: ${THEME_LISTS}`);
+  out.push('', 'Theme word lists, journeys, guided tours, and which passages are listed as parallel or fulfilled', '  By: Bible Atlas (config/themes.json, journeys.json, tours.json, parallels.json and prophecies.json). https://github.com/Sixteen1-6/BibleAtlas');
   out.push('', 'Changes made to the data are listed in https://github.com/Sixteen1-6/BibleAtlas/blob/main/NOTICE.md');
   return out.join('\n');
 }

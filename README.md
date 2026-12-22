@@ -178,7 +178,7 @@ cargo run --release -p atlas-cli -- themes-review --group nature
 
 ## Ask from an assistant
 
-[mcp/](mcp/README.md) is a read-only MCP server, so an assistant such as Claude can look up verses, cross-references, original words and themes, and search the text, each with its source. It runs on your own computer.
+[mcp/](mcp/README.md) is a read-only MCP server, so an assistant such as Claude can look up verses, cross-references, original words, people, places, journeys, quotations, parallel passages, themes and subjects, and search the text, each with its source. It runs on your own computer.
 
 ## How it is checked
 

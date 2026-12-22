@@ -4,7 +4,23 @@
 import type { Bible } from './atlas';
 
 /** Every dataset the tools draw on, by its sources.json id. */
-export const DATASETS = ['bsb', 'openbible-xref', 'tahot', 'tagnt', 'strongs', 'tbesh', 'tbesg', 'clear-align', 'kjv', 'asv'] as const;
+export const DATASETS = [
+  'bsb',
+  'bsb-usfm',
+  'openbible-xref',
+  'tahot',
+  'tagnt',
+  'strongs',
+  'tbesh',
+  'tbesg',
+  'clear-align',
+  'theographic',
+  'openbible-geo',
+  'naves',
+  'dsc-peshitta',
+  'kjv',
+  'asv',
+] as const;
 export type Dataset = (typeof DATASETS)[number];
 
 /** Open licenses: public domain, CC BY and CC BY-SA, never with NC or ND terms. */
@@ -32,13 +48,23 @@ export function readSources(b: Bible): Sources {
     const w = b.works.find((x) => x.datasets.includes(id));
     if (!s || !w) throw new Error(`the data has no credit for "${id}"`);
     if (!OPEN.test(s.license) || CLOSED.test(s.license)) throw new Error(`"${id}" is not open data (${s.license})`);
-    out[id] = { title: w.title, by: w.by, license: s.license, citation: w.citation, attribution: s.attribution, url: s.homepage, copy: `${s.repo} at commit ${s.commit}` };
+    // Nave's name is on the book; the open license is the table's maker's.
+    const by = id === 'naves' ? `${w.by}; table by Brady Stephenson` : w.by;
+    out[id] = { title: w.title, by, license: s.license, citation: w.citation, attribution: s.attribution, url: s.homepage, copy: `${s.repo} at commit ${s.commit}` };
   }
   return out;
 }
 
-/** The lines that close every answer. */
-export function credit(s: Sources, used: Partial<Record<Dataset, string>>): string {
-  const rows = (Object.keys(used) as Dataset[]).map((id) => `- ${used[id]}: ${s[id].title}, ${s[id].by}. License: ${s[id].license}. ${s[id].url}`);
-  return ['Sources:', ...rows].join('\n');
+/** Where the project's own lists are kept. */
+const ATLAS = 'https://github.com/Sixteen1-6/BibleAtlas';
+
+/** The lines that close every answer. `own` names a list this project made. */
+export function credit(s: Sources, used: Partial<Record<Dataset, string>>, own?: string): string {
+  // Two files of one work (the BSB's text and its footnotes) are one line.
+  const rows = new Map<string, string[]>();
+  for (const id of Object.keys(used) as Dataset[]) {
+    const work = `${s[id].title}, ${s[id].by}. License: ${s[id].license}. ${s[id].url}`;
+    rows.set(work, [...(rows.get(work) ?? []), used[id]!]);
+  }
+  return ['Sources:', ...(own ? [`- ${own}. ${ATLAS}`] : []), ...[...rows].map(([work, what]) => `- ${what.join('; ')}: ${work}`)].join('\n');
 }

@@ -12,6 +12,7 @@ interface Engine {
   atlas_out_ptr(): number;
   atlas_load(ptr: number, len: number): number;
   atlas_parse_ref(ptr: number, len: number): number;
+  atlas_paths(a: number, b: number, minVotes: number, k: number): number;
 }
 
 /** What the server needs of a Sources shelf card (web/src/data/shelf.ts, `Work`). */
@@ -29,6 +30,8 @@ export interface Bible {
   bsb: string[];
   works: Work[];
   engine: Engine;
+  /** The King James or American Standard Version, on the BSB's verse numbers. */
+  older(which: 'KJV' | 'ASV'): Promise<string[]>;
   /** The KJV and ASV wording search also reads, indexed on the first search. */
   extra(): Promise<Extra>;
 }
@@ -64,13 +67,44 @@ export async function openBible(): Promise<Bible> {
   const n = withBytes(engine, new Uint8Array(bin), (p, l) => engine.atlas_load(p, l));
   if (n !== a.n || bsb.length !== a.n) throw new Error(`the data does not fit together: ${n} verses in the engine, ${a.n} in atlas.bin, ${bsb.length} in bsb.txt`);
   let extra: Promise<Extra> | null = null;
+  const texts = new Map<string, Promise<string[]>>();
+  const older = (which: 'KJV' | 'ASV') => {
+    let t = texts.get(which);
+    if (!t) texts.set(which, (t = lines(`search/${which.toLowerCase()}.txt`)));
+    return t;
+  };
   return {
     a,
     bsb,
     works: shelf.works,
     engine,
-    extra: () => (extra ??= Promise.all([lines('search/kjv.txt'), lines('search/asv.txt')]).then((t) => buildExtra(['KJV', 'ASV'], t, bsb))),
+    older,
+    extra: () => (extra ??= Promise.all([older('KJV'), older('ASV')]).then((t) => buildExtra(['KJV', 'ASV'], t, bsb))),
   };
+}
+
+/** A chain of links from one verse to another: its verses, and the link that
+ *  joins each to the next (an index into the atlas's links). */
+export interface Road {
+  verses: number[];
+  links: number[];
+}
+
+/** Up to `most` separate chains between two verses, strongest first. */
+export function roads(b: Bible, from: number, to: number, minVotes: number, most: number): Road[] {
+  const x = b.engine;
+  const n = x.atlas_paths(from, to, minVotes, most);
+  if (n < 0) throw new Error(`the engine could not join ${from} and ${to} (${n})`);
+  const at = x.atlas_out_ptr() / 4;
+  const out = new Uint32Array(x.memory.buffer);
+  const found: Road[] = [];
+  let p = at + 1;
+  for (let i = 0; i < n; i++) {
+    const k = out[p++];
+    found.push({ verses: Array.from(out.subarray(p, p + k)), links: Array.from(out.subarray(p + k, p + 2 * k - 1)) });
+    p += 2 * k - 1;
+  }
+  return found;
 }
 
 // ---------------------------------------------------------------- references
@@ -79,10 +113,27 @@ export async function openBible(): Promise<Bible> {
 export type Range = [number, number];
 
 function parseOne(b: Bible, text: string): Range | null {
+  // The engine reads the good part of these and drops the rest.
+  const back = /(\d+)[:.](\d+)\s*[-–]\s*(\d+)$/.exec(text);
+  if (/[:.\s-]0+(?!\d)/.test(text) || (back && Number(back[3]) < Number(back[2]))) return null;
   const x = b.engine;
-  if (withBytes(x, new TextEncoder().encode(text), (p, l) => x.atlas_parse_ref(p, l)) !== 2) return null;
-  const out = new Uint32Array(x.memory.buffer, x.atlas_out_ptr(), 2);
-  return [out[0], out[1]];
+  if (withBytes(x, new TextEncoder().encode(text), (p, l) => x.atlas_parse_ref(p, l)) === 2) {
+    const out = new Uint32Array(x.memory.buffer, x.atlas_out_ptr(), 2);
+    return [out[0], out[1]];
+  }
+  // "Jude 1-3": in a book of one chapter these are verses.
+  const short = /^(.*\p{L}\.?)\s*1\s*[-–]\s*(\d+)$/u.exec(text);
+  if (short) {
+    const book = parseOne(b, short[1]);
+    if (book && b.a.books[b.a.verseBook[book[0]]].chapters.length === 1) return parseOne(b, `${short[1]} 1:1-${short[2]}`);
+  }
+  // "Genesis 50 - Exodus 1": from one book into another.
+  const across = /^(.*\d.*?|\p{L}.*?)\s*[-–]\s*((?:[1-3]\s*)?\p{L}.*)$/u.exec(text);
+  if (across) {
+    const [from, to] = [parseOne(b, across[1]), parseOne(b, across[2])];
+    if (from && to && to[1] >= from[0]) return [from[0], to[1]];
+  }
+  return null;
 }
 
 /** Reads one or more references: "John 3:16", "Psalm 23", "Matthew 5:3-12",
@@ -108,7 +159,7 @@ export function parseRefs(b: Bible, text: string): Range[] {
       part = `${b.a.books[at.book].name} ${verse ? `${at.chapter}:` : ''}${part}`;
     }
     const r = parseOne(b, part);
-    if (!r) throw new Ask(`"${part}" is not a reference I can find in the Bible. Write it like "John 3:16", "Psalm 23" or "Matthew 5:3-12".`);
+    if (!r) throw new Ask(`"${part}" is not a reference I can read, or the Bible has no such verse. Write it like "John 3:16", "Psalm 23" or "Matthew 5:3-12", with the full number of each verse and nothing after it.`);
     out.push(r);
   }
   if (!out.length) throw new Ask('Give a reference, like "John 3:16".');

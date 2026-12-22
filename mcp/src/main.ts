@@ -14,7 +14,7 @@ import { setDataDir } from './files';
 import { createServer } from './server';
 import { readSources } from './sources';
 
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: { data: { type: 'string' } } });
