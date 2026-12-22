@@ -1,6 +1,50 @@
 {
   "notes": [
     {
+      "id": "1-john-2-2-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 John 2:2",
+      "strength": "widely agreed",
+      "short": "“The whole world” stands for its people",
+      "about": "Christ is the atoning sacrifice for the sins of the whole world. The world is named for the people who live in it: His sacrifice is not for John and his first readers only, but for people in every part of the world.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "1 John 2:2",
+        "words": "the whole world",
+        "means": "the people who live in the world, of every nation and not only the writer's own people"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Subject, where the world is put for its inhabitants, and explains it as all the inhabitants of the world without distinction. Adam Clarke explains the whole world as Gentiles as well as Jews, all the descendants of Adam. John Calvin says the words mean those who would believe, as well as those then scattered through the world.",
+      "limit": "Interpreters differ on how far it reaches: some read all mankind, every descendant of Adam; others those in every part of the world who would believe.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:2",
+          "at": "Metonymy of the Subject: the world for its inhabitants, p. 576",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/576/mode/1up",
+          "quote": "“He is the propitiation for our sins: and not for ours only, but also for the whole world”: i.e., for all the inhabitants of the world without distinction",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 2:2",
+          "quote": "And not for ours only - It is not for us apostles that he has died, nor exclusively for the Jewish people, but περι ὁλου του κοσμου, for the whole world, Gentiles as well as Jews, all the descendants of Adam.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "1 John 2:2",
+          "quote": "Then under the word all or whole, he does not include the reprobate, but designates those who should believe as well as those who were then scattered through various parts of the world.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "1-john-2-12-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -117,6 +161,210 @@
           "quote": "a 1 “If any man love the world , b 1 the love of the Father is not in him, a 2 For all that is in the world . b 2 is not of the Father , a 3 but is of the world. ”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-16-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 John 2:16",
+      "strength": "widely agreed",
+      "short": "“Desires of the eyes”: the things eyes long for",
+      "about": "John lists what is in the world. The desires of the eyes are named in place of what is desired: the things the eyes long for, such as riches and fine show. These are of the world, not from the Father.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Adjunct",
+        "ref": "1 John 2:16",
+        "words": "the desires of the eyes",
+        "means": "the things the eyes long for, such as riches and whatever pleases the sight"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Metonymy of the Adjunct, where desire is put for the thing desired, and explains it as what the eyes desire. Albert Barnes says the word here means desire or the object of desire, all that is meant to gratify the sight. Joseph Benson explains it as the things that, seen by the eyes, are earnestly desired.",
+      "limit": "Some take the words as the craving of the eyes itself rather than the things they crave.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 2:16",
+          "at": "Metonymy of the Adjunct: desire for the thing desired, p. 601",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/601/mode/1up",
+          "quote": "“The lust of the eyes”: i.e., that which the eyes desire.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 2:16",
+          "quote": "The word \"lust\" is used here in the general sense of desire, or that which is the object of desire ... And the lust of the eyes - That which is designed merely to gratify the sight. This would include, of course, costly clothes, jewels, gorgeous furniture, splendid palaces, pleasure-grounds, etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 2:16",
+          "quote": "the desire of the eyes Those things, which, being seen by the eyes, are earnestly desired and sought after, and which they take pleasure in beholding, especially riches",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-2-17-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 John 2:17",
+      "strength": "widely agreed",
+      "short": "“Its desires” stands for the things desired",
+      "about": "John says the world is passing away along with its desires. The desire is named for what is desired: the things of the world that people crave. Those things pass away with the world, but whoever does the will of God remains forever.",
+      "figure": {
+        "name": "Metonymy",
+        "ref": "1 John 2:17",
+        "words": "its desires",
+        "means": "the things of the world that people desire and crave"
+      },
+      "evidence": "John Calvin says he takes the word metonymically, for what is desired or coveted, and that the most desirable things of the world are only a shadow. Albert Barnes explains it as all that is here the object of desire, and Joseph Benson as all that appears desirable in the world.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 2:17",
+          "quote": "I take lust here metonymically, as signifying what is desired or coveted, or what captivates the desires of men. The meaning is, that what is most precious in the world and deemed especially desirable, is nothing but a shadowy phantom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 2:17",
+          "quote": "And the lust thereof - All that is here so much the object of desire. These things are like a pageant, which only amuses the eye for a moment, and then disappears forever.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 2:17",
+          "quote": "And the world passeth away Namely, all the enjoyments of the world; and the desire thereof All that appears desirable in it, and causes it to be so much sought after; or all that can gratify the above-mentioned desires, passeth away with it",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-1-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 John 3:1",
+      "strength": "widely agreed",
+      "short": "“The world” stands for people without God",
+      "about": "John says the world does not know God's children, because it did not know Him. The world is named for people in it: not the earth itself, but those who are without God.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Subject",
+        "ref": "1 John 3:1",
+        "words": "the world",
+        "means": "the people of the world who are without God, not the earth itself"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Subject, where the world is put for a portion of its inhabitants, here those who are without God. Adam Clarke explains the world here as the Jews and all who know not God, and Joseph Benson as the carnal and worldly part of mankind.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 3:1",
+          "at": "Metonymy of the Subject: the world for its inhabitants, p. 577",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/577/mode/1up",
+          "quote": "“Therefore the world ( i.e. , those who are without God) knoweth us not.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 3:1",
+          "quote": "Therefore the world - The Jews, and all who know not God, and are seeking their portion in this life; knoweth us not - do not acknowledge, respect, love, or approve of us.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 3:1",
+          "quote": "the world The carnal and worldly part of mankind; knoweth us not Is not acquainted with our true character, our principles and practices, our disposition and behaviour",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-4-1-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 John 4:1",
+      "strength": "commonly held",
+      "short": "“Every spirit”: each teacher who claims the Spirit",
+      "about": "John warns not to believe every spirit but to test the spirits, because many false prophets have gone out into the world. The spirit is named in place of the one who claims to have it: a teacher who says he speaks by God's Spirit.",
+      "figure": {
+        "name": "Metonymy",
+        "ref": "1 John 4:1",
+        "words": "every spirit",
+        "means": "every teacher who claims to speak by God's Spirit"
+      },
+      "evidence": "John Calvin says he takes the word spirit metonymically, for one who boasts that he has the gift of the Spirit to perform his office as a prophet. Adam Clarke says that, because every teacher then professed to be inspired by the Spirit of God, the term spirit was used for the man who claimed to be and teach under the Spirit's influence.",
+      "limit": "Others take the word to stand for the teaching rather than the teacher: every doctrine put forth as the Spirit's.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 John 4:1",
+          "quote": "The word spirit I take metonymically, as signifying him who boasts that he is endowed with the gift of the Spirit to perform his office as a prophet. ... Those, then, were called spirits, who, giving only a language to the oracles of the Holy Spirit, in a manner represented him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "1 John 4:1",
+          "quote": "Do not be forward to believe every teacher to be a man sent of God. As in those early times every teacher professed to be inspired by the Spirit of God, because all the prophets had come thus accredited, the term spirit was used to express the man who pretended to be and teach under the Spirit's influence.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-4-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "1 John 5:4",
+      "strength": "widely agreed",
+      "short": "“The victory” stands for faith, which wins it",
+      "about": "John says everyone born of God overcomes the world, and he calls our faith the victory. The victory is named for what wins it: faith is the means by which the world is overcome.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect",
+        "ref": "1 John 5:4",
+        "words": "the victory",
+        "means": "faith, the means by which the victory over the world is won"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Metonymy of the Effect: victory, the effect, is put for faith, which brings it about. Albert Barnes explains the victory here as the source or means of the victory, and Joseph Benson as the grand means of overcoming the world.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 John 5:4",
+          "at": "Metonymy of the Effect: the thing effected for its cause, p. 564",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/564/mode/1up",
+          "quote": "“This is the victory that overcometh the world, even our faith.” “Victory,” the effect, is put for “our faith,” which accomplishes it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "1 John 5:4",
+          "quote": "And this is the victory - This is the source or means of the victory which is thus achieved.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "1 John 5:4",
+          "quote": "And this is the victory that overcometh the world The grand means of overcoming it; even our faith The faith which is the evidence of things not seen",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     }
