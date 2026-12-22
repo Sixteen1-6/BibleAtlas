@@ -1,6 +1,6 @@
 export const meta = {
   name: 'write-wordplay-finds',
-  description: 'Write the figure catalogue's wordplay finds as Layers notes, each cite read on the page it links with the time, then a skeptic re-reads and corrects or drops every note',
+  description: 'Write the wordplay finds of the figure catalogue as Layers notes, each cite read on the page it links with the time, then a skeptic re-reads and corrects or drops every note',
   phases: [
     { title: 'Write', detail: 'one writer per batch of verses' },
     { title: 'Check', detail: 'a skeptic re-reads every cite on its linked page and fixes or drops' },
