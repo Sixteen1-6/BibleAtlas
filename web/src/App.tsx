@@ -27,6 +27,7 @@ import { onBackOnline, retry } from './data/fetch';
 import { loadChapter } from './data/text';
 import { GuideButton, GuideHost } from './ui/guide';
 import { OwnAudioButton, OwnAudioHost } from './ui/own-audio';
+import { MineButton, MineHost } from './ui/mine';
 import { full as playerOpen, windowOpen as ownAudioOpen } from './ui/own-audio/state';
 
 /** The English versions on offer: the ESV only where its server runs. */
@@ -320,6 +321,7 @@ export function App() {
           <span class="optlabel">Share as a picture</span>
         </button>
       )}
+      <MineButton />
       <OwnAudioButton />
       {atLeast('study') && (
         <div class="seg mapstyle" role="group" aria-label="Map style">
@@ -351,6 +353,7 @@ export function App() {
       {S.paletteOpen.value && <Palette a={a} />}
       <AskSheet a={a} />
       {shareOpen.value && <ShareDialog a={a} />}
+      <MineHost a={a} />
       <GuideHost a={a} />
     </>
   );

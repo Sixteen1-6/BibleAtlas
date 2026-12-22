@@ -22,6 +22,8 @@ import { TourBar } from './TourBar';
 import { READ_AFTER_MS, markRead } from '../data/reading';
 import { OMITTED } from './common';
 import { Listen } from './own-audio';
+import { notes } from '../data/mine';
+import { DueLine, MineRow, PENCIL } from './mine';
 import { DepthControl } from './Depth';
 import { NextChapter } from './phone/Read';
 
@@ -225,6 +227,7 @@ export function Reader({ a }: { a: Atlas }) {
   return (
     <div class="reader" ref={root}>
       <TourBar />
+      <DueLine a={a} />
       <Welcome />
       <div class="readhead">
         <h1>
@@ -338,6 +341,19 @@ export function Reader({ a }: { a: Atlas }) {
                   </button>
                 )}
                 </span>}
+                {notes.value[`${b.osis}.${chapter}.${i + 1}`] && sel.value !== v && (
+                  <button
+                    class="mine-mark"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      S.selectVerse(v);
+                    }}
+                    title="You wrote a note on this verse"
+                    aria-label={`Your note on verse ${i + 1}`}
+                  >
+                    {PENCIL}
+                  </button>
+                )}
               </div>
               {other2 !== null && (
                 <div class="en side" onClick={() => S.selectVerse(v)}>
@@ -374,6 +390,7 @@ export function Reader({ a }: { a: Atlas }) {
               )}
               {sel.value === v && notesWanted && <NetVerseNotes book={book} chapter={chapter} verse={i + 1} />}
               {sel.value === v && <VerseExtras a={a} verse={v} />}
+              {sel.value === v && <MineRow key={`mine${v}`} a={a} v={v} omitted={!row[0]} />}
             </div>
           );
         })}
