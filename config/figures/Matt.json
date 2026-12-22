@@ -2141,6 +2141,50 @@
       ]
     },
     {
+      "id": "matthew-5-3-description-of-character",
+      "kind": "figure",
+      "form": "description-of-character",
+      "ref": "Matthew 5:3-10",
+      "strength": "widely agreed",
+      "short": "The blessings draw the character of the blessed",
+      "about": "Jesus begins His sermon by saying what the people God blesses are like: poor in spirit, mourning, meek, hungry for righteousness, merciful, pure in heart, making peace. Taken together, the blessings can be read as the marks of one complete character.",
+      "figure": {
+        "name": "Characterismos",
+        "ref": "Matthew 5:3",
+        "words": "the poor in spirit",
+        "means": "the first of the marks that together describe the character of the blessed"
+      },
+      "evidence": "Matthew Henry says our Saviour gives eight characters of blessed people, which represent the principal graces of a Christian. David Brown (Jamieson, Fausset and Brown) finds seven distinct features of character, and a complete character meant to be depicted. Augustine, in the Catena Aurea of Thomas Aquinas, says seven go to make the perfect man, and the eighth shows his perfectness.",
+      "limit": "Some count eight marks. Others count seven, and take the eighth blessing, on the persecuted, as showing the man who has the other seven.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Matthew 5:3-10",
+          "quote": "Our Saviour here gives us eight characters of blessed people; which represent to us the principal graces of a Christian.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 5:3-10",
+          "quote": "though eight in number, there are here but seven distinct features of character. The eighth one ... denotes merely the possessors of the seven preceding features ... several critics, who by the sevenfold character thus set forth have rightly observed that a complete character is meant to be depicted",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 5:10",
+          "at": "Augustine, Sermon on the Mount i. 2",
+          "url": "https://ccel.org/ccel/aquinas/catena1/catena1.ii.v.html",
+          "quote": "Or, the eighth beatitude, as it were, returns to the commencement, because it shews the perfect complete character. ... for the seven go to make the perfect man, the eighth manifests and proves his perfectness",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-5-3-transposition",
       "kind": "figure",
       "form": "transposition",
@@ -2666,6 +2710,42 @@
       ]
     },
     {
+      "id": "matthew-5-18-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 5:18",
+      "strength": "some interpreters",
+      "short": "A doubled “not”: no stroke of the Law will fail",
+      "about": "Jesus says that nothing in the Law, down to its smallest mark, will disappear until everything is accomplished. In Matthew’s Greek two words for “not” stand side by side, which can be read as making the denial stronger, to show how certain God’s truth is.",
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 5:18",
+        "words": "not a single jot, not a stroke of a pen, will disappear",
+        "means": "in Matthew’s Greek, a doubled “not” that makes the denial stronger, showing the certainty of God’s truth"
+      },
+      "original": {
+        "note": "In Matthew’s Greek two words for “not”, ou and mē, stand together before the verb “disappear”.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Repeated Negation; or, Many Noes. He says that two or more negatives are used to strengthen the assertion, that our Lord often used this figure, and whenever He did so He always made it good, and that here we have the certainty of Divine Truth.",
+      "limit": "The BSB says “not” twice, once for each mark. In the Greek the two words for “not” stand side by side, just before “will disappear”. The verse itself already says that not even the smallest mark will fail.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 5:18",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-340",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/339/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... our Lord often used this figure: and, whenever He did so, He always made it good:- ... “Till heaven and earth pass, one jot or one tittle ... shall in no wise pass from the law, etc.” Here we have the certainty of Divine Truth.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-5-18-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -2704,6 +2784,42 @@
           "on": "Matthew 5:18",
           "quote": "The expression, \"one jot or tittle,\" became proverbial, and means that the smallest part of the law should not be destroyed.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-20-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 5:20",
+      "strength": "some interpreters",
+      "short": "“Never”: two Greek words for “not” used together",
+      "about": "Jesus tells His hearers that unless their righteousness exceeds that of the scribes and Pharisees, they will never enter the kingdom of heaven. Matthew's Greek sets two words for “not” together, which makes this stronger. It can be read as showing that God's righteousness is absolutely necessary.",
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 5:20",
+        "words": "never",
+        "means": "in no case: two Greek words for “not” are used together to make the statement stronger"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are ou mē, two words for “not” side by side.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Repeated Negation; or, Many Noes, says that two or more negatives are used to strengthen the assertion, and that our Lord often used this figure and always made it good. He lists this verse and says that it gives the absolute necessity of Divine righteousness.",
+      "limit": "The verse says “your righteousness.” That the words show the need for God's righteousness is one reading of them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 5:20",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-340",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/340/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... our Lord often used this figure: and, whenever He did so, He always made it good ... “Except your righteousness shall exceed the righteousness of the scribes and Pharisees, ye shall in no case enter into the kingdom of heaven.” Here we have the absolute necessity of Divine righteousness.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2946,6 +3062,45 @@
           "quote": "go and be reconciled to him before thou offer thy gift at the altar, before thou approach solemnly to God in the gospel-services of prayer and praise, hearing the word or the sacraments. ... (2.) Religious exercises are not acceptable to God, if they are performed when we are in wrath",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-26-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 5:26",
+      "strength": "some interpreters",
+      "short": "A doubled “not”: no way out until all is paid",
+      "about": "Jesus warns that one who is thrown into prison (verse 25) will not get out until he has paid the last penny. Matthew's Greek sets two words for “not” together, which makes the statement stronger. It can be read as showing that God's justice does not bend.",
+      "refs": [
+        "Matthew 5:25"
+      ],
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 5:26",
+        "words": "not",
+        "means": "by no means: two Greek words for “not” are used together to make the statement stronger"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are ou mē, two words for “not” side by side.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Repeated Negation; or, Many Noes, says that two or more negatives are used to strengthen the assertion, and that our Lord often used this figure and always made it good. He lists this verse and says that it gives the inflexibility of Divine justice.",
+      "limit": "The note speaks of how firmly the words are put, not of how long the punishment lasts.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 5:26",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-340",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/340/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... our Lord often used this figure: and, whenever He did so, He always made it good ... “Thou shalt by no means come out thence till thou hast paid the uttermost farthing.” Here we have the inflexibility of Divine justice.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -9548,6 +9703,42 @@
       ]
     },
     {
+      "id": "matthew-13-5-exchange-of-cases",
+      "kind": "figure",
+      "form": "exchange-of-cases",
+      "ref": "Matthew 13:5",
+      "strength": "some interpreters",
+      "short": "“Shallow” soil: in Greek, no “depth of soil”",
+      "about": "Some seed sprang up quickly because the soil was shallow. Matthew's Greek says, word for word, that it had no “depth of soil.” The first noun can be read as describing the second: depth of soil means deep soil, and there was none. The BSB gives that sense in plain words.",
+      "figure": {
+        "name": "Antiptosis, or exchange of cases",
+        "ref": "Matthew 13:5",
+        "words": "the soil was shallow",
+        "means": "there was no deep soil; Matthew's Greek says “depth of soil” for soil that is deep"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are bathos gēs, word for word “depth of soil.”",
+        "strong": [
+          "G0899",
+          "G1093"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Antiptosis; or, Exchange of Cases, says that in this figure the governing noun becomes the adjective. He lists this verse and explains no depth of earth as no deep earth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 13:5",
+          "at": "Antiptosis; or, Exchange of Cases, pp. 506-507",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/506/mode/1up",
+          "quote": "in Antiptosis the governing noun becomes the adjective instead of the noun in regimen. ... “No depth of earth”: i.e., no deep earth.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken just as they stand: the soil had no depth. The sense is nearly the same."
+    },
+    {
       "id": "matthew-13-9-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -11031,6 +11222,43 @@
       ]
     },
     {
+      "id": "matthew-14-15-description-of-time",
+      "kind": "figure",
+      "form": "description-of-time",
+      "ref": "Matthew 14:15",
+      "strength": "commonly held",
+      "short": "“When evening came”: what the late hour shows",
+      "about": "Evening had come with the crowds still there. On one reading the hour shows their faith, since they went hungry to wait for Jesus. On another, He had held back the miracle of the loaves till then, partly so that the late hour might teach that His help comes just when it is needed.",
+      "figure": {
+        "name": "Chronographia, or description of time",
+        "ref": "Matthew 14:15",
+        "words": "When evening came",
+        "means": "the late hour: on one reading a sign of the crowd's faith, on another of Jesus' help given just when it is needed"
+      },
+      "evidence": "John Calvin says Christ purposely delayed the miracle till now, partly so that the very circumstance of the time might convince the disciples that He has help at hand at the very time it is required. Chrysostom, in the Catena Aurea of Thomas Aquinas, says it is a proof of the crowds' faith that they endured hunger, waiting for the Lord even till evening.",
+      "limit": "Matthew gives the hour but does not say what it teaches; these lessons are readings of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 14:15",
+          "quote": "He had purposely delayed till now the miracle which he intended to perform; first, that his disciples might consider it more attentively ... and next, that the very circumstance of the time might convince them that ... he never ceases to care for them, but has always at hand the assistance which he affords at the very time when it is required.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 14:15-21",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-21.shtml",
+          "quote": "It is a proof of the faith of these multitudes that they endured hunger in waiting for the Lord even till evening; to which purpose it follows, And when it was evening, his disciples came unto him",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-15-3-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -11895,6 +12123,44 @@
       ]
     },
     {
+      "id": "matthew-16-22-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 16:22",
+      "strength": "some interpreters",
+      "short": "Peter's “never”: two Greek words for “not”",
+      "about": "Jesus has told His disciples that He must suffer and be killed (verse 21). Peter answers that this will never happen to Him. Matthew's Greek sets two words for “not” together, which can be read as a most solemn and forceful denial. Yet what Peter denied did come about, as Jesus had said.",
+      "refs": [
+        "Matthew 16:21"
+      ],
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 16:22",
+        "words": "never",
+        "means": "a most emphatic “not”: two Greek words for “not” are used together to make Peter's denial stronger"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are ou mē, two words for “not” side by side.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Repeated Negation; or, Many Noes, says that two or more negatives strengthen the assertion, that the combination makes a most solemn and emphatic asseveration, and that whenever man used it the result belied it. He points to Peter's word here that this shall not be unto Jesus, and adds that it was.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 16:22",
+          "at": "Repeated Negation; or, Many Noes, p. 339",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/339/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... the combination produces a most solemn and emphatic asseveration. Indeed, so strong is it, that whenever man used it the result always belied it. See:- ... where Peter says “This shall not be unto thee.” But it was.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-16-24-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -12002,6 +12268,46 @@
           "on": "Matthew 16:25",
           "quote": "they who willingly suffer death for the sake of Christ do actually obtain life ... he reminds men who are desirous of the present life, that the only advantage which they reap is, to lose life. There is a contrast intended here between temporal and eternal death",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-16-28-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 16:28",
+      "strength": "some interpreters",
+      "short": "A doubled “not” can mark how sure this promise is",
+      "about": "Jesus promises that some standing with Him will not die before they see Him coming in His kingdom. Matthew’s Greek sets two words for “not” side by side. The doubled “not” can be read as showing how certain His promise is that His coming glory would be seen.",
+      "refs": [
+        "Matthew 17:1-5",
+        "2 Peter 1:16-18"
+      ],
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 16:28",
+        "words": "will not",
+        "means": "how certain the promise is"
+      },
+      "original": {
+        "note": "In Matthew's Greek two words for “not” stand together here: ou and mē.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Repeated Negation; or, Many Noes. He says that two or more negatives are used to strengthen the assertion, that our Lord often used this figure and always made it good, and that here it is the certainty of His promise as to the manifestation of His coming glory. He points to Matthew 17:1-5 and 2 Peter 1:16-18.",
+      "limit": "The note speaks of how firmly the promise is made. It does not settle which event those standing there were to see.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 16:28",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-340",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/340/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... our Lord often used this figure: and, whenever He did so, He always made it good ... Mat 16:28.-The certainty of His promise as to the manifestation of His coming glory (see 17:1-5, and 2Pe 1:16-18).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -14350,6 +14656,56 @@
       ]
     },
     {
+      "id": "matthew-22-16-description-of-character",
+      "kind": "figure",
+      "form": "description-of-character",
+      "ref": "Matthew 22:16",
+      "strength": "widely agreed",
+      "short": "Flatterers describe Jesus as He truly is",
+      "about": "The men sent to trap Jesus describe Him as a teacher: honest, true to the way of God, and swayed by no one. They say it to flatter and trap Him, yet the description is right. This is what Jesus is truly like, and it shows what a good teacher should be.",
+      "refs": [
+        "Matthew 22:15"
+      ],
+      "figure": {
+        "name": "Characterismos",
+        "ref": "Matthew 22:16",
+        "words": "You are honest and that You teach the way of God in accordance with the truth",
+        "means": "the true character of Jesus as a teacher: true, and faithful in teaching God’s way"
+      },
+      "evidence": "Matthew Henry says that what they said of Christ was right, though meant as flattery, and that it is the character of a good teacher. Adam Clarke calls it the Lord’s real character. John Calvin draws from their words a definition of a good and faithful teacher. E. H. Plumptre (Ellicott’s Commentary) calls the insidious praise an admission by enemies that His teaching was truthful and fearless.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Matthew 22:15-22",
+          "quote": "What they said of Christ was right ... [1.] That Jesus Christ was a faithful Teacher ... This is the character of a good teacher, to preach the truth, the whole truth, and nothing but the truth ... [2.] That he was a bold Reprover. ... (2.) Though what they said was true for the matter of it, yet there was nothing but flattery and treachery in the intention of it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 22:16",
+          "quote": "Teacher, we know that thou art true, and teachest the way of God. This was indeed the real character of our blessed Lord; and now they bear testimony to the truth, merely with the design to make it subserve their bloody purposes.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 22:16",
+          "quote": "And therefore from their words we may obtain a definition of a good and faithful teacher, such as they pretended to believe Christ to be. They say that he is true, and teaches the way of God; that is, he is a faithful interpreter of God, and that he teaches it in truth; that is, without any corruption.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 22:16",
+          "quote": "Insidious as the praise was, intended, as it were, to goad Him who was thus addressed into showing, by some rash utterance, that He deserved it, it may be noted as an admission from the lips of adversaries of the supreme truthfulness and fearlessness of our Lord’s teaching.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-22-16-irony",
       "kind": "figure",
       "form": "irony",
@@ -14717,6 +15073,36 @@
           "on": "Matthew 23:15",
           "quote": "A proverbial expression, similar to ours, You leave no stone unturned; intimating that they did all in their power to gain converts, not to God, but to their sect.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-23-15-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Matthew 23:15",
+      "strength": "some interpreters",
+      "short": "“Land and sea” can stand for the whole world",
+      "about": "Jesus says the scribes and Pharisees cross land and sea to win one convert. Land and sea together can be read as the whole world. On this reading they would oppose His gospel everywhere, putting people under the yoke of the Law instead of being made right with God by faith.",
+      "figure": {
+        "name": "Merism",
+        "ref": "Matthew 23:15",
+        "words": "land and sea",
+        "means": "the whole world"
+      },
+      "evidence": "Hilary, in the Catena Aurea of Thomas Aquinas, says that their compassing sea and land signifies that throughout the whole world they will be enemies of Christ’s gospel and bring men under the yoke of the Law, against justification by faith.",
+      "limit": "The note claims only that the pair can stand for the whole world. The words can also be taken as a saying for sparing no effort.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 23:15",
+          "at": "Hilary, Commentary on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-30.shtml",
+          "quote": "That they compass sea and land signifies that throughout the whole world they shall be enemies of Christ’s Gospel, and shall bring men under the yoke of the Law against the justification of faith.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -15330,6 +15716,45 @@
       "limit": "The words can also be heard as grief. They follow straight on from Jesus' sorrow over Jerusalem, whose children He had longed to gather (Matthew 23:37)."
     },
     {
+      "id": "matthew-23-39-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 23:39",
+      "strength": "some interpreters",
+      "short": "A doubled “not” can mark how sure these words are",
+      "about": "Jesus tells Jerusalem it will not see Him again until it says, “Blessed is He who comes in the name of the Lord.” Matthew’s Greek sets two words for “not” side by side. The doubled “not” can be read as showing how certain His words are about the condition for His return.",
+      "refs": [
+        "Matthew 23:37"
+      ],
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 23:39",
+        "words": "will not",
+        "means": "how certain His words are; on one reading, they give the condition for His return"
+      },
+      "original": {
+        "note": "In Matthew's Greek two words for “not” stand together here: ou and mē.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Repeated Negation; or, Many Noes. He says that two or more negatives are used to strengthen the assertion, that our Lord often used this figure and always made it good, and that here it is the certainty of His words concerning the conditions as to His return.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 23:39",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-341",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/340/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... our Lord often used this figure: and, whenever He did so, He always made it good ... Mat 23:39.-The certainty of His words concerning the conditions as to His return.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not name His return; that it gives the condition for it is one reading. Christians differ on when and how Jerusalem will say these words, and the note does not settle it."
+    },
+    {
       "id": "matthew-23-39-menace",
       "kind": "figure",
       "form": "menace",
@@ -15352,6 +15777,44 @@
           "on": "Matthew 23:39",
           "quote": "I shall depart, and it will not be possible for you any longer to enjoy my presence, but him whom you now despise as a Redeemer and a minister of salvation, you will find to be your Judge. ... And this threatening is addressed to all despisers of the Gospel, more especially to those who falsely profess his name, while they reject his doctrine",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-24-2-many-noes",
+      "kind": "figure",
+      "form": "many-noes",
+      "ref": "Matthew 24:2",
+      "strength": "some interpreters",
+      "short": "A doubled “not” can mark how complete the ruin is",
+      "about": "Jesus says of the temple buildings that not one stone will be left on another. Matthew’s Greek sets two words for “not” side by side. The doubled “not” can be read as showing how complete the overthrow of the temple would be.",
+      "refs": [
+        "Matthew 24:1"
+      ],
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 24:2",
+        "words": "not one",
+        "means": "how complete the overthrow of the temple would be"
+      },
+      "original": {
+        "note": "In Matthew's Greek two words for “not” stand together here: ou and mē.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Repeated Negation; or, Many Noes. He says that two or more negatives are used to strengthen the assertion, that our Lord often used this figure and always made it good, and that here it is the completeness of the overthrow and dismemberment of the Temple.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 24:2",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-341",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/340/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... our Lord often used this figure: and, whenever He did so, He always made it good ... Mat 24:2.-Completeness of the overthrow and dismemberment of the Temple.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -15574,6 +16037,46 @@
           "url": "https://www.ecatholic2000.com/catena/untitled-31.shtml",
           "quote": "For as the lightning needeth none to herald or announce it, but is in an instant of time visible throughout the whole world, even to those that are sitting in their chambers, so the coming of Christ shall be seen every where at once, because of the brightness of His glory.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "matthew-24-27-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Matthew 24:27",
+      "strength": "commonly held",
+      "short": "“The east” to “the west” can mean the whole world",
+      "about": "Jesus compares His coming to lightning that comes from the east and flashes as far as the west. The two ends can be read as the whole world. False Christs would be looked for in the wilderness or in inner rooms. Christ is not hidden in one corner: on this reading His reign reaches everywhere.",
+      "refs": [
+        "Matthew 24:23-26"
+      ],
+      "figure": {
+        "name": "Merism",
+        "ref": "Matthew 24:27",
+        "words": "the east and flashes as far as the west",
+        "means": "the whole world"
+      },
+      "evidence": "Augustine, in the Catena Aurea of Thomas Aquinas, says that by the east and west He signifies the whole world, throughout which the Church should be. John Calvin says that Christ's kingdom would extend far and wide, as lightning dashes from east to west, to the uttermost ends of the world, and that shutting up redemption in some corner is quite contrary to spreading it through the whole world.",
+      "limit": "The writers cited apply the verse to Christ's Church and kingdom spreading through the world. Many read it of His return itself, sudden and plain for all to see, like lightning crossing the sky. The note claims only what the two ends mean, not when this coming takes place.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 24:23-28",
+          "at": "Augustine, Questions on the Gospels i. 38",
+          "url": "https://www.ecatholic2000.com/catena/untitled-31.shtml",
+          "quote": "By the east and west, He signifies the whole world, throughout which the Church should be.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 24:26-27",
+          "quote": "that extension of the kingdom of Christ far and wide, and which would be sudden and unexpected, as the lightning dashes from the east to the west. ... these two things are quite contrary, to shut up redemption within some corner, and to spread it through the whole world. ... he will suddenly extend the limits of his kingdom to the uttermost ends of the world.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -15886,6 +16389,42 @@
       ]
     },
     {
+      "id": "matthew-24-34-many-noes",
+      "form": "many-noes",
+      "ref": "Matthew 24:34",
+      "strength": "some interpreters",
+      "short": "A doubled “not” can show how sure this is",
+      "about": "Jesus says that this generation “will not pass away” until all these things have happened. In Matthew's Greek two words for “not” stand together here. They can be read as a solemn way of making the statement stronger: all these things will surely come to pass.",
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 24:34",
+        "words": "will not",
+        "means": "a “not” made stronger by doubling it in the Greek: all these things will surely come to pass, as He says"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are ou mē. Each means “not”, and the two are set side by side.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Repeated Negation; or, Many Noes. He says that two or more negatives strengthen the assertion, that the combination is most solemn and emphatic, that our Lord often used the figure and always made it good, and that here the generation that sees the abomination of desolation set up shall see all these things come to pass.",
+      "limit": "This note speaks of how strongly the words are said. It does not settle which generation is meant.",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 24:34",
+          "at": "Repeated Negation; or, Many Noes, pp. 339-341",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/340/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... the combination produces a most solemn and emphatic asseveration ... our Lord often used this figure: and, whenever He did so, He always made it good ... The fact that when once these things begin to come to pass ... that generation which sees the abomination of desolation set up (verse 15) shall see “all these things” come to pass.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "kind": "figure"
+    },
+    {
       "id": "matthew-24-37-simile",
       "kind": "figure",
       "form": "simile",
@@ -16093,6 +16632,47 @@
           "retrieved": "2026-11-14"
         }
       ]
+    },
+    {
+      "id": "matthew-24-48-description-of-character",
+      "form": "description-of-character",
+      "ref": "Matthew 24:48-49",
+      "strength": "widely agreed",
+      "short": "The wicked servant, drawn by his thoughts and deeds",
+      "about": "Jesus describes the wicked servant from the inside out. In his heart he counts on his master being away a long time. Then he beats his fellow servants and drinks with drunkards. The picture shows how a person grows careless and cruel when he stops expecting the Lord's return.",
+      "figure": {
+        "name": "Characterismos",
+        "ref": "Matthew 24:48",
+        "words": "wicked and says in his heart",
+        "means": "the start of a picture of his character: what he thinks in his heart, and then how he treats others and lives"
+      },
+      "evidence": "Matthew Henry says the servant is drawn in his own colours, and finds the cause of his wickedness in a practical disbelief of Christ's second coming. Adam Clarke finds three characters of a bad minister: little or no faith in that coming, harsh rule and an irregular life. John Calvin says trust in a longer delay makes such servants careless, and that this one is cruel and abuses his power.",
+      "limit": "The servant can be read as a picture of an unfaithful minister of the church. This note speaks only of how his character is described.",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Matthew 24:48-49",
+          "quote": "where we have the wretch drawn in his own colours. ... Here is, 1. The cause of his wickedness; and that is, a practical disbelief of Christ's second coming ... 2. The particulars of his wickedness ... Well, this is the description of a wicked minister",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 24:48-49",
+          "quote": "Here are three characters of a bad minister. 1. He has little or no faith in the speedy coming of Christ ... 2. He governs with an absolute dominion, oppressing his colleagues and doing violence to the followers of Christ. ... 3. He leads an irregular life",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 24:48-49",
+          "quote": "Christ briefly points out the source of that carelessness which creeps upon wicked servants. It is because they trust to a longer delay ... Christ does not represent to us a servant who is merely dissolute and worthless, but one who rises up in an outrageous manner to disturb the whole house, who wickedly abuses the power committed to him, exercises cruelty on his fellow-servants",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "kind": "figure"
     },
     {
       "id": "matthew-25-1-parable",
@@ -16428,6 +17008,50 @@
           "retrieved": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "matthew-25-24-counter-blame",
+      "form": "counter-blame",
+      "ref": "Matthew 25:24",
+      "strength": "widely agreed",
+      "short": "The idle servant puts the blame on his master",
+      "about": "The servant who buried his one talent begins by calling his master “a hard man” who reaps where he has not sown. He moves the blame for his own idleness onto the master. It shows how people can blame God for what they themselves have failed to do.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "Matthew 25:24",
+        "words": "you are a hard man",
+        "means": "the servant blames his master for his own failure to work"
+      },
+      "refs": [
+        "Matthew 25:26"
+      ],
+      "evidence": "Matthew Henry says the servant covers his transgression as Adam did, who implicitly laid the fault on God, and that wicked people talk as if the blame of their sin lay at God's door. David Brown (Jamieson, Fausset and Brown) says people virtually throw on God the blame of their fruitlessness. Joseph Benson says every obstinate sinner, in one way or another, lays the blame of his own sins on God.",
+      "limit": "The charge is the servant's own excuse, not a true account of what God is like. His master calls him “wicked, lazy” (Matthew 25:26).",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Matthew 25:24-25",
+          "quote": "What he makes his excuse; I knew that thou were a hard man ... This is covering the transgression, as Adam, who implicitly laid the fault on God himself ... This suggestion bespeaks the common reproach which wicked people cast upon God, as if all the blame of their sin and ruin lay at his door",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 25:24",
+          "quote": "Thus do men secretly think of God as a hard Master, and virtually throw on Him the blame of their fruitlessness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 25:24",
+          "quote": "his entertaining hard thoughts of his master. ... He never knew Christ who thinks him a hard master. ... So does every obstinate sinner, in one kind or other, lay the blame of his own sins on God.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "kind": "figure"
     },
     {
       "id": "matthew-25-29-proverb",
@@ -17271,6 +17895,45 @@
       ]
     },
     {
+      "id": "matthew-26-35-many-noes",
+      "form": "many-noes",
+      "ref": "Matthew 26:35",
+      "strength": "some interpreters",
+      "short": "Peter's strong “never”, broken that same night",
+      "about": "Peter says he will never deny Jesus, even if he has to die with Him. In Matthew's Greek the “never” is two words for “not” set together, which can be read as a very solemn and strong promise. Yet he did deny Him that same night, as Jesus had told him he would (Matthew 26:34).",
+      "figure": {
+        "name": "Repeated negation",
+        "ref": "Matthew 26:35",
+        "words": "never",
+        "means": "a “not” made very solemn and strong by doubling it in the Greek"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words behind “never” are ou mē. Each means “not”, and the two are set side by side.",
+        "strong": [
+          "G3756",
+          "G3361"
+        ]
+      },
+      "refs": [
+        "Matthew 26:34",
+        "Matthew 26:74-75"
+      ],
+      "evidence": "E. W. Bullinger lists Peter's words under Repeated Negation; or, Many Noes. He says the two Greek negatives together make a most solemn and emphatic assertion, so strong that whenever man used it the result always belied it, and adds of Peter's promise here that he did deny Him.",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 26:35",
+          "at": "Repeated Negation; or, Many Noes, p. 339",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/339/mode/1up",
+          "quote": "Two or more negatives are used to strengthen the assertion. ... the combination produces a most solemn and emphatic asseveration ... so strong is it, that whenever man used it the result always belied it. ... where Peter affirms “I will not deny thee.” But he did.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "kind": "figure"
+    },
+    {
       "id": "matthew-26-39-correction",
       "kind": "figure",
       "form": "correction",
@@ -17296,6 +17959,56 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "matthew-26-40-qualification",
+      "form": "qualification",
+      "ref": "Matthew 26:40-41",
+      "strength": "widely agreed",
+      "short": "After the rebuke, a gentle word for weak friends",
+      "about": "Jesus finds His disciples asleep and asks if they could not keep watch with Him for one hour. He ends with a gentle word: “the spirit is willing, but the body is weak.” It softens the rebuke. He sees that they mean well, even as He tells them to watch and pray because they are weak.",
+      "figure": {
+        "name": "Epitherapeia, or qualification",
+        "ref": "Matthew 26:41",
+        "words": "the spirit is willing, but the body is weak",
+        "means": "a kind excuse that softens the rebuke: they mean well, though they are weak"
+      },
+      "evidence": "E. W. Bullinger gives these verses under Epitherapeia; or, Qualification, a closing sentence added to soften what was said. Matthew Henry says Jesus kindly excused them and had a tender word to say on their behalf. John Calvin says He gently reproves them and adds consolation, so that their weakness may not throw them into despair. Joseph Benson calls it a gentle rebuke and a kind apology.",
+      "limit": "The words do not set the command aside. They can also be read as the plain reason for it: because the body is weak, the disciples are still to watch and pray.",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 26:40-41",
+          "at": "Epitherapeia; or, Qualification, p. 466",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/466/mode/1up",
+          "quote": "the figure is employed when a sentence is added at the end, to heal, soften, mitigate, or modify what has been before said ... What, could not ye watch with me one hour? Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 26:41",
+          "quote": "He kindly excused for them; The spirit indeed is willing, but the flesh is weak. We do not read of one word they had to say for themselves ... but then he had a tender word to say on their behalf",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 26:41",
+          "quote": "That he may not terrify and discourage his disciples, he gently reproves their slothfulness, and adds consolation and good ground of hope. ... he gives them the praise of willingness, in order that their weakness may not throw them into despair, and yet urges them to prayer",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 26:40-41",
+          "quote": "You, in spirit, are ready to express the dutiful regard that you have for me, and I know your resolutions of adhering to me are very sincere; but the flesh Your nature; is weak As your present experience may convince you. How gentle a rebuke was this, and how kind an apology!",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "kind": "figure"
     },
     {
       "id": "matthew-26-52-idiom",
@@ -18719,6 +19432,40 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "matthew-28-18-two-ends-meaning-everything",
+      "form": "two-ends-meaning-everything",
+      "ref": "Matthew 28:18",
+      "strength": "commonly held",
+      "short": "“In heaven and on earth” means the whole universe",
+      "about": "The risen Jesus says that all authority has been given to Him “in heaven and on earth.” Heaven and earth are named together to take in the whole universe and everything in it. So nothing lies outside His rule: angels and people alike are under Him.",
+      "figure": {
+        "name": "Merism",
+        "ref": "Matthew 28:18",
+        "words": "in heaven and on earth",
+        "means": "everywhere: the whole universe and all things in it"
+      },
+      "evidence": "Matthew Henry says that heaven and earth here comprehend the universe, and that Christ is its sole Monarch. Albert Barnes says the universe is put under Christ and that He speaks here of authority over all things: the material world, angels, devils, wicked men and His own people. Both say the power is given to Him as Mediator, though it was His by right before.",
+      "limit": "Each word can also be taken by itself: authority in heaven, and authority on earth. Authority is given to Him as the One who came to save. This does not mean that, as God's Son, He had ever lacked it.",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Matthew 28:18",
+          "quote": "As God, equal with the Father, all power was originally and essentially his; but as Mediator, as God-man, all power was given him ... Where he has this power; in heaven and earth, comprehending the universe. Christ is the sole universal Monarch, he is Lord of all",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 28:18",
+          "quote": "All power is given unto me in heaven and in earth - The \"Son of God,\" as \"Creator,\" had an original right to all things ... But the universe is put under him more particularly as Mediator ... he speaks here power or authority committed to him over all things ... over the material world, over angels, over devils, over wicked men, and over his own people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "kind": "figure"
     }
   ]
 }

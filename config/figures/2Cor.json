@@ -1,6 +1,37 @@
 {
   "notes": [
     {
+      "id": "2-corinthians-1-3-conciliation",
+      "kind": "figure",
+      "form": "conciliation",
+      "ref": "2 Corinthians 1:3",
+      "strength": "some interpreters",
+      "short": "This thanksgiving may prepare them to hear Paul",
+      "about": "Paul opens by blessing God, who had lately delivered him from deadly danger. This thanksgiving can also be read as a way to win a favorable hearing for what he says later in the chapter, where he gives his reasons for not having visited Corinth as he had promised.",
+      "figure": {
+        "name": "Protherapeia, or conciliation",
+        "words": "Blessed be",
+        "means": "a thanksgiving that may win a favorable hearing for the reasons Paul gives later",
+        "ref": "2 Corinthians 1:3"
+      },
+      "refs": [
+        "2 Corinthians 1:8-10",
+        "2 Corinthians 1:15-24"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says this thanksgiving for Paul's late deliverance forms a suitable introduction for conciliating their favorable reception of his reasons for not having fulfilled his promise of visiting them.",
+      "limit": "This does not mean that Paul's praise was only a means to win them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Corinthians 1:3",
+          "quote": "This thanksgiving for his late deliverance forms a suitable introduction for conciliating their favorable reception of his reasons for not having fulfilled his promise of visiting them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-1-3-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -415,6 +446,36 @@
       ]
     },
     {
+      "id": "2-corinthians-1-15-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "2 Corinthians 1:15",
+      "strength": "some interpreters",
+      "short": "“Confident of this” may turn the blame on them",
+      "about": "Paul had planned to visit Corinth and then changed his plan, and this was held against him. He says he made the plan in confidence. That can be read as indirectly putting the blame on the Corinthians: by their ingratitude they had taken this confidence from him and so partly hindered his coming.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "words": "Confident of this",
+        "means": "an indirect hint that the Corinthians had partly hindered the visit themselves, by taking away this confidence",
+        "ref": "2 Corinthians 1:15"
+      },
+      "refs": [
+        "2 Corinthians 1:23"
+      ],
+      "evidence": "John Calvin says Paul changed his intention, and this was made an occasion of slander against him. When Paul says he formed his plan relying on this confidence, Calvin says, he indirectly throws the blame upon the Corinthians, who by their ingratitude had to some extent hindered his coming by depriving him of that confidence.",
+      "limit": "Paul gives his reason openly in verse 23: “it was in order to spare you that I did not return to Corinth.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 1:15",
+          "quote": "he had subsequently changed his intention. This was made an occasion of calumny against him ... When he says that it was from relying on this confidence that he formed the purpose of coming to them, he indirectly throws the blame upon the Corinthians, inasmuch as they had, by their ingratitude, hindered, to some extent, his coming to them, by depriving him of that confidence.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-1-17-question",
       "kind": "figure",
       "form": "question",
@@ -752,6 +813,40 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "2-corinthians-2-4-qualification",
+      "kind": "figure",
+      "form": "qualification",
+      "ref": "2 Corinthians 2:4",
+      "strength": "commonly held",
+      "short": "Written in love: Paul eases the sting of his letter",
+      "about": "Paul says he wrote his earlier letter in tears, not to grieve the Corinthians but to show how much he loves them. This eases the severity of what he had written: his sharp words came from distress and love, not from a wish to hurt.",
+      "figure": {
+        "name": "Epitherapeia, or qualification",
+        "ref": "2 Corinthians 2:4",
+        "words": "not to grieve you but to let you know how much I love you",
+        "means": "an assurance of his love, given to soften the severity of his earlier letter"
+      },
+      "evidence": "John Calvin says Paul gives this reason to soften the harshness he had used, and commends his affection so that the assurance may soften whatever was harsh in his words. Joseph Benson says Paul told them this in excuse for the severity of his first letter: he wrote it in the deepest affliction, not to make them sorry but to show how greatly he loved them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 2:4",
+          "quote": "Here he brings forward another reason with the view of softening the harshness which he had employed. ... Paul commends his affection towards them, in order that this assurance may soften down every thing of harshness that might be in his words.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Corinthians 2:1-4",
+          "quote": "in excuse for the severity of his first letter, he told them that he wrote it in the deepest affliction; not to make them sorry, but to show the greatness of his love to them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words also stand as a plain statement of why Paul wrote as he did."
     },
     {
       "id": "2-corinthians-2-5-politeness",
@@ -1223,6 +1318,44 @@
           "quote": "There is, however, no doubt, that by the term letter, he means the Old Testament, as by the term spirit he means the gospel ... For this reason he gives to the law the name of the letter, because it is in itself a dead preaching; but the gospel he calls spirit, because the ministry of the gospel is living, nay, lifegiving.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-3-7-interchange",
+      "kind": "figure",
+      "form": "interchange",
+      "ref": "2 Corinthians 3:7",
+      "strength": "commonly held",
+      "short": "The ministry “engraved”: said of the law’s letters",
+      "about": "As the sentence runs, it is the ministry of death that was engraved on stone. But what was engraved was not the ministry itself. It was the writing, the laws of the covenant this ministry served. Exodus 32:16 says plainly that the writing was engraved on the tablets.",
+      "refs": [
+        "Exodus 32:16"
+      ],
+      "figure": {
+        "name": "Hypallage, or interchange",
+        "ref": "2 Corinthians 3:7",
+        "words": "engraved in letters on stone",
+        "means": "joined to the ministry, but true of the letters, the laws written on the stones"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hypallage, or Interchange: it was the letters, not the ministry, which were engraved on stones. Albert Barnes finds the expression, a ministration written and engraved on stone, somewhat harsh, and says the sense evidently is the ministration of a covenant, or of laws written on stones.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Corinthians 3:7",
+          "at": "Hypallage; or, Interchange, p. 537",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/537/mode/1up",
+          "quote": "“If the ministration (or ministry) of death written and engraven in stones.” It was the letters, not the ministry, which were engraven on stones.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 3:7",
+          "quote": "The expression \"a ministration - written and engraved on stone,\" is somewhat harsh; but the sense evidently is, the ministration of a covenant, or of laws written on stones.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3664,6 +3797,36 @@
       ]
     },
     {
+      "id": "2-corinthians-6-13-qualification",
+      "kind": "figure",
+      "form": "qualification",
+      "ref": "2 Corinthians 6:13",
+      "strength": "some interpreters",
+      "short": "“As my children”: words that may soften a reproof",
+      "about": "Paul has just told the Corinthians that the affection held back is theirs, not his. Now he calls them his children and asks them to open their hearts too. This can be read as softening the reproof: he speaks kindly, as one who still has good hopes of them.",
+      "refs": [
+        "2 Corinthians 6:12"
+      ],
+      "figure": {
+        "name": "Epitherapeia, or qualification",
+        "ref": "2 Corinthians 6:13",
+        "words": "I ask you as my children: Open wide your hearts also",
+        "means": "a kind address and a hopeful request that may soften the reproof just given"
+      },
+      "evidence": "John Calvin says Paul softens his reproof by addressing them kindly as his sons, and also by this exhortation, which intimates that he still entertains good hopes of them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 6:13",
+          "quote": "He softens his reproof by addressing them kindly as his sons, and also by this exhortation, by which he intimates that he still entertains good hopes of them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken plainly: a father asking his children to return the love he has given them."
+    },
+    {
       "id": "2-corinthians-6-14-question",
       "kind": "figure",
       "form": "question",
@@ -3902,6 +4065,35 @@
       ]
     },
     {
+      "id": "2-corinthians-7-3-qualification",
+      "kind": "figure",
+      "form": "qualification",
+      "ref": "2 Corinthians 7:3",
+      "strength": "some interpreters",
+      "short": "Not “to condemn you”: Paul may be easing his words",
+      "about": "Paul has just pleaded with the Corinthians to make room for him, since he has wronged no one. Then he adds that he does not say this to condemn them. This can be read as softening his words, which could sound like a reproach. At once he tells them how dear they are to him.",
+      "refs": [
+        "2 Corinthians 7:2"
+      ],
+      "figure": {
+        "name": "Epitherapeia, or qualification",
+        "ref": "2 Corinthians 7:3",
+        "words": "I do not say this to condemn you",
+        "means": "a word that may soften the plea just made, which could sound like a reproach"
+      },
+      "evidence": "John Calvin says Paul's defense of himself was a sort of expostulation, and since we can scarcely avoid reproaching when we expostulate, he softens what he had said. Calvin adds that Paul declares his affection to show he has no wish to distress them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 7:3",
+          "quote": "As the foregoing apology was a sort of expostulation, and we can scarcely avoid reproaching when we expostulate, he softens on this account what he had said. ... Hence Paul, with the view of showing that he has no inclination to distress the Corinthians, declares his affection towards them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-7-4-climbing",
       "kind": "parallelism",
       "form": "climbing",
@@ -3935,6 +4127,36 @@
           "on": "2 Corinthians 7:4",
           "quote": "He goes on step by step, by way of climax; for glorying is more than being of an easy and quiet mind; and being freed from grief occasioned by many afflictions, is greater than either of those.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-7-4-qualification",
+      "kind": "figure",
+      "form": "qualification",
+      "ref": "2 Corinthians 7:4",
+      "strength": "some interpreters",
+      "short": "Confidence and pride may soften an earlier complaint",
+      "about": "Paul had told the Corinthians that their affection for him was held back (6:12). Here he tells them how great his confidence and his pride in them are. The words may be meant to soften that earlier complaint, which could have sounded harsh.",
+      "refs": [
+        "2 Corinthians 6:12"
+      ],
+      "figure": {
+        "name": "Epitherapeia, or qualification",
+        "ref": "2 Corinthians 7:4",
+        "words": "Great is my confidence in you; great is my pride in you",
+        "means": "warm words that may soften his complaint that they lacked love for him"
+      },
+      "evidence": "Albert Barnes, crediting another writer, says the verse seems designed to soften the apparent harshness of 6:12, where Paul intimated that they lacked love toward him, as well as to refer to the plainness he had used all along in his letters to them. Barnes adds that Paul speaks freely of his love to them, and as frankly commends and praises them.",
+      "limit": "The verse may also look back to how plainly Paul had written to them all along, and its first words can be read of his freedom in speaking to them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 7:4",
+          "quote": "This verse seems designed to soften the apparent harshness of what he had said Co2 6:12 , when he intimated that there was a lack of love in them toward him (Bloomfield), as well as to refer to the plainness which he had used all along in his letters to them. ... he speaks freely of his love to them; and he as frankly commends them and praises them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6829,6 +7051,46 @@
       ]
     },
     {
+      "id": "2-corinthians-12-11-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "2 Corinthians 12:11",
+      "strength": "widely agreed",
+      "short": "“You drove me to it”: the blame is theirs",
+      "about": "Paul admits he has become a fool by speaking in his own praise, then moves the blame to the Corinthians: they drove him to it. They should have commended him when false apostles attacked him. Because they did not, he had to speak in his own defense.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "2 Corinthians 12:11",
+        "words": "you drove me to it",
+        "means": "the fault of his boasting lies with the Corinthians, who should have spoken up for him"
+      },
+      "evidence": "John Calvin says Paul now upbraids, throwing the blame upon the Corinthians, who should have opposed the false apostles when they slandered him. Albert Barnes says all the fault of this boasting was theirs, and through it Paul was compelled to vindicate himself. Joseph Benson has Paul bid them consider where the blame lies: they compelled him, even against his will.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 12:11",
+          "quote": "Now, instead of soliciting, he upbraids, throwing the blame upon the Corinthians, who ought to have been beforehand in this. For when the false Apostles calumniated Paul, they should have set themselves vigorously in opposition to them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Corinthians 12:11",
+          "quote": "All the fault of this foolish boasting was theirs. They knew him intimately. ... But they had not done it; and hence, through their fault, he had been compelled to go into this unpleasant vindication of his own character.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Corinthians 12:8-11",
+          "quote": "I am become a fool in glorying As I have done above, but consider where the blame lies; ye have compelled me To do it, even against my will. For I ought to have been commended by you Or vindicated, when my character, as an apostle, was attacked by the false teachers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-12-11-paradox",
       "kind": "figure",
       "form": "paradox",
@@ -7197,6 +7459,43 @@
       "checked": "2026-12-22"
     },
     {
+      "id": "2-corinthians-13-5-common-cause",
+      "kind": "figure",
+      "form": "common-cause",
+      "ref": "2 Corinthians 13:5",
+      "strength": "commonly held",
+      "short": "Paul lets the Corinthians judge from their own faith",
+      "about": "The Corinthians were demanding proof that Christ spoke through Paul (13:3). He asks them to look at themselves: is Christ not in them? This can be read as making them the judges. They came to faith through his ministry, so what they find in themselves would show that Christ speaks through him.",
+      "refs": [
+        "2 Corinthians 13:3"
+      ],
+      "figure": {
+        "name": "Anacœnosis, or common cause",
+        "ref": "2 Corinthians 13:5",
+        "words": "test yourselves. Can’t you see for yourselves",
+        "means": "an appeal to the Corinthians to judge his ministry by what they find in themselves"
+      },
+      "evidence": "John Calvin says Paul makes them the judges of this matter, if they look into themselves and acknowledge what they had received from him. Joseph Benson says Paul turns their examining of him into their own hearts: if they find they are in the faith, they will find there a proof that he is a true apostle, since they became believers through his ministry.",
+      "limit": "The command to examine themselves still stands as a command; it is not only a way of arguing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 13:5",
+          "quote": "He confirms, what he had stated previously — that Christ’s power showed itself openly in his ministry. For he makes them the judges of this matter, provided they descend, as it were, into themselves, and acknowledge what they had received from him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Corinthians 13:5-6",
+          "quote": "You examine and try me, but let me admonish you to turn the search into your own hearts, that ye may know, with certainty, whether ye be in the faith ... For if, on a strict inquiry, you find that you are, you will therein find a proof of my being a true apostle, as it is by means of my ministry that you are become such. ... Know ye not your own selves By your own sense and feeling",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-corinthians-13-5-irony",
       "kind": "figure",
       "form": "irony",
@@ -7233,6 +7532,36 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "2-corinthians-13-6-qualification",
+      "kind": "figure",
+      "form": "qualification",
+      "ref": "2 Corinthians 13:6",
+      "strength": "some interpreters",
+      "short": "“I hope” may soften a severe statement",
+      "about": "Paul has just told the Corinthians to test themselves. Now he hopes they will see that he has not failed the test. This can be read as a severe choice: honor him as an apostle, or condemn themselves. Read so, the words “I hope” soften it, while still reminding them of their duty.",
+      "refs": [
+        "2 Corinthians 13:5"
+      ],
+      "figure": {
+        "name": "Epitherapeia, or qualification",
+        "ref": "2 Corinthians 13:6",
+        "words": "I hope",
+        "means": "words that may soften the severity of what he tells them"
+      },
+      "evidence": "John Calvin says the Corinthians had either to give Paul the honor due to an apostle or to condemn themselves for unbelief. He says Paul softens the severity of the statement with the expression I hope, but in such a way as to remind them the better of their duty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "2 Corinthians 13:6",
+          "quote": "One of two things was necessary — that they should either assign to Paul the honor due to an Apostle, or condemn themselves for unbelief ... He softens, however, the severity of the statement, by making use of the expression — I hope; but in such a manner as to remind them the better of their duty",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read plainly, as Paul's own hope that they will see he has not failed the test."
     },
     {
       "id": "2-corinthians-13-14-blessing",

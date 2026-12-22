@@ -1,6 +1,71 @@
 {
   "notes": [
     {
+      "id": "genesis-1-1-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Genesis 1:1",
+      "strength": "widely agreed",
+      "short": "“The heavens and the earth” means the universe",
+      "about": "The verse names two parts, the heavens and the earth, to mean the whole: the universe and all that is in it. So it says that God made all things, and that they had a beginning. Paul says the same: God “made the world and everything in it” (Acts 17:24).",
+      "refs": [
+        "Acts 17:24"
+      ],
+      "figure": {
+        "name": "Merism",
+        "ref": "Genesis 1:1",
+        "words": "the heavens and the earth",
+        "means": "the whole universe, the world and all things in it"
+      },
+      "original": {
+        "note": "In Hebrew there was no single word for the universe, and “the heavens and the earth” is often used to mean it.",
+        "strong": [
+          "H8064",
+          "H0776"
+        ]
+      },
+      "evidence": "Matthew Henry reads the words as the world and all things in it, the visible part of the creation. C. F. Keil (Keil and Delitzsch) says they often denote the universe. R. Payne Smith (Ellicott) says they can only mean all existing things. James G. Murphy (Barnes' Notes) says they are the universe in its two natural parts. Robert Jamieson (Jamieson, Fausset and Brown) takes them as the universe.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 1:1",
+          "quote": "the heaven and the earth, that is, the world, including the whole frame and furniture of the universe, the world and all things therein ... It is the visible part of the creation that Moses here designs to account for; therefore he mentions not the creation of angels",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 1:1",
+          "quote": "\"the heaven and the earth.\" This expression is frequently employed to denote the world, or universe, for which there was no single word in the Hebrew language; the universe consisting of a twofold whole",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Genesis 1:1",
+          "quote": "“the heaven and the earth” can only mean the totality of all existent things",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Genesis 1:1",
+          "quote": "The skies and the land are the universe divided into its two natural parts by an earthly spectator.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 1:1",
+          "quote": "the heaven and the earth--the universe. This first verse is a general introduction to the inspired volume, declaring the great and important truth that all things had a beginning",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This “all” can be read as everything that exists, or only as the world that we can see, since the verse does not tell of the making of the angels."
+    },
+    {
       "id": "genesis-1-1-like-sentence-endings-and-beginnings",
       "kind": "figure",
       "form": "like-sentence-endings-and-beginnings",
@@ -1365,6 +1430,36 @@
       ]
     },
     {
+      "id": "genesis-3-5-two-ends-meaning-everything",
+      "kind": "figure",
+      "form": "two-ends-meaning-everything",
+      "ref": "Genesis 3:5",
+      "strength": "some interpreters",
+      "short": "“Good and evil” may mean all that is worth knowing",
+      "about": "The serpent tells the woman that she will be like God, “knowing good and evil”. The two opposites can be read together as a whole: he offers her everything that she could wish to know.",
+      "refs": [
+        "Genesis 2:17"
+      ],
+      "figure": {
+        "name": "Merism",
+        "ref": "Genesis 3:5",
+        "words": "good and evil",
+        "means": "everything that is desirable to be known"
+      },
+      "evidence": "Matthew Henry explains the serpent’s promise of knowing good and evil as every thing that is desirable to be known. He adds that the serpent abuses the name of the tree, which was meant to teach the practical knowledge of good and evil, that is, of duty and disobedience.",
+      "limit": "This is how the serpent uses the words to tempt her. They can also be taken just as they stand, as knowing good and knowing evil. The name of the tree itself (Genesis 2:17) can be explained in another way: it was meant to teach good and evil in practice, as obeying God and disobeying Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 3:5",
+          "quote": "\"You shall know good and evil, that is, every thing that is desirable to be known.\" To support this part of the temptation, he abuses the name given to this tree: it was intended to teach the practical knowledge of good and evil, that is, of duty and disobedience",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-3-7-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1588,6 +1683,110 @@
           "quote": "Not that He was ignorant of his hiding-place, but to bring him to a confession of his sin.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "genesis-3-12-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "Genesis 3:12",
+      "strength": "widely agreed",
+      "short": "Adam shifts the blame to his wife, and to God",
+      "about": "God asks Adam whether he has eaten, and before he owns it he points to someone else: “The woman whom You gave me”. He puts his wife in the guilty place instead of himself. By adding that God gave her to him, he lays some of the blame on God as well.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "Genesis 3:12",
+        "words": "The woman whom You gave me",
+        "means": "he moves the blame from himself to his wife, and to God who gave her"
+      },
+      "evidence": "Adam Clarke says Adam owns his sin in such a way as to shift the blame from himself to God and the woman. John Calvin says he puts his wife as the guilty party in his place, then accuses God, who gave her. Matthew Henry says he blames his wife and tacitly reflects on God. Robert Jamieson (Jamieson, Fausset and Brown) says each tries to throw the blame on another.",
+      "limit": "God held Adam himself to account for eating from the tree (Genesis 3:17). The words can also be read as only telling what happened, and not as meant to put the blame on anyone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Genesis 3:12",
+          "quote": "Adam is obliged to acknowledge his transgression; but he does this in such a way as to shift off the blame from himself, and lay it upon God and upon the woman!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 3:12",
+          "quote": "just as if conscious of no evil, he puts his wife as the guilty party in his place. ‘Therefore I have eaten,’ he says, ‘because she gave.’ And not content with this, he brings, at the same time, an accusation against God; objecting that the wife, who had brought ruin upon him, had been given by God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 3:12",
+          "quote": "He not only lays the blame upon his wife, but expresses it so as tacitly to reflect on God himself: \"It is the woman whom thou gavest me, and gavest to be with me as my companion, my guide, and my acquaintance; she gave me of the tree, else I had not eaten of it.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 3:10-13",
+          "quote": "it was evasive--no signs of true humility and penitence--each tries to throw the blame on another.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Genesis 3:17"
+      ]
+    },
+    {
+      "id": "genesis-3-13-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "Genesis 3:13",
+      "strength": "widely agreed",
+      "short": "Eve lays the blame on the serpent",
+      "about": "God asks the woman what she has done, and she answers first with what another did: “The serpent deceived me”. She passes the charge on to the serpent, just as her husband had passed it on to her, before she says that she ate.",
+      "refs": [
+        "Genesis 3:12",
+        "Genesis 3:16",
+        "2 Corinthians 11:3"
+      ],
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "Genesis 3:13",
+        "words": "The serpent deceived me",
+        "means": "she moves the blame from herself to the serpent"
+      },
+      "evidence": "John Calvin says Eve, after her husband’s example, transfers the charge to another by laying the blame on the serpent. Matthew Henry says she lays all the blame on the serpent, and that nobody is willing to own sin. Adam Clarke says she lays it on God and the serpent. Robert Jamieson (Jamieson, Fausset and Brown) says each tries to throw the blame on another.",
+      "limit": "Her words were true: Paul also says that “Eve was deceived by the serpent's cunning” (2 Corinthians 11:3). The figure lies in giving them as her excuse. God still held her to account for what she did (Genesis 3:16).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 3:13",
+          "quote": "Yet she is not struck dumb, but, after the example of her husband, transfers the charge to another; by laying the blame on the serpent, she foolishly, indeed, and impiously, thinks herself absolved.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 3:13",
+          "quote": "Eve lays all the blame upon the serpent: The serpent beguiled me. Sin is a brat that nobody is willing to own, a sign that it is a scandalous thing.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Genesis 3:13",
+          "quote": "When the woman is questioned she lays the blame upon God and the serpent, (nachash). The serpent beguiled me, and I did eat.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 3:10-13",
+          "quote": "it was evasive--no signs of true humility and penitence--each tries to throw the blame on another.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5527,6 +5726,43 @@
       ]
     },
     {
+      "id": "genesis-13-14-description-of-time",
+      "kind": "figure",
+      "form": "description-of-time",
+      "ref": "Genesis 13:14",
+      "strength": "commonly held",
+      "short": "God speaks just when Abram has lost Lot’s company",
+      "about": "The verse tells when the LORD spoke: “After Lot had departed”. Abram had just lost the company of his nephew. Then God came with His promise of the land (Genesis 13:15). The time can show why the word came just then: to comfort Abram for that loss.",
+      "refs": [
+        "Genesis 13:15"
+      ],
+      "figure": {
+        "name": "Chronographia, or description of time",
+        "ref": "Genesis 13:14",
+        "words": "After Lot had departed",
+        "means": "the time when Abram had just lost his nephew’s company, and God’s word came to comfort him"
+      },
+      "evidence": "John Calvin says the circumstance of time is to be noted here: the medicine of God’s word was now brought to ease Abram’s pain at the separation. Matthew Henry asks when God renewed the promise, and one of his answers is that it was after Abram had lost his kinsman’s company and his heart was saddened; then God came with comfortable words.",
+      "limit": "The verse does not say that Abram was sad. That is drawn from the time it gives, when Lot had just left him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 13:14",
+          "quote": "the wound inflicted by that separation was very severe, since he was obliged to send away one who was not less dear to him than his own life. When it is said, therefore, that the Lord spoke, the circumstance of time requires to be noted; as if he had said, that the medicine of God’s word was now brought to alleviate his pain.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 13:14",
+          "quote": "When it was that God renewed and ratified the promise: After that Lot was separated from him, that is, ... After he had lost the comfortable society of his kinsman, by whose departure his hands were weakened and his heart was saddened, then God came to him with these good words and comfortable words.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-14-7-anticipation",
       "kind": "figure",
       "form": "anticipation",
@@ -5558,6 +5794,51 @@
           "source": "clarke",
           "on": "Genesis 14:7",
           "quote": "Amalekites - So called afterwards, from Amalek, son of Esau; Gen 36:12 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-14-15-description-of-time",
+      "kind": "figure",
+      "form": "description-of-time",
+      "ref": "Genesis 14:15",
+      "strength": "widely agreed",
+      "short": "Abram attacks by night, to surprise the enemy",
+      "about": "The verse gives the time of the attack: “During the night”. That helps explain how it was done. Abram had 318 men of his own (Genesis 14:14). He divided his forces and came on a larger army in the dark, from more than one side, so that it was taken by surprise.",
+      "refs": [
+        "Genesis 14:14",
+        "Genesis 14:20"
+      ],
+      "figure": {
+        "name": "Chronographia, or description of time",
+        "ref": "Genesis 14:15",
+        "words": "During the night",
+        "means": "the time when Abram could take the enemy by surprise"
+      },
+      "evidence": "John Calvin says Abram struck from different sides and filled the enemy with sudden terror, and that the circumstance of time, by night, favors this. Matthew Henry says he attacked by night to surprise them, and divided his men to make few seem many. Robert Jamieson (Jamieson, Fausset and Brown) likens it to Arab raids: pursuers wait till the enemy is asleep, then rush in from different sides.",
+      "limit": "The time explains how Abram attacked, not who gave him the victory: Melchizedek told him that God Most High “has delivered your enemies into your hand” (Genesis 14:20).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 14:15",
+          "quote": "he invaded the enemy on different sides, and suddenly inspired them with terror. For the circumstance of time favors this view, because he attacked them by night. ... it ought to be ascribed to the faith of Abram, that with a small band, he dared to assail a numerous army elated with victory.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 14:15",
+          "quote": "He divided himself, as Gideon did his little army ... that he might come upon the enemy from several quarters at once, and so make his few seem a great many; he made his attack by night, that he might surprise them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 14:15",
+          "quote": "he divided himself . . . by night--This war between the petty princes of ancient Canaan is exactly the same as the frays and skirmishes between Arab chiefs in the present day. When a defeated party resolves to pursue the enemy, they wait till they are fast asleep; then, as they have no idea of posting sentinels, they rush upon them from different directions ... a panic commonly ensues",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -6337,6 +6618,39 @@
           "source": "henry",
           "on": "Genesis 17:18",
           "quote": "This he speaks, not as desiring that Ishmael might be preferred before the son he should have by Sarah; but, dreading lest he should be abandoned and forsaken of God, he puts up this petition on his behalf.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-17-23-description-of-time",
+      "kind": "figure",
+      "form": "description-of-time",
+      "ref": "Genesis 17:23",
+      "strength": "commonly held",
+      "short": "“On that very day”: Abraham obeys without delay",
+      "about": "God has just given Abraham the command to circumcise every male, and the verse says when he did it: “On that very day”. The time shows what his obedience was like. He did not put the work off to another day, but did at once what God had told him.",
+      "figure": {
+        "name": "Chronographia, or description of time",
+        "ref": "Genesis 17:23",
+        "words": "On that very day",
+        "means": "at once, without putting the work off to another day"
+      },
+      "evidence": "John Calvin points to the circumstance of the time: Abraham does not defer the work to another day, but immediately obeys. Matthew Henry calls it a speedy obedience, done in the selfsame day, and says sincere obedience is not dilatory.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 17:23",
+          "quote": "To this may be added the circumstance of the time; namely, that he does not defer the work to another day, but immediately obeys the Divine mandate.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 17:23",
+          "quote": "It was a speedy obedience: In the self-same day ... Sincere obedience is not dilatory ... it is good to apply ourselves to it immediately",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -7288,6 +7602,37 @@
       ]
     },
     {
+      "id": "genesis-21-22-description-of-time",
+      "kind": "figure",
+      "form": "description-of-time",
+      "ref": "Genesis 21:22",
+      "strength": "some interpreters",
+      "short": "“At that time”: perhaps soon after Ishmael left",
+      "about": "“At that time” King Abimelech comes to Abraham, and the two make a covenant. The words can be read as pointing to the days soon after Abraham sent his son Ishmael away. Read so, the time adds something: his great trouble seems to have been followed at once by this comfort.",
+      "figure": {
+        "name": "Chronographia, or description of time",
+        "ref": "Genesis 21:22",
+        "words": "At that time",
+        "means": "soon after Abraham had sent his son Ishmael away"
+      },
+      "refs": [
+        "Genesis 21:14",
+        "Genesis 21:27"
+      ],
+      "evidence": "John Calvin says the circumstance of time is to be noted: it was soon after Abraham had dismissed his son, and his great trouble seems to have been immediately followed by this consolation.",
+      "limit": "The verse does not say how soon this was. “At that time” can also be taken with the events of the chapter before.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 21:22",
+          "quote": "The circumstance of time is to be noted; namely, soon after he had dismissed his son. For it seems that his great trouble was immediately followed by this consolation, not only that he might have some relaxation from continued inconveniences, but that he might be the more cheerful",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-21-33-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -7741,6 +8086,37 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "genesis-23-4-conciliation",
+      "kind": "figure",
+      "form": "conciliation",
+      "ref": "Genesis 23:4",
+      "strength": "some interpreters",
+      "short": "A humble opening may win Abraham a hearing",
+      "about": "Before Abraham asks the Hittites for a place to bury Sarah, he calls himself a foreigner and an outsider among them. The opening can be read as winning their goodwill by its humility, or as clearing him of any suspicion of greed.",
+      "figure": {
+        "name": "Protherapeia, or conciliation",
+        "ref": "Genesis 23:4",
+        "words": "I am a foreigner and an outsider among you",
+        "means": "a humble opening, either to gain his request more easily or to remove any suspicion of greed"
+      },
+      "refs": [
+        "Genesis 23:3",
+        "Hebrews 11:9"
+      ],
+      "evidence": "John Calvin says this introductory sentence is meant either to gain more easily what Abraham desires by asking for it humbly, or to remove all suspicion of greed on his part. In the first sense, he says, Abraham wins their favor to himself by his humility.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 23:4",
+          "quote": "This introductory sentence tends to one or other of these points; either that he may more easily gain what he desires by suppliantly asking for it; or that he may remove all suspicion of cupidity on his part. ... If this sense be approved, then Abraham both conciliates their favor to himself, by his humility",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words were true as well as humble, and can be taken as a plain statement: Abraham lived in that land “as a stranger in a foreign country” (Hebrews 11:9)."
     },
     {
       "id": "genesis-23-6-exchange-of-parts-of-speech",
@@ -8601,6 +8977,42 @@
           "on": "Genesis 25:34",
           "quote": "These words graphically describe Esau’s complete indifference to the spiritual privileges of which he had denuded himself. There is no regret, no sad feeling that he had prolonged his life at too high a cost.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-26-24-description-of-time",
+      "kind": "figure",
+      "form": "description-of-time",
+      "ref": "Genesis 26:24",
+      "strength": "commonly held",
+      "short": "“That night”: comfort on the night Isaac arrives",
+      "about": "The LORD appears to Isaac on the very night he reaches Beersheba, after his trouble with the Philistines. Naming the time may tell us something more: Isaac was probably troubled and uneasy when he came, and God’s comfort reached him that same night.",
+      "figure": {
+        "name": "Chronographia, or description of time",
+        "ref": "Genesis 26:24",
+        "words": "that night",
+        "means": "the very night Isaac reached Beersheba, when he was probably troubled"
+      },
+      "refs": [
+        "Genesis 26:15-23"
+      ],
+      "evidence": "John Calvin takes the circumstance of the time into account: Isaac was probably sorrowful and anxious, since God appeared to him on the very first night, and something very opportune is noticed here. Matthew Henry says Isaac was probably troubled by his unsettled condition, and that God brought him His comforts the same night that he came weary and uneasy to Beersheba.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 26:23-24",
+          "quote": "It is indeed probable, taking the circumstance of the time into account, that he was sorrowful and anxious; for as soon as he had arrived at that place, God appeared unto him on the very first night. Here, then, something very opportune is noticed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 26:23-24",
+          "quote": "it is probable that it troubled him to think of his unsettled condition, and that he could not be suffered to stay long in a place; and, in the multitude of these thoughts within him, that same night that he came weary and uneasy to Beer-sheba God brought him his comforts to delight his soul.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -10121,6 +10533,46 @@
       ]
     },
     {
+      "id": "genesis-31-38-description-of-character",
+      "kind": "figure",
+      "form": "description-of-character",
+      "ref": "Genesis 31:38-40",
+      "strength": "widely agreed",
+      "short": "The character of a faithful shepherd",
+      "about": "Jacob answers Laban by telling how he worked for twenty years: the flock did not miscarry, he ate none of the rams, he bore the losses himself, and he lost sleep through hot days and frosty nights. What he tells shows the character of a faithful, hard-working shepherd.",
+      "figure": {
+        "name": "Characterismos",
+        "ref": "Genesis 31:38",
+        "words": "Your sheep and goats have not miscarried",
+        "means": "Jacob had been a careful and faithful keeper of the flock"
+      },
+      "evidence": "Matthew Henry finds here the character of a good servant and a faithful shepherd: Jacob was careful, honest and laborious. Joseph Benson says that what Jacob affirms shows him to have been of a very industrious and faithful disposition. John Calvin says his integrity was to be made more manifest, and that he recalls having been a faithful keeper of the flock.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 31:38-40",
+          "quote": "The character of a good servant, and particularly of a faithful shepherd. Jacob had approved himself such a one, ... He was very careful, so that, through his oversight or neglect, the ewes did not cast their young. ... He was very honest, and took none of that for his own eating which was not allowed him. ... He was very laborious",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Genesis 31:39-40",
+          "quote": "What Jacob here affirms, and for the truth of which he appeals to Laban, shows him to have been of a very industrious and faithful disposition",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 31:37-38",
+          "quote": "it was right that the kindred and associates of Laban should be made witnesses of all that had passed, in order that, by the protracted patient endurance of Jacob, his integrity might be the more manifest. Jacob also calls to mind, not only that he had been a faithful keeper of the flock",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-31-42-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -10343,6 +10795,58 @@
         }
       ],
       "limit": "Esau was already called Edom (Genesis 25:30) and was already in Seir, so the land may also have borne his name by this time."
+    },
+    {
+      "id": "genesis-32-4-conciliation",
+      "kind": "figure",
+      "form": "conciliation",
+      "ref": "Genesis 32:4",
+      "strength": "widely agreed",
+      "short": "Humble titles to win over his brother Esau",
+      "about": "Jacob sends word to Esau, who had once planned to kill him. Before he asks for favor, he has the messengers call Esau “my master” and Jacob “your servant”. The humble titles are meant to win Esau over, for respectful words can soften anger.",
+      "figure": {
+        "name": "Protherapeia, or conciliation",
+        "ref": "Genesis 32:4",
+        "words": "Your servant Jacob",
+        "means": "a humble title, meant to win Esau over"
+      },
+      "refs": [
+        "Genesis 27:41",
+        "Genesis 32:5"
+      ],
+      "evidence": "C. F. Keil says the style of humility in the two titles was adapted to conciliate Esau. Robert Jamieson (Jamieson, Fausset and Brown) says civility tends to soften hatred, and that Jacob thought it prudent to be kind and respectful. Matthew Henry says yielding pacifies great offences. John Calvin sees Jacob’s anxiety to appease his brother, whose servant he calls himself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 32:4",
+          "quote": "From this point Jacob sent messengers forward to his brother Esau, to make known his return in such a style of humility (\"thy servant,\" \"my lord\") as was adapted to conciliate him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 32:4",
+          "quote": "Acts of civility tend to disarm opposition and soften hatred ... Thy servant Jacob--He had been made lord over his brethren ... At all events, leaving it to God to fulfil that purpose, he deemed it prudent to assume the most kind and respectful bearing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 32:4-5",
+          "quote": "Acts of civility may help to slay enmities. Jacob's message to him is very obliging, ... He calls Esau his lord, himself his servant, to intimate that he did not insist upon the prerogatives of the birthright and blessing he had obtained for himself, ... Yielding pacifies great offences",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 32:4",
+          "quote": "Moses here relates the anxiety of Jacob to appease his brother. ... he does not hesitate, at present, to prefer his brother in honor to himself, and to profess himself his brother’s servant.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The titles need not be only a way to win Esau: Jacob may have been truly willing to honor his brother above himself."
     },
     {
       "id": "genesis-32-10-antithesis",
@@ -11521,6 +12025,62 @@
       "limit": "The BSB fills in “Potiphar” at the start of the verse, and keeps “he” for the one who gave thought only to his food."
     },
     {
+      "id": "genesis-39-14-counter-blame",
+      "kind": "figure",
+      "form": "counter-blame",
+      "ref": "Genesis 39:14",
+      "strength": "widely agreed",
+      "short": "She blames her husband for bringing Joseph in",
+      "about": "Potiphar’s wife tried to seduce Joseph, and he fled. Now she accuses him, and by saying that this Hebrew “has been brought to us” she blames her husband too, who had brought him in. In verse 17 she says it to his face. So she turns the blame away from herself.",
+      "figure": {
+        "name": "Metastasis, or counter-blame",
+        "ref": "Genesis 39:14",
+        "words": "has been brought to us",
+        "means": "her husband is at fault for bringing Joseph into the house"
+      },
+      "refs": [
+        "Genesis 39:17"
+      ],
+      "original": {
+        "note": "In Hebrew she says “he has brought” (hevi), meaning her husband, though she does not name him.",
+        "strong": [
+          "H0935"
+        ]
+      },
+      "evidence": "Adam Clarke says she affects to throw great blame on her husband. Robert Jamieson (Jamieson, Fausset and Brown) calls it an aspersion of him. John Calvin says she involves him in the accusation. C. F. Keil says she charged Joseph to avert suspicion from herself, and that “he” is her husband.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Genesis 39:14",
+          "quote": "Potiphar's wife affects to throw great blame on her husband, whom we may reasonably suppose she did not greatly love. He hath brought in - he hath raised this person to all his dignity and eminence, to give him the greater opportunity to mock us.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 39:14",
+          "quote": "an affected and blind aspersion of her husband for keeping in his house an Hebrew",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 39:14-17",
+          "quote": "Besides, she involves her husband in the accusation, that she may compel him, by a sense of shame, to punish the guiltless. “It is by thy fault, (she says,) that this stranger has been mocking me.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 39:14",
+          "quote": "the adulterous woman reversed the whole affair, and charged him with an attack upon her modesty, in order that she might have her revenge upon him and avert suspicion from herself. She called her house-servants and said, \"See, he (her husband, whom she does not think worth naming) has brought us a Hebrew man",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-40-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -12437,6 +12997,46 @@
       "limit": "This is one reading. The BSB fills the gap with “looked”; the Hebrew names only the amazement."
     },
     {
+      "id": "genesis-44-18-conciliation",
+      "kind": "figure",
+      "form": "conciliation",
+      "ref": "Genesis 44:18",
+      "strength": "widely agreed",
+      "short": "Judah asks for a hearing before he pleads",
+      "about": "Judah is about to plead for Benjamin, but he does not begin with the plea. First he calls Joseph “my lord” and himself “your servant”, begs leave to speak, and owns that Joseph is equal to Pharaoh. The respectful opening asks for a patient and gracious hearing.",
+      "figure": {
+        "name": "Protherapeia, or conciliation",
+        "ref": "Genesis 44:18",
+        "words": "please let your servant speak",
+        "means": "Judah humbly begs to be heard before he makes his plea"
+      },
+      "evidence": "Matthew Henry says Judah speaks with great respect and deference, begs Joseph’s patient hearing and ascribes sovereign authority to him. John Calvin says Judah humbly asks leave to speak, and begins by owning Joseph’s great honor, since nobles take too great familiarity angrily. C. F. Keil says he begins with the request for a gracious hearing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 44:18",
+          "quote": "He addresses himself to Joseph with a great deal of respect and deference, calls him his lord, himself and his brethren his servants, begs his patient hearing, and ascribes sovereign authority to him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 44:18",
+          "quote": "Judah suppliantly asks that leave may be given him to speak, because his narrative was about to be prolix. And whereas nobles are offended, and take it angrily, if any address them with too great familiarity, Judas begins by declaring that he is not ignorant of the great honor which Joseph had received in Egypt",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 44:18",
+          "quote": "Beginning with the request for a gracious hearing, as he was speaking to the ears of one who was equal to Pharaoh (who could condemn or pardon like the king), Judah depicted in natural, affecting, powerful, and irresistible words the love of their aged father",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-44-18-pathos",
       "kind": "figure",
       "form": "pathos",
@@ -12646,6 +13246,36 @@
           "on": "Genesis 45:21-24",
           "quote": "change of clothes, clothes to change; i.e., dress clothes which were worn on special occasions and frequently changed",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-46-2-conciliation",
+      "kind": "figure",
+      "form": "conciliation",
+      "ref": "Genesis 46:2",
+      "strength": "some interpreters",
+      "short": "“Jacob, Jacob!” may be a gentle call to listen",
+      "about": "Before God tells Jacob not to fear going down to Egypt, He calls him twice by name. The double call can be read as gentle and familiar, making Jacob more attentive and preparing him to hear. Jacob answers, “Here I am”.",
+      "figure": {
+        "name": "Protherapeia, or conciliation",
+        "ref": "Genesis 46:2",
+        "words": "Jacob, Jacob!",
+        "means": "a gentle, familiar call that may ready Jacob to listen"
+      },
+      "refs": [
+        "Genesis 46:3"
+      ],
+      "evidence": "John Calvin says the name is repeated to make Jacob more attentive, and that by addressing him so familiarly God comes more gently into his mind, as in Scripture He kindly draws us to prepare us to be His disciples.",
+      "limit": "The verse itself does not say why the name is called twice.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 46:2",
+          "quote": "The design of the repetition was to render him more attentive. For, by thus familiarly addressing him, God more gently insinuates himself into his mind: as, in the Scripture, he kindly allures us, that he may prepare us to become his disciples.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
