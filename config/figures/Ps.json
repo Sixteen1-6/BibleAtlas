@@ -1088,6 +1088,35 @@
       ]
     },
     {
+      "id": "psalm-3-3-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 3:3",
+      "strength": "some interpreters",
+      "short": "“Lifts my head”: lifts David himself",
+      "about": "David calls the LORD the One who lifts his head. Here the head stands for the whole man, much as “my soul” can mean “me”: it is David himself whom the LORD lifts up.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 3:3",
+        "words": "my head",
+        "means": "David himself, the whole man, named by his head"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where the head is put for the man himself: the lifter up of my head is the lifter up of me, my head meaning the same as my soul.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 3:3",
+          "at": "Synecdoche of the Part, p. 645",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/645/mode/1up",
+          "quote": "“The lifter up of mine head”: i.e. , of me: “my head” meaning the same as “my soul.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-4-8-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2735,6 +2764,49 @@
       ]
     },
     {
+      "id": "psalm-7-16-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 7:16",
+      "strength": "commonly held",
+      "short": "“On his own head”: on the man himself",
+      "about": "The harm a wicked man plans for others comes back on him. His head is put for the whole man: the first line says plainly that it recoils on himself, and the second pictures his violence falling on his own head, that is, on him.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 7:16",
+        "words": "his own head",
+        "means": "the man himself, on whom the violence he meant for others comes down"
+      },
+      "original": {
+        "note": "In Hebrew, the first line also names his head, and the second names the crown of his head.",
+        "strong": [
+          "H7218",
+          "H6936"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where the head is put for the man himself: in the first line, as he quotes it, the mischief returning upon his own head means upon his own self. Barnes explains the head in the first line and the crown of the head in the second the same way: it would come upon himself, the blow aimed at others recoiling on him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 7:16",
+          "at": "Synecdoche of the Part, p. 645",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/645/mode/1up",
+          "quote": "“His mischief shall return upon his own head”: i.e. , upon his own self.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 7:16",
+          "quote": "Shall return upon his own head - Shall come upon himself. The blow which he aimed at others shall recoil on himself. ... Shall all come down upon his own pate - The word here rendered \"pate\" means properly vertex, top, or crown - as of the head. The idea is that it would come upon himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-8-1-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -3055,6 +3127,45 @@
       ]
     },
     {
+      "id": "psalm-10-14-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 10:14",
+      "strength": "commonly held",
+      "short": "“The fatherless”: all who have no helper",
+      "about": "The psalm calls the LORD the helper of the fatherless. Children without fathers are one kind of the helpless, put for all who have no friend or human protector, so the LORD is shown as the helper of them all.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Psalm 10:14",
+        "words": "the fatherless",
+        "means": "all the poor and oppressed who have no friend or human help, of whom the fatherless are one kind"
+      },
+      "original": {
+        "note": "In Hebrew, the word for the fatherless stands first in its line, for emphasis.",
+        "strong": [
+          "H3490"
+        ]
+      },
+      "evidence": "Poole: the fatherless are such poor oppressed ones as have no friend nor helper, one kind of them put for all the rest. Delitzsch (Keil and Delitzsch) notes that the word stands prominent for emphasis, and approves the remark, given in Latin, that the word for orphan is a synecdoche taking in all who lack human protection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Psalm 10:14",
+          "quote": "Of the fatherless, i.e. of such poor oppressed ones as have no friend nor helper; one kind of them being put for all the rest.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/10.htm",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 10:14",
+          "quote": "Jahve has been and will be the Helper of the fatherless. יתום stands prominent by way of emphasis, like אותם Psa 9:13 , and Bakius rightly remarks in voce pupilli synecdoche est, complectens omnes illos, qui humanis praesidiis destituuntur.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-11-5-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3290,6 +3401,42 @@
       ]
     },
     {
+      "id": "psalm-16-10-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 16:10",
+      "strength": "commonly held",
+      "short": "“My soul”: the whole person, not one part",
+      "about": "The verse says God will not abandon “my soul” to Sheol, the realm of the dead. The soul, one part of a man, stands for the whole person: it is the speaker himself whom God will not abandon there. The next line answers to it: God will not let His Holy One see decay.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 16:10",
+        "words": "my soul",
+        "means": "the speaker himself, his whole person, of whom the soul is one part"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where my soul is the idiom for me: God will not leave the speaker himself in the grave. Fausset (Jamieson, Fausset and Brown) says soul here means self: the word that strictly means the immaterial part is used for the person, and Holy One in the parallel line corresponds to soul.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 16:10",
+          "at": "Synecdoche of the Part, p. 641",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/641/mode/1up",
+          "quote": "Psa 16:10 . -“Thou wilt not leave my soul ( i.e. , me) in Hades”: i.e. , the grave.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 16:10",
+          "quote": "soul--or, \"self.\" This use of \"soul\" for the person is frequent ... Holy One corresponds to soul, and corruption to hell. As Holy One, or David ( Act 13:36-37 ), which denotes the person, including soul and body, is used for body, of which only corruption can be predicated (compare Act 2:31 ); so, on the contrary, soul, which literally means the immaterial part, is used for the person.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-17-12-same",
       "kind": "parallelism",
       "form": "same",
@@ -3423,6 +3570,35 @@
       ]
     },
     {
+      "id": "psalm-18-18-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 18:18",
+      "strength": "some interpreters",
+      "short": "“My day of calamity”: my time of trouble",
+      "about": "The psalmist says his foes confronted him in his day of calamity. A day, one part of time, stands for a time of no set length: the words mean when he was in trouble, however long that lasted. In that time the LORD was his support.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 18:18",
+        "words": "my day of calamity",
+        "means": "the time when he was in trouble, of no set length, not one single day"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where a part of time is put for the whole time and in the day stands for a time of no set length: the words mean when I was in trouble.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 18:18",
+          "at": "Synecdoche of the Part, p. 653",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/653/mode/1up",
+          "quote": "Psa 18:18 (19). -“They prevented me in the day of my calamity”: i.e. , when I was in trouble.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-19-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -3463,6 +3639,32 @@
           "quote": "In the first verse, the Psalmist repeats one thing twice, according to his usual manner. ... The repetition which he makes in the second clause is merely an explanation of the first. David shows how it is that the heavens proclaim to us the glory of God, namely, by openly bearing testimony that they have not been put together by chance, but were wonderfully created by the supreme Architect.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-19-1-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 19:1",
+      "strength": "some interpreters",
+      "short": "“The heavens” stand for all God has made",
+      "about": "The verse names only the heavens, the noblest part of creation and the one whose excellence is plainest to see. Under that one part it takes in the whole world God made, for even the smallest corners of the earth bear some marks of His power and wisdom.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Psalm 19:1",
+        "words": "The heavens",
+        "means": "the whole created world, of which the heavens are the noblest and plainest part"
+      },
+      "evidence": "Calvin says David mentions only the heavens, but under this noblest and most conspicuous part of creation includes by synecdoche the whole world, since marks of God's power and wisdom are seen even in the smallest corners of the earth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 19:1",
+          "quote": "He only makes mention of the heavens; but, under this part of creation, which is the noblest, and the excellency of which is more conspicuous, he doubtless includes by synecdoche the whole fabric of the world. There is certainly nothing so obscure or contemptible, even in the smallest corners of the earth, in which some marks of the power and wisdom of God may not be seen",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -4006,6 +4208,35 @@
       ]
     },
     {
+      "id": "psalm-22-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 22:4",
+      "strength": "some interpreters",
+      "short": "“Our fathers”: all who trusted God before",
+      "about": "The psalmist recalls that our fathers trusted God and were delivered. One relationship is named for a wider group: the words take in all who had lived before and trusted in God, not only his own forefathers.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Psalm 22:4",
+        "words": "our fathers",
+        "means": "all who had lived before and trusted in God, not only the psalmist's own forefathers"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, where words of a narrower sense are used more widely and one relationship is put for and includes others: our fathers takes in all who had lived before them and trusted in God.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 22:4",
+          "at": "Synecdoche of the Species, p. 624",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/624/mode/1up",
+          "quote": "Psa 22:4 (5). -“Our fathers trusted in thee”: i.e. , all who had lived before them and trusted in God are included.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-22-6-meiosis",
       "kind": "figure",
       "form": "meiosis",
@@ -4058,6 +4289,35 @@
           "quote": "תּולעת is more particularly the kermes, or cochineal (vermiculus, whence color vermiculi, vermeil, vermiglio); but the point of comparison in the present instance is not the blood-red appearance, but the suffering so utterly defenceless and even ignominious.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "psalm-22-7-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 22:7",
+      "strength": "some interpreters",
+      "short": "“All who see me”: most of them, not every one",
+      "about": "The sufferer says all who see him mock him. The whole is named for the greater part: most of those who saw him scorned him, but not every single one.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Psalm 22:7",
+        "words": "All who see me",
+        "means": "the great majority of those who saw him, not every one"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, where all is put for the greater part: the words mean the great majority, since there were many who believed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 22:7",
+          "at": "Synecdoche of the Genus, p. 615",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/615/mode/1up",
+          "quote": "Psa 22:7 (8). -“All they that see me laugh me to scorn”: i.e. , the great majority; for there were many that believed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -4638,6 +4898,35 @@
           "quote": "Let me not be ashamed - That is, let me never be so forsaken by thee as to have occasion for shame that I have thus trusted in thee. ... that he might not be disappointed ... Let not mine enemies triumph over me - This explains what the psalmist meant by his prayer that he might not be \"ashamed,\" or put to shame. He prayed that he might not be vanquished by his foes",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-25-13-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 25:13",
+      "strength": "some interpreters",
+      "short": "“His soul”: the man himself",
+      "about": "The verse promises that his soul will dwell in prosperity. The soul, one part of a man, stands for the whole man: the one who fears the LORD will himself dwell in prosperity, and his descendants will inherit the land.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 25:13",
+        "words": "His soul",
+        "means": "the man himself, the one who fears the LORD, of whom the soul is one part"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where his soul is the idiom for himself: his soul, that is, he, will dwell at ease.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 25:13",
+          "at": "Synecdoche of the Part, p. 641",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/641/mode/1up",
+          "quote": "Psa 25:13 . -“His soul ( i.e. , he) shall dwell at ease.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -5669,6 +5958,50 @@
       ]
     },
     {
+      "id": "psalm-46-9-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 46:9",
+      "strength": "widely agreed",
+      "short": "Bow, spear and shields: all the weapons of war",
+      "about": "The verse names a bow, a spear and shields, but these few kinds stand for every weapon of war. When God makes wars cease throughout the earth, all the implements of war are broken or burned and made useless.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Psalm 46:9",
+        "words": "the bow",
+        "means": "with the spear and the shields, every implement of war, of which these are a few kinds"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species: if all wars are to cease, all kinds of implements of war are included in the few kinds named. Adam Clarke explains the breaking of the bow as making all the implements of war useless, and Franz Delitzsch (Keil and Delitzsch) says the LORD breaks or burns all the implements of war.",
+      "limit": "Where the BSB reads shields, older English versions read chariot.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 46:9",
+          "at": "Synecdoche of the Species, p. 626",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/626/mode/1up",
+          "quote": "“He maketh wars to cease unto the end of the earth: he breaketh the bow, and cutteth the spear in sunder; he burneth the chariot in the fire”: i.e., if all wars are to cease, all kinds of implements of war must be included and represented in the few species named.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 46:9",
+          "quote": "He breaketh the bow - He has rendered useless all the implements of war; and so profound and secure is the general tranquillity, that the bow may be safely broken, the spear snapped asunder, and the chariot burnt in the fire.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 46:8-11",
+          "quote": "Unto the ends of the earth will Jahve make an end of waging war; and since He has no pleasure in war in general, much less in war waged against His own people, all the implements of war He in part breaks to pieces and in part consigns to the flames",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-49-3-same",
       "kind": "parallelism",
       "form": "same",
@@ -6566,6 +6899,35 @@
       ]
     },
     {
+      "id": "psalm-66-12-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 66:12",
+      "strength": "some interpreters",
+      "short": "“Over our heads”: over the people themselves",
+      "about": "The psalm says, “You let men ride over our heads.” The head, one part of a person, is put for the whole: God let men ride over the people themselves. They went through fire and water, yet God brought them into abundance.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 66:12",
+        "words": "over our heads",
+        "means": "over us: the head, one part of the body, stands for the people themselves"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where the head is put for the man himself: men riding over our heads means riding over us.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 66:12",
+          "at": "Synecdoche of the Part, p. 645",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/645/mode/1up",
+          "quote": "“Thou hast caused men to ride over our heads”: i.e., over us.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-68-20-same",
       "kind": "parallelism",
       "form": "same",
@@ -6896,6 +7258,33 @@
       ]
     },
     {
+      "id": "psalm-72-3-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 72:3",
+      "strength": "some interpreters",
+      "short": "“The mountains” and “the hills”: the whole land",
+      "about": "The prayer asks that the mountains and the hills bring peace and righteousness. The mountains and hills, the high points of the land seen from far off, stand for the whole land: the wish is that peace will be everywhere in it, like fruit ripening on every mountain and hill.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Psalm 72:3",
+        "words": "the mountains",
+        "means": "with the hills, the whole land, whose high points they are"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the mountains and hills describe synecdochically the whole land, of which they are the high points visible from afar, and takes the wish to be that peace may be the fruit that ripens on every mountain and hill.",
+      "limit": "The mountains and hills here have also been read in other ways; the note gives one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 72:1-4",
+          "quote": "Mountains and hills describe synecdochically the whole land of which they are the high points visible afar off. ... may שׁלום be the fruit which ripens upon every mountain and hill; universal prosperity satisfied and contented within itself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-72-4-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -7009,6 +7398,46 @@
       ]
     },
     {
+      "id": "psalm-72-15-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 72:15",
+      "strength": "commonly held",
+      "short": "“Gold from Sheba”: every gift brought to the king",
+      "about": "The prayer names gold from Sheba, the chief of gifts, but it stands for every kind of gift. The wish is that the king will be brought the things people value most, like the tribute and gifts of the kings in verse 10.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Psalm 72:15",
+        "words": "gold from Sheba",
+        "means": "all kinds of gifts, of which gold is the chief"
+      },
+      "refs": [
+        "Psalm 72:10"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species, where gold is put for gifts: the principal gift is put for all other kinds. Albert Barnes (Barnes' Notes) takes the gold of Sheba as one of the gifts of verse 10 and says the meaning is that those he redeems will bring the most valued things of the earth, or will consecrate to him all that they are and possess.",
+      "limit": "The verse does not name who gives the gold, and the note does not decide it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 72:15",
+          "at": "Synecdoche of the Species, p. 626",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/626/mode/1up",
+          "quote": "“To him shall be given of the gold of Sheba.” Here, the principal gift is put for all other kinds of gifts.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 72:15",
+          "quote": "Of the gold of Sheba - One of the gifts referred to in Psa 72:10 , as coming from Sheba. ... The meaning is, that those who are redeemed by him - who owe so much to him for protecting and saving them - will bring the most valued things of the earth, or will consecrate to him all that they are, and all that they possess.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-73-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -7058,6 +7487,36 @@
           "quote": "Set their mouth against the heavens - They blaspheme God, ridicule religion, mock at Providence, and laugh at a future state.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-73-14-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 73:14",
+      "strength": "some interpreters",
+      "short": "“Every morning” stands for all the time",
+      "about": "The psalmist says he is afflicted all day long and punished every morning. One part of the day, the morning, is put for the whole of time: his chastening went on continually.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Psalm 73:14",
+        "words": "every morning",
+        "means": "continually, at all times, not only at the start of each day"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where a part of time is put for the whole time and the morning stands for a longer or continuous time: here it means continually.",
+      "limit": "Others read the words more plainly, of trouble that came anew with each new day.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 73:14",
+          "at": "Synecdoche of the Part, p. 655",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/655/mode/1up",
+          "quote": "“All the day long have I been plagued and chastened every morning”: i.e., continually.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -7634,6 +8093,104 @@
       ]
     },
     {
+      "id": "psalm-80-1-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 80:1",
+      "refs": [
+        "Psalm 80:8"
+      ],
+      "strength": "widely agreed",
+      "short": "“Joseph” stands for the people of Israel",
+      "about": "The psalm calls on the Shepherd of Israel, who leads Joseph like a flock. One son of Jacob is named for the people: the flock God led is the tribes of Israel. Joseph may be named because he stood out in their history, above all in Egypt, where the vine of verse 8 came from.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 80:1",
+        "words": "Joseph",
+        "means": "the people of Israel, the tribes God led like a flock, named after one son of Jacob"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part: Joseph is put for all Israel. Albert Barnes says the name is used poetically for the whole people, Joseph being so prominent in their history and in Egypt; Adam Clarke says Israel and Joseph mean all the tribes; A. R. Fausset (Jamieson, Fausset and Brown) takes Joseph for Ephraim, for Israel, relating the psalm to the ten tribes.",
+      "limit": "The writers differ on how far the name reaches: some take it of the whole nation, others of the ten northern tribes, led by Ephraim, Joseph's son.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 80:1",
+          "at": "Synecdoche of the Part, p. 649",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/649/mode/1up",
+          "quote": "“Joseph” (whose son Ephraim was) is put for all Israel.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 80:1",
+          "quote": "The name Joseph seems here to be used poetically to represent the whole people of Israel, as he was a man so prominent in their history, and especially as Egypt is mentioned as the country from which the vine had been transplanted - a country where Joseph had acted so important a part",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 80:1",
+          "quote": "Leadest Joseph - Israel and Joseph mean here the whole of the Jewish tribes",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 80:1",
+          "quote": "This Psalm probably relates to the captivity of the ten tribes, as the former to that of Judah. ... Joseph--for Ephraim ( Ch1 7:20-29 ; Psa 78:67 ; Rev 7:8 ), for Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-80-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 80:2",
+      "strength": "widely agreed",
+      "short": "Three tribes named for all the tribes of Israel",
+      "about": "God is asked to shine forth before Ephraim, Benjamin, and Manasseh, and to come and save. The three tribes stand for all Israel. On one reading each also takes in others: Ephraim the ten northern tribes, Benjamin the tribe of Judah, and Manasseh the two and a half tribes beyond the Jordan.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 80:2",
+        "words": "Ephraim, Benjamin, and Manasseh",
+        "means": "the whole nation, all the tribes of Israel"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part: Ephraim includes the ten tribes, Benjamin includes Judah, and Manasseh the two and a half tribes. Albert Barnes takes the three names as representatives of the whole nation; Matthew Henry explains the words as in the sight of all the tribes of Israel.",
+      "limit": "These three tribes may be the ones named because they went together in the march through the wilderness, following next after the tabernacle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 80:2",
+          "at": "Synecdoche of the Part, p. 649",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/649/mode/1up",
+          "quote": "“Ephraim” ... includes the ten tribes, while “Benjamin” includes Judah; and “Manasseh” includes the two-and-a-half tribes.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 80:2",
+          "quote": "Benjamin is mentioned because, in the encampment and march through the wilderness, these three tribes always went together, as the descendants of the same mother. ... I regard the psalm, therefore, as referring to the entire Hebrew people, and the names of these three tribes as representatives of the whole nation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 80:1-7",
+          "quote": "Lord, do this before Ephraim, Benjamin, and Manasseh,\" that is, \"In the sight of all the tribes of Israel; let them see it to their satisfaction.\" Perhaps these three tribes are named because they were the tribes which formed that squadron of the camp of Israel that in their march through the wilderness followed next after the tabernacle",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-80-3-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -8012,6 +8569,50 @@
       ]
     },
     {
+      "id": "psalm-87-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 87:2",
+      "strength": "widely agreed",
+      "short": "“The gates of Zion”: the city itself",
+      "about": "The LORD loves the gates of Zion more than all the dwellings of Jacob. The gates, one part of the city, are named for the whole city whose circuit they bound: it is Zion itself that the LORD loves above them all.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Psalm 87:2",
+        "words": "the gates of Zion",
+        "means": "the city of Zion as a whole, named by the gates that bound its circuit"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where the gate is put for the whole city. A. R. Fausset (Jamieson, Fausset and Brown) says the gates stand for the enclosures, or city, to which they opened; Franz Delitzsch (Keil and Delitzsch) says the gates are named as a way of saying Zion, since they bound the circuit of the city.",
+      "limit": "Some take the gates more plainly, as the place where crowds pressed into the city to worship at the feasts.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 87:2",
+          "at": "Synecdoche of the Part, p. 650",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/650/mode/1up",
+          "quote": "“The Lord loveth the gates (i.e., the city) of Zion more than all the dwellings of Jacob.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 87:2",
+          "quote": "gates--for the enclosures, or city to which they opened ( Psa 9:14 ; Psa 122:2 ; compare Psa 132:13-14 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 87:1-4",
+          "quote": "These gates are named as a periphrasis for Zion, because they bound the circuit of the city, and any one who loves a city delights to go frequently through its gates",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-89-4-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -8332,6 +8933,125 @@
       ]
     },
     {
+      "id": "psalm-101-8-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 101:8",
+      "strength": "some interpreters",
+      "short": "“Every morning”: continually, not once a day",
+      "about": "The king vows that every morning he will remove all the wicked of the land. The morning is put for continuous time: the vow is not of a set hour at the start of each day, but of removing them continually, so that evildoers are cut off from the city of the LORD.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Psalm 101:8",
+        "words": "Every morning",
+        "means": "continually, at all times, not only at daybreak"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where a part of time is put for the whole: the morning here means neither early nor each morning only, but continually.",
+      "limit": "Others read it more plainly, of the king's first work at the start of each day.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 101:8",
+          "at": "Synecdoche of the Part, p. 655",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/655/mode/1up",
+          "quote": "“At morn I will destroy the wicked of the land.” Not “early,” as in A.V. ... nor, “morning by morning,” as in R.V. ... It means more than that. It means continually",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-102-5-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 102:5",
+      "strength": "some interpreters",
+      "short": "“My flesh” here means the skin",
+      "about": "Worn down by loud groaning, the psalmist says his flesh clings to his bones. Flesh, the whole, is put for one part of it, the skin: it is his skin that clings to his bones.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole",
+        "ref": "Psalm 102:5",
+        "words": "my flesh",
+        "means": "my skin, one part of the flesh, clinging to the bones"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Whole, where the whole is put for one of its parts: flesh is put for skin, the word the Authorized Version uses here.",
+      "limit": "Some take the word in its usual sense, of flesh so wasted that the bones stand out; others hold that the Hebrew word itself can mean the skin.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 102:5",
+          "at": "Synecdoche of the Whole, p. 637",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/637/mode/1up",
+          "quote": "“My bones cleave to my flesh,” i.e., “my skin,” as in A.V.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-102-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 102:11",
+      "strength": "some interpreters",
+      "short": "“My days” stands for his whole life",
+      "about": "The psalmist says his days are like lengthening shadows. Days, a part of time, are put for the whole time: by his days he means his life itself.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Psalm 102:11",
+        "words": "My days",
+        "means": "his life itself, the days standing for the whole of it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where a part of time is put for the whole time, and explains my days as my life.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 102:11",
+          "at": "Synecdoche of the Part, p. 654",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/654/mode/1up",
+          "quote": "“My days are like a shadow that declineth”: i.e., my life.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psalm-102-14-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 102:14",
+      "strength": "some interpreters",
+      "short": "“Her stones” can stand for Zion's buildings",
+      "about": "The LORD's servants delight in Zion's stones. The stones, a part of the city, can be read as put for the whole: Zion's buildings, restored.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of a thing for the whole",
+        "ref": "Psalm 102:14",
+        "words": "her stones",
+        "means": "Zion's restored buildings, the stones standing for the whole of them"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where a part of a thing is put for the whole of the thing, and says stones is put here for the restored buildings.",
+      "limit": "The verse itself names only her stones and her dust; that the stones mean the restored buildings is one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 102:14",
+          "at": "Synecdoche of the Part, p. 650",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/650/mode/1up",
+          "quote": "Stones is put for the restored buildings ... “Thy servants take pleasure in her stones.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-103-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -8647,6 +9367,35 @@
       ]
     },
     {
+      "id": "psalm-103-15-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 103:15",
+      "strength": "some interpreters",
+      "short": "“His days” stands for man himself, his life",
+      "about": "The verse says man's days are like grass. His days, a part of time, are put for the whole: they mean man himself, or his life.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Psalm 103:15",
+        "words": "his days",
+        "means": "man himself, or his whole life"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where a part of time is put for the whole time, and explains his days as he himself, or his life.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 103:15",
+          "at": "Synecdoche of the Part, p. 654",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/654/mode/1up",
+          "quote": "“As for man, his days are as grass”: i.e., he himself, or his life.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-104-1-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -8896,6 +9645,35 @@
           "quote": "The Psalm begins and ends with Hallelujah.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-106-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 106:6",
+      "strength": "some interpreters",
+      "short": "“Our fathers”: all who went before them",
+      "about": "The people confess that they have sinned like their fathers. One relationship is put for others: their fathers take in all who have gone before them, all their forebears.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: one relationship put for others",
+        "ref": "Psalm 106:6",
+        "words": "our fathers",
+        "means": "all who have gone before them, not their own fathers alone"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species, where one relationship is put for and includes others, and explains our fathers as all who have gone before.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 106:6",
+          "at": "Synecdoche of the Species, p. 624",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/624/mode/1up",
+          "quote": "“We have sinned with our fathers”: i.e., with all who have gone before.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -9308,6 +10086,35 @@
       ]
     },
     {
+      "id": "psalm-112-5-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 112:5",
+      "strength": "some interpreters",
+      "short": "Lending stands for every kind of mercy",
+      "about": "The good man is generous and lends freely. Lending is one kind of the favour he shows, and it may be named as an example that stands for all kinds of merciful works.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: one example put for all kinds",
+        "ref": "Psalm 112:5",
+        "words": "lends freely",
+        "means": "all kinds of merciful works, of which lending is one example"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species, where one example or specimen is put for all kinds of similar things, and says lending, one kind of favour a good man shows, is given as an example of all kinds of merciful works.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 112:5",
+          "at": "Synecdoche of the Species, p. 634",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/634/mode/1up",
+          "quote": "“Lending” is put as one kind of favour which a good man sheweth. The most rare is given as an example of all kinds of merciful works.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-113-1-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -9542,6 +10349,35 @@
       ]
     },
     {
+      "id": "psalm-118-10-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 118:10",
+      "strength": "some interpreters",
+      "short": "“All the nations”: a great many of them",
+      "about": "The psalmist says all the nations surrounded him. All is put for the greater part: the words mean a great many nations, not every nation on earth.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: all put for the greater part",
+        "ref": "Psalm 118:10",
+        "words": "All the nations",
+        "means": "a great many nations, the greater part and not every one"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, where all is put for the greater part, and explains all nations here as a great many.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 118:10",
+          "at": "Synecdoche of the Genus, p. 615",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/615/mode/1up",
+          "quote": "“All nations compassed me about”: i.e., a great many.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-118-14-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -9639,6 +10475,35 @@
           "quote": "which according to the twenty-two letters of the alphabet fall into twenty-two groups ... for each group contains eight verses (distichs), each of which begins with the same consecutive letter (8 x 22 = 176). ... this is sufficient to show that the Psalm is not wanting in coherence and progressive movement",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "psalm-119-165-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 119:165",
+      "strength": "some interpreters",
+      "short": "“Abundant peace”: every blessing",
+      "about": "Those who love the LORD's law are given abundant peace, and nothing makes them stumble. Peace, one kind of good, can be read as standing for all kinds of earthly good: every blessing belongs to those who love His law.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Psalm 119:165",
+        "words": "Abundant peace",
+        "means": "every blessing, peace being named for all kinds of earthly good"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species, where peace is used for plenty, and happiness, and all kinds of earthly good and blessing, and he glosses the great peace here as every blessing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 119:165",
+          "at": "Synecdoche of the Species, p. 627",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/627/mode/1up",
+          "quote": "Peace is used for plenty, and happiness; and of all kinds of earthly good and blessing ... “Great peace (i.e., every blessing) have they which love thy law.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -9867,6 +10732,32 @@
           "quote": "By the word house he means not only a building ... but he comprehends the whole domestic order and government of a family, even as a little after by the word city he denotes ... the general state of the whole commonwealth. ... whatever labor, foresight, and skill men may employ in maintaining a family, or in preserving a city, will be to no purpose unless God grant from heaven a prosperous issue",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-127-1-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 127:1",
+      "strength": "some interpreters",
+      "short": "Builders and watchmen: all human labor and care",
+      "about": "Unless the LORD builds the house and protects the city, its builders and watchmen work in vain. The builders may stand for all who labor to keep up a family, and the watchmen for all who guard a city, magistrates and judges too: all their labor, foresight and skill comes to nothing without Him.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Psalm 127:1",
+        "words": "its watchmen",
+        "means": "all who keep a city, its magistrates and judges as well as its watch, as the builders stand for all who labor to keep a family"
+      },
+      "evidence": "Calvin names a synecdoche in the words builder and keeper: they stand in general for whatever labor, foresight and skill men use to maintain a family or preserve a city, and the keepers include all magistrates and judges, not only those set to keep watch.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 127:1",
+          "quote": "There is likewise a synecdoche in the words builder and keeper; for he intends to say in general that whatever labor, foresight, and skill men may employ in maintaining a family, or in preserving a city, will be to no purpose ... by the word keepers is to be understood not only those who are appointed to keep watch, but all magistrates and judges.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -10230,6 +11121,56 @@
           "quote": "a The idols of the heathen. b Their fabrication. c Mouths without speech. d Eyes without sight. d Ears without hearing. c Mouths without breath. b The fabricators. a The idolatrous heathen.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "psalm-139-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Psalm 139:2",
+      "strength": "widely agreed",
+      "short": "“When I sit and when I rise”: all his daily life",
+      "about": "David says the LORD knows when he sits and when he rises. These two ordinary acts stand for all of life that comes between them, every posture, movement and occupation. The point is that God knows the whole of his life, not two moments of it.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Psalm 139:2",
+        "words": "when I sit and when I rise",
+        "means": "all the ordinary acts of life that come between sitting down and rising up"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species: sitting down and rising up are used for all the ordinary acts of life between them. Albert Barnes reads it of life's various circumstances, every posture, movement and occupation. Franz Delitzsch calls sitting, rising, walking and lying the sum of human states. John Calvin says the particulars show his whole life was known to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 139:2",
+          "at": "Synecdoche of the Species, p. 633",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/633/mode/1up",
+          "quote": "To Sit Down and Rise Up is used for all the ordinary acts of life which come between them ... “Thou knowest my downsitting and mine uprising.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 139:2",
+          "quote": "Thou knowest my downsitting ... - In the various circumstances of life, thou knowest me. Thou knowest me in one place as well as in another. ... In every posture, in every movement, in every occupation, thou hast a full knowledge of me.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 139:2-3",
+          "quote": "The \"me\" is then expanded: sitting down, rising up, walking and lying, are the sum of human conditions or states.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Psalm 139:2-3",
+          "quote": "He then insists upon particulars, to show that his whole life was known to God, who watched him in all his motions — when he slept, when he arose, or when he walked abroad.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

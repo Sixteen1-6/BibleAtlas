@@ -182,6 +182,114 @@
       ]
     },
     {
+      "id": "genesis-1-31-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 1:31",
+      "strength": "some interpreters",
+      "short": "“Evening” and “morning”: the whole sixth day",
+      "about": "The sixth day closes as each of the six days does: “there was evening, and there was morning.” The evening and the morning, two parts of the day, are named for the whole of it, a full day and night.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Genesis 1:31",
+        "words": "there was evening, and there was morning",
+        "means": "the full day, the whole of a day and night, named by two of its parts"
+      },
+      "evidence": "E. W. Bullinger lists the verse, with Genesis 1:5, 8, 13, 19 and 23, under Synecdoche of the Part, a part of time put for the whole, where evening and morning are put for the full day, the whole of a day and night.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 1:31",
+          "at": "Synecdoche of the Part, p. 656",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/656/mode/1up",
+          "quote": "Evening and Morning are put for the full day; or, the whole of a day and night ... Gen 1:31.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-2-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 2:4",
+      "strength": "widely agreed",
+      "short": "“In the day”: the time of creation, not one day",
+      "about": "Here “in the day that the LORD God made them” does not mean one single day. A day, a part of time, is put for the time in which God made the heavens and the earth, so the words mean when He made them. The six days of creation may be spoken of here together as one day.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Genesis 2:4",
+        "words": "in the day",
+        "means": "when: the time in which God made the heavens and the earth, not strictly one single day"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where in the day is put for an indefinite time and answers to when. R. Payne Smith (Ellicott's Commentary) says the six days of creation are here described as one day. Matthew Poole says the day is not strictly so called but taken largely for the time.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 2:4",
+          "at": "Synecdoche of the Part, p. 652",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/652/mode/1up",
+          "quote": "In the Day is put for an indefinite time ... Here “in the day” in the second line answers to “when” in the first line.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Genesis 2:4",
+          "quote": "In the day. — Viewed in its several stages, and with reference to the weekly rest, there were six days of creation, which are here described as one day, because they were but divisions in one continuous act.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 2:4",
+          "quote": "In the day; not strictly so called, but largely taken for the time",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/2.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-2-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 2:17",
+      "strength": "some interpreters",
+      "short": "“In the day that you eat”: when you eat",
+      "about": "God warns, “in the day that you eat of it, you will surely die.” Here “in the day” can mean simply when, or after: a day, a part of time, is put for an indefinite time, so the words need not name one set day.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a part of time for the whole",
+        "ref": "Genesis 2:17",
+        "words": "in the day",
+        "means": "simply when, or after, you eat of it: an indefinite time, not one set day"
+      },
+      "original": {
+        "note": "In Hebrew “in the day” is be-yom, the word for day with a preposition. Followed by a verb, as here, it works as a word of time and means when.",
+        "strong": [
+          "H3117"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where in the day is put for an indefinite time: with the verb that follows, it means simply when, or after then, or after that.",
+      "limit": "The note does not settle in what sense the man died when he ate. It claims only that “in the day” here can mean simply when, or after, he ate.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 2:17",
+          "at": "Synecdoche of the Part, p. 652",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/652/mode/1up",
+          "quote": "In the Day is put for an indefinite time ... “In the day that thou eatest thereof thou shalt surely die.” ... A noun with the preposition followed by the verb in the infinitive, as here, becomes an adverb of time, and means simply when, or after then, or after that.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-3-7-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -231,6 +339,76 @@
           "quote": "They knew that they were naked. They knew it before, when it was their glory, but now they know it with grief and shame,",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/3.htm",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-3-15-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 3:15",
+      "strength": "commonly held",
+      "short": "“Her seed”: one Offspring above all, Christ",
+      "about": "“Her seed” uses the common word for offspring, yet here it is used above all of one Person, Christ. Every man is the seed of some woman, but Christ is the seed in a way no other is.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: a common name for a proper one",
+        "ref": "Genesis 3:15",
+        "words": "her seed",
+        "means": "Christ: a word common to all offspring is used of the one Offspring above all"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, a common name put for a proper one: all others are seed of some woman, but Christ is the seed. Matthew Poole takes her seed first and principally of Christ, called the seed by way of eminence, and secondly of all the members of Christ.",
+      "limit": "The seed may also be read, in a second sense, of all who belong to Christ. The note claims only that the word is used of Christ above all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 3:15",
+          "at": "Synecdoche of the Genus, p. 622",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/622/mode/1up",
+          "quote": "A Common Name is sometimes put for a proper one ... All others are seed of some woman, but Christ is the seed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 3:15",
+          "quote": "And her seed, her offspring; first and principally, the Lord Christ, who with respect to this text and promise is called, by way of eminency, the seed ... Secondly, and by way of participation, all the members of Christ",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/3.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-3-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 3:17",
+      "strength": "commonly held",
+      "short": "“You will eat of it”: the ground for its crops",
+      "about": "God tells Adam, “through toil you will eat of it,” that is, of the cursed ground. The ground is put for what it yields: Adam would eat the fruit of the ground, won from it by hard work.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 3:17",
+        "words": "you will eat of it",
+        "means": "the ground's produce: the ground is named for the food it yields"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the ground is put by synecdoche for its produce, as in Isaiah 1:7. John Calvin says that by eating of the earth Moses means eating of the fruits that come from it.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 3:17-19",
+          "quote": "in sorrow shalt thou eat it (the ground by synecdoche for its produce, as in Isa 1:7) all the days of thy life",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 3:17",
+          "quote": "Again, by ‘eating of the earth,’ Moses means ‘eating of the fruits’ which proceed from it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -332,6 +510,49 @@
           "quote": "a End. “Till thou return unto the ground.” b Origin. “For out of it was thou taken.” b Origin. “For dust thou art.” a End. “And unto dust shalt thou return.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "genesis-3-20-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 3:20",
+      "strength": "widely agreed",
+      "short": "“All the living” stands for all people after Eve",
+      "about": "Adam names his wife Eve, a name linked to life, because she would be the mother of “all the living.” The wide phrase is used here in a narrower sense: all the people who would live after her on the earth.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Genesis 3:20",
+        "words": "all the living",
+        "means": "all the people who would live after her on the earth"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where the living are put for men: all living beings, or all people who should live hereafter. Matthew Poole explains it as the mother of all living men and women who would come after her on the earth. Adam Clarke says she was to be the mother of all human beings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 3:20",
+          "at": "Synecdoche of the Genus, p. 622",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/622/mode/1up",
+          "quote": "The Living are put for men ... “And Adam called his wife’s name Eve; because she was the mother of all living”: i.e. , of all living beings, or of all people who should live hereafter.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 3:20",
+          "quote": "she was both continued in life herself, and was made the mother of all living men and women that should be after her upon the earth",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/3.htm",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Genesis 3:20",
+          "quote": "Therefore Adam called his wife's name Life, because she was to be the mother of all human beings, and because she was to be the mother of Him who was to give life to a world dead in trespasses, and dead in sins",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1048,6 +1269,119 @@
       ]
     },
     {
+      "id": "genesis-4-26-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 4:26",
+      "strength": "widely agreed",
+      "short": "Calling on the LORD stands for all His worship",
+      "about": "In the days of Enosh “men began to call upon the name of the LORD.” Calling on Him, one part of worship, is put for the whole: men began to worship the LORD. That part may be named because it is the chief part of worship.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Genesis 4:26",
+        "words": "call upon the name of the LORD",
+        "means": "the whole worship of the LORD, named by one part of it, calling on Him"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where to call upon the Lord is used of divine worship: to call upon means to worship. John Calvin names the figure: the verb takes in the whole worship of God, which is named by its principal part. Matthew Henry takes the words to mean that men began to worship God, even in public and solemn assemblies.",
+      "limit": "An old marginal reading has men called by the name of the LORD instead; the figure belongs to the BSB's reading, men calling on Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 4:26",
+          "at": "Synecdoche of the Species, p. 631",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/631/mode/1up",
+          "quote": "“Then began men to call upon ( i.e. , to worship) the name of the Lord”: i.e. , Jehovah.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 4:26",
+          "quote": "In the verb ‘to call upon,’ there is a synecdochee , for it embraces generally the whole worship of God. But religion is here properly designated by that which forms its principal part.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 4:25-26",
+          "quote": "Doubtless God's name was called upon before, but now, 1. The worshippers of God began to stir up themselves to do more in religion than they had done; perhaps not more than had been done at first, but more than had been done of late, since the defection of Cain. Now men began to worship God, not only in their closets and families, but in public and solemn assemblies.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-5-29-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 5:29",
+      "strength": "some interpreters",
+      "short": "“Toil of our hands” stands for life under the curse",
+      "about": "Naming Noah, Lamech hopes for comfort in “the labor and toil of our hands.” He names one hardship, work on cursed ground, but it can stand for more: the whole hard and troubled life that came on mankind with the curse.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 5:29",
+        "words": "toil of our hands",
+        "means": "the whole miserable state of mankind under the curse, of which hard work is one part"
+      },
+      "evidence": "John Calvin names the figure in the expression, the toil of our hands: under one kind of toil Lamech takes in the whole miserable state into which mankind had fallen, the hard, sad and anxious life laid on Adam.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 5:29",
+          "quote": "Therefore in the expression, the toil of our hands, there is the figure synecdochee ; because under one kind of toil he comprises the whole miserable state into which mankind had fallen. For they undoubtedly remembered what Moses has related above, concerning the labourious, sad, and anxious life to which Adam had been doomed",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-6-8-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 6:8",
+      "strength": "widely agreed",
+      "short": "“Found favor” means Noah received it from the LORD",
+      "about": "Noah “found favor in the eyes of the LORD.” Finding is put for receiving or obtaining: the LORD was gracious to Noah and showed him favor.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Genesis 6:8",
+        "words": "found favor",
+        "means": "received favor from the LORD, who was gracious to him"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where to find is used for to receive: Noah received grace from the Lord. Matthew Poole explains the finding as obtaining mercy and favour. John Calvin calls it a Hebrew phrase meaning that God was gracious to Noah, and warns against reading it as favor sought out by one's own merits.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 6:8",
+          "at": "Synecdoche of the Species, p. 630",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/630/mode/1up",
+          "quote": "“Noah found grace in the eyes of the Lord”: i.e. , received grace from the Lord.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 6:8",
+          "quote": "i.e. Obtained mercy and favour; which is noted to show that Noah was so far guilty of the common corruption of human nature, that he needed God’s grace and mercy to pardon and preserve him from the common destruction.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/6.htm",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 6:8",
+          "quote": "This is a Hebrew phrase, which signifies that God was propitious to him, and favored him. ... Which phrase requires to be noticed, because certain unlearned men infer with futile subtlety, that if men find grace in God’s sight, it is because they seek it by their own industry and merits.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-6-11-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1090,6 +1424,50 @@
           "quote": "The earth Put for its inhabitants; was corrupt before God",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-8-13-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 8:13",
+      "strength": "widely agreed",
+      "short": "“The covering” stands for only part of it",
+      "about": "Noah “removed the covering from the ark.” The whole covering is named, but it is taken to mean only a part of it, perhaps no more than Noah needed to look out and see that the ground was dry.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole",
+        "ref": "Genesis 8:13",
+        "words": "the covering",
+        "means": "only a part of the ark's covering, not the whole of it"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where the whole is put for one of its parts: not the whole roof, but the cover of the opening made in it. Matthew Henry says not the whole covering, but as much as gave Noah a view of the earth. Robert Jamieson (Jamieson, Fausset and Brown) says probably only as much as gave him a view of the earth around.",
+      "limit": "The writers differ on which part is meant: the cover of an opening made in the roof, or as much of the covering as let Noah see out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 8:13",
+          "at": "Synecdoche of the Whole, p. 637",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/637/mode/1up",
+          "quote": "“And Noah removed the covering of the ark,” i.e. , not the whole roof, but the covering of the aperture which was made in it as a part of it: see 6:16.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 8:13-14",
+          "quote": "He removed the covering of the ark, not the whole covering, but so much as would suffice to give him a prospect of the earth about it; and a most comfortable prospect he had.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 8:13",
+          "quote": "Noah removed the covering of the ark--probably only as much of it as would afford him a prospect of the earth around.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1313,6 +1691,32 @@
       ]
     },
     {
+      "id": "genesis-12-8-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 12:8",
+      "strength": "some interpreters",
+      "short": "Calling on the LORD stands for all Abram's worship",
+      "about": "At his altar east of Bethel, Abram “called on the name of the LORD.” Calling on God, in prayer and praise, is one part of worship put for the whole of it. That part may be named because God values no duty of worship more than calling on His name.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 12:8",
+        "words": "called on the name of the LORD",
+        "means": "the whole worship of God, named by one part of it: calling on Him in prayer and praise"
+      },
+      "evidence": "John Calvin, in his remark on verse 7, where he takes up Abram's calling on the name of the LORD, reads it as both prayer and praise and says the expression describes the whole worship of God by synecdoche, as he said on chapter 4, since God counts no sacrifice more acceptable than calling on His name.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 12:7-8",
+          "quote": "either to pray to God, or to celebrate his name with praises. ... I willingly include both. We have before said, in the fourth chapter ... that the whole worship of God was not improperly described, by the figure synecdoche, under this particular expression; because God esteems no duty of piety more highly, and accounts no sacrifice more acceptable, than the invocation of his name",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-13-5-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1472,6 +1876,35 @@
       ]
     },
     {
+      "id": "genesis-17-13-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 17:13",
+      "strength": "some interpreters",
+      "short": "“In your flesh” stands for the whole body",
+      "about": "God says, “My covenant in your flesh will be an everlasting covenant.” The flesh, one part of a man, is put for the whole: the covenant was to be borne in each man's own body, on his own person.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Genesis 17:13",
+        "words": "in your flesh",
+        "means": "in their own bodies, on their own persons"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech where the flesh, a part of man, is put for the whole: in your body, on your person.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 17:13",
+          "at": "Synecdoche of the Part, p. 642",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/642/mode/1up",
+          "quote": "“My covenant shall be in your flesh”: i.e. , in your body, on your person.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-18-18-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1509,6 +1942,32 @@
           "quote": "He is to become a great nation; and not only so, but in the Messiah, who is to come from his loins, All nations of the earth shall be blessed.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-18-19-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 18:19",
+      "strength": "some interpreters",
+      "short": "“What is right and just”: the whole way of the LORD",
+      "about": "Abraham is to command his children and household to keep the way of the LORD by doing what is right and just. Duties toward other people are named, but they stand for the whole godly life God asks for, since living uprightly with others gives evidence of devotion to God.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 18:19",
+        "words": "what is right and just",
+        "means": "the whole godly life the way of the LORD asks for, named by its duties toward one's neighbor"
+      },
+      "evidence": "John Calvin says the words to do justice and judgment briefly show the nature of the way of the Lord: by the figure synecdoche, duties of the Second Table show what God chiefly requires. It is not unusual, he says, for Scripture to describe a pious and holy life by those duties, since those who live uprightly with their neighbors give evidence of their piety.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 18:19",
+          "quote": "to do justice and judgment, he briefly shows the nature of the way of the Lord ... from the duties of the Second Table, he briefly shows, by the figure synecdoche , what God chiefly requires of us. And it is not unusual in Scripture, to seek a description of a pious and holy life, from the Second Table ... they who live uprightly and innocently with their neighbors, give evidence of their piety",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1695,6 +2154,35 @@
       ]
     },
     {
+      "id": "genesis-19-29-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 19:29",
+      "strength": "some interpreters",
+      "short": "“The cities where he had lived”: Sodom",
+      "about": "Lot is said to have lived in the cities God overthrew, though his home was Sodom. The cities, the whole, may be named for the one city where he lived. Naming them all may make his rescue the more striking: God brought him out when the cities were destroyed.",
+      "refs": [
+        "Genesis 14:12"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 19:29",
+        "words": "the cities where he had lived",
+        "means": "Sodom, the one city of them where Lot lived"
+      },
+      "evidence": "Calvin names the figure synecdoche here, the whole put for a part: Lot is said to have lived in those cities, and the wording is used on purpose to make the miracle the more illustrious, since only by God's singular providence did one man escape when the cities were destroyed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 19:29",
+          "quote": "In saying that Lot dwelt in those cities, the figure synecdoche , which puts the whole for a part, is used, but it is expressly employed to make the miracle more illustrious; because it happened, only by the singular providence of God, that when five cities were destroyed a single person should escape.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-20-3-aposiopesis",
       "kind": "figure",
       "form": "aposiopesis",
@@ -1786,6 +2274,32 @@
       ]
     },
     {
+      "id": "genesis-21-33-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 21:33",
+      "strength": "some interpreters",
+      "short": "“Called upon the name of the LORD”: all his worship",
+      "about": "At Beersheba Abraham called upon the name of the LORD. Calling on God, one part of worship, may be named here for the whole of it: Abraham may have set up anew the solemn worship of God there, to show his thanks.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 21:33",
+        "words": "called upon the name of the LORD",
+        "means": "the whole solemn worship of God, named by one part of it, calling on Him"
+      },
+      "evidence": "Calvin names the figure synecdoche: Moses gives the worship of God the name of invocation. He reads the words as Abraham instituting anew the solemn worship of God, to testify his gratitude.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 21:33",
+          "quote": "The assertion, that he called on the name of the Lord, I thus interpret; he instituted anew the solemn worship of God, in order to testify his gratitude. ... The reason why Moses, by the figure synecdoche , gives to the worship of God the name of invocation , I have elsewhere explained.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-22-14-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1839,6 +2353,42 @@
           "quote": "this is still used as a proverb. In the mount of the Lord, i.e. in greatest extremities and distresses, as we say, at the pit’s brink, it shall be seen, or, the Lord shall be seen or manifested. ... yet they may have a further respect ... where the temple was built, and the Lord Christ was manifested in the flesh.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/22.htm",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "genesis-22-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 22:17",
+      "strength": "commonly held",
+      "short": "“The gates of their enemies”: their cities",
+      "about": "Abraham's descendants are promised the gates of their enemies. The gate, one part of a city, stands for the whole city, so the promise is that they will conquer their enemies and take their cities.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Genesis 22:17",
+        "words": "the gates of their enemies",
+        "means": "the enemies' cities; to possess the gates is to conquer the enemies and take their cities"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where the gate is put for the whole city: the gate of his enemies means their cities, as within thy gates means within thy cities. Keil (Keil and Delitzsch) explains the promise as the conquest of the enemy and the capture of his cities.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 22:17",
+          "at": "Synecdoche of the Part, p. 650",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/650/mode/1up",
+          "quote": "“Thy seed shall possess the gate (i.e., the cities) of his enemies.” The phrase “within thy gates” means within thy cities.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 22:15-19",
+          "quote": "And this seed is also promised the possession of the gate of its enemies, i.e., the conquest of the enemy and the capture of his cities",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -2191,6 +2741,32 @@
       ]
     },
     {
+      "id": "genesis-33-20-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 33:20",
+      "strength": "some interpreters",
+      "short": "“An altar”: the whole outward worship of God",
+      "about": "Jacob set up an altar at Shechem. The altar may stand for more than itself, naming the whole outward worship it served: offering sacrifices and calling on God's name, by which Jacob's faith was made known.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Genesis 33:20",
+        "words": "an altar",
+        "means": "the outward worship of God the altar served, sacrifice and calling on His name, as an open witness of faith"
+      },
+      "evidence": "Calvin names the figure synecdoche: under the word altar the reader should understand the external testimony of piety, since the patriarchs built altars to offer sacrifices and call on God's name with a pure rite, and so make their religion and faith known.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 33:20",
+          "quote": "For (as I have elsewhere stated) whenever we read that an altar was built by them, we must consider its design and use: namely, that they might offer victims, and might invoke the name of God with a pure rite; so that, by this method, their religion and faith might be made known. ... Wherefore, under the word “altar,” let the reader understand, by synecdoche, the external testimony of piety.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "genesis-35-12-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -2287,6 +2863,59 @@
           "quote": "The land or earth are put for its inhabitants ... “The famine shall consume the land”: i.e., the people in the land.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-41-54-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 41:54-57",
+      "strength": "widely agreed",
+      "short": "“All the earth”: the lands around Egypt",
+      "about": "The famine is said to be “in every country” and “over all the earth.” The whole earth is put for a part of it: the lands near Egypt, such as Canaan, where Jacob's family felt the famine too (Genesis 42:5).",
+      "refs": [
+        "Genesis 42:5"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole: a place put for a part of it",
+        "ref": "Genesis 41:57",
+        "words": "all the earth",
+        "means": "the countries around Egypt, such as Canaan, not every land in the world"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Whole, a place put for a part of it: in all lands means in many neighbouring countries. Jamieson (Jamieson, Fausset and Brown) says the lands next to Egypt: Canaan, Syria and Arabia. On verse 54 Poole says all the neighbouring countries, as Genesis 42:1 shows, and Matthew Henry says the same.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 41:57",
+          "at": "Synecdoche of the Whole, p. 638",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/638/mode/1up",
+          "quote": "“In all lands”: i.e., in many neighbouring countries.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 41:57",
+          "quote": "The famine was sore in all lands--that is, the lands contiguous to Egypt--Canaan, Syria, and Arabia.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 41:54",
+          "quote": "In all lands; in all the neighbouring countries, appears by comparing this with Genesis 42:1.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/41.htm",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 41:46-57",
+          "quote": "This famine, it seems, was not only in Egypt, but in other lands, in all lands, that is, all the neighbouring countries",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -2393,6 +3022,46 @@
           "quote": "Joseph … “said to the ruler of his house”: i.e., of his servants. We use the word “establishment” in the same way",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-46-7-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Genesis 46:7",
+      "strength": "commonly held",
+      "short": "“His daughters”: the plural for his one daughter",
+      "about": "Jacob takes “his daughters” to Egypt, yet the list that follows names only one daughter of Jacob, Dinah (verse 15). Read this way, the plural is put for the singular: “his daughters” means his one daughter, Dinah.",
+      "refs": [
+        "Genesis 46:15"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: the plural put for the singular",
+        "ref": "Genesis 46:7",
+        "words": "his daughters",
+        "means": "his one daughter, Dinah, the only daughter of Jacob that the list names"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Genus, the plural number put for the singular: his daughters means his one daughter Dinah, and he points to verses 15 and 17. Poole, on verse 15, says daughters is put for daughter there, as in verse 7, because Dinah was all the daughters Jacob had.",
+      "limit": "“Daughters” here can also be read as Dinah together with daughters of her own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 46:7",
+          "at": "Synecdoche of the Genus, p. 623",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/623/mode/1up",
+          "quote": "“His daughters”: i.e., his one daughter Dinah. See verses 15, 17.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Genesis 46:15",
+          "quote": "Daughters is here put for daughter, as Genesis 46:7, because Dinah was all the daughters which Jacob had.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/46.htm",
+          "retrieved": "2026-12-18"
         }
       ]
     },
