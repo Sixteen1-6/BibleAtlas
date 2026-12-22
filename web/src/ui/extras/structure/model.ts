@@ -63,6 +63,8 @@ interface Row {
   id: string;
   kind: Kind;
   short: string;
+  /** The verses the note shows under: where its parts' words are, not the
+   * verses between them. */
   r: [VerseRef, VerseRef][];
   b: string[];
 }
@@ -73,7 +75,7 @@ export interface Data {
   a: Atlas;
   kinds: Record<Kind, KindInfo>;
   rows: Row[];
-  /** The rows over each verse, by verse. */
+  /** The rows that show under each verse, by verse. */
   at: Map<VerseRef, number[]>;
   books: Signal<ReadonlyMap<string, Book>>;
 }

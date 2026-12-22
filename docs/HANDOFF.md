@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 03:26 UTC, against `main` at `9be9077` (the merge of #190, cited hand-off 23), with #191, #192 and #193 (cited hand-off 24, cited hand-off 25 and cited hand-off 26) open and this PR built on them. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 03:48 UTC, against `main` at `78c377f` (the merge of #194, cited hand-off 27). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for the figure catalogue's cited hand-off 27 (from layers-figures-h27), or a later
-#   merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #193 (cited
+#   expect the merge of #195, bookends only at their two ends (from claude/project-thread-ksfbp6), or a later merge:
+#   git log --oneline <that merge>..origin/main lists what came after; before it, 78c377f (the merge of #194, cited
+#   hand-off 27), f97db81 (#186, the read-only MCP server) and the merges of #193 (cited
 #   hand-off 26, from layers-figures-h26), #192 (cited hand-off 25, from layers-figures-h25) and #191 (cited
 #   hand-off 24, from layers-figures-h24), 9be9077 (the merge of #190, cited hand-off 23), 652dd97 (#189, cited
 #   hand-off 22), 1c2267a (#188, cited hand-off 21), f98eb36 (#187, cited hand-off 20), 512ce1b (#185, cited
@@ -42,8 +43,9 @@ gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id that PR's Pages run prints (a local build of layers-figures-h27 with layers-figures-h26 on 9be9077
-#   gave "d06ecb085716", "9603 checks passed"); before it, the ids the Pages runs of #193, #192, #191, #190, #189,
+#   expect the id that PR's Pages run prints (a local build of claude/project-thread-ksfbp6 on 78c377f gave
+#   "be836df0373b", "9604 checks passed"); before it, the id of #194 (a local build of layers-figures-h27 with
+#   layers-figures-h26 on 9be9077 gave "d06ecb085716", "9603 checks passed"), and the ids the Pages runs of #193, #192, #191, #190, #189,
 #   #188, #187, #185, #184, #183, #180, #179, #178, #177, #176, #175, #174, #173, #172, #171, #170, #169, #168,
 #   #167, #166, #165, #163, #161, #160 and #159 print, where the merge after each did not cancel the run (local
 #   builds gave "0b98f52c7a48", "9ef7e967b6ad", "864f31b3fe37", "fb3d9c417f92", "67a47c8a8b4a", "5a40e26fbd72",
@@ -69,7 +71,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the figure catalogue's cited hand-off 27, `d06ecb085716` by a local build of `layers-figures-h27` with `layers-figures-h26` on `9be9077`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (#195, bookends only at their two ends, `be836df0373b` by a local build of `claude/project-thread-ksfbp6` on `78c377f`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -91,6 +93,8 @@ Terms used throughout:
 - **Ask** means "Ask the Bible".
 
 ## 0. State on 2026-12-22
+
+**Bookends and refrains show only where their words are (#195, from `claude/project-thread-ksfbp6`, after #194).** Shubhanshu, 2026-12-22: "why does every verse on [Ecclesiastes] have the bookends literary device". At Deep, a structure ("How it is built") and cited parallel lines ("How it is written") used to sit under every verse of their passage. Each now sits only under the verses its quoted words are in: Ecclesiastes' bookends at 1:2 and 12:8. The 34 structures go from 3,068 verses to 151, and 113 of the 794 parallelism notes narrow. The two sides of a foil or an echo, figures of speech (a parable, say) and contrasts still show on their whole range. A note's `r` is still the whole passage, which the map outlines; `at` in `extras/structure/<Book>.json` is where it shows. The rule is in `extra_structure.rs`, and in `sits_on` in `extra_figures.rs` with its twin `sitsOn` in `web/src/ui/extras/figures/model.ts`; change those two together.
 
 **A read-only MCP server (from `claude/project-thread-btl9rw`).** Shubhanshu asked on 2026-12-22 for a "Read-only MCP. Verse lookup, cross-references, original words, themes and search, each with its source. Open data only. Ask me before hosting it." It is in `mcp/` (`mcp/README.md` says how to set it up): fifteen tools that run on the reader's own computer over stdin and stdout, with no port and no internet. **It is not hosted, and must not be until Shubhanshu says so.** The lookups, search and themes are the site's own `web/src/data` code, bundled with esbuild, and every answer ends with its sources and licenses. It can open only the files listed in `mcp/src/files.ts`, so Layers, notes, dictionaries, Ask's answers, the ESV and the NET are out of reach. On 2026-12-22 Shubhanshu asked that it "be really good and let the assitant easiy beasically access all the infor easily", so it also reaches people, places, journeys and tours, quotations, parallel passages, manuscript differences, Nave's subjects, the KJV and ASV text, the Syriac, word forms and families, and chains of links between two verses, and `overview` gathers what a passage has and names the tool for more. Prophecy pairs that rest only on Christian writers are commentary and are not given. The site's Two readings panel leaves out footnotes it cannot take apart, among them Mark 16:8 and Luke 22:43 to 44 (whether some copies have the verses); the server gives those as printed. The site's Connections list can still show a passage with the votes of a link to its first verse only, which the server now keeps apart. `make mcp` builds it and writes a ready search index beside the server (the first search took about 2.5 seconds without it and 0.1 with it), and runs 26 tests against the built data, and CI runs it too. No site code or data changed, so the build id is unaffected.
 
