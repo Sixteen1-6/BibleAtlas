@@ -76,6 +76,8 @@ for nid, os_ in ops.items():
                 if h:
                     tag = new[k]['on'].split(' ')[-1].split('-')[0]; b = next((x for x in h if tag in x[0]), h[0])
                     r['context'] = K.window(*b[1:], 200, 200).replace('>>>', '').replace('<<<', '')
+                elif h is None and new[k]['quote'] in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'webok.json'))): pass  # a new web quotation whose words the web check read on the page
+                elif h is None and all(x.strip() in c0[k]['quote'] for x in new[k]['quote'].split(' ... ')): pass  # a web page's quotation, only cut: the web check read the whole of it
                 elif h is None: bad.append(f"{nid} cite {k}: new quotation, but no copy here ({r['found_in']})")
                 r['rechecked'] = f'{date}, Layers: the quotation was changed to the words that carry the note; word for word in the copy named'
                 tally['quotations changed'] += 1
