@@ -1580,6 +1580,37 @@
       ]
     },
     {
+      "id": "deuteronomy-8-7-expansion",
+      "kind": "figure",
+      "form": "expansion",
+      "ref": "Deuteronomy 8:7-9",
+      "strength": "some interpreters",
+      "short": "Moses spells out how good the promised land is",
+      "about": "Moses does more than call the land good. He sets out its good things one after another: brooks and springs, wheat and barley, vines and fig trees, olive oil and honey, iron and copper. When Israel has eaten and is satisfied there, it is to bless the LORD for the good land (8:10).",
+      "figure": {
+        "name": "Diexodos",
+        "ref": "Deuteronomy 8:7",
+        "words": "a land of brooks and fountains and springs",
+        "means": "the first of many good things in the land, which Moses sets out at length, one after another"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown), introducing these verses, says Moses expatiated, that is, spoke at length, on the goodness of the promised land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 8:7-9",
+          "quote": "Thirdly, Moses expatiated on the goodness of the promised land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The list also has another use: it gives Israel a reason to keep God's commandments, since He is bringing them into this good land (8:6-7).",
+      "refs": [
+        "Deuteronomy 8:6",
+        "Deuteronomy 8:10"
+      ]
+    },
+    {
       "id": "deuteronomy-8-17-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -2938,6 +2969,39 @@
       ]
     },
     {
+      "id": "deuteronomy-23-17-opposite-name",
+      "kind": "figure",
+      "form": "opposite-name",
+      "ref": "Deuteronomy 23:17",
+      "strength": "some interpreters",
+      "short": "A name from “holy” that may stand for its opposite",
+      "about": "God forbids any daughter or son of Israel to be a shrine prostitute. In Hebrew, the name for such a woman comes from the word for holy, though her life is the opposite of holy. So it can be read as an opposite name: it sounds like “holy” and stands for someone defiled.",
+      "figure": {
+        "name": "Antiphrasis",
+        "ref": "Deuteronomy 23:17",
+        "words": "shrine prostitute",
+        "means": "a woman who is defiled, the opposite of holy, though her Hebrew name comes from the word for holy"
+      },
+      "original": {
+        "note": "In Hebrew, the woman is called kedeshah, from the same root as kadosh, the word for holy.",
+        "strong": [
+          "H6948"
+        ]
+      },
+      "evidence": "John Calvin says that some think she is called kedeshah in Hebrew because she is exposed to, and prepared for, sin, but that her pollution, the opposite of sanctity, seems rather to be expressed by antiphrasis, that is, by a name that says the opposite.",
+      "limit": "Some explain the name another way, as given because she is exposed to sin and made ready for it. It can also be taken to mean one set apart for a false god, as the word “shrine” suggests.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 23:17",
+          "quote": "Some think that a whore is called in Hebrew קדשה, kedeshah, because she is exposed to, and prepared for sin; but her pollution, the opposite of sanctity, seems rather to be expressed by antiphrasis.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-24-1-exchange-of-cases",
       "kind": "figure",
       "form": "exchange-of-cases",
@@ -4239,6 +4303,44 @@
       ],
       "refs": [
         "Deuteronomy 31:28"
+      ]
+    },
+    {
+      "id": "deuteronomy-32-1-god-takes-his-people-to-court",
+      "kind": "figure",
+      "form": "god-takes-his-people-to-court",
+      "ref": "Deuteronomy 32:1-5",
+      "strength": "commonly held",
+      "short": "God's charge against Israel, with witnesses called",
+      "about": "Moses had said he would “call heaven and earth to witness against them” (31:28), and his song opens by calling on both. Then comes the charge: God is just in all His ways, but His people have been corrupt. The song can be read as a case in court, which shows that God is right and Israel is guilty.",
+      "refs": [
+        "Deuteronomy 31:19",
+        "Deuteronomy 31:28"
+      ],
+      "figure": {
+        "name": "Covenant lawsuit",
+        "ref": "Deuteronomy 32:5",
+        "words": "His people have acted corruptly toward Him",
+        "means": "the charge against Israel, who have been unfaithful to a just God, with heaven and earth called as witnesses"
+      },
+      "evidence": "Matthew Henry says the song appeals to heaven and earth, who will be witnesses against sinners, and then exhibits a high charge against Israel. C. F. Keil (Keil and Delitzsch) says the Lord is righteous but Israel acts corruptly, and that heaven and earth are summoned in part to justify God against the faithless nation, as elsewhere they are called as witnesses against rebellious Israel.",
+      "limit": "Moses does not call the song a court case. The picture comes from its witnesses and its charge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Deuteronomy 32:1-5",
+          "quote": "With a solemn appeal to heaven and earth concerning the truth and importance of what he was about to say, and the justice of the divine proceedings against a rebellious and backsliding people ... he would in this song call heaven and earth to record against them ... Heaven and earth will be witnesses against sinners ... A high charge exhibited against the Israel of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 32:1-5",
+          "quote": "the Lord is blameless and righteous in His doings, but Israel acts corruptly and perversely ... Moses summons heaven and earth to hearken to his words ... not merely ... to justify God ... in opposition to the faithless nation ... (just as in ... heaven and earth are appealed to as witnesses against rebellious Israel), but also inasmuch as heaven and earth would be affected by the judgment",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
       ]
     },
     {

@@ -780,6 +780,46 @@
       ]
     },
     {
+      "id": "ephesians-1-19-insertion",
+      "kind": "figure",
+      "form": "insertion",
+      "ref": "Ephesians 1:19-23",
+      "strength": "commonly held",
+      "short": "Words on Christ's glory, set into another thought",
+      "about": "Paul speaks of God's great power toward believers, and in 2:1 goes on to say they were dead in sins. Between the two, his words on Christ can be read as set in: the same power raised Him and seated Him above every rule, head over everything for the church. Without them the thought still runs on.",
+      "refs": [
+        "Ephesians 2:1",
+        "Ephesians 2:5"
+      ],
+      "figure": {
+        "name": "Parembole",
+        "ref": "Ephesians 1:19",
+        "words": "These are in accordance with the working of His mighty strength",
+        "means": "on one reading, the start of the words set in, on the power that raised and exalted Christ; 2:1 takes up the thought again"
+      },
+      "evidence": "E. W. Bullinger, under Parembole; or, Insertion, says Ephesians 1:19-23 is a Parembole and the sense reads on from 1:19 to 2:1. Joseph Benson, on 2:1, in words close to an earlier writer's, says that on the mention of the power that raised Christ, Paul runs on in the next three verses into a flow of thought on the glory of Christ's exaltation, then resumes the thread of his discourse.",
+      "limit": "The words set in may begin in the middle of verse 19 or only after verse 20. And 2:1 can also be read as opening a new sentence, completed in 2:5, instead of taking up 1:19.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 1:19",
+          "at": "Parembole; or, Insertion, pp. 477-478",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/477/mode/1up",
+          "quote": "Eph 1:19-23 is a Parembole, and the sense reads on from 1:19 to chap. 2:1: “And what is the exceeding greatness of his power to us-ward who believe (…), even you who were dead in trespasses and sins,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ephesians 2:1-2",
+          "quote": "the apostle had spoken of God's working in the believers at Ephesus ... by the same almighty power whereby he raised Christ from the dead. On the mention of this he runs on, in the fulness of his heart, into a flow of thought concerning the glory of Christ's exaltation, in the three following verses. He here resumes the thread of his discourse.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-1-21-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1658,6 +1698,67 @@
           "on": "Ephesians 3:1",
           "quote": "I bow my knees , &c., see Eph 3:14 , with which the words are evidently closely connected, ... the subsequent paragraph to the end of Eph 3:13 manifestly coming in by way of parenthesis.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-3-2-insertion",
+      "kind": "figure",
+      "form": "insertion",
+      "ref": "Ephesians 3:2-13",
+      "strength": "widely agreed",
+      "short": "An aside on Paul's work, set in before his prayer",
+      "about": "Many read verse 1 as a sentence that Paul breaks off when he has named himself a prisoner for the Gentiles. Verses 2 to 13 are set in here, on the ministry to the Gentiles that God gave him by grace. In verse 14 “for this reason” comes again, and he goes on to his prayer.",
+      "refs": [
+        "Ephesians 3:1",
+        "Ephesians 3:14"
+      ],
+      "figure": {
+        "name": "Parembole",
+        "ref": "Ephesians 3:2",
+        "words": "Surely you have heard",
+        "means": "the start of a long aside, verses 2 to 13, on Paul's ministry to the Gentiles; the prayer follows in verse 14"
+      },
+      "evidence": "E. W. Bullinger calls 3:2-13 a Parembole and a digression on Paul's special ministry to the Gentiles. Albert Barnes calls it a long parenthetical sentence, grown out of Paul's mention that he was a prisoner for the Gentiles. Alfred Barry (Ellicott) and Joseph Benson call it a digression. A. R. Fausset (Jamieson, Fausset and Brown) says the sentence is not completed until 3:14.",
+      "limit": "Verse 1 can also be read as a finished sentence, in which Paul says that he is the prisoner, and “for this reason” in verse 14 as pointing to the words just before it. Verses 2 to 13 are still an aside.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 3:2",
+          "at": "Parembole; or, Insertion, pp. 477-478",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/477/mode/1up",
+          "quote": "Eph 3:2-13 is a Parembole, and a digression explaining Paul’s special ministry in connection with the Gentiles.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Ephesians 3:2",
+          "quote": "Hence, this long parenthetical sentence - one of the longest that occurs in the writings of Paul, and expressed under the impulse of a mind full of the subject ... It seems to me that the whole of this long statement grew out of the incidental mention Eph 3:1 of the fact that he was a prisoner for the Gentiles.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Ephesians 3:1",
+          "quote": "there seems little doubt that the nominative, “I, Paul,” must be carried on beyond the digression upon the mystery of the gospel, and his part in ministering it, which follows. ... From these words the digression of Eph 3:2-13 starts, bringing out the reality and greatness of that mission.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Ephesians 3:1-7",
+          "quote": "the subsequent paragraph to the end of Eph 3:13 manifestly coming in by way of parenthesis. ... Here, by way of digression, the apostle sets forth the nature and dignity of his apostolical office toward the Gentiles",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Ephesians 3:1",
+          "quote": "He digresses at \"For this cause,\" and does not complete the sentence which he had intended, until Eph 3:14 , where he resumes the words, \"For this cause,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3219,6 +3320,44 @@
           "on": "Ephesians 5:9",
           "quote": "ἐν, in) is in, consists in, etc.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/ephesians/5.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-5-12-passing-by",
+      "kind": "figure",
+      "form": "passing-by",
+      "ref": "Ephesians 5:12",
+      "strength": "commonly held",
+      "short": "Secret sins pointed to, but not described",
+      "about": "Paul says it is shameful even to mention what the disobedient do in secret. This can be read as passing over the sins with a bare mention: he speaks of “fruitless deeds of darkness” (5:11) but does not describe them, though he names the fruit of the light plainly (5:9).",
+      "refs": [
+        "Ephesians 5:9",
+        "Ephesians 5:11"
+      ],
+      "figure": {
+        "name": "Paraleipsis",
+        "ref": "Ephesians 5:12",
+        "words": "it is shameful even to mention",
+        "means": "Paul points to these sins only in general terms and does not describe them"
+      },
+      "evidence": "J. A. Bengel says this is the reason why Paul speaks indefinitely of the works of darkness, though he described the fruit of light definitely; to the Corinthians he names such things, but here he acts with greater dignity. Albert Barnes says that Paul did not describe these vices or dwell upon them long: he mentioned the vice, then the wrath of God, and alluded to the sin.",
+      "limit": "The words can also be taken to mean that it is shameful to speak of such deeds without reproving them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "Ephesians 5:12",
+          "quote": "The reason why he speaks indefinitely, Ephesians 5:11, of the works of darkness, whereas he described definitely the fruit of light ... it is a shame) Writing rather familiarly to the Corinthians, he names them ... here however he acts with greater dignity",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/ephesians/5.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Ephesians 5:12",
+          "quote": "It is still a shame to speak of the practices of the pagan. ... Paul did not \"describe\" these vices, he denounced them; he did not dwell upon them long enough for the imagination to find employment, and to corrupt the soul. He mentioned the vice - and then he mentioned the wrath of God; he alluded to the sin, and then he spoke of the exclusion from heaven",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

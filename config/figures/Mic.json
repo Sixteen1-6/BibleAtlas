@@ -271,6 +271,40 @@
       ]
     },
     {
+      "id": "micah-1-8-funeral-song",
+      "kind": "figure",
+      "form": "funeral-song",
+      "ref": "Micah 1:8",
+      "strength": "commonly held",
+      "short": "“I will lament and wail” over a ruined kingdom",
+      "about": "Micah says he will lament and wail, with cries like those of the jackal and the ostrich. He takes the part of a mourner, and his grief is real, for ruin hangs over the whole kingdom. The scene can be pictured as that kingdom's funeral, with the prophet himself as chief mourner.",
+      "figure": {
+        "name": "Lament, or dirge",
+        "ref": "Micah 1:8",
+        "words": "I will lament and wail",
+        "means": "the prophet's mourning over the ruin of the kingdom"
+      },
+      "evidence": "Matthew Henry pictures a long train of mourners at the funeral of a ruined kingdom, the prophet himself chief mourner, wailing as a man distracted with grief. John Calvin says the prophet takes the character of a mourner, that lamentations of this kind are found everywhere in the Prophets, and that he was in real mourning when he saw ruin impending over the whole kingdom of Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Micah 1:8",
+          "quote": "We have here a long train of mourners attending the funeral of a ruined kingdom. I. The prophet is himself chief mourner ... I will wail and howl; I will go stripped and naked, as a man distracted with grief.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Micah 1:8",
+          "quote": "The Prophet here assumes the character of a mourner, that he might more deeply impress the Israelites ... Lamentations of this kind are everywhere to be met with in the Prophets ... the Prophet was in real mourning, when he saw that a dreadful ruin was impending over the whole kingdom of Israel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words are also a prophecy: the ruin was still to come when Micah spoke, so the kingdom is mourned before its fall. The verse itself does not speak of a funeral."
+    },
+    {
       "id": "micah-1-8-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1017,6 +1051,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "micah-2-4-funeral-song",
+      "kind": "figure",
+      "form": "funeral-song",
+      "ref": "Micah 2:4",
+      "strength": "commonly held",
+      "short": "“This bitter lamentation”: a dirge for the ruined",
+      "about": "Judgment is coming on those who seized other men's fields. A bitter lamentation will be raised over them: “We are utterly ruined!” It is a funeral dirge, of the kind sung for the dead. The verse makes it a taunt, so what they would wail in their own grief may be sung in scorn by their enemies.",
+      "refs": [
+        "Micah 2:2"
+      ],
+      "figure": {
+        "name": "Lament, or dirge",
+        "ref": "Micah 2:4",
+        "words": "this bitter lamentation",
+        "means": "a funeral dirge, as for the dead, sung over the people in their ruin"
+      },
+      "original": {
+        "note": "In Hebrew the words for this wailing, nahah and nehi, are forms of one word, which may imitate the sound of woe.",
+        "strong": [
+          "H5091",
+          "H5092"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the parable is the dirge that follows, a funeral dirge in words that imitate the sounds of woe; Israel would use it of themselves in sorrow, and the enemy takes it up in derision. Adam Clarke says a funeral dirge will be composed and sung for them as for the dead, and that its words follow at once.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Micah 2:4",
+          "quote": "The parable here must be the same as the doleful lamentation, or dirge, which follows. ... The dirge which Israel should use of themselves in sorrow, the enemy shall take up in derision ... The words in Hebrew are varied inflections of a word imitating the sounds of woe. ... It is the funeral dirge over the dead Jer 31:15 , or of the living doomed to die",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Micah 2:4",
+          "quote": "a funeral dirge shall be composed and sung for you as for the dead. The lamentation is that which immediately follows: We be utterly spoiled",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words are also a prophecy: they tell what will be sung when the disaster comes. The verse itself calls them a proverb and a taunt, so they may be sung in mockery and not in grief."
     },
     {
       "id": "micah-2-4-inflections",
@@ -2978,6 +3056,53 @@
           "on": "Micah 6:1-2",
           "quote": "speak as if thou wouldest make the mountains hear thee, to testify for me. ... God often appeals to inanimate creatures for the justice of his proceedings, thereby to upbraid the stupidity of men",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "micah-6-1-god-takes-his-people-to-court",
+      "kind": "figure",
+      "form": "god-takes-his-people-to-court",
+      "ref": "Micah 6:1-2",
+      "strength": "widely agreed",
+      "short": "The LORD brings a case against His own people",
+      "about": "God tells His prophet to plead before the mountains, for “the LORD has a case against His people.” His charge against Israel is brought as in a court of law, and the mountains and hills are called to hear it as witnesses. This shows that His complaint against them is just.",
+      "figure": {
+        "name": "Covenant lawsuit",
+        "ref": "Micah 6:2",
+        "words": "the LORD has a case against His people",
+        "means": "God's charge against His own people, brought as in a court of law, with the mountains called as witnesses"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls it the lawsuit the Lord will have with His people, the mountains bearing witness for Him. Matthew Henry says God has good ground for an action against them. Joseph Benson has Micah argue the case and the mountains testify, God appealing to them for the justice of His ways. Adam Clarke says Micah, as God's advocate, summons the people into judgment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Micah 6:1-2",
+          "quote": "Announcement of the lawsuit which the Lord will have with His people. ... The mountains and hills are to hearken to the contest ... as witnesses ... to bear witness on behalf of the Lord, and against Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Micah 6:1-2",
+          "quote": "It is an appeal to the mountains and hills; let them bear witness that Israel has fair warning given them ... He is to let all the world know that God has a quarrel with his people, good ground for an action against them. Their offences are public, and therefore so are the articles of impeachment exhibited against them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Micah 6:1-2",
+          "quote": "Argue the case between God and thy people; and speak as if thou wouldest make the mountains hear thee, to testify for me. ... God often appeals to inanimate creatures for the justice of his proceedings ... the Lord's controversy Or the Lord's cause or matter of complaint. ... He will enter into judgment with them, for their impieties",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Micah 6:2",
+          "quote": "Micah, as God's advocate, summons this people into judgment, and makes an appeal to inanimate creation against them. ... He now calls them into judgment; and such was the nature of their crimes that, to heighten the effect, and show what reason he had to punish such a people, he appeals to inanimate creation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
