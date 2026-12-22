@@ -1353,6 +1353,52 @@
       ]
     },
     {
+      "id": "matthew-6-2-refrain",
+      "kind": "parallelism",
+      "form": "refrain",
+      "ref": "Matthew 6:2-16",
+      "strength": "commonly held",
+      "short": "Three times: “they already have their full reward”",
+      "about": "Jesus gives the same verdict on giving, on prayer and on fasting done to be seen by men. Each time He then tells His disciples to do the same thing in secret, before the Father who sees. The returning line drives the lesson home: they have the praise they wanted, and it is all they will get.",
+      "lines": [
+        {
+          "ref": "Matthew 6:2",
+          "words": "Truly I tell you, they already have their full reward.",
+          "key": "reward"
+        },
+        {
+          "ref": "Matthew 6:5",
+          "words": "Truly I tell you, they already have their full reward.",
+          "key": "reward"
+        },
+        {
+          "ref": "Matthew 6:16",
+          "words": "Truly I tell you, they already have their full reward.",
+          "key": "reward"
+        }
+      ],
+      "evidence": "E. W. Bullinger lists verses 2, 5 and 16 among the Bible's refrains and calls the line a lesson repeated three times. Matthew Henry, on the fasting verses, says Christ warns against hypocrisy here as He did before in giving and in prayer, and that here also they have their reward: the applause they coveted, which is their all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 6:2-16",
+          "at": "Amœbæon, or Refrain, p. 343",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/343/mode/1up",
+          "quote": "Where we have the thrice repeated lesson, “Verily … they have their reward.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 6:16-18",
+          "quote": "We are here cautioned against hypocrisy in fasting, as before in almsgiving, and in prayer. ... Here also they have their reward, that praise and applause of men which they court and covet so much; they have it, and it is their all.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "matthew-6-5-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -6320,6 +6366,46 @@
           "quote": "What a powerful way of conveying the charge, that with all their fair show their hearts were full of corruption! ... In Luk 11:44 our Lord gives another turn to this figure of a grave",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "matthew-23-37-apostrophe",
+      "kind": "figure",
+      "form": "apostrophe",
+      "ref": "Matthew 23:37",
+      "strength": "commonly held",
+      "short": "Jesus turns and cries out to Jerusalem by name",
+      "about": "Jesus has been speaking to the scribes and Pharisees. Now He turns and cries out to Jerusalem, calling it by name and telling it how often He longed to gather its children. The cry shows His deep love and pity. He may also mean His hearers to learn from it.",
+      "refs": [
+        "Matthew 23:29"
+      ],
+      "figure": {
+        "name": "Apostrophe",
+        "ref": "Matthew 23:37",
+        "words": "O Jerusalem, Jerusalem",
+        "means": "Jerusalem, called by name and spoken to as “you”: a cry of deep love and pity over its long refusal"
+      },
+      "evidence": "Brown (Jamieson, Fausset and Brown) calls the cry a grand and melting apostrophe, the heart of God pouring itself out, and says the whole family of God is spoken to by the city's name. Chrysostom, in the Catena Aurea of Thomas Aquinas, says the Lord turns to address the city to teach His hearers, and that the doubled name shows compassion and intense love.",
+      "limit": "The writers differ on who is spoken to under the name: the city, or the whole people of God whose worship centred there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Matthew 23:37",
+          "quote": "How ineffably grand and melting is this apostrophe! It is the very heart of God pouring itself forth through human flesh and speech. ... It is the whole family of God, then, which is here apostrophized by a name dear to every Jew, recalling to him all that was distinctive and precious in his religion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 23:37-39",
+          "at": "Chrysostom, Homilies on Matthew",
+          "url": "https://www.ecatholic2000.com/catena/untitled-30.shtml",
+          "quote": "The Lord next turns to address the city, desiring to instruct His hearers thereby. O Jerusalem, Jerusalem: this repetition of the name is a mark of compassion and intense love.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
