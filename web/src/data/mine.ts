@@ -1,11 +1,13 @@
-// What a reader keeps for themselves: the verses they are learning by heart
-// and their own notes. Both live only in this browser (localStorage
-// atlas.learning and atlas.notes); nothing is sent anywhere. A verse is kept
+// What a reader keeps for themselves: the verses they are learning by heart,
+// their own notes, and the verses they highlighted. All of it lives only in
+// this browser (localStorage atlas.learning, atlas.notes and
+// atlas.highlights); nothing is sent anywhere. A verse is kept
 // by its name ("John.3.16"), never by its words, so no translation's text is
 // stored and a rebuilt data file changes nothing.
 //
 // atlas.learning: { "John.3.16": { "step": 2, "due": "2026-12-25" } }
 // atlas.notes:    { "John.3.16": { "text": "...", "at": "2026-12-22T21:04:05.000Z" } }
+// atlas.highlights: { "John.3.16": { "color": "#ffd34d", "at": "2026-12-22T21:04:05.000Z" } }
 
 import { computed, signal } from '@preact/signals';
 import { type Atlas, locate } from './atlas';
@@ -23,6 +25,12 @@ export interface Note {
   at: string;
 }
 
+export interface Highlight {
+  /** "#rrggbb", as the reader picked it; the page shows it as a tint (mine.css). */
+  color: string;
+  at: string;
+}
+
 type Kept<T> = Readonly<Record<string, T>>;
 
 /** Days until a verse comes back, by how many times it has been said: the next
@@ -37,6 +45,12 @@ const isLearning = (x: unknown): x is Learning => {
 const isNote = (x: unknown): x is Note => {
   const n = x as Note | null;
   return typeof n === 'object' && n !== null && typeof n.text === 'string' && typeof n.at === 'string';
+};
+
+const COLOR = /^#[0-9a-f]{6}$/i;
+const isHighlight = (x: unknown): x is Highlight => {
+  const h = x as Highlight | null;
+  return typeof h === 'object' && h !== null && typeof h.color === 'string' && COLOR.test(h.color) && typeof h.at === 'string';
 };
 
 /** False once the browser has refused to keep something (a private window, or no room left). */
@@ -77,7 +91,9 @@ function kept<T>(key: string, valid: (x: unknown) => x is T) {
 
 const learningKept = kept('atlas.learning', isLearning);
 const notesKept = kept('atlas.notes', isNote);
+const highlightsKept = kept('atlas.highlights', isHighlight);
 export const learning = learningKept.all;
+export const highlights = highlightsKept.all;
 export const notes = notesKept.all;
 
 /** A verse's name as it is kept: "John.3.16". */
@@ -150,7 +166,7 @@ export function writeNote(id: string, text: string): void {
 }
 
 /** What was last taken out, so that it can be put back. */
-export const removed = signal<{ kind: 'learning'; id: string; was: Learning } | { kind: 'note'; id: string; was: Note } | null>(null);
+export const removed = signal<{ kind: 'learning'; id: string; was: Learning } | { kind: 'note'; id: string; was: Note } | { kind: 'highlight'; id: string; was: Highlight } | null>(null);
 
 export function removeLearning(id: string): void {
   const was = learning.peek()[id];
@@ -166,13 +182,26 @@ export function removeNote(id: string): void {
   removed.value = { kind: 'note', id, was };
 }
 
+/** Highlight a verse in a color. */
+export function highlight(id: string, color: string): void {
+  highlightsKept.set(id, { color, at: new Date().toISOString() });
+}
+
+export function removeHighlight(id: string): void {
+  const was = highlights.peek()[id];
+  if (!was) return;
+  highlightsKept.set(id, null);
+  removed.value = { kind: 'highlight', id, was };
+}
+
 export function putBack(): void {
   const r = removed.peek();
   if (!r) return;
   removed.value = null;
   if (r.kind === 'note') notesKept.set(r.id, r.was);
+  else if (r.kind === 'highlight') highlightsKept.set(r.id, r.was);
   else learningKept.set(r.id, r.was);
 }
 
 /** Whether there is anything of the reader's own to open. */
-export const hasMine = computed(() => Object.keys(learning.value).length + Object.keys(notes.value).length > 0);
+export const hasMine = computed(() => [learning, notes, highlights].some((x) => Object.keys(x.value).length > 0));

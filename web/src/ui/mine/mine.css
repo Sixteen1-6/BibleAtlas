@@ -322,3 +322,113 @@
     display: none;
   }
 }
+
+/* ------------------------------------------------------------ highlights */
+
+/* Any color at all may be picked, so it is laid on thinly: the words keep the
+   page's own ink and stay easy to read, by day and by night. */
+.mine-lit {
+  padding: 0.1em 0.15em;
+  margin: 0 -0.15em;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--hl) 42%, transparent);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .mine-lit {
+    background: color-mix(in srgb, var(--hl) 28%, transparent);
+  }
+}
+:root[data-theme='dark'] .mine-lit {
+  background: color-mix(in srgb, var(--hl) 28%, transparent);
+}
+.mine-ref .mine-lit {
+  margin: 0;
+  padding: 2px 8px;
+  color: var(--ink);
+}
+.mine-colors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.mine-color {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  background: var(--c);
+  box-shadow: 0 0 0 1px var(--muted);
+}
+.mine-color[aria-pressed='true'],
+.mine-any[data-on='true'] {
+  box-shadow: 0 0 0 3px var(--ink);
+}
+/* The label is the button; the browser's own picker opens from it. */
+.mine-any {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.mine-any::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: var(--c, conic-gradient(#ff5c5c, #ffd34d, #5fcf80, #5fb4ff, #a98bff, #ff5c5c));
+}
+.mine-any input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.mine-any:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+@media (pointer: coarse) {
+  .mine-color {
+    width: 40px;
+    height: 40px;
+  }
+  .mine-any,
+  .mine-colors .mine-link {
+    min-height: 40px;
+  }
+}
+/* A very dark color is lifted first, or the words would sink into it (by day)
+   or it would not show at all (by night). */
+@supports (color: oklch(from red l c h)) {
+  .mine-lit {
+    --hl-seen: oklch(from var(--hl) max(l, 0.72) c h);
+    background: color-mix(in srgb, var(--hl-seen) 42%, transparent);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .mine-lit {
+      background: color-mix(in srgb, var(--hl-seen) 28%, transparent);
+    }
+  }
+  :root[data-theme='dark'] .mine-lit {
+    background: color-mix(in srgb, var(--hl-seen) 28%, transparent);
+  }
+}
+/* A psalm's title, muted elsewhere, needs the page's ink on a color. */
+.verse .mine-lit .poem .pl.ti {
+  color: inherit;
+}
