@@ -26,15 +26,23 @@ def place(q, whole=False):
     ("heading ... remark") is placed by the remark, its last part of five words or more, since the page given is the remark's; with whole,
     from its first part to its last."""
     parts = [p for p in re.split(r'\s*(?:\.\.\.|…|\[[^\]]*\])\s*', q) if norm(p)]
-    spots = []
+    spots, kept, twice = [], [], False
     for p in parts:
         w = ' ' + norm(p) + ' '
         i = TEXT.find(w)
-        if i < 0 or TEXT.find(w, i + 1) >= 0:
+        if i < 0:
+            if re.fullmatch(r'(?:[1-3] ?)?[A-Z][a-z]{1,4}\.? \d+(?::\d+)?\.?', p.strip()):
+                twice = True  # a bare reference picked out of his list: placed by the rest of the quote
+                continue
             return None
+        if TEXT.find(w, i + 1) >= 0:
+            twice = True  # a heading or phrase he uses more than once: placed by the rest of the quote, if that is plain
+            continue
         spots.append((i, i + len(w)))
-    if not spots:
+        kept.append(p)
+    if not spots or twice and not any(len(norm(p).split()) >= 5 for p in kept):
         return None
+    parts = kept
     if whole:
         return min(s for s, _ in spots), max(e for _, e in spots)
     return next((s for s, p in zip(spots[::-1], parts[::-1]) if len(norm(p).split()) >= 5), max(spots, key=lambda s: s[1] - s[0]))
@@ -71,12 +79,27 @@ def between(p, A):
 
 
 _A = None
+CACHE = f'{HERE}/.bfmap-anchors.json'
 
 
 def known():
+    """The anchors, kept in a cache file while neither the page list, the live notes nor the text have changed."""
     global _A
     if _A is None:
+        import glob
+        fs = [f'{HERE}/bfpages.jsonl', f'{os.path.dirname(HERE)}/fos.txt'] + sorted(glob.glob(f'{bfpage.LIVE}/*.json'))
+        sig = [[os.path.basename(f), os.path.getsize(f), int(os.path.getmtime(f))] for f in fs if os.path.exists(f)]
+        try:
+            d = json.load(open(CACHE))
+            if d['sig'] == sig:
+                _A = [tuple(x) for x in d['A']]
+                return _A
+        except (OSError, ValueError, KeyError):
+            pass
         _A = anchors([r for r in bfpage.rows() if isinstance(r.get('printed'), int)])[0]
+        tmp = f'{CACHE}.{os.getpid()}'
+        json.dump({'sig': sig, 'A': _A}, open(tmp, 'w'))
+        os.replace(tmp, CACHE)
     return _A
 
 
@@ -91,6 +114,12 @@ def prove(q):
     return {'page': None, 'between': [lo and lo[1], hi and hi[1]]}
 
 
+def hand():
+    """bfhand.json: {quote, or "quote @ verse": {"pages": [a, b], "why": ...}}, for words that stand twice in the book."""
+    f = f'{HERE}/bfhand.json'
+    return json.load(open(f)) if os.path.exists(f) else {}
+
+
 def settle(c):
     """For a bullinger-fos cite: fills in a page given as 0 when it can be proved. Returns None when the cite's page
     is sound, else what is wrong with it."""
@@ -101,6 +130,13 @@ def settle(c):
     hit = next((r['printed'] for r in bfpage.rows() if bfpage.grams(bfpage.words(c['quote'])) & bfpage.grams(bfpage.words(r['words']))
                 and isinstance(r.get('printed'), int) and not str(r.get('by', '')).startswith('live')), None) if not page else None
     got = prove(c['quote'])
+    if not page and not hit and not got.get('page') and not got.get('between'):
+        g = hand().get(f"{c['quote']} @ {c.get('on')}") or hand().get(c['quote'])
+        if g:  # words he quotes under two figures or verses: told apart by the heading or the verse, by hand
+            got = {'between': g['pages']} if len(set(g['pages'])) > 1 else {'page': g['pages'][0]}
+    b = got.get('between') or [got.get('page')] * 2
+    if hit and all(b) and not b[0] <= hit <= b[1]:
+        hit = None  # the words searched were like these but from another page
     if not page:
         page = hit or got.get('page')
         b = got.get('between') or [None, None]
@@ -119,9 +155,22 @@ def settle(c):
             c['at'] = (c['at'] + ', ' if c['at'] else '') + f'p. {page}'
     p = place(c['quote'], True)
     b = [x and x[1] for x in between(p, known())] if p else [None]
-    if all(b) and not b[0] <= page <= b[1]:
+    if all(b) and not b[0] <= page <= b[1] and not elsewhere(c['quote'], page):
         return f'page {page} is out of order: the words stand between pages {b[0]} and {b[1]}'
     return None
+
+
+def elsewhere(q, page):
+    """True when a remark of five words or more that he quotes twice (so that place() could not use it) stands on that page once."""
+    for p in re.split(r'\s*(?:\.\.\.|…|\[[^\]]*\])\s*', q):
+        w = ' ' + norm(p) + ' '
+        i = TEXT.find(w) if len(w.split()) >= 5 else -1
+        while i >= 0:
+            lo, hi = between((i, i + len(w)), known())
+            if lo and hi and lo[1] <= page <= hi[1]:
+                return True
+            i = TEXT.find(w, i + 1)
+    return False
 
 
 def main():
