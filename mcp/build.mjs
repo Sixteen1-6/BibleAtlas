@@ -5,7 +5,8 @@
 // site's download function is swapped for src/files.ts, which reads a short
 // list of open files from disk, and the Rust engine, Strong's dictionaries and
 // the BSB's footnotes on manuscripts are packed into the bundle.
-import { existsSync, readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 
@@ -79,3 +80,7 @@ await build({
     },
   ],
 });
+
+// The index the first search would otherwise wait for (src/ready.ts).
+rmSync(here('dist/search-index.json'), { force: true });
+execFileSync(process.execPath, [here('dist/bible-atlas-mcp.mjs'), '--save-index'], { stdio: 'inherit' });

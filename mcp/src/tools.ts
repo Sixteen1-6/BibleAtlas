@@ -17,7 +17,7 @@ import { describeVariant } from '../../web/src/data/variants';
 import { Ask, type Bible, type Range, narrow, parseRefs, parseWithin, rangeName } from './atlas';
 import { people, placeIndex, subjectVerses, subjects, subjectsAt, syriac } from './facts';
 import { named } from './names';
-import { STRONGS } from './strongs';
+import { strongs } from './strongs';
 import { DATASETS, type Dataset, type Sources, credit } from './sources';
 
 /** Most verses one lookup gives: longer than the longest chapter (Psalm 119). */
@@ -295,7 +295,7 @@ export async function wordStudy(b: Bible, s: Sources, q: { word: string; within?
   const [r, ...others] = hits;
   const greek = L.lang[r] === 'G';
   // Strong's own entry covers every sense of its number (H7225G and H7225H are both 7225).
-  const strong = STRONGS[`${L.key[r][0]}${Number(L.key[r].slice(1).replace(/\D+$/, ''))}`];
+  const strong = strongs(`${L.key[r][0]}${Number(L.key[r].slice(1).replace(/\D+$/, ''))}`);
   const lex = greek ? await getLex(a, r) : null;
   const abbott = lex?.s === 'tbesg' ? lex.d.map((x) => x[0]).join('').trim() : '';
   const inside = keepWithin(b, q.within);

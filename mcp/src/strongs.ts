@@ -17,6 +17,7 @@ export interface Strong {
 const tidy = (s = '') => s.replace(/\s+/g, ' ').trim();
 
 /** "H7225" -> its entry, as printed: where the word comes from, then its meaning. */
-export const STRONGS: Record<string, Strong | undefined> = Object.fromEntries(
-  Object.entries(raw).map(([n, e]) => [n, { n, entry: tidy(`${e.derivation ?? ''} ${e.strongs_def ?? ''}`), kjv: tidy(e.kjv_def) }]),
-);
+export function strongs(n: string): Strong | undefined {
+  const e = raw[n];
+  return e && { n, entry: tidy(`${e.derivation ?? ''} ${e.strongs_def ?? ''}`), kjv: tidy(e.kjv_def) };
+}

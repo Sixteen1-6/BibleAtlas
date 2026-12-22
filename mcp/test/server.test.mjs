@@ -1,6 +1,8 @@
 // Runs the built server as a real MCP client would, against the built data.
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { copyFileSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { after, before, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { Client } from '@modelcontextprotocol/client';
@@ -274,6 +276,26 @@ test('counts agree with the verses given', async () => {
   assert.equal(word.match(/^Ephesians \d+:\d+ {2}/gm).length, Number(inBook));
   const found = await ok('search', { query: 'Jericho', within: 'Luke', limit: 50 });
   assert.equal(found.match(/^Luke \d+:\d+ {2}/gm).length, Number(/^(\d+) verse/.exec(found)[1]));
+});
+
+test('the first search does not wait for an index, and other data makes its own with the same answers', async () => {
+  const saved = here('../dist/search-index.json');
+  const { build } = JSON.parse(readFileSync(saved, 'utf8'));
+  assert.equal(build, JSON.parse(data('meta.json')).buildId);
+  // A copy of the server with no index beside it.
+  const dir = mkdtempSync(join(tmpdir(), 'atlas-mcp-'));
+  copyFileSync(here('../dist/bible-atlas-mcp.mjs'), join(dir, 'server.mjs'));
+  const bare = new Client({ name: 'test', version: '1' });
+  try {
+    await bare.connect(new StdioClientTransport({ command: process.execPath, args: [join(dir, 'server.mjs'), '--data', here('../../web/public/data')] }));
+    for (const query of ['yea though I walk', 'stil small voice', 'three score and ten', 'hast thou not known', 'loving kindness']) {
+      const r = await bare.callTool({ name: 'search', arguments: { query } });
+      assert.equal(r.content[0].text.normalize('NFC'), await ok('search', { query }));
+    }
+  } finally {
+    await bare.close();
+    rmSync(dir, { recursive: true });
+  }
 });
 
 test('sources are all open, and name no closed translation', async () => {

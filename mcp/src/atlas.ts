@@ -4,6 +4,7 @@ import wasm from '../../web/src/engine/atlas.wasm';
 import { type Atlas, DATA_BASE, chapterName, chapterRange, loadAtlas, locate, rangeLabel } from '../../web/src/data/atlas';
 import { buildExtra, type Extra } from '../../web/src/data/search';
 import { fetchRetry } from './files';
+import { savedIndex } from './ready';
 
 interface Engine {
   memory: WebAssembly.Memory;
@@ -73,13 +74,18 @@ export async function openBible(): Promise<Bible> {
     if (!t) texts.set(which, (t = lines(`search/${which.toLowerCase()}.txt`)));
     return t;
   };
+  const makeExtra = async (): Promise<Extra> => {
+    const names = ['KJV', 'ASV'];
+    const [kjv, asv, ready] = await Promise.all([older('KJV'), older('ASV'), savedIndex(a.meta.buildId)]);
+    return ready ? { names, lines: [kjv, asv], ...ready } : buildExtra(names, [kjv, asv], bsb);
+  };
   return {
     a,
     bsb,
     works: shelf.works,
     engine,
     older,
-    extra: () => (extra ??= Promise.all([older('KJV'), older('ASV')]).then((t) => buildExtra(['KJV', 'ASV'], t, bsb))),
+    extra: () => (extra ??= makeExtra()),
   };
 }
 

@@ -61,4 +61,6 @@ The word links between the BSB and the original words slip by a word or two in s
 
 ## How it is built
 
-The lookups, search and themes are the site's own code in `web/src/data`, bundled by `build.mjs`, so the two always agree. `make mcp` also runs the tests, which start the built server and call it as a client would.
+The lookups, search and themes are the site's own code in `web/src/data`, bundled by `build.mjs`, so the two always agree. The build also writes `dist/search-index.json`, so the first search does not wait while three Bibles are indexed. Keep it beside the server; without it, or with other data, the server makes the index itself on the first search.
+
+`make mcp` also runs the tests, which start the built server and call it as a client would.
