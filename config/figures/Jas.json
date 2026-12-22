@@ -107,6 +107,42 @@
       ]
     },
     {
+      "id": "james-1-19-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "James 1:19",
+      "strength": "some interpreters",
+      "short": "Three short charges, with no “and” in Greek",
+      "about": "James gives three short charges in a row: be quick to listen, slow to speak, slow to anger. In James's Greek they stand side by side with no “and” to join them; the BSB adds one before the last.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "James 1:19",
+        "words": "quick to listen, slow to speak, and slow to anger",
+        "means": "three charges set down one after another, in Greek with no joining word"
+      },
+      "original": {
+        "note": "In James's Greek the three charges begin tachys (quick), bradys (slow), bradys (slow), with no word for “and” between them.",
+        "strong": [
+          "G5036",
+          "G1021"
+        ]
+      },
+      "evidence": "Bullinger gives James 1:19-20 as an example of Asyndeton (no-ands), and marks with a dash each place where the joining word is left out: before slow to speak and before slow to wrath.",
+      "limit": "The “and” before “slow to anger” is the BSB's own; the Greek has none. The writer cited names the figure here but does not say what it does in this verse.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:19-20",
+          "at": "Asyndeton, or No-Ands, p. 148",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/148/mode/1up",
+          "quote": "be swift to hear, -slow to speak, -slow to wrath:",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-1-23-simile",
       "kind": "figure",
       "form": "simile",
@@ -150,6 +186,51 @@
           "quote": "As a man may behold his natural face in a mirror, so the hearer may perceive his moral visage in God's Word. This faithful portraiture of man's soul in Scripture, is the strongest proof of the truth of the latter.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "james-1-24-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "James 1:24",
+      "strength": "commonly held",
+      "short": "He looks, and goes away, and at once forgets",
+      "about": "The man at the mirror looks at himself, and goes away, and at once forgets. The repeated “and” in James's Greek stresses how hasty and light-minded he is. James says this is what a person is like who hears the word and does not carry it out.",
+      "refs": [
+        "James 1:23"
+      ],
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "James 1:24",
+        "words": "after observing himself goes away and immediately forgets",
+        "means": "one act joined to the next with “and”, showing how hasty and light-minded the man is"
+      },
+      "original": {
+        "note": "In James's Greek kai, “and”, comes twice: he looked at himself, and has gone away, and at once forgot. The BSB puts “after” for the first; its opening “and” stands for gar, “for”.",
+        "strong": [
+          "G2532",
+          "G1063"
+        ]
+      },
+      "evidence": "J. A. Bengel says the repeated kai (and) has great force in expressing the man's haste and levity. Bullinger lists the verse under Polysyndeton and says the repeated and greatly stresses this, quoting Bengel's words for it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "James 1:24",
+          "quote": "The repetition of καὶ has great force in expressing this hastiness joined with levity.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/1.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:24",
+          "at": "Polysyndeton, or Many-Ands, p. 226",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/226/mode/1up",
+          "quote": "Here the repeated “and” greatly emphasises what Bengel calls the “hastiness joined with levity” of the natural man.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -467,6 +548,97 @@
           "quote": "“Therewith bless we God, even the Father.” Lit., the God and Father : i.e., God, yes-even that God who is our Father",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "james-4-13-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "James 4:13",
+      "strength": "commonly held",
+      "short": "Plan upon plan, joined with “and” in Greek",
+      "about": "The plans run on: we will go, and spend a year, and do business, and make a profit. In James's Greek “and” joins each plan to the one before. The repeated “and” can be heard as a mind at ease that feels secure. James answers: “You do not even know what will happen tomorrow!”",
+      "refs": [
+        "James 4:14"
+      ],
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "James 4:13",
+        "words": "we will go to this or that city, spend a year there, carry on business, and make a profit",
+        "means": "plan joined to plan, which can be heard as the voice of a mind at ease that feels secure"
+      },
+      "original": {
+        "note": "In James's Greek kai, “and”, comes three times: before spending a year, before trading and before making a profit. The BSB keeps only the last.",
+        "strong": [
+          "G2532"
+        ]
+      },
+      "evidence": "J. A. Bengel says the repeated conjunction and expresses the will of a mind at ease. Bullinger lists the verse under Polysyndeton and passes on Bengel's reading of it: the caprice of a mind that feels secure and is indifferent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "James 4:13",
+          "quote": "The repetition of the conjunction, and, expresses the will of a mind at ease.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/4.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "James 4:13",
+          "at": "Polysyndeton, or Many-Ands, p. 226",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/226/mode/1up",
+          "quote": "The Polysyndeton here, Bengel says, expresses the caprice of a mind secure and indifferent-the will of a mind at ease.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-5-6-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "James 5:6",
+      "strength": "commonly held",
+      "short": "Three short statements, with no “and” in Greek",
+      "about": "In James's Greek three short statements stand side by side with no “and”: you condemned, you murdered the righteous, he does not resist you. Between the first two, the missing “and” may express haste. All three may also lead straight on to the conclusion: “Be patient, then, brothers”.",
+      "refs": [
+        "James 5:7"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "James 5:6",
+        "words": "You have condemned and murdered the righteous, who did not resist you",
+        "means": "three statements that in Greek have no joining word: the first two may express haste, and all three may lead straight on to the call to be patient"
+      },
+      "original": {
+        "note": "In James's Greek three verbs follow one another, you condemned, you murdered, he does not resist, with no word for “and” or “who” between the statements.",
+        "strong": [
+          "G2613",
+          "G5407",
+          "G0498"
+        ]
+      },
+      "evidence": "J. A. Bengel says of the two verbs, you have condemned, you have killed, that leaving out the conjunction expresses haste. E. W. Bullinger lists the verse under Asyndeton (no-ands): the translators, by putting in and twice, destroyed the figure and hid the conclusion. He quotes the verse without it, straight on into the call to be patient in verse 7.",
+      "limit": "The figure is in the Greek and does not show in the BSB, which joins the statements with “and” and “who”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "James 5:6",
+          "quote": "The omission of the conjunction expresses haste.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/5.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "James 5:6",
+          "at": "Asyndeton, or No-Ands, p. 148",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/148/mode/1up",
+          "quote": "Here the translators have inserted “ and ” twice in italics, utterly destroying the figure and hiding the conclusion. “Ye have condemned, -ye have killed the just [ One ]; -He doth not resist you. Be patient therefore, brethren, unto the coming of the Lord.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

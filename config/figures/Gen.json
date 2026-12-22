@@ -2716,6 +2716,43 @@
       ]
     },
     {
+      "id": "genesis-19-12-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Genesis 19:12",
+      "strength": "some interpreters",
+      "short": "Lot's household, named one by one",
+      "about": "The two men ask Lot if he has anyone else there, and they name his household one after another: a son-in-law, sons, daughters and anyone else in the city who belongs to him. In Hebrew an “and” joins on each one after the first.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Genesis 19:12",
+        "words": "a son-in-law, your sons or daughters, or anyone else in the city who belongs to you",
+        "means": "Lot's household set down one after another: son-in-law, sons, daughters and all who belong to him"
+      },
+      "original": {
+        "note": "In Hebrew “and” stands before the sons, before the daughters and before the last phrase; the BSB has a comma for the first and “or” for the other two.",
+        "strong": [
+          "H1121",
+          "H1323",
+          "H3605"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton (many-ands), setting the son-in-law, the sons, the daughters and all that Lot has in the city on lines of their own, each after the first opening with “and”. He does not say what the figure adds here.",
+      "limit": "This note says only that each part of the household is added in turn. It claims no special effect for the repeated “and”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 19:12",
+          "at": "Polysyndeton, or Many-Ands, p. 210",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/210/mode/1up",
+          "quote": "“And the men said unto Lot Hast thou here any beside? son-in-law, and thy sons, and thy daughters, and whatsoever thou hast in the city, and bring them out of this place.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-19-24-hendiadys",
       "kind": "figure",
       "form": "hendiadys",
@@ -3005,6 +3042,46 @@
           "quote": "The command to offer him was intended only for trial, and it appearing, upon trial, that Abraham did indeed love God better than he loved Isaac, the end of the command was answered; and therefore the order is countermanded",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "genesis-22-9-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Genesis 22:9-10",
+      "strength": "some interpreters",
+      "short": "Abraham's acts told one by one",
+      "about": "Abraham builds the altar, arranges the wood, binds Isaac, places him on it, reaches out his hand and takes the knife. In Hebrew each act is joined to the one before by “and”. This marks off every act from the next and stresses how solemn and deliberate Abraham was.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Genesis 22:9",
+        "words": "Abraham built the altar there and arranged the wood. He bound his son Isaac and placed him on the altar",
+        "means": "each of Abraham's acts marked off from the next, showing how solemn and deliberate he was"
+      },
+      "original": {
+        "note": "In Hebrew every act in these two verses, from arriving to taking the knife, opens with “and”. The BSB keeps three of these and drops or rewords the others.",
+        "strong": [
+          "H0935",
+          "H1129",
+          "H6186",
+          "H6123",
+          "H7760",
+          "H7971",
+          "H3947"
+        ]
+      },
+      "evidence": "Bullinger lists the passage under Polysyndeton (many-ands): the figure stresses the solemnity and deliberation of Abraham's actions and marks each off from the other. He sets out the acts, from coming to the place to taking the knife, joined by “and”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 22:9-11",
+          "at": "Polysyndeton, or Many-Ands, p. 210",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/210/mode/1up",
+          "quote": "The solemnity and deliberation of Abraham’s actions is emphasised, and each is marked off from the other by this figure:- and they came to the place which God had told him of; and Abraham built an altar there, and laid the wood in order, and bound Isaac his son, and laid him on the altar upon the wood: and Abraham stretched forth his hand: and took the knife to slay his son:",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3404,6 +3481,47 @@
           "quote": "These words graphically describe Esau’s complete indifference to the spiritual privileges of which he had denuded himself. There is no regret, no sad feeling that he had prolonged his life at too high a cost. And if Jacob is cunning, and mean in the advantage he took of his brother, still he valued these privileges",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "genesis-25-34-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Genesis 25:34",
+      "strength": "some interpreters",
+      "short": "Esau “ate and drank and then got up and went away”",
+      "about": "With “and” between them, Esau's four acts are told without haste, and each is dwelt on. This may show that he was not caught by a sudden temptation, but despised his birthright deliberately.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Genesis 25:34",
+        "words": "ate and drank and then got up and went away",
+        "means": "each step of what Esau did, pointed out by itself, showing that he despised his birthright deliberately"
+      },
+      "refs": [
+        "Hebrews 12:16-17"
+      ],
+      "original": {
+        "note": "In Hebrew each of the four verbs opens with “and”, and so does the next one, “despised”.",
+        "strong": [
+          "H0398",
+          "H8354",
+          "H6965",
+          "H1980",
+          "H0959"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton (many-ands): there is no haste in the words, as there was none in the deed; each part is pointed out and dwelt upon, to show that Esau did not fall under a sudden temptation but despised his birthright deliberately. He points to Hebrews 12:16-17.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 25:34",
+          "at": "Polysyndeton, or Many-Ands, p. 211",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/211/mode/1up",
+          "quote": "Here our attention is drawn to the deliberateness of Esau’s action. There is no haste in the words, as there was none in Esau’s deed. Each part of it is minutely pointed out, and dwelt upon, as showing that Esau did not fall under some sudden temptation, but that he deliberately and wilfully “despised his birthright.” (See Heb 12:16-17.)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4330,6 +4448,44 @@
           "quote": "A Judah’s words: “The man did solemnly protest unto us, etc.” B Jacob’s act: “If thou wilt send.” B Jacob’s act: “But if thou wilt not send him.” A Joseph’s words: “For the man said unto us, etc.” In A and A , we have Joseph’s words; and in B and B , Jacob’s action.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-43-8-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Genesis 43:8",
+      "strength": "some interpreters",
+      "short": "Judah's appeal, one clause upon another",
+      "about": "Judah urges his father to let them all go and get the food they so badly need. In Hebrew his plea runs on with “and” before each step: rise, go, live, not die. The repeated “and” heightens the effect of his appeal.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Genesis 43:8",
+        "words": "and we will go at once, so that we may live and not die—neither we, nor you, nor our children",
+        "means": "Judah's plea set out clause upon clause, to heighten its effect on his father"
+      },
+      "original": {
+        "note": "In Hebrew “and” stands before rise, go, live and not die, and gam, “also”, before we, you and our children. The BSB puts it more smoothly, with “at once”, “so that” and “neither” with “nor”.",
+        "strong": [
+          "H6965",
+          "H1980",
+          "H2421",
+          "H4191",
+          "H1571"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton (many-ands), used to heighten the effect of Judah's appeal to his father to let them all go for the food they needed. He says the figure shows more clearly in the Hebrew, since the English partly hides it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 43:8",
+          "at": "Polysyndeton, or Many-Ands, p. 211",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/211/mode/1up",
+          "quote": "This is shown more clearly in the Hebrew; it is partly hidden in the A.V. ... Here, the Polysyndeton is used to heighten the effect of Judah’s appeal to his father to let them all depart and procure the food they so greatly needed.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

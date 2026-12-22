@@ -1,6 +1,39 @@
 {
   "notes": [
     {
+      "id": "numbers-5-22-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Numbers 5:22",
+      "strength": "commonly held",
+      "short": "“Amen, Amen”: a wife's “so be it,” said twice",
+      "about": "A wife suspected of being unfaithful answers the priest's oath with “Amen, Amen,” that is, “so be it.” Saying the word twice is meant to show her innocence, and that she is willing for God to deal with her as she deserves.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Numbers 5:22",
+        "words": "Amen, Amen",
+        "means": "“so be it,” doubled to show her innocence and her willingness for God to deal with her as she deserves"
+      },
+      "evidence": "Matthew Poole says the word is doubled by her as evidence of her innocence and of her ardent desire that God deal with her as she deserves. Robert Jamieson (Jamieson, Fausset and Brown) explains the doubled word the same way, and calls Amen a “so be it” to the curses in the oath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Numbers 5:22",
+          "quote": "The word is doubled by her as an evidence of her innocency, and ardent desire that God would deal with her according to her desert.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/numbers/5.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Numbers 5:22",
+          "quote": "The Israelites were accustomed, instead of formally repeating the words of an oath merely to say, \"Amen,\" a \"so be it\" to the imprecations it contained. The reduplication of the word was designed as an evidence of the woman's innocence, and a willingness that God would do to her according to her desert.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-6-7-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -488,6 +521,44 @@
       ]
     },
     {
+      "id": "numbers-17-12-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Numbers 17:12",
+      "strength": "some interpreters",
+      "short": "“We are lost; we are all lost!”: a doubled cry",
+      "about": "After Aaron's staff is brought out, the frightened Israelites cry to Moses, “We are lost; we are all lost!” The same word comes twice, and the second time “all” is added. The doubling may lay stress on the cry of a frightened people.",
+      "refs": [
+        "Numbers 17:13"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Numbers 17:12",
+        "words": "We are lost; we are all lost!",
+        "means": "a frightened people's cry that every one of them is lost"
+      },
+      "original": {
+        "note": "In Hebrew one and the same word, “we are lost,” is said twice, with only “all of us” between.",
+        "strong": [
+          "H0006"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists Numbers 17:12-13 under Epizeuxis (duplication). He says the people were frightened and cried to Moses, and points out the Hebrew word repeated in their cry that they all perish, besides the doubled word in the next verse.",
+      "limit": "The next verse doubles a word too: the Hebrew has the word for “comes near” twice in a row, where the BSB has it once.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 17:12-13",
+          "at": "Epizeuxis, or Duplication, p. 192",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/192/mode/1up",
+          "quote": "After Aaron’s rod had been brought forth, the people were frightened and cried to Moses, “Behold, we die, we perish, we all perish. ... Here the figure is הַקָּרֵב הַקָּרֵב (hakkahrev hakkahrev), cometh near, cometh near. ... There is also the repetition of the word אָבָדְנוּ (ahvadnoo), “we perish, we all perish.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-18-8-same",
       "kind": "parallelism",
       "form": "same",
@@ -522,6 +593,41 @@
           "quote": "The notion of משׁמרת, keeping, as in Exo 12:6 ; Exo 16:23 , Exo 16:32 , is defined in the second parallel clause as משׁחה, a portion (see at Lev 7:35 ). The priests were to keep all the heave-offerings, as the portion which belonged to them",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "numbers-21-23-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Numbers 21:23",
+      "strength": "some interpreters",
+      "short": "“Would not let Israel pass” says less than he did",
+      "about": "The words say only that Sihon would not let Israel pass, which is less than he did. He forbade them to cross and, as the verse goes on to tell, he gathered his whole army and fought against them.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Numbers 21:23",
+        "words": "would not let Israel pass through his territory",
+        "means": "he forbade Israel to cross and opposed them, even with force"
+      },
+      "original": {
+        "note": "In Hebrew the verb is natan, to give: Sihon would not give Israel leave to pass.",
+        "strong": [
+          "H5414"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Tapeinosis, stated negatively: the Hebrew says that Sihon would not give permission, but he did more. He prohibited Israel from passing, as the rest of the verse explains, and opposed them even by force.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 21:23",
+          "at": "Tapeinosis, or Demeaning, p. 160",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/160/mode/1up",
+          "quote": "“And Sihon would not suffer Israel to pass through his border.” Heb.: “would not give permission,” i.e., he did more, he prohibited them, as the verse goes on to explain, and opposed them even to the extent of using force",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

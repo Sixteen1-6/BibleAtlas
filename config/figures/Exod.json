@@ -1,6 +1,46 @@
 {
   "notes": [
     {
+      "id": "exodus-1-7-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Exodus 1:7",
+      "strength": "some interpreters",
+      "short": "Israel's growth, told step upon step",
+      "about": "Israel was fruitful, increased, multiplied, became numerous and filled the land. In Hebrew each step after the first is joined on with “and”. The run of steps impresses on us how marvellous this increase was, given by God's blessing.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Exodus 1:7",
+        "words": "were fruitful and increased rapidly; they multiplied and became exceedingly numerous, so that the land was filled with them",
+        "means": "Israel's growth told step upon step, to impress on us how marvellous it was under God's blessing"
+      },
+      "refs": [
+        "Psalm 105:24"
+      ],
+      "original": {
+        "note": "In Hebrew “and” stands before increased, multiplied, became numerous and was filled. The BSB keeps two of these and has a semicolon and “so that” for the others.",
+        "strong": [
+          "H8317",
+          "H7235",
+          "H6105",
+          "H4390"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton (many-ands), used here to impress us with the marvellous increase of Israel by God's blessing, and points to Psalm 105:24.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 1:7",
+          "at": "Polysyndeton, or Many-Ands, p. 211",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/211/mode/1up",
+          "quote": "Here the figure is employed in order to impress us with the marvellous increase of Israel by the Divine blessing (See Psa 105:24; Psa 107:33)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-2-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -26,6 +66,40 @@
           "quote": "“And there went a man of the house (i.e., lineage) of Levi.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-2-12-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Exodus 2:12",
+      "strength": "some interpreters",
+      "short": "“This way and that”: Moses looked all around",
+      "about": "Before he strikes the Egyptian, Moses looks “this way and that”. In Hebrew one little word is said twice, “this and this”. Saying it twice stresses that he looked in every direction.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Exodus 2:12",
+        "words": "this way and that",
+        "means": "every direction: Moses looked all around him"
+      },
+      "original": {
+        "note": "In Hebrew the words are koh vakoh, the same word twice with “and” between; English says “this” and then “that”.",
+        "strong": [
+          "H3541"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Epizeuxis (duplication): the Hebrew says this and this, and the repetition stresses the fact that Moses looked in every direction.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 2:12",
+          "at": "Epizeuxis, or Duplication, p. 191",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/191/mode/1up",
+          "quote": "Here the Hebrew כֹּה וָכֹה ( kōh vahkōh ), this and this, is well translated, The repetition emphasizes the fact that he looked in every direction.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1345,6 +1419,35 @@
       ]
     },
     {
+      "id": "exodus-15-16-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Exodus 15:16",
+      "strength": "some interpreters",
+      "short": "“Pass by” said twice can mean all the way, safely",
+      "about": "The song looks ahead: the nations will be still “until Your people pass by, O LORD, until the people You have bought pass by.” Nearly the same words come twice, and the second time God's people are those He has bought. The doubling can be read as saying they will pass all the way over and be safe.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Exodus 15:16",
+        "words": "until Your people pass by, O LORD, until the people You have bought pass by",
+        "means": "until God's people have passed all the way over and are safe on the other side"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epizeuxis (duplication) and says the repeated words mean: until God's people have passed over completely and are safe on the other side.",
+      "limit": "The verse does not name the place they cross, and this note does not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 15:16",
+          "at": "Epizeuxis, or Duplication, p. 191",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/191/mode/1up",
+          "quote": "Till thy people pass over, O Lord, till the people pass over, which thou hast purchased ... i.e., till thy people have completely passed over and are safe on the other side.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-17-7-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -2090,6 +2193,43 @@
       ]
     },
     {
+      "id": "exodus-23-30-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Exodus 23:30",
+      "strength": "some interpreters",
+      "short": "“Little by little”: a doubled word for slow steps",
+      "about": "God says He will drive the peoples of Canaan out ahead of Israel “little by little.” The doubled word means by very slow degrees: not in a single year, as the verse before says, but a small step at a time, “until you become fruitful and possess the land.”",
+      "refs": [
+        "Exodus 23:29"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Exodus 23:30",
+        "words": "Little by little",
+        "means": "by very slow degrees"
+      },
+      "original": {
+        "note": "In Hebrew the word for “little” simply stands twice, “little, little,” with no word for “by” between.",
+        "strong": [
+          "H4592"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epizeuxis (duplication). He says the Hebrew is “little, little,” with no word for “by” or “and,” and that it means God will drive them out by very slow degrees.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 23:30",
+          "at": "Epizeuxis, or Duplication, p. 191",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/191/mode/1up",
+          "quote": "“By little and little I will drive them out from before thee,” מְעַט מְעַט (me-at, me-at) ... little, little, I will drive, etc. ... i.e., I will drive them out by very slow degrees. ... no “by” or “and” in the Hebrew of this passage",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-28-2-hendiadys",
       "kind": "figure",
       "form": "hendiadys",
@@ -2266,6 +2406,51 @@
           "quote": "Supply after the word “sin,” “well and good,” “I am content,” or some such phrase. Similar instances of aposiopesis will be found in Dan 3:15",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "exodus-34-6-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Exodus 34:6",
+      "strength": "commonly held",
+      "short": "“The LORD, the LORD”: God says His own name twice",
+      "about": "Passing in front of Moses, God proclaims His own name twice: “The LORD, the LORD.” The doubling gives the name weight. It can be read as making Moses more attentive, and as holding up the wonderful name that this verse and the next go on to proclaim.",
+      "refs": [
+        "Exodus 34:7"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Exodus 34:6",
+        "words": "The LORD, the LORD",
+        "means": "God's own name, said twice for emphasis"
+      },
+      "original": {
+        "note": "In Hebrew it is God's own name, Yahweh, that stands twice side by side. The BSB prints it as “the LORD.”",
+        "strong": [
+          "H3068"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epizeuxis (duplication) and says it means that God proclaimed His wonderful name. John Calvin says the name is uttered twice by way of emphasis, to make Moses more attentive.",
+      "limit": "The two writers stress different things: one, how wonderful the name is; the other, that saying it twice made Moses attend.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 34:6",
+          "at": "Epizeuxis, or Duplication, p. 191",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/191/mode/1up",
+          "quote": "Here, if we were to translate the figure idiomatically, it means that He proclaimed the wonderful name, Jehovah! (which He did in the sixth and seventh verses).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 34:6",
+          "quote": "First of all, the name of Jehovah is uttered twice by way of emphasis, in order that Moses might be rendered more attentive.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

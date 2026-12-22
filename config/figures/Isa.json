@@ -1,6 +1,46 @@
 {
   "notes": [
     {
+      "id": "isaiah-1-1-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Isaiah 1:1",
+      "strength": "some interpreters",
+      "short": "Four kings, named with no “and” in Hebrew",
+      "about": "The title of Isaiah's book names the four kings of Judah in whose days he saw his vision. In Hebrew the names simply follow one another, with no “and” between any of them. The titles of Hosea and Micah list their kings of Judah the same way.",
+      "refs": [
+        "Hosea 1:1",
+        "Micah 1:1"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Isaiah 1:1",
+        "words": "Uzziah, Jotham, Ahaz, and Hezekiah",
+        "means": "the four kings of Judah in Isaiah's time, set down one after another"
+      },
+      "original": {
+        "note": "In Hebrew no “and” stands between the four names; the BSB adds one before the last.",
+        "strong": [
+          "H5818",
+          "H3147",
+          "H0271",
+          "H2396"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the four kings are listed without the Hebrew joining word, and calls it the asyndeton of a list, the same as in the titles of Hosea and Micah.",
+      "limit": "The writer names the figure but gives no special effect for it here, so the note claims none.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 1:1",
+          "quote": "The four kings are enumerated without a Vav cop.; there is the same asyndeton enumerativum as in the titles to the books of Hosea and Micah.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-6-10-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -1576,6 +1616,45 @@
       ]
     },
     {
+      "id": "isaiah-2-12-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Isaiah 2:12-16",
+      "strength": "some interpreters",
+      "short": "“And” after “and”: every high thing brought low",
+      "about": "Isaiah names what the Day of the LORD will come against: cedars, oaks, mountains, hills, towers, walls, ships and vessels. In Hebrew each one is joined on with “and”. The repeated “and” shows how complete it will be when the LORD rises to shake the earth (verse 19).",
+      "refs": [
+        "Isaiah 2:17",
+        "Isaiah 2:19"
+      ],
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Isaiah 2:16",
+        "words": "against every ship of Tarshish, and against every stately vessel",
+        "means": "the last two in a long list of high things, each joined on with “and” in Hebrew, to show how complete the shaking of the earth will be"
+      },
+      "original": {
+        "note": "In Hebrew “and upon” comes before each of the eight things in verses 13 to 16, from the cedars to the stately vessels; the BSB keeps the “and” only before the last.",
+        "strong": [
+          "H5921"
+        ]
+      },
+      "evidence": "Bullinger lists Isaiah 2:11-19 under Polysyndeton (many-ands): the figure is used to set out how completely the LORD will shake the earth.",
+      "limit": "The figure is in the Hebrew wording. The BSB leaves out most of the ands and keeps the repeated “against”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 2:11-19",
+          "at": "Polysyndeton, or Many-Ands, p. 214",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/214/mode/1up",
+          "quote": "Here the figure is employed to set forth the completeness of the manner in which Jehovah will shake terribly the earth",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-2-22-question",
       "kind": "figure",
       "form": "question",
@@ -1750,6 +1829,45 @@
           "quote": "God reasons with these great men ... What cause have you for it? What good does it do you?\" ... Do you think you had power given you for such a purpose as this?\" Note, There is nothing more unaccountable, and yet nothing which must more certainly be accounted for, than the injuries and abuses that are done to God's people",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-3-18-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Isaiah 3:18-23",
+      "strength": "some interpreters",
+      "short": "Zion's finery, taken piece by piece with “and”",
+      "about": "Isaiah names one by one the ornaments and clothes that the Lord will take from the proud women of Zion, from anklets to shawls. “And” is said again and again, which marks how detailed His judgment on them is: it reaches down to each small thing.",
+      "refs": [
+        "Isaiah 3:16-17"
+      ],
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Isaiah 3:18",
+        "words": "their anklets and headbands and crescents",
+        "means": "the first of the finery to be taken, each thing joined on with “and”, marking how detailed the Lord's judgment is"
+      },
+      "original": {
+        "note": "In Hebrew “and” joins sixteen of the twenty-one things in verses 18 to 23 to the one before; the BSB has fewer ands and uses commas for the rest.",
+        "strong": [
+          "H5914",
+          "H7636",
+          "H7720"
+        ]
+      },
+      "evidence": "Bullinger lists Isaiah 3:17-26 with 4:1 under Polysyndeton (many-ands): the many ands in these verses mark how minutely the Lord judges the daughters of Zion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 3:17-26",
+          "at": "Polysyndeton, or Many-Ands, p. 217",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/217/mode/1up",
+          "quote": "Here, we have, in these few verses, the “many ands” marking the minuteness of the Lord’s judgment on the daughters of Zion.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3588,6 +3706,50 @@
       ]
     },
     {
+      "id": "isaiah-12-2-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 12:2",
+      "strength": "commonly held",
+      "short": "“The LORD GOD”: His name said twice in Hebrew",
+      "about": "This song of the saved says God's own name twice together, first in its short form and then in full. Saying it twice seems meant to give it weight, and can also show that He never changes. The song at the sea, which this one echoes, has the name once here (Exodus 15:2).",
+      "refs": [
+        "Exodus 15:2"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 12:2",
+        "words": "the LORD GOD",
+        "means": "God's own name said twice over for weight; it can also point to Him as the One who never changes"
+      },
+      "original": {
+        "note": "In Hebrew the words are Yah, the short form of God's name, and then Yahweh, the full form; the BSB prints them as “LORD” and “GOD”.",
+        "strong": [
+          "H3050",
+          "H3068"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the repeated name denotes emphasis, and that God's character does not change. Albert Barnes says it seems to be for emphasis, or perhaps to show that Yahweh is always the same; he adds that the Septuagint and two Hebrew copies leave out the short form, but the best copies keep it.",
+      "limit": "The old Greek translation and two Hebrew copies have the name only once here, and scholars differ over this; the best Hebrew copies keep both.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 12:2",
+          "quote": "The repetition of the name denotes emphasis, and the unchangeableness of God's character.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 12:2",
+          "quote": "\"the repetition\" of the name seems to be used to denote \"emphasis;\" or perhaps to indicate that Yahweh is the same always - an unchangeable God. In two codices of Kennicott, however, the name יה yâh is omitted, and it has been conjectured by some that the repetition is an error of transcribers; but the best MSS. retain it. The Septuagint, the Chaldee, and the Syriac, however, omit it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-12-3-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -4259,6 +4421,40 @@
           "quote": "we have stated that the gates mean crowded places, in which public meetings were held. He threatens that there will be mourning in each of the cities, and mourning of no ordinary kind, for it will be spread through every one of the most crowded assemblies.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-15-1-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Isaiah 15:1",
+      "strength": "some interpreters",
+      "short": "“Ruined, destroyed”: Moab's fall, with no “and”",
+      "about": "Two words for ruin follow each other with no “and”, first for Ar, Moab's capital, and then again for Kir, its fortress. Once would have been enough. Isaiah says it over again, like a man whose eyes are held on the dreadful sight of a land undone in one night.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Isaiah 15:1",
+        "words": "Ar in Moab is ruined, destroyed in a night! Kir in Moab is devastated, destroyed in a night!",
+        "means": "the same ruin told in two words with no “and”, each time, as by one who cannot look away from the sight"
+      },
+      "original": {
+        "note": "In Hebrew, as in the BSB, no “and” joins the second verb to the first, either for Ar or for Kir.",
+        "strong": [
+          "H7703",
+          "H1820"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the two verbs mean almost the same, and that the prophet says twice what once would have covered, as if made to keep his eye on the awful sight. He names the asyndeton here, and with it the repeating of the clause.",
+      "limit": "The whole clause also comes twice, for Ar and for Kir. The writer counts that as a second figure; this note is on the missing “and”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 15:1",
+          "quote": "shuddad and nidmâh are almost coincident, so far as the sense is concerned ... The prophet repeats twice what it would have been quite sufficient to say once, just as if he had been condemned to keep his eye fixed upon the awful spectacle (on the asyndeton, see at Isa 33:9; and on the anadiplosis, Isa 15:8",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -5140,6 +5336,51 @@
       ]
     },
     {
+      "id": "isaiah-21-9-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 21:9",
+      "strength": "widely agreed",
+      "short": "“Fallen, fallen”: one word said twice over Babylon",
+      "about": "The news of Babylon's end opens with one word said twice. Saying “fallen” twice gives it weight and shows that the city's fall is certain. It can also show how great and complete that fall is. The same words are cried over Babylon the great in Revelation 18:2.",
+      "refs": [
+        "Revelation 18:2"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 21:9",
+        "words": "Fallen, fallen",
+        "means": "a fall that is certain; the doubled word can also show how great and complete it is"
+      },
+      "evidence": "Bullinger lists the verse under Epizeuxis: the word is doubled to stress the certainty and greatness of the city's fall and how complete its overthrow is. Albert Barnes says the city's ruin is certain, and that the repetition denotes emphasis and certainty. A. R. Fausset (Jamieson, Fausset and Brown) says it expresses emphasis and certainty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 21:9",
+          "at": "Epizeuxis, or Duplication, p. 194",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/194/mode/1up",
+          "quote": "to emphasize the certainty and the greatness of the fall of that great city, and the completeness of its final overthrow.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 21:9",
+          "quote": "That is, her ruin is certain. ... The \"repetition\" of this declaration that 'Babylon is fallen,' denotes emphasis and certainty.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 21:9",
+          "quote": "The repetition expresses emphasis and certainty",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-21-11-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -5979,6 +6220,45 @@
       ]
     },
     {
+      "id": "isaiah-27-4-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Isaiah 27:4",
+      "strength": "some interpreters",
+      "short": "“Thorns and briers”: in Hebrew, with no “and”",
+      "about": "God, keeper of the vineyard, dares thorns and briers, a picture of its enemies, to face Him. In Hebrew the two words stand with no “and”, though elsewhere Isaiah joins them with one (5:6). The missing “and” fits the stir of feeling in the One who defends it.",
+      "refs": [
+        "Isaiah 5:6",
+        "Isaiah 7:23-25",
+        "Isaiah 27:2-3"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Isaiah 27:4",
+        "words": "thorns and briers",
+        "means": "the vineyard's enemies, named in two words with no “and” in Hebrew, as the One who defends it speaks with strong feeling"
+      },
+      "original": {
+        "note": "In Hebrew the words are shamir, shayit, with no “and” between them; in Isaiah 5:6 and 7:23-25 the same two words are joined by “and”.",
+        "strong": [
+          "H8068",
+          "H7898"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the two words stand without the joining word that is usual elsewhere, and that this fits the excitement of the exalted Defender. He reads the thorns and thistles as a picture of the enemies of God's people.",
+      "limit": "The figure is in the Hebrew wording, which the BSB smooths by adding “and”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 27:4",
+          "quote": "Jehovah challenges these, and says, Who is there, then, that gives me thorns, thistles! ... The asyndeton, instead of ... which is customary elsewhere, corresponds to the excitement of the exalted defender. ... thorns and thistles are a figurative representation of the enemies of the church",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-27-7-question",
       "kind": "figure",
       "form": "question",
@@ -6023,6 +6303,66 @@
           "quote": "But is Jacob smitten as his enemies are? No, by no means; to him the property is altered, and it becomes quite another thing.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-28-10-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 28:10",
+      "refs": [
+        "Isaiah 28:14"
+      ],
+      "strength": "widely agreed",
+      "short": "“Order on order, order on order”: words of scorn",
+      "about": "Short words are said and then said again: “Order on order, order on order, line on line, line on line.” Many read them as scoffers mimicking the prophet, as if he taught them like small children, the same little lesson over and over. The repeated sounds let their scorn be heard.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 28:10",
+        "words": "Order on order, order on order, line on line, line on line",
+        "means": "the same small lesson over and over, said in scorn of the prophet's teaching"
+      },
+      "original": {
+        "note": "In Hebrew the short words follow each other closely, with like sounds that a translation cannot carry: tsav latsav, tsav latsav, qav laqav, qav laqav.",
+        "strong": [
+          "H6673",
+          "H6957"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Epizeuxis and thinks it the mocking talk of the scornful men of verse 14. Albert Barnes hears contempt in the repeated sounds, A. R. Fausset (Jamieson, Fausset and Brown) the scorn of men imitating Isaiah, and Franz Delitzsch (Keil and Delitzsch) the babble of drunken scoffers.",
+      "limit": "Not every writer hears mockery here. Some take the words as a plain account of how often, and with how much care, the people had to be taught.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 28:10",
+          "at": "Epizeuxis, or Duplication, p. 195",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/195/mode/1up",
+          "quote": "This is probably the ironical language of the “scornful men” (verse 14) ... In the English the Epizeuxis is not perfect, because the word “upon” comes between, but in the Hebrew the words follow each other closely.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 28:10",
+          "quote": "There is a repetition of similar sounds in the Hebrew in this verse which cannot be conveyed in a translation, and which shows their contempt in a much more striking manner than any version could do",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 28:9-10",
+          "quote": "The repetition of sounds in Hebrew tzav latzav, tzav latzav, qav laqav, qav laquav, expresses the scorn of the imitators of Isaiah's speaking",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 28:9-10",
+          "quote": "They sneer at the prophet, that intolerable moralist. ... And in the repetition of the short words we may hear the heavy babbling language of the drunken scoffers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7010,6 +7350,48 @@
       ]
     },
     {
+      "id": "isaiah-33-7-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Isaiah 33:7-8",
+      "refs": [
+        "Isaiah 33:10"
+      ],
+      "strength": "some interpreters",
+      "short": "Loss after loss, told with hardly an “and”",
+      "about": "One short statement of ruin follows another: weeping envoys, empty roads, a broken treaty. With hardly a joining word between them, the reader can feel hurried through the details to what matters most, the hour of Judah's rescue, when the LORD says, “Now I will arise.”",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Isaiah 33:8",
+        "words": "The highways are deserted; travel has ceased. The treaty has been broken, the witnesses are despised",
+        "means": "the details of the judgment, set side by side to hurry the reader on to the hour of rescue"
+      },
+      "original": {
+        "note": "In Hebrew there is no “and” anywhere in these two verses. The BSB adds one before the last clause of verse 8.",
+        "strong": [
+          "H8074",
+          "H7673",
+          "H6565",
+          "H3988",
+          "H2803"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists Isaiah 33:7-12 under Asyndeton (no-ands): the figure hastens the reader through the details of the judgment, so as to dwell on the important fact that the hour of Judah's deliverance has come.",
+      "limit": "The writer cited takes these details as the judgment on Assyria; others read them as Judah's own grief and loss. In verse 8 he has “cities”, as the common Hebrew text does, where the BSB has “witnesses”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 33:7-12",
+          "at": "Asyndeton, or No-Ands, p. 138",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/138/mode/1up",
+          "quote": "Here the figure is used to hasten us on through the details which describe the judgment on Assyria, in order that we may dwell on the important fact that the hour of Judah’s deliverance has come ... -the highways lie waste, -the wayfaring man ceaseth: -he hath broken the covenant, -he hath despised the cities, -he regardeth no man",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-33-21-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -7333,6 +7715,44 @@
       ]
     },
     {
+      "id": "isaiah-37-37-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Isaiah 37:37",
+      "strength": "some interpreters",
+      "short": "“And” after “and”: Sennacherib goes home",
+      "about": "Sennacherib broke camp, withdrew, returned to Nineveh and stayed there. In Hebrew an “and” stands before each step, so they are told one by one. Told this way, they can show how great his army's overthrow was and how completely Jerusalem was delivered from his siege.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Isaiah 37:37",
+        "words": "broke camp and withdrew. He returned to Nineveh and stayed there",
+        "means": "each step of the king's retreat, joined by “and”, showing how completely Jerusalem was delivered"
+      },
+      "original": {
+        "note": "In Hebrew each of the four verbs begins with “and”: and he set out, and he went, and he returned, and he stayed. The BSB keeps two of these four “ands”.",
+        "strong": [
+          "H5265",
+          "H1980",
+          "H7725",
+          "H3427"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polysyndeton (many-ands): the repeated “and” heightens the overthrow of Sennacherib's army and shows how completely Jerusalem was delivered from his siege.",
+      "limit": "Stories told in Hebrew often join their verbs with “and”, so the weight given to it here is one reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 37:37",
+          "at": "Polysyndeton, or Many-Ands, p. 217",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/217/mode/1up",
+          "quote": "Here, to enhance the overthrow of Sennacherib’s army, and to show how completely Jerusalem was delivered from the siege which he made against it, we read ... Sennacherib king of Assyria departed, and went, and returned, and dwelt",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-38-10-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -7362,6 +7782,52 @@
           "quote": "“I shall go to the gates of the grave ( Sheol )”: i.e , I shall die. This explains Mat 16:18 ; where the corresponding word ( Hades ) is used, and in the same sense: i.e. , death shall not prevail against the accomplishment of God’s purposes.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-38-11-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 38:11",
+      "strength": "widely agreed",
+      "short": "The name of the LORD, said twice with feeling",
+      "about": "Hezekiah had thought he was dying, and said he would never again see “the LORD, even the LORD, in the land of the living.” He says the name twice, and that shows how strongly he feels. It may be both a deep longing to see the LORD and grief at being cut off from that.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 38:11",
+        "words": "the LORD, even the LORD",
+        "means": "the strength of Hezekiah's feeling, which may be both his longing to see the LORD and his grief at losing it"
+      },
+      "original": {
+        "note": "In Hebrew the name here is the short form Yah, and it stands twice side by side: Yah, Yah.",
+        "strong": [
+          "H3050"
+        ]
+      },
+      "evidence": "Albert Barnes says the repeated name marks depth of feeling: the king's longing to see God and his sorrow at being cut off. John Calvin says the king names God twice and so expresses the strength of his feelings. A. R. Fausset (Jamieson, Fausset and Brown) says the repetition expresses the king's excited feeling.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 38:11",
+          "quote": "The repetition of the name here denotes emphasis or intensity of feeling - the deep desire which he had to see Yahweh in the land of the living, and the intense sorrow of his heart at the idea of being cut off from that privilege.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 38:11",
+          "quote": "And because this is the chief reason why we live, he twice repeats the name of God, and thus expresses the strength of his feelings; “I shall not see God, God in the land of the living.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 38:11",
+          "quote": "Lord . . . Lord--The repetition, as in Isa 38:19 , expresses the excited feeling of the king's mind.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7442,6 +7908,105 @@
           "quote": "The Hebrew word here is sheol. It is put by metonymy here for those who are in the grave, that is, for the dead. The word 'praise' here refers evidently to the public and solemn celebration of the goodness of God. It is clear, I think, that Hezekiah had a belief in a future state ... But he did not regard that state as one adapted to the celebration of the public praises of God",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-38-19-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 38:19",
+      "refs": [
+        "Isaiah 38:11"
+      ],
+      "strength": "commonly held",
+      "short": "“The living, only the living”: from a full heart",
+      "about": "Healed and given more years, Hezekiah says it is the living who can thank God, as he himself does that day. He says the word twice for emphasis, as if his heart were so full of it that saying it once would not do.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 38:19",
+        "words": "The living, only the living",
+        "means": "the emphasis of a full heart: it is those still alive who can thank God"
+      },
+      "original": {
+        "note": "In Hebrew the word for “living” stands twice side by side, with no “only” between.",
+        "strong": [
+          "H2416"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it emphatic repetition: the king's heart is so full that, for want of fit words, he says the same word again. Albert Barnes calls it an emphatic form of speech, as if the heart were full of the thought. Both compare the doubled name in Isaiah 38:11.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 38:19",
+          "quote": "living . . . living--emphatic repetition, as in Isa 38:11 , Isa 38:17 ; his heart is so full of the main object of his prayer that, for want of adequate words, he repeats the same word.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 38:19",
+          "quote": "The living, the living - An emphatic or intensive form of expression, as in Isa 38:11 , Isa 38:17 . Nothing would express his idea but a repetition of the word, as if the heart was full of it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-40-1-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 40:1",
+      "strength": "widely agreed",
+      "short": "“Comfort, comfort My people”: a charge said twice",
+      "about": "God charges His messengers to comfort His people, and says the word twice. The doubling gives the charge weight. It can also show how urgent the charge is, and how sure and how full the comfort is that God means to give.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 40:1",
+        "words": "Comfort, comfort",
+        "means": "a weighty charge to comfort; the doubling can also show how urgent the charge is, and how sure and full the comfort is"
+      },
+      "evidence": "E. W. Bullinger lists it under Epizeuxis: it stresses how full the comfort is. Albert Barnes says the command is repeated for emphasis, Franz Delitzsch (Keil and Delitzsch) for its urgency, A. R. Fausset (Jamieson, Fausset and Brown) to give double assurance, and Matthew Henry because troubled souls must sometimes be told again and again.",
+      "limit": "The writers give different reasons for the doubling: emphasis, urgency, assurance, the fullness of the comfort, or hearts that are slow to be comforted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 40:1",
+          "at": "Epizeuxis, or Duplication, p. 195",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/195/mode/1up",
+          "quote": "Here the Epizeuxis consists of one word in the Hebrew ... and calls our attention to the passage; while it emphasizes the plenitude of that comfort wherewith Jehovah has determined to comfort His People Israel at no distant date.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 40:1",
+          "quote": "The exhortation or command is repeated, to give intensity or emphasis to it, in the usual manner in Hebrew, where emphasis is denoted by the repetition of a word.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 40:1",
+          "quote": "This is the divine command to the prophets. Nachămū (piel, literally, to cause to breathe again) is repeated, because of its urgency",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 40:1",
+          "quote": "Comfort ye, comfort ye--twice repeated to give double assurance.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 40:1",
+          "quote": "the charge is doubled, Comfort you, comfort you ... because sometimes the souls of God's people refuse to be comforted, and their comforters must repeat things again and again, ere they can fasten any thing upon them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -8081,6 +8646,40 @@
       ]
     },
     {
+      "id": "isaiah-41-29-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Isaiah 41:29",
+      "strength": "some interpreters",
+      "short": "No “and” between the LORD's first two verdicts",
+      "about": "The LORD gives His verdict on idols and those who make them. He says they are all a delusion, and then, with no “and” to join the two, that their works amount to nothing. Leaving out the “and” carries strong feeling: the LORD's closing words here are words of wrath and contempt.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Isaiah 41:29",
+        "words": "they are all a delusion; their works amount to nothing",
+        "means": "two verdicts set side by side with no “and”, spoken with strong feeling"
+      },
+      "original": {
+        "note": "In Hebrew the words for “delusion” (aven) and “nothing” (ephes) stand next to each other with no “and”, where the first verdict ends and the second begins.",
+        "strong": [
+          "H0205",
+          "H0657"
+        ]
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) calls the two Hebrew words set side by side an asyndeton, one that carries emotion, and says the LORD's closing words here are words of wrath and contempt.",
+      "limit": "The note claims only the missing “and” between these two verdicts. In the last line the Hebrew does have an “and”: it says “wind and emptiness” where the English has “as empty as the wind”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 41:29",
+          "quote": "This closing declaration of Jehovah terminates with similar words of wrath and contempt to those with which the judicial process ended in Isa 41:24 ... אפס און is an emotional asyndeton",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-41-29-same",
       "kind": "parallelism",
       "form": "same",
@@ -8115,6 +8714,60 @@
           "quote": "מעשׂיהם are not the works of the idols, but, as the parallel shows, the productions (plural, as in Eze 6:6 ; Jer 1:16 ) of the idolaters - in other words, the idols themselves - a parallel expression to נסכּיהם",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-42-3-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Isaiah 42:3",
+      "strength": "widely agreed",
+      "short": "“He will not break” means He will strengthen",
+      "about": "The LORD's Servant will not break a bruised reed or put out a dim wick. The words say less than they mean: He will not only spare the weak and nearly spent but will strengthen them, making the reed firm and fanning the wick to a flame. Matthew 12:20 applies these words to Jesus.",
+      "refs": [
+        "Matthew 12:20"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Isaiah 42:3",
+        "words": "A bruised reed He will not break and a smoldering wick He will not extinguish",
+        "means": "He will strengthen the bruised reed and bring the dim wick back to a flame: He saves and upholds the weak"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis: He will strengthen the reed and rekindle the wick. Delitzsch (Keil and Delitzsch) says more is implied than expressed: He will actually save the dying life. Henry says the same: He will strengthen the reed and blow the flax into a flame. Plumptre (Ellicott) says the plain denial implies its opposite, tender care that props and supports.",
+      "limit": "Writers describe the reed and the wick in different ways: as people whose life hangs by a thread, or as weak believers pressed by doubts and fears. The note claims only that the two denials promise His care.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 42:3",
+          "at": "Tapeinosis, or Demeaning, p. 161",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/161/mode/1up",
+          "quote": "“A bruised reed shall he not break, and the smoking flax shall he not quench:” i.e., He will strengthen the bruised reed and kindle to a flame the smouldering wick.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 42:3",
+          "quote": "In the statement that in such a case as this He does not completely break or extinguish, there is more implied than is really expressed. Not only will He not destroy the life that is dying out, but He will actually save it; His course is not to destroy, but to save.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 42:1-4",
+          "quote": "More is implied than is expressed. He will not break the bruised reed, but will strengthen it, that it may become a cedar in the courts of our God. He will not quench the smoking flax, but blow it up into a flame.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 42:3",
+          "quote": "The simple negative “he shall not break” implies, as in the rhetoric of all times, the opposite extreme, the tender care that props and supports.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -8248,6 +8901,45 @@
           "quote": "Land is also put for its spoils. ... “Egypt” is put for the spoils of Egypt.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-43-11-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 43:11",
+      "strength": "commonly held",
+      "short": "“I, yes I”: the LORD says “I” twice",
+      "about": "God says “I” twice in a row before He names Himself the LORD. The doubled “I” is emphatic: He is the LORD, and no one else is. It can also be read as a call to His people to grow stronger every day in knowing Him. The verse goes on to say that there is no Savior but Him.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 43:11",
+        "words": "I, yes I",
+        "means": "the LORD's stress on Himself: He, and no other, is the LORD"
+      },
+      "original": {
+        "note": "In Hebrew the word for “I”, anokhi, simply stands twice in a row.",
+        "strong": [
+          "H0595"
+        ]
+      },
+      "evidence": "Barnes says the repeated pronoun is emphatic, meant to affirm that the name belongs to no other being. Calvin says God exclaims that He alone is the LORD, to confirm that there is no other God, and that the repeated “I” means we should grow and be strengthened daily in knowing Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 43:11",
+          "quote": "The repetition of the pronoun 'I' makes it emphatic. The design is, to affirm that there was no other being to whom the name 'Yahweh' pertained.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 43:11",
+          "quote": "in order to confirm this doctrine, he exclaims, “I alone am Jehovah, there is none besides me.” ... After God has revealed himself to us, we ought to make progress in the knowledge of him, and to grow and be strengthened every day; for this is the meaning of the repetition, I, I.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -9111,6 +9803,48 @@
       ]
     },
     {
+      "id": "isaiah-48-15-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 48:15",
+      "strength": "commonly held",
+      "short": "“I, even I”: the LORD says “I” twice",
+      "about": "The LORD says “I” twice in a row as He tells of the man He has called to act against Babylon (verse 14). The doubled “I” is emphatic: He alone has foretold this, and what He has said will surely come to pass.",
+      "refs": [
+        "Isaiah 48:14"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 48:15",
+        "words": "I, even I",
+        "means": "the LORD alone has foretold this, and what He has said will surely happen"
+      },
+      "original": {
+        "note": "In Hebrew the word for “I”, ani, simply stands twice in a row.",
+        "strong": [
+          "H0589"
+        ]
+      },
+      "evidence": "Calvin finds a double emphasis in the repeated pronoun: none but the God of Israel has told of these hidden, future events, and because He is faithful they will surely happen. Barnes says “I” is repeated for emphasis and to give the utmost assurance that it will be done: the LORD alone had declared it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Isaiah 48:15",
+          "quote": "in the repetition of the pronoun, It is I, it is I who have spoken, there is a double emphasis; first, ... none but the God of Israel hath spoken about future and hidden events, and secondly, that, because he is faithful and never deceives, all the events which he has foretold shall undoubtedly take place.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 48:15",
+          "quote": "The word 'I' is repeated to give emphasis, and to furnish the utmost security that it should be certainly accomplished. It means, that Yahweh, and he alone, had declared this",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-48-18-same",
       "kind": "parallelism",
       "form": "same",
@@ -9486,6 +10220,43 @@
       ]
     },
     {
+      "id": "isaiah-50-5-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Isaiah 50:5",
+      "strength": "commonly held",
+      "short": "“Not been rebellious” means He was most willing",
+      "about": "The LORD's Servant says He has not been rebellious and has not turned back. The words say less than they mean: He was most willing to do God's will, whatever it cost Him. The next verse shows it: “I offered My back to those who struck Me” (Isaiah 50:6).",
+      "refs": [
+        "Isaiah 50:6"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "ref": "Isaiah 50:5",
+        "words": "I have not been rebellious, nor have I turned back",
+        "means": "He was most willing to do God's will, and kept on even through suffering"
+      },
+      "evidence": "Henry says more is implied than expressed: He was willing, and though He foresaw great difficulty He did not fail or lose heart, even at the hardest part of His work. Fausset (Jamieson, Fausset and Brown) says that, far from rebelling, He was most willing to do the Father's will at the cost of His own sufferings.",
+      "limit": "Some hear the prophet speaking here first, as a type of Christ; others hear Christ Himself. The words mean more than they say either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Isaiah 50:5",
+          "quote": "when he adds, I was not rebellious, neither turned away back, more is implied than expressed—that he was willing, that though he foresaw a great deal of difficulty and discouragement ... yet he did not fly off, did not fail, nor was discouraged. He continued very free and forward to his work even when he came to the hardest part of it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 50:5",
+          "quote": "not rebellious--but, on the contrary, most willing to do the Father's will in proclaiming and procuring salvation for man, at the cost of His own sufferings",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-50-5-building",
       "kind": "parallelism",
       "form": "building",
@@ -9773,6 +10544,39 @@
           "quote": "Neither be-ye-borne-down by-their-revilings; For the-moth shall-consume-them like-a-garment; ... Isaiah, li. 7, 8. ... In the foregoing examples may be observed the different degrees of Synonymous Parallelism. The Parallel Lines sometimes consist of three or more Synonymous terms; sometimes of two",
           "read": "the 1795 printing, in the scan at archive.org/details/isaiahnewtransla01lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-51-9-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 51:9",
+      "strength": "some interpreters",
+      "short": "“Awake, awake”: a call said twice for weight",
+      "about": "The call “Awake” is said twice in a row. The doubling stresses the call to the arm of the LORD to put on strength. It is the first of three calls doubled in this way: Jerusalem hears the same words in Isaiah 51:17 and Zion in Isaiah 52:1, and each call is followed by comfort.",
+      "refs": [
+        "Isaiah 51:17",
+        "Isaiah 52:1"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 51:9",
+        "words": "Awake, awake",
+        "means": "a call to the arm of the LORD, stressed by being said twice"
+      },
+      "evidence": "Bullinger lists the passage under Epizeuxis in Figures of Speech: the doubled word stresses three calls, to the arm of the LORD, to Jerusalem and to Zion, and each is followed by comfort.",
+      "limit": "The verse goes on to call a third time, “Wake up as in days past”; the note claims only the two words said together.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 51:9-52:12",
+          "at": "Epizeuxis, or Duplication, p. 195",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/195/mode/1up",
+          "quote": "In this Scripture we have three calls emphasized by this figure. ... A call to the arm of Jehovah ... Followed by comfort. ... A call to Jerusalem ... Followed by comfort. ... A call to Zion ... Followed by comfort.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -11322,6 +12126,66 @@
       ]
     },
     {
+      "id": "isaiah-57-19-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Isaiah 57:19",
+      "strength": "widely agreed",
+      "short": "“Peace, peace” means perfect peace",
+      "about": "The LORD says “Peace, peace” to those far and near. Saying the word twice strengthens it: the peace He gives is perfect peace. The doubling may also show how great and lasting this peace is, and how certain and excellent.",
+      "refs": [
+        "Isaiah 26:3",
+        "Ephesians 2:17"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Isaiah 57:19",
+        "words": "Peace, peace",
+        "means": "perfect peace"
+      },
+      "original": {
+        "note": "In Hebrew the word shalom, “peace”, stands twice in a row here. The same pair stands in Isaiah 26:3, where the English has “perfect peace”.",
+        "strong": [
+          "H7965"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Epizeuxis: great and perfect peace, as in Isaiah 26:3. Delitzsch (Keil and Delitzsch) says the doubled word means lasting and perfect peace. Benson says the doubling shows how certain and excellent this peace is. Fausset (Jamieson, Fausset and Brown) explains the pair as perfect peace.",
+      "limit": "Writers differ on who is far and who is near: the scattered people of Israel, or Gentiles and Jews as in Ephesians 2:17. The note does not settle that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 57:19",
+          "at": "Epizeuxis, or Duplication, p. 195",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/195/mode/1up",
+          "quote": "“I create the fruit of the lips:- Peace, peace to him that is far off and to him that is near,” etc.: i.e., great peace, perfect peace as in 26:3",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 57:19",
+          "quote": "\"Jehovah saith shâlōm, shâlōm,\" i.e., lasting and perfect peace (as in Isa 26:3), \"be the portion of those of my people who are scattered far and near\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 57:19",
+          "quote": "The doubling of the word signifies the certainty and excellence of this peace.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 57:19",
+          "quote": "Peace, peace--\"perfect peace\" (see Isa 26:3, Margin; Joh 14:27).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-57-19-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -11419,6 +12283,37 @@
           "quote": "ride upon . . . high places-- ... Judea was a land of hills; the idea thus is, \"I will restore thee to thine own land\" [CALVIN]. The parallel words, \"heritage of Jacob,\" confirm this",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-59-1-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Isaiah 59:1",
+      "strength": "some interpreters",
+      "short": "An ear not “too dull” may mean one quick to hear",
+      "about": "The prophet says the LORD's ear is not too dull to hear. The words can be read as saying less than they mean: God is not only able to hear, He is quick to hear. He says, “Even before they call, I will answer” (Isaiah 65:24). What keeps the people from help is their own sin (verse 2).",
+      "refs": [
+        "Isaiah 59:2",
+        "Isaiah 65:24"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "ref": "Isaiah 59:1",
+        "words": "nor His ear too dull to hear",
+        "means": "God is quick to hear, and even answers before His people call"
+      },
+      "evidence": "Matthew Henry says that more is meant here than is said: God's ear is not only free from heaviness, He is quick of hearing, and He answers even before His people call.",
+      "limit": "This is said of God's ear. The words about His arm are taken to mean that His power is as great as it ever was.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Isaiah 59:1",
+          "quote": "More is implied than is expressed; not only his ear is not heavy, but he is quick of hearing. Even before they call he answers",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
