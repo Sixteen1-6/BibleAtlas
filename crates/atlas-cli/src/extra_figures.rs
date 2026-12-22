@@ -1244,7 +1244,8 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
         (roots_ok, "every original-language note points at words of the roots it names, in its own verses' word lists, and every root it names has a word".to_string()),
         (cites_ok, "every figure note cites a named writer, with his words, the work and its date, and a link".to_string()),
         (known && count >= 5, format!("Psalm 1:6's opposite lines are marked at the BSB's own words, and {count} figure notes were written (at least 5)")),
-        (size < 100_000, format!("extras/figures.json is {size} bytes, expected under 100,000")),
+        // About 1 KB a form, mostly the same credit, so it compresses to an eighth: 210 forms are 29 KB to download.
+        (size < 250_000, format!("extras/figures.json is {size} bytes, expected under 250,000")),
         (largest < 1_500_000, format!("the largest file of figure notes is {largest} bytes, expected under 1,500,000")),
     ];
     checks.extend(seen::verify(d, &forms, &cited)?);
