@@ -242,7 +242,7 @@ export function buildParts(): Part[] {
         {
           id: 'tour',
           title: 'Take a guided tour',
-          body: 'A guided tour is a short walk through chosen verses. This bar moves you along. Tours start from the welcome card, or from a verse that is on one.',
+          body: 'A guided tour is a walk through chosen verses. This bar moves you along. Tours start from the welcome card, or from a verse that is on one.',
           scene: { tour: true },
           light: ['.reader .tourbar', '.reader'],
         },

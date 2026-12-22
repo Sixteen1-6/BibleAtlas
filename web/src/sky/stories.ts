@@ -1,9 +1,11 @@
 // Ways to travel the sky: tours that fly from verse to verse, and threads
 // that light one kind of link across the whole Bible.
 //
-// Tours: the map's own (config/tours.json, Scripture only), and walks that
-// follow one person through one book, from the events data (Theographic Bible
-// Metadata, CC BY-SA 4.0). Threads: the New Testament's quotations, from the
+// Tours, in three kinds. Whole Bible: the map's own (config/tours.json) and
+// more made the same way (config/stories.json), Scripture only. Lives: one
+// person's story in chosen verses (config/stories.json), and walks through one
+// book from the events data (Theographic Bible Metadata, CC BY-SA 4.0).
+// Journeys: the Places map's own (config/journeys.json). Threads: the New Testament's quotations, from the
 // BSB's own footnotes, and the older passages the New Testament itself says
 // it fulfils. Pairs that only commentators make are left out here: those are
 // people's words, which the map keeps behind its commentary notice.
@@ -11,12 +13,16 @@
 import { type Atlas, locate } from '../data/atlas';
 import { type Nouns, getJson } from './nouns';
 
+export type StoryKind = 'theme' | 'life' | 'journey';
+export const STORY_KINDS: Record<StoryKind, string> = { theme: 'Whole Bible', life: 'Lives', journey: 'Journeys' };
+
 export interface Tour {
   id: string;
+  kind: StoryKind;
   title: string;
   /** Verse indexes, in order. */
   steps: number[];
-  /** What happens at each step, on a walk with a person. */
+  /** What happens at each step of a walk, or the place reached on a journey. */
   names?: string[];
   /** The person followed, by noun index. */
   noun?: number;
@@ -47,12 +53,11 @@ export const THREADS: Record<ThreadId, { title: string; color: string; about: st
 
 /** People whose events read as one story in one book: [name, book, whether to
  *  keep events titled after someone else]. Each walk was read through; people
- *  the data serves less well (Moses has four events in Exodus) have none. */
+ *  the data serves less well (Moses has four events in Exodus) have their
+ *  verses chosen in config/stories.json instead. */
 const WALKS: [string, string, boolean][] = [
-  ['Abraham', 'Gen', false],
-  ['Joseph (son of Jacob)', 'Gen', false],
   ['Jesus Christ', 'Matt', true],
-  ['Simon Peter', 'Acts', false],
+  ['Jesus Christ', 'John', true],
   ['Paul', 'Acts', false],
   ['Barnabas', 'Acts', false],
 ];
@@ -98,20 +103,50 @@ function walks(a: Atlas, nouns: Nouns): Tour[] {
     }
     if (steps.length < 4) continue;
     const short = name.replace(/ \(.*\)$/, '');
-    out.push({ id: `with-${short.toLowerCase().replace(/ /g, '-')}`, title: `${short}, through ${a.books.find((b) => b.osis === osis)!.name}`, steps, names, noun: i });
+    const id = `with-${short.toLowerCase().replace(/ /g, '-')}`;
+    out.push({ id: out.some((t) => t.id === id) ? `${id}-${osis.toLowerCase()}` : id, kind: 'life', title: `${short}, through ${a.books.find((b) => b.osis === osis)!.name}`, steps, names, noun: i });
   }
   return out;
 }
 
+type Told = { id: string; title: string; steps: number[] };
+/** Stops as [verse, place, the name the verse uses]. */
+type Journey = { id: string; title: string; stops: [number, number, string][] };
+
+/** A journey's stops, those told in one verse as one step. */
+function travelled({ id, title, stops }: Journey): Tour {
+  const steps: number[] = [];
+  const names: string[] = [];
+  for (const [v, , place] of stops) {
+    if (steps[steps.length - 1] === v) names[names.length - 1] += `, ${place}`;
+    else {
+      steps.push(v);
+      names.push(place);
+    }
+  }
+  return { id: `journey-${id}`, kind: 'journey', title, steps, names };
+}
+
 export async function loadStories(a: Atlas, nouns: Nouns): Promise<Stories> {
   // The sky still opens if one of these small files fails to load.
-  const [t, q, p] = await Promise.all([
-    getJson<{ tours: Tour[] }>(a, 'tours.json').catch(() => ({ tours: [] as Tour[] })),
+  const [t, s, j, q, p] = await Promise.all([
+    getJson<{ tours: Told[] }>(a, 'tours.json').catch(() => ({ tours: [] as Told[] })),
+    getJson<{ themes: Told[]; lives: (Told & { person: string })[] }>(a, 'extras/stories.json').catch(() => ({ themes: [], lives: [] })),
+    getJson<{ journeys: Journey[] }>(a, 'extras/journeys.json').catch(() => ({ journeys: [] as Journey[] })),
     getJson<{ links: number[][] }>(a, 'extras/quotes.json').catch(() => ({ links: [] as number[][] })),
     getJson<{ pairs: number[][] }>(a, 'extras/prophecies.json').catch(() => ({ pairs: [] as number[][] })),
   ]);
+  const lives = s.lives.map(({ id, title, person, steps }): Tour => {
+    const noun = nouns.list.findIndex((x) => x.kind === 'person' && x.label === person);
+    return { id, kind: 'life', title, steps, noun: noun < 0 ? undefined : noun };
+  });
   return {
-    tours: [...t.tours, ...walks(a, nouns)],
+    tours: [
+      ...[...t.tours, ...s.themes].map(({ id, title, steps }): Tour => ({ id, kind: 'theme', title, steps })),
+      // In the order the Bible comes to them.
+      ...[...lives, ...walks(a, nouns)].sort((x, y) => x.steps[0] - y.steps[0]),
+      ...j.journeys.map(travelled),
+    ],
     threads: {
       quotes: q.links.map(([nt, , ot, , echo]) => [ot, nt, echo]),
       fulfilled: p.pairs.filter((x) => x[4] === 1).map(([ot, , nt]) => [ot, nt, 0]),
