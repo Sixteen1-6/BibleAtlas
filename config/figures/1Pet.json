@@ -1,6 +1,57 @@
 {
   "notes": [
     {
+      "id": "1-peter-1-24-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 Peter 1:24",
+      "strength": "widely agreed",
+      "short": "“All flesh”: every person, named by the flesh",
+      "about": "“All flesh” names people by one part of them, their flesh, and means the whole person, everyone alike. Set beside grass that withers and flowers that fall, it shows how frail and brief human life and all its glory are.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: the flesh for the whole person",
+        "ref": "1 Peter 1:24",
+        "words": "All flesh",
+        "means": "every person: the flesh, one part of a man, is named for the whole man"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part in Figures of Speech, the flesh put for the whole person: all flesh, that is, every one. Calvin says that by flesh and its glory the whole man is meant, such as he is in himself. Barnes reads all human beings, all men. A. R. Fausset (Jamieson, Fausset and Brown) says the natural man is here expressed by flesh.",
+      "limit": "Some of the writers narrow the sense: flesh is man as he is by nature, before God gives him new birth.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 1:24",
+          "at": "Synecdoche of the Part, p. 642",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/642/mode/1up",
+          "quote": "“All flesh (i.e., every one) is as grass.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Peter 1:24",
+          "quote": "It then follows, that in man nothing but vanity is found. Therefore, when Isaiah spoke of flesh and its glory, he meant the whole man, such as he is in himself; for what he ascribed as peculiar to God’s word, he denied to man.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Peter 1:24",
+          "quote": "For all flesh is as grass - That is, all human beings, all men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Peter 1:24",
+          "quote": "flesh--man in his mere earthly nature. ... \"The glory\" is the wisdom, strength, riches, learning, honor, beauty, art, virtue, and righteousness of the NATURAL man (expressed by \"flesh\"), which all are transitory",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-peter-2-4-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -77,6 +128,40 @@
           "quote": "as a household or family must have a place of residence, hence, by a metonymy, the house itself, or material building, is put for the household or family which occupies it, the container being put for the contained. ... the spiritual house is the holy or Christian family or household, this family or household is composed of the sons and daughters of God Almighty",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-2-24-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "1 Peter 2:24",
+      "strength": "some interpreters",
+      "short": "“He Himself” set against “our”: He took our place",
+      "about": "The sins were ours, yet the One who bore them was Christ Himself. “Our” may be set against “He Himself” in one short clause to mark that He took our place, bearing what was ours in His body on the tree.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "1 Peter 2:24",
+        "words": "He Himself bore our sins",
+        "means": "“our” set against “He Himself”: the sins belonged to us, and Christ bore them in our place"
+      },
+      "original": {
+        "note": "In Peter's Greek the word for “our” comes right before “Himself”, so the sinners and the One who bore their sins stand next to each other.",
+        "strong": [
+          "G3165",
+          "G0846"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the Greek puts our and His own self side by side as an antithesis, to mark that Christ was our substitute; there was none but Himself who could have done it.",
+      "limit": "The contrast rests on the order of the Greek words, which the English does not keep.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Peter 2:24",
+          "quote": "his own self--there being none other but Himself who could have done it. His voluntary undertaking of the work of redemption is implied. The Greek puts in antithetical juxtaposition, OUR, and His OWN SELF, to mark the idea of His substitution for us.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -166,6 +251,54 @@
       ]
     },
     {
+      "id": "1-peter-3-18-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "1 Peter 3:18",
+      "strength": "widely agreed",
+      "short": "Put to death in the body, made alive in the Spirit",
+      "about": "Peter sets two halves against each other: Christ was put to death in the body, but made alive in the Spirit. Death is answered by life, and the body by the Spirit. The contrast may also show that His death was not a defeat, for He was made alive again.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "1 Peter 3:18",
+        "words": "put to death in the body but made alive in the Spirit",
+        "means": "His death as a man, set against His being made alive in the Spirit"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) reads in spirit as the antithesis to in the flesh: put to death in one mode of life, made alive in the other. Bengel calls being made alive antithetical to being put to death. Barnes sees an evident contrast between the flesh and the Spirit. Calvin says He suffered through the weakness of the flesh, yet rose through the power of the Spirit.",
+      "limit": "The writers differ on what “Spirit” means here: Christ's own divine nature, the divine power by which He rose, or the new kind of life He entered. The Greek word behind “body” is “flesh”: they take it as His human nature, His life in flesh and blood, or the outward man.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Peter 3:18",
+          "quote": "in the flesh--that is, in respect to the life of flesh and blood. quickened by the Spirit--The oldest manuscripts omit the Greek article. Translate with the preposition \"in,\" as the antithesis to the previous \"in the flesh\" requires, \"IN spirit,\" that is, in respect to His Spirit. \"Put to death\" in the former mode of life; \"quickened\" in the other.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "bengel",
+          "on": "1 Peter 3:18",
+          "quote": "This process of quickening ought to be explained as antithetical to that of being put to death.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_peter/3.htm",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Peter 3:18",
+          "quote": "There is evidently a contrast here between \"the flesh\" in which it is said he was \"put to death,\" and \"the Spirit\" by which it is said he was \"quickened.\" ... the expression \"in the flesh\" refers to him as a man, and means, that so far as his human nature was concerned, he died. In another important respect, he did not die.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Peter 3:18",
+          "quote": "for though he suffered through the weakness of the flesh, he yet rose again through the power of the Spirit. Then the cross of Christ was not prejudicial, nor his death, since life obtained the victory. ... Flesh here means the outward man; and Spirit means the divine power, by which Christ emerged from death a conqueror.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-peter-3-21-type",
       "kind": "figure",
       "form": "type",
@@ -214,6 +347,76 @@
           "quote": "the water through which Noah was saved is said in the present day (“now,” as opposed to “in the days of Noe”) to save us … it foreshadowed something which does as a fact save us. … so Noe’s safe passage through the Flood is a type of baptism, because it was a regeneration of humanity",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-4-2-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "1 Peter 4:2",
+      "refs": [
+        "1 Peter 4:3"
+      ],
+      "strength": "commonly held",
+      "short": "Human passions set against the will of God",
+      "about": "Peter sets side by side the two things a life can be spent for: human passions, or the will of God. The believer is to live the rest of his time on earth for the second, not the first. The contrast shows how far the desires people live by stand from what God wills.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "1 Peter 4:2",
+        "words": "for human passions, but for the will of God",
+        "means": "the desires people live by, set against the will of God that believers are to live by"
+      },
+      "evidence": "Calvin bids readers notice the contrast between God's will and the lusts of men, which shows how great our depravity is and how we should strive to obey God. A. J. Mason (Ellicott's Commentary), on the next verse, says this verse sets men's many and conflicting lusts against God's one will, and the next sets God's will against what the heathen wish.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Peter 4:2",
+          "quote": "Here he sets forth the way of ceasing from sin, that renouncing the covetings of men we should study to form our life according to the will of God. ... We ought further to notice the contrast between God’s will and the covetings or lusts of men We hence understand how great is our depravity, and how we ought to strive to become obedient to God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 4:2-3",
+          "quote": "Just as, in 1Pe 4:2 , there was a contrast between man’s manifold and conflicting lusts and God’s unity of will, so there is a contrast now between God’s “will” and (for the Greek word is quite different) the heathen’s “wish.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-4-3-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 Peter 4:3",
+      "strength": "commonly held",
+      "short": "Said to all the readers, true of a part of them",
+      "about": "Peter tells his readers that their past held even “detestable idolatry.” This can be read as the whole put for a part: what was true of the Gentile believers among them is said to them all.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "1 Peter 4:3",
+        "words": "detestable idolatry",
+        "means": "said to all the readers, though it belonged to the past of only a part of them, the Gentile believers"
+      },
+      "evidence": "Calvin gives this as one of two answers about the charge of idolatry: by mentioning the whole for a part, Peter says of all what belonged to a few, since the churches he wrote to held Gentiles as well as Jews. A. R. Fausset (Jamieson, Fausset and Brown) says not all Peter's readers walked in these idolatries, but many, namely the Gentile portion of them.",
+      "limit": "One writer gives this as one of two answers; the other is that the false worship of the Jews of that day is here called idolatry. The writers also differ on how many had lived this way: a few, or many.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Peter 4:3",
+          "quote": "he says that they had been immersed in abominable idolatries ... A twofold answer may be adduced here, either that by mentioning the whole for a part, he declares of all what belonged to a few, (for there is no doubt but the Churches to which he wrote were made up of Gentiles as well as of Jews,) or that he calls those superstitions in which the Jews were then involved, idolatries",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Peter 4:3",
+          "quote": "abominable--\"nefarious,\" \"lawless idolatries,\" violating God's most sacred law; not that all Peter's readers (see on Pe1 1:1 ) walked in these, but many, namely, the Gentile portion of them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     }

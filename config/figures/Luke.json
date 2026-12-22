@@ -37,6 +37,58 @@
       ]
     },
     {
+      "id": "luke-1-18-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Luke 1:18-20",
+      "strength": "widely agreed",
+      "short": "Two questions to the angel: Zechariah's and Mary's",
+      "about": "Zechariah and Mary both question the angel. Zechariah asks how he can be sure, and is struck silent because he did not believe. Mary asks how it can be, since she is a virgin; she is answered, not rebuked, and yields herself to God's word. The questions sound alike; the hearts behind them differ.",
+      "sides": [
+        {
+          "who": "Zechariah",
+          "label": "Asks for proof, and is silenced",
+          "ref": "Luke 1:18-20",
+          "words": "How can I be sure of this?"
+        },
+        {
+          "who": "Mary",
+          "label": "Asks how, and believes",
+          "ref": "Luke 1:34-38",
+          "words": "How can this be,"
+        }
+      ],
+      "refs": [
+        "Luke 1:45"
+      ],
+      "evidence": "Calvin: the angel passes over Mary's question as if nothing were wrong in it, yet Zechariah's case was widely different, as God, who sees the heart, judged. Brown (Jamieson, Fausset and Brown): Mary's is not Zechariah's unbelief; she takes the fact for granted and is answered, not reproved. E. H. Plumptre (Ellicott): he asks for a sign; she accepts the words in faith and asks only the manner.",
+      "limit": "One writer holds that in words alone the questions hardly differ, and the difference lay in the heart, which God sees. He also holds that Mary's question was not wholly free of fault, though it came from wonder, not distrust.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 1:18",
+          "quote": "Mary’s objection, How shall this be, since I know not a man? (ver. 34,) which the angel passes over as if it contained nothing wrong. ... the case of Zacharias was widely different from that of Abraham, or Gideon, or Mary. This does not appear in the words; and therefore the knowledge of it must be left to God, whose eyes pierce the depths of the heart.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 1:34",
+          "quote": "How, &c.--not the unbelief of Zacharias, \"Whereby shall I know this?\" but, taking the fact for granted, \"How is it to be, so contrary to the unbroken law of human birth?\" Instead of reproof, therefore, her question is answered in mysterious detail.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 1:34",
+          "quote": "The question of the Virgin is not altogether of the same nature as that of Zacharias in Luk 1:18 . He asks by what sign he shall know that the words were true which told him of a son in his old age. ... she, accepting the words in faith, does not demand a sign, but reverently seeks to know the manner of their accomplishment.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "luke-1-30-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -560,6 +612,45 @@
           "quote": "in the form of a Hebrew parallelism of two complete clauses, and a third one only amplifying the second, and so without a connecting \"and.\" The \"glory to God,\" which the new-born \"Saviour\" was to bring, is the first note of this sublime hymn: to this answers, in the second clause, the \"peace on earth,\" of which He was to be \"the Prince\" ( Isa 9:6 )",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-2-26-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Luke 2:26",
+      "strength": "commonly held",
+      "short": "Not to see death before seeing the Christ",
+      "about": "The Spirit's promise to Simeon sets two sights against each other: he would not see death before he had seen the Lord's Christ. The sight of Christ would come first, and it may be meant to brighten the gloom of the other.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Luke 2:26",
+        "words": "he would not see death before he had seen the Lord’s Christ",
+        "means": "seeing death, set against first seeing the Christ"
+      },
+      "original": {
+        "note": "In Luke's Greek the same verb, to see, is used for seeing death and for seeing the Christ.",
+        "strong": [
+          "G1492"
+        ]
+      },
+      "evidence": "J. A. Bengel (Gnomon) calls the words not see and before he saw a sweet antithesis, and adds that once Simeon had seen Christ he was about to depart. David Brown (Jamieson, Fausset and Brown) takes up Bengel's phrase and adds in his own words that the one sight would gild the gloom of the other.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "Luke 2:26",
+          "quote": "μὴ ἰδεῖν—ἢ ἴδῃ, that he should not see—before that he saw) A sweet antithesis. ... πρὶν ἢ, before that) Moreover, when he had seen Him, he was immediately about to depart;",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/luke/2.htm",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 2:26",
+          "quote": "should see not death till he had seen--\"sweet antithesis!\" [BENGEL]. How would the one sight gild the gloom of the other!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1372,6 +1463,109 @@
       ]
     },
     {
+      "id": "luke-7-44-contraries",
+      "kind": "figure",
+      "form": "contraries",
+      "ref": "Luke 7:44-46",
+      "strength": "widely agreed",
+      "short": "What Simon left undone, the woman did",
+      "about": "Three times Jesus sets what Simon did not do against what the woman did: no water for His feet, but her tears; no kiss, but kisses on His feet; no oil for His head, but perfume on His feet. Each no and yes may show the difference between real love and mere formality.",
+      "figure": {
+        "name": "Enantiosis",
+        "ref": "Luke 7:44",
+        "words": "you did not give Me water for My feet, but she wet My feet with her tears",
+        "means": "what Simon failed to do as host, set against what the woman did"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists verses 44 to 46 under Enantiosis, a series of contrasts that affirm by contraries, showing the difference between reality and formality. John Calvin points to the contrasts in which the woman is preferred to Simon, each act of hers set against one he left out. Albert Barnes says Jesus sets what she had done against what Simon had not done in his own house.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 7:44-46",
+          "at": "Enantiosis; or, Contraries, p. 719",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/719/mode/1up",
+          "quote": "The difference between reality and formality is beautifully shown by a series of contrasts which are affirmatives by contraries.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 7:44",
+          "quote": "We must attend to the points of contrast, in which the woman is preferred to Simon. She moistened his feet with tears, ... while he did not even order water to be given, ... She did not cease to kiss his feet, while he did not deign to receive Christ with the kiss of hospitality. She poured precious ointment on his feet, while he did not even anoint his head with oil.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 7:44",
+          "quote": "Seest thou this woman? - You see what this woman has done to me, compared with what you have done. She has shown me expressions of regard which you, in your own house, have not shown.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "luke-7-44-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Luke 7:44-46",
+      "strength": "widely agreed",
+      "short": "Simon gave no water; she gave her tears",
+      "about": "Jesus sets His host beside the woman. Simon the Pharisee gave Him no water for His feet, no kiss and no oil for His head; she wet His feet with her tears, kissed them and anointed them with perfume. Her love and his cool welcome each show up the other.",
+      "sides": [
+        {
+          "who": "Simon",
+          "label": "Gave Him no water, kiss or oil",
+          "ref": "Luke 7:44-46",
+          "words": "you did not give Me water for My feet"
+        },
+        {
+          "who": "the woman",
+          "label": "Gave Him tears, kisses and perfume",
+          "ref": "Luke 7:44-46",
+          "words": "she wet My feet with her tears and wiped them with her hair"
+        }
+      ],
+      "refs": [
+        "Luke 7:47"
+      ],
+      "evidence": "Calvin: in the points of contrast the woman is preferred to Simon; her tears and hair, while he did not even have water given. Barnes: Jesus bids Simon see what she has done compared with what he has done. Henry: Christ applies the parable to the Pharisee and the sinner; Simon showed some love, nothing to hers. Bullinger lists the verses under Enantiosis, contrasts of reality and formality.",
+      "limit": "The writers differ on Simon himself: one holds he was likely a blind hypocrite still in his sins; another, that Jesus seems to allow he was forgiven, though less.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 7:44",
+          "quote": "We must attend to the points of contrast, in which the woman is preferred to Simon. She moistened his feet with tears, and wiped them with the hairs of her head; while he did not even order water to be given, according to custom.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 7:44",
+          "quote": "Seest thou this woman? - You see what this woman has done to me, compared with what you have done. She has shown me expressions of regard which you, in your own house, have not shown.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 7:36-50",
+          "quote": "He applies this parable to the different temper and conduct of the Pharisee and the sinner towards Christ. ... He did indeed show some love to Christ, in inviting him to his house, but nothing to what this poor woman showed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 7:44-46",
+          "at": "Enantiosis (contraries), p. 719",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/719/mode/1up",
+          "quote": "The difference between reality and formality is beautifully shown by a series of contrasts which are affirmatives by contraries.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "luke-8-5-parable",
       "kind": "figure",
       "form": "parable",
@@ -1615,6 +1809,59 @@
           "quote": "It seems, being strongly tinctured with the prejudices of his nation, he reckoned none brethren but Israelites; or neighbours , but proselytes ... He convinced him of his mistake by a parable, an ancient, agreeable, and inoffensive method of conveying instruction, very fit to be used in teaching persons who are greatly prejudiced against the truth.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "luke-10-33-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Luke 10:33-35",
+      "strength": "widely agreed",
+      "short": "The priest and Levite pass by; the Samaritan stops",
+      "about": "Jesus sets a Samaritan beside a priest and a Levite. The two men of the temple see the wounded man and pass by on the other side; the Samaritan, of a people the Jews would not associate with, sees him, has compassion and cares for him at his own cost.",
+      "sides": [
+        {
+          "who": "Samaritan",
+          "label": "Has compassion and cares for him",
+          "ref": "Luke 10:33-35",
+          "words": "he looked at him and had compassion"
+        },
+        {
+          "who": "priest",
+          "label": "Passes by, and so does a Levite",
+          "ref": "Luke 10:31-32",
+          "words": "he passed by on the other side"
+        }
+      ],
+      "refs": [
+        "Luke 10:36-37",
+        "John 4:9"
+      ],
+      "evidence": "Barnes: the Samaritans were the bitterest foes of the Jews, setting the Samaritan's conduct in strong contrast with the priest and the Levite, who would not help their own countryman. Calvin: Christ compares a Samaritan to a priest and a Levite, and the lawyer must prefer the Samaritan. Henry: the priest's heart was hardened against one of his own people, the Samaritan's opened to one of another.",
+      "limit": "The text does not name the wounded man's people. The writers take him to be a Jew, left by men of his own people and helped by a Samaritan.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 10:33",
+          "quote": "The Samaritans were the most inveterate foes of the Jews. They had no dealings with each other. See the notes at Mat 10:5 . It was this fact which rendered the conduct of this good man so striking, and which was thus set in strong contrast with the conduct of the priest and the Levite. \"They\" would not help their own afflicted, and wounded countryman.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 10:30-36",
+          "quote": "To prove this, Christ compares a Samaritan to a priest and a Levite. It is well known what deadly hatred the Jews bore to the Samaritans ... This subtle doctor could not escape from preferring the Samaritan to the other two.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 10:25-37",
+          "quote": "The priest had his heart hardened against one of his own people, but the Samaritan had his opened towards one of another people. When he saw him he had compassion on him, and never took into consideration what country he was of.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -3024,6 +3271,55 @@
       ]
     },
     {
+      "id": "luke-16-19-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Luke 16:19-21",
+      "strength": "widely agreed",
+      "short": "Purple and feasting; sores at the gate",
+      "about": "Jesus sets a rich man beside a beggar at his gate. One is dressed in purple and fine linen and lives in splendor every day; the other, Lazarus, lies covered with sores, longing for the crumbs from the rich man's table, while dogs lick his sores. Each shows up the other.",
+      "sides": [
+        {
+          "who": "rich man",
+          "label": "Lives in splendor",
+          "ref": "Luke 16:19",
+          "words": "dressed in purple and fine linen"
+        },
+        {
+          "who": "Lazarus",
+          "label": "Lies at the gate, covered with sores",
+          "ref": "Luke 16:20-21",
+          "words": "a beggar named Lazarus lay at his gate, covered with sores"
+        }
+      ],
+      "evidence": "Calvin: Christ set two things in contrast, the rich man's luxury and his suffering Lazarus, poor and full of sores, to lie at his gate. Henry: the different condition of a wicked rich man and a godly poor man in this world, one feasting in the house, the other perishing at the gate. Barnes: the details show how different Lazarus's state was: the rich man in purple, the poor man covered with sores.",
+      "limit": "The writers differ on the rich man's fault: one says the text does not say he was unkind to Lazarus; the others fault him for leaving Lazarus uncared for at his gate.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 16:19",
+          "quote": "He is, first of all, described as clothed in purple and fine linen, and enjoying every day splendor and luxury. ... But the chief accusation brought against this man is his cruelty in suffering Lazarus, poor and full of sores, to lie out of doors at his gate. These two clauses Christ has exhibited in contrast.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 16:19-31",
+          "quote": "I. The different condition of a wicked rich man, and a godly poor man, in this world. ... Here is a child of wrath and an heir of hell sitting in the house, faring sumptuously; and a child of love and an heir of heaven lying at the gate, perishing for hunger.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 16:20",
+          "quote": "These circumstances are designed to show how different was his condition from that of the rich man. \"He\" was clothed in purple; the poor man was covered with sores; \"he\" fared sumptuously; the poor man was dependent even for the crumbs that fell from the rich man's table.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "luke-16-19-parable",
       "kind": "figure",
       "form": "parable",
@@ -3071,6 +3367,71 @@
           "quote": "This discourse concerning the rich man and Lazarus was written after the manner of a comparison in a parable, to declare that they who abound in earthly riches, unless they will relieve the necessities of the poor, shall meet with a heavy condemnation.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "luke-16-22-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Luke 16:22",
+      "strength": "widely agreed",
+      "short": "Angels carry the beggar; the rich man is buried",
+      "about": "Both men die. Of the beggar no burial is told, but the angels carry him to Abraham's side; of the rich man, only that he died and was buried. The honor the world gave the rich man and the honor God gave the beggar are set side by side, and death reverses their lots.",
+      "sides": [
+        {
+          "who": "Lazarus",
+          "label": "Carried by the angels",
+          "ref": "Luke 16:22-23",
+          "words": "the beggar died and was carried by the angels to Abraham’s side"
+        },
+        {
+          "who": "rich man",
+          "label": "Dies and is buried",
+          "ref": "Luke 16:22",
+          "words": "the rich man also died and was buried"
+        }
+      ],
+      "refs": [
+        "Luke 16:25"
+      ],
+      "evidence": "Calvin: Christ shows the vast change death made for the two, naming only the rich man's burial. Barnes: burial is said of the rich man, not the poor, to show he had every earthly honor. Clarke: Lazarus had a pauper's burial; pomp followed the other. Brown (Jamieson, Fausset and Brown): Lazarus's burial was too unimportant to mention. Henry: the angels' convoy far exceeded the rich man's funeral.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 16:22",
+          "quote": "Christ here points out the vast change which death effected in the condition of the two men. ... It deserves our attention, that Christ expressly mentions the burial of the rich man, but says nothing of what was done to Lazarus.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 16:22",
+          "quote": "Was buried - This is not said of the poor man. Burial was thought to be an honor, and funerals were, as they are now, often expensive, splendid, and ostentatious. This is said of the rich man to show that he had \"every\" earthly honor, and all that the world calls happy and desirable.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Luke 16:22",
+          "quote": "There is no mention of this latter circumstance in the case of Lazarus; he was buried, no doubt - necessity required this; but he had the burial of a pauper, while the pomp and pride of the other followed him to the tomb.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 16:22",
+          "quote": "His burial was too unimportant to mention; while \"the rich man died and was buried\"--his carcass carried in pomp to its earthly resting-place.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 16:19-31",
+          "quote": "How much did the honour done to his soul, by this convoy of it to its rest, exceed the honour done to the rich man, by the carrying of his body with so much magnificence to its grave! ... What were the bearers at the rich man's funeral, though, probably, those of the first rank, compared with Lazarus's bearers?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -3374,6 +3735,72 @@
           "quote": "In the parable Christ describes to us a widow, who obtained what she wanted from an unjust and cruel judge, because she did not cease to make earnest demands. ... The parties between whom the comparison is drawn are, indeed, by no means equal; for there is a wide difference between a wicked and cruel man and God, who is naturally inclined to mercy.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "luke-18-10-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Luke 18:10-14",
+      "strength": "widely agreed",
+      "short": "Side by side: the Pharisee and the tax collector",
+      "about": "Jesus sets two men at prayer side by side. The Pharisee thanks God he is not like other men, even this tax collector, and lists his fasts and tithes; the tax collector stands at a distance, beats his breast and asks for mercy. The humble man, not the proud one, went home justified.",
+      "sides": [
+        {
+          "who": "Pharisee",
+          "label": "Trusts in himself, despises others",
+          "ref": "Luke 18:11-12",
+          "words": "God, I thank You that I am not like the other men"
+        },
+        {
+          "who": "tax collector",
+          "label": "Owns his sin, asks for mercy",
+          "ref": "Luke 18:13-14",
+          "words": "God, have mercy on me, a sinner!"
+        }
+      ],
+      "refs": [
+        "Luke 18:9"
+      ],
+      "evidence": "Henry: the tax collector's prayer was the reverse of the Pharisee's, as humble as his was proud. Calvin: one was accepted, the other wholly rejected, his good life spoiled by false trust. Barnes: a prayer totally different, with no boast. E. H. Plumptre (Ellicott) sets his downcast look against the Pharisee's proud one. Brown (Jamieson, Fausset and Brown): justified, not the other.",
+      "limit": "The Pharisee's fasting and tithing are not what is faulted. His fault was trusting in them as his righteousness and looking down on others.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 18:9-14",
+          "quote": "Here is the publican's address to God, which was the reverse of the Pharisee's, as full of humility and humiliation as his was of pride and ostentation; as full of repentance for sin, and desire towards God, as his was of confidence in himself and his own righteousness and sufficiency.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 18:14",
+          "quote": "the publican was accepted by God, while the Pharisee was totally rejected. ... As the virtues of the Pharisee were defiled and polluted by unfounded confidence, so that his integrity, which deserved commendation before the world, was of no value in the sight of God; so the publican, relying on no merits of works, obtained righteousness solely by imploring pardon",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 18:13",
+          "quote": "The prayer of the publican was totally different from that of the Pharisee. He made no boast of his own righteousness toward God or man. He felt that he was a sinner, and, feeling it, was willing to acknowledge it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 18:13",
+          "quote": "The downcast look stands in contrast with the supercilious expression (taking the adjective in its most literal sense) of the Pharisee. ... As being spontaneous and involuntary, it attested the reality of the emotion, and contrasted with the calm, fixed attitude of the Pharisee.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 18:14",
+          "quote": "rather than the other--The meaning is, \"and not the other\"; for the Pharisee was not seeking justification, and felt no need of it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

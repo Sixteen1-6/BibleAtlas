@@ -964,6 +964,39 @@
       ]
     },
     {
+      "id": "mark-9-31-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Mark 9:31",
+      "strength": "commonly held",
+      "short": "The Son of Man into the hands of men",
+      "about": "Jesus sets the Son of Man against the men into whose hands He would be delivered. He who came to redeem and save men would be handed over to men, and they would kill Him. Set side by side, the two may show how past understanding it is that men should turn on Him so.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Mark 9:31",
+        "words": "The Son of Man will be delivered into the hands of men",
+        "means": "the Son of Man, who came to save men, set against the men who would take Him and put Him to death"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls the words a remarkable antithesis, and notes that all three Gospel writers record it. Matthew Henry finds it beyond accounting for that men, who should have love, should be so spiteful to the Son of man, who came to redeem and save them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Mark 9:31",
+          "quote": "into the hands of men--This remarkable antithesis, \"the Son of man shall be delivered into the hands of men,\" it is worthy of notice, is in all the three Evangelists.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Mark 9:30-40",
+          "quote": "but that men, who have reason, and should have love, that they should be thus spiteful to the Son of man, who came to redeem and save them, is unaccountable.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "mark-11-12-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1277,6 +1310,122 @@
           "on": "Mark 14:32-38",
           "quote": "prayed that the hour might pass from him That dreadful season of sorrow, with which he was then almost overwhelmed, and which did pass from him soon after.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mark-14-72-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Mark 14:72",
+      "strength": "widely agreed",
+      "short": "Peter weeps after his fall; Judas despairs",
+      "about": "Peter denies Jesus three times, then remembers His word and breaks down and weeps. Judas, who betrayed Him, is filled with remorse, returns the silver and hangs himself. Both fell; Peter repented, but Judas' remorse ended in despair.",
+      "sides": [
+        {
+          "who": "Peter",
+          "label": "Remembers and weeps",
+          "ref": "Mark 14:72",
+          "words": "And he broke down and wept."
+        },
+        {
+          "who": "Judas",
+          "label": "Filled with remorse, and despairs",
+          "ref": "Matthew 27:3-5",
+          "words": "he was filled with remorse"
+        }
+      ],
+      "refs": [
+        "Luke 22:61-62"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown): how different from what followed Judas' act, for Peter's denial only clouded for a moment the love that ruled his life. Matthew Henry: Peter repented and was pardoned, Judas despaired. E. H. Plumptre (Ellicott's Commentary): Judas had regret, not Peter's tears. John Calvin: Christ's look left Judas no better, but by grace pierced Peter's heart.",
+      "limit": "Peter's denial is not made light of: he denied his Lord three times, the last time cursing and swearing (verse 71).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Mark 14:72",
+          "quote": "How different from the sequel of Judas' act! ... the treason of Judas was but the consummation of the wretched man's resistance of the blaze of light in the midst of which he had lived for three years, while Peter's denial was but a momentary obscuration of the heavenly light and love to his Master which ruled his life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 27:1-10",
+          "quote": "See here how Judas repented: not like Peter, who repented, believed, and was pardoned: no, he repented, despaired, and was ruined. ... As in the story of Peter we behold the goodness of God, and the triumphs of Christ's grace in the conversion of some sinners; so in the story of Judas we behold the severity of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 27:3",
+          "quote": "The Greek word is not that commonly used for “repentance,” as involving a change of mind and heart, but is rather “ regret,” a simple change of feeling. ... There is something terribly suggestive in the fact that here there were no tears as there had been in Peter’s repentance.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 26:75",
+          "quote": "It is proper to observe, however that this was no ordinary look, for he had formerly looked at Judas who, after all, became no better by it. But in looking at Peter, he added to his eyes the secret efficacy of the Spirit, and thus by the rays of his grace, penetrated into his heart.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mark-15-6-contrast",
+      "kind": "contrast",
+      "form": "contrast",
+      "ref": "Mark 15:6-15",
+      "strength": "widely agreed",
+      "short": "The crowd chooses Barabbas over Jesus",
+      "about": "Pilate offers to release Jesus, whom the chief priests had handed over out of envy. Stirred up by them, the crowd asks instead for Barabbas, imprisoned with the rebels who had committed murder, and Jesus is handed over to be crucified. Peter later sets the two side by side the same way (Acts 3:14).",
+      "sides": [
+        {
+          "who": "Jesus",
+          "label": "Innocent, yet handed over",
+          "ref": "Mark 15:14-15",
+          "words": "What evil has He done?"
+        },
+        {
+          "who": "Barabbas",
+          "label": "Held for murder, yet set free",
+          "ref": "Mark 15:7-15",
+          "words": "a man named Barabbas was imprisoned with the rebels"
+        }
+      ],
+      "refs": [
+        "Matthew 27:15-21",
+        "Luke 23:19",
+        "Acts 3:14"
+      ],
+      "evidence": "Bede, in the Catena Aurea of Thomas Aquinas: Pilate first set a robber against the Just One. John Calvin: Pilate chose a very wicked man so that by contrast Christ might be set free, and God let Him be placed below a robber and murderer. Matthew Henry: Barabbas was guilty of the worst crimes, yet they chose him, as if his crimes were less or his merits greater, as Peter later charged them.",
+      "limit": "Setting the two side by side does not clear Pilate: wishing to satisfy the crowd, he released Barabbas and handed Jesus over (verse 15).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Mark 15:6-15",
+          "at": "Bede, Commentary on Mark",
+          "url": "https://www.ecatholic2000.com/catena/untitled-55.shtml",
+          "quote": "Pilate furnished many opportunities of releasing Jesus, in the first place contrasting a robber with the Just One.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 27:15",
+          "quote": "There can be no doubt that Pilate, in order to prevail upon them through shame, selected a very wicked man, by contrast with whom Christ might be set free ... as God had appointed him to be a sacrifice (κάθαρμα) to atone for the sins of the world, he permitted him to be placed even below a robber and murderer.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 27:11-25",
+          "quote": "Treason, murder, and felony, are the three most enormous crimes that are usually punished by the sword of justice; and Barabbas was guilty of all three ... they said Barabbas; as if his crimes were less, and therefore he less deserved to die; or as if his merits were greater, and therefore he better deserved to live. ... This was it that Peter charged so home upon them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
       ]

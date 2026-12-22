@@ -808,6 +808,44 @@
       ]
     },
     {
+      "id": "psalm-1-1-contraries",
+      "kind": "figure",
+      "form": "contraries",
+      "ref": "Psalm 1:1",
+      "refs": [
+        "Psalm 1:2"
+      ],
+      "strength": "commonly held",
+      "short": "The blessed man, known first by what he does not do",
+      "about": "The blessed man is first described by what he does not do: he does not walk in the counsel of the wicked, set foot on the path of sinners, or sit among mockers. Saying what he is not makes plain what he is, and verse 2 then says it the other way, by his delight in the law of the LORD.",
+      "figure": {
+        "name": "Enantiosis",
+        "ref": "Psalm 1:1",
+        "words": "who does not walk in the counsel of the wicked, or set foot on the path of sinners, or sit in the seat of mockers",
+        "means": "the blessed man's goodness, made plain by denying that he follows the ways of the wicked"
+      },
+      "evidence": "Bullinger (Figures of Speech) sets the verse under Enantiosis and calls it a series of affirmations by contraries. Delitzsch (Keil and Delitzsch) says the blessed man is first described by the things he does not do, then by what he does: he is not a companion of the unrighteous, but keeps to the revealed word of God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 1:1",
+          "at": "Enantiosis; or, Contraries, p. 719",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/719/mode/1up",
+          "quote": "We have here a beautiful series of affirmation by contraries.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 1:1-2",
+          "quote": "The man who is characterised as blessed is first described according to the things he does not do, then (which is the chief thought of the whole Ps.) according to what he actually does: he is not a companion of the unrighteous, but he abides by the revealed word of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-2-1-same",
       "kind": "parallelism",
       "form": "same",
@@ -5772,6 +5810,53 @@
       ]
     },
     {
+      "id": "psalm-37-37-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Psalm 37:37-38",
+      "strength": "widely agreed",
+      "short": "A future for the man of peace, none for the wicked",
+      "about": "Near its close the psalm sets two ends side by side. The blameless man of peace has a future awaiting him, while the transgressors will all be destroyed and the future of the wicked will be cut off. The end of each course shows how far apart the two ways are.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Psalm 37:37",
+        "words": "posterity awaits the man of peace",
+        "means": "the good future of the man of peace, set against the future of the wicked, which is cut off (verse 38)"
+      },
+      "original": {
+        "note": "In Hebrew one word stands behind posterity in verse 37 and future in verse 38: the one man has it, and for the wicked it is cut off.",
+        "strong": [
+          "H0319"
+        ]
+      },
+      "evidence": "Barnes says the contrast is between the course of the righteous and of the wicked, and between the end of each: peace for the righteous, ruin for the wicked. Fausset (Jamieson, Fausset and Brown) says verse 38 describes the end of the wicked in contrast. Delitzsch (Keil and Delitzsch) says the man of peace has a totally different lot: a future in his posterity, while the ungodly's is cut off.",
+      "limit": "The writers differ on the word rendered posterity: some take it as the children who carry on a man's name, others as his reward or his whole future, even beyond death.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 37:37-38",
+          "quote": "In contrast with what happens to the wicked. ... The contrast is between the course of the one and that of the other, and between the \"termination\" of the one course and of the other. In the one case, it is ultimate disaster and ruin; in the other, it is ultimate peace and prosperity. ... Hence, the word may be extended without impropriety to all the future - the whole hereafter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 37:37-38",
+          "quote": "By \"the end\" is meant reward ( Pro 23:18 ; Pro 24:14 ), or expectation of success, as in Psa 37:38 , which describes the end of the wicked in contrast, and that is cut off (compare Psa 73:17 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 37:37-38",
+          "quote": "The man of peace has a totally different lot from the evil-doer who delights in contention and persecution. As the fruit of his love of peace he has אחרית, a future, Pro 23:18 ; Pro 24:14 , viz., in his posterity, Pro 24:20 ; whereas the apostates are altogether blotted out; not merely they themselves, but even the posterity of the ungodly is cut off",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-38-8-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -6588,6 +6673,32 @@
           "quote": "If riches increase, set not your heart on them So as to esteem and inordinately love them, to place your hope, and trust, and chief joy in them, or so as to grow proud and insolent because of them.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-63-1-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Psalm 63:1-2",
+      "strength": "some interpreters",
+      "short": "In a dry land now, in the sanctuary before",
+      "about": "David, in the wilderness of Judah, longs for God in a dry and weary land without water. He sets that place against the sanctuary, where he once looked to God and saw His power and glory. Far from the sanctuary, his longing for God is all the more intense.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Psalm 63:1",
+        "words": "in a dry and weary land without water",
+        "means": "the desert where David now thirsts for God, set against the sanctuary where he once saw God's power and glory (verse 2)"
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) says the dry land and the sanctuary form a direct antithesis: David finds himself in the parched desert, but formerly he looked longingly toward God in the sanctuary. His longing for God is now all the more intense, far removed from the sanctuary.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 63:1-2",
+          "quote": "What is meant is the parched thirsty desert of sand in which David finds himself. ... Moreover, בארץ ציה and בּקּדשׁ form a direct antithesis. ... so formerly in the sanctuary he looked forth longingly towards God ... Such longing after God, which is now all the more intense in the desert far removed from the sanctuary, filled and impelled him",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -7521,6 +7632,46 @@
       ]
     },
     {
+      "id": "psalm-73-27-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Psalm 73:27-28",
+      "strength": "commonly held",
+      "short": "Far from God they perish; near to God is good",
+      "about": "The psalm closes by setting two ends side by side. Those far from God will surely perish, and He destroys all who are unfaithful to Him; but for the psalmist it is good to draw near to God. Nearness is set against distance, and the good he finds against their ruin.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Psalm 73:28",
+        "words": "But as for me, it is good to draw near to God",
+        "means": "the good the psalmist finds in nearness to God, set against the ruin of those far from Him (verse 27)"
+      },
+      "original": {
+        "note": "In Hebrew the word for nearness in verse 28 answers the word for those far from You in verse 27.",
+        "strong": [
+          "H7369",
+          "H7132"
+        ]
+      },
+      "evidence": "Delitzsch (Keil and Delitzsch) says the nearness of God stands in antithesis to those far from Him, and the good it is to the psalmist stands against their perishing and destruction. Fausset (Jamieson, Fausset and Brown) says the lot of apostates is contrasted with his who finds happiness in nearness to God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 73:27-28",
+          "quote": "Just as קרבת אלהים stands in antithesis to רחקיך, so לי טּוב stands in antithesis to יאבדו and הצמתה. To the former their alienation from God brings destruction; he finds in fellowship with God that which is good to him for the present time and for the future.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 73:27-28",
+          "quote": "The lot of apostates, described by a figure of frequent use ( Jer 3:1 , Jer 3:3 ; Eze 23:35 ), is contrasted with his, who finds happiness in nearness to God ( Jam 4:8 ), and his delightful work the declaration of His praise.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "psalm-74-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -8010,6 +8161,39 @@
           "quote": "tabernacle of Joseph--or, \"home,\" or, \"tribe,\" to which-- tribe of Ephraim--is parallel (compare Rev 7:8 ). Its pre-eminence was, like Saul's, only permitted. Judah had been the choice ( Gen 49:10 ).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-78-70-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Psalm 78:70-71",
+      "strength": "commonly held",
+      "short": "From tending ewes to shepherd of God's people",
+      "about": "God chose David and took him from the sheepfolds, from tending the ewes, to be shepherd of His people Jacob. His lowly start is set against his high calling, and the two match: the shepherd of a flock became the shepherd of God's people.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Psalm 78:71",
+        "words": "from tending the ewes He brought him to be shepherd of His people Jacob",
+        "means": "David's humble work with the flock, set against his high calling to lead God's people, the one shepherding matching the other"
+      },
+      "evidence": "Fausset (Jamieson, Fausset and Brown) calls the contrast of humility and exaltation striking, and the correspondence beautiful. Henry notes first the meanness of David's beginning, taken from the sheepfolds, then the greatness of his advancement to feed Jacob, God's people, and says God delights to raise the poor out of the dust and set them among princes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 78:70",
+          "quote": "God's sovereignty was illustrated in this choice. The contrast is striking--humility and exaltation--and the correspondence is beautiful.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 78:70-71",
+          "quote": "(1.) The meanness of his beginning. ... He was taken from the sheep-folds, as Moses was; for God delights to put honour upon the humble and diligent, to raise the poor out of the dust and to set them among princes ... (2.) The greatness of his advancement. God preferred him to feed Jacob his people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
