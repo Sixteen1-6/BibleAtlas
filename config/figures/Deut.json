@@ -271,6 +271,42 @@
       ]
     },
     {
+      "id": "deuteronomy-3-18-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Deuteronomy 3:18",
+      "strength": "some interpreters",
+      "short": "“Men of valor” can be read as “brave men”",
+      "about": "Moses tells the “men of valor” to cross over armed, ahead of their brothers. The Hebrew calls them “sons of valor”. “Sons of” with the name of a quality can be read as telling what kind of men they are: brave men.",
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "Deuteronomy 3:18",
+        "words": "men of valor",
+        "means": "brave men"
+      },
+      "original": {
+        "note": "In Hebrew they are “sons of valor”: bene, “sons of”, joined to chayil, a word for strength or valor.",
+        "strong": [
+          "H1121",
+          "H2428"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under his heading A Noun (in regimen) for an Adjective, says that the word “son” with another noun tells the nature and character of the person so named, and explains “sons of valour” as brave men.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 3:18",
+          "at": "Antimereia of the Noun, A Noun (in regimen) for an Adjective, pp. 503-504",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/503/mode/1up",
+          "quote": "The word “son,” when qualified by another noun, denotes the nature and character of the person or persons so named ... “Sons of valour” ... i.e., brave men.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-3-26-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -300,6 +336,35 @@
           "quote": "“ Anger ” is used for displeasure (Deu 3:26 ).",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-3-28-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Deuteronomy 3:28",
+      "strength": "some interpreters",
+      "short": "Why Joshua is to be charged and encouraged",
+      "about": "The LORD tells Moses to commission, encourage and strengthen Joshua, and gives the reason: Joshua is the one who will cross over ahead of the people. This can be read as explaining more clearly why Moses had told Joshua not to be afraid (Deuteronomy 3:21-22).",
+      "refs": [
+        "Deuteronomy 3:21-22"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Deuteronomy 3:28",
+        "words": "he will cross over ahead of the people",
+        "means": "the reason for the charge to Joshua: he is about to go over before the people"
+      },
+      "evidence": "John Calvin says that Moses here explains more clearly why he exhorted Joshua: because Joshua was about to go over before the people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 3:28",
+          "quote": "In conclusion, he more clearly explains why he exhorted Joshua, viz., because he was about to go over before the people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -457,6 +522,59 @@
           "on": "Deuteronomy 5:5",
           "quote": "Herein Moses was a type of Christ, who stands between God and man, to show us the word of the Lord, a blessed days-man, that has laid his hand upon us both, so that we may both hear from God and speak to him without trembling.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-5-15-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Deuteronomy 5:15",
+      "strength": "widely agreed",
+      "short": "Israel's rescue: a reason to keep the Sabbath",
+      "about": "Moses tells Israel to remember that they were slaves in Egypt and that the LORD brought them out. Then he says, “That is why” they are to keep the Sabbath. Their rescue is the reason given here, and those who had been slaves themselves should let their servants rest too.",
+      "refs": [
+        "Deuteronomy 5:14",
+        "Genesis 2:3",
+        "Exodus 20:11"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Deuteronomy 5:15",
+        "words": "you were a slave in the land of Egypt, and that the LORD your God brought you out of there",
+        "means": "the reason given here for keeping the Sabbath: they were slaves, and the LORD set them free"
+      },
+      "evidence": "Adam Clarke says Moses adds another reason for the day, that servants might rest, urged by Israel's having been servants in Egypt. Matthew Henry says the reason here is taken from their deliverance, so servants should have the rest. C. H. Waller (Ellicott's Commentary) says it is drawn from the exodus. T. E. Espin (Barnes' Notes) finds motives for keeping the day, not grounds for its institution.",
+      "limit": "This is a reason for Israel to keep the day, and need not be how the Sabbath began: God blessed and sanctified the seventh day at the creation (Genesis 2:3). In Exodus 20:11 the reason given is the creation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Deuteronomy 5:15",
+          "quote": "In this and the latter clause of the preceding verse Moses adds another reason why one day in seven should be sanctified, viz., that the servants might rest, and this is urged upon them on the consideration of their having been servants in the land of Egypt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 5:15",
+          "quote": "the reason annexed is taken from the creation of the world; here it is taken from their deliverance out of Egypt, ... And Therefore, (1.) \"It is fit that thy servants should be favoured by the sabbath-rest; for thou knowest the heart of a servant, and how welcome one day's ease will be after six days' labour.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Deuteronomy 5:12-15",
+          "quote": "The introduction and the close of the command, which gives the reason for it, are different here. The reason drawn from the creation is not mentioned; the reason drawn from the exodus is.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 5:15",
+          "quote": "The bondage in Egypt and the deliverance from it are not assigned as grounds for the institution of the Sabbath, which is of far older date (see Gen 2:3 ), but rather as suggesting motives for the religious observance of that institution.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -945,6 +1063,50 @@
           "source": "calvin",
           "on": "Deuteronomy 13:3",
           "quote": "Now, God proves men’s hearts, not that He may learn what was before unknown, but to lay open what was before concealed. ... But, since it is so very common for human feelings to be attributed to God, where is the use of twisting words, which signify no more than that God makes trial, so that what might have been otherwise doubtful, should be actually displayed?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-13-17-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Deuteronomy 13:17",
+      "strength": "commonly held",
+      "short": "Why nothing may be kept from a condemned city",
+      "about": "Israel must burn all the plunder of a city that turned to other gods, and keep none. The words “devoted to destruction” can be read as the reason: the goods lay under God's curse, so no one was to take any for himself. The burning may also have been meant to teach the people to detest the crime.",
+      "refs": [
+        "Deuteronomy 13:13",
+        "Deuteronomy 13:16"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Deuteronomy 13:17",
+        "words": "devoted to destruction",
+        "means": "the reason nothing may be kept: the goods of the city are under God's curse"
+      },
+      "original": {
+        "note": "In Hebrew “devoted to destruction” is one word, cherem, which means destruction, and here what God would have destroyed.",
+        "strong": [
+          "H2764"
+        ]
+      },
+      "evidence": "John Calvin says the reason for burning whatever is found in the city is added, because it is accursed; the principal reason, he says, was that the people might be more used to detesting the crime. The Hebrew word, he says, means destruction, what God would have annihilated. Matthew Henry says the soldiers might take none of the plunder: it was a devoted thing, and dangerous to meddle with.",
+      "limit": "The verse goes on to give a further reason: “so that the LORD will turn from His fierce anger.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 13:16-17",
+          "quote": "They are commanded to burn ... whatever is found in the city; and the reason is subjoined, because it is accursed (anathema) ... the principal reason was that which Moses expresses, that the people might be more accustomed to detest the crime ... The word חרם, cherem, ... properly means destruction, or abolition; but that which God would have annihilated ... is called חרם",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 13:12-18",
+          "quote": "The soldiers are forbidden, upon pain of death, to convert any of the plunder to their own use, ... It was a devoted thing, and dangerous to meddle with, as we find in the case of Achan.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
@@ -1488,6 +1650,47 @@
           "quote": "Under this one kind he understands all other things necessary to get a livelihood",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/deuteronomy/24.htm",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-25-3-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Deuteronomy 25:3",
+      "strength": "widely agreed",
+      "short": "Why no man may be given more than forty lashes",
+      "about": "The law sets a limit of forty lashes and gives the reason: more than that would leave the guilty man “degraded in your sight.” He is still called a brother, and the limit keeps his punishment from bringing him into contempt.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Deuteronomy 25:3",
+        "words": "be degraded in your sight",
+        "means": "the reason for the limit: beaten beyond it, a brother would be made contemptible to his people"
+      },
+      "evidence": "John Calvin says the reason is added, that a brother should not seem vile through being beaten too much. Matthew Henry gives the same reason: he must still be looked upon as a brother, and the merciful limit preserved his reputation. C. F. Keil (Keil and Delitzsch) says forty was not to be exceeded because more strokes would endanger health and life and disgrace the man.",
+      "limit": "“Degraded” may be read of his body, disfigured by the blows, or of lasting disgrace.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 25:3",
+          "quote": "and the reason is added, lest “thy brother should seem vile unto thee,” because he had been beaten immoderately. This may be explained in two ways, either, lest his body should be disfigured by the blows, and so he should be rendered unsightly; or, lest, being stained for ever with ignominy and disgrace, he should be discouraged in mind",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 25:1-4",
+          "quote": "The reason given for this is, lest thy brother should seem vile unto thee. He must still be looked upon as a brother ... and his reputation as such was preserved by this merciful limitation of his punishment.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 25:3",
+          "quote": "The number forty was not to be exceeded, because a larger number of strokes with a stick would not only endanger health and life, but disgrace the man: \"that thy brother do not become contemptible in thine eyes.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3044,6 +3247,40 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/513/mode/1up",
           "quote": "And be gathered unto thy people”: i.e. , thou shalt be gathered.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-33-2-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Deuteronomy 33:2",
+      "strength": "some interpreters",
+      "short": "“Holy ones”: in Hebrew, the word “holiness”",
+      "about": "The LORD came “with myriads of holy ones”. The Hebrew names a quality, holiness, where we would expect a describing word. It can be read as telling what kind of myriads these are: holy ones, that is, holy angels.",
+      "figure": {
+        "name": "Antimereia",
+        "ref": "Deuteronomy 33:2",
+        "words": "holy ones",
+        "means": "holy angels"
+      },
+      "original": {
+        "note": "In Hebrew the word is qodesh, “holiness”: word for word, “myriads of holiness”.",
+        "strong": [
+          "H7233",
+          "H6944"
+        ]
+      },
+      "evidence": "T. E. Espin (Barnes' Notes) gives the words literally as from myriads of holiness, that is, holy angels.",
+      "limit": "Some read the words of God's people, the faithful, rather than of angels. Others take the Hebrew word for holiness as the place name Kadesh; then there would be no figure here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 33:2",
+          "quote": "Render, from amidst ten thousands of holy ones: literally from myriads of holiness, i. e., holy Angels",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

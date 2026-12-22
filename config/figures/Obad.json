@@ -50,6 +50,40 @@
       ]
     },
     {
+      "id": "obadiah-1-3-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Obadiah 1:3",
+      "strength": "some interpreters",
+      "short": "“The heights”: the word height may stand for high",
+      "about": "Edom's people live among the rocks and think that no one can bring them down. Where we might say that their home is high, the Hebrew has the name of a thing, height. This can be read as one kind of word put for another, to stress how high they live.",
+      "figure": {
+        "name": "Antimereia",
+        "ref": "Obadiah 1:3",
+        "words": "the heights",
+        "means": "high, said of the place where the people live"
+      },
+      "original": {
+        "note": "In Hebrew the words are merom shivto, word for word height of his dwelling.",
+        "strong": [
+          "H4791",
+          "H7675"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the emphasis rests on high, and that this is why the abstract noun marom, height, stands instead of the adjective.",
+      "limit": "This is one reading. The word can also be taken in its plain sense, a high place, and then it does not stand for another kind of word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Obadiah 1:3",
+          "quote": "The emphasis rests upon high; and hence the abstract noun mârōm, height, instead of the adjective.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "obadiah-1-4-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -348,6 +382,36 @@
           "quote": "Destruction is more bitter, when friends aid in it. ... Obadiah's description relates to one and the same class, the allies of Edom; but it heightens as it goes on; not confederates only, but those confederates, friends; not friends only, but friends indebted to them, familiar friends; those joined to them through that tie, so respected in the East, in that they had eaten of their bread.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-8-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Obadiah 1:8",
+      "strength": "some interpreters",
+      "short": "Wise Edom misses the trap: this may be why",
+      "about": "Edom's friends will set a trap, and Edom will not notice it (verse 7). This verse can be read as giving the reason: on that day the LORD will destroy its wise men. Edom may have thought itself too wise to be caught out, but even its wisdom is in God's hand, and He can end it.",
+      "refs": [
+        "Obadiah 1:7"
+      ],
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Obadiah 1:8",
+        "words": "will I not destroy the wise men of Edom",
+        "means": "the reason Edom will lack understanding: God Himself will put an end to its wisdom"
+      },
+      "evidence": "John Calvin says the Edomites thought they excelled in wisdom and could not be surprised by any craft, yet the prophet says there would be no understanding in them, and at once subjoins the reason, that God will destroy the wise from Edom, for even this was in His hand and power.",
+      "limit": "The verse does not say “because.” The reason is read from the way this question follows verse 7.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Obadiah 1:7-8",
+          "quote": "Since then they thought that they excelled in wisdom, and could not be surprised by any craft, the Prophet says here, that there would be in them no understanding. But he immediately subjoins the reason, “Shall I not in that day, saith Jehovah, destroy, or extinguish, the wise from Edom?” ... the Prophet says, that even this was in the hand and power of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

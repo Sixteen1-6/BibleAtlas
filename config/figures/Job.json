@@ -79,6 +79,83 @@
       ]
     },
     {
+      "id": "job-1-8-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Job 1:8",
+      "strength": "some interpreters",
+      "short": "Why the LORD may ask about Job: no one is like him",
+      "about": "The LORD asks Satan whether he has considered Job. The next words can be read as His reason for asking: there is no one on earth like him. On this reading, if Satan had watched Job, even he must have owned that there was real godliness on earth.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Job 1:8",
+        "words": "there is no one on earth like him",
+        "means": "the reason for the question: Job has no equal on earth"
+      },
+      "original": {
+        "note": "In Hebrew the sentence is joined on by ki, “for”, and by that word the LORD can be heard giving the reason for His question.",
+        "strong": [
+          "H3588"
+        ]
+      },
+      "evidence": "Franz Delitzsch says that by the word ki Jehovah gives the reason of His inquiry: had Satan been observant of Job, even he must have confessed that there was real, genuine piety on earth.",
+      "limit": "The Hebrew link word can also be read “that”. The LORD then asks whether Satan has noticed that Job has no equal, and no reason is given.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 1:8",
+          "quote": "By כּי Jehovah gives the reason of His inquiry. Had Satan been observant of Job, even he must have confessed that there was on the earth real genuine piety.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-1-16-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 1:16",
+      "strength": "commonly held",
+      "short": "“The fire of God” can mean a mighty fire",
+      "about": "A messenger tells Job that “the fire of God” fell and burned up his sheep and servants. God's name can be read as telling what kind of fire it was: a mighty one. The wording is like that of Psalm 80:10, where the “mighty cedars” are, in Hebrew, “cedars of God”.",
+      "refs": [
+        "Psalm 80:10"
+      ],
+      "figure": {
+        "name": "Antimereia",
+        "ref": "Job 1:16",
+        "words": "fire of God",
+        "means": "a mighty fire"
+      },
+      "original": {
+        "note": "In Hebrew the words are “fire of God”, as in the BSB. There is no separate word for “mighty”.",
+        "strong": [
+          "H0784",
+          "H0430"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words a Hebraism for a mighty fire, as cedars of God are lofty cedars. Albert Barnes notes the margin's great fire, takes it as lightning, and thinks it probable that the phrase is used like cedars of God, meaning lofty cedars.",
+      "limit": "One of the writers calls this sense probable, not certain. God's name can also be read as telling where the fire came from, for the verse says it fell from heaven.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Job 1:16",
+          "quote": "fire of God--Hebraism for \"a mighty fire\"; as \"cedars of God\"--\"lofty cedars\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 1:16",
+          "quote": "The fire of God. - Margin, \"A great fire;\" evidently meaning a flash of lightning, or a thunderbolt. The Hebrew is \"fire of God;\" but it is probable that the phrase is used in a sense similar to the expression, \"cedars of God,\" meaning lofty cedars;",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-1-16-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -966,6 +1043,46 @@
           "on": "Job 4:9",
           "quote": "breath of his nostrils--God's anger; a figure from the fiery winds of the East",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-4-9-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 4:9",
+      "strength": "some interpreters",
+      "short": "“The breath of God” can be read as a fierce blast",
+      "about": "Eliphaz says the wicked perish “by the breath of God”. God's name is joined to the breath, and on one reading it tells what kind of breath it is: a fierce blast.",
+      "refs": [
+        "Job 4:8"
+      ],
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "Job 4:9",
+        "words": "the breath of God",
+        "means": "a vehement, that is, a fierce blast"
+      },
+      "original": {
+        "note": "In Hebrew the words are “breath of God”, as in the BSB. There is no separate word for “fierce”.",
+        "strong": [
+          "H5397",
+          "H0433"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under a noun used for an adjective, gives a blast of Eloah as a vehement blast.",
+      "limit": "This is one reading. The next line speaks of “the blast of His anger”, which is God's own, so this breath can also be read as His own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 4:9",
+          "at": "Antimereia of the Noun: a Noun (in regimen) for an Adjective, pp. 502-503",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/502/mode/1up",
+          "quote": "“A blast of Eloah”: a vehement blast.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2194,6 +2311,67 @@
       ]
     },
     {
+      "id": "job-8-6-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 8:6",
+      "strength": "widely agreed",
+      "short": "“Your righteous estate”: a righteous home",
+      "about": "Bildad says that if Job is pure, God will restore his “righteous estate”. The Hebrew joins the word for home to the word for righteousness, and the second tells what the first is like: a righteous home. Bildad may be hinting that it had not been one before.",
+      "refs": [
+        "Job 1:8"
+      ],
+      "figure": {
+        "name": "Antimereia",
+        "part": "A noun for an adjective",
+        "ref": "Job 8:6",
+        "words": "your righteous estate",
+        "means": "a righteous home"
+      },
+      "original": {
+        "note": "In Hebrew the words are, one by one, home of your righteousness: the name of a thing, “righteousness”, stands where the BSB has “righteous”.",
+        "strong": [
+          "H5116",
+          "H6664"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the home of thy righteousness as thy righteous home. A. R. Fausset (Jamieson, Fausset and Brown) has thy righteous habitation, which Bildad assumes was one of guilt before. Albert Barnes: if Job's habitation should become righteous, God would make it prosperous. Franz Delitzsch (Keil and Delitzsch): Job's household cleansed and justified from sin.",
+      "limit": "These are Bildad's words about Job, not God's: in Job 1:8 the LORD calls Job “blameless and upright”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 8:6",
+          "at": "Antimereia of the Noun: a Noun (in regimen) for an Adjective, pp. 498-499",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/498/mode/1up",
+          "quote": "“The home of thy righteousness”: i.e., thy righteous home.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 8:6",
+          "quote": "restore to prosperity thy (their) righteous habitation. Bildad assumes it to have been heretofore the habitation of guilt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 8:6",
+          "quote": "And make the habitation of thy righteousness prosperous - That is, if thy habitation should become righteous now, he would make it prosperous. Hitherto, is the idea of Bildad, it has been a habitation of wickedness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 8:5-7",
+          "quote": "\"The habitation of thy righteousness\" is Job's household cleansed and justified from sin. God will restore that;",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-8-6-irony",
       "kind": "figure",
       "form": "irony",
@@ -3168,6 +3346,45 @@
       ]
     },
     {
+      "id": "job-13-4-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 13:4",
+      "strength": "some interpreters",
+      "short": "“Physicians” can be read as “healing ones”",
+      "about": "Job calls his friends “worthless physicians”. The Hebrew word is a form of the word for healing, and can be read as “healing ones”: a word for what people do is used as the name for them.",
+      "refs": [
+        "Genesis 50:2"
+      ],
+      "figure": {
+        "name": "Antimereia",
+        "part": "A doing word for a noun",
+        "ref": "Job 13:4",
+        "words": "physicians",
+        "means": "“healing ones”, used as the name for physicians"
+      },
+      "original": {
+        "note": "In Hebrew the word is a form of rapha, to heal. The same word names the physicians in Genesis 50:2.",
+        "strong": [
+          "H7495"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under an active participle used for a noun, gives the words as healing-ones of no value, meaning physicians.",
+      "limit": "This is also the usual Hebrew word for physicians, so the figure lies in how the word is made, not in a hidden meaning.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 13:4",
+          "at": "Antimereia of the Verb: the Participle (active) for a Noun, pp. 492-493",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/492/mode/1up",
+          "quote": "“Ye are all healing-ones of no value”: i.e., as in A.V. ... physicians.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-13-14-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -4058,6 +4275,54 @@
       ]
     },
     {
+      "id": "job-16-22-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 16:22",
+      "strength": "widely agreed",
+      "short": "“A few years” is “years of number” in Hebrew",
+      "about": "Job says that when “only a few years are past” he will go the way of no return. In Hebrew these are years of number: the name of a thing, number, does the work of a describing word. Years that can be numbered are few years, not years beyond counting.",
+      "figure": {
+        "name": "Antimereia",
+        "ref": "Job 16:22",
+        "words": "a few years",
+        "means": "years that can be numbered, and so only a few"
+      },
+      "original": {
+        "note": "In Hebrew the words are shanah, a year, and mispar, a number: word for word, “years of number”.",
+        "strong": [
+          "H8141",
+          "H4557"
+        ]
+      },
+      "evidence": "Albert Barnes explains years of number as numbered years, or a few years. A. R. Fausset (Jamieson, Fausset and Brown) says it means few, as opposed to numberless. Franz Delitzsch (Keil and Delitzsch) makes years of number equal few years, years that can be numbered.",
+      "limit": "The numbered years can also be read as the years set and appointed for Job.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Job 16:22",
+          "quote": "Margin \"years of number;\" that is, numbered years, or a few years.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 16:22",
+          "quote": "few--literally, \"years of number,\" that is, few, opposed to numberless",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 16:18-22",
+          "quote": "are years of number = few years ... The approach of the years that can be numbered is rather thought of as the approach of their end",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-17-5-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -4416,6 +4681,54 @@
           "on": "Job 18:5",
           "quote": "Bildad here commences his remarks on the certain destiny of the wicked, and strings together a number of apparently proverbial sayings, showing that calamity in various forms would certainly overtake the wicked. ... The light of the wicked shall be put out - Light here is an emblem of prosperity.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-18-7-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 18:7",
+      "strength": "widely agreed",
+      "short": "Steps of strength: a strong and vigorous stride",
+      "about": "Bildad says of the wicked man, “His vigorous stride is shortened.” In Hebrew it is the steps of his strength: the name of a thing, strength, does the work of a describing word, so these are strong steps. The man who walked so firmly can no longer move about at will.",
+      "figure": {
+        "name": "Antimereia",
+        "ref": "Job 18:7",
+        "words": "vigorous stride",
+        "means": "his strong, firm steps"
+      },
+      "original": {
+        "note": "In Hebrew the words are tsaad, a step, and “on”, strength or vigor: word for word, the steps of his strength.",
+        "strong": [
+          "H6806",
+          "H0202"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says steps of his strength is Hebrew for his strong steps, and that a firm step marks health. Albert Barnes calls steps of strength a Hebraism for firm or vigorous steps, now greatly impeded. Joseph Benson gives his strong steps, by a common Hebraism, and takes them as the man's attempts and actions.",
+      "limit": "This is about the wording. The strong steps can further be read as a picture of the man's attempts and actions.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Job 18:7",
+          "quote": "steps of his strength--Hebrew, for \"His strong steps.\" A firm step marks health. To be straitened in steps is to be no longer able to move about at will",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 18:7",
+          "quote": "The steps of his strength - Strong steps. \"Steps of strength\" is a Hebraism, to denote firm or vigorous steps. ... The meaning here is, that he would be greatly impeded in his movements, instead of going forth at large and in full vigor as he had formerly done.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Job 18:7",
+          "quote": "The steps of his strength His strong steps, by a vulgar Hebraism: his attempts and actions",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6326,6 +6639,40 @@
           "on": "Job 26:11",
           "quote": "pillars--poetically for the mountains which seem to bear up the sky ( Psa 104:32 ). astonished--namely, from terror. Personification.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-26-14-exchange-of-parts-of-speech",
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "ref": "Job 26:14",
+      "strength": "some interpreters",
+      "short": "“Thunder of His power” may mean powerful thunder",
+      "about": "Job asks, “Who then can understand the thunder of His power?” The words can be read as His powerful thunder, with power, the name of a thing, doing the work of a describing word. On this reading even thunder, one of the lowest of God's ways, is more than we can understand.",
+      "figure": {
+        "name": "Antimereia",
+        "ref": "Job 26:14",
+        "words": "the thunder of His power",
+        "means": "God's powerful thunder"
+      },
+      "original": {
+        "note": "In Hebrew two names of things stand together here, raam, thunder, and geburah, might or a mighty deed, with no separate describing word.",
+        "strong": [
+          "H7482",
+          "H1369"
+        ]
+      },
+      "evidence": "Matthew Henry explains the thunder of his power as God's powerful thunder, one of the lowest of His ways here in our own region, which even so we cannot understand.",
+      "limit": "This is one reading. The words can also be taken of God's power itself, heard as thunder beside the faint “whisper we hear of Him” in the same verse.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Job 26:5-14",
+          "quote": "Even the thunder of his power (that is, his powerful thunder), one of the lowest of his ways here in our own region, we cannot understand.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -9219,6 +9566,57 @@
           "on": "Job 40:8",
           "quote": "Wilt thou take exceptions to what I say and do, and not only call in question and dispute, but even censure, condemn, and endeavour to make void, my judgment?",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-40-4-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "Job 40:4",
+      "strength": "widely agreed",
+      "short": "Why Job has no answer: “I am insignificant”",
+      "about": "The LORD has called on Job to give an answer, but Job lays his hand over his mouth. He first says that he is insignificant, and this can be read as the reason for his silence. Faced with God Himself, he sees that he is too low to reply.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "Job 40:4",
+        "words": "I am insignificant",
+        "means": "the reason he will not answer: he sees himself as too low to reply to God"
+      },
+      "refs": [
+        "Job 40:2"
+      ],
+      "evidence": "Matthew Henry says Job gives the reason of his silence: he was convinced he had been in the wrong. Franz Delitzsch says he is small, not equal to the task, and therefore keeps his mouth closed. Joseph Benson has him a mean, sinful creature, not worthy to speak to God's majesty, and A. R. Fausset (Jamieson, Fausset and Brown) too vile to reply.",
+      "limit": "On one reading Job owns his guilt and unworthiness; on another he owns that he is too small for the task of answering God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Job 40:1-5",
+          "quote": "Here he gives the reason of his silence; it was not because he was sullen, but because he was convinced he had been in the wrong.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 40:4",
+          "quote": "He is small, i.e., not equal to the task imposed, therefore he keeps his mouth firmly closed ... for whatever he might say would still not be to the point.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Job 40:4",
+          "quote": "I am a mean, sinful, and wretched creature, and not worthy to speak unto thy majesty; nor do I know what to answer.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 40:4",
+          "quote": "I am (too) vile (to reply). It is a very different thing to vindicate ourselves before God, from what it is before men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

@@ -608,6 +608,43 @@
       ]
     },
     {
+      "id": "2-samuel-3-38-cause-shown",
+      "kind": "figure",
+      "form": "cause-shown",
+      "ref": "2 Samuel 3:38",
+      "strength": "commonly held",
+      "short": "Why mourn Abner: “a great prince has fallen”",
+      "about": "David has told the people to mourn for Abner, and he himself has wept at the tomb and fasted. Now he asks his servants whether they realize that a great prince has fallen that day in Israel. His question can be read as giving the reason for the grief: the greatness of the man they have lost.",
+      "figure": {
+        "name": "Ætiologia, or cause shown",
+        "ref": "2 Samuel 3:38",
+        "words": "a great prince has fallen",
+        "means": "the reason for the mourning: Abner was a great man in Israel"
+      },
+      "refs": [
+        "2 Samuel 3:31-35"
+      ],
+      "evidence": "Matthew Henry says David gives a reason why the people should attend Abner's funeral with sincere and solemn mourning: a prince and a great man has fallen. Joseph Benson says David bids his servants consider Abner's birth, power, authority and valor, and then they would not think it strange that he mourned so much.",
+      "limit": "On one reading this is the reason the people should mourn; on another it is the reason David himself mourned so much.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Samuel 3:22-39",
+          "quote": "he gives a reason why they should attend his funeral with sincere and solemn mourning ... because there is a prince and a great man fallen this day in Israel.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Samuel 3:38",
+          "quote": "He bids them consider Abner's birth and his power, his authority and his valour, with all his other excellent qualities, and they would not think it strange that he mourned so much for him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-5-5-type",
       "kind": "figure",
       "form": "type",
@@ -2446,6 +2483,46 @@
           "source": "keil-delitzsch",
           "on": "2 Samuel 21:1",
           "quote": "A famine, which lasted for three successive years, induced David to seek the face of Jehovah, i.e., to approach God in prayer and ask the cause of this judgment which had fallen upon the land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "form": "exchange-of-parts-of-speech",
+      "checked": "2026-12-22",
+      "id": "2-samuel-21-1-exchange-of-parts-of-speech",
+      "ref": "2 Samuel 21:1",
+      "strength": "commonly held",
+      "short": "A family guilty of blood: a “house of blood”",
+      "about": "The LORD says the famine came because of the blood shed by Saul and his family. Word for word, the Hebrew calls the family a “house of blood”. The word “blood” is set beside “house” to tell what kind of house it is: one on which the guilt of shed blood rests.",
+      "figure": {
+        "name": "Antimereia",
+        "ref": "2 Samuel 21:1",
+        "words": "the blood shed by Saul and his family",
+        "means": "a house, or family, on which the guilt of shed blood rests"
+      },
+      "original": {
+        "note": "In Hebrew, the LORD names Saul and then the “house of blood”: two names of things, “house” and “blood”, joined together.",
+        "strong": [
+          "H1004",
+          "H1818"
+        ]
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) gives the words as literally the house of blood, that is, the house or family upon which rests the guilt of shedding innocent blood. C. F. Keil (Keil and Delitzsch) says the Hebrew signifies the house upon which blood that had been shed still rested as guilt.",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Samuel 21:1",
+          "quote": "And for his bloody house - literally, \"the house of blood,\" i. e., the house or family upon which rests the guilt of shedding innocent blood.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 21:1",
+          "quote": "\"because of Saul, and indeed because of the blood-guiltiness which rests upon his house.\" ... signifies the house upon which blood that had been shed still rested as guilt",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
