@@ -2815,6 +2815,32 @@
       "limit": "The BSB fills in the word “shekels”, here and in Genesis 37:28."
     },
     {
+      "id": "2-samuel-18-19-description-of-actions",
+      "kind": "figure",
+      "form": "description-of-actions",
+      "ref": "2 Samuel 18:19-27",
+      "strength": "some interpreters",
+      "short": "The run to the king can be read as a vivid scene",
+      "about": "Ahimaaz begs to run with the news and outruns the Cushite, while David sits at the gate and the watchman calls out each runner he sees. The scene can be read as a vivid description, which lets us see how eager the messengers were and how excited those who waited for them.",
+      "figure": {
+        "name": "Pragmatographia",
+        "ref": "2 Samuel 18:23",
+        "words": "Ahimaaz ran by way of the plain and outran the Cushite",
+        "means": "the eagerness of the messengers, vividly described in what they do"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says that the alacrity of the messengers and the eager excitement of those who expected them are graphically described.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "2 Samuel 18:19-27",
+          "quote": "Yet the alacrity of the messengers, as well as the eager excitement of the expectants, is graphically described.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-18-19-word-picture",
       "kind": "figure",
       "form": "word-picture",
@@ -3137,6 +3163,36 @@
           "on": "2 Samuel 19:7",
           "quote": "He confirms his threat with the most solemn oath. If thou go not forth, &c. If thou do not instantly quit thy apartment, appear in public, and treat thy people as they deserve; there will not tarry one with thee this night, &c. Thy subjects will desert thee as one man.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-19-8-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "2 Samuel 19:8",
+      "strength": "some interpreters",
+      "short": "One sentence may lead into what comes next",
+      "about": "David’s own troops come before him at the gate. Then one sentence recalls that the Israelites who had followed Absalom had gone home. It can be read as leading into the account that follows, where the tribes of Israel argue about restoring the king.",
+      "figure": {
+        "name": "Metabasis",
+        "ref": "2 Samuel 19:8",
+        "words": "Meanwhile, the Israelites had fled, each man to his home",
+        "means": "the account turns to those who had followed Absalom, and so leads into what follows"
+      },
+      "refs": [
+        "2 Samuel 18:17",
+        "2 Samuel 19:9-10"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) explains Israel here as the part of the people that had followed Absalom and had gone home, and says that this sentence forms the transition to the account which follows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Samuel 19:8",
+          "quote": "But Israel, i.e., that portion of the people which had followed Absalom, had returned to its tents (i.e., gone home: cf. Sa2 18:17 ). This sentence forms the transition to the account which follows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

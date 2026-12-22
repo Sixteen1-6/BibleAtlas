@@ -707,6 +707,32 @@
       ]
     },
     {
+      "id": "1-samuel-3-19-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "1 Samuel 3:19-21",
+      "strength": "some interpreters",
+      "short": "May be a bridge from Samuel’s call to his work",
+      "about": "After the night when the LORD called him, three verses tell how Samuel grew, how the LORD let none of his words fail, and how all Israel knew him as a prophet. They can be read as the passage from his call to the account that follows of his work as a prophet in Israel.",
+      "figure": {
+        "name": "Metabasis",
+        "ref": "1 Samuel 3:20",
+        "words": "confirmed as a prophet of the LORD",
+        "means": "the account passes from the call of Samuel to his work as a prophet in Israel"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that these three verses form the transition from Samuel’s call to the account that follows of his prophetic labours in Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 3:19-21",
+          "quote": "These three verses form the transition from the call of Samuel to the following account of his prophetic labours in Israel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-4-5-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -923,6 +949,39 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "1-samuel-6-19-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "1 Samuel 6:19",
+      "strength": "some interpreters",
+      "short": "“He struck down” may resume the broken thought",
+      "about": "God struck down some of the people of Beth-shemesh, and the verse breaks off to give the reason: they had looked inside the ark of the LORD. Then “He struck down” comes again. This can be read as taking up the thought that was broken off, and the verse goes on to say how many died.",
+      "figure": {
+        "name": "Epanalepsis",
+        "ref": "1 Samuel 6:19",
+        "words": "He struck down",
+        "means": "the repeated words take up again the thought that the aside had broken off"
+      },
+      "original": {
+        "note": "In Hebrew the same word, vayyakh (“and He struck”), opens the verse and comes again after the aside.",
+        "strong": [
+          "H5221"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the repeated Hebrew word simply resumes the thought that a parenthetical clause had broken off.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 6:19",
+          "quote": "The repetition of ויּך simply resumes the thought that had been broken off by the parenthetical clause",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The second “He struck down” can also be read as the start of a new sentence, as the BSB prints it, that goes on to give the number who died."
     },
     {
       "id": "1-samuel-6-20-exclamation",
@@ -3009,6 +3068,36 @@
       ]
     },
     {
+      "id": "1-samuel-22-15-concession",
+      "kind": "figure",
+      "form": "concession",
+      "ref": "1 Samuel 22:15",
+      "strength": "some interpreters",
+      "short": "Ahimelech may own the deed but deny the plot",
+      "about": "Saul charges Ahimelech with conspiracy, since he had helped David and inquired of God for him. Ahimelech’s question can be read as granting the fact: he had often inquired of God for David, and did so now as innocently as ever. But he denies any plot against the king.",
+      "figure": {
+        "name": "Synchoresis",
+        "ref": "1 Samuel 22:15",
+        "words": "Was that day the first time I inquired of God for him?",
+        "means": "he owns that he inquired of God for David, as he had often done, but not as part of any plot against the king"
+      },
+      "refs": [
+        "1 Samuel 22:13"
+      ],
+      "evidence": "Matthew Henry says that Ahimelech owns the fact but denies that he did it as a traitor, with malice or with any design against the king. Ahimelech pleads that he had been used to inquire of God for David and did it now as innocently as ever, and he abhors the thought of a plot.",
+      "limit": "The question can also be read as a denial that he had inquired of God for David at all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 22:14-15",
+          "quote": "He owns the fact, but denies that he did it traitorously or maliciously, or with any design against the king. ... He pleads that he had been wont to enquire of God for him when he was sent by Saul upon any expedition, and did it now as innocently as ever he had done it. He protests his abhorrence of the thought of being in a plot against the king",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-22-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3594,6 +3683,56 @@
           "on": "1 Samuel 25:10",
           "quote": "There be many servants now a days that break away. — This evident insult indicates that Nabal was of the faction of Saul at this time — was reckoned among those who hated David.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-25-22-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "1 Samuel 25:22",
+      "strength": "widely agreed",
+      "short": "A curse calling on God to punish binds David’s vow",
+      "about": "David binds his vow against Nabal’s men with a curse that calls down God’s punishment. On one reading it falls on David himself if he fails to act; on another, on his enemies. Later he blessed the LORD for sending Abigail, who kept him from bloodshed.",
+      "figure": {
+        "name": "Maledictio",
+        "ref": "1 Samuel 25:22",
+        "words": "May God punish David, and ever so severely",
+        "means": "a curse calling down God’s punishment, sworn to bind the vow against Nabal’s men"
+      },
+      "refs": [
+        "1 Samuel 25:32-34"
+      ],
+      "limit": "It may be that David spoke this way because he saw Nabal’s insult as an act against the LORD. The note does not say that his vow was right.",
+      "original": {
+        "note": "In Hebrew the curse names the enemies of David. One reading takes this as his way of meaning himself, since to curse himself outright might seem ominous.",
+        "strong": [
+          "H0341"
+        ]
+      },
+      "evidence": "Joseph Benson says that David wishes God would pour evil on David himself if he does not destroy Nabal and his males. H. D. M. Spence (Ellicott's Commentary) calls the words an unusual variation of the common imprecation, meaning David himself. C. F. Keil (Keil and Delitzsch) also calls them an imprecation, but on David's enemies, as David saw in Nabal's insult hostility to the Lord.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Samuel 25:22",
+          "quote": "That is, unto David himself. But because it might seem ominous to curse himself, therefore, instead of David, he mentions David's enemies ... The meaning seems to be, that he wishes God might bless his enemies, and pour evil upon himself, if he did not destroy Nabal and all the males of his family before the morning.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 25:22",
+          "quote": "This is an unusual variation of the common form of imprecation, “God do so to me and more also, if, &c, &c.” ... The words signify David himself.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 25:22",
+          "quote": "This oath, in which the punishment of God is not called down upon the swearer himself ... but upon the enemies of David ... The substance of this imprecation may be explained from the fact that David is so full of the consciousness of fighting and suffering for the cause of the kingdom of God, that he discerns in the insult heaped upon him by Nabal an act of hostility to the Lord",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

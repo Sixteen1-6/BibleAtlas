@@ -262,6 +262,71 @@
       ]
     },
     {
+      "id": "philippians-1-24-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "Philippians 1:24",
+      "strength": "some interpreters",
+      "short": "“In the body” can be read as taking up verse 22",
+      "about": "In verse 22 Paul speaks of living on in the body. He breaks off to say that he is torn, and that he longs for something far better, to be with Christ. Here he can be read as taking up “in the body” again to finish the thought: his staying is more necessary for them.",
+      "figure": {
+        "name": "Epanalepsis, or resumption",
+        "ref": "Philippians 1:24",
+        "words": "in the body",
+        "means": "words from verse 22, said again after the break to finish what Paul had begun to say about living on"
+      },
+      "refs": [
+        "Philippians 1:22-23"
+      ],
+      "evidence": "E. W. Bullinger, under Epanalepsis; or, Resumption, says Paul's conclusion, that his staying in the flesh would be better for them, is interrupted by the mention of a third thing, which he takes to be the return of Christ; then Paul takes up the statement again, repeating “in the flesh” from verse 22 and continuing it in verse 24.",
+      "limit": "This follows one way of joining the verses, with verse 23 as an aside. It does not settle what Paul means there by departing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 1:24",
+          "at": "Epanalepsis; or, Resumption, p. 207",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/207/mode/1up",
+          "quote": "The real conclusion is that if he continued to abide in the flesh it would be better for them. But this conclusion is interrupted by the mention, parenthetically, of a third thing ... the return of Christ. Then, having mentioned this, he takes up the statement again, repeating the beginning of verse 22 (“in the flesh”) and continuing it in verse 24.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-1-27-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "Philippians 1:27",
+      "strength": "some interpreters",
+      "short": "“Nevertheless” can mark a turn to a new subject",
+      "about": "Paul has been telling what may become of him and that he hopes to come to them again. “Nevertheless” can be read as his way of passing to a new subject: he leaves his own case with the Lord and turns to theirs, that they live in a manner worthy of the gospel.",
+      "figure": {
+        "name": "Metabasis, or transition",
+        "ref": "Philippians 1:27",
+        "words": "Nevertheless",
+        "means": "a turn from Paul's own case to theirs: whatever happens to him, let them go forward in the right course"
+      },
+      "original": {
+        "note": "In Paul's Greek the word is monon, “only.”",
+        "strong": [
+          "G3441"
+        ]
+      },
+      "evidence": "John Calvin, on the verse's first word, “Only,” says this form of expression is used when we want to pass on to a new subject. He explains it as though Paul had said that the Lord will provide for him, but that they, whatever may take place as to him, should take care to go forward in the right course.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 1:27",
+          "quote": "Only in a manner worthy of the gospel. We make use of this form of expression, when we are inclined to pass on to a new subject. Thus it is as though he had said, “But as for me, the Lord will provide, but as for you, etc., whatever may take place as to me, let it be your care, nevertheless, to go forward in the right course.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The Greek word, “only,” can also be read as naming the one thing Paul asks of them, whether he comes or not, and so as joined to what he has just said about coming to them."
+    },
+    {
       "id": "philippians-1-27-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -644,6 +709,50 @@
       ]
     },
     {
+      "id": "philippians-3-1-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "Philippians 3:1",
+      "strength": "commonly held",
+      "short": "“Finally” can mark a move to a new subject",
+      "about": "Paul has just written of sending Timothy and Epaphroditus. “Finally” sounds as if the letter is ending, yet much of it is still to come. The word can be read as passing on to what remains to be said: joy in the Lord, and then a warning against false teachers.",
+      "figure": {
+        "name": "Metabasis, or transition",
+        "ref": "Philippians 3:1",
+        "words": "Finally",
+        "means": "as to what remains: a step to the next subject, not the end of the letter"
+      },
+      "refs": [
+        "Philippians 2:19-30",
+        "Philippians 3:2"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are to loipon, as to what remains.",
+        "strong": [
+          "G3063"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the word does not have the notion of time but makes a transition to another general subject, literally as to what remains. Joseph Benson says it cannot mean finally here, since Paul is only entering on the main subject of his letter, and calls it properly a form of transition.",
+      "limit": "The word can also be read as Paul beginning to close his letter, until a new concern led him to write more.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Philippians 3:1",
+          "quote": "Finally--rather, not with the notion of time, but making a transition to another general subject, \"Furthermore\" [BENGEL and WAHL] as in Th1 4:1 . Literally, \"As to what remains,\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Philippians 3:1",
+          "quote": "For the expression cannot here signify finally , as our translators have rendered the word, since the apostle is only entering on the main subject of his letter. Properly, it is a form of transition",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-3-3-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -675,6 +784,36 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/225/mode/1up",
           "quote": "Thus the Spirit emphasises these three great fundamental principles of Christianity, and asks us to dwell upon each, noting the necessity of making all our worship wholly spiritual ... making the Lord Jesus the source of all our joy; and renouncing all attempts to work out a righteousness of our own.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-3-4-retort",
+      "kind": "figure",
+      "form": "retort",
+      "ref": "Philippians 3:4",
+      "strength": "some interpreters",
+      "short": "Paul's reply may turn the boast on the boasters",
+      "about": "Some boasted in things apart from Christ. Paul's answer can be read as a retort that turns those same grounds of boasting back on them: he has those very things, and more. So they may see that it is not envy that makes him count such things as worth nothing.",
+      "refs": [
+        "Philippians 3:5-8"
+      ],
+      "figure": {
+        "name": "Antistrophe, or retort",
+        "ref": "Philippians 3:4",
+        "words": "I have more",
+        "means": "the very things others boasted in, turned back on them: Paul has them too, and more"
+      },
+      "evidence": "John Calvin says we learn from this verse how to reprove the arrogance of those who glory in something apart from Christ. When we have the very things they glory in, we should retort upon them our own grounds of glorying, so that they may understand it is not through envy that we reckon those things of no value.",
+      "limit": "Paul turns back the kind of boast they make; he does not quote a sentence of theirs. Nor does he say such confidence is sound: he goes on to count it all as loss.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 3:4",
+          "quote": "from this we learn in what manner to reprove the arrogance of those who glory in something apart from Christ. If we are ourselves in possession of those very things in which they glory, let us not allow them to triumph over Christ ... without retorting upon them also our grounds of glorying, that they may understand that it is not through envy that we reckon of no value ... those things",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1722,6 +1861,36 @@
           "on": "Philippians 4:10",
           "quote": "But, fearing to wound the Philippians by even the semblance of reproof, in their case undeserved, he adds at once, “In which ye were also careful (before), but ye lacked opportunity.”",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-10-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "Philippians 4:10",
+      "strength": "some interpreters",
+      "short": "“Now” may mark the turn to another subject",
+      "about": "Paul has just told the Philippians what to think on and what to practice. With “Now” he can be read as passing to another subject, the gift they had sent him. “At last” may show that he had looked for it, not for his own sake, but as fruit of their faith. Even this joy is “in the Lord.”",
+      "refs": [
+        "Philippians 4:8-9",
+        "Philippians 4:17-18"
+      ],
+      "figure": {
+        "name": "Metabasis, or transition",
+        "ref": "Philippians 4:10",
+        "words": "Now",
+        "means": "a joining word that turns to another subject: the gift the Philippians had sent him"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the opening word a transitional conjunction, used to pass to another subject. He says Paul views everything with reference to Christ, and was expecting their gift not from a selfish view but as a fruit of their faith.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Philippians 4:10",
+          "quote": "But--transitional conjunction. But \"now\" to pass to another subject. in the Lord--He views everything with reference to Christ. at the last--\"at last\"; implying he was expecting their gift, not from a selfish view, but as a \"fruit\" of their faith",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
