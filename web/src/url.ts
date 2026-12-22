@@ -1,6 +1,7 @@
 // Every view is a link: #v=John.3.16&w=G0026&wv=John.3.16&wp=4&t=lamb&p=Gen.3.15~Rev.12.9&road=2&tab=word
 // (wv and wp: the verse and word position a word study was opened from; road:
 // which of the roads between the two ends of p is lit, when it is not the first).
+// On a phone, pane=study, list or read: which screen is open (ui/phone).
 // The Sources shelf: tab=sources&src=easton (a work's card open), and
 // tab=sources&read=easton&term=quails (reading a dictionary, at an entry).
 
@@ -28,6 +29,11 @@ export function fromOsis(a: Atlas, s: string): number | null {
 
 export function restoreFromHash(a: Atlas): void {
   const h = new URLSearchParams(location.hash.slice(1));
+  if (S.phone.peek()) {
+    const pane = h.get('pane');
+    S.mobilePane.value = pane === 'study' || pane === 'list' ? 'study' : 'read';
+    S.linksView.value = pane === 'list' ? 'list' : 'map';
+  }
   const v = h.get('v');
   if (v) {
     const i = fromOsis(a, v);
@@ -104,6 +110,11 @@ export function pathFromHash(a: Atlas): [number, number] | null {
   return x !== null && y !== null && x !== undefined && y !== undefined ? [x, y] : null;
 }
 
+/** Whether a link points at a study view, which a phone then opens over the text. */
+export function opensStudy(h: URLSearchParams): boolean {
+  return h.has('t') || h.has('p') || h.has('w') || h.get('tab') === 'sources';
+}
+
 /** Keep the address bar in sync, adding a history entry only for a step (S.step). */
 export function syncHash(a: Atlas): () => void {
   return effect(() => {
@@ -129,6 +140,12 @@ export function syncHash(a: Atlas): () => void {
       if (road > 0) h.set('road', String(road + 1));
     }
     h.set('tab', S.tab.value);
+    // On a phone, the screen open over the text; a link that would open one says when it is the text.
+    if (S.phone.value) {
+      const over = S.mobilePane.value === 'study';
+      if (over) h.set('pane', S.tab.value === 'connections' && S.linksView.value === 'list' ? 'list' : 'study');
+      else if (opensStudy(h)) h.set('pane', 'read');
+    }
     shelfToHash(h);
     extraToHash(h);
     askToHash(h);

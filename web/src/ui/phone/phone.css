@@ -1,0 +1,927 @@
+/* The phone layout (ui/phone), after the iPhone app: one screen at a time, a
+   bar at the foot, the links map upright. Everything here starts with .ph,
+   or is one of the extras' screens (.xt-page), which only a phone has. */
+
+.app.ph {
+  --bar: calc(62px + env(safe-area-inset-bottom, 0px));
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: clip;
+}
+.ph-stage {
+  position: relative;
+  overflow: clip;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.ph-read,
+.ph-screen {
+  grid-area: 1 / 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.ph-read[data-under='true'],
+.ph-read[data-under='true'] .depthhint {
+  visibility: hidden;
+}
+.ph-screen {
+  z-index: 1;
+  background: var(--surface);
+}
+.ph-stage .oa-bar {
+  grid-row: 2;
+  z-index: 2;
+}
+
+/* ------------------------------------------------------------ the bar */
+
+.ph-bar {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 2px;
+  height: var(--bar);
+  padding: 5px 6px calc(5px + env(safe-area-inset-bottom, 0px));
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  position: relative;
+  z-index: 20;
+}
+.ph-item {
+  flex: 1 1 0;
+  max-width: 104px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 2px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--ink);
+  font: 500 12.5px/1.25 var(--font-ui);
+  -webkit-tap-highlight-color: transparent;
+}
+.ph-item svg,
+.ph-item b {
+  height: 24px;
+}
+.ph-item b {
+  font: 600 18px/24px var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+.ph-item span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ph-item[aria-current] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.ph-item:active:not(:disabled) {
+  background: var(--accent-soft);
+}
+.ph-item:disabled {
+  opacity: 0.3;
+}
+
+/* ------------------------------------------------------------ the text */
+
+.ph-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: calc(6px + env(safe-area-inset-top, 0px)) 8px 4px 18px;
+  background: var(--page);
+}
+.ph-title {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 46px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 600 27px/1.15 var(--font-read);
+  text-align: left;
+}
+.ph-title span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ph-title svg {
+  flex: none;
+  color: var(--muted);
+}
+.ph-icon,
+.ph .ph-icon {
+  flex: none;
+  order: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+}
+.ph-icon:active {
+  background: var(--accent-soft);
+}
+.ph .reader {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  padding: 0 18px 84px;
+}
+/* The chapter's name is the button above, which stays while the text scrolls. */
+.ph .readhead {
+  align-items: center;
+  margin-bottom: 14px;
+}
+.ph .readhead h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+.ph .readhead > .muted {
+  flex: 1 1 130px;
+  font-size: 13.5px;
+}
+.ph .readhead .nav {
+  margin-left: 0;
+}
+.ph .readhead .nav > .btn:not(.oa-listen) {
+  display: none;
+}
+.ph .readhead .nav:not(:has(.oa-listen)) {
+  display: none;
+}
+.ph .toggles {
+  margin-top: 0;
+}
+.ph .tourbar {
+  top: 0;
+  margin-top: 0;
+  border-top: 1px solid var(--line);
+  border-radius: var(--r-md);
+}
+/* The level: the same switch as on a wide screen, on paper here. */
+.ph .seg {
+  border-color: var(--line);
+  border-radius: 999px;
+}
+.ph .seg button {
+  min-height: 34px;
+  color: var(--muted);
+}
+.ph .seg button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  box-shadow: none;
+}
+
+.ph .verse {
+  position: relative;
+  margin: 0 -8px 6px;
+  padding: 8px 10px 8px 38px;
+  border-radius: 14px;
+}
+.ph .verse.sel {
+  box-shadow: none;
+}
+.ph .verse .en {
+  font-size: 19px;
+  line-height: 1.55;
+}
+.ph .verse .num {
+  position: absolute;
+  left: 4px;
+  top: 8px;
+  width: 28px;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+  font: 600 14px/29px var(--font-ui);
+  color: var(--accent);
+  vertical-align: baseline;
+}
+/* How many links a verse has is in the bar once it is open. */
+.ph .verse .xc:not(.layersmark),
+.ph .verse:not(.sel) .xcs {
+  display: none;
+}
+.ph .verse :is(.xt-notes, .netnotes) {
+  margin-left: -26px;
+}
+.ph .verse .orig,
+.ph .verse .inter {
+  font-size-adjust: none;
+}
+.ph .xt-chip {
+  padding: 7px 13px;
+  font-size: 13.5px;
+}
+.ph .xt-groups {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+.ph .xt-gname {
+  max-width: none;
+  margin-top: 6px;
+  white-space: nowrap;
+}
+.ph .xt-line {
+  padding: 7px 0;
+}
+.ph-next {
+  max-width: 760px;
+  margin: 20px auto 24px;
+  text-align: center;
+}
+.ph-next button {
+  min-height: 46px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font: 600 16px var(--font-ui);
+}
+.ph-pill {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  z-index: 5;
+  transform: translateX(-50%);
+  min-height: 44px;
+  max-width: calc(100% - 32px);
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent);
+  font: 600 15px var(--font-ui);
+  white-space: nowrap;
+  box-shadow: 0 6px 22px rgba(6, 10, 22, 0.22);
+}
+
+/* ------------------------------------------------------------ the links map */
+
+.ph-map {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  overflow: hidden;
+  background: #0b1026;
+  color: var(--sky-ink);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.ph-sky {
+  position: absolute;
+  inset: 0;
+}
+.ph-sky canvas,
+.ph-over {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ph-group,
+.ph-book {
+  font: 500 13px var(--font-ui);
+}
+.ph-book {
+  font-size: 12px;
+}
+.ph-tag {
+  font: 600 13px var(--font-ui);
+}
+.ph-over path {
+  fill: none;
+  stroke-linecap: round;
+}
+.ph-kind {
+  stroke-width: 1.5;
+  opacity: 0.9;
+}
+.ph-kind.echo {
+  stroke-dasharray: 4 4;
+}
+.ph-road {
+  stroke-width: 2;
+}
+.ph-lit {
+  stroke-width: 3.5;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.35));
+}
+.ph-maphead {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 4px 10px;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 14px 10px 20px;
+  background: linear-gradient(180deg, rgba(7, 10, 22, 0.88) 60%, rgba(7, 10, 22, 0));
+}
+.ph-maphead h1 {
+  margin: 0;
+  font: 600 27px/1.2 var(--font-read);
+}
+.ph-maphead p {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  line-height: 1.4;
+  color: #b9c0dc;
+}
+.ph-maptools {
+  display: flex;
+  gap: 8px;
+}
+.ph-chip {
+  display: inline-grid;
+  place-items: center;
+  min-height: 38px;
+  min-width: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 500 14px var(--font-ui);
+}
+.ph-map .ph-chip {
+  border-color: rgba(160, 172, 235, 0.32);
+  background: var(--sky-glass);
+  color: var(--sky-ink);
+}
+.ph-map .ph-tune {
+  padding: 0;
+}
+.ph-tune[aria-expanded='true'] {
+  border-color: var(--lamp);
+  color: var(--lamp);
+}
+.ph-tunes {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ph .ph-tunes .seg {
+  gap: 0;
+  border-color: rgba(160, 172, 235, 0.32);
+  background: var(--sky-glass);
+}
+.ph .ph-tunes .seg button {
+  color: #b9c0dc;
+}
+.ph .ph-tunes .seg button[aria-pressed='true'] {
+  background: var(--sky-2);
+  color: var(--lamp);
+}
+.ph-run {
+  position: relative;
+  z-index: 1;
+  min-height: 0;
+}
+.ph-reset {
+  position: absolute;
+  right: 14px;
+  top: 0;
+}
+.ph-error {
+  position: absolute;
+  inset: auto 16px 40%;
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--sky-glass-strong);
+}
+.ph-error button {
+  border: 0;
+  background: none;
+  color: var(--lamp);
+  text-decoration: underline;
+}
+.ph-pad {
+  position: absolute;
+  z-index: 3;
+  right: 18px;
+  bottom: 246px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  width: 66px;
+  height: 66px;
+  border: 1.5px solid rgba(243, 238, 226, 0.55);
+  border-radius: 50%;
+  background: rgba(20, 26, 58, 0.72);
+  backdrop-filter: blur(6px);
+  color: var(--sky-ink);
+  cursor: grab;
+}
+.ph-pad svg {
+  height: 20px;
+}
+.ph-pad:active {
+  border-color: var(--lamp);
+  color: var(--lamp);
+}
+.ph-card {
+  position: relative;
+  z-index: 2;
+  margin: 0 12px 12px;
+  padding: 14px 16px;
+  border: 1px solid rgba(160, 172, 235, 0.2);
+  border-radius: 20px;
+  background: rgba(16, 21, 46, 0.94);
+}
+.ph-cardhead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0;
+  font-size: 14px;
+}
+.ph-cardhead b {
+  font: 600 18px/1.3 var(--font-ui);
+  color: var(--lamp);
+}
+.ph-cardhead span {
+  color: #b9c0dc;
+  text-align: right;
+}
+/* The same height for every verse, so the map stays put as the links go by. */
+.ph-words {
+  height: 96px;
+  margin: 6px 0 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  font: 17px/24px var(--font-read);
+  user-select: text;
+  -webkit-user-select: text;
+}
+.ph-cardfoot {
+  display: flex;
+  gap: 8px;
+}
+.ph-go {
+  flex: 1;
+  min-width: 0;
+  min-height: 50px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--lamp);
+  color: #1b1606;
+  font: 600 16.5px var(--font-ui);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ph-round {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: 1px solid rgba(160, 172, 235, 0.32);
+  border-radius: 50%;
+  background: none;
+  color: var(--sky-ink);
+}
+.ph-round:disabled {
+  opacity: 0.35;
+}
+.ph-map :focus-visible {
+  outline-color: #8fa2ff;
+}
+.map.ph-wheel {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+}
+
+/* ------------------------------------------------------------ the other screens */
+
+.ph .study {
+  flex: 1;
+  min-height: 0;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.ph .study .pnwide {
+  display: none;
+}
+.ph-views {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px 6px 18px;
+}
+.ph-views h1 {
+  margin: 0;
+  font: 600 27px/1.2 var(--font-read);
+}
+.ph-views ~ .panel > h2 {
+  display: none;
+}
+.ph-allwords {
+  flex: none;
+  margin: 12px 18px 0;
+  padding: 0;
+  min-height: 40px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: 600 15px var(--font-ui);
+  text-align: left;
+}
+.ph .panel {
+  padding-bottom: 84px;
+}
+.ph-verse {
+  font: 19px/1.55 var(--font-read);
+}
+.ph-wordlist ol {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ph-wordlist li + li {
+  border-top: 1px solid var(--line);
+}
+.ph-wordlist li button {
+  display: grid;
+  grid-template-columns: minmax(84px, 38%) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 62px;
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.ph-wordlist .ph-o {
+  font-size: 23px;
+  line-height: 1.4;
+  text-align: left;
+}
+.ph-wordlist .ph-g {
+  font: 17px/1.35 var(--font-read);
+}
+.ph-wordlist .ph-g i {
+  display: block;
+  font: 13px/1.4 var(--font-ui);
+  color: var(--muted);
+}
+.ph-wordlist svg {
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------ sheets: the menu, the books */
+
+.ph-sheet {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 30;
+  width: 100%;
+  max-width: 620px;
+  max-height: calc(100dvh - 44px - env(safe-area-inset-top, 0px));
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 20px 20px 0 0;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 -10px 40px rgba(6, 10, 22, 0.35);
+  animation: ph-up 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.ph-sheet[open] {
+  display: flex;
+  flex-direction: column;
+}
+.ph-sheet::backdrop {
+  background: rgba(6, 10, 22, 0.55);
+}
+@keyframes ph-up {
+  from {
+    transform: translateY(60%);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ph-sheet {
+    animation: none;
+  }
+}
+.ph-sheethead {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px 6px 20px;
+}
+.ph-sheethead h2 {
+  flex: 1;
+  margin: 0;
+  font: 600 20px/1.3 var(--font-read);
+}
+.ph-back {
+  min-height: 44px;
+  padding: 0 6px 0 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: 600 15px var(--font-ui);
+}
+.ph-sheetbody {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 20px calc(24px + env(safe-area-inset-bottom, 0px));
+}
+.ph-picker h3 {
+  margin: 14px 0 8px;
+  font: 600 13px var(--font-ui);
+  color: var(--muted);
+}
+.ph-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 6px;
+}
+.ph-books button {
+  min-height: 46px;
+  padding: 0 12px;
+  border: 0;
+  border-left: 3px solid var(--g);
+  border-radius: 10px;
+  background: var(--surface-2);
+  font: 16px var(--font-read);
+  text-align: left;
+}
+.ph-chapters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
+  gap: 8px;
+  padding-top: 8px;
+}
+.ph-chapters button {
+  min-height: 52px;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: var(--surface-2);
+  font: 500 17px var(--font-ui);
+}
+.ph-picker [aria-current] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.ph-rows button {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  padding: 9px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+}
+.ph-rows b {
+  display: block;
+  font: 600 16.5px/1.35 var(--font-ui);
+}
+.ph-rows span {
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.ph-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding-top: 16px;
+}
+.ph .ph-options .seg button {
+  flex: 1;
+  min-height: 44px;
+}
+.ph-options .iconbtn {
+  min-height: 48px;
+  padding: 0 14px;
+  gap: 12px;
+  border-color: var(--line);
+  border-radius: 14px;
+  color: var(--ink);
+  font-size: 15.5px;
+}
+.ph-options .optlabel {
+  display: inline;
+}
+
+/* ------------------------------------------------------------ Places and Christian writers */
+
+.xt-page {
+  inset: 0 0 calc(62px + env(safe-area-inset-bottom, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.xt-page .xt-head {
+  border-bottom: 0;
+  padding: 12px 12px 6px 18px;
+}
+.xt-page .xt-head h2 {
+  font-size: 25px;
+}
+.xt-page .xt-at {
+  font-size: 14px;
+}
+.xt-page .xt-back,
+.xt-page .xt-close {
+  min-height: 40px;
+  margin-top: 0;
+  border-radius: 999px;
+}
+.xt-page .xt-close {
+  width: 40px;
+  height: 40px;
+}
+/* Back leaves a look at another verse; with none open, the bar's Read does. */
+.xt-page .xt-head:not(:has(~ .xt-body > .xt-peek)) .xt-back {
+  display: none;
+}
+.xt-page .xt-body {
+  padding-bottom: 40px;
+}
+.xt-page .x-real-map-frame {
+  width: auto;
+  height: 46dvh;
+  max-height: none;
+  aspect-ratio: auto;
+  margin: 4px -18px 12px;
+  border-width: 1px 0;
+  border-radius: 0;
+}
+.xt-page .x-real-map-chip {
+  padding: 8px 15px 8px 13px;
+  font-size: 14.5px;
+}
+.xt-page .x-journeys-btn {
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 999px;
+}
+.ph-swipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 -18px;
+  padding: 4px 18px 8px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 18px;
+  scrollbar-width: none;
+}
+.ph-swipe::-webkit-scrollbar {
+  display: none;
+}
+.ph-swipe > section,
+.ph-swipe > .x-voices-work + .x-voices-work {
+  flex: 0 0 calc(100% - 26px);
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  scroll-snap-align: start;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface-2);
+}
+.ph-swipe > section:only-child {
+  flex-basis: 100%;
+}
+.ph-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.ph-dots > span:first-of-type {
+  display: flex;
+  gap: 7px;
+}
+.ph-dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+  opacity: 0.35;
+}
+.ph-dots i.on {
+  background: var(--accent);
+  opacity: 1;
+}
+.ph-dots button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-size: 24px;
+}
+.ph-dots button:disabled {
+  opacity: 0.25;
+}
+
+/* ------------------------------------------------------------ smaller and turned */
+
+@media (max-width: 350px) {
+  .ph-maphead h1,
+  .ph-title,
+  .ph-views h1 {
+    font-size: 23px;
+  }
+  .ph .verse .en {
+    font-size: 18px;
+  }
+}
+/* A short phone: the card gives the map a little more room. */
+@media (max-height: 700px) {
+  .ph-words {
+    height: 72px;
+  }
+  .ph-pad {
+    bottom: 220px;
+  }
+}
+/* A phone on its side: the map on the left, its words on the right. */
+@media (max-height: 520px) and (min-width: 560px) {
+  .app.ph {
+    --bar: calc(50px + env(safe-area-inset-bottom, 0px));
+  }
+  .ph-item svg,
+  .ph-item b {
+    height: 20px;
+  }
+  .ph-item b {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .ph-map {
+    grid-template-columns: 52% minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .ph-sky {
+    right: 48%;
+  }
+  .ph-run {
+    grid-area: 1 / 1 / 3 / 2;
+  }
+  .ph-maphead {
+    grid-area: 1 / 2;
+    background: none;
+  }
+  .ph-card {
+    grid-area: 2 / 2;
+    align-self: end;
+  }
+  .ph-words {
+    height: 72px;
+  }
+  .ph-pad {
+    right: calc(48% + 14px);
+    bottom: 24px;
+  }
+  .xt-page {
+    inset: 0 0 calc(50px + env(safe-area-inset-bottom, 0px));
+  }
+}

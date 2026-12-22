@@ -6,8 +6,9 @@ import { ESV_ENABLED } from './data/esv';
 import { TAB_DEPTH, atLeast } from './depth';
 import { Engine } from './engine/client';
 import * as S from './state';
-import { fromOsis, pathFromHash, restoreFromHash, syncHash } from './url';
+import { fromOsis, opensStudy, pathFromHash, restoreFromHash, syncHash } from './url';
 import { AtlasMap } from './ui/AtlasMap';
+import { Phone } from './ui/phone/Phone';
 import { Connections } from './ui/Connections';
 import { DepthControl } from './ui/Depth';
 import { Hubs, Paths, Themes } from './ui/Explore';
@@ -152,7 +153,7 @@ async function followLink(atlas: Atlas, eng: Engine, p: [number, number] | null,
       console.warn('Could not restore the linked path', e);
     }
   }
-  if (linked && (h.has('t') || h.has('p') || h.has('w') || h.get('tab') === 'sources')) S.mobilePane.value = 'study';
+  if (linked && !h.has('pane') && opensStudy(h)) S.mobilePane.value = 'study';
 }
 
 export function App() {
@@ -211,7 +212,7 @@ export function App() {
   // The phone's view menu closes on any tap outside it.
   useEffect(() => {
     const away = (e: PointerEvent) => {
-      if (S.viewMenu.peek() && !(e.target as HTMLElement)?.closest?.('.viewopts, .optsbtn')) S.viewMenu.value = false;
+      if (S.viewMenu.peek() && !(e.target as HTMLElement)?.closest?.('.viewopts, .optsbtn, .ph-menu')) S.viewMenu.value = false;
     };
     window.addEventListener('pointerdown', away);
     return () => window.removeEventListener('pointerdown', away);
@@ -272,6 +273,80 @@ export function App() {
   const asked = S.tab.value === 'sources' && S.sourcesAsked.value;
   const tab = atLeast(TAB_DEPTH[S.tab.value]) || asked ? S.tab.value : 'connections';
   const wheel = S.mapMode.value === 'wheel' && atLeast('study');
+  const tabs = TABS.filter(([id]) => atLeast(TAB_DEPTH[id]) || (id === 'sources' && asked));
+  const options = (
+    <>
+      <div class="seg trseg" role="group" aria-label="English translation">
+        {VERSIONS.map((t) => (
+          <button key={t} aria-pressed={S.translation.value === t} onClick={() => (S.translation.value = t)} title={VERSION_NAME[t]}>
+            {t}
+          </button>
+        ))}
+      </div>
+      <button
+        class="iconbtn themebtn"
+        onClick={() => (S.pageTheme.value = THEME_NEXT[S.pageTheme.value])}
+        title={`Theme: ${S.pageTheme.value}. Click to change.`}
+        aria-label={`Page theme: ${S.pageTheme.value}`}
+      >
+        {THEME_ICON[S.pageTheme.value]}
+        <span class="optlabel">{THEME_NAME[S.pageTheme.value]}</span>
+      </button>
+      {!S.panelWide.value && (
+        <button
+          class="iconbtn themebtn sharebtn"
+          onClick={() => {
+            S.viewMenu.value = false;
+            shareOpen.value = true;
+          }}
+          title="Share the selected verse, with its links on the map, as a picture"
+          aria-label="Share as a picture"
+        >
+          {SHARE_ICON}
+          <span class="optlabel">Share as a picture</span>
+        </button>
+      )}
+      <OwnAudioButton />
+      {atLeast('study') && (
+        <div class="seg mapstyle" role="group" aria-label="Map style">
+          <button aria-pressed={!wheel} onClick={() => (S.mapMode.value = 'arcs')}>
+            Arcs
+          </button>
+          <button aria-pressed={wheel} onClick={() => (S.mapMode.value = 'wheel')}>
+            Wheel
+          </button>
+        </div>
+      )}
+      <GuideButton />
+    </>
+  );
+  const panel = (
+    <>
+      {tab === 'connections' && <Connections a={a} />}
+      {(tab === 'word' || tab === 'themes') && !S.rootsReady.value && <p class="panel muted">Loading…</p>}
+      {tab === 'word' && S.rootsReady.value && <WordStudy a={a} />}
+      {tab === 'themes' && S.rootsReady.value && <Themes a={a} />}
+      {tab === 'paths' && <Paths a={a} />}
+      {tab === 'hubs' && <Hubs a={a} />}
+      {tab === 'sources' && <Sources a={a} />}
+    </>
+  );
+  // What sits over either layout.
+  const over = (
+    <>
+      {S.paletteOpen.value && <Palette a={a} />}
+      <AskSheet a={a} />
+      {shareOpen.value && <ShareDialog a={a} />}
+      <GuideHost a={a} />
+    </>
+  );
+  if (S.phone.value)
+    return (
+      <>
+        <Phone a={a} tab={tab} tabs={tabs} panel={panel} options={options} />
+        {over}
+      </>
+    );
   return (
     <div class="app" data-map={S.mapShown.value === 'hide' || S.panelWide.value ? 'hide' : 'show'}>
       <header class="topbar">
@@ -304,48 +379,7 @@ export function App() {
           {DOTS_ICON}
         </button>
         <div class="viewopts" id="viewopts" data-open={S.viewMenu.value}>
-          <div class="seg trseg" role="group" aria-label="English translation">
-            {VERSIONS.map((t) => (
-              <button key={t} aria-pressed={S.translation.value === t} onClick={() => (S.translation.value = t)} title={VERSION_NAME[t]}>
-                {t}
-              </button>
-            ))}
-          </div>
-          <button
-            class="iconbtn themebtn"
-            onClick={() => (S.pageTheme.value = THEME_NEXT[S.pageTheme.value])}
-            title={`Theme: ${S.pageTheme.value}. Click to change.`}
-            aria-label={`Page theme: ${S.pageTheme.value}`}
-          >
-            {THEME_ICON[S.pageTheme.value]}
-            <span class="optlabel">{THEME_NAME[S.pageTheme.value]}</span>
-          </button>
-          {!S.panelWide.value && (
-            <button
-              class="iconbtn themebtn sharebtn"
-              onClick={() => {
-                S.viewMenu.value = false;
-                shareOpen.value = true;
-              }}
-              title="Share the selected verse, with its links on the map, as a picture"
-              aria-label="Share as a picture"
-            >
-              {SHARE_ICON}
-              <span class="optlabel">Share as a picture</span>
-            </button>
-          )}
-          <OwnAudioButton />
-          {atLeast('study') && (
-            <div class="seg mapstyle" role="group" aria-label="Map style">
-              <button aria-pressed={!wheel} onClick={() => (S.mapMode.value = 'arcs')}>
-                Arcs
-              </button>
-              <button aria-pressed={wheel} onClick={() => (S.mapMode.value = 'wheel')}>
-                Wheel
-              </button>
-            </div>
-          )}
-          <GuideButton />
+          {options}
         </div>
       </header>
       {S.mapShown.value === 'hide' || S.panelWide.value ? null : !wheel ? (
@@ -356,38 +390,21 @@ export function App() {
         </div>
       )}
       <main class="work" data-pane={S.mobilePane.value} data-wide={S.panelWide.value}>
-        <nav class="mobtabs" role="tablist">
-          <button role="tab" aria-selected={S.mobilePane.value === 'read'} onClick={() => (S.mobilePane.value = 'read')}>
-            Read
-          </button>
-          <button role="tab" aria-selected={S.mobilePane.value === 'study'} onClick={() => (S.mobilePane.value = 'study')}>
-            Explore
-          </button>
-        </nav>
         <Reader a={a} />
         <aside class="study">
           <PanelNav a={a} />
           <div class="tabs" role="tablist">
-            {TABS.filter(([id]) => atLeast(TAB_DEPTH[id]) || (id === 'sources' && asked)).map(([id, name]) => (
+            {tabs.map(([id, name]) => (
               <button key={id} role="tab" aria-selected={tab === id} onClick={() => (S.tab.value = id)}>
                 {name}
               </button>
             ))}
           </div>
-          {tab === 'connections' && <Connections a={a} />}
-          {(tab === 'word' || tab === 'themes') && !S.rootsReady.value && <p class="panel muted">Loading…</p>}
-          {tab === 'word' && S.rootsReady.value && <WordStudy a={a} />}
-          {tab === 'themes' && S.rootsReady.value && <Themes a={a} />}
-          {tab === 'paths' && <Paths a={a} />}
-          {tab === 'hubs' && <Hubs a={a} />}
-          {tab === 'sources' && <Sources a={a} />}
+          {panel}
         </aside>
         <OwnAudioHost a={a} />
       </main>
-      {S.paletteOpen.value && <Palette a={a} />}
-      <AskSheet a={a} />
-      {shareOpen.value && <ShareDialog a={a} />}
-      <GuideHost a={a} />
+      {over}
     </div>
   );
 }

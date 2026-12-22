@@ -40,7 +40,7 @@
 import type { Atlas } from '../data/atlas';
 import * as S from '../state';
 import { ARC, type ArcColorMode, GENRE, GENRE_IDS, SKY, SPECTRUM, rgb } from '../ui/colors';
-import { BASELINE, HEIGHT, SHAPE, type View, verseX } from './layout';
+import { BASELINE, HEIGHT, SHAPE, UPRIGHT_BASELINE, type View, verseX } from './layout';
 import { clamp01, easeInOut, easeOut, now, reducedMotion, sleep, wake } from './motion';
 
 const MODES: Record<ArcColorMode, number> = { spectrum: 0, reach: 1, genre: 2 };
@@ -88,8 +88,10 @@ const STARS_ON_LIGHT = 0.3;
 // ------------------------------------------------------------ shaders
 
 /** The arc vertex shader. The focus variant also says where each point sits
- *  along its arc and how far its light has grown. */
-const arcVs = (focus: boolean) => `#version 300 es
+ *  along its arc and how far its light has grown. The upright variant (the
+ *  phone's links map, ui/phone/LinksMap.tsx) is the same picture turned a
+ *  quarter: Genesis at the top, Revelation at the bottom, arcs to the right. */
+const arcVs = (focus: boolean, upright: boolean) => `#version 300 es
 precision highp float;
 layout(location = 0) in vec4 aEdge;   // x0, x1 (normalized), votes, class + 4 * genre
 uniform vec2 uView;                   // scale, offset
@@ -104,6 +106,7 @@ uniform vec3 uSpec[${SPECTRUM.length}];
 uniform vec3 uGenre[${GENRE_IDS.length}];
 uniform vec4 uTint;                   // a focus set drawn in one color: rgb, and 1 to use it
 out vec4 vColor;
+${upright ? 'uniform vec2 uRun;                    // where the Bible starts down the canvas, and how far it runs, in pixels' : ''}
 ${
   focus
     ? `layout(location = 1) in vec2 aAnim;   // delay and grow time, in seconds
@@ -122,15 +125,18 @@ vec3 spectrum(float x) {
 void main() {
   if (aEdge.z < uMinVotes) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); vColor = vec4(0.0); return; }
   float t = float(gl_VertexID) / uSeg;
-  float x0 = (aEdge.x - uView.y) * uView.x * uSize.x;
-  float x1 = (aEdge.y - uView.y) * uView.x * uSize.x;
-  float base = uSize.y * ${BASELINE.toFixed(3)};
+  float wide = ${upright ? 'uRun.y' : 'uSize.x'};
+  float x0 = (aEdge.x - uView.y) * uView.x * wide;
+  float x1 = (aEdge.y - uView.y) * uView.x * wide;
+  float base = ${upright ? `uSize.x * ${UPRIGHT_BASELINE.toFixed(3)}` : `uSize.y * ${BASELINE.toFixed(3)}`};
   float hmax = base * ${HEIGHT.toFixed(3)};
   float r = abs(x1 - x0) * 0.5;
-  float h = hmax * pow(min(1.0, r / (uSize.x * 0.5)), ${SHAPE.toFixed(3)});
+  float h = hmax * pow(min(1.0, r / (wide * 0.5)), ${SHAPE.toFixed(3)});
   float px = mix(x0, x1, t);
   float py = base - h * sin(PI * t) - uLift;
-  gl_Position = vec4(px / uSize.x * 2.0 - 1.0, 1.0 - py / uSize.y * 2.0, 0.0, 1.0);
+  gl_Position = ${
+    upright ? 'vec4(1.0 - py / uSize.x * 2.0, 1.0 - (uRun.x + px) / uSize.y * 2.0, 0.0, 1.0)' : 'vec4(px / uSize.x * 2.0 - 1.0, 1.0 - py / uSize.y * 2.0, 0.0, 1.0)'
+  };
   float reach = clamp(log(1.0 + abs(aEdge.y - aEdge.x) * 400.0) / log(401.0), 0.0, 1.0);
   float cls = mod(aEdge.w, 4.0);
   vec3 c;
@@ -193,7 +199,7 @@ void main() {
   gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);
 }`;
 
-const TONE_FS = `#version 300 es
+const toneFs = (upright: boolean) => `#version 300 es
 precision highp float;
 in vec2 vUv;
 uniform sampler2D uTex;
@@ -206,6 +212,7 @@ uniform float uBase;   // baseline height in uv (0 at the bottom)
 uniform float uPx;     // device pixels per CSS pixel
 uniform float uStars;  // brightness of the brightest star (0: none)
 uniform float uFront;  // opening reveal: its front in uv.x (far right once the sky is drawn)
+${upright ? 'uniform vec2 uRun;     // where the Bible starts down the canvas, and how far it runs, in uv' : ''}
 out vec4 o;
 
 // PCG 2D hash (Jarzynski and Olano, "Hash Functions for GPU Rendering", 2020).
@@ -234,6 +241,8 @@ float star(vec2 frag, float above) {
 }
 
 void main() {
+  // Along the Bible, and away from it: across and up, or down and to the right.
+  vec2 at = ${upright ? 'vec2((1.0 - vUv.y - uRun.x) / uRun.y, vUv.x)' : 'vUv'};
   // Hue-preserving tone map: compress the brightest channel and scale the
   // others with it, so dense regions glow in their own color instead of
   // washing out to white. Only the very densest cores get a touch of white.
@@ -243,12 +252,12 @@ void main() {
   c = mix(c, vec3(1.0), smoothstep(2.5, 9.0, peak) * 0.35);
   // The opening reveal uncovers the light left to right, with a brighter
   // band just behind its front, like ink still wet.
-  float behind = uFront - vUv.x;
+  float behind = uFront - at.x;
   float e = (behind - ${REVEAL_EDGE.toFixed(4)}) / ${(REVEAL_EDGE * 0.5).toFixed(4)};
   c *= smoothstep(0.0, ${REVEAL_EDGE.toFixed(4)}, behind) * (1.0 + 0.35 * exp(-e * e));
-  float above = clamp((vUv.y - uBase) / (1.0 - uBase), 0.0, 1.0);
+  float above = clamp((at.y - uBase) / (1.0 - uBase), 0.0, 1.0);
   vec3 sky = mix(uHorizon, uBg, pow(above, 0.7));
-  sky += uGlow * exp(-abs(vUv.y - uBase) * 18.0) * 0.35;
+  sky += uGlow * exp(-abs(at.y - uBase) * 18.0) * 0.35;
   sky += vec3(0.86, 0.9, 1.0) * star(gl_FragCoord.xy, above) * uStars;
   vec3 col = sky + c * uDim * (vec3(1.0) - sky);
   // A soft vignette, felt mostly in the corners.
@@ -298,7 +307,7 @@ function program(gl: WebGL2RenderingContext, vs: string, fs: string): Program {
 }
 
 /** Uniforms that never change, set once per program. */
-function setConstants(gl: WebGL2RenderingContext, P: Program): void {
+function setConstants(gl: WebGL2RenderingContext, P: Program, upright: boolean): void {
   gl.useProgram(P.p);
   const u = P.u;
   if (u.uSeg !== undefined) gl.uniform1f(u.uSeg, SEGMENTS);
@@ -308,7 +317,7 @@ function setConstants(gl: WebGL2RenderingContext, P: Program): void {
   if (u.uTex !== undefined) gl.uniform1i(u.uTex, 0);
   if (u.uHorizon !== undefined) gl.uniform3fv(u.uHorizon, rgb(SKY.horizon));
   if (u.uGlow !== undefined) gl.uniform3fv(u.uGlow, rgb(SKY.glow));
-  if (u.uBase !== undefined) gl.uniform1f(u.uBase, 1 - BASELINE);
+  if (u.uBase !== undefined) gl.uniform1f(u.uBase, 1 - (upright ? UPRIGHT_BASELINE : BASELINE));
 }
 
 // ------------------------------------------------------------ instances
@@ -627,6 +636,7 @@ export class ArcField {
   private tex: WebGLTexture | null = null;
   private fbo: WebGLFramebuffer | null = null;
   private targetId = 0;
+  private run: [number, number] = [0, 1];
   private dirtyAccum = true;
   /** What the HDR target holds: an identical accumulate is skipped. */
   private accumKey = '';
@@ -648,6 +658,8 @@ export class ArcField {
     instances: Float32Array,
     /** Called once when the context is lost and the browser will not give it back. */
     private stuck: (() => void) | null = null,
+    /** Draw the Bible down the canvas instead of across it (see arcVs, and setRun). */
+    private upright = false,
   ) {
     // A field that was never disposed (an error mid-mount, say) is freed here
     // once its canvas has left the page, and one on this same canvas gives
@@ -750,6 +762,15 @@ export class ArcField {
     this.view = v;
     if (changed) this.interrupt();
     this.request(changed);
+  }
+
+  /** Upright only: where on the canvas the Bible starts and how far down it
+   *  runs, in CSS pixels, so words can sit on the sky above and below it. */
+  setRun(top: number, length: number): void {
+    if (this.disposed || (top === this.run[0] && length === this.run[1])) return;
+    this.run = [top, Math.max(1, length)];
+    this.interrupt();
+    this.request(true);
   }
 
   setOptions(o: Partial<ArcOptions>): void {
@@ -924,7 +945,7 @@ export class ArcField {
   /** Everything pass 1 depends on. */
   private inputs(): string {
     const v = this.view;
-    return `${this.canvas.width}x${this.canvas.height} ${v.scale} ${v.offset} ${this.opts.minVotes} ${this.opts.colorMode} ${this.targetId}`;
+    return `${this.canvas.width}x${this.canvas.height} ${v.scale} ${v.offset} ${this.opts.minVotes} ${this.opts.colorMode} ${this.targetId} ${this.run}`;
   }
 
   /** Redraw the whole sky into the HDR target, unless it already holds this picture. */
@@ -1042,6 +1063,7 @@ export class ArcField {
     gl.useProgram(P.p);
     gl.uniform2f(u.uView, this.view.scale, this.view.offset);
     gl.uniform2f(u.uSize, this.canvas.width, this.canvas.height);
+    if (this.upright) gl.uniform2f(u.uRun, this.run[0] * dpr, this.run[1] * dpr);
     gl.uniform1f(u.uMinVotes, minVotes);
     gl.uniform1f(u.uIntensity, intensity);
     gl.uniform1f(u.uLift, lift * dpr);
@@ -1065,6 +1087,10 @@ export class ArcField {
     const stars = Math.min(STAR_MAX, STAR_SHARE * faintestArc(this.opts.minVotes, this.opts.exposure)) * (lightPage ? STARS_ON_LIGHT : 1);
     gl.uniform1f(u.uStars, stars * dim);
     gl.uniform1f(u.uFront, this.reveal ? this.reveal.front : 1e3);
+    if (this.upright) {
+      const tall = Math.max(1, this.canvas.clientHeight);
+      gl.uniform2f(u.uRun, this.run[0] / tall, this.run[1] / tall);
+    }
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
 
@@ -1151,10 +1177,10 @@ export class ArcField {
   private build(): void {
     const gl = this.gl;
     this.hdr = !!gl.getExtension('EXT_color_buffer_float') || !!gl.getExtension('EXT_color_buffer_half_float');
-    this.accumProg = program(gl, arcVs(false), ACCUM_FS);
-    this.focusProg = program(gl, arcVs(true), FOCUS_FS);
-    this.toneProg = program(gl, TONE_VS, TONE_FS);
-    for (const P of [this.accumProg, this.focusProg, this.toneProg]) setConstants(gl, P);
+    this.accumProg = program(gl, arcVs(false, this.upright), ACCUM_FS);
+    this.focusProg = program(gl, arcVs(true, this.upright), FOCUS_FS);
+    this.toneProg = program(gl, TONE_VS, toneFs(this.upright));
+    for (const P of [this.accumProg, this.focusProg, this.toneProg]) setConstants(gl, P, this.upright);
     this.allVao = gl.createVertexArray();
     this.allBuf = gl.createBuffer();
     gl.bindVertexArray(this.allVao);

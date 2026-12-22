@@ -26,6 +26,7 @@ import { type AnyExtra, EXTRAS, extraById } from './registry';
 import { Peek } from './Peek';
 import { Shell } from './Sheet';
 import { peek, peeks, places, unpeek } from './peek';
+import { PAGES } from '../phone/state';
 import type { ChapterRef, NoteLine, VerseLink, VerseRef } from './types';
 
 /** Chapter lines shown before "and N more". */
@@ -434,7 +435,7 @@ function PanelHost({ a }: { a: Atlas }) {
   // the reader to ask: one line and a button that opens the notice.
   const gate = isCommentary(x, o.kind) ? closedState(a, x, o, s.data) : null;
   return createPortal(
-    <Shell key={`${o.id}.${o.kind}`} title={title} at={looking === null ? at : `${label(a, looking)}, from ${at}`} onDismiss={dismiss} onBack={looking === null ? dismiss : unpeek} backTitle={looking === null ? 'Back to the side panel' : `Back to ${looks.length > 1 ? label(a, looks[looks.length - 2]) : `${title}, ${at}`}`} tall={x.tall}>
+    <Shell key={`${o.id}.${o.kind}`} title={title} at={looking === null ? at : `${label(a, looking)}, from ${at}`} onDismiss={dismiss} onBack={looking === null ? dismiss : unpeek} backTitle={looking === null ? 'Back to the side panel' : `Back to ${looks.length > 1 ? label(a, looks[looks.length - 2]) : `${title}, ${at}`}`} tall={x.tall} page={o.kind === 'verse' && PAGES.has(o.id)}>
       {looking !== null && <Peek key={`${looks.length}.${looking}`} a={a} verse={looking} go={go} />}
       <div hidden={looking !== null}>
       <Guard id={x.id}>

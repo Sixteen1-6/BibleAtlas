@@ -304,15 +304,17 @@ export function listWords(xs: readonly string[]): string {
 /** The writers on a verse as the line names them: in full, or by surname
  * when the full names would make the line longer than about 70 characters. */
 export function writersLine(d: Data, verse: VerseRef, ws: readonly number[]): string {
-  const names = (pick: (w: Work) => string, short = false) => {
-    const out: string[] = [];
-    for (const w of ws) {
-      const by = writerOf(d, w, verse);
-      const n = by ? (short ? (by.split(' ').pop() ?? by) : by) : pick(WORKS[w]);
-      if (!out.includes(n)) out.push(n);
-    }
-    return out;
-  };
-  const full = listWords(names((w) => w.short));
-  return full.length <= 50 ? full : listWords(names((w) => w.brief, true));
+  const full = listWords(writersOn(d, verse, ws));
+  return full.length <= 50 ? full : listWords(writersOn(d, verse, ws, (w) => w.brief, true));
+}
+
+/** The writers on a verse, each named once however many works they wrote. */
+export function writersOn(d: Data, verse: VerseRef, ws: readonly number[], pick: (w: Work) => string = (w) => w.short, short = false): string[] {
+  const out: string[] = [];
+  for (const w of ws) {
+    const by = writerOf(d, w, verse);
+    const n = by ? (short ? (by.split(' ').pop() ?? by) : by) : pick(WORKS[w]);
+    if (!out.includes(n)) out.push(n);
+  }
+  return out;
 }

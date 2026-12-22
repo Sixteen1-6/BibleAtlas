@@ -7,6 +7,7 @@
 import '../voices.css';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Atlas } from '../../../data/atlas';
+import * as S from '../../../state';
 import { CommentaryFoot } from '../../commentary/Gate';
 import { retryFailed, useJson } from '../data';
 import { Facts, Lead, SourceNote, refName, showSources, verseHash } from '../kit';
@@ -14,11 +15,14 @@ import type { PanelProps, VerseRef } from '../types';
 import { elsewhere } from './links';
 import { type Data, FINISHED, goneOn, whoIs, type Item, JFB, KD, LEFT_OUT, OLDEST_FIRST, type PartFile, type Run, type Text, SOURCE, WORKS, barnesOf, fullOf, kdOf, lutherOf, nameFrom, notesOn, partOf, writerOf } from './model';
 import { NotLoaded } from '../lazy';
+import { PhoneVerse, Swipe } from '../../phone/Cards';
 
-/** About this many characters of a long note show before "Read all". */
+/** About this many characters of a long note show before "Read all"; fewer on a phone's cards. */
 const FOLD = 600;
+const PHONE_FOLD = 380;
 /** The Fathers shown on a passage before "Show more". */
 const FIRST_FATHERS = 4;
+const PHONE_FATHERS = 1;
 
 /** A note's words as paragraphs of runs. */
 function paragraphs(text: Text): Run[][] {
@@ -116,8 +120,9 @@ function Voice({ a, who, note, text, navigate, focus, father }: { a: Atlas; who:
     if (focus) here.current?.focus();
   }, [focus]);
   const [cite, ps] = father ? leadingCite(paragraphs(text)) : ['', paragraphs(text)];
-  const long = ps.reduce((n, p) => n + p.reduce((m, r) => m + runLength(r), 0), 0) > FOLD * 1.25;
-  const shown = long && !open ? clip(ps, FOLD) : ps;
+  const fold = S.phone.value ? PHONE_FOLD : FOLD;
+  const long = ps.reduce((n, p) => n + p.reduce((m, r) => m + runLength(r), 0), 0) > fold * 1.25;
+  const shown = long && !open ? clip(ps, fold) : ps;
   return (
     <div class="x-voices-voice" ref={here} tabIndex={focus ? -1 : undefined}>
       {who && (
@@ -170,10 +175,11 @@ function Note({ a, data, verse, item, navigate }: { a: Atlas; data: Data; verse:
   const [all, setAll] = useState(false);
   const [work, from, to, voices, left] = item;
   const father = work === 0;
-  // The first four Fathers shown, not counting the lines for quotations left out.
+  // The first few Fathers shown, not counting the lines for quotations left out.
+  const first = S.phone.value ? PHONE_FATHERS : FIRST_FATHERS;
   let cut = voices.length;
   for (let i = 0, named = 0; i < voices.length; i++) {
-    if (voices[i][0] !== null && ++named > FIRST_FATHERS) {
+    if (voices[i][0] !== null && ++named > first) {
       cut = i;
       break;
     }
@@ -258,11 +264,13 @@ export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
   const notes = file ? notesOn(file, verse) : [];
   return (
     <>
+      <PhoneVerse a={a} verse={verse} />
       <Lead>What Christian writers of the past wrote about {where}, in their own words. They are not Scripture, and they do not always agree.</Lead>
       {file === undefined ? (
         <p class="x-voices-p xt-wait">Loading what they wrote…</p>
       ) : (
-        OLDEST_FIRST.map((k) => {
+        <Swipe>
+        {OLDEST_FIRST.map((k) => {
           const w = WORKS[k];
           const mine = notes.filter((x) => x[0] === k);
           const gone = k === 0 && mine.length === 0 ? goneOn(data, verse) : null;
@@ -300,7 +308,8 @@ export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
               ))}
             </section>
           );
-        })
+        })}
+        </Swipe>
       )}
       <Elsewhere a={a} verse={verse} />
       <h3 class="x-voices-h">How these are chosen</h3>

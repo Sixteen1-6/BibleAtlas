@@ -114,6 +114,16 @@ export function phoneLayout(): boolean {
   return typeof matchMedia === 'function' && matchMedia('(max-width: 900px)').matches;
 }
 
+/** The same, live: on a phone the page is laid out like the iPhone app
+ *  (ui/phone), and a phone turned on its side or a window made wider follows. */
+export const phone = signal(phoneLayout());
+if (typeof matchMedia === 'function') {
+  const narrow = matchMedia('(max-width: 900px)');
+  narrow.addEventListener?.('change', () => (phone.value = narrow.matches));
+}
+/** On a phone, a verse's links as the upright map or as the full list. */
+export const linksView = signal<'map' | 'list'>('map');
+
 /** Touch screens tap and pinch; mice click and scroll. */
 export const TOUCH = typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
 /** "Tap" or "Click", for instructions. */
@@ -217,10 +227,15 @@ export function step(change: () => void): void {
   }
 }
 
+/** An address with a screen open over the text on a phone (url.ts). */
+const OVER_TEXT = /[#&]pane=(study|list)/;
+
 /** url.ts, syncHash: write a new address over the current one, or as a new
  * history entry during a step. */
 export function writeAddress(next: string): void {
-  if (!stepping) {
+  // On a phone each screen opened over the text is a step too, so Back returns to the text.
+  const opens = phone.peek() && OVER_TEXT.test(next) && !OVER_TEXT.test(location.hash);
+  if (!stepping && !opens) {
     history.replaceState(null, '', next);
     return;
   }
