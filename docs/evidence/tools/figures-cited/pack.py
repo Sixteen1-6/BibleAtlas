@@ -18,11 +18,10 @@ def strip(t):
     t = re.sub(r'<br ?/?>|</p>|</h\d>|</tr>', '\n', t)
     return html.unescape(re.sub(r'<[^>]+>', '', t))
 
-def units(url):
+def raw(url):
     """the copy's text in pieces: [(label, text)]"""
     h = MAP.get(url)
     if not h: return None
-    if h in CACHE: return CACHE[h]
     p = f'{C}/dl/f/{h}'; r = []
     if url.endswith('.md'): r = [(url.rsplit('/', 2)[1] + ' ' + url.rsplit('/', 1)[1], strip(open(p, encoding='utf-8', errors='replace').read()))]
     elif url.endswith('.jsonl'):
@@ -37,8 +36,13 @@ def units(url):
             for b, c1, v1, c2, v2, t in con.execute('select * from commentaries'): r.append((f'bk{b} {c1}:{v1}-{v2}', strip(t or '')))
         else:
             for ch, t in con.execute('select Chapter, Content from Reference'): r.append((strip(str(ch)), strip(t if isinstance(t, str) else (t or b'').decode('utf-8', 'replace'))))
-    CACHE[h] = [(a, t, *norm(t)) for a, t in r]
-    return CACHE[h]
+    return r
+
+def units(url):
+    """the same pieces, each with its letters and digits and a map back to the text; kept, since a hand-off uses a copy many times"""
+    if url not in CACHE:
+        r = raw(url); CACHE[url] = None if r is None else [(a, t, *norm(t)) for a, t in r]
+    return CACHE[url]
 
 def norm(t):
     """letters and digits only, with a map back to the text"""

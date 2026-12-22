@@ -34,6 +34,46 @@
       ]
     },
     {
+      "id": "colossians-1-23-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Colossians 1:23",
+      "strength": "commonly held",
+      "short": "“Every creature”: all people, without distinction",
+      "about": "Paul says the gospel “has been proclaimed to every creature under heaven.” Creature is a wide word that could take in all God has made, but here it stands for people alone: the whole human race, without distinction. Jesus' command in Mark 16:15 uses the same words.",
+      "refs": [
+        "Mark 16:15"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Colossians 1:23",
+        "words": "every creature",
+        "means": "every person, the whole human race: a wider word, creature, is used for people alone"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, a word of wider meaning used in a narrower sense, where creature is put for man: every person without distinction. Adam Clarke calls the phrase a Hebraism for the whole human race, looking above all to Jews and Gentiles.",
+      "limit": "The note does not claim that every single person had already heard. Readers differ on that: some take the words as a natural overstatement, others as speaking of the offer made to all.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Colossians 1:23",
+          "at": "Synecdoche of the Genus, p. 620",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/620/mode/1up",
+          "quote": "“The Gospel … which was preached to every creature which is under heaven”: i.e., to every person without distinction.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Colossians 1:23",
+          "quote": "To every creature which is under heaven - A Hebraism for the whole human race, and particularly referring to the two grand divisions of mankind, the Jews and Gentiles; to both of these the Gospel had been preached",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "colossians-1-24-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -201,6 +241,36 @@
           "quote": "On this verb depend four participles, through as many sentences, of which the first and third, the second and fourth, have respect to each other. The manifold advantage of this Chiasmus, now noticed, will by and by appear. ... puffed up) The antithesis is, humility of sentiment ... and yet these two are joined together.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/colossians/2.htm",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "colossians-3-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Colossians 3:11",
+      "strength": "some interpreters",
+      "short": "Greek or Jew, circumcised or not: all outward things",
+      "about": "Paul says there is “no Greek or Jew, circumcised or uncircumcised” where the new self has been put on. These few outward marks can be read as standing for all outward things: to be complete in Christ a believer needs none of them, for “Christ is all and is in all.”",
+      "refs": [
+        "Colossians 3:10"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Colossians 3:11",
+        "words": "Greek or Jew, circumcised or uncircumcised",
+        "means": "all outward things, such as ceremonies: a few of them are named for the whole"
+      },
+      "evidence": "John Calvin names the figure: by synecdoche Paul includes all outward things under the distinction of circumcised and uncircumcised, Jew and Greek, for Christian perfection does not need outward observances. He takes the names that follow, barbarian to free, as added to enlarge the thought.",
+      "limit": "Many read the verse mainly as saying that nation, rite and rank give no one a better place in Christ. The figure is claimed only for the two pairs named here, not for the rest of the list.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Colossians 3:11",
+          "quote": "For the meaning of the statement is this, that Christian perfection does not stand in need of those outward observances ... For under the distinction of circumcision and uncircumcision, of Jew and Greek, he includes, by synecdoche, all outward things. The terms that follow, barbarian, Scythian, bond, free, are added by way of amplification.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     }

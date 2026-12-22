@@ -207,6 +207,54 @@
       ]
     },
     {
+      "id": "daniel-5-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Daniel 5:11",
+      "refs": [
+        "Daniel 5:2",
+        "Daniel 5:18"
+      ],
+      "strength": "widely agreed",
+      "short": "“Your father”: a word that reaches to a grandfather",
+      "about": "The queen calls Nebuchadnezzar the father of Belshazzar, as verses 2 and 18 also do. Father is used in a wider sense here: it takes in a grandfather. Nebuchadnezzar may also be called the father of the royal line he raised.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Daniel 5:11",
+        "words": "Your father",
+        "means": "Nebuchadnezzar as Belshazzar's grandfather, called father in a wider sense"
+      },
+      "evidence": "E. W. Bullinger lists Daniel 5:2 and 5:11 under Synecdoche of the Species, one relationship put for others: Nebuchadnezzar is called Belshazzar's father, though he was his grandfather, by a common figure and no mistake. Matthew Henry takes the king thy father as thy grandfather, the father of that royal family. Joseph Benson takes thy father as thy grandfather.",
+      "limit": "Father can reach back more than one generation; the note does not settle Belshazzar's exact line of descent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 5:11",
+          "at": "Synecdoche of the Species: One Relationship is put for, and includes others, p. 624",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/624/mode/1up",
+          "quote": "In verse 18 Daniel, speaking to Belshazzar, calls Nebuchadnezzar (by Synecdoché ) his father, whereas he was his grandfather. See the margin of verse 2, 11. Daniel made no mistake, but he makes use of a common and well known figure of speech.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Daniel 5:11",
+          "quote": "\"The king thy father\" (that is, thy grandfather, but even to many generations Nebuchadnezzar might well be called the father of that royal family, for he it was that raised it to such a pitch of grandeur), \"the king, I say, thy father, made him master of the magicians.\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 5:11",
+          "quote": "And in the days of thy father That is, of thy grandfather , Nebuchadnezzar",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "daniel-5-19-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -350,6 +398,38 @@
       ]
     },
     {
+      "id": "daniel-6-21-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Daniel 6:21",
+      "refs": [
+        "Daniel 2:4"
+      ],
+      "strength": "some interpreters",
+      "short": "“May you live forever”: may you live long",
+      "about": "From the lions' den Daniel greets the king with the words the astrologers also used in Daniel 2:4. Forever, the whole of time, is put for a part of it: the wish is for a long life, as people say, long live the king.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole",
+        "ref": "Daniel 6:21",
+        "words": "may you live forever",
+        "means": "may you live a long time: forever, the whole of time, put for a long part of it"
+      },
+      "evidence": "E. W. Bullinger lists Daniel 2:4 and 6:21 under Synecdoche of the Whole, where time is put for a portion of time: the words to the king mean a long time, as we say, long live the king.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 6:21",
+          "at": "Synecdoche of the Whole: Time is put for a portion of time, p. 640",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/640/mode/1up",
+          "quote": "Dan 2:4 ; Dan 6:21 (22), etc.-“O King, live for ever”: i.e. , a long time: as we say, “Long live the king.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "daniel-7-2-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -449,6 +529,120 @@
           "quote": "By the ram, the empire of the Medes and Persians was pointed out, as explained by the angel Gabriel, Dan 8:20 ; and particularly Cyrus, who was the founder of that empire. ... This ram had two horns; that is, two kingdoms, viz., Media and Persia",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "daniel-9-27-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Daniel 9:27",
+      "strength": "commonly held",
+      "short": "“Sacrifice and offering”: two parts for the whole",
+      "about": "The verse says that in the middle of the week he will put an end to sacrifice and offering. These two are parts that stand for a whole: all worship by sacrifice, or, on a wider reading, all the ceremonies of the Law. On that reading it is Christ who ended them, when He offered Himself.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Daniel 9:27",
+        "words": "sacrifice and offering",
+        "means": "the whole of worship by sacrifice, or, on a wider reading, all the ceremonies of the Law"
+      },
+      "evidence": "John Calvin says that by sacrifice and offering the prophet implies all ceremonies, a part put for the whole: after Christ offered one eternal sacrifice, all the customary ceremonies of the Law were abolished. C. F. Keil (Keil and Delitzsch) says bloody and unbloody sacrifice, the two chief parts of the service of sacrifice, represent the whole of worship by sacrifice.",
+      "limit": "Interpreters differ over who will put an end to sacrifice in this verse, and when; the note does not settle it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 9:27",
+          "quote": "By the words “sacrifice and offering” the Prophet implies all ceremonies, a part being put for the whole; as if he had said, after Christ had offered up one eternal sacrifice, all the customary ceremonies of the Law were abolished",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Daniel 9:27",
+          "quote": "bloody and unbloody sacrifice, the two chief parts of the service of sacrifice, represent the whole of worship by sacrifice.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "daniel-11-5-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Daniel 11:5",
+      "strength": "widely agreed",
+      "short": "“The king of the South”: the king of Egypt",
+      "about": "The prophecy speaks of the king of the South. The whole southern quarter is put for one land in it: Egypt, which lay south of the land of Israel, as Syria lay to its north. The chapter follows the wars between these two kingdoms.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole",
+        "ref": "Daniel 11:5",
+        "words": "The king of the South",
+        "means": "the king of Egypt, the land that lay to the south of the Holy Land"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Whole, a place put for a part of it, where the South is put for Egypt with respect to Palestine. John Calvin says the king of the south means the king of Egypt. Albert Barnes says the two kingdoms here are those north and south of Palestine, Syria and Egypt, and the king of the south is undoubtedly the king of Egypt.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 11:5",
+          "at": "Synecdoche of the Whole: A place is put for a part of it, p. 639",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/639/mode/1up",
+          "quote": "The South is put for Egypt , with respect to Palestine ... Jer 13:19 . Dan 11:5 , etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Daniel 11:5",
+          "quote": "Here the angel begins to treat of the kings of Egypt and of Syria. ... he begins with the king of Egypt, the neighboring monarchy to that of Israel. He says, the king of the south, meaning, the king of Egypt, would be brave.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Daniel 11:5",
+          "quote": "the kingdom of the south, and the kingdom of the north; or the kingdoms to the north and the south of Palestine - that of Syria and that of Egypt ... The \"king of the south\" here is, undoubtedly, the king of Egypt. ... Between the kingdoms of Egypt and Syria long and bloody wars prevailed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Daniel 12:2",
+      "strength": "commonly held",
+      "short": "“Many” here can mean all, not only some",
+      "about": "The angel says that “many who sleep in the dust of the earth will awake.” On one reading, many is put here for all: everyone the prophecy concerns, or all the dead at the last resurrection, some rising to everlasting life and others to shame.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: many for all",
+        "ref": "Daniel 12:2",
+        "words": "many who sleep",
+        "means": "all, not only some: everyone the prophecy concerns, or on one view all the dead at the last resurrection"
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Synecdoche of the Species, where many is put for all, and explains it as all to whom the prophecy refers. John Calvin says many is here clearly put for all, set against one rather than against all or few, since the angel speaks of the last resurrection, which is common to all.",
+      "limit": "Many can also be read in its plain sense, as a large number and not all. The note does not decide between these readings or settle the order of the resurrection.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 12:2",
+          "at": "Synecdoche of the Species: many is sometimes put for all, p. 624",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/624/mode/1up",
+          "quote": "“And many of them that sleep in the dust of the earth shall awake”: i.e., all to whom the prophecy refers.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Daniel 12:2",
+          "quote": "The word many seems here clearly put for all, and this is not to be considered as at all absurd, for the angel does not use the word in contrast with all or few, but only with one. ... This shews the angel to be treating of the last resurrection, which is common to all, and allows of no exceptions.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

@@ -172,6 +172,32 @@
       ]
     },
     {
+      "id": "lamentations-2-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Lamentations 2:4",
+      "strength": "some interpreters",
+      "short": "“He has bent His bow”: fully armed against Zion",
+      "about": "God, who used to defend His people, is pictured bending His bow against them like an enemy. Only the bow is named, but it may stand for every weapon: to say He bent His bow would then be to say He came against Zion fully armed.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Lamentations 2:4",
+        "words": "He has bent His bow",
+        "means": "God taking up every weapon against His people, the bow standing for them all"
+      },
+      "evidence": "John Calvin says that, stating a part for the whole, the writer includes every other weapon in the bow: to say that God had bent His bow is the same as to say that He was fully armed against His people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:4",
+          "quote": "He employs now another metaphor, that God, who was wont to defend his people, now took up arms against them; for stating a part for the whole, he includes in the bow every other weapon. When, therefore, he says that God had bent his bow, it is the same as though he said that he was fully armed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-6-same",
       "kind": "parallelism",
       "form": "same",
@@ -214,6 +240,47 @@
           "quote": "The second clause states the same thing, and merely brings into prominence another aspect of the sanctity of the temple by the employment of the word מועדו. ... In the first member of the verse, the temple is viewed as a place sacred to God; in the second, as the place where He specially manifests His gracious presence in Israel.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Lamentations 2:6",
+      "strength": "commonly held",
+      "short": "“Feasts and Sabbaths”: every festival of Zion",
+      "about": "The LORD has made Zion forget her appointed feasts and Sabbaths. The days named stand for more than themselves: they are named for all the festivals of Zion, forgotten now that the temple is laid waste.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Lamentations 2:6",
+        "words": "her appointed feasts and Sabbaths",
+        "means": "all the festivals of Zion, of which these are named"
+      },
+      "original": {
+        "note": "In Hebrew both words are singular, feast and Sabbath; the BSB renders them as plurals.",
+        "strong": [
+          "H4150",
+          "H7676"
+        ]
+      },
+      "evidence": "John Calvin says the word Sabbath is a part stated for the whole, meant to include all the festivals. C. F. Keil (Keil and Delitzsch) reads feast and Sabbath as all public festivals and divine service, the singulars being used in unrestricted generality.",
+      "limit": "The writers differ on the part and on how much it takes in: one takes the Sabbath as the word that stands for all the festivals, the other takes feast and Sabbath together as standing for all the public festivals and worship.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:6",
+          "quote": "God, then, had forgotten all the assemblies as well as the Sabbath. There is, again, as to this last word, a part stated for the whole, for this word was no doubt intended to include all the festivals.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:6",
+          "quote": "With the destruction of the temple, Jahveh (the covenant God) caused feast and Sabbath, i.e., all public festivals and divine service, to be forgotten. ... The singulars, festival, Sabbath, king, and priest, are used in unrestricted generality.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -268,6 +335,47 @@
       ]
     },
     {
+      "id": "lamentations-2-11-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Lamentations 2:11",
+      "strength": "commonly held",
+      "short": "“My heart is poured out”: the depth of his grief",
+      "about": "The prophet says his heart is poured out over the destruction of his people. The words say more than is meant to the letter, to show the depth of his grief at the ruin of Zion.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Lamentations 2:11",
+        "words": "My heart is poured out",
+        "means": "the depth of the prophet’s grief and sorrow at the ruin of Zion"
+      },
+      "original": {
+        "note": "In Hebrew the organ named is the liver, poured out to the ground; the BSB renders it heart.",
+        "strong": [
+          "H3516"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hyperbole: the words express the depth of the prophet's grief and sorrow at the desolations of Zion. John Calvin says the word properly means the liver, and calls its pouring forth, with the troubled bowels, hyperbolical expressions by which Jeremiah simply expresses his feelings, all his faculties so seized with grief that no part was exempt.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:11",
+          "at": "Hyperbole, or Exaggeration, p. 425",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/425/mode/1up",
+          "quote": "“My liver is poured upon the earth, etc”: to express the depth of the Prophet’s grief and sorrow at the desolations of Zion.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:11",
+          "quote": "The word here properly means the liver ... But Jeremiah, in short, shews that all his faculties were so seized with grief, that no part was exempt. He then says that his liver was poured forth, but in the same sense in which he said that his bowels were disturbed. They are indeed hyperbolical expressions; but as to the meaning, Jeremiah simply expresses his feelings",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-12-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -313,6 +421,47 @@
           "quote": "And now he refers only to one party, even that children, who could now speak, complained to their mothers that there was no bread nor wine, that is, no means of support, no food.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-18-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Lamentations 2:18",
+      "strength": "widely agreed",
+      "short": "“O wall of the Daughter of Zion”: the whole city",
+      "about": "The prophet calls on the wall of Zion to weep like a river day and night. The wall, one part of Jerusalem, is named for the whole city, so the call to weep without rest goes out to all of Jerusalem in its ruin.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Lamentations 2:18",
+        "words": "wall of the Daughter of Zion",
+        "means": "the whole city of Jerusalem, of which the wall is one part"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the speech is addressed to the wall, the part being put for the whole city. John Calvin says that, by stating a part for the whole, the prophet includes the whole city under the word wall. Joseph Benson says the ruined wall, including the ruined city and its people, is called on to mourn and weep.",
+      "limit": "All three also read the words as personification, since a wall is called on to weep as if it were a mourner.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Lamentations 2:18",
+          "quote": "Personified. \"Their heart,\" that is, the Jews'; while their heart is lifted up to the Lord in prayer, their speech is addressed to the \"wall\" (the part being put for the whole city).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:18",
+          "quote": "He afterwards turns to the wall of Jerusalem, and ascribes understanding to an inanimate thing. ... But by stating a part for the whole, he includes under the word wall, the whole city, as it is well known. And yet there is still a personification, for neither houses, nor walls, nor gates, nor streets, could shed tears",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 2:18-19",
+          "quote": "As the wall and rampart are said to lament, ( Lam 2:8 ,) because their ruins were objects of lamentation; so here the ruined wall, including the ruined city and its inhabitants, is called upon, by a beautiful prosopopœia, to mourn and weep over the desolations of that place which God had chosen for his peculiar residence",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -370,6 +519,35 @@
           "quote": "Lam 3:1-66 is different. It consists of 66 verses; the first three each commencing with א (A) … and so on. Here, also as in chap. 2, ע and פ (verses 46-48 and 49-51) are transposed.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-23-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Lamentations 3:23",
+      "strength": "some interpreters",
+      "short": "“New every morning”: new at all times",
+      "about": "The LORD's mercies are said to be new every morning. The morning, one part of time, may be named here for time without a break, so that the words mean His mercies are always and continually new.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part, a part of time for the whole",
+        "ref": "Lamentations 3:23",
+        "words": "new every morning",
+        "means": "new at all times and without a break, the morning standing for continuous time"
+      },
+      "evidence": "E. W. Bullinger lists the verse where the morning is put for a more lengthened period or continuous time, and explains that the mercies are always and continually new.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:23",
+          "at": "Synecdoche of the Part: the Morning put for continuous time, p. 656",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/656/mode/1up",
+          "quote": "The Morning is put for a more lengthened period or continuous time ... The Lord’s mercies and compassions are “new every morning”: i.e. , always and continually new.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -666,6 +844,32 @@
           "quote": "The sword of the wilderness. — Another element of suffering is hinted at. Those who were left in the land were attacked, as they gathered in their scanty harvest, by the nomad tribes of the wilderness.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-5-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Lamentations 5:11",
+      "strength": "some interpreters",
+      "short": "“In Zion”: in all of Jerusalem",
+      "about": "The verse mourns that women were ravished in Zion. Zion, one part of Jerusalem, can be read as named for the whole city. Read this way, naming the holy place God chose for His name shows that the outrage also profaned His dwelling place.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Lamentations 5:11",
+        "words": "in Zion",
+        "means": "the whole city of Jerusalem, named by the holy place God chose for His worship"
+      },
+      "evidence": "John Calvin says the prophet named Zion rather than Jerusalem, stating a part for the whole, and chose that name because God had chosen the place for the worship of His name, so the outrage there profaned His dwelling.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 5:11",
+          "quote": "And he mentioned Sion rather than Jerusalem, — it was indeed to state a part for the whole; but that place, we know, had been chosen by God that his name might be there worshipped. Sion, then, was a holy place above any other; it was, in a word, the earthly dwelling of God. ... it was a disgraceful sight in the extreme to see women ravished there, for the temple of God was thus violated.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

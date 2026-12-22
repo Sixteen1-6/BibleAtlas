@@ -133,6 +133,39 @@
       ]
     },
     {
+      "id": "amos-1-3-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 1:3",
+      "strength": "commonly held",
+      "short": "“Damascus,” the capital, stands for all Syria",
+      "about": "Damascus, the capital, is named for the whole kingdom of Aram, or Syria. The judgment spoken against the city falls on the whole people, because they had threshed Gilead with sledges of iron.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Amos 1:3",
+        "words": "Damascus",
+        "means": "the whole kingdom and people of Aram (Syria), whose capital it was"
+      },
+      "evidence": "John Calvin says Damascus was the capital of Syria, and that the prophet, mentioning a part for the whole, threatens the whole people and summons all the Syrians to God's tribunal. C. F. Keil (Keil and Delitzsch) says the Syrian kingdom is here named after its capital, Damascus.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 1:3",
+          "quote": "We know that Damascus was the capital of Syria; And the Prophet here, by mentioning a part for the whole, threatens the whole people, and summons all the Syrians to God’s tribunal, because they had inhumanely treated, as we shall see, the city of Gilead.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 1:3",
+          "quote": "The threshing of the Gileadites with iron threshing-machines is mentioned as the principal transgression of the Syrian kingdom, which is here named after the capital Damascus",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "amos-1-5-building",
       "kind": "parallelism",
       "form": "building",
@@ -176,6 +209,106 @@
           "quote": "the inhabitant--singular for plural, \"inhabitants.\" ... But the parallelism is that of one clause complementing the other, \"the inhabitant\" or subject here answering to \"him that holdeth the scepter\" or ruler there, both ruler and subject alike being cut off.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-5-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 1:5",
+      "strength": "commonly held",
+      "short": "The city's bar or gates stand for all its defenses",
+      "about": "The Hebrew names the bar that bolted the city gates, which the BSB gives as the gates. One part of the defenses stands for them all: God would break everything that could keep the enemy out of Damascus.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Amos 1:5",
+        "words": "the gates of Damascus",
+        "means": "all the city's strongholds and defenses, everything that could keep an enemy out"
+      },
+      "original": {
+        "note": "In Hebrew the word is beriach, the bar that bolted a city's gates.",
+        "strong": [
+          "H1280"
+        ]
+      },
+      "evidence": "John Calvin says the prophet, mentioning a part for the whole, meant by the bar the strongholds and everything that could keep out enemies. Joseph Benson explains the bar as the gates and fortifications in which the city's strength lay.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 1:5",
+          "quote": "By bar, the Prophet, mentioning a part for the whole, meant strongholds and everything which could keep out enemies. Nothing, then, shall prevent enemies from taking possession of the city of Damascus.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 1:5",
+          "quote": "I will break also the bar of Damascus The gates and fortifications thereof, in which its strength consists, shall be broken down",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-7-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 1:7",
+      "strength": "some interpreters",
+      "short": "“The walls of Gaza” stand for the whole city",
+      "about": "Fire on the walls is fire on the whole city they enclosed, as the rest of the verse shows: the fire will consume Gaza's citadels. The walls, one part of the city, stand for all of Gaza.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a wall for the whole city",
+        "ref": "Amos 1:7",
+        "words": "the walls of Gaza",
+        "means": "the whole city of Gaza inside its walls, which the fire would burn"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Synecdoche of the Part, where the wall is put for the whole city it encloses: God will burn the city of Gaza, as the rest of the verse declares.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 1:7",
+          "at": "Synecdoche of the Part, p. 650",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/650/mode/1up",
+          "quote": "Wall is put for the whole city encompassed by it ... “I will send a fire on the wall of Gaza (i.e., I will burn the city of Gaza with fire, as the rest of the verse declares), which shall devour the palaces thereof.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-1-14-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 1:14",
+      "strength": "some interpreters",
+      "short": "“The walls of Rabbah” stand for the whole city",
+      "about": "Fire in the walls of Rabbah, Ammon's capital, means the burning of the whole city they enclosed, for its citadels are consumed with them. As with Gaza, the walls, one part, stand for the whole city.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: a wall for the whole city",
+        "ref": "Amos 1:14",
+        "words": "the walls of Rabbah",
+        "means": "the whole city of Rabbah, Ammon's capital, which the fire would burn"
+      },
+      "refs": [
+        "Amos 1:7"
+      ],
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech beside Amos 1:7 under Synecdoche of the Part, where the wall is put for the whole city it encloses, as when God says He will burn the city of Gaza.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 1:14",
+          "at": "Synecdoche of the Part, p. 650",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/650/mode/1up",
+          "quote": "Wall is put for the whole city encompassed by it ... (i.e., I will burn the city of Gaza with fire, as the rest of the verse declares) ... Amo 1:10 ; Amo 1:14",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -288,6 +421,33 @@
           "source": "calvin",
           "on": "Amos 3:2",
           "quote": "“I,” he says, “have loved you only.” ... Israel, then, is said to be known, because God favored them alone with a gratuitous adoption, and designed them to be a peculiar people to himself.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-3-10-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 3:10",
+      "strength": "some interpreters",
+      "short": "Hoarded plunder: one crime named for all",
+      "about": "The LORD charges Israel with storing up violence and destruction in their citadels, wealth taken by plunder. This one crime can be read as named for all the rest: a people who no longer knew how to do right had given themselves to every kind of wickedness.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Amos 3:10",
+        "words": "store up violence and destruction",
+        "means": "one sin, heaping up wealth gained by plunder and robbery, put for every kind of crime they had given themselves to"
+      },
+      "evidence": "John Calvin says the prophet names one thing in particular, wealth heaped up by plunder and robbery; though they were guilty of many other crimes, by stating a part for the whole he names one thing that includes the others, and shows that the people were wholly given to every kind of crime.",
+      "limit": "The words are also a plain charge: wealth was taken by force and hoarded in the citadels. Reading them as standing for all their sins does not make that charge any less literal.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 3:10",
+          "quote": "and he mentions one thing in particular ... that they accumulated much wealth by plunder and robbery. The Israelites were no doubt guilty of many other crimes; but by stating a part for the whole, he mentions one thing which includes other things, and intimates, that the people were wholly given to all kinds of crimes",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
@@ -497,6 +657,53 @@
       ]
     },
     {
+      "id": "amos-5-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 5:6",
+      "strength": "widely agreed",
+      "short": "“The house of Joseph”: the ten tribes",
+      "about": "Amos warns that unless they seek the LORD, He will sweep like fire through the house of Joseph. Ephraim, the tribe of Joseph’s son, led the northern tribes, and the name of Joseph’s house is put for the whole kingdom of the ten tribes of Israel.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Amos 5:6",
+        "words": "the house of Joseph",
+        "means": "the whole northern kingdom of Israel, the ten tribes, named from Joseph, whose son Ephraim was its chief tribe"
+      },
+      "evidence": "John Calvin says the house of Joseph means Ephraim, and by taking a part for the whole the prophets include the ten tribes. Fausset (Jamieson, Fausset and Brown): the kingdom of Israel, whose chief tribe was Ephraim, Joseph’s son. Adam Clarke: the Israelites of the ten tribes, of whom Joseph’s sons were the chief. Joseph Benson: the kingdom of the ten tribes, the chief of them Ephraim.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 5:6",
+          "quote": "By the house of Joseph is meant Ephraim; for he was, we know, the second son of Joseph; and, by taking a part for the whole, the Prophets usually include the ten tribes, as it is well known, when they mention Ephraim; and the kingdom of Israel is sometimes called the house of Joseph.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Amos 5:6",
+          "quote": "the house of Joseph--the kingdom of Israel, of which the tribe of Ephraim, Joseph's son, was the chief tribe (compare Eze 37:16 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Amos 5:6",
+          "quote": "In the house of Joseph - The Israelites of the ten tribes, of whom Ephraim and Manasseh, sons of Joseph, were the chief.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Amos 5:6",
+          "quote": "Lest he break out like fire in the house of Joseph That is, the kingdom of the ten tribes, the chief whereof was Ephraim the son of Joseph.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "amos-5-10-same",
       "kind": "parallelism",
       "form": "same",
@@ -550,6 +757,35 @@
           "quote": "Mōkhı̄ăch is not merely the judge who puts down unjust accusers, but any one who lifts up his voice in a court of justice against acts of injustice ... דּבר תּמים, he who says what is blameless, i.e., what is right and true ... תּעב is a stronger expression than שׂנא.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-5-15-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 5:15",
+      "strength": "some interpreters",
+      "short": "“Joseph” stands for the ten tribes",
+      "about": "Amos calls Israel to hate evil, love good and establish justice, for perhaps the LORD will be gracious to the remnant of Joseph. Joseph, one part of the people, is named for the whole: the ten tribes, the kingdom of Israel.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Amos 5:15",
+        "words": "Joseph",
+        "means": "the ten tribes, the northern kingdom of Israel, called by the name of one part of it"
+      },
+      "evidence": "E. W. Bullinger lists the verse, with Amos 6:6, under Synecdoche of the Part, where an integral part of men (collectively) is put for the whole, or others associated with them: Joseph is put for the ten tribes or the kingdom of Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 5:15",
+          "at": "Synecdoche of the Part, p. 649",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/649/mode/1up",
+          "quote": "An integral part of men (collectively) is put for the whole, or others associated with them ... Amo 5:15; Amo 6:6. -“Joseph” is put for the ten tribes or the kingdom of Israel.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -643,6 +879,35 @@
           "quote": "The two clauses, \"the tabernacle of your king, and Chiun your images,\" are altogether distinct. They correspond to one another, but they must not be read as one whole ... The worship was certainly some form of star-worship, since there follows, \"the star of your god.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-6-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 6:6",
+      "strength": "some interpreters",
+      "short": "“The ruin of Joseph”: the ruin of Israel",
+      "about": "Amos rebukes those who drink wine by the bowlful and anoint themselves with fine oils, yet do not grieve over the ruin of Joseph. Joseph, one part of the people, is named for the whole: the ten tribes, the kingdom of Israel.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Amos 6:6",
+        "words": "Joseph",
+        "means": "the ten tribes, the northern kingdom of Israel, called by the name of one part of it"
+      },
+      "evidence": "E. W. Bullinger lists the verse, with Amos 5:15, under Synecdoche of the Part, where an integral part of men (collectively) is put for the whole, or others associated with them: Joseph is put for the ten tribes or the kingdom of Israel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 6:6",
+          "at": "Synecdoche of the Part, p. 649",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/649/mode/1up",
+          "quote": "An integral part of men (collectively) is put for the whole, or others associated with them ... Amo 5:15; Amo 6:6. -“Joseph” is put for the ten tribes or the kingdom of Israel.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -841,6 +1106,33 @@
           "source": "calvin",
           "on": "Amos 7:17",
           "quote": "Thy land shall be divided by a line He means by this statement, that there should be none to succeed Amaziah; but that whatever land he possessed should become a prey to the enemies. ... It may at the same time be, that Amos speaks here generally of the land of Israel; and this seems to me probable.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-9-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Amos 9:6",
+      "strength": "some interpreters",
+      "short": "“The waters of the sea”: all the rain’s vapour",
+      "about": "The LORD summons the waters of the sea and pours them over the face of the earth. If the words are read of rain, the sea, which supplies most of its moisture, can be named for all the vapours from which rain is formed: He alone raises them and sends the rain down on the earth.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Amos 9:6",
+        "words": "the waters of the sea",
+        "means": "all the vapours from which rain is formed, the sea being their chief source"
+      },
+      "evidence": "John Calvin reads the words of the rain: though rain is formed in great measure by vapours from the earth, these arise from the sea, which chiefly supplies the moisture, and by taking a part for the whole the prophet includes all the vapours by which rain is formed.",
+      "limit": "The figure holds only if the words are read of rain; the note does not claim they cannot be read of the sea’s own waters poured over the land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 9:6",
+          "quote": "Though rains, we know, are formed in great measure by vapors from the earth, yet we also know that these vapors arise from the sea, and that the sea chiefly supplies the dense abundance of moisture. The Prophet then, by taking a part for the whole, includes here all the vapors, by which rain is formed.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
