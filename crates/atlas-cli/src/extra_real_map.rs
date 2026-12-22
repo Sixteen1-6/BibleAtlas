@@ -3035,6 +3035,11 @@ const EVENT_TITLES: [(&str, &str); 9] = [
 /// before Abraham, though Judges 10:3 sets it after Tola's.
 const NOT_EVENTS: [(&str, &str); 1] = [("Judgeship of Jair", "dated before Abraham")];
 
+/// Verses left out of an event's list, with why: Theographic gives the death
+/// of Moses as Genesis 34:1 and then Deuteronomy 34:1-12. Genesis 34 is about
+/// Dinah, and the event opens at its first verse.
+const NOT_EVENT_VERSES: [(&str, &str); 1] = [("Death of Moses", "Gen.34.1")];
+
 /// What events() found, for the build's report.
 #[derive(Default)]
 struct EventTally {
@@ -3093,6 +3098,7 @@ fn events(
         };
         let year = if neg { -year } else { year };
         let mut verses: Vec<u32> = list(te.get(r, "verses"))
+            .filter(|o| !NOT_EVENT_VERSES.contains(&(title, *o)))
             .filter_map(|o| osis_verse(o, vz))
             .collect();
         verses.sort_unstable();
@@ -4057,6 +4063,11 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
     out.push((
         born.iter().any(|t| t == "Birth of Jesus"),
         format!("Bethlehem has the Birth of Jesus among its events: {born:?}"),
+    ));
+    let moses = evs.iter().find(|e| e[0] == "Death of Moses").and_then(|e| e[2].as_u64());
+    out.push((
+        moses.is_some() && moses == osis_verse("Deut.34.1", &d.vz).map(u64::from),
+        "the death of Moses is told from Deuteronomy 34:1".to_string(),
     ));
 
     // Shapes: Galilee is shaded, and Judah's land lies around Hebron.
