@@ -32,6 +32,56 @@
       ]
     },
     {
+      "id": "nehemiah-4-4-apostrophe",
+      "kind": "figure",
+      "form": "apostrophe",
+      "ref": "Nehemiah 4:4",
+      "strength": "widely agreed",
+      "short": "Nehemiah stops his story to pray",
+      "about": "Nehemiah is telling how his enemies mocked the men building the wall. Then, without a word to lead into it, he breaks off and speaks to God, asking Him to hear and to judge. This is the first of several short prayers that break into his story.",
+      "refs": [
+        "Nehemiah 4:1-3",
+        "Nehemiah 4:5",
+        "Nehemiah 5:19",
+        "Nehemiah 6:9",
+        "Nehemiah 6:14"
+      ],
+      "figure": {
+        "name": "Apostrophe",
+        "part": "to God",
+        "ref": "Nehemiah 4:4",
+        "words": "Hear us, O God, for we are despised",
+        "means": "God, whom Nehemiah turns to in prayer in the middle of telling about his enemies’ scorn"
+      },
+      "evidence": "Bullinger lists the verse under Apostrophe to God and says Nehemiah turns from describing his enemies' opposition to address God in prayer. Benson says he interrupts his account to give the prayer. George Rawlinson (Barnes' Notes) calls it the first of his parenthetical prayers.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Nehemiah 4:4",
+          "at": "Apostrophe to God, p. 902",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/902/mode/1up",
+          "quote": "Nehemiah turns from his description of the opposition of his enemies to address God (by Apostrophe) in prayer",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Nehemiah 4:4",
+          "quote": "Nehemiah here interrupts the relation, to mention the prayer he made on the occasion.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Nehemiah 4:4",
+          "quote": "The parenthetical prayers of Nehemiah form one of the most striking characteristics of his history. Here we have the first.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "nehemiah-5-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -101,6 +151,92 @@
           "quote": "Thus he represented, by an external sign, as the manner of the prophets often was, how God would cast them out of their possessions, and of the fruit of their labours, who did not observe this oath.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "nehemiah-6-9-apostrophe",
+      "kind": "figure",
+      "form": "apostrophe",
+      "ref": "Nehemiah 6:9",
+      "strength": "widely agreed",
+      "short": "A sudden prayer: “strengthen my hands”",
+      "about": "Nehemiah is explaining how his enemies tried to frighten the builders, so that their hands would grow weak. In the middle of telling it he turns and speaks to God, asking for the very thing they wanted to take away: strong hands for the work.",
+      "refs": [
+        "Nehemiah 4:4"
+      ],
+      "figure": {
+        "name": "Apostrophe",
+        "part": "to God",
+        "ref": "Nehemiah 6:9",
+        "words": "But now, my God, strengthen my hands",
+        "means": "God, whom Nehemiah suddenly turns to in prayer while telling how his enemies tried to weaken the builders"
+      },
+      "original": {
+        "note": "In Hebrew the prayer is shorter still: it asks for strong hands without naming God. The words “my God” are supplied.",
+        "strong": [
+          "H2388",
+          "H3027"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Apostrophe to God, calling it beautiful and sudden. Henry says that in the midst of his complaint Nehemiah lifts up his heart to heaven in this short prayer; he adds that the address to God is supplied in translation, and that some read a resolve instead. George Rawlinson (Barnes' Notes, on 4:4) counts the verse among Nehemiah's parenthetical prayers.",
+      "limit": "Since God is not named in the Hebrew, some read the line not as a prayer but as Nehemiah’s own resolve to strengthen his hands.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Nehemiah 6:9",
+          "at": "Apostrophe to God, p. 902",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/902/mode/1up",
+          "quote": "There is another beautiful and sudden Apostrophe in ... For they all made us afraid, saying, Their hands shall be weakened from the work, that it be not done. Now, therefore, O God, strengthen my hands.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Nehemiah 6:1-9",
+          "quote": "In the midst of his complaint of their malice, in endeavouring to frighten him, and so weaken his hands, he lifts up his heart to Heaven in this short prayer: Now therefore, O God! strengthen my hands. ... Some read it, not as a prayer, but as a holy resolution (for O God is supplied in our translation)",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Nehemiah 4:4",
+          "quote": "The parenthetical prayers of Nehemiah form one of the most striking characteristics of his history. Here we have the first. Other examples are Neh 5:19 ; Neh 6:9",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "nehemiah-9-18-refrain",
+      "kind": "parallelism",
+      "form": "refrain",
+      "ref": "Nehemiah 9:18-26",
+      "strength": "some interpreters",
+      "short": "Twice confessed: “terrible blasphemies”",
+      "about": "The Levites' prayer says this first of the golden calf in the wilderness. Then it tells how God still led His people, fed them and gave them the land. In verse 26 the same words come back, like a refrain: even in that good land they rebelled against Him.",
+      "lines": [
+        {
+          "ref": "Nehemiah 9:18",
+          "words": "they committed terrible blasphemies",
+          "key": "blasphemies"
+        },
+        {
+          "ref": "Nehemiah 9:26",
+          "words": "They committed terrible blasphemies",
+          "key": "blasphemies"
+        }
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the fathers were disobedient even in the good land, that verse 26 condemns Israel's conduct in general as verse 16 did, and that its last clause is a kind of refrain, repeated from verse 18.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Nehemiah 9:26",
+          "quote": "But even in that good land the fathers were disobedient ... Neh 9:26 again contains, like Neh 9:16 , a general condemnation of the conduct of the children of Israel towards the Lord their God ... The last clause of Neh 9:26 is a kind of refrain, repeated from Neh 9:18 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
