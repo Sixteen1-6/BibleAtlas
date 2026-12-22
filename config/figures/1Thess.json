@@ -1,6 +1,44 @@
 {
   "notes": [
     {
+      "id": "1-thessalonians-2-11-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "1 Thessalonians 2:11-12",
+      "strength": "some interpreters",
+      "short": "Encourage “and” comfort “and” urge, like a father",
+      "about": "Paul reminds the believers that he and his companions treated each of them as a father treats his own children: encouraging, comforting and urging them. In his Greek “and” stands before the second of the three and again before the third.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "1 Thessalonians 2:12",
+        "words": "encouraging you, comforting you, and urging you",
+        "means": "three things done for the believers, as a father does for his children, the second and the third each joined on by “and” in the Greek"
+      },
+      "original": {
+        "note": "In Paul's Greek kai, “and”, stands before both the second verb and the third. The Greek text shown here has all three verbs in verse 11; the BSB gives them in verse 12 and keeps only the last “and”.",
+        "strong": [
+          "G2532",
+          "G3870",
+          "G3888",
+          "G3143"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polysyndeton (many-ands), with an “and” before the second and the third of the three verbs. He gives no remark here on what it adds, and only points to his section on Ellipsis.",
+      "limit": "The note claims only that the joining word is repeated in the Greek, not a special meaning for it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 2:11",
+          "at": "Polysyndeton, or Many-Ands, p. 225",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/225/mode/1up",
+          "quote": "“Ye know how we exhorted and comforted and charged every one of you, as a father doth his children.” (See under Ellipsis, page 89)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-2-12-hendiadys",
       "kind": "figure",
       "form": "hendiadys",
@@ -134,6 +172,35 @@
       ]
     },
     {
+      "id": "1-thessalonians-4-13-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "1 Thessalonians 4:13",
+      "strength": "some interpreters",
+      "short": "“Not … uninformed”: Paul wants them well taught",
+      "about": "Paul says that he and his companions do not want the believers to be uninformed about those who have died. This can be read as saying less than it means: behind the “not” is a strong and earnest wish that they should know this for certain and be well taught about it.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "1 Thessalonians 4:13",
+        "words": "we do not want you to be uninformed",
+        "means": "we earnestly want you to know this for certain and to be well taught about it"
+      },
+      "evidence": "Bullinger, under Tapeinosis, says this phrase means far more than a negative wish: it is a strong, positive and earnest desire that they should surely know and be well taught. He says so where the phrase first comes, at Romans 1:13, and counts 1 Thessalonians 4:13 among the six places where it is written.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 4:13",
+          "at": "Tapeinosis, or Demeaning, pp. 162-163",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/162/mode/1up",
+          "quote": "This means very much more than a mere negative wish. It is a strong positive and earnest desire that they might assuredly know and be well instructed. ... there are six different occasions on which it is written: “I would not have you ignorant, brethren.” ... Concerning those that are asleep.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-4-14-euphemism",
       "kind": "figure",
       "form": "euphemism",
@@ -252,6 +319,47 @@
           "quote": "As a thief in the night — i.e. unexpectedly ( Mat 24:43 ), and under cover of darkness. The frequency of the simile (see references) throws light on the words “know perfectly,” making it apparent that it was the ordinary formula in which the doctrine was universally taught by the Apostles.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-5-14-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "1 Thessalonians 5:14",
+      "strength": "some interpreters",
+      "short": "Four charges in a row, with no “and” in Greek",
+      "about": "Paul gives four charges: to admonish, to encourage, to help and to be patient. In his Greek no “and” joins them (the BSB adds one before the last). The short commands to rejoice, to pray and to give thanks in 5:16-18 follow in the same way.",
+      "refs": [
+        "1 Thessalonians 5:16-18"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "1 Thessalonians 5:14",
+        "words": "admonish the unruly, encourage the fainthearted, help the weak, and be patient with everyone",
+        "means": "four charges on how to treat one another, set down one after another with no “and” in the Greek"
+      },
+      "original": {
+        "note": "In Paul's Greek the four commands stand side by side, with no kai, “and”, between them.",
+        "strong": [
+          "G3560",
+          "G3888",
+          "G0472",
+          "G3114"
+        ]
+      },
+      "evidence": "Bullinger lists 1 Thessalonians 5:14-18 among his examples of Asyndeton (no-ands). He sets a dash before each new command, where no “and” is written, and gives no further remark on the passage.",
+      "limit": "The figure is in the Greek wording, which the BSB smooths with an “and” before the last charge.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 5:14-18",
+          "at": "Asyndeton, or No-Ands, p. 144",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/144/mode/1up",
+          "quote": "“Now we exhort you, brethren, warn them that are unruly, -comfort the feeble minded, -support the weak, -be patient toward all men ... -Rejoice evermore. -Pray without ceasing. -In every thing give thanks",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

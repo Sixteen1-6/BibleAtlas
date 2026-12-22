@@ -697,6 +697,54 @@
       ]
     },
     {
+      "id": "john-1-51-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "John 1:51",
+      "strength": "widely agreed",
+      "short": "“Truly, truly”: a doubled word that says, take heed",
+      "about": "Jesus begins this promise by saying the same word twice. The doubling calls attention to what follows as weighty, and may also stress that it is certain. This is the first of many sayings He opens this way in John's Gospel, the only New Testament book where the word is doubled like this.",
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "John 1:51",
+        "words": "Truly, truly",
+        "means": "what Jesus is about to say is weighty and calls for close attention"
+      },
+      "original": {
+        "note": "In John's Greek the words are amēn, amēn: “Amen, amen”, a word that comes from Hebrew and means truly or certainly.",
+        "strong": [
+          "G0281"
+        ]
+      },
+      "evidence": "Bullinger, under Epizeuxis, says twenty-five solemn sayings of the Lord Jesus in John are marked with emphasis in this way, this one first. Barnes says the repeated word expresses how important and how certain the saying is. Watkins (Ellicott) calls it a formula of doubled words that directs attention to some deeper truth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:51",
+          "at": "Epizeuxis, or Duplication, p. 198",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/198/mode/1up",
+          "quote": "“Verily, verily, I say unto you.” ... Twenty-five solemn sayings of the Lord Jesus are thus emphatically marked in John’s Gospel: viz., 1:51",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 1:51",
+          "quote": "In the Greek, \"Amen, amen.\" The word \"amen\" means \"truly, certainly, so be it\" - from the Hebrew verb to confirm, to establish, to be true. It is often used in this gospel. When repeated it expresses the speaker's sense of the importance of what he is saying, and the \"certainty\" that it is as he affirms.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 1:51",
+          "quote": "This is the first use of this formula of doubled words, which is not found in the New Testament outside St. John’s Gospel. They are always spoken by our Lord, and connected with some deeper truth, to which they direct attention.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-2-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -2818,6 +2866,40 @@
       ]
     },
     {
+      "id": "john-10-27-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "John 10:27-28",
+      "strength": "some interpreters",
+      "short": "What Jesus' sheep are given, told with “and”",
+      "about": "Jesus tells one thing after another about His sheep: they listen, He knows them, they follow, He gives them eternal life, they will never perish, and no one can snatch them away. In John's Greek “and” joins each to the last, which may stress how rich is the grace given to them.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "John 10:27",
+        "words": "My sheep listen to My voice; I know them, and they follow Me.",
+        "means": "the start of a list, running on through verse 28, that stresses how rich is the grace given to the Lord's people"
+      },
+      "original": {
+        "note": "In John's Greek “and” joins the clauses five times in these two verses: three times as kai, and twice joined with “I” as kagō. The BSB has “and” twice.",
+        "strong": [
+          "G2532"
+        ]
+      },
+      "evidence": "Bullinger lists the verses under Polysyndeton: five times over, the joining word counts out and stresses the riches of the grace given to the Lord's people. He follows the Greek wording.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 10:27-28",
+          "at": "Polysyndeton, or Many-Ands, p. 223",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/223/mode/1up",
+          "quote": "The riches of the grace bestowed upon the Lord’s people are thus enumerated and emphasized by the five-fold Polysyndeton: - “My sheep hear my voice, and I know them, and they follow me; and I give unto them eternal life; and they shall never ... perish, and not anyone shall pluck them out of my hand” (so Greek)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-10-35-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -3729,6 +3811,40 @@
           "quote": "Thus the world, i. e. the lovers of the world, cannot, He says, receive the Holy Spirit: that is to say, unrighteousness cannot be righteous. The world, i. e. the lovers of the world, cannot receive Him, because it seeth Him not.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-14-18-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "John 14:18",
+      "strength": "some interpreters",
+      "short": "“Not leave you as orphans”: He will surely come",
+      "about": "Jesus is going away, and He tells His disciples He will not leave them as orphans. The words say less than they mean: He will do far more than not leave them alone. He will certainly come to them by the Holy Spirit and be their ever-present help and defense.",
+      "refs": [
+        "John 14:3",
+        "John 14:16-17"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "John 14:18",
+        "words": "I will not leave you as orphans",
+        "means": "He will certainly come to them by the Holy Spirit and be their ever-present help and defense"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis, where a thing is put negatively to say more: Christ will certainly come to them by His Holy Spirit, and be their help and defense at all times. He adds that Christ will also come again and take them to Himself.",
+      "limit": "“I will come to you” is read here of His coming by the Holy Spirit. The words may also look to His coming again to take His own to Himself (John 14:3).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 14:18",
+          "at": "Tapeinosis, or Demeaning, p. 161",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/161/mode/1up",
+          "quote": "“I will not leave you comfortless,” i.e. , I will certainly come to you by My Holy Spirit and be your ever present help and defence. Moreover, I will come again and receive you to Mine own self.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

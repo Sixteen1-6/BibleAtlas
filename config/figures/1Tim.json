@@ -1,6 +1,79 @@
 {
   "notes": [
     {
+      "id": "1-timothy-1-5-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "1 Timothy 1:5",
+      "strength": "some interpreters",
+      "short": "Love traced back to sincere faith, “and” by “and”",
+      "about": "Paul names where love comes from: a pure heart, a clear conscience and a sincere faith. In his Greek “and” joins each to the one before. This can be read as tracing love to its source: without sincere faith the conscience cannot be good, nor the heart pure, nor the love true.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "1 Timothy 1:5",
+        "words": "a pure heart, a clear conscience, and a sincere faith",
+        "means": "where love comes from, traced step by step: from a pure heart, back to a good conscience, back to a sincere faith"
+      },
+      "original": {
+        "note": "In Paul's Greek kai, “and”, stands before both the conscience and the faith. The BSB keeps only the last.",
+        "strong": [
+          "G2532",
+          "G4893",
+          "G4102"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton (many-ands). He says the figure points to the true descent of love: if faith is not sincere the conscience cannot be good, if the conscience is not good the heart cannot be pure, and without a pure heart there can be no true love.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 1:5",
+          "at": "Polysyndeton, or Many-Ands, p. 225",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/225/mode/1up",
+          "quote": "Here, the figure points us to the true genealogy of charity, or love. ... If the faith be not right and unfeigned, then the “conscience” cannot be “good.” ... If the conscience be not “good,” the heart cannot be pure; and if the heart be not pure, there can be no true, divine love.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-1-17-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "1 Timothy 1:17",
+      "strength": "some interpreters",
+      "short": "King eternal, immortal, invisible: no “and” in Greek",
+      "about": "Paul breaks into praise to God as the King eternal, immortal, invisible, the only God. In his Greek no “and” joins these words (the BSB adds one before “invisible”). They stand side by side, and then comes the praise itself: “honor and glory forever and ever.”",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "1 Timothy 1:17",
+        "words": "the King eternal, immortal, and invisible, the only God",
+        "means": "what God is, set down one thing after another with no “and” in the Greek: eternal King, immortal, invisible, the only God"
+      },
+      "original": {
+        "note": "In Paul's Greek the words for immortal, invisible and only stand side by side, with no kai, “and”, between them.",
+        "strong": [
+          "G0862",
+          "G0517",
+          "G3441"
+        ]
+      },
+      "evidence": "Bullinger lists the verse among his examples of Asyndeton (no-ands). He sets a dash before each new word for God, where no “and” is written, and gives no further remark on the verse.",
+      "limit": "The figure is in the Greek wording, which the BSB smooths with an “and” before “invisible”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 1:17",
+          "at": "Asyndeton, or No-Ands, p. 144",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/144/mode/1up",
+          "quote": "“Now unto the King eternal, -immortal, -invisible, -the only wise God, be honour and glory for ever and ever. Amen. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-timothy-1-19-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -276,6 +349,90 @@
           "quote": "Some shall depart from the faith - ... there would be a departure from the great doctrines which constitute the Christian faith.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-4-1-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "1 Timothy 4:1",
+      "strength": "widely agreed",
+      "short": "“Some will abandon the faith” means a great many",
+      "about": "Paul writes that the Spirit says “some will abandon the faith”. The word says less than it means: by “some” many are understood, for great numbers will be led astray by deceitful spirits and the teachings of demons.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Positively",
+        "ref": "1 Timothy 4:1",
+        "words": "some will abandon the faith",
+        "means": "a great many will fall away and be deceived"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis: a vast number of people will be deceived by evil angels and demons. Benson says that, though only some are named, many are understood here, as in many other places of Scripture. Bengel says that by some Paul means many, and gradually more.",
+      "limit": "The word is still “some”, not “all”: the note does not say that everyone in the church will fall away.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 4:1",
+          "at": "Tapeinosis, or Demeaning, p. 159",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/159/mode/1up",
+          "quote": "a vast number of people will be deceived by evil angels and demons in these last days.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Timothy 4:1",
+          "quote": "it is implied that this apostacy should be general, and infect great numbers. For though it be said only some shall apostatize, yet by some in this place many are understood, which is the case also in many other passages of the Scriptures",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "1 Timothy 4:1",
+          "quote": "some, i.e. many, and gradually more",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/1_timothy/4.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-4-13-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "1 Timothy 4:13",
+      "strength": "some interpreters",
+      "short": "Reading, exhortation, teaching: no “and” in Greek",
+      "about": "Paul tells Timothy to devote himself to three things until he comes: the public reading of Scripture, exhortation and teaching. In his Greek no “and” joins them (the BSB adds one before the last). The commands in 4:14-16 also follow one another in the Greek with no “and” between them.",
+      "refs": [
+        "1 Timothy 4:14-16"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "1 Timothy 4:13",
+        "words": "to the public reading of Scripture, to exhortation, and to teaching",
+        "means": "three duties for Timothy, set down one after another with no “and” in the Greek"
+      },
+      "original": {
+        "note": "In Paul's Greek the words for reading, exhortation and teaching follow one another with no kai, “and”, between them.",
+        "strong": [
+          "G0320",
+          "G3874",
+          "G1319"
+        ]
+      },
+      "evidence": "Bullinger lists 1 Timothy 4:13-16 among his examples of Asyndeton (no-ands). He sets a dash before each new duty and command, where no “and” is written, and gives no further remark on the passage.",
+      "limit": "The figure is in the Greek wording, which the BSB smooths with an “and” before the last duty here, and with another between the two commands in 4:15.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Timothy 4:13-16",
+          "at": "Asyndeton, or No-Ands, p. 145",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/145/mode/1up",
+          "quote": "“Till I come, give attendance to reading, -to exhortation, -to doctrine. -Neglect not the gift that is in thee ... -Meditate upon these things; -give thyself wholly to them ... -Take heed unto thyself, and unto the doctrine; -continue in them",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

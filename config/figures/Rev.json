@@ -38,6 +38,41 @@
       ]
     },
     {
+      "id": "revelation-1-11-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Revelation 1:11",
+      "strength": "some interpreters",
+      "short": "Seven churches, each joined with “and” in Greek",
+      "about": "The seven churches are named one by one. In John's Greek “and to” comes before every name after the first. This may be meant to keep the churches apart from one another, as equal in importance and each distinct in its own position.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Revelation 1:11",
+        "words": "to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea",
+        "means": "seven churches named separately, as equal in importance and each distinct in its position"
+      },
+      "original": {
+        "note": "In John's Greek kai eis, “and to”, comes before each of the six names after Ephesus. The BSB has “to” only before the first name and “and” only before the last.",
+        "strong": [
+          "G2532",
+          "G1519"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton: with and unto before each name after the first, the seven churches are to be kept separate, as equal in importance and distinct in their position.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 1:11",
+          "at": "Polysyndeton, or Many-Ands, p. 227",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/227/mode/1up",
+          "quote": "Here the seven churches are to be separated as being equal in importance, and distinct in their position",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-1-12-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -161,6 +196,86 @@
           "quote": "the antitype of Eliakim, to whom the \"key,\" the emblem of authority \"over the house of David,\" was transferred from Shebna",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "revelation-3-7-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Revelation 3:7",
+      "strength": "some interpreters",
+      "short": "Four titles of Jesus, with no “and” in Greek",
+      "about": "Jesus names Himself to the church in Philadelphia: holy, true, the holder of the key of David, the One who opens. In John's Greek these four titles stand one after another with no “and” to join them. Later in the chapter the Greek says “and” again and again (3:17).",
+      "refs": [
+        "Revelation 3:17"
+      ],
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Revelation 3:7",
+        "words": "the One who is holy and true, who holds the key of David. What He opens no one can shut",
+        "means": "four titles of Jesus set down one after another: the holy One, the true One, the holder of David's key, the One who opens"
+      },
+      "original": {
+        "note": "In John's Greek each title has its own “the”: the Holy, the True, the One having the key, the One opening. No kai, “and”, stands between them; the BSB adds one between the first two.",
+        "strong": [
+          "G0040",
+          "G0228",
+          "G2192",
+          "G0455"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Asyndeton, marking off its four clauses: holy, true, having the key of David, opening. He sets it against the many ands of verses 8, 12, 17 and 18 in the same chapter.",
+      "limit": "The figure is in the Greek wording, and no special effect is claimed for it here. The “and” inside the last title, between opening and shutting, is in the Greek too.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 3:7-8",
+          "at": "Asyndeton, or No-Ands, p. 148",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/148/mode/1up",
+          "quote": "“These things saith He that is holy, -he that is true, -he that hath the key of David, -he that openeth, and no man shutteth; and shutteth, and no man openeth; I know thy works.” Contrast the Polysyndeton in verses 8, 12, 17, 18.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-3-17-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Revelation 3:17",
+      "strength": "some interpreters",
+      "short": "Five words for Laodicea, joined by “and” in Greek",
+      "about": "The church in Laodicea says it is rich and needs nothing. Jesus answers with five words: wretched, pitiful, poor, blind, naked. In John's Greek “and” joins each one to the next, and the repeated “and” may be meant to bring out the condition of their soul.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Revelation 3:17",
+        "words": "wretched, pitiful, poor, blind, and naked",
+        "means": "the condition of soul of the church in Laodicea, brought out word by word"
+      },
+      "original": {
+        "note": "In John's Greek kai, “and”, stands between all five words; the BSB keeps only the last one.",
+        "strong": [
+          "G2532",
+          "G5005",
+          "G1652",
+          "G4434",
+          "G5185",
+          "G1131"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton and says the figure is used here to bring out the condition of soul of the Laodiceans. The verse as he quotes it, in older English, joins the words with and one after another, as the Greek does.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 3:17",
+          "at": "Polysyndeton, or Many-Ands, p. 227",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/227/mode/1up",
+          "quote": "Here, the figure is used to bring out the Laodicean condition of soul. “Because thou sayest, I am rich and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind,",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -326,6 +441,50 @@
       ]
     },
     {
+      "id": "revelation-6-15-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Revelation 6:15",
+      "strength": "some interpreters",
+      "short": "Kings to slaves, each joined by “and” in Greek",
+      "about": "From kings to slaves, every class of society is named in turn. In John's Greek “and” comes before each one. The full, formal list may be meant to press on our minds that the fear will reach everyone when the great day of wrath has come (6:17).",
+      "refs": [
+        "Revelation 6:17"
+      ],
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Revelation 6:15",
+        "words": "the kings of the earth, the nobles, the commanders, the rich, the mighty, and every slave and free man",
+        "means": "all classes of society, named one by one to show that the fear reaches everyone"
+      },
+      "original": {
+        "note": "In John's Greek kai, “and”, comes before every group in the list; the BSB keeps only the last two.",
+        "strong": [
+          "G2532",
+          "G0935",
+          "G3175",
+          "G5506",
+          "G4145",
+          "G2478",
+          "G1401",
+          "G1658"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polysyndeton: all classes of society are named with all formality, to impress our minds and to show how universal the fear will be when the great day of wrath has come.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 6:15",
+          "at": "Polysyndeton, or Many-Ands, p. 228",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/228/mode/1up",
+          "quote": "Here, to show the universality of the fear which will be manifested when “the great day of his wrath is come”-all classes of society are named and stated with all formality in order to impress our minds:-",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-10-8-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -360,6 +519,105 @@
           "quote": "The passage in Ezekiel is probably the basis of the present passage, and the chapter in which it occurs gives us the meaning of the symbol: the eating of the roll, or the words of the roll, is the complete mastering of the contents of the book — the digesting, as we say, its meaning, till the principles and truths are thoroughly familiar and loved.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "revelation-12-1-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Revelation 12:1-17",
+      "strength": "some interpreters",
+      "short": "The whole chapter is told with “and” after “and”",
+      "about": "This chapter is told with “and” after “and”, more than forty of them in John's Greek. Many details are set before us one by one, which may show that the matters they belong to are of the greatest importance. In 12:10 a loud voice names four things that have come, joined in the same way.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Revelation 12:10",
+        "words": "the salvation and the power and the kingdom of our God, and the authority of His Christ",
+        "means": "four things that have come, joined by “and”: some of the chapter's many details, which belong to matters of the greatest importance"
+      },
+      "original": {
+        "note": "In John's Greek the word is kai, “and”. The BSB keeps many of them, but turns some into “then” or “but” and leaves others out.",
+        "strong": [
+          "G2532"
+        ]
+      },
+      "evidence": "Bullinger, under Polysyndeton, says this chapter is remarkable for the figure: he counts the word and forty-four times, bringing many details before us, connected with matters that are thus shown to be of the greatest possible importance.",
+      "limit": "The point is made of the whole chapter, not of 12:10 by itself. That verse is marked because the BSB shows the repeated “and” plainly there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 12:1-17",
+          "at": "Polysyndeton, or Many-Ands, p. 228",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/228/mode/1up",
+          "quote": "This chapter is rendered remarkable by the figure of Polysyndeton. Forty-four times the word “and” is repeated, bringing before us a variety of details connected with matters which are thus shown to be of the greatest possible importance.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-12-11-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Revelation 12:11",
+      "strength": "some interpreters",
+      "short": "“Did not love their lives” means they gave them up",
+      "about": "Those who conquered the accuser “did not love their lives so as to shy away from death.” The denial says less than it means: they disregarded their own life to the point of dying, because there was One they loved more than life, and for His sake they willingly gave it up.",
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Revelation 12:11",
+        "words": "they did not love their lives so as to shy away from death",
+        "means": "they willingly gave up their lives for the One they loved more than life"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis, stated negatively: what is implied is that they disregarded their life to the point of death, because there was One they loved more than life and for whose sake they willingly gave it up.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 12:11",
+          "at": "Tapeinosis, or Demeaning, p. 164",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/164/mode/1up",
+          "quote": "“They loved not their lives unto the death.” The fact implied is that they disregarded their life to the point of death, and that because there was One whom they loved more than life and for whose sake they willingly gave it up.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-13-1-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Revelation 13:1-9",
+      "strength": "some interpreters",
+      "short": "The beast's rise, told with “and” after “and”",
+      "about": "The beast's rise and what it is allowed to do are told with “and” after “and”. The repeated word marks these solemn events and calls our attention to them. In 13:7 the run is plain: war on the saints and conquest, and authority over every tribe and people and tongue and nation.",
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Revelation 13:7",
+        "words": "to wage war against the saints and to conquer them, and it was given authority over every tribe and people and tongue and nation",
+        "means": "solemn events, marked and pressed on our attention by the repeated “and”"
+      },
+      "original": {
+        "note": "In John's Greek kai, “and”, opens nearly every sentence in these verses. The BSB sometimes turns it into “then” or leaves it out.",
+        "strong": [
+          "G2532"
+        ]
+      },
+      "evidence": "Bullinger, under Polysyndeton, speaks of 13:1-9 as a whole: the figure marks and stresses the solemn events that follow when Satan is cast out into the earth, and calls our attention to them. He counts the word and forty-five times in the chapter.",
+      "limit": "The point is made of 13:1-9 as a whole, not of 13:7 by itself. That verse is marked because the BSB shows the repeated “and” plainly there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 13:1-9",
+          "at": "Polysyndeton, or Many-Ands, p. 233",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/233/mode/1up",
+          "quote": "Here the figure is used to mark, to emphasize, and to call our attention to the solemn events, which will follow upon Satan’s being cast out into the earth, to find no more place in heaven (12:8). Forty-five times the word “and” is repeated in this chapter!",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -479,6 +737,122 @@
           "quote": "Deep, as blood would be in a field of slaughter where it would come up to the very bridles of the horses ... This is designed to represent a great slaughter ... The idea is, that there would be a slaughter so great, as it were, as to produce a lake or sea of blood",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "revelation-18-2-doubling",
+      "kind": "figure",
+      "form": "doubling",
+      "ref": "Revelation 18:2",
+      "strength": "widely agreed",
+      "short": "“Fallen, fallen”: one word said twice",
+      "about": "The angel cries “Fallen, fallen” over Babylon, the same word twice together. Isaiah 21:9 cries the same over the Babylon of old. The repetition gives the cry weight and shows how certain the fall is. It can also be heard as showing how great and complete the fall is.",
+      "refs": [
+        "Isaiah 21:9"
+      ],
+      "figure": {
+        "name": "Epizeuxis",
+        "ref": "Revelation 18:2",
+        "words": "Fallen, fallen",
+        "means": "the fall of Babylon, said twice to press home how certain it is"
+      },
+      "evidence": "All three write on Isaiah 21:9. E. W. Bullinger, under Epizeuxis, says the repeated word stresses how certain, great and complete the fall is, and adds this verse. A. R. Fausset (Jamieson, Fausset and Brown) says the repetition expresses emphasis and certainty, and compares this verse. Albert Barnes says it denotes emphasis and certainty, and that John copied this description in 18:1-2.",
+      "limit": "The writers cited explain the doubled word at Isaiah 21:9, whose words the angel takes up here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 21:9",
+          "at": "Epizeuxis, or Duplication, p. 194",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/194/mode/1up",
+          "quote": "to emphasize the certainty and the greatness of the fall of that great city, and the completeness of its final overthrow. See also Rev 18:2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 21:9",
+          "quote": "fallen . . . fallen--The repetition expresses emphasis and certainty ( Psa 92:9 ; Psa 93:3 ; compare Jer 51:8 ; Rev 18:2 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 21:9",
+          "quote": "The \"repetition\" of this declaration that 'Babylon is fallen,' denotes emphasis and certainty. ... and John has copied this description in the account of the overthrow of the mystical Babylon Rev 18:1-2 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-18-7-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Revelation 18:7",
+      "strength": "some interpreters",
+      "short": "“I am not a widow”: a boast of being well off",
+      "about": "Babylon boasts in her heart, “I am not a widow.” The denial says less than she means: she counts herself well provided for, as a wife with a husband, and prosperous. The next verse tells how her plagues will come in one day.",
+      "refs": [
+        "Revelation 18:8"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "part": "Negatively",
+        "ref": "Revelation 18:7",
+        "words": "I am not a widow",
+        "means": "she is well provided for, as a wife with a husband, and prosperous"
+      },
+      "evidence": "Bullinger lists the verse under Tapeinosis, stated negatively: by saying she is no widow, Babylon means that she is well-husbanded and prosperous.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 18:7",
+          "at": "Tapeinosis, or Demeaning, p. 164",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/164/mode/1up",
+          "quote": "“I am no widow”: i.e. , I am well-husbanded and prosperous.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-18-12-many-ands",
+      "kind": "figure",
+      "form": "many-ands",
+      "ref": "Revelation 18:12-13",
+      "strength": "some interpreters",
+      "short": "Babylon's goods, each joined by “and” in Greek",
+      "about": "The merchants weep because no one buys their cargo any more, and the cargo is named piece by piece: gold, silver, pearls, linen and much more. In John's Greek “and” comes before every item after the first. This may ask us to dwell on each one, as the long list heaps up the wealth of Babylon.",
+      "refs": [
+        "Revelation 18:11"
+      ],
+      "figure": {
+        "name": "Polysyndeton",
+        "ref": "Revelation 18:12",
+        "words": "gold, silver, precious stones, and pearls; of fine linen, purple, silk, and scarlet; of all kinds of citron wood and every article of ivory, precious wood, bronze, iron, and marble",
+        "means": "Babylon's goods, set down one after another so that each is dwelt on and her wealth is heaped up"
+      },
+      "original": {
+        "note": "In John's Greek kai, “and”, comes before every item in both verses except the first, gold. The BSB sorts the goods into groups and keeps only some of the ands.",
+        "strong": [
+          "G2532"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists these verses under Polysyndeton: the figure heaps up the wealth of Babylon, and the reader is to dwell on each item. He sees no climax in the list.",
+      "limit": "The note does not say which city or power Babylon stands for, where readers differ, and it does not settle whether the list rises to a climax at its end.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 18:12-13",
+          "at": "Polysyndeton, or Many-Ands, p. 236",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/236/mode/1up",
+          "quote": "Here the figure heaps up and amasses the wealth of Babylon. Each item is to be dwelt upon: there is no climax",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

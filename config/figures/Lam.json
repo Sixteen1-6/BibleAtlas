@@ -512,6 +512,46 @@
       ]
     },
     {
+      "id": "lamentations-2-16-no-ands",
+      "kind": "figure",
+      "form": "no-ands",
+      "ref": "Lamentations 2:16",
+      "strength": "commonly held",
+      "short": "The enemies gloat in short cries with no “and”",
+      "about": "Jerusalem's enemies gloat over her fall in short cries: they have swallowed her up, this is the day they waited for, they have lived to see it. No “and” joins one cry to the next, and the unconnected words show how intense and passionate their triumph is.",
+      "figure": {
+        "name": "Asyndeton",
+        "ref": "Lamentations 2:16",
+        "words": "We have swallowed her up. This is the day for which we have waited. We have lived to see it!",
+        "means": "the enemies' short cries, set down with no “and” between them, showing how intense and passionate their triumph is"
+      },
+      "original": {
+        "note": "In Hebrew the last cry is two verbs side by side with no “and”, one for finding and one for seeing. The BSB gives them together as “We have lived to see it!”",
+        "strong": [
+          "H4672",
+          "H7200"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that three verbs in the enemy's speech are set together with no joining word, which suits its impassioned character. R. Payne Smith (Barnes' Notes) says the heaping up of unconnected words shows how intense the enemy's exultation is, and he points to the last two verbs, for finding and seeing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:16",
+          "quote": "The asyndetic collection of the three verbs accords with the impassioned character of the enemy's speech.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Lamentations 2:16",
+          "quote": "The intensity of the enemy's exultation is shown by the heaping up of unconnected words. We have found what we sought, have seen what we looked for.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-18-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -798,6 +838,56 @@
           "quote": "The Morning is put for a more lengthened period or continuous time ... The Lord’s mercies and compassions are “new every morning”: i.e. , always and continually new.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-36-understatement",
+      "kind": "figure",
+      "form": "understatement",
+      "ref": "Lamentations 3:36",
+      "strength": "widely agreed",
+      "short": "“Does not approve” means that the Lord hates it",
+      "about": "Three wrongs are named: crushing prisoners, denying a man justice and wronging him in his lawsuit. To say that the Lord “does not approve” of these says less than is meant: they are hateful to Him, and He will call those who do them to account.",
+      "refs": [
+        "Lamentations 3:34-35"
+      ],
+      "figure": {
+        "name": "Tapeinosis",
+        "ref": "Lamentations 3:36",
+        "words": "the Lord does not approve",
+        "means": "the Lord hates such wrongs, and will call those who do them to account"
+      },
+      "original": {
+        "note": "In Hebrew the closing words say that the Lord does not see, or look on, these things, which can mean that He turns His face away from them.",
+        "strong": [
+          "H7200"
+        ]
+      },
+      "evidence": "Matthew Henry says more is implied here than is expressed: such injustice is a great affront to God, who will severely reckon with those who do it. Adam Clarke says the words mean that He turns His face from it and abhors it. Joseph Benson says that He hates such conduct, turns from it with abhorrence and will call the oppressors to account.",
+      "limit": "This is one reading. The closing words may also be taken as a question, whether the Lord has not seen such wrongs, or as the complaint of people who thought that He did not see them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Lamentations 3:34-36",
+          "quote": "That God does not approve of them. More is implied than is expressed. The perverting of justice, and the subverting of the just, are a great affront to God; and, though he may make use of them for the correction of his people, yet he will sooner or later severely reckon with those that do thus.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 3:36",
+          "quote": "Approveth not, לא ראה lo raah, doth not see, turns away his face from it, abhors it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 3:34-36",
+          "quote": "Hebrew, לא ראה, seeth not: that is, hates such conduct, and turns away his face from it with abhorrence and disgust. ... although for a time he thinks fit to prosper such oppressors, yet, in due time, he will call them to a severe account for their wickedness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
