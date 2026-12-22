@@ -119,10 +119,9 @@ interface IndexFile {
   forms: Record<string, Form>;
   /** One character per verse: '0' plus 1 parallel lines, 2 a figure, 4 two people. */
   has: string;
-  /** Each book's part files, as the first chapter of each. */
-  parts: number[][];
 }
 
+/** One chapter's notes: every note that touches it. */
 interface PartFile {
   format: number;
   notes: Note[];
@@ -134,14 +133,13 @@ export interface Data {
   a: Atlas;
   forms: Record<string, Form>;
   has: string;
-  parts: number[][];
-  /** Part files by name, as they arrive. */
+  /** Chapter files by name, as they arrive. */
   files: Signal<ReadonlyMap<string, Part>>;
 }
 
 export async function load(a: Atlas): Promise<Data> {
   const f = await loadJson<IndexFile>(a, 'extras/figures.json');
-  const d: Data = { a, forms: f.forms, has: f.has, parts: f.parts, files: signal<ReadonlyMap<string, Part>>(new Map()) };
+  const d: Data = { a, forms: f.forms, has: f.has, files: signal<ReadonlyMap<string, Part>>(new Map()) };
   // The selected verse's notes come with the index, so a link to its panel
   // finds them there and does not close for want of them.
   const v = S.selected.peek();
@@ -153,14 +151,11 @@ export async function load(a: Atlas): Promise<Data> {
   return d;
 }
 
-/** The part file that holds a verse's notes, or null when it has none. */
+/** The chapter file that holds a verse's notes, or null when it has none. */
 function partOf(d: Data, verse: VerseRef): string | null {
   if (((d.has.charCodeAt(verse) || 48) - 48) === 0) return null;
   const l = locate(d.a, verse);
-  const starts = d.parts[l.book] ?? [];
-  let k = -1;
-  for (let i = 0; i < starts.length && starts[i] <= l.chapter; i++) k = i;
-  return k < 0 ? null : `extras/figures/${d.a.books[l.book].osis}.${k}.json`;
+  return `extras/figures/ch/${d.a.books[l.book].osis}.${l.chapter}.json`;
 }
 
 /** When each failed part was last tried. */

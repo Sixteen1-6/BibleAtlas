@@ -44,6 +44,7 @@ export default defineExtra<Data>({
   note(verse, d) {
     return lineAt(d, verse);
   },
+  warm: () => [loadPanel],
   Panel,
   commentary: 'verse',
   closed(verse, d) {

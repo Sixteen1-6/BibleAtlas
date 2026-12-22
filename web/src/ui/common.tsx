@@ -1,7 +1,7 @@
 // Small shared pieces for the study panels.
 
 import { useEffect, useState } from 'preact/hooks';
-import { type Atlas, chapterName, langName } from '../data/atlas';
+import { type Atlas, type FileList, chapterName, langName, loadFiles } from '../data/atlas';
 import { FLAG, type VerseRow, getVerse, rootsOf } from '../data/text';
 import * as S from '../state';
 import { GENRE } from './colors';
@@ -34,6 +34,19 @@ export function useVerseLoad(a: Atlas, v: number | null | undefined): { row: Ver
 
 export function useVerseRow(a: Atlas, v: number | null | undefined): VerseRow | null {
   return useVerseLoad(a, v).row;
+}
+
+/** The build's checksums once they are in, or null. Pass false to load nothing. */
+export function useFiles(a: Atlas, wanted = true): FileList | null {
+  const [got, setGot] = useState<FileList | null>(null);
+  useEffect(() => {
+    let live = true;
+    if (wanted) loadFiles(a).then((f) => live && setGot(f), () => {});
+    return () => {
+      live = false;
+    };
+  }, [a, wanted]);
+  return got;
 }
 
 /** Shown in place of a verse's words when they could not be loaded. */

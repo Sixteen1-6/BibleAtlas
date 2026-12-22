@@ -10,7 +10,8 @@ import { type EsvChapter, loadEsvChapter } from '../data/esv';
 import { type NetChapter, NET_COPYRIGHT, NET_COPYRIGHT_LINK, NET_COPYRIGHT_URL, NET_HOME, NET_SERVICE, loadNetChapter, netVerseUrl } from '../data/net';
 import { passages } from '../data/layers';
 import { ChapterExtras, VerseExtras } from './extras/VerseExtras';
-import { FLAG, LINE, type BookText, type WordRow, loadBook } from '../data/text';
+import { FLAG, LINE, type ChapterText, type WordRow, loadChapter } from '../data/text';
+import { onBackOnline } from '../data/fetch';
 import { atLeast } from '../depth';
 import * as S from '../state';
 import { ASKS } from './commentary/Gate';
@@ -33,13 +34,14 @@ function wordClass(w: WordRow, hit: boolean, shared: boolean): string {
 
 export function Reader({ a }: { a: Atlas }) {
   const { book, chapter } = S.reading.value;
-  const [loaded, setLoaded] = useState<BookText | null>(null);
+  const [loaded, setLoaded] = useState<ChapterText | null>(null);
+  const [tries, setTries] = useState(0);
   const [esv, setEsv] = useState<{ key: string; data?: EsvChapter; error?: string } | null>(null);
   const [net, setNet] = useState<{ key: string; data?: NetChapter; error?: string } | null>(null);
   const root = useRef<HTMLDivElement>(null);
   const b = a.books[book];
-  // Until the new book arrives, show nothing rather than the last book's text.
-  const text = loaded?.book === b.osis ? loaded : null;
+  // Until the new chapter arrives, show nothing rather than the last one's text.
+  const text = loaded?.book === b.osis && loaded.chapter === chapter ? loaded : null;
   const [start] = chapterRange(a, book, chapter);
   const isHebrew = b.testament === 'OT';
   const tr = S.translation.value;
@@ -66,11 +68,26 @@ export function Reader({ a }: { a: Atlas }) {
 
   useEffect(() => {
     let live = true;
-    loadBook(a, book).then((t) => live && setLoaded(t));
+    let ahead = 0;
+    let stop = () => {};
+    loadChapter(a, book, chapter).then(
+      (t) => {
+        if (!live) return;
+        setLoaded(t);
+        // The chapters either side are small: have them ready for the next tap.
+        ahead = window.setTimeout(() => {
+          for (const c of [chapter + 1, chapter - 1]) if (c >= 1 && c <= a.books[book].chapters.length) loadChapter(a, book, c).catch(() => {});
+        }, 1500);
+      },
+      // Asked for again when the connection comes back.
+      () => live && (stop = onBackOnline(() => setTries((n) => n + 1))),
+    );
     return () => {
       live = false;
+      stop();
+      window.clearTimeout(ahead);
     };
-  }, [a, book]);
+  }, [a, book, chapter, tries]);
 
   useEffect(() => {
     if (!netWanted) return;
@@ -162,7 +179,7 @@ export function Reader({ a }: { a: Atlas }) {
     root.current?.scrollTo({ top: 0 });
   };
 
-  const rows = text?.chapters[chapter - 1] ?? [];
+  const rows = text?.verses ?? [];
   const aramaicRows = isHebrew ? rows.filter((r) => r[1].some((w) => w[5] & FLAG.aramaic)).length : 0; // Daniel 2–7, Ezra 4–7, Jeremiah 10
   const layered = new Set(passages.value.map((p) => p.v));
   const esvReady = tr === 'ESV' && esv?.key === `${book}:${chapter}` ? esv : null;
@@ -272,7 +289,7 @@ export function Reader({ a }: { a: Atlas }) {
           const indexOf = (w: WordRow) => row[1].indexOf(w);
           // Pairs follow the BSB, so they are off while another version is shown.
           const al = orig && inter && pairsOn.value && !liveVerses ? row[2] : undefined;
-          const poem = text?.lines?.[`${chapter}.${i + 1}`];
+          const poem = text?.lines?.[String(i + 1)];
           // The partner's words for this verse, beside the main text.
           const other2 = sideVerses === 'BSB' ? row[0] : sideVerses ? sideVerses[String(i + 1)] ?? '' : null;
           return (

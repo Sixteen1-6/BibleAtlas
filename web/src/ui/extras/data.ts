@@ -75,7 +75,15 @@ if (typeof window !== 'undefined') onBackOnline(retryFailed);
  * A failed file is tried again by itself a few times, and whenever
  * retryFailed() is called, and stays null until one of those works. */
 export function useJson<T>(a: Atlas, file: string | null): T | null | undefined {
-  const [got, setGot] = useState<{ file: string; value: T | null } | null>(null);
+  const all = useJsonAll<T>(a, file === null ? null : [file]);
+  return all && all[0];
+}
+
+/** useJson for several files at once: their contents in the same order once
+ * every one is in, null if any failed. */
+export function useJsonAll<T>(a: Atlas, names: readonly string[] | null): T[] | null | undefined {
+  const file = names && names.join('\n');
+  const [got, setGot] = useState<{ file: string; value: T[] | null } | null>(null);
   const tries = useRef({ file: '', n: 0 });
   // Reading the signal only while failed keeps loaded panels from redrawing.
   const again = got !== null && got.file === file && got.value === null ? nudge.value : 0;
@@ -83,7 +91,7 @@ export function useJson<T>(a: Atlas, file: string | null): T | null | undefined 
     if (file === null) return;
     if (tries.current.file !== file) tries.current = { file, n: 0 };
     let live = true;
-    loadJson<T>(a, file).then(
+    Promise.all(file ? file.split('\n').map((f) => loadJson<T>(a, f)) : []).then(
       (value) => {
         if (!live) return;
         tries.current.n = 0;

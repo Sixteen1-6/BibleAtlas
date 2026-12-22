@@ -12,6 +12,9 @@ export type Tab = 'connections' | 'word' | 'themes' | 'paths' | 'hubs' | 'source
 export type Translation = 'BSB' | 'NET' | 'ESV';
 
 export const atlas = signal<Atlas | null>(null);
+/** The places of every Hebrew and Greek root are in (needRoots, data/atlas.ts),
+ * which word studies and themes read. They follow the first screen. */
+export const rootsReady = signal(false);
 export const engine = signal<Engine | null>(null);
 
 /** Selected verse (drives the map focus, the reader highlight and Connections). */

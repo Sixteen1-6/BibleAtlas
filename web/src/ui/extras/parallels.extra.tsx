@@ -43,5 +43,6 @@ export default defineExtra<Data>({
   note(verse, d) {
     return d.lines.get(verse) ?? null;
   },
+  warm: () => [loadPanel],
   Panel,
 });

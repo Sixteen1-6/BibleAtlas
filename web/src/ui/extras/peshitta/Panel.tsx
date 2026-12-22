@@ -13,7 +13,7 @@ import { locate } from '../../../data/atlas';
 import { useJson } from '../data';
 import { Facts, Lead, Passage, SideBySide, SourceNote, Unsure } from '../kit';
 import type { PanelProps } from '../types';
-import { type BookFile, type Data, type Kind, LATER, slot } from './model';
+import { type BookFile, type Data, type Kind, LATER, fileFor, slot } from './model';
 
 /** Books the early Peshitta did not have (the rest of LATER is John 7:53-8:11). */
 const LATER_BOOKS = new Set(['2Pet', '2John', '3John', 'Jude', 'Rev']);
@@ -34,7 +34,7 @@ function placed(kind: Kind, src: string): string {
 
 export function Panel({ a, data, verse, navigate }: PanelProps<Data>) {
   const book = a.books[locate(a, verse).book];
-  const file = useJson<BookFile>(a, `extras/peshitta/${book.osis}.json`);
+  const file = useJson<BookFile>(a, fileFor(a, verse));
   const later = data.kind[verse] === LATER;
   const what = LATER_BOOKS.has(book.osis) ? 'This book' : 'This passage';
 

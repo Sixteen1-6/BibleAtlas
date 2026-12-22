@@ -9,7 +9,7 @@
 //   Saved without its ?t= cache-buster. It names the data build in use.
 // - Data files with ?v=<buildId> and Vite's hashed files under assets/: saved
 //   the first time they are used, then served from the copy. Nothing large is
-//   downloaded ahead of time (atlas.bin is 8 MB).
+//   downloaded ahead of time.
 // - Never anything under /api/ (the ESV proxy): the ESV is never stored.
 // - Only same-origin GET requests; everything else goes straight to the network.
 //
@@ -115,6 +115,10 @@ async function activate() {
     if (OURS(name) && name.startsWith('atlas-shell-') && name !== SHELL) await caches.delete(name);
   }
   await pruneAssets();
+  // The worker before this one may have saved a build it could not finish
+  // switching to (it waited for another file): switch now.
+  const latest = await (await caches.open(DATA)).match(LATEST);
+  if (latest) await settle(await latest.text());
   await self.clients.claim();
 }
 
@@ -254,7 +258,7 @@ async function cacheFirst(event, cacheName, key) {
     if (hit) await cache.delete(key, { ignoreVary: true });
     if (inflight.has(key)) {
       // Another request is saving the same file (the engine and the page both
-      // load atlas.bin): wait for it rather than download it twice.
+      // load one, say): wait for it rather than download it twice.
       await inflight.get(key);
       const now = await cache.match(key, { ignoreVary: true });
       if (now) return now;
@@ -286,7 +290,7 @@ function store(cache, cacheName, key, res) {
 }
 
 /** meta.json names the data build. Remember it, and switch to it once its
- * atlas.bin is saved, so offline always has one complete build. */
+ * start.bin is saved, so offline always has one complete build. */
 async function noteMeta(res) {
   const id = String((await res.clone().json()).buildId || '');
   if (stopped || !/^[\w.-]{1,64}$/.test(id)) return;
@@ -309,7 +313,7 @@ async function dataSaved(key) {
       if (u.pathname === url.pathname && u.searchParams.has('k') && u.searchParams.get('k') !== k) await data.delete(req);
     }
   }
-  if (url.pathname !== `${BASE}data/atlas.bin`) return;
+  if (url.pathname !== `${BASE}data/start.bin`) return;
   const latest = await (await caches.open(DATA)).match(LATEST);
   if (latest && url.searchParams.get('v') === (await latest.text())) await settle(url.searchParams.get('v'));
 }
@@ -317,7 +321,7 @@ async function dataSaved(key) {
 async function settle(id) {
   if (stopped) return;
   const data = await caches.open(DATA);
-  if (!(await data.match(`${SCOPE}data/atlas.bin?v=${id}`, { ignoreVary: true }))) return;
+  if (!(await data.match(`${SCOPE}data/start.bin?v=${id}`, { ignoreVary: true }))) return;
   const m = await data.match(`${META}?v=${id}`);
   if (m) await data.put(META, m);
   for (const req of await data.keys()) {
@@ -413,7 +417,7 @@ async function ensure(cacheName, key) {
   const res = await fetch(key, { cache: 'force-cache' });
   if (res.status !== 200 || res.type !== 'basic' || isPage(res)) return null;
   // Save the download itself and hand back the saved copy, so a large file
-  // (atlas.bin is 8 MB) is not held twice in memory.
+  // is not held twice in memory.
   await store(cache, cacheName, key, res);
   return cache.match(key, { ignoreVary: true });
 }

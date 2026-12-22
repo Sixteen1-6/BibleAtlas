@@ -42,5 +42,6 @@ export default defineExtra<Data>({
     const { title } = js[0];
     return `${/journey/i.test(title) ? '' : 'Journey: '}${title}, ${first === last ? `stop ${first}` : `stops ${first} to ${last}`} of ${js[0].stops.length}`;
   },
+  warm: () => [loadPanel],
   Panel,
 });

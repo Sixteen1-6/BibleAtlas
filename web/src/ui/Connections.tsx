@@ -134,7 +134,7 @@ export function Connections({ a }: { a: Atlas }) {
       {row ? <p style="font:17px/1.6 var(--font-read)">{row[0] || <span class="muted">{OMITTED}</span>}</p> : <p class="muted">{failed ? NOT_LOADED : '…'}</p>}
       {row && study && <OrigLine a={a} v={v} row={row} />}
       {/* Phones only: the reader's extras line with the themes is on the other pane. */}
-      <VerseThemesLine a={a} v={v} class="vt-phone" onOpen={() => (S.tab.value = 'themes')} />
+      {S.rootsReady.value && <VerseThemesLine a={a} v={v} class="vt-phone" onOpen={() => (S.tab.value = 'themes')} />}
       <LayersCard a={a} v={v} />
       <DevicesCard a={a} v={v} />
       {!none && <p class="muted linkfacts">

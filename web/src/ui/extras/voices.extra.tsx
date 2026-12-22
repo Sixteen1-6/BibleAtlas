@@ -13,12 +13,10 @@
 // elsewhere to read more on the verse. Opened by a link before the notice, it
 // says who wrote about the verse, with "Show what they wrote". The small index
 // loads with the reader's first move; a verse's notes (a file of about 20 KB
-// compressed) and the panel's code load as soon as its line shows to a reader
-// who has finished the commentary notice, else when the panel opens. Built by crates/atlas-cli/src/extra_voices.rs.
+// compressed) and the panel's code load just after its line shows to a reader
+// who has finished the commentary notice (warm), else when the panel opens. Built by crates/atlas-cli/src/extra_voices.rs.
 
 import type { ComponentType } from 'preact';
-import { accepted } from '../commentary/state';
-import { loadJson } from './data';
 import { readerHere } from './first-move';
 import { refName } from './kit';
 import { type PanelProps, defineExtra } from './types';
@@ -26,15 +24,6 @@ import { type Data, SOURCE, barnesOf, fullOf, kdOf, load, lutherOf, partOf, work
 import { Waiting, lazyCode, useCode } from './lazy';
 
 type PanelType = ComponentType<PanelProps<Data>>;
-
-/** Once the line shows under a verse, and the reader has finished the
- * commentary notice, fetch that verse's notes and the panel's code ahead, so
- * the panel opens without a wait. Both are kept, so this costs nothing twice. */
-function warm(d: Data, verse: number): void {
-  if (!accepted.value) return;
-  for (const file of [partOf(d, verse), fullOf(d, verse), kdOf(d, verse), barnesOf(d, verse), lutherOf(d, verse)]) if (file) loadJson(d.a, file).catch(() => {});
-  loadPanel().catch(() => {});
-}
 
 /** The panel's code, fetched the first time a reader opens it. */
 const loadPanel = lazyCode((): Promise<PanelType> => import('./voices/Panel').then((m) => m.Panel));
@@ -56,9 +45,9 @@ export default defineExtra<Data>({
   },
   note(verse, d) {
     const ws = worksOn(d, verse);
-    if (ws.length) warm(d, verse);
     return ws.length ? `Christian writers: ${writersLine(d, verse, ws)}` : null;
   },
+  warm: (verse, d) => [loadPanel, ...[partOf(d, verse), fullOf(d, verse), kdOf(d, verse), barnesOf(d, verse), lutherOf(d, verse)].filter((f) => f !== null)],
   Panel,
   commentary: true,
   closed(verse, d, a) {

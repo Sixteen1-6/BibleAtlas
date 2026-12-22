@@ -7,7 +7,7 @@ import { type Atlas, label, linkCount, linked, shortName } from '../data/atlas';
 import { passageAt, passages } from '../data/layers';
 import { forgetRead, readChapters } from '../data/reading';
 import { tourRoad } from '../data/tours';
-import { getVerse, isBookLoaded } from '../data/text';
+import { getVerse, isVerseLoaded } from '../data/text';
 import { ArcField, edgeInstances } from '../gl/arcs';
 import { BASELINE, BOOK_GAP, arcHeight, arcPath, clampView, toScreen, verseAt, verseX, type View } from '../gl/layout';
 import { atLeast } from '../depth';
@@ -322,8 +322,8 @@ export function AtlasMap({ a }: { a: Atlas }) {
       setTip({ v: hit.v, x, y, from: sel, votes: a.xVotes[hit.e] });
       window.clearTimeout(hoverTimer.current);
       const show = () => getVerse(a, hit.v).then((row) => setTip((t) => (t && t.v === hit.v && t.from === sel ? { ...t, text: row[0] } : t)));
-      if (isBookLoaded(a.verseBook[hit.v])) show();
-      else hoverTimer.current = window.setTimeout(show, 300);
+      if (isVerseLoaded(a, hit.v)) show();
+      else hoverTimer.current = window.setTimeout(show, 120);
       return;
     }
     hoverArc.current = null;
@@ -340,10 +340,9 @@ export function AtlasMap({ a }: { a: Atlas }) {
       const y = e.clientY - wrap.current!.getBoundingClientRect().top;
       setTip({ v, x, y });
       window.clearTimeout(hoverTimer.current);
-      const book = a.verseBook[v];
       const show = () => getVerse(a, v).then((row) => setTip((t) => (t && t.v === v ? { ...t, text: row[0] } : t)));
-      if (isBookLoaded(book)) show();
-      else hoverTimer.current = window.setTimeout(show, 300);
+      if (isVerseLoaded(a, v)) show();
+      else hoverTimer.current = window.setTimeout(show, 120);
     } else {
       const y = e.clientY - wrap.current!.getBoundingClientRect().top;
       setTip((t) => (t ? { ...t, x, y } : t));
