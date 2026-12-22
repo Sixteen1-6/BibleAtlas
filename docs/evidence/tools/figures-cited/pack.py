@@ -7,7 +7,7 @@ marked words that are not the BSB's, quoted words that are in no verse the note 
 import collections, difflib, glob, hashlib, html, json, os, re, sqlite3, sys, unicodedata
 C = os.environ.get('CITED_DIR', 'cited')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'figures-seen'))
-import resolve
+import resolve, parse
 import wshow as W
 H = os.environ.get('CITED_HANDOFFS', 'every')
 MAP = {l.split('\t')[1].strip(): l.split('\t')[0] for l in open(f'{C}/dl/map.tsv')}
@@ -86,11 +86,15 @@ def unquoted(n):
     F = [(k, n.get(k)) for k in ('short', 'about', 'evidence', 'limit')] + [('original note', (n.get('original') or {}).get('note')), ('figure means', fg.get('means'))]
     return [(k, q) for k, s in F if s for q in re.findall('[“"]([^”"]*)[”"]', s) if len(bare(q).split()) >= 4 and not any(' ' + bare(q) + ' ' in t for t in T)]
 
+MISS = [0, 0]
+
 def main(hn, out, size=10, src=None):
     """src: the folder that holds notes.json, when it is not the hand-off's own insert folder"""
     src = src or f'{H}/{hn}/insert'
     forms = {f['id']: f for f in json.load(open(os.path.join(os.environ.get('BIBLEATLAS_REPO', '.'), 'config/figure-forms.json')))['forms']}
-    D = json.load(open(f'{src}/notes.json')); ev = json.load(open(f'{src}/' + D['evidence']))['checked']
+    D = json.load(open(f'{src}/notes.json'))
+    for g in sorted(glob.glob(f'{H}/h*/insert/notes.json')): forms.update((f['id'], f) for f in json.load(open(g)).get('forms') or [] if f['id'] not in forms)  # forms an earlier or this hand-off brings, not yet in the app
+    ev = json.load(open(f'{src}/' + D['evidence']))['checked']
     rec = collections.defaultdict(list)
     for r in ev: rec[(r['note'], r['source'], r['on'])].append(r)
     notes = [(b, n) for b, ns in (D['files'].items() if isinstance(D['files'], dict) else D['files']) for n in ns]
@@ -113,6 +117,13 @@ def main(hn, out, size=10, src=None):
                 if '—' in n[k]: P(f'{k} em dash')
         for k in ('refs', 'lines', 'pairs', 'figure', 'sides', 'original'):
             if n.get(k): o.append(f'{k}: {json.dumps(n[k], ensure_ascii=False)}')
+        if n['form'] in ('exchange-of-accidence', 'exchange-of-parts-of-speech'):  # the form of every original word, so that a reader can check what the note says of it
+            tags = (n.get('original') or {}).get('strong') or []; o.append('words of the verse in the original, with their forms (<== the note tags this word):')
+            for v in range(v1, min(v2, v1 + 5) + 1):
+                fs, miss = parse.forms(bk['step'], c, v, (W.verse(bk, c, v) or ('', []))[1]); MISS[0] += miss; MISS[1] += len(fs)
+                for w, code, x in fs:
+                    st = W.lem['key'][w[3]]; hit = ' <==' if any(st[:5] == t[:5] for t in tags) else ''
+                    o.append(f"   {c}:{v} {w[0]} {w[1]} \"{w[2]}\" {st} | {x or code or 'form not found'}{hit}")
         for k, q in unquoted(n): P(f'{k} quotes words not in the BSB of the verses it names: {q!r}')
         fg = n.get('figure')
         if fg:
@@ -144,6 +155,7 @@ def main(hn, out, size=10, src=None):
         o.append(f'distinct interpreters cited: {k} ({", ".join(sorted(keys))})')
         if want != n['strength']: P(f"strength {n['strength']} but {k} writers")
         texts.append((n['id'], '\n'.join(o)))
+    if MISS[1]: print(f'{MISS[0]} of {MISS[1]} words without a form')
     os.makedirs(f'{out}/batches', exist_ok=True); idx = []
     for i in range(0, len(texts), size):
         p = f'{out}/batches/{i // size:02d}.txt'; open(p, 'w', encoding='utf-8').write('\n\n'.join(t for _, t in texts[i:i + size]) + '\n'); idx.append({'file': p, 'notes': [a for a, _ in texts[i:i + size]]})

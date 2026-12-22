@@ -1,6 +1,42 @@
 {
   "notes": [
     {
+      "id": "revelation-1-5-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 1:5",
+      "strength": "some interpreters",
+      "short": "“By His blood”: the Greek has the word for “in”",
+      "about": "The verse says Jesus released us from our sins by His blood. The Greek has the small word for “in” here. It can be read as a Hebrew way of speaking, where the word for “in” often means “by” as well, and names the means used: we are released by, or through, His blood.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Idiomatic Use of Prepositions",
+        "ref": "Revelation 1:5",
+        "words": "by His blood",
+        "means": "by, or through, His blood, as the means used"
+      },
+      "original": {
+        "note": "In Greek the words begin with en, a small word whose first sense is “in”; here it tells the means.",
+        "strong": [
+          "G1722"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiomatic Use of Prepositions, says such words in the New Testament follow the Hebrew idiom, where the word for “in” also frequently means “by”, of the instrument used. He gives this verse as an example, in the older wording “washed us”, with “by (or through)” His blood.",
+      "limit": "This is one writer’s account of the small word “by”. The wording “washed us” in his quotation comes from other Greek copies than the BSB’s “released us”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 1:5",
+          "at": "Idiomatic Use of Prepositions, pp. 835-836",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/835/mode/1up",
+          "quote": "Prepositions are used in the New Testament not according to the Greek idiom, but to the Hebrew ... the Hebrew ב (beth) means primarily in; but it also frequently means by (with reference to the instrument used) ... “Washed us from our sins by (or through) his own blood,”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-1-6-inflections",
       "kind": "figure",
       "form": "inflections",
@@ -322,6 +358,40 @@
       ]
     },
     {
+      "id": "revelation-2-14-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 2:14",
+      "strength": "some interpreters",
+      "short": "“Taught Balak” may be put in a Hebrew way",
+      "about": "The verse says Balaam taught Balak to set a stumbling block before Israel. The Greek words could be taken as “taught for Balak”. They can also be read as a Hebrew way of speaking that simply means Balaam taught Balak.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Revelation 2:14",
+        "words": "taught Balak",
+        "means": "that Balak himself was the one Balaam taught"
+      },
+      "original": {
+        "note": "In John’s Greek the small word before Balak’s name (tō) has the form for “to” or “for”: word for word, “taught to Balak” or “for Balak”.",
+        "strong": [
+          "G1321",
+          "G0904"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) notes that Balak's name is dative in the Greek. He reports another writer's rendering from this, that Balaam taught the Moabites for Balak, to please him, and then calls the dative here a Hebraism for the accusative.",
+      "limit": "This is one reading. On another, Balaam taught the Moabites for Balak, that is, to please him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 2:14",
+          "quote": "\"Balak\" is dative in the Greek, whence BENGEL translates, \"taught (the Moabites) for (that is, to please) Balak.\" ... The dative case is a Hebraism for the accusative case.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-2-17-type",
       "kind": "figure",
       "form": "type",
@@ -370,6 +440,52 @@
           "on": "Exodus 16:32-36",
           "quote": "it was typical of spiritual blessings in heavenly things. Christ himself is the true manna, the bread of life, of which this was a figure ... The comforts of the Spirit are hidden manna",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-2-23-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 2:23",
+      "strength": "commonly held",
+      "short": "A strong way of saying the death is certain",
+      "about": "The Son of God warns that He will strike Jezebel’s children dead. The Greek says He will kill them “with death”. This is a strong Hebrew way of speaking, which means that He will certainly destroy them.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Revelation 2:23",
+        "words": "strike her children dead",
+        "means": "He will certainly put them to death"
+      },
+      "refs": [
+        "Revelation 2:18",
+        "Revelation 2:20",
+        "Genesis 2:17"
+      ],
+      "original": {
+        "note": "In Greek the words are apoktenō en thanatō: “I will kill”, and then “with death”.",
+        "strong": [
+          "G0615",
+          "G2288"
+        ]
+      },
+      "evidence": "Albert Barnes calls it a strong Hebraistic mode of expression, meaning that He would certainly destroy them. A. R. Fausset (Jamieson, Fausset and Brown) calls it a Hebraism for slaying with most sure and awful death, and compares the warning of death in Genesis 2:17.",
+      "limit": "This note is only about how the killing is worded. It does not settle who Jezebel’s children are, or by what judgment they would die.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Revelation 2:23",
+          "quote": "And I will kill her children with death - A strong Hebraistic mode of expression, meaning that he would certainly destroy them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Revelation 2:23",
+          "quote": "Kill with death is a Hebraism for slay with most sure and awful death; so \"dying thou shalt die\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -736,6 +852,45 @@
           "on": "Revelation 5:5",
           "quote": "there is one person described in ancient prophecy as the Lion of the tribe of Juda The victorious Prince, who is, like a lion, able to tear his enemies in pieces",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-5-9-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 5:9",
+      "strength": "some interpreters",
+      "short": "“By Your blood”: the Greek has the word for “in”",
+      "about": "The new song says the Lamb purchased people for God by His blood. The Greek has the small word for “in” here. It can be read as a Hebrew way of speaking, where the word for “in” often means “by” as well, and names the means used.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Idiomatic Use of Prepositions",
+        "ref": "Revelation 5:9",
+        "words": "by Your blood",
+        "means": "by Your blood, as the means used"
+      },
+      "refs": [
+        "Revelation 5:8"
+      ],
+      "original": {
+        "note": "In Greek the words begin with en, a small word whose first sense is “in”; here it tells the means.",
+        "strong": [
+          "G1722"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiomatic Use of Prepositions, says such words in the New Testament follow the Hebrew idiom, where the word for “in” also frequently means “by”, of the instrument used. He lists this verse as an example, and says that here the King James Version properly has “by”.",
+      "limit": "This is one writer’s account of the small word “by”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 5:9",
+          "at": "Idiomatic Use of Prepositions, p. 835",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/835/mode/1up",
+          "quote": "Prepositions are used in the New Testament not according to the Greek idiom, but to the Hebrew ... the Hebrew ב (beth) means primarily in; but it also frequently means by (with reference to the instrument used) ... Rev 5:9. -Here the A.V. ... renders it properly “ by.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1151,6 +1306,136 @@
       ]
     },
     {
+      "id": "revelation-7-13-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 7:13",
+      "strength": "widely agreed",
+      "short": "The elder “answered”, though no one had asked",
+      "about": "One of the elders speaks to John. The Greek says he “answered”, though John had said nothing to him. The Bible at times uses the word this way when someone simply begins to speak. It may also mark his words as a reply to what John was thinking.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Revelation 7:13",
+        "words": "addressed me",
+        "means": "spoke to me, where the Greek has “answered”"
+      },
+      "original": {
+        "note": "In Greek the word is apekrithē, “answered”, followed by the word for “saying”.",
+        "strong": [
+          "G0611",
+          "G3004"
+        ]
+      },
+      "evidence": "Adam Clarke calls “answered” a Hebraism for spoke. Albert Barnes says the Bible often uses the word to begin a speech where nothing has been said, as if in reply to something passing through another’s mind, and that it is so used here. A. R. Fausset (Jamieson, Fausset and Brown) explains it as answering John’s thoughts, and as “spoke”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Revelation 7:13",
+          "quote": "One of the elders answered - A Hebraism for spoke.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Revelation 7:13",
+          "quote": "In the Bible, however, the word is not infrequently used in the beginning of a speech, where nothing has been said - as if it were a reply to something that might be said on the subject; or to something that is passing through the mind of another ... Thus it is used here.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Revelation 7:13",
+          "quote": "answered--namely, to my thoughts; spoke, asking the question which might have been expected to arise in John's mind from what has gone before.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-7-17-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 7:17",
+      "strength": "commonly held",
+      "short": "“Living” water, a Hebrew way of speaking",
+      "about": "The Lamb leads His people to springs of living water. “Living” can be read as a Hebrew way of speaking. On one reading, a spring is called living because it is always bubbling up and running; on another, “living” tells how excellent the springs are.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "Revelation 7:17",
+        "words": "living water",
+        "means": "On one reading, spring water, always bubbling up and running; on another, water that is excellent"
+      },
+      "original": {
+        "note": "In Greek, word for word, these are springs of waters of life: the word for life (zoe) stands where the BSB has “living”.",
+        "strong": [
+          "G2222"
+        ]
+      },
+      "evidence": "Adam Clarke says that a spring is termed living water in the Hebrew phraseology, because it is constantly boiling up and running on. E. W. Bullinger lists these fountains among special idiomatic usages of nouns and verbs, and says that the Hebrews used “living” to express the excellency of the thing it is applied to.",
+      "limit": "The two readings differ on what “living” adds. Greek copies differ here too: some have “living”, others “of life”. The note does not claim that either reading is all that the words mean.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Revelation 7:17",
+          "quote": "Living fountains of water - A spring in the Hebrew phraseology is termed living water, because constantly boiling up and running on.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 7:17",
+          "at": "Idioma, Special idiomatic usages of Nouns and Verbs, p. 830",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/830/mode/1up",
+          "quote": "“ Living ” was used by the Hebrews to express the excellency of the thing to which it is applied. ... “Living fountains.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-8-13-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 8:13",
+      "strength": "some interpreters",
+      "short": "“An eagle” is, word for word, “one eagle”",
+      "about": "John hears an eagle flying overhead and calling out three woes. Word for word it is “one eagle”. This can be read as a Hebrew way of speaking, where “one” is used instead of the ordinary word for “a certain”. Read this way, it may mean a certain eagle.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Idiomatic Use of Numerals",
+        "ref": "Revelation 8:13",
+        "words": "an eagle",
+        "means": "A certain eagle"
+      },
+      "refs": [
+        "Matthew 8:19"
+      ],
+      "original": {
+        "note": "In Greek, the word for one (heis) stands with the word for eagle, where the BSB has “an”.",
+        "strong": [
+          "G1520",
+          "G0105"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiomatic Use of Numerals, says that according to the Hebrew idiom the numeral one is used instead of the ordinary pronoun. At Matthew 8:19 he explains it as one of the scribes, or a certain particular scribe, and he lists Revelation 8:13 with it.",
+      "limit": "The word can also be read plainly as a number, a single eagle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 8:13",
+          "at": "Idioma, Idiomatic Use of Numerals, p. 836",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/836/mode/1up",
+          "quote": "According to the Hebrew idiom, the numeral εἷς (heis), one, is used instead of the ordinary pronoun ... “One scribe said to him”: i.e., one of the scribes, or a certain particular scribe. ... See also ... Rev 8:13, etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-10-8-message-acted-out",
       "kind": "figure",
       "form": "message-acted-out",
@@ -1504,6 +1789,50 @@
           "at": "Ellipsis, Where the omitted Word is contained in another Word, pp. 69-70",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/69/mode/1up",
           "quote": "ὀπίσω (opisō) is an adverb of place or time, and means back, behind, after (see Rev 1:10; Rev 12:15). It cannot, therefore, be taken in connection simply With wondered. But the following is the sense:- “And all the world wondered [and followed] after the beast.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-13-6-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 13:6",
+      "strength": "commonly held",
+      "short": "“Opened its mouth”: a set phrase for a speech",
+      "about": "The beast opens its mouth to speak blasphemies against God. “Opened its mouth” is a set phrase, and can be read as a Hebrew way of speaking. On one reading it marks a set speech or series of speeches; on another, speaking at length, or with great solemnity or freedom.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Idiomatic Phrases",
+        "ref": "Revelation 13:6",
+        "words": "opened its mouth",
+        "means": "On one reading, made a set speech or series of speeches; on another, spoke at length, or with great solemnity or freedom"
+      },
+      "original": {
+        "note": "In Greek, the words are the same, “opened its mouth”. They can be read as a Hebrew way of speaking, used here in Greek.",
+        "strong": [
+          "G0455",
+          "G4750"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls these words the usual formula in the case of a set speech, or series of speeches. E. W. Bullinger, under Idiomatic Phrases, calls opening the mouth a Hebraism, used for speaking at length or with great solemnity, liberty, or freedom, and lists this verse.",
+      "limit": "The two readings differ on what the phrase adds, and only the second calls it a Hebrew way of speaking. On either reading the beast truly speaks these blasphemies.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 13:6",
+          "quote": "opened . . . mouth--The usual formula in the case of a set speech, or series of speeches.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 13:6",
+          "at": "Idioma, Idiomatic Phrases, p. 842",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/842/mode/1up",
+          "quote": "To “ Open the Mouth ” is a Hebraism, used for speaking at length or with great solemnity, liberty, or freedom ... Rev 13:6",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -2309,6 +2638,42 @@
           "at": "Amœbæon, or Refrain, p. 344",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/344/mode/1up",
           "quote": "Here, the figure Epistrophe in the repetition of the words “no more at all” becomes the figure Amœbæon in that the words are a solemn burden or refrain in announcing the judgment on Babylon.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-18-22-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Revelation 18:22",
+      "strength": "some interpreters",
+      "short": "Perhaps a Hebrew way of saying “no craftsman”",
+      "about": "The angel says that no craftsman of any trade will be found in Babylon again. Word for word, John's Greek says that every craftsman shall not be found. This can be read as a Hebrew way of speaking: to say that everything is not means that nothing is.",
+      "figure": {
+        "name": "Idioma",
+        "part": "Idiomatic Use of Numerals",
+        "ref": "Revelation 18:22",
+        "words": "Nor will any craftsmen",
+        "means": "No craftsman"
+      },
+      "original": {
+        "note": "In John's Greek, word for word, every craftsman of every trade shall not be found in you any more. The word for every (pas) stands where the BSB has “any”, and the word for not goes with “be found”.",
+        "strong": [
+          "G3956",
+          "G3756"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiomatic Use of Numerals, says that the Hebrews would say everything is not, and that this is put instead of the ordinary Greek idiom, nothing is. He lists Revelation 18:22 among the places where the adjective every or all is so used.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 18:22",
+          "at": "Idioma, Idiomatic Use of Numerals, p. 836",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/836/mode/1up",
+          "quote": "The adjective πᾶς (pas), every or all is frequently so used ... The Hebrews would say everything is not, and this is put instead of the ordinary Greek idiom, nothing is. ... So ... Rev 18:22",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }

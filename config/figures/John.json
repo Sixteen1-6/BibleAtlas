@@ -457,6 +457,43 @@
       ]
     },
     {
+      "id": "john-1-16-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 1:16",
+      "strength": "some interpreters",
+      "short": "“Grace upon grace” can mean abundance of grace",
+      "about": "John says that from the fullness of Christ “we have all received grace upon grace.” The word for grace is said twice. This can be read as a Hebrew way of speaking, in which a word is repeated to say there is much of a thing: here, abundance of grace.",
+      "refs": [
+        "Genesis 14:10"
+      ],
+      "figure": {
+        "name": "Idioma",
+        "ref": "John 1:16",
+        "words": "grace upon grace",
+        "means": "abundance of grace"
+      },
+      "original": {
+        "note": "In John's Greek the words are, word for word, grace for grace. In Hebrew a word can be said twice to show that there is much of a thing: Genesis 14:10 says pits, pits, for many pits.",
+        "strong": [
+          "G5485",
+          "G0473"
+        ]
+      },
+      "evidence": "Albert Barnes, noting that many interpretations of the phrase have been proposed, says the meaning is probably abundance of grace: the Hebrews, in expressing the superlative, used simply to repeat the word, as pits, pits, for many pits, so grace for grace may mean much grace.",
+      "limit": "The phrase has been read in many ways, and this is one of them. The verse does not itself say that it follows a Hebrew way of speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "John 1:16",
+          "quote": "Many interpretations of this phrase have been proposed. ... The meaning is, probably, simply that we have received through him \"abundance\" of grace or favor. The Hebrews, in expressing the superlative degree of comparison, used simply to repeat the word - thus, \"pits, pits,\" meaning many pits (Hebrew in Gen 14:10 ). So here grace for grace may mean \"much\" grace",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-16-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1083,6 +1120,78 @@
           "source": "ellicott",
           "on": "John 1:51",
           "quote": "This is the first use of this formula of doubled words, which is not found in the New Testament outside St. John’s Gospel. They are always spoken by our Lord, and connected with some deeper truth, to which they direct attention.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "form": "idiom",
+      "id": "john-2-4-idiom",
+      "ref": "John 2:4",
+      "strength": "widely agreed",
+      "short": "A set question that turns a request aside",
+      "about": "Mary says the wine is gone. Jesus answers, “Woman, why does this concern us?” Word for word, John's Greek asks: what to me and to you? It was a set question, found in the Old Testament too, for turning a request aside. It can mean: what have you to do with Me in this? Or: what do we have in common?",
+      "refs": [
+        "John 2:3",
+        "John 2:7-9",
+        "2 Samuel 16:10",
+        "2 Kings 3:13"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "part": "Idiomatic Phrases",
+        "ref": "John 2:4",
+        "words": "why does this concern us?",
+        "means": "a set way of turning a request aside; here it can mean: what have you to do with Me? or: what do we have in common?"
+      },
+      "original": {
+        "note": "In John's Greek the question is only a few words long. Word for word it is: what to me and to you?",
+        "strong": [
+          "G5101",
+          "G1473",
+          "G4771"
+        ]
+      },
+      "evidence": "John Calvin gives the literal Greek, then its force: what hast thou to do with me? E. W. Bullinger gives: what have we in common, and lists it under Refusals and Denials. Adam Clarke, on Matthew 8:29, calls it a Jewish phrase of refusal, comparing this verse. H. W. Watkins (Ellicott's Commentary) sees nothing common between the two. Joseph Benson agrees with Calvin, and notes another rendering.",
+      "limit": "Some take the question more as the English here has it: the wine is no concern of His or hers. The answer need not be heard as disrespectful, and Jesus did go on to turn the water into wine.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 2:4",
+          "quote": "The Greek words (Τί ἐμοὶ καὶ σοὶ) literally mean, What to me and to thee? But the Greek phraseology is of the same import with the Latin — Quid tibi mecum? (what hast thou to do with me?) ... he will not act in this matter at his mother’s suggestion.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 2:4",
+          "at": "Idioma, Idiomatic Phrases, p. 842, and Erotesis, or Interrogating: In Refusals and Denials, p. 953",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/953/mode/1up",
+          "quote": "“What to me and to thee?” ... “What have I to do with thee?” means what is there between thee and me: i.e., what have we in common. ... Joh 2:4 ... In Refusals and Denials ... “What have I to do with thee?” (Joh 2:4 ). See under Idiom",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 8:29",
+          "quote": "What have we to do with thee, is a Jewish phrase, which often occurs in the Old Testament, signifying an abrupt refusal of some request, or a wish not to be troubled with the company or importunity of others. ... Compare Jdg 11:12 ; Sa2 16:10 ; Kg2 9:18 ; Ezr 4:3 ; Joh 2:4 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 2:4",
+          "quote": "the second part of the sentence declares beyond all doubt that the two regarded His life-work from stand-points so different that there is nothing common between them. It is literally, What is that to me and to thee? The parallels for the form of the question are Jos 22:24 ; Jdg 11:12 ; 2Sa 16:10 ; 1Ki 17:18 ; 2Ki 3:13",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 2:4",
+          "quote": "What have I to do with thee? Or rather, What hast thou to do with me? namely, to direct me when and how my miracles are to be wrought. The original expression, τι εμοι και σοι, is rendered by some, What is this to me and thee? namely, that they want wine: What concern is it of ours? ... our Lord's answer to his mother was not in the least disrespectful",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -2142,6 +2251,75 @@
       "limit": "The writers do not put it quite alike: one says the man who rejects the Son shall never have life; the other says he shall not see it while he disobeys."
     },
     {
+      "id": "john-4-10-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 4:10",
+      "strength": "widely agreed",
+      "short": "“Living water” meant spring or running water",
+      "about": "Jesus tells the woman He would have given her “living water.” In everyday speech these words meant water fresh from a spring or a running stream, not water standing in a pool or cistern. So the woman can take Him to mean a spring, while He means a gift of His own.",
+      "refs": [
+        "Genesis 26:19",
+        "Leviticus 14:5"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "John 4:10",
+        "words": "living water",
+        "means": "in everyday speech, fresh water from a spring or a running stream, not water standing still"
+      },
+      "original": {
+        "note": "In John's Greek the words are hudōr zōn, water that is living. The Hebrew wording is the same in Genesis 26:19, where a well holds “fresh water.”",
+        "strong": [
+          "G5204",
+          "G2198"
+        ]
+      },
+      "evidence": "Adam Clarke: a common expression for spring water, not stagnant water. Albert Barnes: the Jews used it of springs, fountains or running streams. Joseph Benson: in the language of Judea, often only springing or running water. H. W. Watkins (Ellicott's Commentary): she thinks of spring water, as in the Hebrew. E. W. Bullinger, under Idiom: the Hebrews used “living” for the excellency of a thing.",
+      "limit": "On another reading “living” is a Hebrew way of saying how excellent a thing is. The note is about the phrase itself; what Jesus pictures by it is a further question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 4:10",
+          "quote": "Living water - By this expression, which was common to the inhabitants both of the east and of the west, is always meant spring water, in opposition to dead, stagnant water contained in ponds, pools, tanks, or cisterns; and what our Lord means by it is evidently the Holy Spirit",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 4:10",
+          "quote": "The Jews used the expression \"living water\" to denote springs, fountains, or running streams, in opposition to dead and stagnant water.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 4:10-12",
+          "quote": "The phrase, living water, frequently signifying, in the language of Judea, only springing water, or running water, in opposition to that which stagnates, the woman mistook his meaning",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 4:11",
+          "quote": "She thinks of spring water, as in Gen 26:19, and Lev 14:5, where the Hebrew is “living water.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 4:10-11",
+          "at": "Idioma; or, Idiom: Special idiomatic usages of Nouns and Verbs, p. 830",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/830/mode/1up",
+          "quote": "“ Living ” was used by the Hebrews to express the excellency of the thing to which it is applied. ... “Living water.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-4-10-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -2647,6 +2825,50 @@
           "source": "jfb",
           "on": "John 5:21",
           "quote": "so the Son quickeneth them--that is, raiseth up and quickeneth. whom he will--not only doing the same divine act, but doing it as the result of His own will, even as the Father does it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-5-22-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 5:22",
+      "strength": "commonly held",
+      "short": "“Judgment” here can stand for the right to rule",
+      "about": "The Father “has assigned all judgment to the Son.” The word can be taken here to reach wider than passing sentence. On one reading it stands, in the Hebrew way, for authority and power. The verse then says that the Father governs the world through His Son.",
+      "refs": [
+        "John 5:27",
+        "Matthew 28:18"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "ref": "John 5:22",
+        "words": "judgment",
+        "means": "authority and power to govern"
+      },
+      "original": {
+        "note": "In John's Greek the word is krisis, judgment. On this reading John uses it as Hebrew does, where the word for judgment can also mean authority and power.",
+        "strong": [
+          "G2920"
+        ]
+      },
+      "evidence": "John Calvin: by the idiom of the Hebrew language John uses the word judgment for authority and power, and the Father governs the world in the person of the Son. David Brown (Jamieson, Fausset and Brown): judgment in its most comprehensive sense, or as we should say, all administration.",
+      "limit": "Only one of these two readings calls it a Hebrew way of speaking. Others take the verse of Christ's judging of all people when they are raised. The note does not say that the Father has stopped ruling: He rules through His Son.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 5:22",
+          "quote": "the Father governs the world in the person of the Son, and exercises dominion by his hand; for the Evangelist employs the word judgment, agreeably to the idiom of the Hebrew language, as denoting authority and power ... the Father hath given to the Son a kingdom, that he may govern heaven and earth according to his pleasure.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 5:22",
+          "quote": "all judgment--judgment in its most comprehensive sense, or as we should say, all administration.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -3178,6 +3400,67 @@
           "quote": "And yet he invites them to eat, when he says that he has come, that any man may eat; for this mode of expression has the same meaning as if he said, that he is ready to give himself to all, provided that they are only willing to believe.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-6-51-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 6:51",
+      "strength": "widely agreed",
+      "short": "“Eats of this bread” can mean to believe in Christ",
+      "about": "Jesus says that if anyone “eats of this bread,” he will live forever. The eating can be read as receiving Christ by faith. On one reading this follows a Hebrew way of speaking, in which receiving and understanding what is taught is called eating.",
+      "refs": [
+        "Jeremiah 15:16",
+        "John 6:35"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "John 6:51",
+        "words": "eats of this bread",
+        "means": "on this reading, receives Christ by faith"
+      },
+      "original": {
+        "note": "In John's Greek the word is phagein, to eat. In Hebrew, eating can also be said of taking in God's words, as Jeremiah says: “Your words were found, and I ate them.”",
+        "strong": [
+          "G5315"
+        ]
+      },
+      "evidence": "E. W. Bullinger: the Hebrews used eating for the mind's receiving and applying of teaching, and here it is feeding on Christ in our hearts by faith. John Calvin: whenever Jesus uses the word eat, He exhorts us to faith. Joseph Benson: to eat, in the rest of this discourse, is to believe. H. W. Watkins (Ellicott's Commentary): they eat by coming to Him and believing on Him.",
+      "limit": "Only one of these readings calls it a Hebrew way of speaking. Christians differ on whether Jesus' words here also point to the Lord's Supper, and this note does not settle that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 6:51",
+          "at": "Idioma; or, Idiom: Special idiomatic usages of Nouns and Verbs, p. 826",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/826/mode/1up",
+          "quote": "As the Hebrews used the nouns meat and drink of knowledge ... so they naturally used the verbs eating and drinking to denote the operation of the mind in receiving, understanding, and applying doctrine or instruction ... “I am the living bread ... if any man eat of this bread, he shall live for ever”: i.e., ... the new life is nourished by feeding upon Christ in our hearts by faith.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 6:51",
+          "quote": "If any man eat of this bread. Whenever he uses the word eat, he exhorts us to faith, which alone enables us to enjoy this bread, so as to derive life from it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 6:51",
+          "quote": "in calling himself the bread of life, he always joined believing on him as necessary to men's living by him. Wherefore to eat, in the remaining part of this discourse, is to believe. See Macknight.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 6:51",
+          "quote": "He is the bread containing life in Himself, coming by His own will and act from heaven, living among men, imparting life to those who eat by coming to and believing on Him",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3855,6 +4138,101 @@
       ]
     },
     {
+      "id": "john-7-52-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 7:52",
+      "strength": "widely agreed",
+      "short": "Two commands that mean: search, and you will see",
+      "about": "The leaders tell Nicodemus, “Look into it, and you will see.” In John's Greek both parts are commands: search, and see. The second is said for what will follow if he does the first. They are sure that a search would prove them right about Galilee.",
+      "refs": [
+        "2 Kings 14:25"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "part": "Two imperatives united",
+        "ref": "John 7:52",
+        "words": "Look into it, and you will see",
+        "means": "if you search, you will see"
+      },
+      "original": {
+        "note": "In John's Greek there are two commands joined by “and”: eraunēson, search, and ide, see. The second stands where English would say what is going to happen.",
+        "strong": [
+          "G2045",
+          "G1492"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts it under two imperatives united, where the first gives a condition and the second becomes a future: search and thou wilt see. J. A. Bengel explains the words “and see” as meaning that you will see most easily. Adam Clarke words it likewise: examine the Scriptures, search the public registers, and thou wilt see.",
+      "limit": "The note is about the phrase, not about whether the leaders were right. The prophet Jonah came from Gath-hepher, a town in Galilee.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 7:52",
+          "at": "Idioma; or, Idiom: Idiomatic usages of Verbs, pp. 824-825",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/824/mode/1up",
+          "quote": "Two imperatives are sometimes united, so that the first expresses a condition or limitation in regard to the second; by which the latter becomes a future ... “Search and look”: i.e., search and thou wilt see.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "John 7:52",
+          "quote": "and see, i.e. you will see most easily. They appeal to experience, which however was not universal.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/john/7.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "John 7:52",
+          "quote": "Search, and look - Examine the Scriptures, search the public registers, and thou wilt see that out of Galilee there ariseth no prophet.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-8-12-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 8:12",
+      "strength": "commonly held",
+      "short": "“The light of life” as the light that gives life",
+      "about": "Jesus promises that whoever follows Him “will have the light of life.” The phrase can be read as the light that gives life. On one reading this is a Hebrew way of speaking, which joins two naming words, light and life, where English might use a describing word: life-giving light.",
+      "figure": {
+        "name": "Idiom",
+        "ref": "John 8:12",
+        "words": "the light of life",
+        "means": "the life-giving light, the light that brings life"
+      },
+      "original": {
+        "note": "In John's Greek the phrase joins two naming words, phōs, light, and zōē, life: word for word, the light of the life. On this reading “of life” tells what the light does, as the Hebrew way of speaking can.",
+        "strong": [
+          "G5457",
+          "G2222"
+        ]
+      },
+      "evidence": "John Calvin says that “of life” is put, by the Hebrew idiom, in place of an adjective, to show the effect: as if He had said, the life-giving light. Adam Clarke explains it as such a light as brings and supports life, and says that Jesus' light brings life with it.",
+      "limit": "Only one of these two readings calls it a Hebrew way of speaking. Others take it as the light that belongs to the new and eternal life, which the follower of Christ has within him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 8:12",
+          "quote": "The genitive of life, in accordance with the Hebrew idiom, is employed, instead of the adjective, to denote the effect; as if he had said, the life-giving light",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "John 8:12",
+          "quote": "He shall have the light of life - such a light as brings and supports life. ... His light brings life with it, and they who walk in his light live in his life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-8-12-metaphor",
       "kind": "figure",
       "form": "metaphor",
@@ -3938,6 +4316,67 @@
         }
       ],
       "limit": "This fuller wording is one reading. The BSB leaves the sentence as it stands."
+    },
+    {
+      "id": "john-8-34-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 8:34",
+      "strength": "widely agreed",
+      "short": "“Who sins” can mean one who chooses or lives in sin",
+      "about": "Jesus says that everyone “who sins” is a slave to sin. In John's Greek this is put as doing sin. This way of speaking can be read as more than a single wrong act: it is sinning by choice, or going on in sin as a way of life. Such a person is not free, but has sin for a master.",
+      "refs": [
+        "1 John 3:9"
+      ],
+      "figure": {
+        "name": "Idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "John 8:34",
+        "words": "who sins",
+        "means": "who sins willingly, or lives on in sin"
+      },
+      "original": {
+        "note": "In John's Greek the words are poiōn tēn hamartian, doing the sin. The form of the word for doing can show a thing that goes on, not one act alone.",
+        "strong": [
+          "G4160",
+          "G0266"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists doing sin under Idiom: it means to sin wilfully and willingly. Matthew Henry: he that makes choice of sin, for not every one that sins is a servant of sin. H. W. Watkins (Ellicott's Commentary): not simply single sins, but the state of a life which is sinful. David Brown (Jamieson, Fausset and Brown): one who lives in the commission of sin.",
+      "limit": "Two of these readings stress the will that chooses sin, and two the life that goes on in it. Others hear in the verse the state of all people by nature, until Christ sets them free. The note does not make any single sin a light thing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 8:34",
+          "at": "Idioma; or, Idiom: Special idiomatic usages of Nouns and Verbs, p. 828",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/828/mode/1up",
+          "quote": "“ To do (i.e., commit) sin ” means to sin wilfully and willingly. 1Jn 3:9. See 1:8, 10; 5:18. Joh 8:34.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 8:31-37",
+          "quote": "him that commits sin, pas ho poion hamartian—every one that makes sin. ... yet every one that sins is not a servant of sin, for then God would have no servants; but he that makes sin, that makes choice of sin, prefers the way of wickedness before the way of holiness",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 8:34",
+          "quote": "The Greek word is a present participle, expressing the continuance of the deeds of sin. It means, not simply the committing individual sins, from which no man is free, but the state of the life which is sinful",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "John 8:34",
+          "quote": "Whosoever committeth sin--that is, liveth in the commission of it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "john-8-47-antimetabole",
@@ -4129,6 +4568,49 @@
       ]
     },
     {
+      "id": "john-9-27-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 9:27",
+      "strength": "commonly held",
+      "short": "“You did not listen” can mean “did not believe”",
+      "about": "The man who was healed tells the leaders, “I already told you, and you did not listen.” Here hearing can stand for believing: they did not believe what he told them. When he asks why they want “to hear it again,” the word has its ordinary sense.",
+      "figure": {
+        "name": "Idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "John 9:27",
+        "words": "you did not listen",
+        "means": "you did not believe"
+      },
+      "original": {
+        "note": "In John's Greek the same word, akouō, to hear, stands in both places: they did not hear, and they want to hear again. On this reading only the first means believing.",
+        "strong": [
+          "G0191"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Idiom: the first “hear” means believe and is used idiomatically, while in the latter clause the word has its ordinary sense. Joseph Benson explains the man's first words in the same way: did not hear, that is, believe.",
+      "limit": "Only one of these two readings calls it a special way of using the word. Others give it the same sense in both places, and some take the man's first words as a question, asking whether they did not hear him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 9:27",
+          "at": "Idioma; or, Idiom: Special idiomatic usages of Nouns and Verbs, pp. 829-830",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/829/mode/1up",
+          "quote": "“I have told you already, and ye did not hear (i.e., believe). Why again do ye desire to hear?” In the latter clause it is used in its ordinary sense; in the former idiomatically.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 9:27",
+          "quote": "I have told you already, and you did not hear That is, believe; wherefore would ye hear it again?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-9-27-irony",
       "kind": "figure",
       "form": "irony",
@@ -4208,6 +4690,53 @@
           "source": "ellicott",
           "on": "John 9:39",
           "quote": "The force of these words lies in the fact that the phrases, “they which see not” and “they which see,” are to be interpreted as from their own point of view — “That they which think they see not might really see; and that they which think they see might really be made blind.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-10-1-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 10:1",
+      "strength": "widely agreed",
+      "short": "“Truly, truly” marks a truth of great weight",
+      "about": "Jesus opens this teaching with “Truly, truly.” The doubled word does more than say that His words are true. It is a solemn way of speaking that tells the hearers that what comes next is both certain and of great importance.",
+      "figure": {
+        "name": "Idiom",
+        "ref": "John 10:1",
+        "words": "Truly, truly",
+        "means": "what follows is certain and of great importance"
+      },
+      "original": {
+        "note": "In John's Greek the words are amēn, amēn, which say: it is true, it is true. This can be taken as a Hebrew way of speaking, kept in the Greek, for a most important truth.",
+        "strong": [
+          "G0281"
+        ]
+      },
+      "evidence": "Adam Clarke calls the doubled Amen a Hebraism for a most important and interesting truth, of the utmost concern to mankind. Matthew Henry: this vehement asseveration shows the certainty and weight of what He said. Joseph Benson: He begins so to show not only the certain truth, but the deep importance of what He uttered.",
+      "limit": "Only one of these readings calls it a Hebrew way of speaking. The others say what the solemn words show: that what Jesus says is certain and weighty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 10:1",
+          "quote": "Verily, verily! - Amen, amen! - it is true, it is true! - a Hebraism for, This is a most important and interesting truth; a truth of the utmost concern to mankind.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 10:1-18",
+          "quote": "The preface to this discourse is solemn: Verily, verily, I say unto you,—Amen, amen. This vehement asseveration intimates the certainty and weight of what he said",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 10:1",
+          "quote": "He introduces his discourse with, Verily, verily, I say unto you To show, not only the certain truth, but the deep importance of what he uttered.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -4450,6 +4979,42 @@
           "on": "John 10:22-38",
           "quote": "none (neither man nor devil) is able to pluck them out of the Father's hand, not able to deprive them of the grace they have, nor to hinder them from the glory that is designed them; not able to put them out of God's protection, nor get them into their own power.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-10-32-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 10:32",
+      "strength": "some interpreters",
+      "short": "“Shown” can mean really done, generously given",
+      "about": "Jesus says He has shown the people many good works. This can be read as a Hebrew way of speaking, in which to show good things is to do them really and give them generously, as where Psalm 4:6 asks, “Who can show us the good?” On this reading, Jesus had truly done these works and given generously.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "John 10:32",
+        "words": "shown",
+        "means": "really done, and good things generously given"
+      },
+      "refs": [
+        "Psalm 4:6"
+      ],
+      "original": {
+        "note": "In John's Greek the verb is deiknuō, “to show”. Word for word, Jesus says that He showed them many good works.",
+        "strong": [
+          "G1166"
+        ]
+      },
+      "evidence": "Adam Clarke calls showing good works or good things a Hebraism, which signifies to do them really and to give good things liberally. He compares the question in Psalm 4:6, which he explains as asking who shall give us good things.",
+      "limit": "This is one reading. The word can also be taken in its plain sense: Jesus let the people see these works.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 10:32",
+          "quote": "To show good works or good things is a Hebraism, which signifies to do them really, to give good things liberally. The phrase is similar to the following: Who will Show us any good? Psa 4:6 ; i.e. who shall give us good things.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5128,6 +5693,39 @@
       ]
     },
     {
+      "id": "john-12-34-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 12:34",
+      "strength": "some interpreters",
+      "short": "“Will remain” is, word for word, “remains”",
+      "about": "The crowd says that the Christ will remain forever. In John's Greek they say that He “remains” forever. On one reading this follows a Hebrew way of speaking, which can tell of something still to come as if it were so now.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "John 12:34",
+        "words": "will remain",
+        "means": "will remain in the time to come, though the Greek word is “remains”"
+      },
+      "original": {
+        "note": "In John's Greek the verb is menō, here “remains”: word for word, the Christ remains forever.",
+        "strong": [
+          "G3306"
+        ]
+      },
+      "evidence": "John Calvin says that the present tense, remaineth, is used here in keeping with the Hebrew idiom, instead of the future tense, will remain.",
+      "limit": "This is one reading. The Greek word can also be taken plainly, just as it stands: the Christ remains forever.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 12:34",
+          "quote": "the present tense — remaineth — -is used, agreeably to the Hebrew idiom, instead of the future tense, will remain",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-12-34-question",
       "kind": "figure",
       "form": "question",
@@ -5235,6 +5833,44 @@
           "on": "John 12:38",
           "quote": "to express the power of the Lord, and here refers especially to the power of the Lord manifested in the whole life of Christ. The signs which were revelations of this power are, of course, prominent in the thought",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-12-38-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 12:38",
+      "strength": "some interpreters",
+      "short": "“Our message” is, word for word, “our hearing”",
+      "about": "John quotes Isaiah asking who has believed “our message”. In John's Greek the word is “hearing”: word for word, who has believed our hearing. The word can be used not only of the act of hearing but of what is heard, and here it can be read as the report itself.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special usages of Nouns and Verbs",
+        "ref": "John 12:38",
+        "words": "message",
+        "means": "what is heard, that is, the report"
+      },
+      "refs": [
+        "Isaiah 53:1"
+      ],
+      "original": {
+        "note": "In John's Greek the word is akoē, “hearing”, which can also be used of what is heard.",
+        "strong": [
+          "G0189"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiom, says that hearing is used not merely of the act of hearing but of what is heard: a narration, report or fame. He gives this verse as an example, and explains our hearing there as our report.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 12:38",
+          "at": "Idioma: special idiomatic usages of Nouns and Verbs, “Hearing”, pp. 829-830",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/829/mode/1up",
+          "quote": "“ Hearing ” ἀκοή (akoee) is used, not merely of the act of hearing, but of what is heard: a narration, report, fame. ... Joh 12:38. -“Who hath believed our hearing?” (i.e., our report).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6318,6 +6954,45 @@
       ]
     },
     {
+      "id": "john-16-5-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 16:5",
+      "strength": "some interpreters",
+      "short": "“None of you asks”: on one reading, none knows",
+      "about": "Jesus says that none of them asks where He is going, though Peter had asked this in John 13:36. On one reading, “asks” stands here for what asking leads to: none of them knew, or had found out, where He was going.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Active Verbs for the effect of the action",
+        "ref": "John 16:5",
+        "words": "asks",
+        "means": "knows, or has discovered"
+      },
+      "refs": [
+        "John 13:36"
+      ],
+      "original": {
+        "note": "In John's Greek the verb is erōtaō, “to ask”: word for word, none of you is asking Me.",
+        "strong": [
+          "G2065"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiom, lists this verse where active verbs are used to denote the effect of the action expressed. He explains the words as none of you knows or has discovered, since Peter had already asked that question in John 13:36, and says that word for word none is enquiring.",
+      "limit": "This is one reading. The words can also be taken plainly: at that moment none of them was asking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 16:5",
+          "at": "Idioma: “Active Verbs are sometimes used to denote the effect of the action expressed”, p. 822",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/822/mode/1up",
+          "quote": "“None of you asketh me whither goest thou”: i.e., none of you knoweth or hath discovered; for Peter had asked that question in 13:36. Lit., None is enquiring.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-16-22-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -6463,6 +7138,67 @@
           "quote": "The only true God - The way to attain this eternal life is to acknowledge, worship, and obey, the one only true God, and to accept as teacher, sacrifice, and Savior, the Lord Jesus, the one and only true Messiah.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-17-12-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 17:12",
+      "strength": "widely agreed",
+      "short": "“Son of destruction”: a man marked by destruction",
+      "about": "Jesus says that not one has been lost except “the son of destruction”, that is, Judas. In the Hebrew way of speaking, “son of” a thing marks a person by that thing. On one reading he is a man ruined or given over to destruction; on another, the words name his own nature or character.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special usages of Nouns and Verbs",
+        "ref": "John 17:12",
+        "words": "son of destruction",
+        "means": "a man lost, ruined or given over to destruction; or, on another reading, one whose nature or character is marked by it"
+      },
+      "refs": [
+        "2 Thessalonians 2:3"
+      ],
+      "original": {
+        "note": "In John's Greek the words are huios, “son”, and apōleia, “destruction”, joined after a Hebrew way of speaking. The same words stand in 2 Thessalonians 2:3.",
+        "strong": [
+          "G5207",
+          "G0684"
+        ]
+      },
+      "evidence": "John Calvin says the Hebrew idiom denotes a man who is ruined, or devoted to destruction. E. W. Bullinger, under Idiom, says one lost in a very emphatic and terrible sense. H. W. Watkins (Ellicott's Commentary) calls it a well-known Hebrew idiom for one in whose nature that quality is found. Albert Barnes says the Hebrews gave the term son to those of the character named, here a destroyer.",
+      "limit": "The readings differ on whether the words point to his end or to his character. The note does not say how he came to be lost, on which Christians differ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 17:12",
+          "quote": "for the son of perdition, according to the Hebrew idiom, denotes a man who is ruined, or devoted to destruction.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 17:12",
+          "at": "Idioma: special idiomatic usages of Nouns and Verbs, “son”, pp. 832-833",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/832/mode/1up",
+          "quote": "This idiom means that the persons thus spoken of belong very emphatically to that which they are thus said to be “sons of.” ... “The son of perdition” (2Th 2:3. Joh 17:12) is one who is lost in a very emphatic and terrible sense.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 17:12",
+          "quote": "The term, “son of perdition,” is a well-known Hebrew idiom, by which the lack of qualitative adjectives is supplied by the use of the abstract substantives, which express that quality. ... A “son of perdition” is one in whose nature there is the quality expressed by “perdition.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 17:12",
+          "quote": "The term son was given by the Hebrews to those who possessed the character described by the word or name following. ... Thus Judas is called a son of perdition because he had the character of a destroyer.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7090,6 +7826,49 @@
           "quote": "The lifeless body of her Lord, she calls her Lord, putting the part for the whole; just as we confess that Jesus Christ the Son of God was buried, when only His flesh was buried.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-20-17-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "John 20:17",
+      "strength": "commonly held",
+      "short": "“Do not cling to Me” can mean do not detain Me",
+      "about": "Jesus tells Mary not to cling to Him. The Greek word can mean to touch, and here it can be read as standing for keeping someone back. Read this way, He is asking her not to detain Him now, but to go and tell His brothers that He is ascending.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "Special idiomatic usages of Nouns and Verbs",
+        "ref": "John 20:17",
+        "words": "cling to",
+        "means": "on one reading, detain Him, or keep Him back"
+      },
+      "original": {
+        "note": "In John's Greek the verb is haptō, which can mean to touch, to lay hold of or to cling to.",
+        "strong": [
+          "G0681"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Idiom, says that to touch is also used for detention, or for diverting from any purpose, and gives this verse. Joseph Benson offers the sense of not detaining Jesus now. He quotes the remark that the Greek word, here rendered to touch, denotes also to lay hold on and to cleave to, and gives the plain sense as not detaining Him at present.",
+      "limit": "This is one reading. The word can also be taken simply as touching, embracing or clinging to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 20:17",
+          "at": "Idioma: special idiomatic usages of Nouns and Verbs, “To touch”, p. 827",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/827/mode/1up",
+          "quote": "“ To touch ” for to hurt or to do any harm to. ... Also, for detention, or for diverting from any purpose. Joh 20:17.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 20:17",
+          "quote": "Or, Do not detain me now, or waste time in embracing me; ... “The word απτεσθαι, (says Dr. Campbell, here rendered to touch, ) in the use of the LXX., denotes also to lay hold on , and to cleave to , as in Job 31:7 ; Eze 41:6 , and other places.” The sense here plainly is, “Do not detain me at present. The time is precious.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
