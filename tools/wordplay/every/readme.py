@@ -30,9 +30,13 @@ for p in dict.fromkeys([NUM] + parts):
         aside += load(f)
 read = total - len(aside)
 # a set-aside entry of the later first passes says why: lost (the BSB put the figure into plain words) or passing (the writer only names the verse)
-passing = sum(x.get('verdict') == 'passing' for x in aside)
-why = f"{len(aside)} of the {total} candidates were set aside" + (' because the BSB has already put the figure into plain words' if not passing else
-      f": {len(aside) - passing} because the BSB has already put the figure into plain words, {passing} because the writer only names the verse while explaining another")
+K = C(x.get('verdict') or 'lost' for x in aside)
+WHY = [('lost', 'because the BSB has already put the figure into plain words'), ('passing', 'because the writer only names the verse while explaining another'),
+       ('joined', 'because the remark belongs to a verse that another candidate already stands on, so the two were joined')]
+unknown = set(K) - {k for k, _ in WHY}
+assert not unknown, unknown
+parts_why = [f'{K[k]} {w}' for k, w in WHY if K[k]]
+why = f"{len(aside)} of the {total} candidates were set aside" + (' ' + WHY[0][1] if set(K) <= {'lost'} else ': ' + ', '.join(parts_why))
 # drafted against kept, from the batches that went in
 drafted = kept = same = 0
 body = lambda n: json.dumps({k: n.get(k) for k in ('short', 'about', 'figure', 'sides', 'lines', 'refs', 'evidence', 'limit', 'strength')} |
@@ -74,7 +78,7 @@ For the Layers thread, which owns `config/figures/` and `config/figure-forms.jso
 2. A writer for each batch of 8 read the other {read} against the BSB verse, checked the quote, looked for more writers, and drafted {drafted} notes. The rest were dropped with a reason: the figure is not in the BSB's words, the writer names the verse only in passing, or a live note already says it.
 3. A skeptic for each batch re-read every quote in its source, every claim against the quotes, the BSB words in the `figure` field and the strength against the writer count: {kept} kept ({kept - same} corrected, {same} unchanged), {drafted - kept} dropped.
 4. The third reader was skipped, as for the hand-offs before, because Layers re-reads every note before merging.
-5. Assembly (`assemble_every.py`): {tot('dropped_cites')} cites dropped, {tot('held')} notes held, {tot('needs_writer')} left without a writer, {tot('duplicates')} duplicates of live notes skipped, {tot('renamed')} renamed because the id was taken{od}. Details are in `report.json`.
+5. Assembly (`assemble_every.py`): {tot('dropped_cites')} cites dropped, {tot('held')} notes held, {tot('needs_writer')} left without a writer, {tot('duplicates')} duplicates of a live or earlier note skipped, {tot('renamed')} renamed because the id was taken{od}. Details are in `report.json`.
 
 ## Results
 

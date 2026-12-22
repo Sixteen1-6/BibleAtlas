@@ -30,12 +30,22 @@ def bsb(ref):
     return ' '.join(fc.verse_text(i) for i in range(a, min(b, a + 3) + 1))
 
 
+def what():
+    """the plain meaning of every form, on the branch or staged by Layers, for first looks over new forms"""
+    d = {}
+    for p in (f'{W}/../resume/ready-all.json', f'{W}/../lwe/config/figure-forms.json'):
+        for f in json.load(open(p))['forms']:
+            d[f['id']] = f"{f['label']} ({f['term']}): {f['about']}"
+    return d
+
+
 def items(nn, frm=0, off=0):
     out = []
+    wh = what()
     for b in json.load(open(f'{HERE}/h{nn}/batches.json'))[frm:]:
         for c in b['cands']:
             bl = c.get('bullinger') or []
-            out.append({'n': c['n'] + off, 'ref': c['ref'], 'form': c['form'], 'bsb': bsb(c['ref']),
+            out.append({'n': c['n'] + off, 'ref': c['ref'], 'form': c['form'], 'what': wh.get(c['form'], c.get('figure', '')), 'bsb': bsb(c['ref']),
                         'lead': ' | '.join(x.get('lead', '') for x in bl)[:300],
                         'words': ' | '.join(x.get('words', '') for x in bl)[:600],
                         'others': [q.get('quote', '')[:600 if not bl else 200] for q in c.get('quotes', [])][:3 if not bl else 2]})

@@ -34,7 +34,7 @@ def meets(a, b):
 
 def live():
     figs = []
-    d = f'{LW}/config/figures'
+    d = f"{os.environ.get('LIVE_REPO', LW)}/config/figures"  # the notes a candidate is compared with
     for f in sorted(os.listdir(d)):
         for n in json.load(open(f'{d}/{f}'))['notes']:
             figs.append((parse(n['ref']), n['id'], n['form']))
