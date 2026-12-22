@@ -76,6 +76,40 @@
       ]
     },
     {
+      "id": "2-kings-2-2-apparent-refusal",
+      "kind": "figure",
+      "form": "apparent-refusal",
+      "ref": "2 Kings 2:2-6",
+      "strength": "commonly held",
+      "short": "“Please stay here”: a request that may be a test",
+      "about": "Three times Elijah asks Elisha to stay behind, as if refusing his company, and three times Elisha will not leave him. The refusal may be only in appearance. It can be read as a test of whether Elisha would stay with his master to the last, and it brought out how faithful he was.",
+      "figure": {
+        "name": "Accismus, or apparent refusal",
+        "ref": "2 Kings 2:4",
+        "words": "Please stay here",
+        "means": "a request that seems to refuse Elisha's company, but may be meant to try whether he would stay with Elijah to the last"
+      },
+      "evidence": "Matthew Henry says Elijah seemed to want to shake Elisha off, but that it was rather to try him and make his constancy the more commendable. Joseph Benson says Elijah seems to have said this only to try whether Elisha would accompany him to the last and be the witness of his being taken up, and that Elisha showed great fidelity by not leaving him.",
+      "limit": "The only reason Elijah gives is that the LORD is sending him on; the passage does not call it a test. Others think he meant what he asked: out of humility, he did not wish to seem to glory in the honour God had planned for him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "2 Kings 2:2-6",
+          "quote": "Elijah seemed desirous to shake him off, would have had him stay behind at Gilgal, at Bethel, at Jericho ... Some think out of humility; he knew what glory God designed for him, but would not seem to glory in it ... or rather it was to try him, and make his constant adherence to him the more commendable, like Naomi's persuading Ruth to go back.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "2 Kings 2:4",
+          "quote": "Elijah seems to have said this only with a view to try Elisha, whether he would accompany him to the last, and be the witness of his translation. And Elisha certainly, by not leaving him, testified, both great fidelity to his master, and great faith",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-2-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1462,6 +1496,57 @@
       ]
     },
     {
+      "id": "2-kings-9-11-mocking",
+      "kind": "figure",
+      "form": "mocking",
+      "ref": "2 Kings 9:11",
+      "strength": "widely agreed",
+      "short": "The officers jeer at the young prophet as mad",
+      "about": "Elisha’s young prophet has just anointed Jehu king in the LORD’s name. The officers call him a madman. It is a jeer: they scorn a man of God, and speech given by God’s Spirit, as raving. The mockery is theirs; the message he brought was the LORD’s own (9:6).",
+      "figure": {
+        "name": "Chleuasmos, or mocking",
+        "ref": "2 Kings 9:11",
+        "words": "this madman",
+        "means": "a jeer at the young prophet, as if a man who speaks for God were out of his mind"
+      },
+      "refs": [
+        "2 Kings 9:6",
+        "Hosea 9:7"
+      ],
+      "original": {
+        "note": "In Hebrew the word is meshugga, “mad”, the same word used in Hosea 9:7, where the inspired man is called insane.",
+        "strong": [
+          "H7696"
+        ]
+      },
+      "evidence": "C. F. Keil says the officers called the prophet a madman in derision, thinking of the prophets’ inspired speech. Matthew Henry tells with what contempt the captains speak of him, as men who thought prophets fools and spiritual men mad. Adam Clarke sees irreligious officers who scoff at holy men.",
+      "limit": "The word can also be read as a remark on the young man’s wild manner and great haste.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 9:11",
+          "quote": "They called the prophet משׁגּע, a madman, in derision, with reference to the ecstatic utterances of the prophets when in a state of holy inspiration.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 9:11",
+          "quote": "With what contempt the captains speak of the young prophet ... Wherefore came this mad fellow to thee? ... for these things they thought the prophets were fools and the spiritual men were mad ... Those that have no religion commonly speak with disdain of those that are religious, and look upon them as mad.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "2 Kings 9:11",
+          "quote": "Was it because he was a holy man of God that he was reputed by a club of irreligious officers to be a madman? In vain do such pretend that they fight for religion, and are the guardians of the public welfare and morals, if they persecute religion and scoff at holy men.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-9-26-judgment-matches-the-deed",
       "kind": "figure",
       "form": "judgment-matches-the-deed",
@@ -2467,6 +2552,50 @@
         }
       ],
       "limit": "The word can also be taken as it stands, telling what was done to the reed: it has been crushed."
+    },
+    {
+      "id": "2-kings-18-23-mocking",
+      "kind": "figure",
+      "form": "mocking",
+      "ref": "2 Kings 18:23",
+      "strength": "widely agreed",
+      "short": "A sneer: horses for Hezekiah, but no one to ride",
+      "about": "The Rabshakeh, speaking for the king of Assyria, offers Hezekiah two thousand horses if he can find riders for them. The offer is a taunt: even with the horses given to him, he means, Hezekiah could not find the men to ride them, so he cannot hope to stand against Assyria.",
+      "figure": {
+        "name": "Chleuasmos, or mocking",
+        "ref": "2 Kings 18:23",
+        "words": "if you can put riders on them",
+        "means": "a sneer that Hezekiah could not find riders even if the horses were given to him"
+      },
+      "refs": [
+        "2 Kings 18:24"
+      ],
+      "evidence": "Adam Clarke calls the offer another insult: given the horses, Hezekiah could not find riders, so how could he stand? C. J. Ball (Ellicott’s Commentary) says the Rabshakeh sneers at Hezekiah’s want of cavalry. Matthew Henry says he makes the challenge with haughtiness and disdain, thinking to run Hezekiah down with banter, and that what he hints is false.",
+      "limit": "These are an enemy's words, and the verse does not itself name their tone: the taunt is how they are read. One writer says their hint, that Hezekiah has no men fit to be soldiers, is false.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "2 Kings 18:23",
+          "quote": "Another insult: Were I to give thee two thousand Assyrian horses, thou couldst not find riders for them. How then canst thou think that thou shalt be able to stand against even the smallest division of my troops?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 18:23",
+          "quote": "The rab-sak sneers at Hezekiah’s want of cavalry, an arm in which the Assyrians were preeminently strong; and further hints that even if horses were supplied him in numbers sufficient to constitute an ordinary troop, he would not be able to muster an equivalent number of trained riders.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "2 Kings 18:23",
+          "quote": "With the greatest haughtiness and disdain imaginable, he challenges him to produce 2000 men of all his people that know how to manage a horse, and will venture to give him 2000 horses if he can. He falsely insinuates that Hezekiah has no men, or none fit to be soldiers ... Thus he thinks to run him down with confidence and banter",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "2-kings-19-3-prosopopoeia",

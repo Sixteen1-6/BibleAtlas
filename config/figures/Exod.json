@@ -2190,6 +2190,36 @@
       ]
     },
     {
+      "id": "exodus-9-30-candour",
+      "kind": "figure",
+      "form": "candour",
+      "ref": "Exodus 9:30",
+      "strength": "some interpreters",
+      "short": "Moses tells Pharaoh the truth to his face",
+      "about": "Pharaoh has confessed his sin and asked for prayer. Moses says he will pray, but tells the king openly that he and his officials still do not fear the LORD. It can be read as free and fearless reproof: Moses takes no account of the anger of a cruel king.",
+      "refs": [
+        "Exodus 9:27-29"
+      ],
+      "figure": {
+        "name": "Eleutheria, or candour",
+        "ref": "Exodus 9:30",
+        "words": "you still do not fear the LORD our God",
+        "means": "free, fearless reproof of the king and his whole court"
+      },
+      "evidence": "John Calvin speaks of the freedom of Moses' reproof and says it proves his greatness of mind: without taking any account of the wrath of a cruel tyrant, he does not hesitate to condemn the ungodliness of the king and his whole court.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 9:30",
+          "quote": "Such freedom of reproof plainly proves with what magnanimity the holy Prophet was endued, who, without taking any account of the wrath of the imperious and cruel tyrant, does not hesitate to condemn the impiety of himself and his whole court.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse gives the words and not their tone. That Moses spoke them freely and without fear is a reading of them."
+    },
+    {
       "id": "exodus-9-31-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -4542,6 +4572,36 @@
           "quote": "The inspired penman has not suffered one conjunction to intervene between the distinct members of the sentence, that it might have the greater spirit, and might express more naturally and forcibly the disposition of a man whose soul is fired, who discourses with himself, and does not mind connecting his words together.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "exodus-15-11-epiphonema",
+      "kind": "figure",
+      "form": "epiphonema",
+      "ref": "Exodus 15:11",
+      "strength": "some interpreters",
+      "short": "The cry can be read as the close of this praise",
+      "about": "The song tells how the LORD blew and the sea covered Pharaoh's army, then cries out: who is like Him? On one reading Moses closes this praise with a cry because the subject is too great for words, and speaks as if overwhelmed with wonder.",
+      "refs": [
+        "Exodus 15:10"
+      ],
+      "figure": {
+        "name": "Epiphonema",
+        "ref": "Exodus 15:11",
+        "words": "Who among the gods is like You, O LORD?",
+        "means": "a cry of wonder that closes the praise, because its subject is greater than words can tell"
+      },
+      "evidence": "John Calvin says Moses concludes this song of praise with an exclamation, because the greatness of the subject goes beyond the power of words, and that he cries out as if overwhelmed with astonishment.",
+      "limit": "The song itself goes on after this cry, to verse 18, so the cry can also be read as opening its next part.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 15:11",
+          "quote": "Moses concludes this song of praise with an ejaculation, because the grandeur of the subject transcends the power of words. ... he exclaims, as if overwhelmed with astonishment, “Who is like unto thee, O Lord?”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7648,6 +7708,43 @@
       ]
     },
     {
+      "id": "exodus-31-14-lingering",
+      "kind": "figure",
+      "form": "lingering",
+      "ref": "Exodus 31:14-15",
+      "strength": "commonly held",
+      "short": "The Sabbath command is pressed home again",
+      "about": "The Sabbath command was already given in the Ten Commandments. Here it is said again with a few words added: the day is holy to Israel, and whoever works on it must be put to death. Verse 15 repeats the heart of it. Saying it again may press on the people how much it matters.",
+      "refs": [
+        "Exodus 20:8-11"
+      ],
+      "figure": {
+        "name": "Epimone, or lingering",
+        "ref": "Exodus 31:14",
+        "words": "Keep the Sabbath, for it is holy to you",
+        "means": "the Sabbath command said again, with added words that call the day most sacred"
+      },
+      "evidence": "John Calvin says the same things are taught as before with a few words added, to have the day kept as most sacred, and that the passages which follow, with the same aim, are repeated to remind the people how much it matters. C. F. Keil (Keil and Delitzsch) says God enforces the Sabbath most solemnly, repeating the threat of death, and that the kernel of the command is repeated in verse 15.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 31:13-14",
+          "quote": "He inculcates the same things as before, with the addition of a few words, such as “for it is holiness unto you;” by which expression he exhorts them to observe this rite as most sacred and inviolable ... The passages which follow have the same tendency, which it would have been superfluous to repeat, unless because the people were thus reminded that it was a matter of the utmost importance.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 31:14-15",
+          "quote": "God concludes by enforcing the observance of His Sabbaths in the most solemn manner, repeating the threat of death and extermination in the case of every transgressor. ... The kernel of the Sabbath commandment is repeated in Exo 31:15",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "These verses also add something new: the Ten Commandments (Exodus 20:8-11) do not name a penalty for working on the Sabbath."
+    },
+    {
       "id": "exodus-31-17-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -7921,6 +8018,50 @@
           "on": "Exodus 32:10",
           "quote": "so powerful was his intercession that even the Omnipotent represents himself as incapable of doing any thing in the way of judgment, unless his creature desisted from praying for mercy!",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-32-10-apparent-refusal",
+      "kind": "figure",
+      "form": "apparent-refusal",
+      "ref": "Exodus 32:10",
+      "strength": "widely agreed",
+      "short": "“Leave Me alone” opens the way for Moses to plead",
+      "about": "Israel has worshiped the golden calf, and God says to Moses, “Now leave Me alone.” The words seem to forbid him to plead for the people, yet they show that his prayer has power with God, and so give him an opening to plead. Moses does so at once, and the LORD relents (verse 14).",
+      "refs": [
+        "Exodus 32:11-14"
+      ],
+      "figure": {
+        "name": "Accismus, or apparent refusal",
+        "ref": "Exodus 32:10",
+        "words": "leave Me alone",
+        "means": "words that seem to forbid Moses to plead for Israel, yet really encourage him to"
+      },
+      "evidence": "Matthew Henry says the words seemed to forbid Moses' interceding but really encouraged it. C. F. Keil (Keil and Delitzsch), using an older writer's Latin phrase, says they were spoken only to give an opening for pleading. George Rawlinson (Ellicott's Commentary) says they were not a command to stop pleading, but a hint that pleading might have power to change God's purpose.",
+      "limit": "God's anger at Israel's sin was real and just, and His words were true. The passage does not itself say why He said “leave Me alone”; that the words invite Moses to plead is how they have been read.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 32:10",
+          "quote": "He wisely took the hint which God gave him when he said, Let me alone, which, though it seemed to forbid his interceding, did really encourage it, by showing what power the prayer of faith has with God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 32:10",
+          "quote": "When God says to Moses, \"Leave Me, allow Me, that My wrath may burn,\" this is only done, as Gregory the Great expresses it, deprecandi ansam praebere. God puts the fate of the nation into the hand of Moses, that he may remember his mediatorial office, and show himself worthy of his calling.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Exodus 32:10",
+          "quote": "This was not a command to abstain from deprecation, but rather an intimation that deprecation might have power to change God’s purpose.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -8958,6 +9099,40 @@
           "on": "Exodus 26:36",
           "quote": "while the reader is struck with the curious and costly nature of this building, as described by Moses, let him consider how pure and holy that Church should be of which it was a very expressive type",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-39-32-concluding-summary",
+      "kind": "figure",
+      "form": "concluding-summary",
+      "ref": "Exodus 39:32",
+      "strength": "commonly held",
+      "short": "One verse sums up all the work on the tabernacle",
+      "about": "After the long account of how each part of the tabernacle was made, one verse sums it up: all the work was completed, and Israel did everything as the LORD had commanded. The summary can be read as showing that no part had any defect and that the work kept to its pattern.",
+      "figure": {
+        "name": "Symperasma, or concluding summary",
+        "ref": "Exodus 39:32",
+        "words": "all the work for the tabernacle, the Tent of Meeting, was completed",
+        "means": "a brief summary of all the work on the tabernacle, now finished"
+      },
+      "evidence": "John Calvin says a brief summary is added here, which shows that no part had the least defect and that the work differed in nothing from its pattern. Joseph Benson, in an outline of the chapter taken from an older commentary, calls Exodus 39:32-43 a summary account of the whole work.",
+      "limit": "The summary can also be taken to run from this verse to the end of the chapter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 39:32",
+          "quote": "A brief summary is now subjoined, whereby he indicates that in no part was there the least defect, and also declares that the children of Israel had so obeyed God’s commands, that the work itself varied in no respect from its pattern.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Exodus 39:32-43",
+          "quote": "This chapter gives us an account of the finishing of the work of the tabernacle. ... A summary account of the whole work, Exo 39:32-43",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

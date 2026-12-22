@@ -769,6 +769,52 @@
       ]
     },
     {
+      "id": "1-samuel-4-21-name-change",
+      "kind": "figure",
+      "form": "name-change",
+      "ref": "1 Samuel 4:21",
+      "strength": "commonly held",
+      "short": "“Ichabod”: a son named for the glory Israel lost",
+      "about": "The ark is captured, and Eli's dying daughter-in-law gives her son a name that tells of the loss. Ichabod can be read as no glory, or inglorious, and her next words explain it: “The glory has departed from Israel.” What has befallen Israel becomes the child's own name.",
+      "refs": [
+        "1 Samuel 4:19-22"
+      ],
+      "figure": {
+        "name": "Antonomasia, or name-change",
+        "ref": "1 Samuel 4:21",
+        "words": "Ichabod",
+        "means": "read as no glory, or inglorious: a word for Israel's loss, given to the child as his name"
+      },
+      "original": {
+        "note": "In Hebrew the name Ichabod holds the word kavod, glory, which she says again in her next words.",
+        "strong": [
+          "H0350",
+          "H3519"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Antonomasia, or Name-Change: she named the child In-glorious, Ichabod meaning there is no glory. Matthew Henry says the name was to perpetuate the remembrance of the calamity, and puts her meaning as a call to name the child inglorious, for so he is, the beauty of Israel being lost.",
+      "limit": "The Hebrew name is also read as a question, where is the glory?, or as a cry, alas for the glory!",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 4:21",
+          "at": "Antonomasia; or, Name-Change, p. 682",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/682/mode/1up",
+          "quote": "“And she named the child ‘In-glorious’ ( i.e. , I-chabōd ), saying, ‘The glory is departed,’ ” I-chabōd meaning there is no glory",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 4:21-22",
+          "quote": "This made her give her child a name which should perpetuate the remembrance of the calamity and her sense of it. ... she orders them to call it I-chabod, that is, Where is the glory? Or, Alas for the glory! or, There is no glory ... Call the child inglorious, for so he is; the beauty of Israel is lost",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-5-12-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -1820,6 +1866,57 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "1-samuel-14-12-mocking",
+      "kind": "figure",
+      "form": "mocking",
+      "ref": "1 Samuel 14:12",
+      "strength": "widely agreed",
+      "short": "The Philistines jeer at Jonathan: “Come on up”",
+      "about": "Jonathan and his armor-bearer show themselves to a Philistine outpost, and the guards call them up to be taught a lesson. They say it in scorn of the two men. Yet “Come on up” was the very sign Jonathan had fixed on that the LORD had given the Philistines over (1 Samuel 14:10).",
+      "refs": [
+        "1 Samuel 14:8-11"
+      ],
+      "figure": {
+        "name": "Chleuasmos, or mocking",
+        "ref": "1 Samuel 14:12",
+        "words": "Come on up, and we will teach you a lesson!",
+        "means": "a jeer at the two men, said in contempt"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says the words were said mockingly. Joseph Benson calls them a speech of contempt and derision. C. F. Keil (Keil and Delitzsch) calls them ridicule at the daring of the two men. Matthew Henry says the guards defied and bantered them. Benson and Keil add that these words gave Jonathan the sign he had desired.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Samuel 14:12",
+          "quote": "We will show you a thing - Said mockingly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 14:12",
+          "quote": "Come up to us , &c. A speech of contempt and derision. ... Jonathan, hearing those of the garrison make use of the very words which he had fixed on as a sign of victory, immediately concluded that God had influenced their minds and tongues",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 14:12",
+          "quote": "This was ridicule at the daring of the two men, whilst for all that they had not courage enough to meet them bravely and drive them back. In this Jonathan received the desired sign that the Lord had given the Philistines into the hand of the Israelites",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 14:12",
+          "quote": "They defied them ... Come, and we will show you a thing, as if they came like children to gaze about them ... They bantered them, not doubting but to make a prey of them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The verse does not name the tone. The scorn is how the guards' words here and in verse 11 are read, and they can also be heard as a threat meant in earnest."
     },
     {
       "id": "1-samuel-14-15-idiom",
@@ -4061,6 +4158,44 @@
           "quote": "He reasons ironically with Abner, and keenly banters him. ... Art not thou in reputation for a valiant man? So thou wouldst be esteemed, a man of such courage and conduct that there is none like thee; but now thou art shamed for ever.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-26-15-raillery",
+      "kind": "figure",
+      "form": "raillery",
+      "ref": "1 Samuel 26:15-16",
+      "strength": "commonly held",
+      "short": "David's taunt shows who truly guarded the king",
+      "about": "David taunts Abner, the commander who should have kept watch over Saul. The taunt strips away how things looked. Abner was meant to protect the king, yet he left him in danger. David was hunted as an enemy, yet he had the king's life in his hands and spared it. He was Saul's faithful defender.",
+      "refs": [
+        "1 Samuel 26:9",
+        "1 Samuel 26:12"
+      ],
+      "figure": {
+        "name": "Diasyrmos, or raillery",
+        "ref": "1 Samuel 26:15",
+        "words": "Why then did you not protect your lord the king",
+        "means": "a taunt that lays bare how things stood: Abner, set to guard the king, had left him exposed, and David was the one who kept him safe"
+      },
+      "evidence": "Matthew Henry says David reasons ironically with Abner and banters him keenly: who are the king's best friends now, those who left him exposed, or David, who protected him? C. F. Keil (Keil and Delitzsch) says David taunted Abner with careless watching, and meant these reproaches to show Saul that David defended his life more faithfully than his closest servants.",
+      "limit": "The deep sleep that fell on Abner and his men was from the LORD (verse 12). The verses do not name David's tone, and his words can also be heard as an earnest rebuke: he says that they all deserve to die (verse 16).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "1 Samuel 26:15-16",
+          "quote": "He reasons ironically with Abner, and keenly banters him. ... Now see who are the king's best friends, you that neglected him and left him exposed or I that protected him when he was exposed.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 26:15-16",
+          "quote": "David in return taunted Abner with having watched the king carelessly ... These reproaches that were cast at Abner were intended to show to Saul, who might at any rate possibly hear, and in fact did hear, that David was the most faithful defender of his life, more faithful than his closest and most zealous servants.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
