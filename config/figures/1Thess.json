@@ -1,6 +1,49 @@
 {
   "notes": [
     {
+      "id": "1-thessalonians-2-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 2:11",
+      "strength": "some interpreters",
+      "short": "In Paul's Greek, what the father does is left unsaid",
+      "about": "Paul says that he and his friends treated each believer as a father treats his own children. Paul's Greek does not say what the father does. The words he uses next for their own care can be read of the father too: he encourages, comforts and urges his children.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of repeated words",
+        "ref": "1 Thessalonians 2:11",
+        "words": "treats",
+        "means": "what the father does is left unsaid; it can be read as encouraging, comforting and urging his children"
+      },
+      "refs": [
+        "1 Thessalonians 2:12"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are only: as a father his own children. No word stands there for “treats”. The words for encouraging, comforting and urging come next, said of what Paul and his friends did.",
+        "strong": [
+          "G3962",
+          "G5043",
+          "G3870",
+          "G3888",
+          "G3143"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under ellipsis, among omissions supplied by repeating words out of the clause before. He says all three verbs are to be understood of the father: he exhorts, comforts and charges his children.",
+      "limit": "This is one way to fill the gap. The BSB fills it with one general word, “treats”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 2:11",
+          "at": "Ellipsis, Where the Omission is to be supplied by REPEATING a word or words out of the Preceding Clause, pp. 89-90",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/89/mode/1up",
+          "quote": "Here all three verbs are to be understood, i.e., “as a father [exhorteth, and comforteth, and chargeth] his children.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-thessalonians-2-11-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -72,6 +115,132 @@
           "quote": "His Church here, for that is the kingdom of God among men; and his glory hereafter, for that is the state to which the dispensations of grace in his Church lead. The words, how ever, may be a hendiadys, and signify his glorious kingdom.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-3-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 3:1",
+      "strength": "commonly held",
+      "short": "What Paul could no longer bear is left unsaid",
+      "about": "Paul says that “we could bear it no longer”, and so Timothy was sent. Paul's Greek does not name what was so hard to bear; the BSB puts in only “it”. The word to be understood is anxiety: their worry for the believers in Thessalonica. Verse 5 leaves it unsaid in the same way.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the object",
+        "ref": "1 Thessalonians 3:1",
+        "words": "it",
+        "means": "the thing to be borne is left unsaid: their anxiety for the believers in Thessalonica"
+      },
+      "refs": [
+        "1 Thessalonians 3:2",
+        "1 Thessalonians 3:5"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are only: no longer bearing. The word is stegō, to hold out or bear, and nothing after it says what they bore.",
+        "strong": [
+          "G3371",
+          "G4722"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of the object after the verb. He supplies “our anxiety” and says the same ellipsis occurs in verse 5. Joseph Benson says some such word as anxiety is necessary to be supplied, because the next verse shows Paul's great concern for the Thessalonians.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 3:1",
+          "at": "Ellipsis, The Omission of the Object or Accusative, etc., after the verb, p. 14",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/14/mode/1up",
+          "quote": "Here στέγω (stegō) means to hold out, to bear, to endure, and must have the accusative supplied:-“Wherefore, when we could no longer bear [our anxiety], etc.” The same Ellipsis occurs in verse 5, where it must be similarly supplied.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Thessalonians 3:1",
+          "quote": "Or bear, rather, namely, our anxiety on your account. ... Some such word as anxiety is necessary to be supplied, because it appears from the following verse, that the apostle was at this time under great concern lest the Thessalonians should have been moved from the faith of the gospel",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-3-7-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 3:7",
+      "strength": "some interpreters",
+      "short": "“The news of” may be left out before “your faith”",
+      "about": "In their distress Paul and his friends were reassured “because of your faith”. The verse does not say how they came to know of that faith. It can be filled out as the news of their faith. The verse before tells of that news: Timothy had just returned with it.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "1 Thessalonians 3:7",
+        "words": "your faith",
+        "means": "on one reading words are left out before it: the news received of your faith"
+      },
+      "refs": [
+        "1 Thessalonians 3:6"
+      ],
+      "original": {
+        "note": "In Paul's Greek the comfort came “through your faith” (dia, through, and pistis, faith). No word for news stands there, and the BSB does not add one.",
+        "strong": [
+          "G1223",
+          "G4102"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of other connected words. He supplies the missing words before “your faith”: the news received of it.",
+      "limit": "This is one way to fill out the words. They can also be read just as they stand, of their faith itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 3:7",
+          "at": "Ellipsis, The Omission of Other Connected Words, p. 25",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
+          "quote": "“Therefore, brethren, we were comforted over you in all our affliction and distress by your faith,” i.e., “by [the news received of] your faith.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-4-1-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Thessalonians 4:1",
+      "strength": "some interpreters",
+      "short": "More and more of what? Paul's Greek leaves it unsaid",
+      "about": "Paul asks the believers to live in a way that pleases God, as they already do, and to “do so all the more”. His Greek says only that they should abound more. What they should abound in is left unsaid. It can be filled out as that same way of living. Verse 10 has the same Greek words again.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of other connected words",
+        "ref": "1 Thessalonians 4:1",
+        "words": "do so",
+        "means": "what they are to abound in is left unsaid; it can be understood as the life that pleases God"
+      },
+      "refs": [
+        "1 Thessalonians 4:10"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are only: that you may abound more. The word is perisseuō, to abound, and nothing after it says in what. The BSB fills the gap with “do so”.",
+        "strong": [
+          "G4052",
+          "G3123"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under the omission of other connected words. After the charge to abound more and more he supplies “therein”, that is, in how they ought to walk and to please God. He points to verse 10 as well.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Thessalonians 4:1",
+          "at": "Ellipsis, The Omission of Other Connected Words, p. 25",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
+          "quote": "“As ye have received of us how ye ought to walk and to please God, so ye would abound more and more [therein].” See also verse 10.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
