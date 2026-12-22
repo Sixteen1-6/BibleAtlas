@@ -389,6 +389,41 @@
       ]
     },
     {
+      "id": "joshua-11-4-hyperbole",
+      "kind": "figure",
+      "form": "hyperbole",
+      "ref": "Joshua 11:4",
+      "strength": "commonly held",
+      "short": "An army “as numerous as the sand on the seashore”",
+      "about": "The kings of the north come out against Joshua with a multitude “as numerous as the sand on the seashore.” The comparison says more than is literally meant: it shows an army so vast that no one could easily reckon its number.",
+      "figure": {
+        "name": "Hyperbole",
+        "ref": "Joshua 11:4",
+        "words": "as numerous as the sand on the seashore",
+        "means": "a vast army, too many to be easily counted"
+      },
+      "evidence": "E. W. Bullinger lists the verse among sayings used as proverbs, here for a vast multitude past numbering, and points the reader to Hyperbole. Adam Clarke says this form of speech, which some call a hyperbole, simply conveys a vast or unusual number, one of which no regular estimate could easily be made.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Joshua 11:4",
+          "at": "Paroemia, or Proverb: sayings probably already in use as proverbs, p. 758",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/758/mode/1up",
+          "quote": "“As the sand of the sea,” or “as the sand.” This was used proverbially, in order to express a vast multitude that could not be numbered. ... Jos 11:4 . ... See under Hyperbole .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Joshua 11:4",
+          "quote": "Much people, even as the sand - This form of speech, by some called a hyperbole, conveys simply the idea of a vast or unusual number - a number of which no regular estimate could be easily formed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "joshua-13-33-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -556,6 +591,50 @@
           "quote": "The person, however, out of whose hand the Lord, in a., says he delivered the Israelites, is not Balaam, but Balak, mentioned in a. … Thus a. and a. refer to Balak; b. and b. to Balaam.",
           "read": "the 1825 printing, in the scan at archive.org/details/akeytobookpsalm00boysgoog",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "joshua-24-27-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Joshua 24:27",
+      "strength": "widely agreed",
+      "short": "A stone that “has heard” the LORD's words",
+      "about": "Joshua sets up a large stone and says it “has heard all the words the LORD has spoken to us.” The stone is spoken of as if it could hear, so that it stands as a lasting witness: if Israel ever denies God, the stone will witness against them.",
+      "refs": [
+        "Joshua 24:26"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Joshua 24:27",
+        "words": "it has heard all the words",
+        "means": "the stone as a lasting witness to the covenant, as sure as one who heard every word spoken"
+      },
+      "evidence": "Joseph Benson calls it a common figure that gives hearing to senseless creatures: the stone will be as sure a witness as if it had heard. Adam Clarke says the lasting stone will be as good a witness as one who was present and heard every word. Matthew Henry reads it as if the stone had heard, to rebuke the people's hard hearts and be a witness against them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Joshua 24:27",
+          "quote": "It hath heard It shall be as sure a witness against you as if it had heard. This is a common figure, whereby the sense of hearing is often ascribed to the heavens and the earth, and other senseless creatures.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Joshua 24:27",
+          "quote": "This stone - hath heard all the words - That is, the stone itself, from its permanency, shall be in all succeeding ages as competent and as substantial a witness as one who had been present at the transaction, and heard all the words which on both sides were spoken on the occasion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "Joshua 24:27",
+          "quote": "When he says, It hath heard what was past, he tacitly upbraids the people with the hardness of their hearts, as if this stone had heard to as good purpose as some of them ... this stone would so far preserve the remembrance of it as to reproach them for their stupidity and carelessness, and be a witness against them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     }
