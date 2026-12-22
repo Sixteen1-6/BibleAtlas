@@ -10137,6 +10137,39 @@
       ]
     },
     {
+      "id": "psalm-28-5-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Psalm 28:5",
+      "strength": "commonly held",
+      "short": "Torn down, never rebuilt: one judgment, stronger",
+      "about": "Those who pay no heed to the LORD's works will be torn down, a just punishment. The words after it put the same judgment as a denial: He will never rebuild them. This can be read as making it stronger: they will be destroyed completely, beyond recovery.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Psalm 28:5",
+        "words": "never rebuild them",
+        "means": "the tearing down put again as a denial, which makes it stronger: destroyed completely, beyond recovery"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): disregard of God's judgments brings a righteous punishment, and in the words about destroying and building up the positive is strengthened by the negative form. Matthew Poole: to destroy them and not build them up means to destroy them utterly and irrecoverably.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 28:5",
+          "quote": "Disregard of God's judgments brings a righteous punishment. destroy . . . build . . . up--The positive strengthened by the negative form.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Psalm 28:5",
+          "quote": "He shall destroy them, and not build them up, i.e. destroy them utterly and irrecoverably",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/28.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-28-5-same",
       "kind": "parallelism",
       "form": "same",
@@ -11477,6 +11510,42 @@
       ]
     },
     {
+      "id": "psalm-35-20-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Psalm 35:20",
+      "strength": "some interpreters",
+      "short": "“Deceitful schemes”: in Hebrew, words of frauds",
+      "about": "David's enemies plot against people who live quietly. Where the English has “deceitful schemes”, the Hebrew has words of frauds. On one reading “words” is more than the grammar needs here, and the whole phrase means frauds: that is what they devise against the quiet.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Psalm 35:20",
+        "words": "deceitful schemes",
+        "means": "frauds; the Hebrew has words of frauds, which is more than the grammar needs"
+      },
+      "original": {
+        "note": "In Hebrew the phrase is divrei mirmot, words of frauds.",
+        "strong": [
+          "H1697",
+          "H4820"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Pleonasm (Redundancy), at the Hebrew for word: the phrase is literally words of frauds, that is, frauds.",
+      "limit": "The Hebrew can also be taken to the letter, as words of deceit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 35:20",
+          "at": "Pleonasm: Davar (word), pp. 412-413",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/412/mode/1up",
+          "quote": "“Deceitful matters.” Lit., “words of frauds”: i.e. , frauds.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-36-4-understatement",
       "kind": "figure",
       "form": "understatement",
@@ -11735,6 +11804,35 @@
           "quote": "How excellent is thy loving-kindness - He asks the question in the way of admiration; but expects no answer from angels or men. It is indescribably excellent, abundant, and free",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "psalm-36-7-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Psalm 36:7",
+      "strength": "some interpreters",
+      "short": "“The children of men” may mean men in every age",
+      "about": "The psalm says “the children of men” where “men” would be enough for the grammar. On this reading the added word fills out the thought: not merely men as such, but men in all ages, one generation after another, take refuge in the shadow of God's wings.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Psalm 36:7",
+        "words": "children of men",
+        "means": "men in all ages, in all their successive generations"
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Pleonasm (Redundancy), at the Hebrew for sons or children: the children of men means men in all ages, not merely men as such, but men in all their successive generations.",
+      "limit": "This does not say that every person takes refuge in God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 36:7",
+          "at": "Pleonasm: Bahneem (sons or children), p. 408",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/408/mode/1up",
+          "quote": "“How excellent is thy lovingkindness, O God! therefore the children of men put their trust under the shadow of thy wings,” i.e. , men in all ages-not merely men, as such, but men in all their successive generations.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -12595,6 +12693,41 @@
           "on": "Psalm 40:6",
           "quote": "God did not desire or require them for the satisfaction of his own justice and the expiation of men's sins, which could not possibly be done by the blood of bulls or goats ... but only by the blood of Christ, which was typified by them, and which Christ came into the world to shed",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-40-10-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Psalm 40:10",
+      "strength": "some interpreters",
+      "short": "“In my heart” can be read as simply “in me”",
+      "about": "The psalmist has not kept God's righteousness covered up “in my heart”. The Hebrew is fuller still: in the midst of my heart. On one reading the longer phrase has more words than the grammar needs, and means “in me”: he did not keep it hidden within himself.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Psalm 40:10",
+        "words": "in my heart",
+        "means": "in me; the Hebrew has in the midst of my heart, more words than the grammar needs"
+      },
+      "original": {
+        "note": "In Hebrew the words are betokh libbi, in the midst of my heart.",
+        "strong": [
+          "H8432",
+          "H3820"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Pleonasm (Redundancy), at the Hebrew words for midst: in the midst of my heart means in me.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 40:10",
+          "at": "Pleonasm: Tavech and Kerev (midst), p. 412",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/412/mode/1up",
+          "quote": "“In the midst of my heart”: i.e. , in me.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -26601,6 +26734,34 @@
       ]
     },
     {
+      "id": "psalm-113-1-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Psalm 113:1",
+      "strength": "some interpreters",
+      "short": "“The name of the LORD” may mean the LORD Himself",
+      "about": "The verse could simply end with a call to praise the LORD, but it says “the name of the LORD.” The name can be read as standing for the LORD Himself, and the fuller wording as setting Him apart: He is the one to worship and fear, not self or any other god.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Psalm 113:1",
+        "words": "the name of the LORD",
+        "means": "the LORD Himself"
+      },
+      "evidence": "E. W. Bullinger, under Pleonasm (the word “name”), explains the call as praise to Jehovah Himself, and says such phrases mean to worship and fear Him as opposed to self and all other gods.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 113:1",
+          "at": "Pleonasm; or, Redundancy: the word “name”, p. 410",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/410/mode/1up",
+          "quote": "“Praise the name of the Lord”: i.e. , “Praise Jehovah Himself.” ... All these expressions mean, by the figure of Pleonasm , to worship and fear Jehovah Himself as opposed to self, and all other gods.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-113-1-frame",
       "kind": "parallelism",
       "form": "frame",
@@ -30511,6 +30672,43 @@
         }
       ],
       "limit": "The word can also be taken as it stands, as a describing word: Your great goodness, much as the BSB has “abundant goodness”."
+    },
+    {
+      "id": "psalm-145-13-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Psalm 145:13",
+      "strength": "some interpreters",
+      "refs": [
+        "Psalm 90:1"
+      ],
+      "short": "“All generations” may stress that none is left out",
+      "about": "God’s dominion lasts through all generations. The Hebrew says “generation and generation,” as Psalm 90:1 does, and adds “all” as well. The added word can be read as making the phrase stronger: God’s rule is shown in every age, always and without exception.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "Psalm 145:13",
+        "words": "all generations",
+        "means": "every age without exception: God’s rule is shown continually in all of them"
+      },
+      "original": {
+        "note": "In Hebrew the phrase is bekhol dor vador. The word dor, “generation,” is said twice, and kol, “all,” is added. Psalm 90:1 has the shorter form, bedor vador, without kol.",
+        "strong": [
+          "H3605",
+          "H1755"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says God’s dominion is manifested without exception and continually in all periods or generations, and calls the Hebrew wording a pleonastic strengthening of the shorter expression found in Psalm 90:1.",
+      "limit": "The English here reads “all generations” in both psalms. The difference between them shows only in the Hebrew.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 145:13",
+          "quote": "God's kingdom is a kingdom of all aeons, and His dominion is manifested without exception and continually in all periods or generations (בּכל־דּור ודר as in Ps 45:18, Est 9:28 , a pleonastic strengthening of the expression בּדר ודר, Psa 90:1 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "psalm-145-15-prosopopoeia",

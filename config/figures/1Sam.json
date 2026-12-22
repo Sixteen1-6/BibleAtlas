@@ -200,6 +200,42 @@
       ]
     },
     {
+      "id": "1-samuel-1-11-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 Samuel 1:11",
+      "strength": "commonly held",
+      "short": "Hannah pleads twice over: remember, do not forget",
+      "about": "Hannah asks the LORD to remember her, then says the same thing the other way round: not forgetting her. Saying it both ways can be read as giving her plea great weight, and her words, crowded together as she prays, may show how deep her trouble was.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "Negatively",
+        "ref": "1 Samuel 1:11",
+        "words": "not forgetting Your maidservant",
+        "means": "the same plea as “remember me”, said again the other way round, to give it weight"
+      },
+      "evidence": "E. W. Bullinger lists Hannah's words under Pleonasm; or, Redundancy, where the sense is put first positively and then negatively, and says this greatly emphasizes the statement. C. F. Keil (Keil and Delitzsch) says the depth of her trouble was manifest in the crowding together of the words in which she poured out her heart's desire, remember and not forget.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 1:11",
+          "at": "Pleonasm; or, Redundancy: Sentences, Negatively, pp. 416-417",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/417/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa. This of course greatly emphasizes the original statement, and calls very special attention to it. ... “And remember me, and not forget thine handmaid.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 1:9-11",
+          "quote": "The depth of her trouble was also manifest in the crowding together of the words in which she poured out the desire of her heart before God: \"If Thou wilt look upon the distress of Thine handmaid, and remember and not forget,\" etc.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-1-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1169,6 +1205,42 @@
       ]
     },
     {
+      "id": "1-samuel-12-7-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "1 Samuel 12:7",
+      "strength": "commonly held",
+      "short": "Samuel rebukes Israel for ingratitude to God",
+      "about": "Samuel calls the people to stand before the LORD while he confronts them with all the good God has done for them and their fathers. Against that goodness he sets their ingratitude, and reproves them for it: they had asked for a king though the LORD was their king (verse 12).",
+      "refs": [
+        "1 Samuel 12:12"
+      ],
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "1 Samuel 12:7",
+        "words": "confront you",
+        "means": "reprove the people for their ingratitude to God, after all the benefits He had given them"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) heads the passage as Samuel reproving the people for ingratitude, and says his address was to show them that, though they had the change of government they desired, their conduct highly displeased their heavenly King. Joseph Benson says Samuel would not dismiss them till he had represented to them God's great benefits and their ingratitude to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Samuel 12:7",
+          "quote": "HE REPROVES THE PEOPLE FOR INGRATITUDE. ... The burden of this faithful and uncompromising address was to show them, that though they had obtained the change of government they had so importunely desired, their conduct was highly displeasing to their heavenly King",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 12:7",
+          "quote": "Having obtained an honourable testimony from them as to his own conduct, he would not dismiss them till he had represented to them the great benefits which they had received from God, and their ingratitude to him.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-12-21-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1906,6 +1978,41 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "1-samuel-17-37-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "1 Samuel 17:37",
+      "strength": "some interpreters",
+      "short": "“The hand of this Philistine” may mean his power",
+      "about": "David trusts the LORD, who saved him from the lion and the bear, to save him from the hand of this Philistine. “Hand” can be read as a fuller way of speaking that points to the man's power. The LORD who saved David from the power of the beasts would save him from Goliath's too.",
+      "figure": {
+        "name": "Pleonasm",
+        "ref": "1 Samuel 17:37",
+        "words": "the hand",
+        "means": "the power of Goliath"
+      },
+      "original": {
+        "note": "In Hebrew one word, yad, “hand”, is used of the lion, the bear and the Philistine alike.",
+        "strong": [
+          "H3027"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm; or, Redundancy, among the uses of the Hebrew word for hand. He writes hand beside the paw of the lion and of the bear, and explains these and the hand of this Philistine as the power of the lion, and the bear, and Goliath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 17:37",
+          "at": "Pleonasm; or, Redundancy: Words, hand, p. 410",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/410/mode/1up",
+          "quote": "“The Lord that delivered me out of the paw (hand) of the lion, and out of the paw (hand) of the bear, he will deliver me out of the hand of this Philistine”: i.e., the power of the lion, and the bear, and Goliath.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The word is not empty: it may stand for the man's power. It can also be taken plainly, of the hand that would strike David."
     },
     {
       "id": "1-samuel-17-50-type",

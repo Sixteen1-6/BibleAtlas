@@ -320,6 +320,41 @@
       ]
     },
     {
+      "id": "zephaniah-1-10-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Zephaniah 1:10",
+      "strength": "some interpreters",
+      "short": "“A cry”: in Hebrew, the voice of a cry",
+      "about": "On the day the LORD judges Jerusalem, a cry will go up from the Fish Gate. The Hebrew uses two words where one could do: word for word, it is the voice of a cry. The added word can be read as filling out the sense and making it stronger: not just any cry, but a great outcry.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Zephaniah 1:10",
+        "words": "a cry",
+        "means": "a great outcry; word for word in Hebrew, the voice of a cry"
+      },
+      "original": {
+        "note": "In Hebrew the words are qol tse'aqah, the voice of a cry.",
+        "strong": [
+          "H6963",
+          "H6818"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the verse under Pleonasm, among uses of the Hebrew word for voice: literally the voice of a cry, that is, a great clamour.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zephaniah 1:10",
+          "at": "Pleonasm; or, Redundancy: Words, voice, pp. 413-414",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/413/mode/1up",
+          "quote": "“A sound of a cry.” Lit., the voice of a cry: i.e. , a great clamour. So Zep 1:10",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zephaniah-1-14-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -688,6 +723,39 @@
           "quote": "The sketching of the picture of the destruction passes from the general appearance of the city to the separate ruins, coming down from the lofty knobs of the pillars to the windows, and from these to the thresholds of the ruins of the houses. Upon the thresholds there is chōrebh, devastation (= rubbish), and no longer a living being.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-1-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Zephaniah 3:1",
+      "strength": "commonly held",
+      "short": "Jerusalem is rebuked for her sins",
+      "about": "The prophet does not name the city, but he means Jerusalem. He calls her rebellious, defiled and a city of oppressors. The words are a rebuke: he sets her own wrongs in front of her and reproves the city, with all who live in it, though it was the place of God’s sanctuary.",
+      "figure": {
+        "name": "Epitimesis, or reprimand",
+        "ref": "Zephaniah 3:1",
+        "words": "rebellious and defiled",
+        "means": "the prophet's rebuke of Jerusalem for her sins"
+      },
+      "evidence": "John Calvin says the prophet addresses Jerusalem, where the sanctuary was, charges its people with being polluted and filthy, and severely reproves the city and all its inhabitants. C. F. Keil (Keil and Delitzsch) says the prophet, to give more emphasis to his call to repent, turns to Jerusalem again to hold up the abominations of the city before the hardened sinners.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Zephaniah 3:1-2",
+          "quote": "The Prophet here makes this charge against the Jews, that they were polluted and become filthy. And he addresses Jerusalem, where the sanctuary was ... we see how severely the Prophet reproves Jerusalem and all its inhabitants.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 3:1",
+          "quote": "To give still greater emphasis to his exhortation to repentance, the prophet turns to Jerusalem again, that he may once more hold up before the hardened sinners the abominations of this city",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
