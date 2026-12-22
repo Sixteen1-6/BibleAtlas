@@ -14,7 +14,7 @@ import { effect, signal, type Signal } from '@preact/signals';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { type Atlas, label, linked, locate, versesWithRoot } from '../data/atlas';
 import { type Echo, type EchoWord, MAXDF, RARE, countable, describeShared, holdsRoot, isContent, isDisputed, rankEchoes } from '../data/echoes';
-import { FLAG, isBookLoaded } from '../data/text';
+import { FLAG, isVerseLoaded } from '../data/text';
 import { atLeast } from '../depth';
 import { BASELINE, arcHeight, toScreen, verseX } from '../gl/layout';
 import * as S from '../state';
@@ -256,8 +256,8 @@ function EchoRow({ a, row, root, lit, known, hot, watch }: { a: Atlas; row: Show
   const L = a.lemmas;
   const el = useRef<HTMLDivElement>(null);
   // The verse's text (its snippet, and how it renders each shared word) is
-  // loaded once the row comes near the view, or at once if its book is in.
-  const [near, setNear] = useState(() => isBookLoaded(a.verseBook[e.v]));
+  // loaded once the row comes near the view, or at once if its chapter is in.
+  const [near, setNear] = useState(() => isVerseLoaded(a, e.v));
   useEffect(() => (near || !el.current ? undefined : watch(el.current, () => setNear(true))), [near, watch]);
   const text = useVerseRow(a, near ? e.v : null);
   const words = text ? (text[1] as EchoWord[]).filter((w) => !(w[5] & FLAG.otherEditions)) : null;

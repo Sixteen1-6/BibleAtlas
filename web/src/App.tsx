@@ -1,6 +1,6 @@
 import type { ComponentProps } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
-import { type Atlas, DATA_BASE, loadAtlas } from './data/atlas';
+import { type Atlas, DATA_BASE, loadAtlas, needEnglish, needRoots } from './data/atlas';
 import { loadLayers } from './data/layers';
 import { ESV_ENABLED } from './data/esv';
 import { TAB_DEPTH, atLeast } from './depth';
@@ -21,7 +21,8 @@ import { noticeOpen } from './ui/commentary/state';
 import { Wheel } from './ui/Wheel';
 import { ShareDialog, shareOpen } from './ui/ShareDialog';
 import { WordStudy } from './ui/WordStudy';
-import { retry } from './data/fetch';
+import { onBackOnline, retry } from './data/fetch';
+import { loadChapter } from './data/text';
 import { GuideButton, GuideHost } from './ui/guide';
 import { OwnAudioButton, OwnAudioHost } from './ui/own-audio';
 import { full as playerOpen, windowOpen as ownAudioOpen } from './ui/own-audio/state';
@@ -116,6 +117,26 @@ const THEME_ICON = {
   ),
 };
 
+/** What the first screen does not wait for: once its chapter is in, where every
+ * Hebrew and Greek root stands (word studies, themes), then, when the page is
+ * quiet, the index search uses. Both are asked for sooner by whatever needs them. */
+async function bringTheRest(atlas: Atlas): Promise<void> {
+  const { book, chapter } = S.reading.peek();
+  await loadChapter(atlas, book, chapter).catch(() => {});
+  try {
+    await needRoots(atlas);
+  } catch {
+    const stop = onBackOnline(() => {
+      stop();
+      void bringTheRest(atlas);
+    });
+    return;
+  }
+  S.rootsReady.value = true;
+  if ((navigator as { connection?: { saveData?: boolean } }).connection?.saveData) return;
+  setTimeout(() => needEnglish(atlas).catch(() => {}), 1000);
+}
+
 /** After restoreFromHash: light a linked theme's thread, find a linked path,
  *  and on a phone open the Explore pane when the link points at a study view. */
 async function followLink(atlas: Atlas, eng: Engine, p: [number, number] | null, linked: boolean): Promise<void> {
@@ -143,7 +164,7 @@ export function App() {
 
   useEffect(() => {
     let stop: (() => void) | undefined;
-    loadAtlas(setProgress)
+    loadAtlas(setProgress, { roots: false, english: false })
       .then(async (atlas) => {
         S.atlas.value = atlas;
         void loadLayers(atlas);
@@ -160,6 +181,7 @@ export function App() {
             S.selectVerse(first);
           }
         }
+        void bringTheRest(atlas);
         const p = pathFromHash(atlas);
         stop = syncHash(atlas);
         await followLink(atlas, eng, p, linked);
@@ -353,8 +375,9 @@ export function App() {
             ))}
           </div>
           {tab === 'connections' && <Connections a={a} />}
-          {tab === 'word' && <WordStudy a={a} />}
-          {tab === 'themes' && <Themes a={a} />}
+          {(tab === 'word' || tab === 'themes') && !S.rootsReady.value && <p class="panel muted">Loading…</p>}
+          {tab === 'word' && S.rootsReady.value && <WordStudy a={a} />}
+          {tab === 'themes' && S.rootsReady.value && <Themes a={a} />}
           {tab === 'paths' && <Paths a={a} />}
           {tab === 'hubs' && <Hubs a={a} />}
           {tab === 'sources' && <Sources a={a} />}

@@ -57,6 +57,7 @@ export default defineExtra<Data>({
   chapterNote(chapter, d) {
     return d.chapters.get(chapterKey(chapter))?.line ?? null;
   },
+  warm: () => [loadPanels],
   Panel,
   ChapterPanel,
 });

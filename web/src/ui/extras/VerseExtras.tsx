@@ -17,7 +17,8 @@ import { deepen } from '../../depth';
 import * as S from '../../state';
 import { Commentary } from '../commentary/Gate';
 import { accepted, askNotice } from '../commentary/state';
-import { dataState, ensureData } from './data';
+import { dataState, ensureData, loadJson } from './data';
+import { readerHere } from './first-move';
 import { SourceNote, refName, verseHash } from './kit';
 import { levelAtLeast } from './level';
 import { closeExtra, openExtra, openPanel } from './open';
@@ -283,6 +284,40 @@ function VerseNotes({ a, items, at }: { a: Atlas; items: Item[]; at: VerseRef })
   );
 }
 
+/** A verse's lines show this long before what is behind them is fetched, so a
+ * reader stepping through verses fetches nothing for the ones passed by. */
+const WARM_AFTER_MS = 350;
+/** Files fetched ahead at one time, so the reader's own taps are not kept waiting. */
+const WARM_AT_ONCE = 3;
+
+/** Fetch ahead what the panels behind the lines on screen will need (Extra.warm). */
+function useWarm(a: Atlas, items: readonly Item[], verse: VerseRef): void {
+  const open = accepted.value;
+  const key = items.map((it) => it.x.id).join(' ');
+  useEffect(() => {
+    // Not for a reader who asked their browser to save data.
+    if ((navigator as { connection?: { saveData?: boolean } }).connection?.saveData) return;
+    let live = true;
+    const timer = setTimeout(async () => {
+      await readerHere('');
+      const todo: (() => Promise<unknown>)[] = [];
+      for (const { x } of items) {
+        const s = dataState(x);
+        if (!x.warm || s?.state !== 'ready' || (isCommentary(x, 'verse') && !open)) continue;
+        for (const w of x.warm(verse, s.data, a)) todo.push(typeof w === 'string' ? () => loadJson(a, w) : w);
+      }
+      const next = async (): Promise<void> => {
+        while (live && todo.length) await todo.shift()!().catch(() => {});
+      };
+      for (let i = 0; i < WARM_AT_ONCE; i++) void next();
+    }, WARM_AFTER_MS);
+    return () => {
+      live = false;
+      clearTimeout(timer);
+    };
+  }, [a, verse, key, open]);
+}
+
 /** The quiet block under the selected verse. Renders nothing when no extra applies. */
 export function VerseExtras({ a, verse }: { a: Atlas; verse: VerseRef }) {
   const xs = visibleExtras();
@@ -294,6 +329,7 @@ export function VerseExtras({ a, verse }: { a: Atlas; verse: VerseRef }) {
     const line = lineFrom(a, x, () => x.note(verse, s.data));
     if (line) items.push({ x, line });
   }
+  useWarm(a, items, verse);
   if (!items.length) return null;
   return <VerseNotes key={verse} a={a} items={items} at={verse} />;
 }

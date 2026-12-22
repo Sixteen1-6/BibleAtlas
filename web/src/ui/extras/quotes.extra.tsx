@@ -26,5 +26,6 @@ export default defineExtra<Data>({
   note(verse, d) {
     return (levelAtLeast('study') ? d.study : d.simple).get(verse) ?? null;
   },
+  warm: () => ['extras/quotes/notes.json'],
   Panel,
 });
