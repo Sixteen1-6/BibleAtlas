@@ -1,6 +1,44 @@
 {
   "notes": [
     {
+      "id": "1-kings-1-21-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "1 Kings 1:21",
+      "strength": "commonly held",
+      "short": "“Rests with his fathers”: a gentle word for death",
+      "about": "Bathsheba speaks of what will happen once King David has died. She does not say the word: she says he “rests with his fathers.” The books of Kings go on to use the same gentle phrase to record the death of king after king, beginning with David himself.",
+      "figure": {
+        "name": "Euphemism",
+        "ref": "1 Kings 1:21",
+        "words": "rests with his fathers",
+        "means": "dies: death is spoken of gently, as a rest"
+      },
+      "refs": [
+        "1 Kings 2:10",
+        "1 Kings 11:43"
+      ],
+      "limit": "The phrase can hint that death is a rest and not the end, but by itself it does not say all that the New Testament tells of believers who sleep in Jesus. “With his fathers” may point to the tombs of the kings.",
+      "evidence": "George Rawlinson (Barnes’ Notes) calls the phrase a euphemism for death, which becomes the ordinary way of speaking in Kings and Chronicles. Alfred Barry (Ellicott) notes how constantly it records the death of the kings, and thinks it fair to find in it at least the beginning of a belief that death is rest and not extinction.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 1:21",
+          "quote": "Shall sleep - This euphemism for death, rare in the early Scriptures ... becomes in Kings and Chronicles the ordinary mode of speech",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 1:21",
+          "quote": "Here this phrase, so constantly used in the record of the death of the kings, occurs in these books for the first time. ... it seems not unreasonable to recognise in it, at least, a rudimentary belief in death as rest and not extinction.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-18-21-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -249,6 +287,42 @@
       ]
     },
     {
+      "id": "1-kings-2-2-euphemism",
+      "kind": "figure",
+      "form": "euphemism",
+      "ref": "1 Kings 2:2",
+      "strength": "commonly held",
+      "short": "“The way of all the earth” stands for dying",
+      "about": "David tells Solomon that he is dying, but he does not use the word. He speaks of going “the way of all the earth,” a road that everyone who lives on earth must take. Joshua says the same of himself in Joshua 23:14.",
+      "figure": {
+        "name": "Euphemism",
+        "ref": "1 Kings 2:2",
+        "words": "the way of all the earth",
+        "means": "death, the road that all people on earth must take"
+      },
+      "refs": [
+        "Joshua 23:14"
+      ],
+      "evidence": "Jamieson (Jamieson, Fausset and Brown) calls the words a beautiful and impressive periphrasis, a roundabout phrase, for death. Henry says that death is a way, the way of all mankind who live on earth, and not only the end of this life but a passage to a better one.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Kings 2:2",
+          "quote": "I go the way of all the earth--a beautiful and impressive periphrasis for death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "henry",
+          "on": "1 Kings 2:1-11",
+          "quote": "Death is a way; not only a period of this life, but a passage to a better. It is the way of all the earth, of all mankind who dwell on earth",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "1-kings-2-11-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -490,6 +564,52 @@
           "quote": "“David” is named, but Solomon, his son, is understood together with him; see 2Ch 7:10 , where it is expressly added; and 1Ki 10:9 .",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-9-13-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "1 Kings 9:13",
+      "strength": "commonly held",
+      "short": "Hiram’s question shows he scorns the gift",
+      "about": "Hiram has gone to see the towns Solomon gave him, and “he was not pleased with them” (verse 12). His question does not ask which towns they are. It says that he thinks little of them, though he still calls Solomon his brother, as kings did with one another.",
+      "figure": {
+        "name": "Rhetorical question",
+        "part": "in Disparagements",
+        "ref": "1 Kings 9:13",
+        "words": "What are these towns you have given me, my brother?",
+        "means": "Hiram’s low opinion of the towns: they do not please him"
+      },
+      "refs": [
+        "1 Kings 9:12"
+      ],
+      "original": {
+        "note": "In Hebrew the question opens with mah, what, said here with scorn: what sort of towns are these?",
+        "strong": [
+          "H4100"
+        ]
+      },
+      "limit": "The question shows what Hiram thought of the towns, not that they were worthless. Some hold that the land was good but did not suit his people, who lived by trade.",
+      "evidence": "Bullinger lists the question among those asked in disparagement. Keil (Keil and Delitzsch) says the cities did not please Hiram and that his “what” is said in a contemptuous sense; he takes “my brother” as the usual form of address between princes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 9:13",
+          "at": "Erotesis, in Disparagements, pp. 954-955",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/955/mode/1up",
+          "quote": "In Disparagements ... “What cities are these which thou hast given me, my brother?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 9:10-14",
+          "quote": "these cities did not please Hiram. When he went out to see them, he said, \"What kind of cities are these (מה in a contemptuous sense) which thou hast given me, my brother?\" ... as a conventional expression used by princes in their intercourse with one another",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

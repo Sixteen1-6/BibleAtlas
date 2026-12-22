@@ -198,6 +198,50 @@
       ]
     },
     {
+      "id": "james-2-14-question",
+      "kind": "figure",
+      "form": "question",
+      "ref": "James 2:14",
+      "strength": "widely agreed",
+      "short": "“Can such faith save him?” The answer is no",
+      "about": "James asks two questions, not to learn the answer but to press it home. Faith that is only claimed and has no deeds does no good, and it cannot save. A few lines later he gives his verdict: “faith by itself, if it does not result in action, is dead.”",
+      "refs": [
+        "James 2:17"
+      ],
+      "figure": {
+        "name": "Rhetorical question",
+        "ref": "James 2:14",
+        "words": "Can such faith save him?",
+        "means": "No: a faith that is only claimed, and has no deeds, cannot save anyone"
+      },
+      "evidence": "Albert Barnes says the question implies that such faith cannot save, since asking is often the most emphatic way to affirm a thing. John Calvin says it is the same as saying that we do not gain salvation by a cold, bare knowledge of God. Joseph Benson gives the answer outright: surely not.",
+      "limit": "The question does not set James against faith itself. He speaks of a man who says he has faith, a claim without the life that true faith brings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "James 2:14",
+          "quote": "The apostle, therefore, in the question before us, implicitly asserts that faith would not \"profit\" at all unless accompanied with a holy life ... Can faith save him? - It is implied in this question that faith cannot save him, for very often the most emphatic way of making an affirmation is by asking a question.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "calvin",
+          "on": "James 2:14",
+          "quote": "Can faith save him? This is the same as though he had said, that we do not attain salvation by a frigid and bare knowledge of God, which all confess to be most true ... There is then no wonder that James denies that salvation is connected with it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "benson",
+          "on": "James 2:14",
+          "quote": "Can that faith, which is without works, save him? Surely not.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "james-2-21-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -351,6 +395,36 @@
           "on": "James 3:6",
           "quote": "By adding that it is a world of iniquity, it is the same as though he had called it the sea or the abyss. And he suitably connects the smallness of the tongue with the vastness of the world; according to this meaning, A slender portion of flesh contains in it the whole world of iniquity.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "james-3-9-hendiadys",
+      "kind": "figure",
+      "form": "hendiadys",
+      "ref": "James 3:9",
+      "strength": "some interpreters",
+      "short": "“Lord and Father”: two names for the one God",
+      "about": "James joins two names with “and,” yet both belong to the one God. The words can be read as one idea: the God we bless is the very God who is our Father. The same tongue that blesses Him curses people made in His likeness.",
+      "figure": {
+        "name": "Hendiadys",
+        "part": "Nouns",
+        "ref": "James 3:9",
+        "words": "Lord and Father",
+        "means": "one idea: the God we bless, the very God who is our Father"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Hendiadys and explains the two nouns as one: God, even that God who is our Father. The text he used has “God and Father” where the BSB has “Lord and Father.”",
+      "limit": "The writer cited explains the wording of later copies, which have “God” in place of “Lord.” The two names can also be heard apart, each with its own thought.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 3:9",
+          "at": "Hendiadys, or Two for One: Nouns, p. 669",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/669/mode/1up",
+          "quote": "“Therewith bless we God, even the Father.” Lit., the God and Father : i.e., God, yes-even that God who is our Father",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
         }
       ]
