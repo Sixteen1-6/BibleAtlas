@@ -158,6 +158,35 @@
       ]
     },
     {
+      "id": "ecclesiastes-8-1-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Ecclesiastes 8:1",
+      "strength": "some interpreters",
+      "short": "“His face”: the wise man himself",
+      "about": "A man's wisdom brightens his face, and the face here stands for the man himself. It is the wise man as a whole who shines with his wisdom, and the sternness of his face is changed.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Ecclesiastes 8:1",
+        "words": "brightens his face",
+        "means": "the man himself: his wisdom makes the whole man shine"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where the face is put for the whole man, especially marking his presence: wisdom makes his face, that is, the man himself, shine, and his hardness is changed.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 8:1",
+          "at": "Synecdoche of the Part, p. 647",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/647/mode/1up",
+          "quote": "“A man’s wisdom maketh his face to shine (  i.e. , the man himself), and his hardness is changed.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "ecclesiastes-9-4-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -264,6 +293,43 @@
           "quote": "Ecc 11:2 shows that charity is here inculcated. bread--bread corn. ... waters--image from the custom of sowing seed by casting it from boats into the overflowing waters of the Nile, or in any marshy ground. When the waters receded, the grain in the alluvial soil sprang up",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-11-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Ecclesiastes 11:6",
+      "strength": "commonly held",
+      "short": "“In the morning”: early, and keep on",
+      "about": "Sowing in the morning means more than one early hour. The morning, a part of the day, is put for a longer time: begin early and keep on. With the evening that follows, the words may reach further still: early and late, in every season.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Ecclesiastes 11:6",
+        "words": "in the morning",
+        "means": "early and continuously: the morning, a part of the day, is put for a longer, continuing time"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where the morning is put for a more lengthened period or continuous time, and reads it as early and continuously. Matthew Poole reads the morning and the evening as early and late, in all seasons and occasions: do it speedily and continually.",
+      "limit": "The two put it differently: one reads the morning by itself as early and continuously, the other reads morning and evening together as early and late, in all seasons.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ecclesiastes 11:6",
+          "at": "Synecdoche of the Part, p. 656",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/656/mode/1up",
+          "quote": "The Morning is put for a more lengthened period or continuous time ... “In the morning sow thy seed”: i.e., early and continuously.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Ecclesiastes 11:6",
+          "quote": "In the morning, and in the evening; early and late, in all seasons and occasions; do it speedily and continually, be not weary of it.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/ecclesiastes/11.htm",
+          "retrieved": "2026-12-18"
         }
       ]
     },

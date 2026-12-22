@@ -50,6 +50,55 @@
       ]
     },
     {
+      "id": "numbers-6-26-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Numbers 6:26",
+      "strength": "widely agreed",
+      "short": "“Give you peace”: peace for all prosperity",
+      "about": "The priestly blessing closes by asking the LORD to give His people peace. Here peace, one kind of good, is named for the whole: it takes in all prosperity, and may stand for every kind of good and blessing that God gives.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Numbers 6:26",
+        "words": "peace",
+        "means": "all prosperity: peace, one kind of good, is named for the whole"
+      },
+      "original": {
+        "note": "In Hebrew the word is shalom. It can mean more than rest and quiet, taking in prosperity and success of every kind.",
+        "strong": [
+          "H7965"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, where peace is used for plenty, happiness and all kinds of earthly good and blessing. Calvin says the word here signifies not only rest and a tranquil state but all prosperity and success, and he takes that wider sense over its proper one. Benson says all prosperity is included under the word.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 6:26",
+          "at": "Synecdoche of the Species, p. 627",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/627/mode/1up",
+          "quote": "Peace is used for plenty, and happiness; and of all kinds of earthly good and blessing ... “The Lord … give thee peace.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Numbers 6:24-26",
+          "quote": "Finally, it is added, may He “establish peace upon his people,” which others translate a little less literally, “put thee into peace:” and since this word signifies not only rest and a tranquil state, but also all prosperity and success, I willingly embrace this latter sense, although even its proper signification is not disagreeable to me.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 6:24-26",
+          "quote": "Peace Peace with God, with thy own conscience, and with all men; all prosperity is comprehended under this word.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "numbers-10-33-building",
       "kind": "parallelism",
       "form": "building",
@@ -234,6 +283,35 @@
           "quote": "The word spirit is sometimes so used for the soul or life in its manifestations:- Gen 45:27. Num 14:24.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "numbers-14-24-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Numbers 14:24",
+      "refs": [
+        "Numbers 14:30"
+      ],
+      "strength": "some interpreters",
+      "short": "Caleb, named alone, may stand for Joshua too",
+      "about": "Only Caleb is named here as the one the LORD will bring into the land, yet verse 30 spares Joshua too. This can be read as one man named for both: Caleb, who had stood forth first, stands for the two faithful spies, since Joshua shared the same grace and the same courage.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Numbers 14:24",
+        "words": "My servant Caleb",
+        "means": "Caleb, named alone, stands for both faithful spies, since Joshua shared the same grace and was spared with him"
+      },
+      "evidence": "Calvin says that by synecdoche Caleb alone is excepted here, although Joshua shared the same grace, as he had also shared Caleb's courage; Caleb is singled out because he had, as it were, lifted up the banner and stood forth first to encourage Joshua.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 14:24",
+          "quote": "By synecdoche Caleb alone is now excepted, although Joshua was a partaker of the same grace, as he had been also a sharer in his courageous conduct; but Caleb is especially distinguished, because he had, as it were, uplifted the banner, and had stood forth first to encourage Joshua,",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -556,6 +634,82 @@
           "quote": "If there is any ambiguity in the first symbol it is removed in the second. A star is a fitting image of an illustrious king or ruler, and the mention of the sceptre in the words which follow (comp. Gen 49:10 ) shows that it is so employed in the present instance.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "numbers-27-3-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Numbers 27:3",
+      "strength": "some interpreters",
+      "short": "Korah's revolt may stand for all such crimes",
+      "about": "Zelophehad's daughters say their father was not among Korah's followers but died because of his own sin. This can be read as one crime named for many: by Korah's revolt they mean any public crime whose punishment fell on the offender's children, so his family need not lose its inheritance.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Numbers 27:3",
+        "words": "the followers of Korah",
+        "means": "the rebellion of Korah, one crime named, stands for every public crime whose punishment fell on the offender's descendants and cost them their share"
+      },
+      "evidence": "Calvin says the daughters plead that their father had committed no crime that would have shut him out of the allotment of the land: in naming that conspiracy (he calls it the conspiracy of Dathan and Abiram) they include by synecdoche, in his opinion, the other sins whose punishment fell on the offenders' descendants, and his private sin is set against public crime.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Numbers 27:3",
+          "quote": "they plead that their father had committed no crime whereby he might have been excepted from the general allotment of the land; for in the conspiracy of Dathan and Abiram, they include by synecdoche, in my opinion, the other sins, whose punishment affected the posterity of the criminals. ... They distinguish, then, his private sin from any public crime",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "numbers-27-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Numbers 27:17",
+      "strength": "widely agreed",
+      "short": "“Go out and come in”: the whole of daily life",
+      "about": "Moses asks the LORD for a man who will go out and come in before the people. Going out and coming in is a common way of naming the whole of a man's daily life and conduct by some of its acts. Here it may also point to his official work, directing the people in all their affairs.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Numbers 27:17",
+        "words": "go out and come in",
+        "means": "the whole of a man's daily life and conduct, named by some of its acts, and here perhaps his official work as leader too"
+      },
+      "original": {
+        "note": "In Hebrew the same two verbs, to go out and to come in, are used twice: first of the leader himself, then in a form that means to make the people go out and come in.",
+        "strong": [
+          "H3318",
+          "H0935"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Synecdoche of the Species, the phrase being used of official actions or of life in general. C. F. Keil (Keil and Delitzsch) says it describes men's conduct in everyday life, and sums up the verse as directing the people in all their affairs. C. J. Elliott (Ellicott's Commentary) says it denotes the ordinary life of man.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 27:16-17",
+          "at": "Synecdoche of the Species, p. 630",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/630/mode/1up",
+          "quote": "To go out and come in is used of official actions or of life in general ... set a man over the congregation, Which may go out before them, and which may go in before them, and which may lead them out, and which may bring them in",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 27:15-17",
+          "quote": "who should go out and in before them, and should lead them out and in, i.e., preside over and direct them in all their affairs. ... (\"go out,\" and \"go in\") is a description of the conduct of men in every-day life",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 27:17",
+          "quote": "The expression going out and coming in is used here, as in many other places, to denote the ordinary life of man",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

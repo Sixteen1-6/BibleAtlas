@@ -144,6 +144,35 @@
       ]
     },
     {
+      "id": "proverbs-1-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 1:11",
+      "strength": "some interpreters",
+      "short": "“Lie in wait for blood”: for a man to kill",
+      "about": "Sinners entice the young man to join them as they lie in wait for blood. Blood is named for the man whose blood it is: they mean to ambush some man they may kill.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Proverbs 1:11",
+        "words": "blood",
+        "means": "some man whom they may kill, his blood being named for the man himself"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where blood is put for man: to lie in wait for blood is to lie in wait for some man whom they may kill.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 1:11",
+          "at": "Synecdoche of the Part, p. 644",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/644/mode/1up",
+          "quote": "Blood is put for man, as we say “poor blood” for “poor fellow” ... “Let us lay wait for blood”: i.e., for some man whom we may kill.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "proverbs-1-12-same",
       "kind": "parallelism",
       "form": "same",
@@ -186,6 +215,35 @@
           "quote": "i. e., \"We will be as all-devouring as Sheol. The destruction of those we attack shall be as sudden as that of those who go down quickly into the pit.\" Some render the latter clause, and upright men as those that go down to the pit. \"Pit\" here is a synonym for Sheol, the great cavernous depth, the shadow-world of the dead.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-1-16-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 1:16",
+      "strength": "some interpreters",
+      "short": "“Their feet run to evil”: the men themselves",
+      "about": "The father warns his son that the sinners' feet run to evil. The feet, the part that runs, are named for the whole man: the sinners themselves hurry to do evil.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Proverbs 1:16",
+        "words": "their feet",
+        "means": "the sinners themselves, quick and eager to do evil"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Part, where the feet are put for the whole man in respect to carefulness or quickness: their feet, that is, they, run to evil.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 1:16",
+          "at": "Synecdoche of the Part, p. 648",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/648/mode/1up",
+          "quote": "The Feet are put for the whole man, in respect to carefulness, quickness, etc. ... “Their feet (i.e., they) run to evil.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -934,6 +992,39 @@
       ]
     },
     {
+      "id": "proverbs-3-20-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 3:20",
+      "strength": "commonly held",
+      "short": "“Dew” here: all the water that falls from the sky",
+      "about": "The clouds drip with dew, but the dew stands for more than itself: all the water that comes down from the sky, rain as well as dew. One kind of moisture is named for all of it, and all of it comes by the LORD's knowledge.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Proverbs 3:20",
+        "words": "dew",
+        "means": "all the water that comes down from the sky, rain as well as dew"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the dew represents, by synecdoche, all the waters that come down from heaven and make the earth fruitful. Joseph Benson says rain is included under the dew, being of the same nature and use.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 3:20",
+          "quote": "The טל added on the object accusative represents synecdochically all the waters coming down from heaven and fructifying the earth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Proverbs 3:20",
+          "quote": "And the clouds drop down dew Under which rain is comprehended, as being of the same nature and use.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "proverbs-4-8-same",
       "kind": "parallelism",
       "form": "same",
@@ -1411,6 +1502,95 @@
       ]
     },
     {
+      "id": "proverbs-6-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 6:17",
+      "strength": "commonly held",
+      "short": "“Haughty eyes”: proud people themselves",
+      "about": "The first thing the LORD hates is “haughty eyes,” and the eyes lifted high stand for the whole person whose pride shows in his looks. The rest of the list may work the same way, with the tongue and the other parts named for the people who sin with them.",
+      "refs": [
+        "Proverbs 6:18"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: the eye lifted up for a proud man",
+        "ref": "Proverbs 6:17",
+        "words": "haughty eyes",
+        "means": "proud people: the eyes lifted high in pride are put for the whole man and his high looks"
+      },
+      "original": {
+        "note": "In Hebrew the words are eyes that are lifted high: ayin, “eye,” with rum, “to be high.”",
+        "strong": [
+          "H5869",
+          "H7311"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where the eye lifted up is put for a proud man and his high looks, as soaring eyes in Psalm 18:27 mean proud people. A. R. Fausset (Jamieson, Fausset and Brown) notes the Hebrew is eyes of loftiness and says the eyes, tongue and the rest are put for persons.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 6:17",
+          "at": "Synecdoche of the Part, p. 647",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/647/mode/1up",
+          "quote": "The Eye lifted up is put for a proud man, and his high looks ... “Thou wilt save the afflicted people: but wilt bring down high looks (Heb., soaring eyes)”: i.e., proud people. So Pro 6:17 (margin).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Proverbs 6:17",
+          "quote": "proud look--literally, \"eyes of loftiness\" ( Psa 131:1 ). Eyes, tongue, &c., for persons.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-6-18-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 6:18",
+      "strength": "widely agreed",
+      "short": "“Feet” that run to evil: the people themselves",
+      "about": "The verse speaks of “feet that run swiftly to evil,” but the feet stand for the whole man: people who are quick and eager to carry out the evil they intend. The feet are named for the man because the point is how fast he goes to it.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: the feet for the whole man",
+        "ref": "Proverbs 6:18",
+        "words": "feet that run swiftly to evil",
+        "means": "people who readily and greedily carry out their wicked plans; the feet are put for the whole man, in respect of his quickness"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where the feet are put for the whole man in respect of quickness, and reads the feet as persons. Adam Clarke explains them as he who works iniquity with greediness; Joseph Benson as those who greedily and readily carry out their wicked designs.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 6:18",
+          "at": "Synecdoche of the Part, p. 648",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/648/mode/1up",
+          "quote": "The Feet are put for the whole man, in respect to carefulness, quickness, etc. ... “Feet (i.e., persons) that be swift in running to mischief.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Proverbs 6:18",
+          "quote": "Feet that be swift in running to mischief - he who works iniquity with greediness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Proverbs 6:16-19",
+          "quote": "Feet that be swift in running to mischief Such as greedily and readily execute their wicked designs, without any restraint or delay.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "proverbs-6-26-same",
       "kind": "parallelism",
       "form": "same",
@@ -1831,6 +2011,35 @@
           "quote": "Violence covereth the mouth of the wicked - As blessings shall be on the head of the just, so the violence of the wicked shall cover their face with shame and confusion. Their own violent dealings shall be visited upon them.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-10-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 10:6",
+      "strength": "some interpreters",
+      "short": "“The head of the righteous”: the man himself",
+      "about": "Blessings are said to rest on the head of the righteous, but the head stands for the whole man: the blessings are on the righteous person himself.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: the head for the man himself",
+        "ref": "Proverbs 10:6",
+        "words": "the head of the righteous",
+        "means": "the righteous man himself, on whom the blessings rest"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where the head is put for the man himself, and reads the blessings as being upon the righteous man himself.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 10:6",
+          "at": "Synecdoche of the Part, p. 645",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/645/mode/1up",
+          "quote": "The Head is put for the man himself ... “Blessings are upon the head of the just”: i.e., upon the man himself.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -2654,6 +2863,46 @@
           "quote": "Driven away, to wit, in his death, as is gathered from the opposite clause;",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/proverbs/14.htm",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-15-8-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 15:8",
+      "strength": "commonly held",
+      "short": "“Sacrifice”: one kind put for all their offerings",
+      "about": "The verse names “sacrifice,” one kind of offering, but it stands for more: all the offerings the wicked bring. It may reach further still, to all their religious services, even the costliest. What they bring is detestable to the LORD, while the prayer of the upright is His delight.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Proverbs 15:8",
+        "words": "sacrifice",
+        "means": "all the offerings of the wicked, or more widely all their religious services; one kind is put for the rest"
+      },
+      "original": {
+        "note": "In Hebrew the word is zebach, properly a slain offering, only part of which went to the altar and most to a sacrificial meal; here it serves as the name for all the offerings.",
+        "strong": [
+          "H2077"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the word, properly the slain offering only partly brought to the altar and mostly given to a sacrificial feast, is here by synecdoche the name for all the sacrifice the law appointed, the outward offering. Joseph Benson takes it as all the religious services of the wicked, even the most costly, one kind being put for all the rest.",
+      "limit": "The two differ on how far the word reaches: one reads all the offerings the law appointed, the other all religious services.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 15:8",
+          "quote": "זבח, which, when it is distinguished from עולה, means (cf. Pro 7:14 ) the sacrifice only in part coming to the altar, for the most part applied to a sacrificial feast, is here the common name for the bloody, and, per synecdochen, generally the legally-appointed sacrifice, consisting in external offering.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Proverbs 15:8-9",
+          "quote": "The sacrifice of the wicked Or the religious services, yea, the best and most costly of them, one kind being put for all the rest",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -4472,6 +4721,69 @@
           "quote": "The Antithetic parallelism is the next that I shall specify, when a thing is illustrated by its contrary being opposed to it. ... of which the following are examples: ... The cloyed will trample upon an honey-comb; But to the hungry every bitter thing is sweet",
           "read": "the 1816 printing, in the scan at archive.org/details/lecturesonsacred02lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-27-9-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 27:9",
+      "strength": "some interpreters",
+      "short": "“The heart”: the whole person made glad",
+      "about": "Oil and incense “bring joy to the heart,” and the heart here may stand for the whole person, not one part of him. That would explain why, in Hebrew, the second line can speak of “his” friend: the friend of the one whose heart is made glad.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Proverbs 27:9",
+        "words": "the heart",
+        "means": "the whole person who is made glad, not one part of him"
+      },
+      "original": {
+        "note": "In Hebrew the second line has rea, “friend,” with “his,” and the “his” can point back to the heart, spoken of as a person; the heart is lev.",
+        "strong": [
+          "H3820",
+          "H7453"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) takes the “his” of “his friend” to point back to the heart. He compares the way German speaks of a heart comforted by a friend, and says that in such cases the word heart does not mean a distinct part of the person but, by synecdoche, the whole person.",
+      "limit": "The second half of the verse is read in more than one way, and this reading rests on one of them, where “his” points back to the heart.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Proverbs 27:9",
+          "quote": "In this explanation רעהו is well referred back to לב: and (more than) the sweet advice of his friend. ... the construction is as when we say, in the German language: ... [nothing does more good to a heart than when a friend sympathizingly comforts it] ... In such cases the word \"Herz\" [heart] does not designate a distinct part of the person, but, synecdochically, it denotes the whole person.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "proverbs-27-14-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Proverbs 27:14",
+      "strength": "some interpreters",
+      "short": "Loud blessing: one kind of flattery for all",
+      "about": "The proverb pictures one who blesses his neighbor in a loud voice, early in the morning. That one act stands for every kind of flattery. Such praise is not taken as a blessing; it is counted as a curse.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Proverbs 27:14",
+        "words": "blesses his neighbor with a loud voice",
+        "means": "all kinds of flattery, of which this loud, early praise is one example"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, where one example is put for all kinds of similar things: blessing a friend with a loud voice is put for all kinds of flattery.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Proverbs 27:14",
+          "at": "Synecdoche of the Species, p. 634",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/634/mode/1up",
+          "quote": "“Blessing” a friend with a loud voice, is put for all kinds of flattery.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

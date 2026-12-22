@@ -160,6 +160,58 @@
       ]
     },
     {
+      "id": "1-samuel-1-22-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 Samuel 1:22",
+      "strength": "widely agreed",
+      "short": "“Permanently”: for all of Samuel's life",
+      "about": "Hannah will take Samuel to appear before the LORD and to stay there permanently. A word for all time is put for a part of time: he would stay there as long as he lived, as Hannah says when she gives him to the LORD in verse 28.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole: time for a portion of time",
+        "ref": "1 Samuel 1:22",
+        "words": "stay there permanently",
+        "means": "for as long as Samuel lived: his whole life given to the LORD's service"
+      },
+      "refs": [
+        "1 Samuel 1:28"
+      ],
+      "original": {
+        "note": "In Hebrew permanently is ad olam, until forever, a word for all time here used of one lifetime.",
+        "strong": [
+          "H5769"
+        ]
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Synecdoche of the Whole, time put for a portion of time: abide for ever means as long as he lives. Keil (Keil and Delitzsch): remain there for ever, that is, his whole life long. Poole: once presented to the Lord, he may continue in His service as long as he lives.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 1:22",
+          "at": "Synecdoche of the Whole: time for a portion of time, p. 639",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/639/mode/1up",
+          "quote": "1Sa 1:22 . -“That he (Samuel) may appear before the Lord, and there abide for ever”: i.e. , as long as he lives.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 1:21-22",
+          "quote": "When the weaning had taken place, Hannah would bring her son up to the sanctuary, to appear before the face of the Lord, and remain there for ever, i.e., his whole life long.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 1:22",
+          "quote": "that when once he is presented to the Lord, he may continue in his service as long as he liveth",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/1.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-2-1-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -553,6 +605,52 @@
           "quote": "Also the Strength of Israel Who is perfectly able to bring to pass all his purposes, and to make good all his declarations; will not lie He gives God his title, to show the reason why he neither can nor will lie.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-20-26-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "1 Samuel 20:26",
+      "strength": "widely agreed",
+      "short": "“Saul said nothing”: nothing about David",
+      "about": "At the New Moon meal, with David's seat empty, Saul said nothing that day. The words are wider than the meaning: he said nothing about David's absence, thinking him ceremonially unclean, though he may have spoken of other things. On the next day he asks about him.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: a universal negative",
+        "ref": "1 Samuel 20:26",
+        "words": "Saul said nothing that day",
+        "means": "Saul said nothing that day about David or his empty seat"
+      },
+      "refs": [
+        "1 Samuel 20:27"
+      ],
+      "evidence": "Bullinger lists the verse in Figures of Speech under Synecdoche of the Genus, a universal negative that does not deny particularly: nothing about David or his absence. Keil (Keil and Delitzsch): Saul said nothing about David's absenting himself. Henry: nothing is said of David; Saul took no notice that he missed him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 20:26",
+          "at": "Synecdoche of the Genus: a universal negative, p. 618",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/618/mode/1up",
+          "quote": "“Nevertheless Saul spake not anything that day”: i.e. , concerning David or about his absence. He did speak, of course, but not specifically about the matter referred to.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 20:26",
+          "quote": "On this (first) day Saul said nothing, sc., about David's absenting himself",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 20:24-34",
+          "quote": "David is missed from the feast on the first day, but nothing is said of him. ... But that day Saul took no notice that he missed David, but said within himself, \"Surely he is not clean",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },

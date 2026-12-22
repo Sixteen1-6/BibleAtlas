@@ -72,6 +72,111 @@
       ]
     },
     {
+      "id": "exodus-3-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 3:17",
+      "strength": "commonly held",
+      "short": "“Milk and honey”: the plenty of a fruitful land",
+      "about": "God promises “a land flowing with milk and honey.” Milk and honey, two sweet and good foods, are named for the plenty of a fruitful land. They may take in every good thing it would yield, with pasture and fruit of all kinds. The promise may also answer the fear of going hungry there.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: honey put for all that is sweet",
+        "ref": "Exodus 3:17",
+        "words": "a land flowing with milk and honey",
+        "means": "a fruitful land with plenty of good food"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, honey put for whatever is sweet and delicious: the land is filled with all satisfying and delightful things, fruitful, with pasture and fruits of all kinds. Calvin says the words answer the fear of a barren land: they need not fear want, for God would give them food in plenty, as if the land were filled with rivers of milk and honey.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 3:17",
+          "at": "Synecdoche of the Species, p. 626",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/626/mode/1up",
+          "quote": "“A land flowing with milk and honey”: i.e., filled with all satisfying and delightful things, sweet and good: i.e., a region irrigated and fruitful, abounding with pasture and fruits of all kinds.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 3:17",
+          "quote": "With the same object he affirms that the whole country flows “with milk and honey,” lest its barrenness should alarm them, because famine had driven their fathers out from thence. ... they need not fear want, because God will abundantly supply them with food, as if the whole of that land were filled with rivers of milk and honey.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-4-30-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 4:30-31",
+      "strength": "commonly held",
+      "short": "“The people”: those gathered, named as all Israel",
+      "about": "The signs were done “before the people,” and “they believed” and worshiped. “The people” can mean those who were gathered there, a part of Israel spoken of as the whole: the elders of verse 29, or an assembly met to hear them.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 4:30",
+        "words": "the people",
+        "means": "those gathered to hear Aaron and see the signs, a part of Israel named as the whole people"
+      },
+      "evidence": "Calvin calls it a synecdoche, a part of the people put for the whole, and prefers this to the reading that all Israel believed once the news was spread, since the worship that follows needed a public assembly. Jamieson (Jamieson, Fausset and Brown) says the people who believed were the elders.",
+      "limit": "Some read it of the whole people, who believed once the news was spread among them. Those who take it of a part differ on who was there: the elders only, or a wider assembly.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 4:31",
+          "quote": "Either this is a synecdoche, a part of the people being put for the whole, or else Moses signifies that after the announcement was published, all with one consent embraced the message of their deliverance. I prefer the former meaning; because their solemn adoration is immediately subjoined, which could only have taken place in a public assembly.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 4:29-31",
+          "quote": "Aaron was spokesman, and Moses performed the appointed miracles--through which “the people” (that is, the elders) believed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-5-1-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 5:1",
+      "strength": "some interpreters",
+      "short": "“Hold a feast”: the feast named for all the worship",
+      "about": "Moses and Aaron ask that Israel may go to “hold a feast” to the LORD. The feast, one part of their worship, may be named here for the whole of it. In verse 3 the same request is to go “to sacrifice to the LORD our God.”",
+      "refs": [
+        "Exodus 5:3"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 5:1",
+        "words": "hold a feast",
+        "means": "the whole solemn worship of God, named by the feast that was part of it"
+      },
+      "original": {
+        "note": "In Hebrew the verb is chagag, which means properly to keep a feast.",
+        "strong": [
+          "H2287"
+        ]
+      },
+      "evidence": "Calvin says the word properly means to hold a feast but also takes in whatever is connected with it, so that by synecdoche it is taken here for the solemn worship of God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 5:1",
+          "quote": "The word which Moses uses means properly to hold a feast, but also embraces whatever is connected with it; and, therefore, by synecdoche, it is taken here, as also in other passages, for the solemn worship of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "exodus-5-3-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -204,6 +309,96 @@
           "quote": "Here is line upon line, to assure them that they should be brought triumphantly out of Egypt ... I will bring you out. I will rid you. I will redeem you. ... Let man take the shame of his unbelief, which needs such repetitions; and let God have the glory of his condescending grace, which gives us such repeated assurances for our satisfaction.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "exodus-9-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 9:6",
+      "strength": "widely agreed",
+      "short": "“All the livestock”: all kinds, not every animal",
+      "about": "The verse says all the livestock of the Egyptians died. “All” is put for the greater part: every kind of livestock in the field named in verse 3 was struck, but not every animal, for the Egyptians still had livestock to bring in before the hail (verses 19-21).",
+      "refs": [
+        "Exodus 9:3",
+        "Exodus 9:19-21"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: all put for the greater part",
+        "ref": "Exodus 9:6",
+        "words": "All the livestock of the Egyptians died",
+        "means": "livestock of every kind died in great numbers across Egypt, though not every single animal"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Genus, all put for the greater part: all kinds of cattle, not every animal. Keil (Keil and Delitzsch) says all is not absolute but popular usage, limited to cattle in the field. Jamieson (Jamieson, Fausset and Brown) says not every beast, but many of each herd. Calvin calls it a comprehensive expression, as many animals remained.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 9:6",
+          "at": "Synecdoche of the Genus, p. 614",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/614/mode/1up",
+          "quote": "“And all the cattle of Egypt died”: i.e., all kinds of cattle, not all the individual animals of all species. The Heb. has no article. The kinds of cattle are particularised in verse 3.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 9:6",
+          "quote": "In the words “all the cattle of the Egyptians died,” all is not to be taken in an absolute sense, but according to popular usage, as denoting such a quantity, that what remained was nothing in comparison; and, according to Exo 9:3, it must be entirely restricted to the cattle in the field.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Exodus 9:6",
+          "quote": "all the cattle of Egypt died--not absolutely every beast, for we find ... that there were still some left; but a great many died of each herd--the mortality was frequent and widespread.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 9:2-6",
+          "quote": "As to his saying that “all the cattle died,” it is a comprehensive expression, for immediately it will appear that a considerable number of animals still remained. But he means that the herds were everywhere destroyed, and the flocks smitten by the murrain",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-9-25-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 9:25",
+      "strength": "commonly held",
+      "short": "“Every plant” and “every tree”: not each one",
+      "about": "The hail struck throughout the land, beat down every plant and stripped every tree. These sweeping words are not meant of each single one: they may mean most of them, or plants and trees of every kind. The locusts would later eat “whatever is left after the hail” (Exodus 10:5).",
+      "refs": [
+        "Exodus 10:5"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 9:25",
+        "words": "every plant of the field and stripped every tree",
+        "means": "not each plant and tree without exception; perhaps most of them, or plants and trees of every kind"
+      },
+      "evidence": "Keil (Keil and Delitzsch) says the expressions every herb and every tree are not to be taken absolutely, as Exodus 10:5 shows. Benson reads them as most of them, or herbs and trees of all sorts, as appears from Exodus 10:12 and 10:15.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 9:25",
+          "quote": "The expressions, “every herb,” and “every tree,” are not to be taken absolutely, just as in Exo 9:6, as we may see from Exo 10:5.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Exodus 9:25",
+          "quote": "Every herb of the field: every tree That is, most of them, or herbs and trees of all sorts, as appears from Exo 10:12; Exo 10:15.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1054,6 +1249,88 @@
       ]
     },
     {
+      "id": "exodus-18-21-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 18:21",
+      "strength": "some interpreters",
+      "short": "Four marks of a judge stand for every needed virtue",
+      "about": "Jethro names four marks of the men Moses should choose: capable, God-fearing, trustworthy, and averse to dishonest gain. These four can be read as a part put for the whole, standing for all the rare virtues a judge needs. Deuteronomy 1:13 names others: wise, understanding, and respected men.",
+      "refs": [
+        "Deuteronomy 1:13"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 18:21",
+        "words": "capable men from among the people—God-fearing, trustworthy men who are averse to dishonest gain",
+        "means": "all the rare virtues a judge must have: the four qualities named stand for the whole of them"
+      },
+      "evidence": "John Calvin says Jethro lists four qualifications for judges, ability, the fear of God, integrity and contempt of riches, not to shut out others named in Deuteronomy 1, but to show that rare virtues are needed, which he takes in by synecdoche under these four.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 18:21",
+          "quote": "Jethro enumerates four qualifications which must be principally regarded in the appointment of judges, viz., ability in business, the fear of God, integrity, and the contempt, of riches, not to exclude others whereof ... mention is made in the first chapter of Deuteronomy, but to signify ... that extraordinary virtues are required which, by synecdoche, he embraces in these four.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 20:4",
+      "strength": "some interpreters",
+      "short": "Idols named for every kind of man-made worship",
+      "about": "The command forbids making an idol in the form of anything in the heavens, on the earth, or in the waters. One kind of false worship is named, but it can be read as a part put for the whole, forbidding every way of worship people invent for themselves, since God's worship must fit His own nature.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 20:4",
+        "words": "You shall not make for yourself an idol",
+        "means": "every way of worship that people invent for themselves, not only the making of idols"
+      },
+      "evidence": "John Calvin says the sum of the command is that God's worship must be spiritual, to fit His nature, and that although Moses speaks only of idolatry, by synecdoche he condemns all the false services people have invented, as he does throughout the Law.",
+      "limit": "The wider reach does not set aside the plain sense: the command still forbids making any image to stand for God.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 20:4",
+          "quote": "The sum is, that the worship of God must be spiritual, in order that it may correspond with His nature. For although Moses only speaks of idolatry, yet there is no doubt but that by synecdoche, as in all the rest of the Law, he condemns all fictitious services which men in their ingenuity have invented.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-7-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 20:7",
+      "strength": "some interpreters",
+      "short": "Not misusing God's name means honoring it always",
+      "about": "The command forbids one wrong: taking the LORD's name in vain, above all in oaths. It can be read as a part put for the whole: God's name is to be honored with reverence not only when people swear by it, but whenever it is spoken.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 20:7",
+        "words": "You shall not take the name of the LORD your God in vain",
+        "means": "keep God's name in reverence whenever it is spoken, not only in oaths: the one wrong named stands for the whole duty"
+      },
+      "evidence": "John Calvin calls it a plain synecdoche: to win due reverence for His name, God forbids its being taken in vain, chiefly in oaths, and His name is to be honored whenever it is mentioned, not only when people swear by it. He adds that here the species is put for the genus, one kind for the whole class.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 20:7",
+          "quote": "There is a manifest synecdoche in this Commandment; for in order that God may procure for His name its due reverence, He forbids its being taken in vain, especially in oaths. ... Moreover, it is clear that not only when we swear by God, His name is to be reverently honored, but whenever mention of it is made. ... Since, then, reason dictates that the species is put for the genus",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "exodus-20-7-understatement",
       "kind": "figure",
       "form": "understatement",
@@ -1181,6 +1458,256 @@
       ]
     },
     {
+      "id": "exodus-20-10-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 20:10",
+      "strength": "widely agreed",
+      "short": "“Within your gates”: the gate stands for the town",
+      "about": "The Sabbath rest reached even the foreigner living among Israel. The gate, one part of a town, is named for the whole town: the foreigner within your gates is the one who lives in your towns and villages, and he too was to rest.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part: the gate put for the whole town",
+        "ref": "Exodus 20:10",
+        "words": "within your gates",
+        "means": "in your towns and villages: the gate, one part of a town, is named for the whole town"
+      },
+      "evidence": "Bullinger lists the phrase under Synecdoche of the Part, the gate put for the whole city, and reads it as within your cities. Keil (Keil and Delitzsch) says it means in the cities, towns and villages of the land, not in the houses, since the word is used of town gates. Matthew Poole explains it as dwelling within your walled cities, villages or territories.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 20:10",
+          "at": "Synecdoche of the Part, p. 650",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/650/mode/1up",
+          "quote": "The phrase “within thy gates” means within thy cities.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 20:8-11",
+          "quote": "\"Within thy gates\" is equivalent to in the cities, towns, and villages of thy land, not in thy houses ... (a gate) is only applied to the entrances to towns, or large enclosed courts and palaces, never to the entrances into ordinary houses, huts, and tents.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 20:10",
+          "quote": "That dwells within thy cities, which have walls and gates, or within thy villages or territories.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/20.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-12-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 20:12",
+      "strength": "widely agreed",
+      "short": "Father and mother stand for all who hold their place",
+      "about": "The command names a father and mother, but one relation is put for all of its kind. The honor it asks is owed also to those who stand in a parent's place, such as rulers and others set over us. It may take in teachers of the faith as well.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: one example put for all of its kind",
+        "ref": "Exodus 20:12",
+        "words": "your father and mother",
+        "means": "all who stand in a parent's place over us, such as rulers, as well as our own parents"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, one example put for all: all who stand in the place of parents. John Calvin says the command reaches beyond its words: by synecdoche it gives a rule that lawful commands be honored. Keil (Keil and Delitzsch) has father and mother include spiritual teachers and the powers ordained of God; Matthew Poole, all superiors and governors.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 20:12",
+          "at": "Synecdoche of the Species, p. 635",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/635/mode/1up",
+          "quote": "“Honour thy father and thy mother”: i.e., all who stand in the place of parents.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 20:12",
+          "quote": "Still, from the principle already stated, it is to be understood that this Commandment extends further than the words imply ... In this commandment, then, as in the others, God by synecdoche embraces, under a specific rule, a general principle, viz., that lawful commands should obtain due reverence from us.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 20:12",
+          "quote": "But by father and mother we are not to understand merely the authors and preservers of our bodily life, but also the founders, protectors, and promoters of our spiritual life, such as prophets and teachers ... also the guardians of our bodily and spiritual life, the powers ordained of God, to whom the names of father and mother ... may justly be applied",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 20:12",
+          "quote": "And because these laws are brief, and yet comprehensive, under these are contained all our superiors and governors.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/20.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-13-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 20:13",
+      "strength": "widely agreed",
+      "short": "“Murder” stands for every wrong against life",
+      "about": "The command names the worst wrong against a neighbor's life, murder. One sin is put for its whole kind: the command also forbids violence and blows, and the hatred and anger that lead to them. Jesus taught the same of anger in Matthew 5:21-22.",
+      "refs": [
+        "Matthew 5:21-22"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 20:13",
+        "words": "murder",
+        "means": "every wrong that harms or threatens another's life, from violence and blows to hatred and anger"
+      },
+      "evidence": "John Calvin says God names one injury all detest, and that under the word kill all violence, smiting and aggression are included by synecdoche. Matthew Henry has it forbid anything hurtful to life, with hatred and rash anger, of which he says our Saviour expounds it. Keil (Keil and Delitzsch) has it condemn every act that endangers life; Matthew Poole extends it to anger, hatred and blows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 20:13",
+          "quote": "In order, however, that God may the better restrain us from all injury of others, He propounds one particular form of it, from which men’s natural sense is abhorrent ... It will, however, more clearly appear hereafter, that under the word kill is included by synecdoche all violence, smiting, and aggression.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Exodus 20:12-17",
+          "quote": "thou shalt not do any thing hurtful or injurious to the health, ease, and life, of thy own body, or any other person's unjustly. ... it forbids all malice and hatred to the person of any ... also all rash anger upon sudden provocations, and hurt said or done, or aimed to be done, in passion: of this our Saviour expounds this commandment",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 20:13",
+          "quote": "Accordingly, in the command, \"Thou shalt not kill,\" not only is the accomplished fact of murder condemned, whether it proceed from open violence or stratagem ... but every act that endangers human life, whether it arise from carelessness ... or wantonness ... or from hatred, anger, and revenge",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 20:13",
+          "quote": "must be extended not only to the external act of killing, but to all motions of the heart or tongue which tend that way, as anger, hatred, envy, malice, strife, blows",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/20.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-16-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 20:16",
+      "strength": "commonly held",
+      "short": "False witness named for every false accusation",
+      "about": "The command speaks of false testimony against a neighbor, as given in court. Under that one kind it takes in others like it: it forbids every false accusation and slander that harms a neighbor's good name, in court or out of it.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 20:16",
+        "words": "bear false witness",
+        "means": "false testimony against a neighbor in court, one kind of sin named for every false accusation that harms his good name"
+      },
+      "evidence": "Calvin finds here the same synecdoche he notes in the earlier commandments: God takes in many things under one head, so that though the words seem to speak only of testifying in court, all false accusations are forbidden. Poole says the command forbids not only perjury in judgment but all unjust censure, slander and backbiting, and that other sins of a like nature are contained under this kind.",
+      "limit": "Some read the words themselves as wide enough to forbid every false report, with no figure.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 20:16",
+          "quote": "The same synecdoche exists here, which I have pointed out in the previous Commandments, for God comprises many things under a single head. ... Although God seems only to prescribe that no one, for the purpose of injuring the innocent, should go into court, and publicly testify against him, yet it is plain that the faithful are prohibited from all false accusations",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 20:16",
+          "quote": "doth not only forbid perjury in judgment, but also all unjust censure, slander, backbiting ... But under this kind are contained other sins of a like, though less sinful, nature, as in the other commands.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/20.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-22-13-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 22:13",
+      "strength": "commonly held",
+      "short": "“Bring it as evidence”: the whole put for a piece",
+      "about": "If a wild beast tore an animal left in a man's care, he was to bring it as evidence. The words name the whole animal, but what is meant is a part of it: one of the pieces, perhaps one the beast had left, brought to show that it had been torn.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole: the whole put for one of its parts",
+        "ref": "Exodus 22:13",
+        "words": "bring it",
+        "means": "some part of the torn animal, one of the pieces, brought to show that it was torn"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Whole, where the whole is put for one of its parts: let him bring it, that is, one of the pieces. Poole says it means some part of the torn creature, which the wild beast had perhaps left.",
+      "limit": "Some take it to be the torn carcass itself, and some render the words as bringing a witness or other evidence of the loss.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 22:13",
+          "at": "Synecdoche of the Whole, p. 637",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/637/mode/1up",
+          "quote": "“If it be torn in pieces, then let him bring it (i.e., one of the pieces) for witness.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 22:13",
+          "quote": "Let him bring it; it, i.e. some part of the torn creature, which the wild beast haply had left",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/22.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "exodus-22-22-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 22:22",
+      "strength": "commonly held",
+      "short": "Widow and orphan named for all the helpless",
+      "about": "The law forbids mistreating any widow or orphan. That does not leave others free to be wronged: widows and orphans are one kind of helpless people, named for all who have no one on earth to help them.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: one kind put for the whole class",
+        "ref": "Exodus 22:22",
+        "words": "any widow or orphan",
+        "means": "all kinds of afflicted and helpless people, of whom widows and orphans are one kind"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, where widows and fatherless are put for all kinds of afflicted: one class is put for all helpless people. Calvin, on this law together with Leviticus 19:33-34, says the substance of both is that all who are destitute and without earthly help are under God's guardianship.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 22:22",
+          "at": "Synecdoche of the Species, p. 629",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/629/mode/1up",
+          "quote": "Widows and Fatherless are put for all kinds of afflicted ... “Ye shall not afflict any widow, or fatherless child.” Surely it does not follow that they might afflict all others. No! one kind or class is put for all similar kinds of helpless people.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Leviticus 19:33-34",
+          "quote": "In the first passage He includes widows and orphans together with strangers; in the latter He enumerates strangers only; yet the substance is the same, viz., that all those who are destitute and deprived of earthly succor, are under the guardianship and protection of God, and preserved by His hand",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "exodus-22-28-same",
       "kind": "parallelism",
       "form": "same",
@@ -1237,6 +1764,35 @@
           "quote": "Gods; not gods falsely so called, as some would have it ... but magistrates and governors, whether civil or ecclesiastical, as it is evident both from Acts 23:3-5 and from the following words, which explain the former, according to the common use of Scripture",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/22.htm",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-23-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 23:4",
+      "strength": "some interpreters",
+      "short": "Ox and donkey named as examples of any stray",
+      "about": "The law names an enemy's stray ox or donkey, but these two may be given only as examples. The command would then take in whatever of his has strayed: a horse, a camel, or even a child would surely be returned to him too.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species: one example put for all of its kind",
+        "ref": "Exodus 23:4",
+        "words": "ox or donkey",
+        "means": "anything of his that has strayed, of which an ox and a donkey are given as examples"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, in divine precepts, where one example is put for all similar things: the ox and ass are named only as examples, and a horse, a camel or a child would surely be included in the command.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 23:4",
+          "at": "Synecdoche of the Species, p. 635",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/635/mode/1up",
+          "quote": "The “ox and ass” are mentioned only as examples, for surely a horse, or camel, or child, etc., would be included in the command.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1300,6 +1856,60 @@
       ]
     },
     {
+      "id": "exodus-23-20-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 23:20",
+      "strength": "widely agreed",
+      "short": "“An angel”: a common word for one particular Angel",
+      "about": "God promises to send an angel, a word used of any messenger. Here the common word names one particular Angel, of whom God says, “My Name is in him” (Exodus 23:21). Many read Him not as a created angel but as God Himself made known, the Angel of the LORD, Christ.",
+      "refs": [
+        "Exodus 23:21"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: a common name put for a proper one",
+        "ref": "Exodus 23:20",
+        "words": "an angel",
+        "means": "one particular Angel, in whom God's Name is; many read Him as the Angel of the LORD, Christ"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Genus, where a name common to many is used of one above all: Christ is called the Angel. Calvin says no common angel is meant but the chief of all angels, Christ, called by the name of the Angel. Clarke thinks Christ, the Angel of the Covenant, more likely meant. Keil (Keil and Delitzsch) says he was no created spirit but Jehovah made manifest.",
+      "limit": "Some have taken the angel to be Moses or Joshua, or a created angel.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 23:20",
+          "at": "Synecdoche of the Genus, p. 622",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/622/mode/1up",
+          "quote": "A name common to many is used of one par excellence ... So Christ is called “the Lord.” ... The Angel ... Gen 48:16. Exo 23:20",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 23:20",
+          "quote": "no common angel is designated, but the chief of all angels, who has always been also the Head of the Church ... there is no absurdity in designating Christ by the name of the Angel",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Exodus 23:20",
+          "quote": "Some have thought that this was Moses, others Joshua, because the word ... malach signifies an angel or messenger; but as it is said, Exo 23:21, My name is in him, ... it is more likely that the great Angel of the Covenant, the Lord Jesus Christ, is meant, in whom dwelt all the fullness of the Godhead bodily.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Exodus 23:20-27",
+          "quote": "The name of Jehovah was in this angel (Exo 23:21), that is to say, Jehovah revealed Himself in him; ... This angel was not a created spirit, therefore, but the manifestation of Jehovah Himself, who went before them in the pillar of cloud and fire, to guide and to defend them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "exodus-32-1-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1353,6 +1963,36 @@
           "quote": "The Hebrew word rendered \"gods\" is simply the name of God in its plural form. The image made was single ... they wished for some visible material object as the symbol of the divine presence, which should go before them as the pillar of fire had done.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "exodus-32-3-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 32:3",
+      "strength": "some interpreters",
+      "short": "“All the people”: those who wore earrings",
+      "about": "The verse says “all the people” took off their gold earrings. “All” may be put here for the greater part, meaning that part of the people who wore earrings. The whole people would then be named for the part of it that gave.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus: all put for the greater part",
+        "ref": "Exodus 32:3",
+        "words": "all the people",
+        "means": "the greater part of the people: those of them who wore gold earrings"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, where all is put for the greater part, and explains all the people here as that part of the people who wore the earrings.",
+      "limit": "Some writers take “all the people” at full strength, to stress how readily the whole people gave. The note says only that “all” here may mean those who wore earrings.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 32:3",
+          "at": "Synecdoche of the Genus, p. 614",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/614/mode/1up",
+          "quote": "“And all (i.e., the greater part of) the people break off the golden earrings which were in their ears”: i.e., that part of the people who wore them.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -1414,6 +2054,40 @@
           "quote": "Supply after the word “sin,” “well and good,” “I am content,” or some such phrase. Similar instances of aposiopesis will be found in Dan 3:15",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "exodus-34-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Exodus 34:17",
+      "strength": "commonly held",
+      "short": "“Molten gods”: one kind of idol named for all",
+      "about": "The verse forbids “molten gods,” idols cast from metal. One kind is named, but the command covers every image made for worship, of wood, stone or any other material. Cast idols may be singled out because Israel had just made the golden calf, or because costly metal stirs idol worship all the more.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Exodus 34:17",
+        "words": "molten gods",
+        "means": "every kind of image made for worship, whether of metal, wood, stone or any other material"
+      },
+      "evidence": "John Calvin says that by synecdoche the ban on molten gods takes in all kinds of images, since God hates metal no more than wood or stone, and that molten ones are named because costly material inflames idol worship more. Matthew Poole says graven idols and every other kind are meant too, and that molten ones are named because Israel's late idol was of that kind.",
+      "limit": "The verse itself names only cast idols. Its wider reach is drawn from the nature of the command and from other passages that forbid every kind of image.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Exodus 34:17",
+          "quote": "There is no doubt but that he comprehends by synecdoche, all kinds of images, when he forbids the making of molten gods; because metal is no more abominated by God than wood, or stone ... but, inasmuch as the insane zeal of superstition is the more inflamed by the value of the material or the beauty of the workmanship, Moses especially condemned molten gods.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "poole",
+          "on": "Exodus 34:17",
+          "quote": "Nor graven, nor any other, as it plainly appears both from the nature of the things, and from many parallel scriptures; but he mentions molten, because their late idol was of that kind.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/exodus/34.htm",
+          "retrieved": "2026-12-18"
         }
       ]
     }
