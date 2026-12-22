@@ -1,6 +1,42 @@
 {
   "notes": [
     {
+      "id": "2-samuel-1-5-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 1:5",
+      "strength": "some interpreters",
+      "short": "“Do you know” is “have you known” in Hebrew",
+      "about": "David asks the young man how he knows that Saul and Jonathan are dead. In Hebrew the question is worded as if the knowing were already done: “have you known.” It can be read as asking about what he knows now.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 1:5",
+        "part": "Past for present",
+        "words": "do you know",
+        "means": "“have you known,” spoken of as already done, for what the man knows now"
+      },
+      "original": {
+        "note": "In Hebrew the word for “know” here has the form often used for what is already done: “have you known.”",
+        "strong": [
+          "H3045"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of the Tenses, The Past for the Present. He gives David's question as how hast thou known, that is, how dost thou know.",
+      "limit": "Hebrew often uses this form of the word for what a person knows now, so it need not carry any special stress.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 1:5",
+          "at": "Heterosis of the Tenses, The Past for the Present, p. 517",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/517/mode/1up",
+          "quote": "“How hast thou known (i.e., how dost thou know) that Saul and Jonathan his son are dead?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-1-16-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -457,6 +493,117 @@
           "quote": "\"Make a covenant with me; behold, so is my hand with thee (i.e., so will I stand by thee), to turn all Israel to thee.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-3-18-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 3:18",
+      "strength": "some interpreters",
+      "short": "“I will save” may be read “to save” in Hebrew",
+      "about": "Abner repeats what the LORD said to David about saving Israel through him. In the usual Hebrew text the word can be read “to save,” with no “I will.” On that reading, it can be taken as the LORD saying what He Himself will do: “I will save.”",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 3:18",
+        "part": "“To save” for “I will save”",
+        "words": "I will save",
+        "means": "the Hebrew read as “to save,” standing for “I will save”"
+      },
+      "original": {
+        "note": "In the usual Hebrew text the word can be read “to save” or “he has saved.” It has no word or ending for “I will.”",
+        "strong": [
+          "H3467"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of Moods, Infinitive for Indicative. He gives the words as by the hand of David to save Israel, that is, I shall save.",
+      "limit": "The same Hebrew word can also be read “he has saved.” Scholars differ on the wording as well: many Hebrew copies and the ancient translations have “I will save” here, and in them there is no such change of form.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 3:18",
+          "at": "Heterosis of Moods, Infinitive for Indicative, p. 515",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/515/mode/1up",
+          "quote": "“By the hand of my servant David to save my people Israel”: i.e., I shall save.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-3-28-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 3:28",
+      "strength": "some interpreters",
+      "short": "“Blood” is “bloods” in Hebrew",
+      "about": "David says that he and his kingdom are guiltless of the blood of Abner, whom Joab had killed. In Hebrew the word is “bloods,” as if there were many. It can be read as meaning much blood.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 3:28",
+        "part": "Plural for singular",
+        "words": "blood",
+        "means": "“bloods,” said for much blood"
+      },
+      "refs": [
+        "2 Samuel 3:27"
+      ],
+      "original": {
+        "note": "In Hebrew the word is “bloods,” the form used for more than one.",
+        "strong": [
+          "H1818"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of Number, The Plural for the Singular. He gives the word as bloods, that is, much blood.",
+      "limit": "Hebrew often says “bloods” of blood shed by violence, so the word can also be taken simply of Abner's killing, without saying how much blood there was.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 3:28",
+          "at": "Heterosis of Number, The Plural for the Singular, p. 529",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/529/mode/1up",
+          "quote": "“Bloods”: i.e., much blood.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-3-33-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 3:33",
+      "strength": "some interpreters",
+      "short": "“Will Abner die” in Hebrew may mean “did Abner die”",
+      "about": "David sings this lament when Abner is already dead. In Hebrew the line speaks of his dying in the form often used for what is still to come. It can be read as asking about what has already happened: did Abner die as a fool dies?",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 3:33",
+        "part": "Future for past",
+        "words": "Should Abner die",
+        "means": "“will Abner die,” said for “did Abner die”"
+      },
+      "original": {
+        "note": "In Hebrew the word for “die” here has the form often used for what is still to come: “will he die.”",
+        "strong": [
+          "H4191"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of the Tenses, The Future for the Past. He gives the line as will Abner die as a fool dieth, that is, died Abner.",
+      "limit": "The same Hebrew words can also be taken to ask whether Abner should have died in this way, which is close to the BSB's “Should Abner die.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 3:33",
+          "at": "Heterosis of the Tenses, The Future for the Past, pp. 522-523",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/522/mode/1up",
+          "quote": "“And the king lamented over Abner, and said, Will Abner die as a fool dieth?” (i.e., as in A.V. ... , Died Abner, etc.).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1277,6 +1424,44 @@
       ]
     },
     {
+      "id": "2-samuel-12-3-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 12:3",
+      "strength": "some interpreters",
+      "short": "The lamb “drank”: in Hebrew, “will drink”",
+      "about": "In Nathan's story the poor man's lamb ate his food, drank from his cup and slept in his arms. In Hebrew these three words have the form often used for what is still to come. Here they can be read as telling what the lamb did in the past.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 12:3",
+        "part": "Future for past",
+        "words": "drank",
+        "means": "“will drink,” said for “drank”"
+      },
+      "original": {
+        "note": "In Hebrew the words for eating, drinking and lying down here all have the form often used for what is still to come.",
+        "strong": [
+          "H0398",
+          "H8354",
+          "H7901"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of the Tenses, The Future for the Past. He gives the words as she will eat, that is, did eat; will drink, that is, drank; and will lie, that is, lay.",
+      "limit": "Hebrew also uses this form for things done again and again in the past, and the words can be taken that way here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 12:3",
+          "at": "Heterosis of the Tenses, The Future for the Past, pp. 522-523",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/522/mode/1up",
+          "quote": "“She will (i.e., did) eat of his own meat, and will drink (i.e., drank) of his own cup, and will lie (i.e., lay) in his bosom, and so she became unto him as a daughter.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-12-10-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1700,6 +1885,42 @@
       ]
     },
     {
+      "id": "2-samuel-16-20-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 16:20",
+      "strength": "some interpreters",
+      "short": "Absalom's “we” can be read as “I”",
+      "about": "Absalom asks Ahithophel, “What should we do?” He says “we,” but it can be read as one man asking about himself: what should I do?",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 16:20",
+        "part": "Plural for singular",
+        "words": "we",
+        "means": "“we,” said by Absalom for “I”"
+      },
+      "original": {
+        "note": "In Hebrew “we” is not a separate word. It is part of the word for “do,” which has the form used for more than one.",
+        "strong": [
+          "H6213"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of Person and Number, The Plural for the Singular. He gives Absalom's question as what shall we, that is, I, do.",
+      "limit": "In Hebrew Absalom's request for counsel is worded to more than one person, so “we” can also be taken plainly, of him and those with him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 16:20",
+          "at": "Heterosis of Person and Number, The Plural for the Singular, p. 525",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/525/mode/1up",
+          "quote": "“Then said Absalom to Ahithophel, Give counsel among you What shall we (i.e., I) do?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-samuel-16-22-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -1806,6 +2027,45 @@
         }
       ],
       "limit": "The BSB fills in the word “shekels”, here and in Genesis 37:28."
+    },
+    {
+      "id": "2-samuel-18-23-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "2 Samuel 18:23",
+      "strength": "some interpreters",
+      "short": "“Then run!” can be read as “you may run”",
+      "about": "Ahimaaz keeps asking to run with the news, and at last Joab says, “Then run!” The word has the form of an order, but it can be read as giving permission: Ahimaaz may run, as he asked.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "2 Samuel 18:23",
+        "part": "Order for permission",
+        "words": "Then run",
+        "means": "“you may run”: permission given in the form of an order"
+      },
+      "refs": [
+        "2 Samuel 18:22"
+      ],
+      "original": {
+        "note": "In Hebrew Joab's answer is one word, “Run,” in the form used for an order.",
+        "strong": [
+          "H7323"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse in Figures of Speech under Heterosis of Moods, Imperative for Subjunctive. He says the imperative very often implies only permission, and gives “Run” here as thou mayest run.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 Samuel 18:23",
+          "at": "Heterosis of Moods, Imperative for Subjunctive, p. 515",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/515/mode/1up",
+          "quote": "Hence the Imperative very often implies only permission: ... “Run”: i.e., thou mayest run.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The word can also be taken just as it stands, as Joab telling Ahimaaz to run."
     },
     {
       "id": "2-samuel-18-32-euphemism",

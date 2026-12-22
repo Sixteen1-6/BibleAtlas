@@ -1197,6 +1197,48 @@
       ]
     },
     {
+      "id": "hosea-4-8-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Hosea 4:8",
+      "strength": "commonly held",
+      "short": "“Their hearts”: one word standing for each of many",
+      "about": "They “set their hearts on iniquity.” The Hebrew wording turns from many to one here: “they” lift up “his” soul. The one “soul” can stand for each of many: each priest's own heart set on the sin or, on another reading, the heart of each of the people.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Singular for plural",
+        "ref": "Hosea 4:8",
+        "words": "their hearts",
+        "means": "each one's heart, taken one by one: the Hebrew has “his soul,” one put for many"
+      },
+      "original": {
+        "note": "In Hebrew, “they lift up” has the form for many, but “his soul” that follows has the form for one, where the BSB has “their hearts.”",
+        "strong": [
+          "H5375",
+          "H5315"
+        ]
+      },
+      "evidence": "John Calvin says the number is changed: the verbs are plural, but “his soul” is singular, so a change of number is necessary; he prefers the sense that the priests lifted up the soul of each. C. F. Keil says the singular in “his soul” is to be taken distributively, every one of them his soul.",
+      "limit": "Whose heart is meant is read in more than one way: the priests' own, or the hearts of the people, whom the priests lift up in their sin.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 4:8",
+          "quote": "The number is changed: ... in the plural number, They will eat the sin, and will lift up, etc., in the third person; and then his soul it may be, their own; it is, however, a pronoun in the singular number: hence a change of number is necessary. ... I prefer the latter exposition ... that the priests lifted up the soul of each, by relieving their consciences",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 4:8",
+          "quote": "The singular suffix attached to naphshō (his soul) is to be taken distributively: \"(they) every one his soul.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-4-8-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1343,6 +1385,47 @@
           "quote": "The Ephraimites were numerous and potent, and are here put for the whole ten tribes.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hosea-4-19-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Hosea 4:19",
+      "strength": "commonly held",
+      "short": "A storm still to come, spoken of as already here",
+      "about": "“The whirlwind has wrapped them in its wings” speaks as if the storm were already upon Israel. Yet their being carried off to a distant land was still to come. Speaking of it this way can show how certain the judgment was.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "One tense for another",
+        "ref": "Hosea 4:19",
+        "words": "has wrapped them",
+        "means": "spoken of as already upon them, though it is still to come: Israel will be carried off to a distant land"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “has wrapped” has a form usually used for what is already done.",
+        "strong": [
+          "H6887"
+        ]
+      },
+      "evidence": "E. B. Pusey (Barnes' Notes) says the certainty of Israel's doom is denoted by its being spoken of in the past, though Israel should yet be hurried into captivity. Joseph Benson reads it as “binds,” the present put to denote instant futurity: they should be suddenly taken away into a distant land.",
+      "limit": "One reading takes the word as “is binding,” said of what is just about to happen. Others read it of a storm that had already seized Israel and would carry them away.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Hosea 4:19",
+          "quote": "The certainty of Israel's doom is denoted by its being spoken of in the past. It was certain in the divine judgment. ... Israel should be hurried by the mighty wrath of God into captivity in a distant land",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Hosea 4:19",
+          "quote": "Or rather, binds , or, is binding her up , the present tense being put to denote instant futurity. The passage is strongly figurative, to signify that they should be suddenly taken away out of their country, and carried with irresistible force, and incredible speed, into a distant land.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3160,6 +3243,40 @@
       ]
     },
     {
+      "id": "hosea-10-11-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Hosea 10:11",
+      "strength": "some interpreters",
+      "short": "A yoke told as laid on, but perhaps still to come",
+      "about": "God says of Ephraim, the heifer that loves to thresh, “I will place a yoke on her fair neck.” The Hebrew wording speaks as if He had already done it. It can be read as telling, as good as done, of the heavy yoke that was still to come.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for future",
+        "ref": "Hosea 10:11",
+        "words": "I will place a yoke",
+        "means": "spoken of in Hebrew as already done, though it can be read as still to come: a heavy yoke put on Ephraim's neck"
+      },
+      "original": {
+        "note": "In Hebrew, the words are “I passed over” her fair neck, in a form usually used for what is already done.",
+        "strong": [
+          "H5674"
+        ]
+      },
+      "evidence": "C. F. Keil says it would be different now, calls the word a prophetic perfect (a form for what is done, used of what is to come), and says the actual idea is that of putting a heavy yoke upon the neck.",
+      "limit": "Others read the words of what God had already done: a lighter yoke He had laid on Israel before, or troubles He had already sent to tame them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 10:11",
+          "quote": "But it would be different now. עברתּי על, a prophetic perfect: I come over the neck, used in a hostile sense, and answering to our \"rushing in upon a person.\" The actual idea is that of putting a heavy yoke upon the neck, not of putting a rider upon it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-10-11-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -3507,6 +3624,50 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/882/mode/1up",
           "quote": "Human affections and feelings are attributed to God: not that He has such feelings; but, in infinite condescension, He is thus spoken of in order to enable us to comprehend Him. ... Repentance is attributed to God. ... Hos 11:8",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-11-12-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Hosea 11:12",
+      "strength": "commonly held",
+      "short": "“Holy ones” in Hebrew can be read as the one God",
+      "about": "Judah “is faithful to the Holy One.” The Hebrew word has the form for many, yet it can be read of the one God, as in Joshua 24:19. The form may be one of majesty, or it may rest on the mystery of the Trinity.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "Hosea 11:12",
+        "words": "the Holy One",
+        "means": "can be read as God Himself: a word in the form for many, said of the one God"
+      },
+      "refs": [
+        "Joshua 24:19"
+      ],
+      "original": {
+        "note": "In Hebrew, the word is qedoshim, “holy ones,” in the form for many.",
+        "strong": [
+          "H6918"
+        ]
+      },
+      "evidence": "C. F. Keil says the word is used of God, as in Proverbs 9:10 and Joshua 24:19, as an intensive plural of majesty. E. B. Pusey (Barnes' Notes) says it is better, perhaps, read as “the All-Holy,” that the same plural is used of God elsewhere, and that its use is founded on the mystery of the Trinity, though it does not teach it.",
+      "limit": "Others take the word as “the saints,” God's holy people, and not as God Himself. Those who read it of God do not explain the form for many in the same way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 11:12",
+          "quote": "Qedōshı̄m is used of God, as in Pro 9:10 (cf. Jos 24:19 ), as an intensive pluralis majestatis, construed with a singular adjective",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 11:12",
+          "quote": "Or (better perhaps, with the E. M) \"with the All-Holy.\" The same plural is used of God elsewhere ( Jos 24:19 ; and in Pro 30:3 ); and its use, like that of the ordinary name of God, is founded on the mystery of the Trinity. It does not teach it, but neither can it be accounted for in any other way.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3938,6 +4099,40 @@
       ]
     },
     {
+      "id": "hosea-13-14-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Hosea 13:14",
+      "strength": "some interpreters",
+      "short": "“Your plagues”: a word for many may add force",
+      "about": "“Where, O Death, are your plagues?” can be heard as a cry of triumph over death. The Hebrew word for “plagues” has the form for many. It may be read not as counting many plagues, but as saying the one word, “plague,” with greater force.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Plural for singular",
+        "ref": "Hosea 13:14",
+        "words": "plagues",
+        "means": "plague or pestilence, perhaps put in the form for many to give the word greater force"
+      },
+      "original": {
+        "note": "In Hebrew, the word is deber, “plague” or “pestilence,” put here in the form for many.",
+        "strong": [
+          "H1698"
+        ]
+      },
+      "evidence": "C. F. Keil says the end of death is expressed still more forcibly in these triumphant words, and calls the Hebrew word an intensive plural of the word for plague or pestilence.",
+      "limit": "This is one reading, and some Hebrew copies have the form for one. The verse itself is also read in more than one way: as a promise of victory over death, or as a rescue God was ready to give and Israel refused.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 13:14",
+          "quote": "The cessation or annihilation of death is expressed still more forcibly in the triumphant words: \"Where are thy plagues (pestilences), O death? where thy destruction, O hell?\" ... דּבריך is an intensive plural of debher, plague, pestilence",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-13-14-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -4073,6 +4268,40 @@
           "quote": "One plant is not enough to express the graces of God's elect people. The lily depicts its lovely growth; but as it wants duration and firmness, the deeply rooted cedars of Lebanon are added; these, however, are fruitless, therefore the fruitful, peace-bearing, fragrant, ever green olive is added.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "hosea-14-8-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "Hosea 14:8",
+      "strength": "some interpreters",
+      "short": "God's answer, told as given, may still be to come",
+      "about": "God says of Ephraim, “It is I who answer and watch over him.” The Hebrew wording speaks of the answer as already given. It can be read as telling what God will yet do for Israel, as though it were done.",
+      "figure": {
+        "name": "Heterosis",
+        "part": "Past for future",
+        "ref": "Hosea 14:8",
+        "words": "answer",
+        "means": "spoken of in Hebrew as already done, though it can be read of what God will yet do for Israel"
+      },
+      "original": {
+        "note": "In Hebrew, the word for “answer” has the form used for what is already done.",
+        "strong": [
+          "H6030"
+        ]
+      },
+      "evidence": "C. F. Keil says the verse adds a notice of what God has done and will do for Israel, and calls the word he renders “I hearken” a prophetic perfect (a form for what is done, used of what is to come).",
+      "limit": "Others read it plainly of what is past: God says that He has already heard Ephraim's words and answered them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 14:8",
+          "quote": "To this there is appended a notice of what God has done and will do for Israel, to which greater prominence is given by the emphatic אני: I, I hearken (‛ânı̄thı̄ a prophetic perfect), and look upon him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
