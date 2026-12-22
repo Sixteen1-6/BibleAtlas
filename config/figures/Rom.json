@@ -793,6 +793,45 @@
       ]
     },
     {
+      "id": "romans-2-21-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Romans 2:21",
+      "strength": "some interpreters",
+      "short": "“Teach” and “steal,” each said twice in one question",
+      "about": "Paul asks those who teach others whether they teach themselves, and those who preach against stealing whether they steal. In each question one verb is said twice, in two forms. The next verse does the same with adultery.",
+      "refs": [
+        "Romans 2:22"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of verbs in different moods and tenses",
+        "ref": "Romans 2:21",
+        "words": "who teach others, do you not teach yourself? You who preach against stealing, do you steal",
+        "means": "the word for what they tell others is said again of themselves"
+      },
+      "original": {
+        "note": "In Paul's Greek the forms differ: didaskōn, teaching, then didaskeis, do you teach; kleptein, to steal, then klepteis, do you steal.",
+        "strong": [
+          "G1321",
+          "G2813"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists Romans 2:21-23 under Polyptoton, among verbs repeated in different moods and tenses, and prints each pair in Greek: teaching and teach, to steal and steal.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 2:21-23",
+          "at": "Polyptoton: verbs repeated in different moods and tenses, pp. 271-272",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/271/mode/1up",
+          "quote": "“Thou therefore that teachest ( ὁ διδάσκων ho didaskōn ) another, teachest ( διδάσκεις , didaskeis ) thou not thyself? Thou that preachest a man should not steal , dost thou steal ( μὴ κλέπτειν, κλέπτεις , mee kleptein, klepteis )?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-2-27-hendiadys",
       "kind": "figure",
       "form": "hendiadys",
@@ -1173,6 +1212,49 @@
           "quote": "By wrath, understand God’s judgment, which meaning it has everywhere. ... for Paul meant no other thing, than that condemnation only is what is brought on us all by the law",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "romans-4-18-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Romans 4:18",
+      "strength": "commonly held",
+      "short": "“Against all hope,” “in hope”: one word, said twice",
+      "about": "Abraham believed “against all hope” and yet “in hope.” One word is used twice. The first can be read as the hope that nature and reason give, and he had none of it; the second, as faith given by God. With no ground for hoping, he still in hope relied on God’s promise.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of a noun in different cases",
+        "ref": "Romans 4:18",
+        "words": "Against all hope, Abraham in hope believed",
+        "means": "the first hope may be what nature and reason could give, which was gone; the second may be faith, resting on God’s promise"
+      },
+      "original": {
+        "note": "In Paul's Greek one noun, elpis, hope, stands twice almost side by side in two cases: par' elpida, against hope, then ep' elpidi, in hope.",
+        "strong": [
+          "G1680"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Polyptoton, a noun repeated in different cases. John Calvin says Paul uses the word hope twice: first for the likely grounds that nature and reason give, then for the faith given by God, by which Abraham relied on the promise.",
+      "limit": "The first words may also be read as above hope: his faith went past all that he could conceive. The word hope is said twice either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 4:18",
+          "at": "Polyptoton: nouns repeated in different cases, p. 282",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/282/mode/1up",
+          "quote": "“Who against hope believed in hope ( παῤ ἐλπίδα ἐπ̓ ἐλπίδι , par elpida ep elpidi ).",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 4:18",
+          "quote": "But Paul uses the word hope twice in this verse: in the first instance, he means a probable evidence for hoping, such as can be derived from nature and carnal reason; in the second he refers to faith given by God; for when he had no ground for hoping he yet in hope relied on the promise of God",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4227,6 +4309,39 @@
       ]
     },
     {
+      "id": "romans-11-13-apostrophe",
+      "kind": "figure",
+      "form": "apostrophe",
+      "ref": "Romans 11:13",
+      "strength": "some interpreters",
+      "short": "Paul turns to speak to “you Gentiles”",
+      "about": "Paul has been writing about Israel, its stumbling and its fullness to come (verses 11 and 12). In the middle of this he says, “I am speaking to you Gentiles.” This can be read as a turning aside from his subject to address them directly.",
+      "refs": [
+        "Romans 11:11-12"
+      ],
+      "figure": {
+        "name": "Apostrophe",
+        "part": "to Men: to certain definite persons",
+        "ref": "Romans 11:13",
+        "words": "I am speaking to you Gentiles",
+        "means": "the Gentiles, addressed directly in the middle of what Paul is saying about Israel"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Apostrophe to Men, to certain definite persons, and says Paul turns and addresses “you Gentiles” in the midst of his revelation concerning the past and future of Israel.",
+      "limit": "This note does not settle whether Paul means the Gentile believers in Rome or Gentiles as a whole. If he means the believers in Rome, he is turning to some of his own readers, not to people who are absent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 11:13-14",
+          "at": "Apostrophe to Men: To certain definite persons, p. 903",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/903/mode/1up",
+          "quote": "He turns and addresses “ you Gentiles ” in the midst of his revelation concerning the past and future of Israel.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-11-17-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -4488,6 +4603,42 @@
       ]
     },
     {
+      "id": "romans-11-36-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Romans 11:36",
+      "strength": "some interpreters",
+      "short": "“Him” said three times: from, through and to God",
+      "about": "Paul says that all things are “from Him and through Him and to Him.” Three times in one sentence he says the same word, “Him,” each time after a different small word. In Paul's Greek the word is repeated in two forms.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of nouns and pronouns in different cases",
+        "ref": "Romans 11:36",
+        "words": "from Him and through Him and to Him",
+        "means": "the same word for God, said three times over"
+      },
+      "original": {
+        "note": "In Paul's Greek “Him” is one word in two cases: autou after “from” and “through,” then auton after “to.”",
+        "strong": [
+          "G0846"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Polyptoton, among nouns and pronouns repeated in different cases, and marks the three phrases: of Him, through Him, to Him.",
+      "limit": "The note is about the repeated word. It does not claim that the three phrases stand for the Father, the Son and the Spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 11:36",
+          "at": "Polyptoton: nouns repeated in different cases, p. 282",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/282/mode/1up",
+          "quote": "“For of Him , and through Him , and to Him are all things.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-12-1-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -4652,6 +4803,42 @@
           "quote": "evil is to be taken for that malicious wickedness by which an injury is done to men; and good for that kindness, by which help is rendered to them; and there is here an antithesis usual in Scripture, when vices are first forbidden and then virtues enjoined. ... “turning away,” corresponds better with the opposite clause; for he not only bids us to exercise kindness, but even to cleave to it.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "romans-12-15-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "Romans 12:15",
+      "strength": "some interpreters",
+      "short": "“Rejoice” and “weep”: each word is said twice",
+      "about": "“Rejoice with those who rejoice; weep with those who weep.” In each half the command and the people it points to share one word. In Paul's Greek that word comes in two forms.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "of verbs with their infinitives or participles",
+        "ref": "Romans 12:15",
+        "words": "Rejoice with those who rejoice; weep with those who weep",
+        "means": "the same word is used for what to do and for those to do it with"
+      },
+      "original": {
+        "note": "In Paul's Greek each pair is one verb in two forms: chairein, to rejoice, with chairontōn, those rejoicing; klaiein, to weep, with klaiontōn, those weeping.",
+        "strong": [
+          "G5463",
+          "G2799"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) gives the verse under Polyptoton as two examples of a verb repeated, first as an infinitive and then as a participle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 12:15",
+          "at": "Polyptoton: verbs with their infinitives or participles, pp. 274-275",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/274/mode/1up",
+          "quote": "In this verse we have two examples of the repetition of the infinitive and participle. “ Rejoice with them that do rejoice ... and weep with them that weep",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

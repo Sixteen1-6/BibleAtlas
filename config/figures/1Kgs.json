@@ -325,6 +325,44 @@
       ]
     },
     {
+      "id": "1-kings-1-40-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Kings 1:40",
+      "strength": "some interpreters",
+      "short": "Joyful with joy: gladness with hardly a limit",
+      "about": "When Solomon is made king, the people play flutes and rejoice “with such a great joy”. In Hebrew each of these is joined with a noun of its own root: they piped with pipes, and were joyful with joy. The doubling can show how great their gladness was: it had hardly any limit.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "1 Kings 1:40",
+        "words": "playing flutes and rejoicing with such a great joy",
+        "means": "that the people's joy had hardly any limit"
+      },
+      "original": {
+        "note": "In Hebrew two pairs stand side by side, each from one root: “piped with pipes”, and joyful with a great joy.",
+        "strong": [
+          "H2490",
+          "H2485",
+          "H8056",
+          "H8057"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Polyptoton, among verbs joined with a noun of the same root. He marks both pairs, the piping with pipes and the rejoicing with joy, and says the people's joy scarcely knew bounds.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 1:40",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "“The people piped with pipes, and rejoiced with great joy ”: i.e., their joy scarcely knew bounds.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-1-52-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -870,6 +908,66 @@
           "source": "ellicott",
           "on": "1 Kings 8",
           "quote": "Solomon, and he alone, stands forth, both as the representative of the people before God in sacrifice and prayer, and as the representative of God in blessing and exhortation of the people. He is for the time king, priest, and prophet, in one — in this a type of the true “Son of David,” the true “Prince of Peace.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-8-27-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Kings 8:27",
+      "strength": "widely agreed",
+      "short": "“The highest heaven”: the heavens of the heavens",
+      "about": "Solomon says that “heaven, the highest heaven” cannot contain God. In Hebrew the highest heaven is called the heavens of the heavens. The word, set upon itself, names heaven at its highest and widest. If even that cannot hold God, the temple Solomon has built cannot.",
+      "refs": [
+        "Deuteronomy 10:14"
+      ],
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Nouns repeated in different numbers",
+        "ref": "1 Kings 8:27",
+        "words": "heaven, the highest heaven",
+        "means": "the highest heaven, or the heavens in their widest reach"
+      },
+      "original": {
+        "note": "In Hebrew one word comes three times here: the heavens, and the heavens of the heavens.",
+        "strong": [
+          "H8064"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words under Polyptoton, among nouns repeated in another number, and takes them as the highest heaven. Joseph Benson says the highest heaven is called this for its eminence and its wide reach. C. F. Keil (Keil and Delitzsch) and Alfred Barry (Ellicott) explain the doubled words as the heavens in their widest extent.",
+      "limit": "The writers put the weight in slightly different places: on the highest heaven, or on the heavens in their whole extent.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 8:27",
+          "at": "Polyptoton, Nouns repeated in different numbers, p. 284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "The heaven and heaven of heavens cannot contain thee ... i.e., the highest heaven.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 8:27-28",
+          "quote": "behold, the heaven and the heaven of heavens (i.e., the heavens in their widest extent, cf. Deu 10:14) cannot contain Thee",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 8:27",
+          "quote": "nay, the third and highest, therefore most extensive heaven, called, for its eminence and comprehensiveness, the heaven of heavens, cannot contain thee",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 8:27",
+          "quote": "“the heaven of heavens” — the heaven, that is, in all its vastest extent — “cannot contain;”",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }

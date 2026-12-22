@@ -473,6 +473,42 @@
       ]
     },
     {
+      "id": "1-samuel-4-5-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Samuel 4:5",
+      "strength": "some interpreters",
+      "short": "“Such a great shout”: in Hebrew, “shouted a shout”",
+      "about": "When the ark came into the camp, all Israel “raised such a great shout” that the ground shook. In Hebrew the verb for shout stands with its own noun: they shouted a shout, and a great one. The pair may tell how very loud and long the cry was.",
+      "figure": {
+        "name": "Polyptoton",
+        "part": "Verbs with cognate noun",
+        "ref": "1 Samuel 4:5",
+        "words": "raised such a great shout",
+        "means": "gave a very loud shout and kept it up"
+      },
+      "original": {
+        "note": "In Hebrew the verb rua, to shout, is joined with its own noun, teruah, a shout: “shouted a shout”.",
+        "strong": [
+          "H7321",
+          "H8643"
+        ]
+      },
+      "evidence": "Bullinger lists the verse under Polyptoton, a verb with its own noun, used where great emphasis is meant, and explains the pair here as a very loud cry, prolonged or sustained.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 4:5",
+          "at": "Polyptoton, Verbs with cognate noun, p. 276",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/276/mode/1up",
+          "quote": "A verb and a cognate noun are used together, when great emphasis is placed upon the assertion or expression. ... “All Israel shouted with a great shout ”: i.e., with a very loud and prolonged or sustained cry.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-5-12-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -1468,6 +1504,38 @@
           "quote": "was it consistent with the dignity of the king of Israel to lead armies in pursuit of a weak and helpless individual like David?",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-24-20-inflections",
+      "kind": "figure",
+      "form": "inflections",
+      "ref": "1 Samuel 24:20",
+      "strength": "some interpreters",
+      "short": "“You will be king”: Saul says it with added weight",
+      "about": "Saul, who has been hunting David, now says to him, “I know for sure that you will be king.” Behind “you will be king” the verb for reign is said twice, one form right after the other. The repeat adds weight to Saul's words: David will surely be king.",
+      "figure": {
+        "name": "Polyptoton",
+        "ref": "1 Samuel 24:20",
+        "words": "you will be king",
+        "means": "the verb said twice, which adds weight: David will surely be king"
+      },
+      "original": {
+        "note": "In Hebrew the verb malak, to reign or be king, is said twice, word for word: reigning, you will reign.",
+        "strong": [
+          "H4427"
+        ]
+      },
+      "evidence": "Clarke sets the literal Hebrew, with its doubled verb, beside the words that David shall surely be king. He adds that Saul knew this before and yet went on pursuing David.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "1 Samuel 24:20",
+          "quote": "I know well that thou shalt surely be king - Hebrew, Reigning, thou shalt reign. He knew this before; and yet he continued to pursue him with the most deadly hatred.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
