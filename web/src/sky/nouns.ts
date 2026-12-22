@@ -1,4 +1,4 @@
-// The people, places, themes, events and nouns of the sky page, and how everything on it is
+// The people, places, themes, events and words of the sky page, and how everything on it is
 // connected: a name to the verses that use it, names to each other through
 // the verses they share (and people through their families), and verses to
 // verses through the cross-references.
@@ -9,7 +9,7 @@
 // extra's index (extras/real-map.json). Themes: the map's own themes.
 // Events: Theographic too, each at the verse where its telling starts
 // (extras/real-map/events.json); its years are disputed and are not shown.
-// Nouns: every Hebrew, Aramaic and Greek noun under its English name, from
+// Words: every other noun of the Hebrew, Aramaic and Greek under its English name, from
 // STEPBible's grammar tags and glosses (CC BY 4.0; extras/nouns.json).
 
 import { type Atlas, DATA_BASE, label } from '../data/atlas';
@@ -17,13 +17,13 @@ import { fetchRetry } from '../data/fetch';
 import { themeVerses } from '../data/thread';
 import type { Stars } from './layout';
 
-export type Kind = 'person' | 'place' | 'theme' | 'event' | 'noun';
-export const KINDS: readonly Kind[] = ['person', 'place', 'theme', 'event', 'noun'];
+export type Kind = 'person' | 'place' | 'theme' | 'event' | 'word';
+export const KINDS: readonly Kind[] = ['person', 'place', 'theme', 'event', 'word'];
 
-export const KIND_LABEL: Record<Kind, string> = { person: 'Person', place: 'Place', theme: 'Theme', event: 'Event', noun: 'Noun' };
-export const KIND_PLURAL: Record<Kind, string> = { person: 'People', place: 'Places', theme: 'Themes', event: 'Events', noun: 'Nouns' };
+export const KIND_LABEL: Record<Kind, string> = { person: 'Person', place: 'Place', theme: 'Theme', event: 'Event', word: 'Word' };
+export const KIND_PLURAL: Record<Kind, string> = { person: 'People', place: 'Places', theme: 'Themes', event: 'Events', word: 'Words' };
 /** Each kind's colour on the sky and in the lists. */
-export const KIND_COLOR: Record<Kind, string> = { person: '#ffb08a', place: '#7fd4ff', theme: '#ffd27a', event: '#c3a6ff', noun: '#c9e58c' };
+export const KIND_COLOR: Record<Kind, string> = { person: '#ffb08a', place: '#7fd4ff', theme: '#ffd27a', event: '#c3a6ff', word: '#c9e58c' };
 
 export interface Noun {
   kind: Kind;
@@ -164,7 +164,7 @@ export async function loadNouns(a: Atlas): Promise<Nouns> {
         seen[v] = list.length;
         vs.push(v);
       }
-    if (vs.length) list.push({ kind: 'noun', name, label: name, verses: Uint32Array.from(vs).sort(), roots });
+    if (vs.length) list.push({ kind: 'word', name, label: name, verses: Uint32Array.from(vs).sort(), roots });
   }
 
   // Names that are alike: the one named most keeps the plain name, the others
@@ -203,7 +203,7 @@ export function placeNouns(st: Stars, nouns: Nouns): { pos: Float32Array; size: 
   const pos = new Float32Array(m * 3);
   const size = new Float32Array(m);
   const color = new Float32Array(m * 3);
-  const lift: Record<Kind, number> = { person: 0.16, place: -0.16, theme: 0.32, event: 0.24, noun: -0.34 };
+  const lift: Record<Kind, number> = { person: 0.16, place: -0.16, theme: 0.32, event: 0.24, word: -0.34 };
   nouns.list.forEach((x, i) => {
     let sx = 0;
     let sy = 0;
@@ -318,7 +318,7 @@ export interface Step {
   family?: string;
 }
 
-const isLarge = (k: Kind) => k === 'theme' || k === 'noun';
+const isLarge = (k: Kind) => k === 'theme' || k === 'word';
 
 /**
  * The shortest chain from one thing to another through what the page knows:

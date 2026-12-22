@@ -43,7 +43,7 @@ type Focus =
   | { kind: 'thread'; id: ThreadId };
 
 type Show = Record<'verse' | Kind, boolean>;
-const SHOW_ALL: Show = { verse: true, person: true, place: true, theme: true, event: true, noun: true };
+const SHOW_ALL: Show = { verse: true, person: true, place: true, theme: true, event: true, word: true };
 
 // ------------------------------------------------------------ helpers
 
@@ -208,14 +208,14 @@ function lineData(pts: Points, lines: Line[]): Float32Array {
 }
 
 const GOLD = rgb('#ffd27a');
-const KIND_RGB: Record<Kind, [number, number, number]> = { person: rgb(KIND_COLOR.person), place: rgb(KIND_COLOR.place), theme: rgb(KIND_COLOR.theme), event: rgb(KIND_COLOR.event), noun: rgb(KIND_COLOR.noun) };
+const KIND_RGB: Record<Kind, [number, number, number]> = { person: rgb(KIND_COLOR.person), place: rgb(KIND_COLOR.place), theme: rgb(KIND_COLOR.theme), event: rgb(KIND_COLOR.event), word: rgb(KIND_COLOR.word) };
 const THREAD_RGB: Record<ThreadId, [number, number, number]> = { quotes: rgb(THREADS.quotes.color), fulfilled: rgb(THREADS.fulfilled.color) };
 
 /** The nouns that belong most with a name, by the share of verses they have in
  *  common. */
 function closestNouns(nouns: Nouns, i: number, ties: Tie[]): Tie[] {
   return ties
-    .filter((t) => nouns.list[t.noun].kind === 'noun' && t.shared > 0)
+    .filter((t) => nouns.list[t.noun].kind === 'word' && t.shared > 0)
     .map((t) => [closeness(nouns, i, t), t] as const)
     .sort((p, q) => q[0] - p[0] || p[1].noun - q[1].noun)
     .slice(0, 12)
@@ -281,8 +281,8 @@ function Sky({ w }: { w: World }) {
     if (focus.kind === 'none') {
       // The books' names, and the names used most.
       const byUse = nouns.list.map((_, i) => i).sort((p, q) => nouns.list[q].verses.length - nouns.list[p].verses.length);
-      const names = byUse.filter((i) => nouns.list[i].kind !== 'noun').slice(0, 80);
-      const common = byUse.filter((i) => nouns.list[i].kind === 'noun').slice(0, 40);
+      const names = byUse.filter((i) => nouns.list[i].kind !== 'word').slice(0, 80);
+      const common = byUse.filter((i) => nouns.list[i].kind === 'word').slice(0, 40);
       for (const i of [...names, ...common]) add(a.n + i, nouns.list[i].verses.length);
       return { lit: null as number[] | null, lines, labels, books: true };
     }
@@ -333,7 +333,7 @@ function Sky({ w }: { w: World }) {
         const j = nouns.nounAt[k];
         lit.push(a.n + j);
         lines.push([node, a.n + j, 0.8, KIND_RGB[nouns.list[j].kind]]);
-        add(a.n + j, nouns.list[j].kind === 'noun' ? 1e6 - 1 : 1e6);
+        add(a.n + j, nouns.list[j].kind === 'word' ? 1e6 - 1 : 1e6);
       }
       for (const id of ['quotes', 'fulfilled'] as const)
         for (const [u] of threadEnds(w, id, node)) {
@@ -353,11 +353,11 @@ function Sky({ w }: { w: World }) {
     const ties = tiesOf(nouns, i);
     closestNouns(nouns, i, ties).forEach((t, r) => {
       lit.push(a.n + t.noun);
-      lines.push([node, a.n + t.noun, 0.5, KIND_RGB.noun]);
+      lines.push([node, a.n + t.noun, 0.5, KIND_RGB.word]);
       if (r < 8) add(a.n + t.noun, 1e6 - 1 - r);
     });
     ties
-      .filter((t) => nouns.list[t.noun].kind !== 'noun')
+      .filter((t) => nouns.list[t.noun].kind !== 'word')
       .slice(0, 40)
       .forEach((t, r) => {
         lit.push(a.n + t.noun);
@@ -808,7 +808,7 @@ function Sky({ w }: { w: World }) {
 
   return (
     <>
-      <canvas ref={canvasRef} class="sk-canvas" aria-label="Every verse of the Bible as a star, with its people, places, themes, events and nouns. Drag to turn, scroll to come closer, tap a light to open it. The arrow keys fly." />
+      <canvas ref={canvasRef} class="sk-canvas" aria-label="Every verse of the Bible as a star, with its people, places, themes, events and words. Drag to turn, scroll to come closer, tap a light to open it. The arrow keys fly." />
       <div ref={labelsRef} class="sk-labels" aria-hidden="true">
         {a.books.map((b) => (
           <span key={b.osis} class="sk-book">
@@ -828,14 +828,14 @@ function Sky({ w }: { w: World }) {
         </a>
         <h1>Every verse a star</h1>
         <p class="sk-sub">
-          {a.n.toLocaleString()} verses, each drawn toward the verses it is linked to, with {nouns.list.length.toLocaleString()} people, places, themes, events and nouns shining among them. Everything here is connected.
+          {a.n.toLocaleString()} verses, each drawn toward the verses it is linked to, with {nouns.list.length.toLocaleString()} people, places, themes, events and words shining among them. Everything here is connected.
         </p>
         <form class="sk-search" onSubmit={search} role="search">
           <input
             value={query}
             list="sk-names"
-            placeholder={connecting ? 'From (Abraham, Isaiah 53:5)' : 'A verse, a name, any noun'}
-            aria-label={connecting ? 'From' : 'Find a verse, person, place, theme, event or noun'}
+            placeholder={connecting ? 'From (Abraham, Isaiah 53:5)' : 'A verse, a name, any word'}
+            aria-label={connecting ? 'From' : 'Find a verse, person, place, theme, event or word'}
             onInput={(e) => {
               setQuery((e.target as HTMLInputElement).value);
               setMiss(false);
@@ -959,7 +959,7 @@ function Sky({ w }: { w: World }) {
       )}
 
       <footer class="sk-foot">
-        Text: Berean Standard Bible. Names: Theographic (CC BY-SA 4.0), OpenBible.info (CC BY 4.0). Nouns: STEPBible (CC BY 4.0).{' '}
+        Text: Berean Standard Bible. Names: Theographic (CC BY-SA 4.0), OpenBible.info (CC BY 4.0). Words: STEPBible (CC BY 4.0).{' '}
         <a href={`${import.meta.env.BASE_URL}#tab=sources`}>All sources</a>
       </footer>
     </>
@@ -1144,8 +1144,8 @@ function VerseCard({ w, v, onPick, onConnect, onClose }: { w: World; v: number; 
   const text = useVerseText(a, v);
   const links = useMemo(() => linksOf(a, v), [a, v]);
   const all = Array.from(nouns.nounAt.subarray(nouns.nounOff[v], nouns.nounOff[v + 1]));
-  const named = all.filter((i) => nouns.list[i].kind !== 'noun').map((i) => a.n + i);
-  const common = all.filter((i) => nouns.list[i].kind === 'noun').map((i) => a.n + i);
+  const named = all.filter((i) => nouns.list[i].kind !== 'word').map((i) => a.n + i);
+  const common = all.filter((i) => nouns.list[i].kind === 'word').map((i) => a.n + i);
   const href = mapHref(w, v);
   return (
     <div class="sk-card" aria-live="polite">
@@ -1166,7 +1166,7 @@ function VerseCard({ w, v, onPick, onConnect, onClose }: { w: World; v: number; 
       )}
       {common.length > 0 && (
         <>
-          <p class="sk-meta">Its nouns</p>
+          <p class="sk-meta">Its words</p>
           <ul class="sk-links">
             {common.map((n) => (
               <Chip key={n} w={w} node={n} onPick={onPick} />
@@ -1221,7 +1221,7 @@ function NounCard({ w, node, onPick, onFollow, onConnect, onClose }: { w: World;
   const [open, setOpen] = useState<number | null>(null);
   useEffect(() => setOpen(null), [node]);
   const walk = w.stories.tours.find((t) => t.noun === i);
-  const byKind = (k: Kind) => k === 'noun' ? closestNouns(nouns, i, ties) : ties.filter((t) => nouns.list[t.noun].kind === k && t.shared > 0).slice(0, 10);
+  const byKind = (k: Kind) => k === 'word' ? closestNouns(nouns, i, ties) : ties.filter((t) => nouns.list[t.noun].kind === k && t.shared > 0).slice(0, 10);
   const href = mapHref(w, node);
   const verses = theme?.keyVerses?.length ? theme.keyVerses : Array.from(x.verses.slice(0, 6));
   return (
@@ -1242,7 +1242,7 @@ function NounCard({ w, node, onPick, onFollow, onConnect, onClose }: { w: World;
       )}
       <p class="sk-meta">
         {x.kind === 'event' ? `Told from ${label(a, x.verses[0])}. ` : ''}
-        {x.kind === 'event' ? '' : x.kind === 'theme' ? `${x.verses.length.toLocaleString()} verses use its words.` : `${x.kind === 'noun' ? 'Used' : 'Named'} in ${x.verses.length.toLocaleString()} ${x.verses.length === 1 ? 'verse' : 'verses'}.`}{x.kind === 'event' ? 'Gold lines run to what that verse names.' : ' Faint lines run to those verses, gold lines to what it shares them with.'}
+        {x.kind === 'event' ? '' : x.kind === 'theme' ? `${x.verses.length.toLocaleString()} verses use its words.` : `${x.kind === 'word' ? 'Used' : 'Named'} in ${x.verses.length.toLocaleString()} ${x.verses.length === 1 ? 'verse' : 'verses'}.`}{x.kind === 'event' ? 'Gold lines run to what that verse names.' : ' Faint lines run to those verses, gold lines to what it shares them with.'}
       </p>
       {x.roots && <Words a={a} roots={x.roots} />}
       {x.family &&
@@ -1305,7 +1305,7 @@ function Words({ a, roots }: { a: Atlas; roots: number[] }) {
   const top = [...roots].sort((p, q) => L.count[q] - L.count[p]);
   return (
     <>
-      <p class="sk-meta">{roots.length === 1 ? 'The word behind it' : 'The words behind it'}</p>
+      <p class="sk-meta">In the original languages</p>
       <ul class="sk-words">
         {top.slice(0, 8).map((r) => (
           <li key={r}>
@@ -1351,8 +1351,8 @@ function PathCard({ w, from, to, steps, onPick, onClose }: { w: World; from: num
   const how = (s: Step): string => {
     if (s.how === 'named' && nodeKind(w, s.from) === 'event') return 'is told from';
     if (s.how === 'names' && nodeKind(w, s.to) === 'event') return 'begins the telling of';
-    if (s.how === 'named' && nodeKind(w, s.from) === 'noun') return 'is used in';
-    if (s.how === 'names' && nodeKind(w, s.to) === 'noun') return 'uses the word';
+    if (s.how === 'named' && nodeKind(w, s.from) === 'word') return 'is used in';
+    if (s.how === 'names' && nodeKind(w, s.to) === 'word') return 'uses the word';
     if (s.how === 'named') return nodeKind(w, s.from) === 'theme' ? 'its words are in' : 'is named in';
     if (s.how === 'names') return nodeKind(w, s.to) === 'theme' ? 'uses the words of' : 'names';
     if (s.how === 'linked') return 'is linked to';
@@ -1424,10 +1424,10 @@ function makeWorld(a: Atlas, nouns: Nouns, stories: Stories): World {
     for (const key of [x.label.toLowerCase(), x.name.toLowerCase()]) {
       const prev = byName.get(key);
       // A person, place, theme or event keeps its name; the noun of the same
-      // name ("light") is found as "light (noun)".
-      if (x.kind === 'noun' && prev !== undefined && nouns.list[prev - a.n].kind !== 'noun') {
-        byName.set(`${key} (noun)`, a.n + i);
-        taken.add(`${x.label} (noun)`);
+      // name ("light") is found as "light (word)".
+      if (x.kind === 'word' && prev !== undefined && nouns.list[prev - a.n].kind !== 'word') {
+        byName.set(`${key} (word)`, a.n + i);
+        taken.add(`${x.label} (word)`);
         continue;
       }
       if (prev === undefined || nouns.list[prev - a.n].verses.length < x.verses.length) byName.set(key, a.n + i);
@@ -1443,7 +1443,7 @@ loadAtlas((msg) => {
   if (note) note.textContent = `${msg}…`;
 })
   .then(async (a) => {
-    if (note) note.textContent = 'Gathering the people, places, themes, events and nouns…';
+    if (note) note.textContent = 'Gathering the people, places, themes, events and words…';
     const nouns = await loadNouns(a);
     const stories = await loadStories(a, nouns);
     if (note) note.textContent = 'Placing every star…';
