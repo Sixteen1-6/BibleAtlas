@@ -359,7 +359,7 @@ export function App() {
       {S.paletteOpen.value && <Palette a={a} />}
       <AskSheet a={a} />
       {shareOpen.value && <ShareDialog a={a} />}
-      <GuideHost />
+      <GuideHost a={a} />
     </div>
   );
 }

@@ -50,6 +50,9 @@ dialog.gd::backdrop {
   position: absolute;
   width: min(380px, calc(100vw - 32px));
   box-sizing: border-box;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
   padding: 18px 20px 16px;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -76,7 +79,7 @@ dialog.gd::backdrop {
 .gd-art {
   display: block;
   width: 120px;
-  height: 44px;
+  height: 54px;
   margin: 0 0 10px;
 }
 .gd-arc,
@@ -130,7 +133,7 @@ dialog.gd::backdrop {
   background: color-mix(in srgb, var(--accent) 45%, var(--line));
 }
 .gd-count i.on {
-  width: 18px;
+  width: 16px;
   background: var(--accent);
 }
 
@@ -171,7 +174,7 @@ dialog.gd::backdrop {
   font: 600 14px var(--font-ui);
   cursor: pointer;
 }
-.gd-skip {
+.gd-all {
   padding-left: 0 !important;
   padding-right: 4px !important;
   border: 0;
@@ -179,7 +182,7 @@ dialog.gd::backdrop {
   color: var(--muted);
   font-weight: 400 !important;
 }
-.gd-skip:hover {
+.gd-all:hover {
   color: var(--ink);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -203,6 +206,75 @@ dialog.gd::backdrop {
 .gd-foot button:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
+}
+
+.gd-x {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+.gd-x:hover {
+  color: var(--ink);
+  background: var(--surface-2);
+}
+.gd-x:focus-visible,
+.gd-link a:focus-visible,
+.gd-parts button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.gd-part {
+  margin: 0 36px 8px 0;
+  font: 600 12px/1.3 var(--font-ui);
+  color: var(--accent);
+}
+.gd-link {
+  margin: -4px 0 16px;
+  font: 600 15px/1.5 var(--font-ui);
+}
+.gd-link a {
+  color: var(--link);
+}
+
+/* The list of parts: go straight to any of them. */
+.gd-parts {
+  margin: 0 -10px 12px;
+  padding: 0;
+  list-style: none;
+}
+.gd-parts button {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  text-align: left;
+  color: var(--ink);
+  cursor: pointer;
+}
+.gd-parts button:hover,
+.gd-parts button.on {
+  background: var(--surface-2);
+}
+.gd-parts b {
+  display: block;
+  font: 600 15px/1.35 var(--font-ui);
+}
+.gd-parts span {
+  display: block;
+  font: 13px/1.4 var(--font-ui);
+  color: var(--muted);
 }
 
 /* The "?" in the header: an icon on a wide screen, a labelled row in the "..." menu below. */
