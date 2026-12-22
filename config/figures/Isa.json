@@ -965,6 +965,43 @@
       ]
     },
     {
+      "id": "isaiah-1-5-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 1:5",
+      "strength": "commonly held",
+      "short": "The whole nation spoken to as one wounded person",
+      "about": "The whole nation is spoken to as if it were one man, with one head and one heart. The head is badly wounded and the heart is afflicted. The wounds can be read as the calamities that had come on the nation, like the blows of a person punished for crimes.",
+      "figure": {
+        "name": "Personification",
+        "part": "A whole people as an individual man",
+        "ref": "Isaiah 1:5",
+        "words": "Your head has a massive wound, and your whole heart is afflicted",
+        "means": "the whole nation, spoken to as one man, whose wounds can be read as its calamities"
+      },
+      "evidence": "E. W. Bullinger lists the words under Prosopopoeia, where a whole people is taken as an individual man, and says the whole Jewish nation is addressed as one man. Albert Barnes says the prophet refers to the nation's calamities under the image of a person wounded and chastised for crimes, and compares the people to a human body under severe punishment.",
+      "limit": "The Hebrew can also be read “every head” and “every heart”, meaning each person in the nation. Some take the wounds as the nation's sins, not as its punishment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 1:5-6",
+          "at": "Prosopopoeia: a whole people as an individual man, p. 867",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/867/mode/1up",
+          "quote": "“Why should ye be stricken any more? ye will revolt more and more: the whole head is sick, and the whole heart faint. From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises, and putrifying sores.” ... Thus the whole Jewish nation is elegantly addressed as one man.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 1:5",
+          "quote": "In Isa 1:5-6 , he refers to the calamities of the nation, under the image of a person wounded and chastised for crimes. Such a figure of speech is not uncommon in the classic writers. ... He designates each of the members of the body - thus comparing the Jewish people to the human body when under severe punishment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-1-5-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -1008,6 +1045,55 @@
           "on": "Isaiah 1:2-9",
           "quote": "How he illustrates it by a comparison taken from a sick and diseased body ... The distemper has seized the vitals, and so threatens to be mortal. ... It has overspread the whole body",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-1-8-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 1:8",
+      "strength": "widely agreed",
+      "short": "Jerusalem is spoken of as a daughter",
+      "about": "The Daughter of Zion is Jerusalem itself, spoken of as if the city were a woman. So when Isaiah says she is abandoned “like a shelter in a vineyard”, he is speaking of the city.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Isaiah 1:8",
+        "words": "the Daughter of Zion",
+        "means": "the city of Jerusalem itself, spoken of as a woman"
+      },
+      "original": {
+        "note": "In Hebrew the phrase can be taken as “daughter Zion”, so that Zion herself is the daughter.",
+        "strong": [
+          "H1323",
+          "H6726"
+        ]
+      },
+      "evidence": "Albert Barnes says the phrase means Zion itself, or Jerusalem, called daughter by a personification, as Eastern writers liken beautiful cities to young females. Franz Delitzsch (Keil and Delitzsch) says it signifies Jerusalem, its people included: Zion itself represented as a daughter, that is, as a woman. E. H. Plumptre (Ellicott's Commentary) says it stands for the ideal city personified.",
+      "limit": "The name can also take in the people who live in the city.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 1:8",
+          "quote": "The phrase 'daughter of Zion' here means Zion itself, or Jerusalem. The name daughter is given to it by a personification in accordance with a common custom in Eastern writers, by which beautiful towns and cities are likened to young females.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 1:8",
+          "quote": "There can be no doubt that bath-Zion (\"daughter of Zion,\" Eng. ver.) in Isa 1:8 signifies Jerusalem. The genitive in this case is a genitive of apposition: \"daughter Zion,\" not \"daughter of Zion\" ... Zion itself is represented as a daughter, i.e., as a woman. ... applied secondarily to the city itself, with or without the inhabitants ... In this instance the latter are included",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 1:8",
+          "quote": "The phrase stands, as everywhere ( Psa 45:12 ; Lam 2:8 ; Mic 4:10 ), for the ideal city personified.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2281,6 +2367,55 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/217/mode/1up",
           "quote": "Here, we have, in these few verses, the “many ands” marking the minuteness of the Lord’s judgment on the daughters of Zion.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-3-26-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 3:26",
+      "strength": "widely agreed",
+      "short": "The gates of Zion lament and mourn",
+      "about": "The gates of Zion, where crowds used to meet, are said to lament and mourn, as people do. The picture shows how desolate the place is left once those crowds are gone. The city itself is then pictured as a woman sitting on the ground in grief.",
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Isaiah 3:26",
+        "words": "the gates of Zion will lament and mourn",
+        "means": "the great desolation of the place, its gates no longer crowded with people"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): the gates, personified, mourn for the multitudes once there. Joseph Benson: by a figure they are said to lament, to imply great desolation. John Calvin: they are said to mourn over their desolation, and Jerusalem is like a sad woman. Franz Delitzsch (Keil and Delitzsch): they may, as it were, be heard complaining, and seen to mourn.",
+      "limit": "Some take the words to mean that the people gathered at the gates will mourn, not the gates themselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 3:26",
+          "quote": "gates--The place of concourse personified is represented mourning for the loss of those multitudes which once frequented it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 3:25-26",
+          "quote": "The gates of Zion, which, by a figure, are said to lament, to imply the great desolation of the place, that there would be no people to go out and come in by them, or to meet together there as they used to do. ... shall sit upon the ground In the posture of a mourner, bewailing her sad calamity.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 3:26",
+          "quote": "as the gates sometimes rejoice at the multitude of citizens, so they are said to mourn on account of their frightful desolation. And yet I do not deny that he compares Jerusalem to a woman who is sad, and who bewails her widowhood",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 3:26",
+          "quote": "The gates, where the husbands of the daughters of Zion, who have now fallen in war, sued at one time to gather together in such numbers, are turned into a state of desolation, in which they may, as it were, be heard complaining, and seen to mourn",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5332,6 +5467,52 @@
       ]
     },
     {
+      "id": "isaiah-14-8-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 14:8",
+      "strength": "widely agreed",
+      "short": "The trees of Lebanon exult at a tyrant's fall",
+      "about": "The cypresses and cedars are given joy and a voice, as if they were people. They exult over the fallen king of Babylon because no one now comes to cut them down. The picture has even the trees share the joy that the whole earth feels at his fall.",
+      "refs": [
+        "Isaiah 14:4",
+        "Isaiah 14:7"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Isaiah 14:8",
+        "words": "the cypresses and cedars of Lebanon exult over you",
+        "means": "the joy of all at the king of Babylon's fall, shared by trees that are now safe from being cut down"
+      },
+      "evidence": "John Calvin calls it a personification: the trees are brought in speaking, glad that they will now stand at ease. Albert Barnes says the very forest is represented as rejoicing with the nations, safe now from the king of Babylon, a figure common in the Scriptures. Franz Delitzsch (Keil and Delitzsch) says the trees come in as living and speaking beings to share in the universal joy.",
+      "limit": "Some have taken the trees to stand for the chiefs of the nations. This note takes them as trees.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Isaiah 14:7-8",
+          "quote": "To make the discourse more energetic, he adds a personification, in which he introduces the trees as speaking and congratulating themselves that, since the tyrant is dead, they will now stand gladly and at ease.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 14:8",
+          "quote": "They join with the inhabitants of the nations in rejoicing at thy downfall ... The very forest is represented as rejoicing. It would be safe from the king of Babylon. ... This figure of representing the hills and groves, the trees, the mountains, and the earth, as exulting, or as breaking forth into joy, is common in the Scriptures",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 14:8",
+          "quote": "it is a distinctive peculiarity of the prophet to bring in the trees of the forest, as living and speaking beings, to share in the universal joy ... Jerome supposes the trees to be figuratively employed here for the \"chiefs of the nations\" ... But this disposition to allegorize not only destroys the reality of the contents, but the spirit of the poetry also.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-14-9-irony",
       "kind": "figure",
       "form": "irony",
@@ -5365,6 +5546,61 @@
           "quote": "It is unequalled, perhaps, by any writings for boldness, majesty, and, at the same time, for its severe sarcasm. ... These mighty shades - these departed monarchs - are represented as rising from their couches to meet the descending king of Babylon, and receive him with insults on his fall.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-14-9-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 14:9",
+      "strength": "widely agreed",
+      "short": "Sheol is eager to meet the fallen king",
+      "about": "Sheol is a place, the grave or the realm of the dead, but here it is spoken of as if it were a person, eager to meet the king of Babylon when he comes. What is meant is that the great king goes down into the region of the dead.",
+      "refs": [
+        "Isaiah 14:4",
+        "Isaiah 14:11"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Isaiah 14:9",
+        "words": "Sheol beneath is eager to meet you",
+        "means": "the king of Babylon's coming down to the dead, as if the place itself were roused to meet him"
+      },
+      "original": {
+        "note": "In Hebrew the verb “stirs” is masculine, though Sheol is a feminine noun. This may be a sign that Sheol is spoken of as a person.",
+        "strong": [
+          "H5782",
+          "H7585"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists it under Prosopopoeia, inanimate things: Sheol, or the grave, is represented as moved and stirred. Joseph Benson says the prophet ascribes sense and speech to it, as poets often do, as it is moved to meet the king. E. H. Plumptre (Ellicott's Commentary) says the king descends into the region of the dead, and that the masculine verb seems to personify Sheol.",
+      "limit": "Some take Sheol here as the grave, others as the region of the dead. This note is only about Sheol, not about the dead who rise to greet the king.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 14:9-11",
+          "at": "Prosopopoeia: inanimate things, p. 866",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "Dead people in the grave are represented as speaking. And Sheol or the grave (margin) is represented as being moved and stirred. That it is the grave is clear from the reference to the “worms.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 14:6-11",
+          "quote": "The invisible world, or rather, the grave ... to which he elegantly ascribes sense and speech, as poets and orators frequently do; is moved to meet thee at thy coming And to compliment thee on thy arrival in their dark regions.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 14:9",
+          "quote": "“Hell,” or Sheol, is, as elsewhere, the shadow-world, the region of the dead. Into that world the king of Babylon descends. ... The verb (“it stirreth up”), which is masculine, while the noun is feminine, seems to personify Sheol, as Hades is personified in Rev 20:14 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7017,6 +7253,36 @@
       ]
     },
     {
+      "id": "isaiah-22-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 22:1",
+      "strength": "some interpreters",
+      "short": "“What ails you now” can be asked of a whole city",
+      "about": "The question can be read as put to all the people of Jerusalem as if they were one person. They have gone up to their rooftops, perhaps in fear of an enemy. Verse 2 goes on to speak to the place as a “city of commotion”.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 22:1",
+        "words": "What ails you now",
+        "means": "the people of Jerusalem, spoken to as one person"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says that the one spoken to here is the people of Jerusalem personified, and that they went up panic-struck to their flat roofs to see whether the enemy was near.",
+      "limit": "The English “you” can mean one person or many, so the figure is easier to see in verse 2, where a city is spoken to.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 22:1",
+          "quote": "thee--the people of Jerusalem personified. housetops--Panic-struck, they went up on the flat balustraded roofs to look forth and see whether the enemy was near",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Isaiah 22:2"
+      ]
+    },
+    {
       "id": "isaiah-22-6-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -7298,6 +7564,47 @@
       ]
     },
     {
+      "id": "isaiah-23-4-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 23:4",
+      "strength": "widely agreed",
+      "short": "The sea speaks for Tyre, a mother left childless",
+      "about": "Tyre stood on a rock in the sea, and the words given to the sea here are Tyre's own lament. The city speaks like a mother left with no children. Her children can be read as the cities and colonies she founded, and the words show how much she has lost.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 23:4",
+        "words": "the sea has spoken",
+        "means": "Tyre, the city on a rock in the sea, lamenting like a mother left without children"
+      },
+      "evidence": "Albert Barnes says the sea is represented as speaking by Tyre, the founder of colonies. Franz Delitzsch (Keil and Delitzsch) says the sea, the rock-island of Tyre, lifts up its voice, and Tyre mourns as one robbed of her children. John Calvin says Tyre is called the sea, and that an address is put into her mouth, bewailing that she has ceased to be a mother.",
+      "limit": "The lost children are read in two ways: as the cities Tyre founded, or as her own young men and women killed in the war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 23:4",
+          "quote": "New Tyre was on a rock at some distance from the land ... It is described here as a production of the sea, and the sea is represented as speaking by her. ... the language of Tyre - the founder of colonies and cities. The sense is, 'My wealth and resources are gone. My commerce is annihilated. I cease to plant cities and colonies, and to nourish and foster them, as I once did, by my trade.'",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 23:4",
+          "quote": "The sea, or more closely considered, the fortress of the sea, i.e., the rock-island on which Neo-tyrus stood ... lifts up its voice in lamentation. ... Tyre mourns the loss of her daughters, and complains that, robbed as she has been of her children ... For the war to have murdered her young men and maidens, was exactly the same as if she had never given birth to them or brought them up.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 23:4",
+          "quote": "He calls Tyre, by way of eminence, ... the sea, as if she reigned alone in the midst of the sea. ... a fictitious address put into the mouth of Tyre ... Isaiah represents Tyre as bewailing her ancient glory, because she has ceased to be a mother, and because it is of no avail to her that she has brought forth so many children, and founded so many cities",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-23-15-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -7346,6 +7653,54 @@
       ]
     },
     {
+      "id": "isaiah-23-16-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 23:16",
+      "strength": "widely agreed",
+      "short": "Tyre is spoken to as a “forgotten harlot”",
+      "about": "Tyre, a trading city, is told to take up a harp and sing, as a forgotten prostitute might to win back her lovers. The picture shows Tyre recovering after her seventy years (verse 15) and drawing the nations back to trade with her.",
+      "refs": [
+        "Isaiah 23:15",
+        "Isaiah 23:17"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "A whole People or State as a Woman",
+        "ref": "Isaiah 23:16",
+        "words": "O forgotten harlot",
+        "means": "the city of Tyre, long forgotten, drawing the nations back to trade with her"
+      },
+      "evidence": "E. W. Bullinger, under Apostrophe, says Tyre is addressed as a person, after a prophecy concerning the city. Albert Barnes calls it a direct command to Tyre as a harlot: the nations would renew their trade with her. John Calvin says the prophet compares Tyre to a harlot grown old and forsaken, who will try to recover her former condition.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 23:16",
+          "at": "Apostrophe: to men, in prophecies, p. 904",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/904/mode/1up",
+          "quote": "Tyre is addressed as a person, after a prophecy concerning the city.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 23:16",
+          "quote": "This is a continuation of the figure commenced in the previous verse, a direct command to Tyre as an harlot, to go about the city with the usual expressions of rejoicing. ... The sense is, that Tyre would rise to her former splendor, and that the nations would be attracted by the proofs of returning prosperity to renew their commercial contact with her.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 23:16",
+          "quote": "He compares Tyre to a harlot, who, after having spent the whole period of her youth in debauchery, has at length grown old, and on that account is forsaken and despised by all ... and, in order to attract men, goes about the city, delighting their ears by songs and musical instruments. ... Thus Tyre ... will again put forth her efforts ... for recovering her former condition.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB sets these words as “the song of the harlot” named in verse 15, which says that what the song tells will happen to Tyre."
+    },
+    {
       "id": "isaiah-24-2-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -7370,6 +7725,46 @@
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
+      ]
+    },
+    {
+      "id": "isaiah-24-4-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 24:4",
+      "strength": "commonly held",
+      "short": "“The earth mourns”, as a person in grief would",
+      "about": "The earth is said to mourn, as a person in grief does, while it withers like a faded plant. This can be read as the earth sharing the punishment of the people who live on it. Verse 5 says that it is “defiled by its people”.",
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Isaiah 24:4",
+        "words": "The earth mourns",
+        "means": "the withered earth, which can be read as sharing the punishment of the people who live on it"
+      },
+      "evidence": "E. W. Bullinger lists the words under Personification, among inanimate things. Franz Delitzsch (Keil and Delitzsch) says the earth is sunk in mourning, like a plant withered with heat, and has to share the punishment of its inhabitants, because it has shared in their wickedness.",
+      "limit": "The word for “earth” can also mean the land. This note does not settle whether the whole earth or the land of Israel is meant.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 24:4",
+          "at": "Prosopopoeia: inanimate things, p. 866",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "“The earth mourneth.” (See under Paronomasia ). Similar examples are seen in verse 7; 33:9",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 24:4",
+          "quote": "The earth is sunk in mourning, and has become like a faded plant, withered up with heat ... It is the punishment of the inhabitants of the earth, which the earth has to share, because it has shared in the wickedness of those who live upon it",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Isaiah 24:5"
       ]
     },
     {
@@ -7473,6 +7868,40 @@
       ]
     },
     {
+      "id": "isaiah-24-16-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 24:16",
+      "strength": "commonly held",
+      "short": "“I am wasting away!” can be Jerusalem's cry",
+      "about": "The “I” who cries out here can be read as Jerusalem, with the people still left in the land, speaking as one person. On this reading the songs from far away draw from the city a cry over its own calamity.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 24:16",
+        "words": "I am wasting away! I am wasting away!",
+        "means": "Jerusalem and the people still left in the land, crying out in their calamity"
+      },
+      "evidence": "Albert Barnes thinks it more probable that the prophet personifies Jerusalem and the people still in the land, and calls the cry the language of Jerusalem. A. R. Fausset (Jamieson, Fausset and Brown) says the songs from distant lands draw the cry from Jerusalem in her present calamities.",
+      "limit": "The words can also be read as the prophet's own lament. The writer who names the figure gives that reading too, and thinks this one more probable.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 24:16",
+          "quote": "This the prophet says respecting himself, viewing himself as left in the land of Canaan; or more probably he personifies, in this declaration, Jerusalem, and the inhabitants of the land that still remained there. ... My leanness, my leanness - The language of Jerusalem, and the land of Judea. This language expresses calamity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 24:16",
+          "quote": "Songs to God come in together to Palestine from distant lands, as a grand chorus. ... These songs recall the joy of other times and draw from Jerusalem in her present calamities, the cry, \"My leanness.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-24-17-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -7564,6 +7993,50 @@
           "quote": "host of . . . high ones--the heavenly host, that is, either the visible host of heaven ... or rather, \"the invisible rulers of the darkness of this world,\" as the antithesis to \"kings of the earth\" shows.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-24-23-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 24:23",
+      "strength": "widely agreed",
+      "short": "The moon and the sun are put to shame",
+      "about": "The moon and the sun are said to be ashamed, as people can be. The brightest lights in the sky look dim when the LORD reigns in glory on Mount Zion, and the picture shows how great His glory is.",
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Isaiah 24:23",
+        "words": "The moon will be confounded and the sun will be ashamed",
+        "means": "the brightest lights in the sky, dimmed beside the glory of the LORD"
+      },
+      "evidence": "E. W. Bullinger lists the words under Personification and says they emphasise the glory of the Lord's presence. Albert Barnes takes the lights for kings and rulers, dimmed by God's reign, and says the moon seems to shine less, as if ashamed. E. H. Plumptre (Ellicott's Commentary) says the most glorious created lights grow dim, as with a blush of shame, before the glory of God's presence.",
+      "limit": "One of the writers takes the moon and sun here to stand for kings and rulers, whose glory is dimmed by God's reign. The figure is only in the shame given to them; what will happen to their light is left open.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 24:23",
+          "at": "Prosopopoeia: inanimate things, p. 866",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "“Then the moon shall be confounded, and the sun ashamed,” etc. And this, in order to emphasise the glory of the presence of the Lord.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 24:23",
+          "quote": "The heavenly bodies are often employed in the sacred writings to denote the princes and kings of the earth. ... shall appear to shine with diminished beauty, as if it were ashamed in the superior glory that would shine around it. The sense is, that ... the magnificence of the kings and other civil rulers would be dimmed in the superior splendor of the reign of God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 24:23",
+          "quote": "The thought implied is that the most glorious forms of created light will become dim, the moon red as with the blush of shame, the sun turning pale, before the glory of Jehovah’s presence.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -9074,6 +9547,51 @@
       ]
     },
     {
+      "id": "isaiah-29-22-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 29:22",
+      "strength": "widely agreed",
+      "short": "The forefather Jacob pictured as no longer ashamed",
+      "about": "Jacob, the forefather of Israel, had long been dead, yet he is pictured as a father looking on his descendants. He has been ashamed of them, and the promise is that he will be ashamed no longer.",
+      "refs": [
+        "Isaiah 29:23",
+        "Jeremiah 31:15"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 29:22",
+        "words": "No longer will Jacob be ashamed",
+        "means": "the forefather Jacob, pictured as if he were looking on his descendants, no longer ashamed of them"
+      },
+      "evidence": "John Calvin calls it a personification: Isaiah brings in Jacob, long dead, as moved with shame at the crimes of his posterity. Albert Barnes calls it poetical, as if the patriarch were looking on his children, no longer ashamed. E. H. Plumptre (Ellicott's Commentary) says he appears, as Rachel does in Jeremiah 31:15, as if watching over his descendants, his shame giving way to a brighter day.",
+      "limit": "This is a picture, not a claim that the dead watch the living. Jacob was a person, not a thing; the figure is that one long dead is spoken of as if he still felt shame. “Jacob” can also be read as the people who come from him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Isaiah 29:22",
+          "quote": "For “Jacob” had been long dead ... But the present instance is a personification, such as we frequently find in Scripture. ... Isaiah introduces Jacob as moved with shame on account of the enormous crimes of his posterity",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 29:22",
+          "quote": "This is a poetical introduction of Jacob as the ancestor of the Jewish people, as if the venerable patriarch were looking upon his children. ... henceforward in the reformation that would occur he would \"not\" be ashamed of them, but would look on them with approbation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 29:22",
+          "quote": "The patriarch appears, as Rachel does in Jer 31:15 , as if watching over the fortunes of his descendants with varying emotions. Those emotions had been of shame and terror; now there was the dawning of a brighter day.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-29-23-same",
       "kind": "parallelism",
       "form": "same",
@@ -9328,6 +9846,60 @@
           "quote": "The use of “the Name of Jehovah” for Jehovah Himself is noticeable as an anticipation ... of the logos of St. John",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-30-28-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 30:28",
+      "refs": [
+        "Isaiah 30:31"
+      ],
+      "strength": "widely agreed",
+      "short": "An army as one man, in water up to his neck",
+      "about": "The LORD's breath is like a flood that rises to the neck. Assyria's army (verse 31 names Assyria) can be seen here as one man, so deep in the water that he is close to drowning. It shows how great the danger is. Some add that the head left above the water is their king, who would escape.",
+      "figure": {
+        "name": "Personification",
+        "part": "a whole people as an individual man",
+        "ref": "Isaiah 30:28",
+        "words": "the neck",
+        "means": "on this reading, the Assyrian army, spoken of as one man in water up to his neck, in very great danger"
+      },
+      "evidence": "E. W. Bullinger lists the verse under a whole people as an individual man. Joseph Benson: the Assyrian is in danger like a man in water up to his neck. Matthew Henry: the stream overwhelms the whole body of the army, and only Sennacherib, its head, keeps above water. Albert Barnes: the judgment comes only to the army's neck, and the head, its sovereign, is spared.",
+      "limit": "Not all agree whose neck is meant. Some take it as the neck of God's own people, Judah, nearly but not wholly overwhelmed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 30:28",
+          "at": "Prosopopoeia: a whole people as an individual man, pp. 867-868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/867/mode/1up",
+          "quote": "Careful students of the Old Testament, especially in the original, will find abundant instances of this Figure. See Isa 7:20 ; Isa 30:28",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 30:28",
+          "quote": "Shall bring the Assyrian into a most dangerous condition, as a man, who is in waters which reach to his neck, is in great danger of being drowned",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 30:28",
+          "quote": "Here is an overflowing stream, that shall reach to the midst of the neck, shall quite overwhelm the whole body of the army, and Sennacherib only, the head of it, shall keep above water and escape this stroke",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 30:28",
+          "quote": "he here says, that the judgment of God would overflow the army of the Assyrians, but that it would approach only to the neck, the head would still be spared; the commander and sovereign would not be destroyed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -9734,6 +10306,36 @@
       ]
     },
     {
+      "id": "isaiah-32-9-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 32:9",
+      "strength": "some interpreters",
+      "short": "A whole people may be spoken to as women",
+      "about": "The call to the women who are at ease can be read as spoken to the whole people. On that reading the nation is addressed as if it were a group of women.",
+      "figure": {
+        "name": "Personification",
+        "part": "a whole people or state as a woman",
+        "ref": "Isaiah 32:9",
+        "words": "you complacent women",
+        "means": "on this reading, the whole people, spoken to as a group of women"
+      },
+      "evidence": "E. W. Bullinger puts verses 9-11 under Personification, where a whole people or state is spoken of as a woman, and says that here the whole people is addressed as a class of women.",
+      "limit": "Many read the words plainly, as spoken to the women themselves, who lived in ease and luxury. On that reading there is no figure here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 32:9-11",
+          "at": "Prosopopoeia: a whole people or state as a woman, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "“Rise up, ye women that are at ease;” etc. Here the whole People is addressed as a class of women.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-32-15-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -9886,6 +10488,46 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/138/mode/1up",
           "quote": "Here the figure is used to hasten us on through the details which describe the judgment on Assyria, in order that we may dwell on the important fact that the hour of Judah’s deliverance has come ... -the highways lie waste, -the wayfaring man ceaseth: -he hath broken the covenant, -he hath despised the cities, -he regardeth no man",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-33-9-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 33:9",
+      "strength": "widely agreed",
+      "short": "Lebanon is “ashamed” now that its beauty is gone",
+      "about": "Lebanon, known for its beautiful cedars, is said to be ashamed, as if it could feel. It has lost its beauty. On one reading its fine trees have been stripped away, perhaps cut down by the Assyrians. On another its faded autumn leaves looked like shame and grief at the disasters of the land.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 33:9",
+        "words": "Lebanon is ashamed",
+        "means": "Lebanon has lost its beauty, and is spoken of as if it could feel shame"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says Lebanon is personified, and that the allusion may be to the Assyrian cutting down its choice trees. Albert Barnes: it is shown stripped of its cedars and covered with shame on that account. Franz Delitzsch (Keil and Delitzsch): in autumn its faded foliage looked like shame and grief at the land's calamities.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 33:9",
+          "quote": "Lebanon--personified; the allusion may be to the Assyrian cutting down its choice trees",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 33:9",
+          "quote": "Lebanon was distinguished for its ornaments of beautiful cedars. ... represented as being stript of these ornaments, and as covered with shame on that account.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 33:7-9",
+          "quote": "the autumnal aspect of Lebanon, with its faded foliage, and of Bashan and Carmel, with their falling leaves, looked like shame and grief at the calamities of the land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -10204,6 +10846,40 @@
       ]
     },
     {
+      "id": "isaiah-35-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 35:1",
+      "strength": "commonly held",
+      "short": "The wilderness will be glad, as a person is glad",
+      "about": "The wilderness is pictured as glad, as a person is glad. It can stand for the nations that did not know God, long like a desert that bears nothing. When His blessings come to them, they are filled with joy.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 35:1",
+        "words": "The wilderness and the land will be glad",
+        "means": "the nations that did not know God, like a desert, filled with joy when His blessings come"
+      },
+      "evidence": "Albert Barnes calls it evidently a personification, in which the wilderness expresses joy: the whole pagan world, a moral wilderness, would be made glad by the blessings foretold here. Matthew Henry: when the Gentile nations, long as a wilderness, received the gospel, joy came with it, and converting grace makes the soul that was a wilderness rejoice.",
+      "limit": "The words are also read of the land itself, desolate ground that grows green and blooms again.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 35:1",
+          "quote": "a moral wilderness - that is, the whole pagan world - would ultimately be made glad. ... This is evidently a personification, a beautiful poetic figure, by which the wilderness is represented as expressing joy. The sense is, the desolate moral world would be filled with joy on account of the blessings which are here predicted.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 35:1",
+          "quote": "When the Gentile nations, that had been long as a wilderness, bringing forth no fruit to God, received the gospel, joy came with it to them ... Converting grace makes the soul that was a wilderness to rejoice with joy and singing, and to blossom abundantly.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-35-1-type",
       "kind": "figure",
       "form": "type",
@@ -10344,6 +11020,57 @@
           "on": "2 Kings 19:3",
           "quote": "The children are come ... — With this proverb, expressive of the utter collapse of all human resources, comp. the similar language of Hosea ( Hos 13:13 ).",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-37-22-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 37:22",
+      "strength": "widely agreed",
+      "short": "Jerusalem as a young woman who mocks the king",
+      "about": "Jerusalem is spoken of as a young unmarried woman. She despises the king of Assyria, mocks him and shakes her head behind him. He threatened the city, but it is the city that scorns him.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Isaiah 37:22",
+        "words": "The Virgin Daughter of Zion",
+        "means": "the city of Jerusalem and its people, spoken of as a young unmarried woman"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls “Daughter” a personification of the city's population. E. W. Bullinger lists the verse where “virgin” and “daughter” are combined for a city. John Calvin: cities are often called daughters, and Jerusalem was like an orphan virgin insulted by a ruffian. Franz Delitzsch (Keil and Delitzsch): she shakes her head as he retreats with shame.",
+      "limit": "The reasons given for the word “Virgin” differ: the city has not been taken, or it is weak like a girl left alone, or it was threatened with shame that never came.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Isaiah 37:22",
+          "quote": "\"Virgin\" implies that the city is, as yet, inviolate. \"Daughter\" is an abstract collective feminine personification of the population, the child of the place denoted",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 37:22",
+          "at": "Prosopopoeia: cities and villages spoken of as daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Sometimes “virgin” and “daughter” are combined. Isa 23:12 ; Isa 37:22 ; Isa 47:1",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 37:22",
+          "quote": "Cities are frequently called daughters. ... But here he intended to express the weakness of the city of Jerusalem, because she was like an orphan and destitute virgin, who was insulted by this base ruffian and infamous robber",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 37:21-23",
+          "quote": "Zion is called a virgin, with reference to the shame with which it was threatened though without success ... With a contented and heightened self-consciousness, she shakes her head behind him as he retreats with shame",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -10774,6 +11501,45 @@
       ]
     },
     {
+      "id": "isaiah-40-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 40:2",
+      "strength": "commonly held",
+      "short": "Jerusalem is comforted as a person would be",
+      "about": "Jerusalem is spoken to as if the city were a person who could be comforted. She is seen lying in ruins but about to be rebuilt, and good news is to be called out to her. Her people may be the ones chiefly meant.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 40:2",
+        "words": "Speak tenderly to Jerusalem",
+        "means": "the city in ruins, soon to be rebuilt, spoken to as a person who can be comforted"
+      },
+      "original": {
+        "note": "In Hebrew the call is to speak “to the heart” of Jerusalem.",
+        "strong": [
+          "H3820"
+        ]
+      },
+      "evidence": "Albert Barnes says Jerusalem is here personified, addressed as in ruins, about to be rebuilt, and able to be consoled by this promise. A. R. Fausset (Jamieson, Fausset and Brown) says her people are chiefly meant, but the city is personified; he gives the Hebrew as speaking to the heart, not merely to the intellect.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 40:2",
+          "quote": "Jerusalem is here personified. She is addressed as in ruins, and as about to be rebuilt, and as capable of consolation from this promise.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 40:2",
+          "quote": "comfortably--literally, \"to the heart\"; not merely to the intellect. Jerusalem--Jerusalem though then in ruins, regarded by God as about to be rebuilt; her people are chiefly meant, but the city is personified.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-40-2-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -10932,6 +11698,54 @@
           "quote": "The Flesh is put for the whole person ... Isa 40:5. -“The glory of the Lord shall be revealed, and all flesh (i.e., all people) shall see it together.” See Luk 3:6. Isa 40:6. -“All flesh is grass.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-40-9-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 40:9",
+      "strength": "widely agreed",
+      "short": "Zion as a woman calling out good news",
+      "about": "Zion, the city of Jerusalem, is spoken to as a woman who brings good news. She is to go up on a high mountain, raise her voice and tell the other cities of Judah that their God is here. The picture shows the good news going out from Jerusalem to the rest of the land.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 40:9",
+        "words": "O Zion, herald of good news",
+        "means": "the city of Jerusalem, spoken to as a woman who announces good news to the other cities of Judah"
+      },
+      "original": {
+        "note": "In Hebrew the words for “herald of good news” and for going up are feminine, as when a woman is spoken to.",
+        "strong": [
+          "H1319",
+          "H5927"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says Zion herself brings the good news, and points to the personification as a female. Joseph Benson: the Hebrew is feminine and agrees with Zion, shown as the publisher and the cities of Judah as the hearers. E. H. Plumptre (Ellicott's Commentary): no female evangeliser but Jerusalem has appeared, so the ideal Zion bears the news to Judah's other cities.",
+      "limit": "Many read the words another way, as spoken to messengers who bring the good news to Zion. On that reading Zion hears the news and does not announce it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 40:9",
+          "quote": "Zion-Jerusalem herself is called an evangelistess: the personification as a female renders this probable at the outset, and it is placed beyond all doubt by the fact, that it is the cities of Judah (the daughters of Zion-Jerusalem) that are to be evangelized.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 40:9",
+          "quote": "the word for the bringer of the tidings, ... get thee up , are both in the feminine gender, and agree with Zion and Jerusalem, continually spoken of, as cities generally are, in that gender ... representing Zion or Jerusalem, collectively considered, and including its inhabitants, as the publisher, and the cities of Judah as the hearers of the good tidings.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 40:9",
+          "quote": "as the participle, “thou that bringest,” is in the feminine, and a female evangeliser other than Jerusalem has not appeared on the scene ... In that rendering the ideal Zion, seeing or hearing of the return of the exiles, becomes the bearer of the good news to the other cities of Judah.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -13261,6 +14075,64 @@
       ]
     },
     {
+      "id": "isaiah-47-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 47:1",
+      "strength": "widely agreed",
+      "short": "Babylon as a proud woman, sent down to the dust",
+      "about": "The city of Babylon is spoken to as a proud woman used to luxury and ease, who must leave her throne and sit in the dust. The picture shows the great city brought down from her splendor and pride to the lowest place.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as Daughters",
+        "ref": "Isaiah 47:1",
+        "words": "Go down and sit in the dust, O Virgin Daughter of Babylon",
+        "means": "the proud city of Babylon, brought down from her splendor and pride to the lowest place"
+      },
+      "evidence": "E. W. Bullinger lists the verse where cities are spoken of as daughters. Albert Barnes: Babylon is represented as a proud woman used to ease, brought to the lowest condition. Franz Delitzsch (Keil and Delitzsch): regarded as a woman. E. H. Plumptre (Ellicott's Commentary): Babylon personified, called to leave her throne. John Calvin: to call a nation “Daughter” is a Hebrew figure of speech.",
+      "limit": "The word “Virgin” is read in more than one way here: of a city never yet conquered, of one brought up in luxury, or of a beautiful and splendid one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 47:1",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Sometimes “virgin” and “daughter” are combined. Isa 23:12 ; Isa 37:22 ; Isa 47:1",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 47:1",
+          "quote": "reduced from her magnificence and pride to a condition of abject wretchedness. She is therefore represented as a proud female accustomed to luxury and ease, suddenly brought to the lowest condition ... It is common in the Scriptures to speak of cities under the image of a virgin, a daughter, or a beautiful woman ... the main purpose is doubtless to refer to Babylon as a beautiful and splendid city",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 47:1",
+          "quote": "Babel and Chaldeans ... are regarded as a woman, and that as one not yet dishonoured. The unconquered oppressor is threatened with degradation from her proud eminence into shameful humiliation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 47:1",
+          "quote": "The virgin daughter of Babylon, i.e., Babylon itself, personified as till now unconquered, is called to leave her throne and sit in the dust as a menial slave.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 47:1",
+          "quote": "It was a figure of speech frequently employed by Hebrew writers, to call any nation by the title of “Daughter.” He calls her “Virgin,” not because she was modest or chaste, but because she had been brought up softly and delicately like “virgins,” and had never been forced by enemies",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-47-11-same",
       "kind": "parallelism",
       "form": "same",
@@ -14427,6 +15299,64 @@
       ]
     },
     {
+      "id": "isaiah-51-9-apostrophe",
+      "kind": "figure",
+      "form": "apostrophe",
+      "ref": "Isaiah 51:9",
+      "strength": "widely agreed",
+      "short": "A prayer that speaks to the arm of the LORD",
+      "about": "The prayer speaks straight to the arm of the LORD and calls on it to wake, as if it had been asleep. The arm stands for God's power, and waking it means asking Him to act for His people now as He did in days past. The call does not mean that God sleeps (Psalm 121:4).",
+      "refs": [
+        "Psalm 121:4"
+      ],
+      "figure": {
+        "name": "Apostrophe",
+        "ref": "Isaiah 51:9",
+        "words": "Awake, awake, put on strength, O arm of the LORD",
+        "means": "the power of the LORD, called on to act for His people"
+      },
+      "evidence": "E. H. Plumptre (Ellicott's Commentary) calls the words a grand apostrophe. Albert Barnes: “awake” is addressed to the arm, asking that its power be exerted. Franz Delitzsch (Keil and Delitzsch): the church calls out to the arm, the showing of God's might. Matthew Henry: the arm awakes when God's power is exerted. Joseph Benson: an elegant figure, asking God to stir up His power.",
+      "limit": "Who speaks the prayer is read in more than one way, such as God's people or the prophet. The arm has also been read as put for God Himself, or as Christ, who is a person and not a figure of speech.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Isaiah 51:9",
+          "quote": "Who is the speaker that thus bursts into this grand apostrophe? (1) The redeemed and ideal Israel, or (2) the Servant of the Lord, or (3) the prophet, or (4) Jehovah, as in self-communing",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 51:9",
+          "quote": "The word 'awake' here, which is addressed to the arm of Jehovah, is a petition that it might be roused from its apparent stupor and inactivity, and its power exerted in their behalf.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 51:9",
+          "quote": "is a work of the arm of Jehovah, i.e., of the manifestation of His might. His arm is now in a sleeping state. It is not lifeless, indeed, but motionless. Therefore the church calls out to it three times, \"Awake\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 51:9-16",
+          "quote": "The arm of the Lord is Christ, or it is put for God himself ... He that keeps Israel neither slumbers nor sleeps; but, when we pray that he would awake, we mean that he would make it to appear that he watches over his people ... The arm of the Lord is said to awake when the power of God exerts itself with more than ordinary vigour on his people's behalf.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 51:9-11",
+          "quote": "The prophet, by an elegant figure, addresses himself to God, to stir up and exert his power in behalf of his oppressed people, as he did in former times, when he delivered them out of the Egyptian bondage.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-51-9-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -14521,6 +15451,51 @@
           "on": "Isaiah 51:16",
           "quote": "true of Israel, the depository of true religion, but fully realized only in Israel's Head and antitype, Messiah",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-51-17-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 51:17",
+      "strength": "widely agreed",
+      "short": "Jerusalem, like one fallen drunk, is told to rise",
+      "about": "The city of Jerusalem is spoken to as a person who has drained a cup and fallen down dazed. The cup is the LORD's anger, and the fall is the great trouble that came on her. She is called to wake and get up, and verse 22 promises that the cup is taken from her hand.",
+      "refs": [
+        "Isaiah 51:21",
+        "Isaiah 51:22"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 51:17",
+        "words": "Rise up, O Jerusalem, you who have drunk from the hand of the LORD the cup of His fury",
+        "means": "the city of Jerusalem, brought low by the calamities of God's wrath, and now called to rise from them"
+      },
+      "evidence": "Albert Barnes: the figure is of a man overcome by the cup of wrath; Jerusalem had reeled and fallen. Franz Delitzsch (Keil and Delitzsch): she is regarded as a woman lying in stupefaction. E. H. Plumptre (Ellicott's Commentary): the words are spoken to her as a drunken and desperate castaway.",
+      "limit": "The picture is read as a man overcome by drink, or as a woman lying in a daze. The drinking is only a picture: verse 21 calls her “drunken, but not with wine.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 51:17",
+          "quote": "The figure employed is that of a man who has been overcome by the cup of the wrath of Yahweh, that had produced the same effect as inebriation. Jerusalem had reeled and fallen prostrate. ... Calamities of the most appalling kind had come upon her, and she is now called on to arouse from this condition",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 51:17",
+          "quote": "Jerusalem is regarded as a woman lying on the ground in the sleep of faintness and stupefaction. She has been obliged to drink, for her punishment, the goblet filled with the fury of the wrath of God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 51:17",
+          "quote": "Here they are spoken to Jerusalem as a drunken and desperate castaway, and introduce a painfully vivid picture of her desolation.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -14656,6 +15631,49 @@
           "quote": "that is, taken alternately, desolation by famine, and destruction by the sword. Of which alternate construction I shall add a remarkable example or two",
           "read": "the 1795 printing, in the scan at archive.org/details/isaiahnewtransla01lowt",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-51-20-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 51:20",
+      "strength": "widely agreed",
+      "short": "The people of Jerusalem are called her sons",
+      "about": "The city of Jerusalem is spoken of as a mother, and the people who live in her as her sons. They lie weak and fallen in the streets, so they cannot help or comfort her. Verse 18 has the same picture: a mother with no son to take her hand.",
+      "refs": [
+        "Isaiah 51:18"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 51:20",
+        "words": "Your sons",
+        "means": "the people who live in Jerusalem, as the city is spoken of as their mother"
+      },
+      "evidence": "Albert Barnes: Jerusalem is represented as a mother, and her sons are her inhabitants, too weak to comfort her. Franz Delitzsch (Keil and Delitzsch): her children are the inhabitants, and in this passage Jerusalem is described as a woman. E. H. Plumptre (Ellicott's Commentary): the sons cannot help the mother, for they have drunk of the same cup and lie in the open places of the city.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 51:20",
+          "quote": "Jerusalem is here represented as a mother. Her sons, that is, her inhabitants, had become weak and prostrate everywhere, and were unable to afford consolation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 51:19-22",
+          "quote": "the devastation and ruin of their city and their land, famine and the sword to her children, their inhabitants. In Isa 51:20 this is depicted with special reference to the famine. ... in this passage, in which Jerusalem is described as a woman",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 51:20",
+          "quote": "The sons cannot help the mother, for they, too, have drunk of the same cup of fury, and lie like corpses in the open places of the city.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -14863,6 +15881,42 @@
           "on": "Isaiah 52:7",
           "quote": "good tidings--only partially applying to the return from Babylon. Fully, and antitypically, the Gospel",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-52-9-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 52:9",
+      "strength": "commonly held",
+      "short": "The ruins of Jerusalem are told to sing for joy",
+      "about": "The ruined places of Jerusalem are called on to break out in joy and sing, as if they could rejoice as people do. The verse gives the reason: the LORD has comforted His people and redeemed Jerusalem. Isaiah 42:11 calls on the desert to raise its voice in the same way.",
+      "refs": [
+        "Isaiah 42:11"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 52:9",
+        "words": "Break forth in joy, sing together, O ruins of Jerusalem",
+        "means": "all parts of the ruined city, sharing the joy that the LORD has comforted and redeemed His people"
+      },
+      "evidence": "Albert Barnes: the call on the waste places follows a style, common in Isaiah, by which inanimate objects are called on to show their joy. Matthew Henry: the waste places are all parts of Jerusalem, for it was all in ruins; even the most desolate shall share in the joy, and break forth into joy like men that dream.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 52:9",
+          "quote": "This call on the waste places of Jerusalem to break out into expressions of praise, is in accordance with a style which frequently occurs in Isaiah, and in other sacred writers, by which inanimate objects are called on to manifest their joy",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 52:7-12",
+          "quote": "Zion's waste places shall then rejoice because they shall be surprisingly comforted ... all parts of Jerusalem, for it was all in ruins, and even those parts that seemed to lie most desolate shall share in the joy; and they, having little expected it, shall break forth into joy, as men that dream",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -15998,6 +17052,40 @@
       ]
     },
     {
+      "id": "isaiah-55-11-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 55:11",
+      "strength": "commonly held",
+      "short": "God's word goes out like a messenger",
+      "about": "God speaks of His word as if it were a messenger He sends out. It goes from His mouth, does what it was sent to do, and does not come back with its work undone. The picture shows that what God says always has its effect.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 55:11",
+        "words": "My word that proceeds from My mouth will not return to Me empty",
+        "means": "God's word carries out His will without fail, like a messenger who does not return with his business undone"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) speaks of the personification here: the word runs like a swift messenger, and does not return from its course till it has given effect to the will of the sender. Matthew Poole takes the return as an allusion to an ambassador who comes back without doing the business for which he was sent.",
+      "limit": "The figure is about the word that God speaks. Christ, the eternal Word, is a person, not a figure of speech.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 55:11",
+          "quote": "The word is represented in other places as the messenger of God ... The personification presupposes that it is not a mere sound or letter. ... it runs, with life from God, endowed with divine power, supplied with divine commissions, like a swift messenger through nature and the world of man ... and does not return from its course till it has given effect to the will of the sender.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Isaiah 55:11",
+          "quote": "It is an allusion to an ambassador who returns without despatching that business for which he was sent.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/isaiah/55.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-55-13-type",
       "kind": "figure",
       "form": "type",
@@ -17005,6 +18093,112 @@
       ]
     },
     {
+      "id": "isaiah-59-12-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 59:12",
+      "strength": "widely agreed",
+      "short": "Our sins are spoken of as witnesses against us",
+      "about": "The people's sins are spoken of as witnesses who give evidence against them. The picture shows that what the people have done proves their guilt. It is part of a confession, in which they say that they know their sins.",
+      "figure": {
+        "name": "Personification",
+        "part": "Human Actions attributed to Things",
+        "ref": "Isaiah 59:12",
+        "words": "our sins testify against us",
+        "means": "the people's own sins, which prove their guilt as witnesses do"
+      },
+      "original": {
+        "note": "In Hebrew the verb is literally “answer”: the sins answer against the people.",
+        "strong": [
+          "H6030"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under human actions attributed to things. Albert Barnes: their past lives had been so depraved that they became witnesses against them. Joseph Benson: the sins are so many witnesses produced to prove our guilt. Matthew Henry: the sins themselves are witnesses, which stare us in the face and testify against us.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 59:12",
+          "at": "Prosopopoeia: human actions attributed to things, pp. 868-869",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Human Actions attributed to Things, etc. ... “Our sins testify against us.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 59:12",
+          "quote": "Hebrew, 'Answer against us.' The idea is, that their past lives had been so depraved that they became witnesses against them",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Isaiah 59:12-13",
+          "quote": "The sins charged upon us are so many witnesses produced to prove our guilt.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 59:9-15",
+          "quote": "Nay, they themselves are witnesses: Our sins stare us in the face and testify against us, so many have they been and so deeply aggravated.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-59-14-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 59:14",
+      "strength": "widely agreed",
+      "short": "Truth falls in the square, and honesty is kept out",
+      "about": "Righteousness, truth and honesty are spoken of as persons: one stands at a distance, one has fallen in the public square, and one is shut out. The picture shows how corrupt the nation's courts had become, so that right and truth had no place where justice should have been done.",
+      "figure": {
+        "name": "Personification",
+        "part": "Human Actions attributed to Things",
+        "ref": "Isaiah 59:14",
+        "words": "righteousness stands at a distance. For truth has stumbled in the public square, and honesty cannot enter",
+        "means": "right and truth had no place in the courts of the nation, where justice should have been done"
+      },
+      "evidence": "E. W. Bullinger lists the verse under human actions attributed to things. Albert Barnes calls it a beautiful figure: justice stands at a distance from the city, and the courts were corrupt. Franz Delitzsch (Keil and Delitzsch): truth has fallen where justice is administered, and honesty would gladly enter but cannot. Matthew Henry: truth lies in the street with no friend to help her up.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 59:14",
+          "at": "Prosopopoeia: human actions attributed to things, pp. 868-869",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Human Actions attributed to Things, etc. ... “Judgment is turned away backward, and justice standeth afar off.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 59:14",
+          "quote": "This is a beautiful figure. justice is represented as standing at a distance from the city. Deterred by their sins, it would not enter. ... The language here is all taken from courts of justice, and the idea is, that there was no justice in their decisions, but that their courts were unprincipled and corrupt.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 59:14",
+          "quote": "Truth wanders about, and stands no longer in the midst of the nation; but upon the open street, the broad market-place, where justice is administered, and where she ought above all to stand upright and be preserved upright, she has stumbled and fallen down ... and honesty (nekhōchâh), which goes straight forward, would gladly enter the limits of the forum, but she cannot",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 59:9-15",
+          "quote": "Justice stands afar off, even from our courts of judicature, which are so crowded with the patrons of oppression that equity cannot enter ... Truth is fallen in the street, and there she may lie to be trampled upon by every foot of pride, and she has never a friend that will lend a hand to help her up",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-59-18-type",
       "kind": "figure",
       "form": "type",
@@ -17172,6 +18366,73 @@
           "quote": "In a. and a., the rising of the Church; in b. and b., its light; in c. and c., the glory of the Lord; in d. and d., the spiritual darkness of mankind. … these introverted forms. Here we have the most evident traces of art, contrivance, and design.",
           "read": "the 1825 printing, in the scan at archive.org/details/akeytobookpsalm00boysgoog",
           "retrieved": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-60-4-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 60:4",
+      "strength": "commonly held",
+      "short": "Jerusalem, as a woman, is told to look up",
+      "about": "Jerusalem, also called Zion, is told to lift up her eyes, as if the city were a woman. She may be pictured as looking down in grief. When she looks up, she is to see a crowd coming to her: her own scattered sons and daughters, on their way home. Isaiah 49:18 speaks to her in the same way.",
+      "refs": [
+        "Isaiah 49:18"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 60:4",
+        "words": "Lift up your eyes",
+        "means": "Jerusalem, spoken to as a woman, is to look up and see the crowd that is coming to her"
+      },
+      "evidence": "Albert Barnes says Jerusalem is addressed here as a female with eyes cast down from grief, told to lift them and see the multitudes flocking to her, the dispersed sons and daughters gathered back. Franz Delitzsch (Keil and Delitzsch) says Zion is exhorted, as in Isaiah 49:18, to lift up her eyes, and that the multitude coming near is her sons and daughters who had been scattered far away.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 60:4",
+          "quote": "Jerusalem is here addressed as a female with eyes cast down from grief. She is directed to lift them up, and to see the great multitudes that were flocking to her. ... the dispersed sons and daughters of the Jewish people would be gathered back.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 60:4",
+          "quote": "Zion is now exhorted, as in Isa 49:18 , to lift up her eyes, and turn them in all directions; for she is the object sought by an approaching multitude. ... The multitude that are crowding together and coming near are the diaspora of her sons and daughters that have been scattered far away",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-60-17-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 60:17",
+      "strength": "some interpreters",
+      "short": "Peace and righteousness can be read as officers",
+      "about": "Peace and righteousness can be read here as spoken of like persons, whom God sets over Jerusalem as its officers. Righteousness is then to be to the city what all its officers together are, taking the place of any police force. Isaiah 32:16 and 59:14 can be read in the same way.",
+      "refs": [
+        "Isaiah 32:16-17",
+        "Isaiah 59:14"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 60:17",
+        "words": "peace as your governor and righteousness as your ruler",
+        "means": "on this reading, peace is to be the city's government, and righteousness is to be to it what all its officers together are"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says peace and righteousness here are personifications such as we are used to in Isaiah, and points to Isaiah 32:16-17 and 59:14. He explains that righteousness is to Jerusalem what the whole body of civil officers together are, a substitute for the police force in every form.",
+      "limit": "Others read the line as a promise that the city's officers will themselves be peaceful and just.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 60:17",
+          "quote": "shâlōm and tsedâqâh are ... such personifications as we are accustomed to in Isaiah (vid., Isa 32:16-17 ; Isa 59:14 ; cf., Isa 45:8 ). Jehovah makes peace its pequddâh, i.e., its \"overseership\" ... tsedâqâh (righteousness) is to Jerusalem what the whole body of civil officers together are: that is to say, righteousness is a substitute for the police force in every form.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -18149,6 +19410,42 @@
           "quote": "This boy, of whom she is delivered with such marvellous rapidity, is a whole land full of men, an entire nation. ... is a land brought to the birth ... i.e., the population of a whole land (as in Jdg 18:30 ), and that in one day, or a nation born all at once",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-66-11-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Isaiah 66:11",
+      "strength": "commonly held",
+      "short": "Jerusalem feeds her children like a mother",
+      "about": "Jerusalem is spoken of as a mother nursing her children. The comfort she has been given can be read as her milk, which she now shares with them in plenty. Those who love her (Isaiah 66:10) are invited to drink too. On one reading, they are friendly nations who would join her people.",
+      "refs": [
+        "Isaiah 66:10"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Isaiah 66:11",
+        "words": "her comforting breasts",
+        "means": "Jerusalem is spoken of as a mother; on one reading, the milk she gives her children is the comfort she has received"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says Jerusalem is regarded as a mother, and the consolation she receives as the milk with which she now supplies her children. E. H. Plumptre (Ellicott's commentary) says friends visiting the rejoicing mother are invited to share the new-born child's nurture, the thought being that nations friendly to Zion would become converts and join her citizens.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 66:10-11",
+          "quote": "Jerusalem is regarded as a mother, and the rich actual consolation, which she receives ( Isa 51:3 ), as the milk that enters her breasts (shōd as in Isa 60:16 ), and from which she now supplies her children with plentiful nourishment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 66:11",
+          "quote": "The figure takes a new and bolder form. The friends who visit the rejoicing mother are invited to take their place with the new-born child, and to share his nurture. The underlying thought is, of course, that the heathen nations who had been friendly to Zion were to become converts, and be incorporated with her citizens.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

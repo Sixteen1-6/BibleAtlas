@@ -1,6 +1,46 @@
 {
   "notes": [
     {
+      "id": "amos-1-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 1:2",
+      "strength": "commonly held",
+      "short": "The pastures mourn as people do",
+      "about": "The pastures are spoken of as if they could mourn as people do. Their mourning can be read as the grief of the people who live there, giving a sadness to the place itself, when the LORD roars from Zion. Isaiah 24:4 speaks of the earth mourning in a like way.",
+      "refs": [
+        "Isaiah 24:4"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Amos 1:2",
+        "words": "the pastures of the shepherds mourn",
+        "means": "on one reading, the mourning of the people who live there, which gives a sadness to the place itself"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words poetical personification: the people who live there will mourn, which gives a sadness to the very places. E. W. Bullinger, under Personification, Inanimate things, lists the verse as an example like the mourning earth of Isaiah 24:4.",
+      "limit": "The verse itself says only that the pastures mourn; that this is the grief of the people who live there is one reading of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Amos 1:2",
+          "quote": "habitations . . . mourn--poetical personification. Their inhabitants shall mourn, imparting a sadness to the very habitations.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 1:2",
+          "at": "Prosopopoeia: inanimate things, p. 866",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "Isa 24:4 . -“The earth mourneth.” ... Similar examples are seen in verse 7; 33:9. ... Amo 1:2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-4-4-irony",
       "kind": "figure",
       "form": "irony",
@@ -344,6 +384,38 @@
           "quote": "Wall is put for the whole city encompassed by it ... (i.e., I will burn the city of Gaza with fire, as the rest of the verse declares) ... Amo 1:10 ; Amo 1:14",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amos-2-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 2:2",
+      "strength": "some interpreters",
+      "short": "Moab can be read as one person who will die",
+      "about": "Dying is what a person does, but here it is said of the whole nation of Moab. It can be read as the nation pictured as one person, who will die amid the tumult of war.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Amos 2:2",
+        "words": "Moab will die",
+        "means": "the nation of Moab, spoken of as if it were one person"
+      },
+      "original": {
+        "note": "In Hebrew the word is the verb for dying, said here of Moab; this can be explained by the nation being pictured as a person.",
+        "strong": [
+          "H4191"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says that the use of the word for dying of Moab is to be explained on the supposition that the nation is personified, and that the tumult is the tumult of war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 2:2",
+          "quote": "The application of the term מת to Moab is to be explained on the supposition that the nation is personified. שׁאון signifies war tumult",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -1050,6 +1122,64 @@
       ]
     },
     {
+      "id": "amos-5-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 5:2",
+      "strength": "widely agreed",
+      "short": "The kingdom of Israel spoken of as a young woman",
+      "about": "Amos mourns the kingdom of Israel as if it were one young woman, fallen on her own land with no one to raise her up. Other passages speak of cities and nations as women too. Her fall can be read as a picture of the overthrow of the kingdom.",
+      "figure": {
+        "name": "Personification",
+        "part": "Kingdoms, Countries, and States",
+        "ref": "Amos 5:2",
+        "words": "Virgin Israel",
+        "means": "the people of the kingdom of Israel, spoken of as one young woman"
+      },
+      "original": {
+        "note": "In Hebrew the phrase names Israel itself as the virgin; it does not mean a young woman from Israel.",
+        "strong": [
+          "H1330",
+          "H3478"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): a poetical personification of a kingdom's people; her fall is a figure for its overthrow. H. R. Reynolds and O. C. Whitehouse (Ellicott's Commentary): a feminine personification. E. B. Pusey (Barnes' Notes): Scripture seems to speak of cities as women, so she is pictured as fallen. E. W. Bullinger: Personification, Cities and Villages are spoken of as Daughters.",
+      "limit": "Why Israel is called “virgin” is read in different ways: as unconquered, as tenderly guarded, or for grace and beauty.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Amos 5:2",
+          "quote": "נפל, to fall, denotes a violent death ( Sa2 1:19 , Sa2 1:25 ), and is here a figure used to denote the overthrow or destruction of the kingdom. The expression virgin Israel (an epexegetical genitive, not \"of Israel\") rests upon a poetical personification of the population of a city or of a kingdom, as a daughter, and wherever the further idea of being unconquered is added, as a virgin",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Amos 5:2",
+          "quote": "“ Virgin” is a feminine designation of Israel poetically expressive of grace and beauty. Comp. the epithet “daughter of Zion,” nations and cities being represented by a feminine personification.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Amos 5:2",
+          "quote": "He calls her tenderly, \"the virgin of Israel,\" ... But Scripture seems to speak of cities, as women, because in women tenderness is most seen; they are most tenderly guarded ... More pitiable, for their tenderness and delicacy, is the distress of women. And so he pictures her as already fallen",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Amos 5:2",
+          "at": "Prosopopoeia: Kingdoms, Countries, and States; Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... “Virgin of Israel.” So chap. 18:13, and Amo 5:2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "amos-5-4-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -1751,6 +1881,33 @@
           "source": "henry",
           "on": "Amos 8:7",
           "quote": "He swears, Surely I will never forget any of their works, but upon all occasions they shall be remembered against them, for more is implied than is expressed. I will never forget them is as much as to say, I will never forgive them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "amos-8-8-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Amos 8:8",
+      "strength": "some interpreters",
+      "short": "The land can be read as at odds with its people",
+      "about": "The land that will quake can be read as a kind of personification: it is given no voice, but it is pictured as at odds with the people who live on it, and unable to stay quiet while it holds them.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Amos 8:8",
+        "words": "the land quake",
+        "means": "the land, pictured as unable to stay quiet while it holds people it is at odds with"
+      },
+      "evidence": "John Calvin says that, though the prophet gives the land no outcry or speech, it is yet a sort of personification: the land must make a tumult while it bears such people, since there was no agreement between them.",
+      "limit": "The words can also be read simply of the land shaking under God’s judgment, and the picture does not rule out a real earthquake.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Amos 8:8",
+          "quote": "when all reason and equity is confounded, how, he says, can the land do otherwise than make a tumult? And though the Prophet ascribes not here either clamor or speech to the land; it is yet a sort of personification, when he says that the earth must necessarily make a tumult, while it sustains such inhabitants; for between them there was no agreement.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
