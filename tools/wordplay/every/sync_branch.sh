@@ -5,7 +5,7 @@ set -e; shopt -s nullglob
 E=$(cd "$(dirname "$0")" && pwd); S=$(cd "$E/../.." && pwd); R=/home/claude/bibleatlas; T=$R/tools/wordplay/every
 cd $R; test "$(git branch --show-current)" = claude/project-thread-1eyqzh
 for f in $T/*.py $T/*.js $T/*.sh; do b=$(basename "$f"); [ -f "$E/$b" ] && cp "$E/$b" "$T/$b" || true; done
-cp $E/sample.py $E/sync_branch.sh $T/
+cp $E/sample.py $E/bfmap.py $E/bfall.py $E/mk_left.py $E/pageheld.py $E/sync_branch.sh $T/
 for f in cq.py vw.py figname.py fig/poetrycheck.py fig/figcheck.py; do [ -f $R/tools/wordplay/$f ] && cp $S/wp/$f $R/tools/wordplay/$f || true; done
 cp $E/runs.txt $S/resume/form-notes.json $T/records/
 for d in $E/h*b $E/h*c $E/hL*; do n=$(basename $d); [ -s $d/runs.json ] && [ "$(cat $d/runs.json)" != "[]" ] && cp $d/runs.json $T/records/$n-runs.json || true; done
