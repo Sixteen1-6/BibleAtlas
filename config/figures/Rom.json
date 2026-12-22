@@ -154,6 +154,43 @@
       ]
     },
     {
+      "id": "romans-1-5-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Romans 1:5",
+      "strength": "commonly held",
+      "short": "Paul comes back to where his greeting began",
+      "about": "Paul begins his greeting as one called to be an apostle (1:1), then turns aside to the gospel and God's Son (1:2-4). Here he comes back, on one reading to the greeting, on another to his own call. He received his apostleship through Christ, and may say so to show his authority to write to Rome.",
+      "refs": [
+        "Romans 1:1-4"
+      ],
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Romans 1:5",
+        "words": "we received grace and apostleship",
+        "means": "after his words about the gospel and God's Son, he comes back to his greeting, or, on another reading, to his own call as an apostle"
+      },
+      "evidence": "Albert Barnes says the apostle here returns to the subject of the salutation of the Romans, and states his authority to address them, derived from the Lord Jesus and not from man. John Calvin says that, having completed his definition of the gospel, Paul now returns to speak of his own call.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 1:5",
+          "quote": "The apostle here returns to the subject of the salutation of the Romans, and states to them his authority to address them. That authority he had derived from the Lord Jesus, and not from man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 1:5",
+          "quote": "Having completed his definition of the gospel, which he introduced for the recommendation of his office, he now returns to speak of his own call; and it was a great point that this should be proved to the Romans.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words also run straight on from verse 4, which ends by naming Jesus Christ our Lord: “Through Him” is through Christ."
+    },
+    {
       "id": "romans-1-6-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -1494,6 +1531,57 @@
       ]
     },
     {
+      "id": "romans-2-16-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Romans 2:16",
+      "strength": "widely agreed",
+      "short": "Back to the judgment spoken of in verse 12",
+      "about": "In verse 12 Paul says that all who sin will perish or be judged. He then turns aside to say who is righteous before God, and how Gentiles show the work of the law written on their hearts. Here he comes back to his main subject: the day when God will judge Jew and Gentile alike, even their secrets.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Romans 2:16",
+        "words": "on the day when God will judge",
+        "means": "the judgment spoken of in verse 12, taken up again after the verses between"
+      },
+      "refs": [
+        "Romans 2:12-15"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the unfinished statement of verse 12 is resumed and closed here. Albert Barnes connects the verse with verse 12 and calls the verses between a parenthesis; Joseph Benson says the same, from verse 13 on. W. Sanday (Ellicott's Commentary) says it takes up the main thread: God will judge Jew and Gentile alike.",
+      "limit": "Not everyone reads it so. Some join this verse to verse 15, just before it, where consciences accuse or defend, and the BSB prints the two as one sentence.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 2:16",
+          "quote": "Here the unfinished statement of Rom 2:12 is resumed and closed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 2:16",
+          "quote": "This verse is doubtless to be connected with Rom 2:12, and the intermediate verses are a parenthesis, and it implies that the pagan world, as well as the Jews, will be arraigned at the bar of judgment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 2:16",
+          "quote": "This verse takes up the main thread of the subject. “God will judge Jew and Gentile alike at the last day.” It cannot refer (as some would make it) to what immediately precedes",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 2:16",
+          "quote": "This relates to Rom 2:12, the intermediate verses, from the 13th, being a parenthesis",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-2-17-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -2063,6 +2151,36 @@
           "on": "Romans 3:8",
           "quote": "Some such phrase as “Why should we say” must be supplied; “why” from the previous clause, “say” from that which follows. Or “(Why should we) not (do evil), as some persons slanderously affirm that we say, Let us do evil,” &c. The latter, perhaps, is best",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-9-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Romans 3:9",
+      "strength": "some interpreters",
+      "short": "Paul may be returning to the Jews’ advantage",
+      "about": "The chapter opens by asking what advantage the Jews have. In verse 5 Paul turns aside to the question whether God is unjust to punish. “Are we any better?” can be read as Paul coming back to his subject, in what way the Jews excel the Gentiles. His answer is that both alike are under sin.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Romans 3:9",
+        "words": "Are we any better?",
+        "means": "the question in what way the Jews excel the Gentiles, taken up again after a digression"
+      },
+      "refs": [
+        "Romans 3:1-8"
+      ],
+      "evidence": "John Calvin says Paul here returns from his digression to his subject, and now at length replies to the question in what respect the Jews excelled the Gentiles, since he had mentioned the distinctions of honor for which they thought themselves superior.",
+      "limit": "This does not take back verse 2: being entrusted with God’s words was a real advantage.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 3:9",
+          "quote": "He returns from his digression to his subject. For lest the Jews should object that they were deprived of their right, as he had mentioned those distinctions of honor, for which they thought themselves superior to the Gentiles, he now at length replies to the question — in what respect they excelled the Gentiles.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3864,6 +3982,66 @@
       ]
     },
     {
+      "id": "romans-5-18-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Romans 5:18",
+      "strength": "widely agreed",
+      "short": "Back to the comparison left unfinished in verse 12",
+      "about": "In verse 12 Paul begins to compare Adam and Christ, “just as sin entered the world through one man,” but leaves Christ’s side unsaid. He turns aside for five verses to explain, then finishes it here: one trespass brought condemnation, one act of righteousness brought justification and life.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Romans 5:18",
+        "words": "So then, just as",
+        "means": "the comparison begun in verse 12, taken up again and now finished"
+      },
+      "refs": [
+        "Romans 5:12-17"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown): a digression of five verses, the comparison resumed and finished only at verse 18. Albert Barnes: Paul resumes the statement of verse 12 after a parenthesis. Joseph Benson: what was left imperfect is made full. John Calvin: he now completes the comparison. E. W. Bullinger (Anacoluthon, or Non-Sequence): the sense must be resumed at verse 18.",
+      "limit": "Many have supposed that the thought broken off in verse 12 is taken up again as early as verse 15.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 5:12",
+          "quote": "instead of this, we have a digression, extending to five verses, to illustrate the important statement of Rom 5:12; and it is only at Rom 5:18 that the comparison is resumed and finished.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 5:18",
+          "quote": "The apostle resumes the statement or proposition made in Rom 5:12, and after the intermediate explanation in the parenthesis Rom 5:13-17, in this verse and the following, sums up the whole subject.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 5:18",
+          "quote": "Here the apostle compares Christ and Adam together again, as he began to do Rom 5:12, with which this verse seems to be connected, (all the intermediate verses coming in as a parenthesis,) and he makes the comparison full in both members; which there, by reason of intervening matter, was left off imperfect.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 5:18",
+          "quote": "We have here the general conclusion from the preceding comparison; for, omitting the mention of the intervening explanation, he now completes the comparison",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 5:12",
+          "at": "Anacoluthon; or, Non-Sequence, pp. 723-724",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/723/mode/1up",
+          "quote": "the sense seems broken off at the end of verse 12: but the structure of the passage shows us the connection, and where the sense or argument is resumed. Many suppose that this is verse 15; but the Correspondence of subjects shows that it must be verse 18.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-5-18-simile",
       "kind": "figure",
       "form": "simile",
@@ -5489,6 +5667,33 @@
           "source": "clarke",
           "on": "Romans 7:15",
           "quote": "the state which the apostle calls carnal, and sold under sin. ... the man who now feels the galling dominion of sin says, ... I am a slave, and under the absolute control of my tyrannical master: I hate his service, but am obliged to work his will.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-7-19-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Romans 7:19",
+      "strength": "some interpreters",
+      "short": "Can be read as a vivid picture of inner struggle",
+      "about": "Paul says he does not do the good he wants, and keeps on doing the evil he does not want. The words can be read as a vivid picture of a struggle inside one person: a self that desires to do good, and a self that does evil in spite of that desire.",
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Romans 7:19",
+        "words": "I keep on doing the evil I do not want to do",
+        "means": "the conflict within, set before us: one self desires to do good, and another does evil in spite of it"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the conflict between a self that desires to do good and a self that in spite of this does evil is graphically described here. He holds that it cannot be the struggle of conscience and passion in the unregenerate.",
+      "limit": "This marks how the struggle is described. It does not settle whether Paul speaks of a believer or of someone not yet a believer, which Christians have read differently.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 7:19",
+          "quote": "The conflict here graphically described between a self that \"desires\" to do good and a self that in spite of this does evil, cannot be the struggles between conscience and passion in the unregenerate",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -10579,6 +10784,35 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/62/mode/1up",
           "quote": "the fact that ὰλλήλους (alleelous) is masculine, and the undoubted and overwhelming testimony of the Primitive Church, necessitate an Ellipsis ... The Ellipsis understood is:-“Salute one another [men and women respectively] with a holy kiss.” The Apostolical Constitutions (Cent. III.) say:-“Let the men salute one another (masc.), and the women one another (fem.), with a kiss.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-16-27-regression",
+      "kind": "figure",
+      "form": "regression",
+      "ref": "Romans 16:27",
+      "strength": "some interpreters",
+      "short": "Paul may be returning to the praise of verse 25",
+      "about": "Paul begins to praise God in verse 25, “Now to Him who is able to strengthen you,” then speaks of the mystery once hidden and now made known. Here he can be read as coming back to the praise he had begun. He may call God wise because that plan, now revealed, shows His wisdom.",
+      "figure": {
+        "name": "Anachoresis, or regression",
+        "ref": "Romans 16:27",
+        "words": "to the only wise God",
+        "means": "the praise begun in verse 25, taken up again after the words about the mystery"
+      },
+      "refs": [
+        "Romans 16:25-26"
+      ],
+      "evidence": "Albert Barnes says the apostle here resumes the doxology, which had been interrupted by the parenthesis, and that God’s wisdom is brought into view because it had been particularly displayed in the plan now revealed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 16:27",
+          "quote": "The apostle here resumes the doxology which had been interrupted by the parenthesis. The attribute of \"wisdom\" is here brought into view, because it had been particularly displayed in this plan which was now revealed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

@@ -818,6 +818,39 @@
       ]
     },
     {
+      "id": "luke-1-69-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Luke 1:69-73",
+      "strength": "some interpreters",
+      "short": "David is named before Abraham",
+      "about": "Zechariah praises God for the salvation raised up in David's house, and only after that speaks of the oath sworn to Abraham, who lived long before David. David can be read as put first because he was told that Christ would be born from him, while Abraham was promised the holy assembly of the Church.",
+      "refs": [
+        "Luke 1:67"
+      ],
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Luke 1:69",
+        "words": "His servant David",
+        "means": "David, who can be read as put first because he was told that Christ was to be born from him"
+      },
+      "evidence": "Bede, in the Catena Aurea of Thomas Aquinas: David is put first, because to Abraham was promised the holy assembly of the Church, whereas David was told that from him Christ was to be born; and so what is said of Abraham is added after what was said of David.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 1:69-73",
+          "at": "Bede, Catena Aurea on Luke 1:72-74",
+          "url": "https://www.ecatholic2000.com/catena/untitled-62.shtml",
+          "quote": "But David is put first, because to Abraham was promised the holy assembly of the Church; whereas to David it was told that from him Christ was to be born. And therefore after what was said of David, he adds concerning Abraham the words, To perform the mercy promised to our fathers, &c.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The passage itself gives no reason for the order; this is one old reading of it. Christians differ on how the promise to Abraham is tied to the Church."
+    },
+    {
       "id": "luke-1-71-redundancy",
       "kind": "figure",
       "form": "redundancy",
@@ -1738,6 +1771,54 @@
           "source": "benson",
           "on": "Luke 3:18-20",
           "quote": "This circumstance, though it happened after, is here mentioned before our Lord's baptism, that his history (that of John being concluded) might then follow without any interruption.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-4-18-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Luke 4:18",
+      "strength": "some interpreters",
+      "short": "Captives, the blind, the oppressed: steps in misery",
+      "about": "Jesus reads from Isaiah of captives, the blind and the oppressed. The three can be read as a climb in misery that pictures man's spiritual state: like captives not only thrown into prison but blinded too, as King Zedekiah was, and loaded and bruised with iron chains.",
+      "refs": [
+        "2 Kings 25:7",
+        "Luke 7:21"
+      ],
+      "lines": [
+        {
+          "ref": "Luke 4:18",
+          "words": "to proclaim liberty to the captives",
+          "key": "captives"
+        },
+        {
+          "ref": "Luke 4:18",
+          "words": "and recovery of sight to the blind,",
+          "key": "blind"
+        },
+        {
+          "ref": "Luke 4:18",
+          "words": "to release the oppressed,",
+          "key": "oppressed"
+        }
+      ],
+      "original": {
+        "note": "In Luke's Greek the word the BSB gives as “oppressed” means broken or bruised.",
+        "strong": [
+          "G2352"
+        ]
+      },
+      "evidence": "Joseph Benson: here is a beautiful gradation, comparing the spiritual state of man to the miserable state of captives who were not only cast into prison but, like Zedekiah, had their eyes put out and were laden and bruised with chains of iron.",
+      "limit": "The note does not claim that the blind here are only a picture: Jesus also gave sight to many who were blind.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Luke 4:18",
+          "quote": "To set at liberty them that are bruised With the heavy load of their fetters and chains; ... Here is a beautiful gradation, in comparing the spiritual state of man to the miserable state of those captives who were not only cast into prison, but, like Zedekiah, had their eyes put out, and were laden and bruised with chains of iron.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -3240,6 +3321,40 @@
           "on": "Luke 7:47",
           "quote": "little forgiven . . . loveth little--delicately ironical intimation of no love and no forgiveness in the present case.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-8-2-description-of-order",
+      "kind": "figure",
+      "form": "description-of-order",
+      "ref": "Luke 8:2-3",
+      "strength": "commonly held",
+      "short": "Mary Magdalene is named first of the women",
+      "about": "Luke names Mary Magdalene before Joanna, the wife of Herod's household manager, and Susanna. On one reading she is put first because Christ had shown His power in her so plainly, freeing her from seven demons; on another, her place suggests that she was a woman of high standing and wealth.",
+      "figure": {
+        "name": "Protimesis, or description of order",
+        "ref": "Luke 8:2",
+        "words": "Mary called Magdalene",
+        "means": "the woman put first, either for the power Christ had shown in her or for her high standing"
+      },
+      "evidence": "John Calvin: it appears probable that she is placed first in order as one in whom Christ had given a signal display of his power, the others being mentioned afterwards as cured only of ordinary diseases. Joseph Benson: she seems to have been of high station and fortune, being mentioned even before Joanna, and the other evangelists commonly give her the first place.",
+      "limit": "The writers agree that she is put first but differ on why, and each gives his reason only as likely.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 8:2-3",
+          "quote": "To me it appears probable that she is placed first in order, as a person in whom Christ had given a signal display of his power; and that the wife of Chuza, and Susanna, matrons of respectability and of spotless reputation, are mentioned afterwards, because they had only been cured of ordinary diseases.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 8:2",
+          "quote": "She seems to have been a woman of high station and opulent fortune; being mentioned by Luke here even before Joanna, the wife of so great a man as Herod's steward. Besides, the other evangelists, when they have occasion to speak of our Lord's female friends, commonly assign the first place to Mary Magdalene.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5728,6 +5843,35 @@
           "quote": "The figure here used is taken from the conduct of a housekeeper, who is willing to see his friends, and who at the proper time keeps his doors open. But there is a proper time for closing them, when he will not see his guests. ... So there is a proper time to seek an entrance into heaven; but there will be a time when it will be too late. At death the time will have passed by",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "luke-13-25-word-picture",
+      "kind": "figure",
+      "form": "word-picture",
+      "ref": "Luke 13:25",
+      "strength": "some interpreters",
+      "short": "A vivid picture: the master gets up to shut the door",
+      "about": "Jesus tells of the master of the house getting up and shutting the door, with people left outside knocking. It can be read as a vivid picture: for now he is as if seated, calmly looking on to see who will strive to enter; then he himself rises and shuts the door, and no one more is let in.",
+      "refs": [
+        "Luke 13:24"
+      ],
+      "figure": {
+        "name": "Hypotyposis, or word-picture",
+        "ref": "Luke 13:25",
+        "words": "gets up and shuts the door",
+        "means": "the master, until now as if seated and looking on, rises himself and ends the time for entering"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) calls this an awfully sublime and vivid picture: at present the master is shown as if sitting, calmly looking on to see who will strive while entrance can be had; but he will himself rise and shut the door, and after that there will be no admittance.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 13:25",
+          "quote": "awfully sublime and vivid picture! At present he is represented as in a sitting posture, as if calmly looking on to see who will \"strive,\" while entrance is practicable, and who will merely \"seek\" to enter in. But this is to have an end, by the great Master of the house Himself rising and shutting the door, after which there will be no admittance.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
