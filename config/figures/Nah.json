@@ -260,6 +260,39 @@
       ]
     },
     {
+      "id": "nahum-1-8-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Nahum 1:8",
+      "strength": "some interpreters",
+      "short": "Can be read as a threat to Nineveh's very ground",
+      "about": "With an overwhelming flood God will make an end of Nineveh. The words can be read as a threat of complete ruin. Fire or water destroys the houses that stand on the ground. On this reading God threatens to bring even the ground itself to nothing.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Nahum 1:8",
+        "words": "He will make an end of Nineveh",
+        "means": "a threat that God will entirely overthrow the Assyrians, even the ground itself"
+      },
+      "original": {
+        "note": "In Hebrew the words say that He will make an end of her place, maqom, which this reading takes as the ground itself.",
+        "strong": [
+          "H4725"
+        ]
+      },
+      "evidence": "John Calvin says it should especially be noticed that the prophet threatens the Assyrians: God would entirely subvert them, not only demolishing the surface, as fire or waters destroy houses, but reducing to nothing the land itself, even the very ground. By the place, he says, the prophet means the ground.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Nahum 1:8",
+          "quote": "By place he means the ground ... it ought especially to be noticed that the Prophet threatens the Assyrians, that God would entirely subvert them, that he would not only demolish the surface, as, when fire or waters destroy houses, but that the Lord would reduce to nothing the land itself, even the very ground.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken as a plain foretelling of the city's end."
+    },
+    {
       "id": "nahum-1-9-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -737,6 +770,50 @@
           "quote": "Where is the dwelling of the lions? It is gone; there appear no remnants, no footsteps, of it.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "nahum-2-11-synonymous-words",
+      "kind": "figure",
+      "form": "synonymous-words",
+      "ref": "Nahum 2:11",
+      "strength": "commonly held",
+      "short": "Lion, lioness, young lions, cubs: name upon name",
+      "about": "Nineveh is pictured as a lions' den, and the lions are named again and again: lions, young lions, lion, lioness, cubs. The names can be read as words close in meaning, though they differ by age and sex. Heaped together, they may be there to fill up the picture of a city that preyed on the nations.",
+      "figure": {
+        "name": "Synonymia, or synonymous words",
+        "ref": "Nahum 2:11",
+        "words": "lions’ lair or the feeding ground of the young lions, where the lion and lioness prowled with their cubs",
+        "means": "one picture of Nineveh as a den of lions, filled up by naming the lions by sex and age"
+      },
+      "original": {
+        "note": "In Hebrew four different names are used: aryeh (lion), lavi (lioness), kephir (young lion) and gur (cub).",
+        "strong": [
+          "H0738",
+          "H3833",
+          "H3715",
+          "H1482"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synonymia, a repetition of words different in sound and origin but similar in shades of meaning, and gives the verse with its names for the lions. C. F. Keil (Keil and Delitzsch) says the names given to the lions are grouped together, by difference of sex and age, to fill up the picture, whose point is the rulers' and warriors' lust for prey.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Nahum 2:11-12",
+          "at": "Synonymia; or, Synonymous Words, pp. 331-332",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/331/mode/1up",
+          "quote": "The Figure of Synonymia is a repetition of words different in sound and origin, but similar in shades of meaning. ... “Where is the dwelling of the lions, And the feeding place of the young lions, Where the lion, even the old lion, walked, and the lion’s whelp, And none made them afraid?",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Nahum 2:11-13",
+          "quote": "The point of comparison is the predatory lust of its rulers and their warriors, who crushed the nations like lions ... To fill up the picture, the epithets applied to the lions are grouped together according to the difference of sex and age.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

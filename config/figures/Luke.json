@@ -1691,6 +1691,59 @@
       ]
     },
     {
+      "id": "luke-3-20-anticipation",
+      "kind": "figure",
+      "form": "anticipation",
+      "ref": "Luke 3:20",
+      "refs": [
+        "Luke 3:21",
+        "John 3:24"
+      ],
+      "strength": "widely agreed",
+      "short": "John’s imprisonment, told before its time",
+      "about": "Luke says here that Herod locked John up, though it happened some time later. The next verse goes back to the baptism of Jesus, and John 3:24 speaks of a time after that when John was still free. Luke tells it early to finish his account of John’s preaching.",
+      "figure": {
+        "name": "Prolepsis (Ampliatio), or anticipation",
+        "ref": "Luke 3:20",
+        "words": "He locked John up in prison",
+        "means": "something that happened later, told here ahead of its time to complete the account of John"
+      },
+      "evidence": "E. W. Bullinger lists the imprisonment of John under Prolepsis (Ampliatio), or Anticipation. Albert Barnes says it did not take place until some time after this. E. H. Plumptre (Ellicott's Commentary) calls it Luke's deliberate anticipation of the close of John's history. Joseph Benson says it happened after, but is told before our Lord's baptism so that His history might then follow unbroken.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 3:19-20",
+          "at": "Prolepsis (Ampliatio); or, Anticipation, p. 914",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/914/mode/1up",
+          "quote": "The imprisonment of John is recorded by Prolepsis . Compare Mat 11:2",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 3:20",
+          "quote": "The event here mentioned did not take place until some time after this, but it is mentioned here to show what was the end of John's preaching, or to \"fill out\" the account concerning him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 3:19-20",
+          "quote": "St. Luke’s anticipation of the close of the Baptist’s history supplies a curious instance of an arrangement which was obviously deliberate. It seemed to him better to complete the account of the Baptist’s ministry here than to bring in the account of the imprisonment as an episode later on.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 3:18-20",
+          "quote": "This circumstance, though it happened after, is here mentioned before our Lord's baptism, that his history (that of John being concluded) might then follow without any interruption.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-4-18-fuller-explaining",
       "kind": "figure",
       "form": "fuller-explaining",
@@ -5736,6 +5789,43 @@
       ]
     },
     {
+      "id": "luke-13-31-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Luke 13:31",
+      "refs": [
+        "Luke 13:32"
+      ],
+      "strength": "commonly held",
+      "short": "Advice to leave that can be read as a threat",
+      "about": "Some Pharisees tell Jesus to leave, because Herod wants to kill Him. It sounds like a friendly warning, but it can be read as a threat meant to frighten Him out of the country. He is not frightened away: in Luke 13:32 He answers that He will go on with His work.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Luke 13:31",
+        "words": "Herod wants to kill You",
+        "means": "a threat of death, meant to frighten Jesus away"
+      },
+      "evidence": "Matthew Henry says Herod hoped to frighten Christ away by sending this threatening message, and that Christ feared neither him nor the Pharisees. E. H. Plumptre (Ellicott's Commentary) thinks it most probable that Herod sent them to announce his purpose as a threat.",
+      "limit": "The words may also be a true and friendly warning. If they are a threat, Herod may have sent it, or the Pharisees may have said it on their own account, to drive Jesus into Judea. The verse does not say which.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 13:31",
+          "quote": "Herod was willing to get rid of Christ out of his dominions; and, when he durst not put him to death, he hoped to frighten him away by sending him this threatening message. II. His defiance of Herod's rage and the Pharisees' too; he fears neither the one nor the other",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 13:31",
+          "quote": "were sent by Herod to announce his purpose as a threat that he might be rid of it. Our Lord’s answer ... points to the last of these views as the most probable. ... Thence the Pharisees may have come with a threat",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-13-32-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -9118,6 +9208,43 @@
       ]
     },
     {
+      "id": "luke-22-22-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Luke 22:22",
+      "strength": "commonly held",
+      "short": "“woe to that man”: a threat to the traitor",
+      "about": "Jesus says that His going has been determined, and then pronounces woe on the man who betrays Him. The woe threatens that man with punishment. It can show that God’s plan does not make his sin any less, and it may also have been meant to bring him to repent.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Luke 22:22",
+        "words": "woe to that man",
+        "means": "a threat of punishment for the one who betrays Jesus"
+      },
+      "evidence": "Matthew Henry says Christ here threatens the traitor, and that though God determined the betrayal, Judas's sin or punishment is not at all the less. Bede, in the Catena Aurea of Thomas Aquinas, says our Lord proclaims his punishment, so that the man whom shame had not moved might be brought to amend by the sentence denounced against him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 22:22",
+          "quote": "He threatens the traitor: Woe to that man by whom he is betrayed. ... Though God has determined that Christ shall be betrayed and he himself has cheerfully submitted to it, yet Judas's sin or punishment is not at all the less.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Luke 22:21-23",
+          "at": "Bede, in the Catena Aurea on Luke 22:21-23",
+          "url": "https://www.ecatholic2000.com/catena/untitled-83.shtml",
+          "quote": "He also proclaims his punishment, that the man whom shame had not prevailed upon, might by the sentence denounced against him be brought to amendment.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "“Woe” can also be heard as a cry of sorrow over the man, and not only as a threat."
+    },
+    {
       "id": "luke-22-31-doubling",
       "kind": "figure",
       "form": "doubling",
@@ -9434,6 +9561,36 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/198/mode/1up",
           "quote": "“ Crucify him, crucify him,” emphasizing the vehemence of the cry, and the determination of the priest-led people.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-23-29-menace",
+      "kind": "figure",
+      "form": "menace",
+      "ref": "Luke 23:29",
+      "refs": [
+        "Luke 23:28"
+      ],
+      "strength": "some interpreters",
+      "short": "“the days are coming” can be read as a threat",
+      "about": "On the way to the cross Jesus tells the women of Jerusalem that days are coming when those who never had children will be called blessed. This can be read as a threat of God's judgment on the city of that day: a disaster so fearful was near that His vengeance would be plain to see in it.",
+      "figure": {
+        "name": "Cataplexis, or menace",
+        "ref": "Luke 23:29",
+        "words": "the days are coming",
+        "means": "a fearful calamity is at hand, in which God’s vengeance will be seen"
+      },
+      "evidence": "John Calvin says Christ here threatens that a calamity, not usual but fearful and unheard of, is at hand, in which the vengeance of God will be perceived at a glance.",
+      "limit": "The words can also be heard as a sorrowful warning. Jesus is speaking to women who weep for Him, and He tells them to weep for themselves and their children (Luke 23:28).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 23:29",
+          "quote": "He threatens, that a calamity which is not usual, but fearful and unheard of, is at hand, in which will be perceived, at a glance, the vengeance of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
