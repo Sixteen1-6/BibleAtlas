@@ -144,6 +144,105 @@
       ]
     },
     {
+      "id": "lamentations-1-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:1",
+      "strength": "widely agreed",
+      "short": "Jerusalem is pictured as a widow left alone",
+      "about": "The city is spoken of as a woman who was once great and is now a widow, left alone in sorrow. The picture shows Jerusalem after she had lost her king and her people. In verse 2 she weeps in the night with no one to comfort her.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:1",
+        "words": "has become a widow",
+        "means": "Jerusalem, her king and people lost, pictured as a woman left alone in sorrow"
+      },
+      "refs": [
+        "Lamentations 1:2"
+      ],
+      "original": {
+        "note": "In Hebrew the city has become “like a widow”, so the words state it as a likeness.",
+        "strong": [
+          "H0490"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Jerusalem is personified as a woman and, for her many people, viewed as the mother of a multitude of children. Joseph Benson says she is represented as a weeping woman sitting alone, having lost her king and people. Adam Clarke: she is as a widow, having lost her king; cities bereaved of king and princes are represented as widows, and childless.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:1",
+          "quote": "\"She sits solitary\" (cf. Jer 15:17 ) is intensified by \"she has become like a widow.\" ... Jerusalem is personified as a woman, and, with regard to its numerous population, is viewed as the mother of a great multitude of children.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 1:1",
+          "quote": "Jerusalem is here represented as a weeping female, sitting solitary on the ground without any attendant or comforter, the multitude of her inhabitants being dispersed or destroyed. ... Thus Jerusalem, having lost her king and people, and being forsaken of her God, who was in a peculiar sense a husband to her, is here represented as sitting alone in that pensive melancholy condition.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 1:1",
+          "quote": "Become as a widow - Having lost her king. Cities are commonly described as the mothers of their inhabitants, the kings as husbands, and the princes as children. When therefore they are bereaved of these, they are represented as widows, and childless.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-4-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:4",
+      "strength": "widely agreed",
+      "short": "The empty roads to Zion are said to mourn",
+      "about": "Roads have no feelings, yet the roads to Zion are said to mourn. They lie empty, because no one travels them any more to the appointed feasts. Giving the roads this grief shows how desolate the place has become.",
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Lamentations 1:4",
+        "words": "The roads to Zion mourn",
+        "means": "the roads to Zion lie deserted, no longer traveled by people going to the feasts"
+      },
+      "evidence": "E. W. Bullinger, under Inanimate things, says this most elegant personification graphically describes the desolation. Adam Clarke calls it a fine one: the roads, no longer frequented, are represented as shedding tears. John Calvin says the words are figurative, giving feeling to what is inanimate. C. F. Keil (Keil and Delitzsch) says mourning means, in plain language, desolate and deserted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 1:4",
+          "at": "Prosopopoeia: inanimate things, pp. 866-867",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/866/mode/1up",
+          "quote": "“The ways of Zion do mourn,” ... This most elegant Prosopopœia graphically describes the desolation.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 1:4",
+          "quote": "The ways of Zion do mourn - A fine prosopopoeia. The ways in which the people trod coming to the sacred solemnities, being now no longer frequented, are represented as shedding tears",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Lamentations 1:4",
+          "quote": "He then says that the ways of Sion mourned, because none came to the feasts. The words are figurative, for we know that feelings belong not to ways; but the Prophet ascribes feeling to what is inanimate. And this sort of personification is more emphatical than if he had introduced the people as mourning.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:4",
+          "quote": "These are \"mourning,\" i.e., in plain language, desolate, deserted, because there are no longer any going up to Jerusalem to observe the feasts.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-1-4-same",
       "kind": "parallelism",
       "form": "same",
@@ -181,6 +280,82 @@
           "quote": "The reason why the priests and the virgins are here conjoined ... is, that lamentation is made over the cessation of the religious feasts. ... נגות (Niphal of יגה) is used here, as in Zep 2:13 , of sorrow over the cessation of the festivals. Following the arbitrary rendering, ἀγόμενοι, of the lxx, ... \"carried captive.\" ... this rendering does not harmonize with the parallelism of the clauses",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-7-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:7",
+      "strength": "some interpreters",
+      "short": "The city itself may be pictured as remembering",
+      "about": "In her trouble Jerusalem thinks back to the treasures she once had. The name can be read as the city itself, pictured as a person, the Daughter of Zion (verse 6), and not as the whole number of those carried away.",
+      "refs": [
+        "Lamentations 1:6"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:7",
+        "words": "Jerusalem remembers",
+        "means": "the sorrowing city itself, pictured as the Daughter of Zion, thinking of her lost glory"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the loss of her magnificence brings back to the sorrowing city, in her trouble, the former days of her departed glory, and that Jerusalem here is not the totality of those carried away but the city personified as the daughter of Zion.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:7",
+          "quote": "The loss of all her magnificence ( Lam 1:7 ) brings to the remembrance of the sorrowing city, in her trouble, the former days of her now departed glory. \"Jerusalem\" is not the totality of those who are carried away ... but the city personified as the daughter of Zion",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-8-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:8",
+      "strength": "widely agreed",
+      "short": "Jerusalem pictured as a woman put to shame",
+      "about": "Jerusalem is spoken of as a woman put to shame. Others have seen her nakedness, and she groans and turns away. The picture can be read as the city's sins come to light, and her shame before those who look on.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:8",
+        "words": "they have seen her nakedness; she herself groans and turns away",
+        "means": "Jerusalem in her sin, pictured as a woman put to shame before those who look on"
+      },
+      "original": {
+        "note": "In Hebrew the word behind “an object of scorn” can be read as the term for a woman set apart as unclean under the law.",
+        "strong": [
+          "H5206"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Jerusalem is personified as an unclean woman, her nakedness being her sins come to light, and turns away for shame. E. H. Plumptre (Ellicott's Commentary) says she would turn her back like a woman exposed to the gaze of scorners. A. R. Fausset (Jamieson, Fausset and Brown) says she is treated like a stripped courtesan and turns as modest women do from shame.",
+      "limit": "On one reading her nakedness is her sins come to light. On another it is both her sin and its punishment. On a third it is the shameful way others have treated her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 1:8",
+          "quote": "here it is transferred to Jerusalem, personified as such an unclean woman, and therefore shunned. ... The nakedness of Jerusalem means her sins and vices that have now come to the light. She herself also, through the judgment that has befallen her, has come to see the infamy of her deeds, sighs over them, and turns away for shame",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 1:8",
+          "quote": "The verb is used technically for the separation of a woman under ceremonial defilement; and the daughter of Zion in her sin and shame is compared (as in Lam 1:17 ) to such a woman. The figure is continued with a startling boldness. Like a woman exposed to the gaze of scorners, Jerusalem would fain turn her back upon those who exult in the twofold nakedness of her sin and of its punishment.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:8",
+          "quote": "is removed--as a woman separated from the congregation of God for legal impurity, which is a type of moral impurity. ... her nakedness--They have treated her as contumeliously as courtesans from whom their clothes are stripped. turneth backward--as modest women do from shame",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -226,6 +401,47 @@
           "quote": "the enemy's forcing his way into the sanctuary ... as an unheard of act of sacrilege, because גּוים were not to enter even into the קהל of Jahveh. ... the last step in a climax ... spreading his hand over all her precious things, - he hath even forced his way into the sanctuary of the Lord. ... the spreading out of the hands ... cannot be understood of the plundering of the temple.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-1-12-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:12",
+      "strength": "widely agreed",
+      "short": "The ruined city calls to all who pass by",
+      "about": "Jerusalem herself speaks here, as a woman grieving over what has befallen her. She calls on strangers passing by to look and see whether any sorrow is like hers. Her grief is over what the LORD has brought on the city in His anger.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:12",
+        "words": "Is this nothing to you, all you who pass by?",
+        "means": "the ruined city itself, spoken of as a woman grieving over her fate"
+      },
+      "evidence": "R. Payne Smith (Barnes' Notes) calls this the lament of the city, personified as a woman in grief over her fate. Joseph Benson says Jerusalem is still represented as a woman in misery, sitting by the wayside and calling to travelers. E. H. Plumptre (Ellicott's Commentary), on verse 9, says the dramatic personation, with Zion speaking, begins systematically at this verse.",
+      "limit": "These words are often applied to the sufferings of Christ. The note speaks only of the city whose lament they are.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Lamentations 1:12",
+          "quote": "The lamentation of the city, personified as a woman in grief over her fate.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 1:12",
+          "quote": "The prophet speaks in the name of Jerusalem, or of the Jewish Church, still represented as a woman in misery, sitting by the way-side, and calling to travellers that passed by to have compassion on her",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 1:9",
+          "quote": "The words are not those of the prophet, but of Zion, anticipating the dramatic personation which begins systematically at Lam 1:12 .",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -316,6 +532,46 @@
       ]
     },
     {
+      "id": "lamentations-1-20-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 1:20",
+      "strength": "commonly held",
+      "short": "Death itself may be pictured at work indoors",
+      "about": "Outside, the sword bereaves; inside, there is death. Death can be read here as if it were a person, acting for itself indoors while the sword kills outside. It stands for the pestilence, and on one reading for famine as well.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 1:20",
+        "words": "there is death",
+        "means": "pestilence, and on one reading famine as well, killing people indoors"
+      },
+      "original": {
+        "note": "In Hebrew the words are “as death”. The “as” can be read as making the word stronger: death itself.",
+        "strong": [
+          "H4194"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) reads it as death itself, personified, in the form of famine and pestilence. Joseph Benson says death here means the pestilence: death acting, as it were, in its own proper person, and not through something else, as when a person is slain by the sword.",
+      "limit": "The words can also be taken plainly, of people dying indoors, with no person pictured. One reading takes death here as the pestilence alone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Lamentations 1:20",
+          "quote": "The \"as\" does not modify, but intensifies. \"Abroad the sword bereaveth, at home as it were death itself\" (personified), in the form of famine and pestilence",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 1:20",
+          "quote": "By death , in this clause, the pestilence is meant, as in Jer 15:2 , where see the note: death acting, as it were, in propria persona , in its own proper person, and not by the instrumentality of another, as when a person is slain by the sword.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-1-acrostic",
       "kind": "figure",
       "form": "acrostic",
@@ -391,6 +647,74 @@
           "quote": "I am content with the first explanation, that God had clouded the daughter of Zion in his wrath; and then follows an explanation, that he had cast her from heaven to the earth. So then God covered with darkness his people, when he drew them down from the high dignity which they had for a time enjoyed.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:1",
+      "strength": "commonly held",
+      "short": "The city is called the “Daughter of Zion”",
+      "about": "Jerusalem is spoken of here as a daughter. The cloud of God's anger covers her, and it can be read as a dark veil that the hand of His judgment draws over her, hiding her completely.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Lamentations 2:1",
+        "words": "the Daughter of Zion",
+        "means": "the city of Zion, spoken of as a daughter"
+      },
+      "evidence": "E. W. Bullinger lists the name here under his heading Cities and Villages are spoken of as Daughters, a part of his chapter on personification. Adam Clarke says women in eastern countries wear veils, and that Zion is here represented as veiled by the hand of God's judgment, the veil being a dark cloud that entirely obscures her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:1",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... Lam 2:1 , etc.-The “daughter of Zion.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Lamentations 2:1",
+          "quote": "The women in the eastern countries wear veils, and often very costly ones. Here, Zion is represented as being veiled by the hand of God's judgment. And what is the veil? A dark cloud, by which she is entirely obscured.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-2-2-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:2",
+      "strength": "some interpreters",
+      "short": "Judah is spoken of as a daughter",
+      "about": "Judah is a land with its cities, yet here it is called a daughter. The name can be read as a figure in which cities are spoken of as if they were persons, like the Daughter of Zion in verse 1.",
+      "refs": [
+        "Lamentations 2:1"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Lamentations 2:2",
+        "words": "the Daughter of Judah",
+        "means": "Judah and its cities, spoken of as a daughter"
+      },
+      "evidence": "E. W. Bullinger lists the daughter of Judah in this verse, next to the daughter of Zion in verse 1, under his heading Cities and Villages are spoken of as Daughters, a part of his chapter on personification.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:2",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... Lam 2:1 , etc.-The “daughter of Zion.” Lam 2:2 . -The “daughter of Judah.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -648,6 +972,35 @@
       ]
     },
     {
+      "id": "lamentations-2-13-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:13",
+      "strength": "some interpreters",
+      "short": "The city is spoken to as a virgin daughter",
+      "about": "The lament speaks to the ruined city, asking how to console her. Two names, virgin and daughter, are joined in one, and they can be read as a figure in which a city is spoken of as if it were a person.",
+      "figure": {
+        "name": "Personification",
+        "part": "Cities spoken of as daughters",
+        "ref": "Lamentations 2:13",
+        "words": "Virgin Daughter of Zion",
+        "means": "the city of Zion, spoken of as a virgin and a daughter"
+      },
+      "evidence": "E. W. Bullinger, under his heading Cities and Villages are spoken of as Daughters, a part of his chapter on personification, says that virgin and daughter are sometimes combined, and lists this verse among the places.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 2:13",
+          "at": "Prosopopoeia: Cities and Villages are spoken of as Daughters, p. 868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/868/mode/1up",
+          "quote": "Cities and Villages are spoken of as Daughters ... Sometimes “virgin” and “daughter” are combined. ... Lam 2:13",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-16-no-ands",
       "kind": "figure",
       "form": "no-ands",
@@ -754,6 +1107,60 @@
       ]
     },
     {
+      "id": "lamentations-2-18-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 2:18",
+      "strength": "widely agreed",
+      "short": "Zion’s wall is told to weep like a mourner",
+      "about": "The wall of Jerusalem is spoken to as if it were a person in mourning, and is told to let its tears run down. A wall cannot weep. It stands here for the ruined city and its people, and the picture shows how great their grief is.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Lamentations 2:18",
+        "words": "O wall of the Daughter of Zion, let your tears run down",
+        "means": "the ruined city with its people, called on to weep as though its wall were a human mourner"
+      },
+      "evidence": "John Calvin: a personification, since walls cannot shed tears; the wall is the whole city. A. R. Fausset (Jamieson, Fausset and Brown): personified, a part put for the whole city. Joseph Benson: a prosopopoeia, the wall including city and people. C. F. Keil (Keil and Delitzsch): the wall for the city and its people, the tears for great grief. E. H. Plumptre (Ellicott): as though a human mourner.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Lamentations 2:18",
+          "quote": "But by stating a part for the whole, he includes under the word wall, the whole city, as it is well known. And yet there is still a personification, for neither houses, nor walls, nor gates, nor streets, could shed tears; but Jeremiah could not, except by this hyperbolical language, sufficiently express the extent of their cry.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Lamentations 2:18",
+          "quote": "Personified. \"Their heart,\" that is, the Jews'; while their heart is lifted up to the Lord in prayer, their speech is addressed to the \"wall\" (the part being put for the whole city). ... The wall is called on to weep for its own ruin and that of the city.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Lamentations 2:18",
+          "quote": "so here the ruined wall, including the ruined city and its inhabitants, is called upon, by a beautiful prosopopœia, to mourn and weep over the desolations of that place which God had chosen for his peculiar residence",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Lamentations 2:18",
+          "quote": "such personification is not without analogy. ... it is not the wall simply as such that is considered, but everything besides connected with it, so that the wall is named instead of the city with its inhabitants ... The expression, \"Let tears run down like a stream,\" is a hyperbole used to indicate the exceeding greatness of the grief.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Lamentations 2:18",
+          "quote": "Yet more boldly their cry is an appeal to the “wall” of Zion ... to take up its lamentation, as though it were a human mourner.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "lamentations-2-18-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -838,6 +1245,36 @@
           "quote": "He now mentions some things calculated to produce horror, and thus to obtain pardon from God, Should women eat their own fruit? ... He then says, that it was by no means right, that mothers should eat their own children",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-1-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Lamentations 3:1",
+      "strength": "some interpreters",
+      "short": "One suffering man may stand for a whole nation",
+      "about": "The poem opens with one man who says he has seen affliction under God’s wrath. He can be read as more than a single person: a whole people, spoken of as if it were one man.",
+      "figure": {
+        "name": "Personification",
+        "part": "A whole Nation is spoken of as a Man",
+        "ref": "Lamentations 3:1",
+        "words": "I am the man",
+        "means": "on this reading, a whole people, spoken of as if it were one man"
+      },
+      "evidence": "E. W. Bullinger puts the verse under Personification, where a whole nation is spoken of as a man, and says that by this figure a people is personified. He notes that the words are generally taken of Christ, and thinks that reading wrong.",
+      "limit": "This is one reading. The words can also be taken plainly, as one man telling of his own sufferings, and they have often been applied to Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Lamentations 3:1",
+          "at": "Prosopopoeia: a whole Nation is spoken of as a Man, pp. 867-868",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/867/mode/1up",
+          "quote": "“I am the man that hath seen affliction … He hath led me,” etc. This is generally but wrongly taken of Christ. It is the figure by which a People is personified.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

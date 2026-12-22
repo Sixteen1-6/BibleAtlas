@@ -304,6 +304,51 @@
       ]
     },
     {
+      "id": "deuteronomy-4-26-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Deuteronomy 4:26",
+      "strength": "widely agreed",
+      "short": "Heaven and earth called on as living witnesses",
+      "about": "Moses warns Israel against idols and calls heaven and earth as witnesses, as if these lifeless things were alive and aware. On one reading, they would bear witness that God had warned His people. Moses calls on them again in Deuteronomy 30:19.",
+      "refs": [
+        "Deuteronomy 4:25",
+        "Deuteronomy 30:19"
+      ],
+      "figure": {
+        "name": "Personification",
+        "ref": "Deuteronomy 4:26",
+        "words": "heaven and earth as witnesses",
+        "means": "heaven and earth, things without life, called on as if they were living witnesses against Israel"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says heaven and earth are personified, represented as living, able to feel and speak, to witness that God had warned the people. Robert Jamieson (Jamieson, Fausset and Brown) says the form is used figuratively, inanimate objects called up as witnesses. John Calvin says it is as though even lifeless things were in a manner conscious of God's vengeance.",
+      "limit": "Some take heaven and earth here to stand for the angels and people who live in them. This note takes them as heaven and earth themselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 4:25-26",
+          "quote": "Heaven and earth do not stand here for the rational beings dwelling in them, but are personified, represented as living, and capable of sensation and speech, and mentioned as witnesses who would raise up against Israel, not to proclaim its guilt, but to bear witness that God, the Lord of heaven and earth, had warned the people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 4:26",
+          "quote": "This solemn form of adjuration has been common in special circumstances among all people. It is used here figuratively, or as in other parts of Scripture where inanimate objects are called up as witnesses",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 4:26",
+          "quote": "he calls on “heaven and earth to witness;” as though he had said, that even things inanimate and without reason were in a manner conscious of the vengeance of God. Their opinion is a poor one who think that angels and men are thus designated by a metonomy",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-4-32-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1980,6 +2025,45 @@
           "quote": "The appeal to their own experience of the worthlessness of idols is followed by a demand that they should acknowledge Jehovah as the only true God. ... The predicate Elohim (vid., Sa2 7:28 ; Isa 37:16 ) is omitted, because it is contained in the thought itself, and moreover is clearly expressed in the parallel clause which follows, \"there is not a God beside Me.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-32-42-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Deuteronomy 32:42",
+      "strength": "commonly held",
+      "short": "Arrows made drunk and a sword that eats",
+      "about": "God is pictured as a warrior. His arrows are spoken of as if they could drink until they are drunk, and His sword as if it had a mouth and could eat. The picture shows His judgment carried out on His enemies.",
+      "refs": [
+        "Deuteronomy 32:41"
+      ],
+      "figure": {
+        "name": "Personification",
+        "part": "Inanimate things",
+        "ref": "Deuteronomy 32:42",
+        "words": "My arrows drunk with blood, while My sword devours flesh",
+        "means": "God's judgment on His enemies, told as if His arrows could drink and His sword could eat"
+      },
+      "evidence": "E. W. Bullinger, under Prosopopoeia, among inanimate things, says arrows are said to be made drunk and the sword is said to devour. C. F. Keil (Keil and Delitzsch) says God's judgment is carried out here under the figure of the warrior, His arrows made drunk with blood, and the edge of the sword represented poetically as the mouth with which it eats.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 32:42",
+          "at": "Prosopopoeia: inanimate things, p. 864",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/864/mode/1up",
+          "quote": "Arrows are said to be made drunk; and the sword is said to devour.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 32:40-42",
+          "quote": "the figure of the warrior is revived, and the judgment of God is carried out still further under this figure. ... God would make His arrows drunk with the blood not only of the slain, but also of the captives ... The edge of the sword is represented poetically as the mouth with which it eats",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

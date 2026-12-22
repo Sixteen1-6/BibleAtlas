@@ -87,6 +87,110 @@
       ]
     },
     {
+      "id": "joel-1-6-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Joel 1:6",
+      "refs": [
+        "Joel 1:4"
+      ],
+      "strength": "widely agreed",
+      "short": "The locusts spoken of as an invading nation",
+      "about": "The locusts of verse 4 are spoken of as a nation that has marched into the land, powerful and past counting, for they lay it waste as a hostile army would. Calling them a nation can mark both how many and how fierce they are.",
+      "figure": {
+        "name": "Personification",
+        "part": "Animals",
+        "ref": "Joel 1:6",
+        "words": "a nation has invaded",
+        "means": "swarms of locusts, which lay the land waste like a hostile army"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): the locusts are represented as a warlike people, because they devastate the land like a hostile army. A. R. Fausset (Jamieson, Fausset and Brown): nation marks the locusts' numbers and savage hostility. Matthew Henry: they are called a nation as acting with a common design. E. W. Bullinger, under Personification: animals do what the hostile nation had done.",
+      "limit": "The figure is in the word “nation”, not in the locust plague itself. On another reading the invader is a human nation, and the animals are shown doing what it had done.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Joel 1:5-7",
+          "quote": "the locusts are represented as a warlike people, because they devastate the land like a hostile army.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Joel 1:6",
+          "quote": "nation--applied to the locusts, rather than \"people\" ( Pro 30:25-26 ), to mark not only their numbers, but also their savage hostility",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Joel 1:1-7",
+          "quote": "They are here called a nation ... because they are embodied, and act by consent, and as it were with a common design",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Joel 1:6",
+          "at": "Prosopopoeia: animals, pp. 863-864",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/863/mode/1up",
+          "quote": "“A nation is come up upon my land … whose teeth are the teeth of a lion, and he hath the cheek teeth of a great lion.” So verse 4. Animals are represented as doing what the hostile nation had done.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joel-1-10-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Joel 1:10",
+      "strength": "widely agreed",
+      "short": "The land mourns like a person in grief",
+      "about": "The land is spoken of as if it could feel grief. The grain, the new wine and the oil have failed, the fields lie bare, and the ground itself seems to mourn.",
+      "figure": {
+        "name": "Personification",
+        "part": "The products of the earth",
+        "ref": "Joel 1:10",
+        "words": "the land mourns",
+        "means": "the land lying bare and without fruit, as if it were in mourning"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): field and land are here personified. E. B. Pusey (Barnes' Notes): when God withholds His blessings, nature seems to mourn. Joseph Benson: the fields and the whole land have a mournful appearance, being bare and without fruit. E. W. Bullinger lists the mourning land under Personification.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joel 1:10",
+          "quote": "\"Field\" and \"land\" are here personified.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Joel 1:10",
+          "quote": "when God pours out His blessings of nature, all nature seems to smile and be glad ... so when He withholds them, it seems to mourn, and, by its mourning, to reproach the insensibility of man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Joel 1:9-10",
+          "quote": "The fields and the whole land have a mournful appearance, being altogether bare, and destitute of fruit for the food of either man or beast.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Joel 1:10",
+          "at": "Prosopopoeia: the products of the earth, pp. 863-864",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/863/mode/1up",
+          "quote": "The products of the earth ... “The land mourneth-the oil languisheth.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joel-1-14-type",
       "kind": "figure",
       "form": "type",
@@ -210,6 +314,54 @@
           "quote": "he reproaches the Jews for being so slow to consider that the hand of God was against them. Has not the meat, he says, been cut off before our eyes? joy and exultation from the house of our God? Here he chides the madness of the Jews, that they perceived not things set before their eyes.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "joel-1-20-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Joel 1:20",
+      "strength": "widely agreed",
+      "short": "Thirsty beasts spoken of as calling on God",
+      "about": "Beasts cannot pray as people do, yet Joel says they pant for God. The streams are dry and the pastures burned, and the beasts' distress is spoken of as a plea to Him for help. Their example can shame people who do not call on Him.",
+      "figure": {
+        "name": "Personification",
+        "ref": "Joel 1:20",
+        "words": "pant for You",
+        "means": "the beasts' distress for want of water and food, spoken of as a plea to God"
+      },
+      "evidence": "John Calvin names personification, for crying to God cannot properly be said of beasts. Adam Clarke: the cattle are represented as supplicating God for mercy and food. Matthew Henry: when they groan, God is pleased to interpret it as if they cried to Him, which shames those who do not. Joseph Benson: they utter their complaints as it were beseeching God to pity them.",
+      "limit": "The beasts' thirst and hunger are real; the figure is in calling their distress a plea to God. The verse has also been worded as the beasts crying to God, where the BSB has “pant for You.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Joel 1:20",
+          "quote": "It is indeed a figure of speech, called personification; for this could not be properly said of beasts. ... they may be said to seek their food from the Lord, when they send forth lamentable cries and noises ... When, therefore, the Prophet attributes crying to beasts, he at the same time reproaches the Jews with their stupidity, that they did not call on God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Joel 1:20",
+          "quote": "Even the cattle, wild and tame, are represented as supplicating God to have mercy upon them, and send them provender!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Joel 1:14-20",
+          "quote": "when they groan by reason of their calamity, he is pleased to interpret it as if they cried to him ... their crying to God in those cases shames the stupidity of those who cry not to God in any case.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Joel 1:19-20",
+          "quote": "Even the cattle and wild beasts utter their complaints, and express their want of food by the mournful noise which they make, as it were beseeching thee to have pity on them and relieve their wants.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -555,6 +707,50 @@
           "source": "keil-delitzsch",
           "on": "Joel 2:21-23",
           "quote": "Joel summons the earth ... the beasts of the field ... and the sons of Zion ... to joy and exultation at this mighty act of the Lord ... The soil had suffered from the drought ... The prophet here calls to all of them not to fear, but to exult and rejoice ... In this description we have to notice the rhetorical individualizing",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "joel-2-21-prosopopoeia",
+      "kind": "figure",
+      "form": "prosopopoeia",
+      "ref": "Joel 2:21",
+      "refs": [
+        "Joel 1:10",
+        "Joel 2:22-23"
+      ],
+      "strength": "widely agreed",
+      "short": "The land told not to fear but to rejoice",
+      "about": "The land is spoken to as if it could hear, be afraid and be glad. In Joel 1:10 “the land mourns”; now it is called to rejoice at what the LORD has done. After the land, Joel calls on the beasts and then on the children of Zion (verses 22 and 23).",
+      "figure": {
+        "name": "Personification",
+        "ref": "Joel 2:21",
+        "words": "Do not be afraid, O land",
+        "means": "the land the enemy laid waste, called to joy because the LORD has delivered it"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown): the land destroyed by the enemy is addressed by personification, as are the beasts, before the children of Zion. C. F. Keil (Keil and Delitzsch): Joel summons the earth to joy at the act of the Lord that delivered it. E. B. Pusey (Barnes' Notes): before, the land mourned; now it is bidden to rejoice, because God has done great things.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Joel 2:21",
+          "quote": "In an ascending gradation, the land destroyed by the enemy, the beasts of the field, and the children of Zion, the land's inhabitants, are addressed, the former two by personification.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Joel 2:21",
+          "quote": "Joel summons the earth ( Joe 2:21 ), the beasts of the field ( Joe 2:22 ), and the sons of Zion ( Joe 2:23 ) to joy and exultation at this mighty act of the Lord, by which they have been delivered from the threatening destruction.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Joel 2:21",
+          "quote": "before, \"the land mourned;\" now, \"the land is bidden to rejoice.\" The enemy had \"done great things;\" now the cause of joy is that God had \"done great things;\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
