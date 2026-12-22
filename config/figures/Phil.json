@@ -1,6 +1,39 @@
 {
   "notes": [
     {
+      "id": "philippians-1-9-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Philippians 1:9",
+      "strength": "some interpreters",
+      "short": "“In knowledge” may mean “with knowledge” here",
+      "about": "Paul prays that the Philippians’ love may abound more and more “in knowledge.” On one reading, “in” is used here the way Hebrew can use it, to mean “with.” Paul would then be praying that their love may grow along with their knowledge.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Philippians 1:9",
+        "words": "in knowledge",
+        "means": "with knowledge, on this reading"
+      },
+      "original": {
+        "note": "In Paul’s Greek the small word is en, “in.” On this reading it does here what the Hebrew word for “in” can do, and means “with.”",
+        "strong": [
+          "G1722"
+        ]
+      },
+      "evidence": "John Calvin says that Christians truly advance when they make progress in knowledge and understanding, and afterwards in love, and that the word “in” is taken here, by the idiom of the Hebrew tongue, to mean “with.” He allows that some may prefer “by.”",
+      "limit": "This is one reading. The word can also be taken plainly as “in,” as the BSB has it, or as “by,” so that knowledge is the means by which love grows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 1:9",
+          "quote": "For the true attainments of Christians are when they make progress in knowledge, and understanding, and afterwards in love. Accordingly the particle in, according to the idiom of the Hebrew tongue, is taken here to mean with, as I have also rendered it, unless perhaps one should prefer to explain it as meaning by, so as to denote the instrument or formal cause.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-1-18-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -242,6 +275,40 @@
       ]
     },
     {
+      "id": "philippians-2-16-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Philippians 2:16",
+      "strength": "some interpreters",
+      "short": "“The word of life” may mean a life-giving word",
+      "about": "Paul speaks of the Philippians holding forth “the word of life,” which can be understood as the gospel. The phrase may be a Hebrew way of speaking, in which a word “of life” is a living word, or a word that gives life.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Philippians 2:16",
+        "words": "word of life",
+        "means": "perhaps the living, or life-giving, word"
+      },
+      "original": {
+        "note": "In Paul’s Greek the words are, one for one, “word of life”: logos, “word,” and zoe, “life.” On this reading “life” tells what kind of word it is, a living or life-giving one.",
+        "strong": [
+          "G3056",
+          "G2222"
+        ]
+      },
+      "evidence": "Albert Barnes says the word of life means the gospel, so called because its message promises life. He adds that the phrase is perhaps a Hebraism, denoting the living, or life-giving, word.",
+      "limit": "This is offered only as a possible reading. The phrase can also be read as the message that promises life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Philippians 2:16",
+          "quote": "The \"word of life\" means the gospel, called the \"word of life\" because it is the message that promises life; or perhaps this is a Hebraism, denoting the living, or life-giving word.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-3-3-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -272,6 +339,48 @@
           "at": "Polysyndeton, or Many-Ands, p. 225",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/225/mode/1up",
           "quote": "Thus the Spirit emphasises these three great fundamental principles of Christianity, and asks us to dwell upon each, noting the necessity of making all our worship wholly spiritual ... making the Lord Jesus the source of all our joy; and renouncing all attempts to work out a righteousness of our own.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-3-5-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Philippians 3:5",
+      "strength": "commonly held",
+      "short": "“A Hebrew of Hebrews”: a Hebrew through and through",
+      "about": "Listing what he could once have boasted in, Paul calls himself “a Hebrew of Hebrews.” Naming a thing twice in this way is a Hebrew way of marking the highest degree. Read so, the words say that he was a Hebrew through and through.",
+      "figure": {
+        "name": "Idioma",
+        "ref": "Philippians 3:5",
+        "words": "a Hebrew of Hebrews",
+        "means": "a thorough Hebrew"
+      },
+      "original": {
+        "note": "In Paul’s Greek the name stands twice, first for one and then for many: Hebraios, “a Hebrew,” and ex Hebraion, “of Hebrews” or “from Hebrews.” The pattern can be read as a Hebrew one, put into Greek.",
+        "strong": [
+          "G1445"
+        ]
+      },
+      "evidence": "Albert Barnes says this is the Hebrew way of expressing the superlative degree: Paul had every advantage that being a Hebrew could give. E. W. Bullinger, in Figures of Speech, says a noun is repeated like this to express the superlative very emphatically, sends the reader to Idiom, and explains the phrase here as a thorough Hebrew.",
+      "limit": "The words can also be read simply of his birth, as a Hebrew born of Hebrew parents.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Philippians 3:5",
+          "quote": "An Hebrew of the Hebrews - This is the Hebrew mode of expressing the superlative degree; and the idea is, that Paul enjoyed every advantage which could possibly be derived from the fact of being a Hebrew.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 3:5",
+          "at": "Polyptoton, in singular and genitive plural, pp. 283-284",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/284/mode/1up",
+          "quote": "A noun is repeated in the genitive plural in order to express very emphatically the superlative degree which does not exist in Hebrew. See under Idiom. ... “ A Hebrew of the Hebrews,” i.e., a thorough Hebrew.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -591,6 +700,40 @@
       ]
     },
     {
+      "id": "philippians-3-8-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Philippians 3:8",
+      "strength": "some interpreters",
+      "short": "“Excellence of knowing” can mean excellent knowledge",
+      "about": "Paul counts all things as loss beside “the surpassing excellence of knowing Christ Jesus.” This can be read as a Hebrew way of speaking: the excellence of the knowledge means excellent knowledge. On this reading, everything else was worthless to him in comparison with knowing Christ.",
+      "figure": {
+        "name": "Idioma, or idiom",
+        "ref": "Philippians 3:8",
+        "words": "surpassing excellence of knowing",
+        "means": "excellent knowledge"
+      },
+      "original": {
+        "note": "In Paul's Greek the words stand, word for word, in this order: the excellence of the knowledge of Christ Jesus. The excellence is named first, as a thing of its own, and the knowledge after it.",
+        "strong": [
+          "G5242",
+          "G1108"
+        ]
+      },
+      "evidence": "Albert Barnes calls the phrase a Hebrew expression to denote excellent knowledge. He says the idea is that Paul held everything else to be worthless in comparison with that knowledge, and was willing to sacrifice everything else in order to obtain it.",
+      "limit": "This is one reading. The Greek word for excellence also carries the thought of rising above, which “surpassing” keeps: this knowledge stands above everything else.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Philippians 3:8",
+          "quote": "For the excellency of the knowledge - A Hebrew expression to denote excellent knowledge. The idea is, that he held everything else to be worthless in comparison with that knowledge, and he was willing to sacrifice everything else in order to obtain it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-3-9-contraries",
       "kind": "figure",
       "form": "contraries",
@@ -761,6 +904,53 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/13/mode/1up",
           "quote": "“Brethren, I count not myself to have apprehended [ the prize (from verse 14)].”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-3-15-idiom",
+      "kind": "figure",
+      "form": "idiom",
+      "ref": "Philippians 3:15",
+      "strength": "commonly held",
+      "short": "“Mature” can mean those who aim to be perfect",
+      "about": "Paul speaks to “all of us who are mature.” His word can also mean perfect, yet in verse 12 he says he has not “already been made perfect.” So it can be read of people who want and try to be perfect: a goal they still seek is spoken of as if they had reached it.",
+      "refs": [
+        "Philippians 3:12"
+      ],
+      "figure": {
+        "name": "Idioma, or idiom",
+        "part": "a design or attempt, said as if done",
+        "ref": "Philippians 3:15",
+        "words": "who are mature",
+        "means": "those who would be perfect, or are aiming at perfection"
+      },
+      "original": {
+        "note": "In Paul's Greek there is no word for “are.” The line opens with the word for “as many as,” then “therefore,” and then a word that can mean perfect or mature.",
+        "strong": [
+          "G3745",
+          "G5046"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under active verbs that express a design or attempt, though the thing was not actually done, and reads it of those who would be, or try to be, perfect. Albert Barnes reads it of those who would be perfect or are aiming at perfection, since it can hardly be supposed that Paul would address them as already perfect.",
+      "limit": "This is one reading. The word is also taken plainly, of believers who are grown up in the faith, which is how the BSB has it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 3:15",
+          "at": "Idioma, Idiomatic usages of Verbs, pp. 821-822",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/821/mode/1up",
+          "quote": "The Hebrews used active verbs to express the agent’s design or attempt to do anything, even though the thing was not actually done ... We have the same usage in the New Testament. ... “As many as be (i.e., would be, or try to be) perfect.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Philippians 3:15",
+          "quote": "as many as be perfect - ... Or, rather, those who would be perfect; or who are aiming at perfection. It can hardly be supposed that the apostle would address them as already perfect",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
