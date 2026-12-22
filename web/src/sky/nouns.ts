@@ -145,10 +145,9 @@ export async function loadNouns(a: Atlas): Promise<Nouns> {
     if (vs.length) list.push({ kind: 'theme', name: t.name, label: t.name, verses: vs, id: t.id });
   }
 
-  // Events. The source puts the death of Moses at Genesis 34 (it is told in
-  // Deuteronomy 34), so that one is left out.
+  // Events.
   for (const [title, , v] of ef.events) {
-    if (v < 0 || v >= a.n || title === 'Death of Moses') continue;
+    if (v < 0 || v >= a.n) continue;
     const name = title.replace(LETTERS, '');
     list.push({ kind: 'event', name, label: name, verses: Uint32Array.of(v) });
   }
