@@ -748,6 +748,57 @@
       ]
     },
     {
+      "id": "galatians-2-14-reprimand",
+      "kind": "figure",
+      "form": "reprimand",
+      "ref": "Galatians 2:14",
+      "strength": "widely agreed",
+      "short": "Paul reproves Peter in front of everyone",
+      "about": "Paul asks Cephas, who is Peter, how he can compel the Gentiles to live like Jews when he himself, a Jew, lives like a Gentile. The question is an open reproof: by drawing back from the Gentiles, Peter was pressing on them a law that he himself had not kept.",
+      "figure": {
+        "name": "Epitimesis",
+        "ref": "Galatians 2:14",
+        "words": "how can you compel the Gentiles",
+        "means": "a reproof: he was pressing on the Gentiles a law that he himself, a Jew, had not kept"
+      },
+      "refs": [
+        "Galatians 2:12"
+      ],
+      "limit": "The reproof is for what Peter did, not for anything he taught.",
+      "evidence": "Adam Clarke calls the words a cutting reproof: Peter once held the Gentiles free of the law, and now acted otherwise. John Calvin says the whole force of the reproof lies in the word compel. Albert Barnes says Paul reproved Peter publicly, and that the charge was gross inconsistency. Joseph Benson says Paul openly reproved Peter, who by refusing to eat with the Gentiles compelled them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Galatians 2:14",
+          "quote": "If thou, being a Jew, livest - This was a cutting reproof. ... But now, fearing them of the circumcision, he withdrew from this fellowship. ... Thou didst once consider that they were not under such an obligation, and now thou actest as if thou didst consider the law in full force",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Galatians 2:14",
+          "quote": "he expostulates with him for his injustice toward the Gentiles, in compelling them to keep the law, from the obligations of which he wished himself to be exempted. ... he compelled the Gentiles, by withdrawing from their communion, unless they chose to submit to the yoke of the law ... And, indeed, the whole force of the reproof lies in this word",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Galatians 2:14",
+          "quote": "The fact that Paul reproved Peter before \"them all,\" proves ... that public reproof is right when an offence has been public ... The fault was not that he taught error of doctrine, but that he sinned in conduct. ... The charge against him was gross inconsistency in doing this.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Galatians 2:14",
+          "quote": "why compellest thou the Gentiles By refusing to eat and converse freely with them ... And in thus openly reproving Peter, he not only acted honestly, but generously; for it would have been mean to have found fault with him behind his back",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "galatians-2-16-mirror",
       "kind": "parallelism",
       "form": "mirror",
@@ -1821,6 +1872,35 @@
           "on": "Galatians 4:30",
           "quote": "we do but share the lot of our father Isaac ... hypocrites, with all their boasting, can gain nothing more than to be cast out of the spiritual family of Abraham; and that, to whatever extent they may harass us for a time, the inheritance will certainly be ours. ... God did not the less make known his sentence by her mouth as a type of the Church.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "galatians-5-1-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Galatians 5:1",
+      "strength": "some interpreters",
+      "short": "Can be read as one charge, said both ways",
+      "about": "Paul tells the Galatians to stand firm, since Christ has set them free, and then not to be weighed down again by a yoke of slavery. The second half can be read as the first charge put the other way round, which gives it more force and calls special attention to it.",
+      "figure": {
+        "name": "Pleonasm",
+        "part": "of sentences, put negatively",
+        "ref": "Galatians 5:1",
+        "words": "do not be encumbered once more by a yoke of slavery",
+        "means": "the charge to stand firm, said again as what not to do, to stress it"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Pleonasm (Redundancy), Negatively, where the sense is put first positively and then negatively, or the other way about. He says this greatly emphasizes the original statement and calls very special attention to it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 5:1",
+          "at": "Pleonasm; or, Redundancy, Sentences, Negatively, pp. 418-419",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/418/mode/1up",
+          "quote": "Here the sense is first put positively and then negatively, or vice versa . This of course greatly emphasizes the original statement, and calls very special attention to it. ... “Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

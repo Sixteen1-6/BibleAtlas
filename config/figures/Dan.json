@@ -682,6 +682,51 @@
       ]
     },
     {
+      "id": "daniel-4-9-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 4:9",
+      "strength": "commonly held",
+      "short": "The king asks only for the meaning of his dream",
+      "about": "The king asks Daniel for the visions of his dream and for their interpretation too. Yet in the next verses he tells the dream himself. So the first words may seem extra, but the sense is plain: what he wants from Daniel is only the interpretation.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Daniel 4:9",
+        "words": "the visions I saw in my dream",
+        "means": "not a second request: the king tells the dream himself and asks only for its interpretation"
+      },
+      "refs": [
+        "Daniel 4:10"
+      ],
+      "original": {
+        "note": "In Aramaic one verb, tell, covers both: tell the visions of my dream that I saw, and its interpretation.",
+        "strong": [
+          "H0560",
+          "H2376",
+          "H6591"
+        ]
+      },
+      "evidence": "John Calvin says the king asks Daniel to relate the dream and its interpretation, though he relates the dream himself, so something in the words is superfluous, but the sense is not in doubt. Joseph Benson says the king tells the dream himself, so the sentence must mean, tell me the interpretation.",
+      "limit": "The BSB has “explain” where the Aramaic has “tell”. Read as the BSB has it, the king asks what the visions mean, and the first words need not be extra.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 4:9",
+          "quote": "He then asks him to relate his dream and its interpretation But the dream was not unknown, and he relates it to Daniel. There is, therefore, something superfluous in these words, but no doubt about the sense — as Nebuchadnezzar only asks for the explanation of his dream.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Daniel 4:9",
+          "quote": "Tell me the visions of my dream, and the interpretation thereof Nebuchadnezzar tells the dream himself in the following words; so that the meaning of this sentence must be, Tell me the interpretation of the dream.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-4-10-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -2028,6 +2073,33 @@
       ]
     },
     {
+      "id": "daniel-9-24-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 9:24",
+      "strength": "some interpreters",
+      "short": "Three phrases that may tell of one gift: pardon",
+      "about": "Gabriel says what the seventy weeks are for, and his first three phrases all speak of sin being dealt with. One might seem enough. The repeating can be read as the angel pressing home one great matter, the forgiveness of sins, because the knowledge of salvation is held in it.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Daniel 9:24",
+        "words": "to stop their transgression, to put an end to sin, to make atonement for iniquity",
+        "means": "the forgiveness of sins, told in three phrases because the knowledge of salvation is held in it"
+      },
+      "evidence": "John Calvin, whose remark stands under Daniel 9:25, says the angel announces remission of sins in these phrases. Such repetition seems superfluous to us, he says, but the knowledge of salvation is comprehended under this head, and this is why the angel insists on it by so many words.",
+      "limit": "This does not make any of the phrases empty, or say that they are exact equals: each can also carry a sense of its own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 9:24",
+          "quote": "he announces remission of sins; for he points this out by the form of expression, to prohibit or close up wickedness, to seal up sinfulness, and to expiate iniquity. ... Such repetition in the language seems to us superfluous, but the knowledge of salvation is comprehended under this head. ... this is the reason why the angel insists on this subject by so many words.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "daniel-9-24-type",
       "kind": "figure",
       "form": "type",
@@ -2208,6 +2280,43 @@
           "on": "Daniel 10:13",
           "quote": "The person is explaining to Daniel how it had happened that he had received no visible answer to a prayer that had been offered with success three weeks previously.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-10-16-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 10:16",
+      "strength": "some interpreters",
+      "short": "“I opened my mouth and said”: his speech is back",
+      "about": "Daniel had become speechless. When one like a man touches his lips, he does not write only that he spoke, but that he opened his mouth and said it. The extra words can be read as showing plainly that he had his speech back, once he was refreshed by that touch.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "ref": "Daniel 10:16",
+        "words": "I opened my mouth and said",
+        "means": "he had recovered the use of his speech after the touch on his lips"
+      },
+      "refs": [
+        "Daniel 10:15"
+      ],
+      "original": {
+        "note": "In Hebrew there are three verbs in a row: I opened my mouth, and I spoke, and I said.",
+        "strong": [
+          "H6605",
+          "H1696",
+          "H0559"
+        ]
+      },
+      "evidence": "John Calvin says the language, he opened his mouth, and spake, and said, might seem superfluous, but that by this repetition Daniel wished to express plainly his own recovery of the use of speech after being refreshed by the angel's touch.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Daniel 10:16",
+          "quote": "The language of this clause might seem superfluous — he opened his mouth, and spake, and said; but by this repetition he wished, as I have stated, to express plainly his own recovery of the use of speech after being refreshed by the angel’s touch.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2906,6 +3015,45 @@
           "on": "Daniel 12:1",
           "quote": "at that time--typically, towards the close of Antiochus' reign; antitypically, the time when Antichrist is to be destroyed at Christ's coming.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "daniel-12-2-redundancy",
+      "kind": "figure",
+      "form": "redundancy",
+      "ref": "Daniel 12:2",
+      "strength": "some interpreters",
+      "short": "“shame and everlasting contempt”: one lot, two words",
+      "about": "Many will awake from the dust, some to everlasting life, others to a lot named with two words: shame, and everlasting contempt. One of the two might have been enough to name it. They can be read as the same lot named twice, so that it is put in full.",
+      "figure": {
+        "name": "Pleonasm, or redundancy",
+        "part": "in words",
+        "ref": "Daniel 12:2",
+        "words": "shame and everlasting contempt",
+        "means": "one lot, put in full with two words"
+      },
+      "refs": [
+        "Isaiah 66:24"
+      ],
+      "original": {
+        "note": "In Hebrew the word for contempt is deraon, the word Isaiah 66:24 uses where the BSB has horror.",
+        "strong": [
+          "H1860"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the words shame and everlasting contempt under Pleonasm; or, Redundancy, in words. He adds no remark of his own on them.",
+      "limit": "This does not say that the two words are exact equals: each can also carry a sense of its own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Daniel 12:2",
+          "at": "Pleonasm; or, Redundancy: in words, p. 414",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/414/mode/1up",
+          "quote": "“And some to shame and everlasting contempt .”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
