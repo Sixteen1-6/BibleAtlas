@@ -1,6 +1,42 @@
 {
   "notes": [
     {
+      "id": "philippians-1-18-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Philippians 1:18",
+      "strength": "some interpreters",
+      "short": "“What then?” can be filled out as “does it matter?”",
+      "about": "Some preach Christ from rivalry, and Paul asks, “What then is the issue?” In his wording the question is only “What then?” On one reading the rest is “does it matter”: whatever the motive, Christ is preached, and Paul rejoices.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of other connected words",
+        "ref": "Philippians 1:18",
+        "words": "is the issue",
+        "means": "the rest of the question is left unsaid; it can be filled out as “does it matter”"
+      },
+      "original": {
+        "note": "In Paul's Greek the question is two short words, ti gar, “what then.” No word for “is the issue” stands with them.",
+        "strong": [
+          "G5101",
+          "G1063"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ellipsis, where other connected words are left out, and fills out Paul's question with the words does it matter; his rendering goes on that in every way, in pretence or in truth, Christ is preached.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 1:18",
+          "at": "The Omission of Other Connected Words, p. 25",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/25/mode/1up",
+          "quote": "“What then [does it matter]? at any rate, in every way, whether in pretence or in truth, Christ is preached; and I therein do rejoice, yea, and will rejoice.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-1-21-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -40,6 +76,84 @@
           "quote": "whatever life, time, and strength, I have, is Christ's; Christ is the sole object for which I live",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "philippians-1-27-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Philippians 1:27",
+      "strength": "some interpreters",
+      "short": "“I will know”: words Paul's Greek leaves out",
+      "about": "Paul may come and see them, or may only hear about them while he is away. Either way, he says, “I will know that you stand firm.” His Greek has no words for “I will know.” They can be understood as “I may learn”: either by being with them, or by the news that reaches him.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Philippians 1:27",
+        "words": "I will know",
+        "means": "words left out that can be understood as “I may learn,” whether by being present or by hearing news"
+      },
+      "original": {
+        "note": "In Paul's Greek no word stands for “I will know.” After the words for coming and seeing them, and for being away and hearing about them, it goes straight on to “that you stand firm.”",
+        "strong": [
+          "G0191",
+          "G4739"
+        ]
+      },
+      "evidence": "John Calvin calls Paul's Greek phrase here elliptical, and renders it with I see in place of seeing. If that does not satisfy, he says, one may supply the main verb, I may learn: Paul would learn in both ways, by being present and by receiving news, that they stand in one spirit.",
+      "limit": "This is one way to fill out the sentence. It can also be made smooth by reading “I see” where Paul's Greek has “seeing.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Philippians 1:27",
+          "quote": "As the Greek phrase made use of by Paul is elliptical, I have made use of videam, (I see,) instead of videns (seeing.) If this does not appear satisfactory, you may supply the principal verb Intelligam, (I may learn,) in this sense: ... I may learn in both ways, both by being present and by receiving intelligence, that ye stand in one spirit.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philippians-2-3-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Philippians 2:3",
+      "strength": "commonly held",
+      "short": "“Do nothing”: the word “do” is not in Paul's Greek",
+      "about": "Paul says to do nothing out of selfish ambition or empty pride. His Greek has “nothing” but no word for “do,” so the reader must supply one. It can be “do,” or it can be “think,” perhaps carried on from the verse before: think nothing in a self-seeking way.",
+      "figure": {
+        "name": "Ellipsis",
+        "ref": "Philippians 2:3",
+        "words": "Do",
+        "means": "a word Paul leaves out: “do,” or, on one reading, “think,” perhaps carried on from verse 2"
+      },
+      "refs": [
+        "Philippians 2:2"
+      ],
+      "original": {
+        "note": "In Paul's Greek the verse opens with “nothing,” and no word for “do” stands beside it. A word for thinking stands twice in the verse before.",
+        "strong": [
+          "G3367",
+          "G5426"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the words in italics in Let nothing be done are not in the Greek. Perhaps, he says, the gap is better filled from verse 2, thinking nothing in the way of strife, since the thought marks the action as good or bad before God. J. A. Bengel (Gnomon) fills out the word nothing with mind or think, or do.",
+      "limit": "“Think” is only a possible way to fill the gap, not a certain one.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Philippians 2:3",
+          "quote": "Let nothing be done--The italicized words are not in the Greek. Perhaps the ellipsis had better be supplied from the Greek ( Phi 2:2 ), \"Thinking nothing in the way of strife\" (or rather, \"factious intrigue,\" \"self-seeking,\" see on Phi 1:16 ). It is the thought which characterizes the action as good or bad before God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "Philippians 2:3",
+          "quote": "Μηδὲν, nothing) viz. mind or think, do.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/philippians/2.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -612,6 +726,46 @@
       ]
     },
     {
+      "id": "philippians-3-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Philippians 3:13",
+      "strength": "some interpreters",
+      "short": "“Taken hold of it”: Paul's Greek leaves out the “it”",
+      "about": "Paul does not consider himself to have “taken hold of it” yet. His Greek stops at “taken hold” and does not say of what. “It” can point back to what Christ took hold of him for, in the verse before. On one reading the missing words come in the next verse: “the prize.”",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of the object after the verb",
+        "ref": "Philippians 3:13",
+        "words": "it",
+        "means": "the thing to be taken hold of is left unsaid; on one reading it is the prize named in the next verse"
+      },
+      "refs": [
+        "Philippians 3:14",
+        "Philippians 3:12"
+      ],
+      "original": {
+        "note": "In Paul's Greek there is one word for “to have taken hold,” and no word after it says of what.",
+        "strong": [
+          "G2638"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, lists the verse among cases where the object is left out after the verb. He fills the gap in brackets with the prize, taken from verse 14.",
+      "limit": "“The prize” is one reading. “It” can also mean “that for which Christ Jesus took hold of me,” in verse 12.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 3:13",
+          "at": "Ellipsis, the Omission of the Object or Accusative, etc., after the verb, pp. 13-14",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/13/mode/1up",
+          "quote": "“Brethren, I count not myself to have apprehended [ the prize (from verse 14)].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philippians-3-19-same",
       "kind": "parallelism",
       "form": "same",
@@ -685,6 +839,42 @@
           "quote": "“Whose God is their belly”: i.e., themselves, and what they can get.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "Philippians 4:11",
+      "strength": "some interpreters",
+      "short": "“Content”: with what, Paul does not say",
+      "about": "Paul has learned “to be content” whatever his circumstances are. He does not say what he is content with. On one reading God's will is to be understood: he is content not with the circumstances but with the will of God.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of connected words",
+        "ref": "Philippians 4:11",
+        "words": "content",
+        "means": "what Paul is content with is left unsaid; on one reading it is the will of God"
+      },
+      "original": {
+        "note": "In Paul's Greek the sentence ends with the words for “to be content,” and nothing says with what.",
+        "strong": [
+          "G0842"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Ellipsis, when certain connected words are omitted in the same member of a passage, asks what Paul is to be content with. Surely not the circumstances, he answers, but the will of God, and he adds those words in brackets.",
+      "limit": "This is one reading. The word “content” can also stand by itself, with nothing left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Philippians 4:11",
+          "at": "Ellipsis, when Certain Connected Words are omitted in the same Member of a Passage, pp. 51-52",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/51/mode/1up",
+          "quote": "But what is he to be content with? Surely not content with the circumstances, but with the will of God . So that the verse will read, “I have learned, in whatsoever state I am, to be content with [ the will of God ].”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     }

@@ -1,6 +1,46 @@
 {
   "notes": [
     {
+      "id": "2-john-1-2-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 John 1:2",
+      "strength": "some interpreters",
+      "short": "The love of verse 1 can be understood in verse 2",
+      "about": "In verse 1 John says he loves this lady and her children. Verse 2 does not say “love” again. It opens with “because of the truth,” and can be filled out from verse 1: loving you because of the truth.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated verb",
+        "ref": "2 John 1:2",
+        "words": "because of the truth",
+        "means": "“loving you” can be understood before these words, from verse 1"
+      },
+      "refs": [
+        "2 John 1:1"
+      ],
+      "original": {
+        "note": "In Greek the verse begins with the words for “because of the truth.” The word for love stands in verse 1 and is not said again here.",
+        "strong": [
+          "G1223",
+          "G0225"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the verse among those where an omitted verb is to be repeated from a preceding clause. He supplies “Loving you” before it, from verse 1.",
+      "limit": "The words can also be read straight on from “I love” in verse 1, with nothing left out. The sense is the same.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 John 1:2",
+          "at": "Ellipsis, Where the omitted Verb is to be repeated from a preceding clause, p. 93",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/93/mode/1up",
+          "quote": "“[Loving you] for the truth’s sake,” from verse 1.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-john-1-6-antimetabole",
       "kind": "figure",
       "form": "antimetabole",
@@ -65,6 +105,43 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "2-john-1-12-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "2 John 1:12",
+      "strength": "some interpreters",
+      "short": "“Write” is said once and understood again",
+      "about": "John has many things to write, but would rather not do so “with paper and ink.” In Greek he says “write” only once. The second time it is not said, and can be understood from the words just before.",
+      "figure": {
+        "name": "Ellipsis",
+        "part": "Of a repeated verb",
+        "ref": "2 John 1:12",
+        "words": "to do so",
+        "means": "to write, understood again from the words just before"
+      },
+      "original": {
+        "note": "In Greek the word for “to write” comes once, with “many things.” John then says that he did not wish to, by paper and ink, with no second word for writing.",
+        "strong": [
+          "G1125",
+          "G1014"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verse where an omitted verb is to be repeated from a preceding clause. As he gives it, “write” comes twice: many things to write, and then not to write with paper and ink.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "2 John 1:12",
+          "at": "Ellipsis, Where the omitted Verb is to be repeated from a preceding clause, p. 93",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/93/mode/1up",
+          "quote": "Where the omitted Verb is to be repeated from a preceding clause ... “Having many things to write unto you, I would not write with paper and ink.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB fills the gap with “to do so.”"
     }
   ]
 }

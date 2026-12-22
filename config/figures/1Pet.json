@@ -286,6 +286,56 @@
       ]
     },
     {
+      "id": "1-peter-2-23-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 2:23",
+      "strength": "widely agreed",
+      "short": "The original does not say what Jesus entrusted",
+      "about": "When He suffered, Jesus made no threats but entrusted Himself to Him who judges justly. Peter’s own wording says that He entrusted, and does not name what. The gap can be filled with “Himself”, or with His cause.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the object, after the verb",
+        "ref": "1 Peter 2:23",
+        "words": "Himself",
+        "means": "in the original, what He entrusted is left unsaid: it can be read as Himself, or as His cause"
+      },
+      "original": {
+        "note": "In Greek Peter writes only “entrusted” (paradidōmi, to hand over), with no word for what was handed over.",
+        "strong": [
+          "G3860"
+        ]
+      },
+      "evidence": "E. W. Bullinger puts the verse under Ellipsis, the omission of the object, and says it is a question whether to supply “himself” or “his cause”. John Calvin says the word cause is not expressed but is obviously understood. A. J. Mason (Ellicott’s Commentary) says the Greek does not express the object of the verb, and so he supplies only “it”, nothing so definite as “Himself” or “His cause”.",
+      "limit": "The gap is filled in more than one way: “Himself”, His cause, or simply “it”.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 2:23",
+          "at": "Ellipsis: The Omission of the Object or Accusative, etc., after the verb, p. 17",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/17/mode/1up",
+          "quote": "“But committed himself to him that judgeth righteously.” Here the omitted accusative is supplied, but it is a question whether it ought to be “ himself,” or rather as in the margin both of A.V. ... and R.V. ... “ his cause.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "1 Peter 2:23",
+          "quote": "But committed himself, or, his cause. The word cause is not expressed, but it is obviously understood.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 2:23",
+          "quote": "As the Greek does not express the grammatical object of the verb, it is better not to supply one so definite as “Himself” or “His cause,” rather, “but would leave it to Him that judgeth righteously.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-peter-2-24-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -616,6 +666,46 @@
       ]
     },
     {
+      "id": "1-peter-3-20-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 3:20",
+      "strength": "commonly held",
+      "short": "Going into the ark is left unsaid",
+      "about": "Eight people, Peter says, were saved “In the ark.” His Greek has “into which” here, and the step of going in is left unsaid. Filled out, the sense is that by getting into the ark these few were saved.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Peter 3:20",
+        "words": "In the ark",
+        "means": "the going in is left unsaid and must be understood: by getting into the ark they were saved"
+      },
+      "original": {
+        "note": "In Greek the words are eis hēn, “into which”, and there is no word beside them for entering.",
+        "strong": [
+          "G1519",
+          "G3739"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) gives the literal sense as “into which”, and supplies in parentheses the words by having entered. A. J. Mason (Ellicott) gives the literal word as whereinto, and explains it as by getting into it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Peter 3:20",
+          "quote": "wherein--literally, \"(by having entered) into which.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 3:20",
+          "quote": "Wherein. — Literally, whereinto — i.e., by getting into which.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-peter-3-21-type",
       "kind": "figure",
       "form": "type",
@@ -765,6 +855,98 @@
           "quote": "abominable--\"nefarious,\" \"lawless idolatries,\" violating God's most sacred law; not that all Peter's readers (see on Pe1 1:1 ) walked in these, but many, namely, the Gentile portion of them.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-4-11-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 4:11",
+      "strength": "commonly held",
+      "short": "“One conveying” fills a gap in the Greek",
+      "about": "Peter says anyone who speaks should do it “as one conveying the words of God.” His Greek is shorter: if anyone speaks, as words of God. The rest is left to be filled in: on one reading, he should speak as fits one speaking God's words; on another, as God's words require.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "part": "Of the verb",
+        "ref": "1 Peter 4:11",
+        "words": "one conveying",
+        "means": "words are left out and must be understood: as fits one speaking God's words, or, on another reading, as God's words require"
+      },
+      "original": {
+        "note": "In Greek, after “If anyone speaks” come only the words for “as”, “words” and “God”. No word there says what he should do.",
+        "strong": [
+          "G5613",
+          "G3051",
+          "G2316"
+        ]
+      },
+      "evidence": "E. W. Bullinger, in Figures of Speech under the heading for a verb that is wanting, supplies the word require in brackets after the oracles of God. A. R. Fausset (Jamieson, Fausset and Brown) gives the Greek as oracles of God, without the article, and supplies in parentheses the words becomes one speaking.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 4:11",
+          "at": "When the Verb Finite is wanting, pp. 31-32",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/31/mode/1up",
+          "quote": "If any man speak, let him speak, as the oracles of God [ require ].",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "1 Peter 4:11",
+          "quote": "The Greek has no article: \"as oracles of God.\" ... But the context suits better thus, \"Let him speak as (becomes one speaking) oracles OF GOD.\" His divinely inspired words are not his own, but God's",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-5-13-words-left-out",
+      "kind": "figure",
+      "form": "words-left-out",
+      "ref": "1 Peter 5:13",
+      "strength": "widely agreed",
+      "short": "The word “church” is left unsaid in the Greek",
+      "about": "Peter sends greetings from “The church in Babylon.” His Greek does not have the word church. It says only that the one in Babylon, chosen together with his readers, greets them. The reader is left to fill in who that is, and a church is most likely meant.",
+      "figure": {
+        "name": "Ellipsis, or omission",
+        "ref": "1 Peter 5:13",
+        "words": "The church",
+        "means": "the word church is not in the Greek and is most likely to be understood: a church sends the greeting"
+      },
+      "original": {
+        "note": "In Greek the greeting comes simply from the one in Babylon. The word suneklektē, “chosen together with you”, has a form that could be used of a church or of a woman.",
+        "strong": [
+          "G4899",
+          "G0897"
+        ]
+      },
+      "evidence": "Albert Barnes says the words “church that is” are not in the original, which might refer to a church or a female, but that church seems confirmed. A. J. Mason (Ellicott) says it simply has the co-elect one in Babylon, and finds a church much more natural. Joseph Benson says church is not in the original, and that Peter probably left it out as a common word, easily supplied.",
+      "limit": "Some have taken the words to mean a Christian woman, perhaps Peter's wife, rather than a church.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Peter 5:13",
+          "quote": "the words \"church that is\" not being in the original. The Greek is, ... and might refer to a church, or to a female. Wall, Mill, and some others, suppose that the reference is to a Christian woman, perhaps the wife of Peter himself ... But the Arabic, Syriac, and Vulgate, as well as the English versions, supply the word \"church.\" This interpretation seems to be confirmed",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Peter 5:13",
+          "quote": "In the original it simply stands “the co-elect one ... in Babylon.” ... it seems therefore much more natural to suppose that the salutation is from this church of “Babylon” to her sister churches in the provinces of Asia Minor.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Peter 5:13",
+          "quote": "The word church is not in the original, but it is supplied in the Syriac, Vulgate, and other ancient versions, and by Œcumenius. Probably, as Beza observes, Peter omitted it as being a word of common use, which, in such a connection, would be easily supplied in the reader's mind.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     }
