@@ -1,6 +1,51 @@
 {
   "notes": [
     {
+      "id": "james-1-3-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 1:3-4",
+      "strength": "some interpreters",
+      "short": "Testing, perseverance, maturity: step by step",
+      "about": "The words can be read as steps, each taking up the one before. The testing of faith develops perseverance; perseverance is then named again and must be allowed to finish its work; and that finished work leads to the goal, believers who are mature and complete.",
+      "lines": [
+        {
+          "ref": "James 1:3",
+          "words": "the testing of your faith develops perseverance.",
+          "key": "perseverance"
+        },
+        {
+          "ref": "James 1:4",
+          "words": "Allow perseverance to finish its work,",
+          "key": "perseverance"
+        },
+        {
+          "ref": "James 1:4",
+          "words": "so that you may be mature and complete, not lacking anything.",
+          "key": "complete"
+        }
+      ],
+      "original": {
+        "note": "In James's Greek, “perseverance” (hupomonē) ends verse 3 and opens verse 4, so the word that closes one step begins the next.",
+        "strong": [
+          "G5281"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Climax, and under Anadiplosis turns the words so that “patience” ends one clause and begins the next.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:3",
+          "at": "Anadiplosis, or Like Sentence Endings and Beginnings, p. 255",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/255/mode/1up",
+          "quote": "“The trying of your faith worketh patience , but patience -let it have its perfect work, etc.” See below, under Climax.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-1-10-simile",
       "kind": "figure",
       "form": "simile",
@@ -84,6 +129,55 @@
           "on": "James 1:14-15",
           "quote": "We are therefore to look for the causes of every sin chiefly in ourselves; in our appetites, passions, and corrupt inclinations. ... Thus St. James “represents men's lust as a harlot, which entices their understanding and will into its impure embraces, and from that conjunction conceives sin.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-1-14-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 1:14-15",
+      "strength": "commonly held",
+      "short": "Desire, then sin, then death: step by step",
+      "about": "Each step takes up the one before. A man is drawn by his own evil desires; desire, once it has conceived, gives birth to sin; and sin, when it is full-grown, gives birth to death. The chain traces death back through sin to desire, so its root is in us, not in God.",
+      "lines": [
+        {
+          "ref": "James 1:14",
+          "words": "by his own evil desires he is lured away and enticed.",
+          "key": "desires"
+        },
+        {
+          "ref": "James 1:15",
+          "words": "after desire has conceived, it gives birth to sin;",
+          "key": "desire"
+        },
+        {
+          "ref": "James 1:15",
+          "words": "and sin, when it is full-grown, gives birth to death.",
+          "key": "death"
+        }
+      ],
+      "refs": [
+        "James 1:13"
+      ],
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Climax, or Gradation. John Calvin says James proceeds gradually, showing that sin ends in eternal death, that it arises from depraved desires, and that these have their root in lust. James means to teach, he says, that the root of our ruin is in ourselves.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:14-15",
+          "at": "Climax, or Gradation, p. 259",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/259/mode/1up",
+          "quote": "“But every man is tempted when he is drawn away of his own lust , and enticed. Then when lust hath conceived, it bringeth forth sin : and sin when it is finished, bringeth forth death.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "James 1:15",
+          "quote": "For he proceeds gradually and shews that the consummation of sin is eternal death, and that sin arises from depraved desires, and that these depraved desires or affections have their root in lust. ... his object was only this, to teach that there is in us the root of our own destruction.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -190,6 +284,39 @@
           "on": "James 1:17",
           "quote": "As from the sun, which is the father or fountain of light, all light comes; so from God, who is the infinite Fountain, Father, and Source of good, all good comes. ... The sun, the fountain of light to the whole of our system, may be obscured by clouds ... But there is nothing of this kind with God; he is never affected by the changes and chances to which mortal things are exposed.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-1-17-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 1:17",
+      "strength": "some interpreters",
+      "short": "No change in God, not even a shifting shadow",
+      "about": "The denial can be read as climbing. With the Father there is no change, and more than that, not so much as a shifting shadow. The second step goes further than the first: it rules out even the shadow of a turning.",
+      "lines": [
+        {
+          "ref": "James 1:17",
+          "words": "with whom there is no change",
+          "key": "change"
+        },
+        {
+          "ref": "James 1:17",
+          "words": "or shifting shadow.",
+          "key": "shadow"
+        }
+      ],
+      "evidence": "J. A. Bengel (Gnomon) finds a gradation in the negative sentence: the word for change denotes something greater, and the sentence goes on to deny even the shadow of turning.",
+      "limit": "The writer cited also takes the two words as two kinds of change, in the understanding and in the will. The note does not rest on that.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "James 1:17",
+          "quote": "Παραλλαγὴ denotes something greater: hence there is a gradation in the negative sentence: not even the shadow of turning.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/1.htm",
           "retrieved": "2026-12-22"
         }
       ]
@@ -450,6 +577,54 @@
       ]
     },
     {
+      "id": "james-2-14-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "James 2:14-16",
+      "strength": "commonly held",
+      "short": "The same question at the start and at the end",
+      "about": "The passage begins and ends with the same question. James asks what good it is to claim faith without deeds, tells of a needy brother or sister sent away with nothing but kind words, and asks again what good that is. The kind words help no one, and neither does a faith that is only claimed.",
+      "lines": [
+        {
+          "ref": "James 2:14",
+          "words": "What good is it, my brothers,",
+          "key": "What good is"
+        },
+        {
+          "ref": "James 2:16",
+          "words": "what good is that?",
+          "key": "what good is"
+        }
+      ],
+      "original": {
+        "note": "In James's Greek, the question is the same three words both times, Ti to ophelos, asking what the profit is.",
+        "strong": [
+          "G5101",
+          "G3786"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verses under Epanadiplosis, or Encircling: the passage begins and ends with the same words. A. R. Fausset (Jamieson, Fausset and Brown) says James concludes with the same question as at the beginning, for kind professions without deeds profit neither the needy nor the one who makes them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 2:14-16",
+          "at": "Epanadiplosis, or Encircling, pp. 249-250",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/249/mode/1up",
+          "quote": "The passage begins and ends with the words, “ What doth it profit. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "James 2:16",
+          "quote": "what doth it profit--concluding with the same question as at the beginning, Jam 2:14 . Just retribution: kind professions unaccompanied with corresponding acts, as they are of no \"profit\" to the needy object of them, so are of no profit to the professor himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-2-18-irony",
       "kind": "figure",
       "form": "irony",
@@ -675,6 +850,51 @@
           "quote": "“Therewith bless we God, even the Father.” Lit., the God and Father : i.e., God, yes-even that God who is our Father",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "james-4-2-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "James 4:2",
+      "strength": "commonly held",
+      "short": "From craving, to killing, to open fighting",
+      "about": "The three charges climb. First comes craving, one person's desire for a thing; then killing and coveting, one person against another; then quarrels and fights, many against many. It may be the same thought coming back each time with more force.",
+      "lines": [
+        {
+          "ref": "James 4:2",
+          "words": "You crave what you do not have;",
+          "key": "crave"
+        },
+        {
+          "ref": "James 4:2",
+          "words": "you kill and covet, but are unable to obtain it.",
+          "key": "kill and covet"
+        },
+        {
+          "ref": "James 4:2",
+          "words": "You quarrel and fight.",
+          "key": "quarrel and fight"
+        }
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) finds a climax: the individual lust for an object, then the feeling and action of individuals against individuals, then the action of many against many. J. A. Bengel (Gnomon) says the thought is repeated with increased force: killing and envy are of individuals against individuals, fighting and war of many against many.",
+      "limit": "Writers differ on whether “kill” is meant literally here or of murderous hatred and envy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "James 4:2",
+          "quote": "There is a climax: \"Ye desire,\" the individual lust for an object; \"ye kill and envy,\" the feeling and action of individuals against individuals; \"ye fight and war,\" the action of many against many.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bengel",
+          "on": "James 4:2",
+          "quote": "whereby the sentiment is repeated with increased force. ... ye kill and envy, with the action and disposition of individuals against individuals ... ye fight and war, with the action of many against many.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/james/4.htm",
+          "retrieved": "2026-12-22"
         }
       ]
     },
