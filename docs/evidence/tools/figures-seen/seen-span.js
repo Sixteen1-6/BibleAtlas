@@ -107,7 +107,17 @@ For each place answer one of:
 - "trim": the form is right but the marked words are too wide or cut a side short; give the right words.
 - "drop": as above. When in doubt, drop.`
 
-const RULE = MODE === 'cform' ? CFORM_RULE : MODE === 'contrast' ? CONTRAST_RULE : MODE === 'anthro' ? ANTHRO_RULE : MODE === 'proverb' ? PROVERB_RULE : MODE === 'beginnings' ? BEGIN_RULE : (MODE === 'figure' || MODE === 'figure-other') ? FIGURE_RULE : MODE === 'form' ? FORM_RULE : MODE === 'refrain' ? REFRAIN_RULE : LINES_RULE
+// "one": every kept place of one form (args.form), read again for its form and words under that form's own rules (args.extra)
+const ONE = MODE === 'one'
+const ONE_RULE = `Each place below is marked with one form, "${args.form}". Its rules are given above, under its name. A last check of a sample found places of this form that do not plainly show it, so read each place against those rules, strictly. A reader sees the marked words lit under the form's label with no commentary, so the words alone must plainly show it.
+
+For each place answer one of:
+- "all": the form is right and the marked words are right; keep it as it is.
+- "form": another form named in the rules plainly fits better; give form (its id, such as "beginnings", "turns", "same", "antimetabole", "climbing", "refrain" or "doubling") and, where the marked words must change with it, words, each an exact piece of the BSB verse copied from the tool output, whole words only. "same", "opposite", "building", "climbing" and "turns" need the BSB's own poetry lines, one entry per line, copied whole.
+- "trim": the form is right but the marked words are too wide or cut short; give the right words.
+- "drop": the rules drop it, or the verse does not plainly show it. When in doubt, drop.`
+
+const RULE = ONE ? ONE_RULE : MODE === 'cform' ? CFORM_RULE : MODE === 'contrast' ? CONTRAST_RULE : MODE === 'anthro' ? ANTHRO_RULE : MODE === 'proverb' ? PROVERB_RULE : MODE === 'beginnings' ? BEGIN_RULE : (MODE === 'figure' || MODE === 'figure-other') ? FIGURE_RULE : MODE === 'form' ? FORM_RULE : MODE === 'refrain' ? REFRAIN_RULE : LINES_RULE
 
 const SPAN = {
   type: 'object',
@@ -119,9 +129,9 @@ const SPAN = {
         properties: {
           i: { type: 'integer' },
           id: { type: 'string' },
-          verdict: { type: 'string', enum: MODE === 'form' ? ['all', 'form', 'drop'] : MODE === 'cform' ? ['all', 'form', 'trim', 'drop'] : ['all', 'trim', 'drop'] },
-          form: { type: 'string', description: MODE === 'cform' ? 'for form: the form id that fits (opposite, contraries or antithesis)' : 'for form: the form id that fits (building, climbing, turns or opposite)' },
-          words: { type: 'array', items: { type: 'string' }, description: MODE === 'cform' ? 'for trim, and for form where the words change with it: the words to mark, each copied exactly from the tool output' : 'for trim: the words to keep, each copied exactly from the tool output' },
+          verdict: { type: 'string', enum: MODE === 'form' ? ['all', 'form', 'drop'] : MODE === 'cform' || ONE ? ['all', 'form', 'trim', 'drop'] : ['all', 'trim', 'drop'] },
+          form: { type: 'string', description: ONE ? 'for form: the form id that fits' : MODE === 'cform' ? 'for form: the form id that fits (opposite, contraries or antithesis)' : 'for form: the form id that fits (building, climbing, turns or opposite)' },
+          words: { type: 'array', items: { type: 'string' }, description: MODE === 'cform' || ONE ? 'for trim, and for form where the words change with it: the words to mark, each copied exactly from the tool output' : 'for trim: the words to keep, each copied exactly from the tool output' },
           strip_original: { type: 'boolean', description: 'for all: true when the place\'s Strong\'s tags do not point at the words that carry the figure' },
           reason: { type: 'string', description: 'one or two sentences, quoting the verse' },
         },
@@ -143,7 +153,7 @@ ${RULE}
 Read places ${b[0]} to ${b[1] - 1} (run: python3 -I ${TOOL} ${FILE} ${b[0]} ${b[1]}). Give one result per place, in order, with its index i and id.${k ? ' Read each verse line by line before you look at the marked words.' : ''}`
 }
 
-const same = (x, y) => x && y && x.verdict === y.verdict && (x.verdict !== 'trim' || JSON.stringify(x.words || []) === JSON.stringify(y.words || [])) && (x.verdict !== 'all' || !!x.strip_original === !!y.strip_original) && (x.verdict !== 'form' || (x.form === y.form && (MODE !== 'cform' || JSON.stringify(x.words || []) === JSON.stringify(y.words || []))))
+const same = (x, y) => x && y && x.verdict === y.verdict && (x.verdict !== 'trim' || JSON.stringify(x.words || []) === JSON.stringify(y.words || [])) && (x.verdict !== 'all' || !!x.strip_original === !!y.strip_original) && (x.verdict !== 'form' || (x.form === y.form && ((MODE !== 'cform' && !ONE) || JSON.stringify(x.words || []) === JSON.stringify(y.words || []))))
 
 phase('Read')
 const results = await pipeline(
