@@ -3363,6 +3363,47 @@
       ]
     },
     {
+      "id": "ephesians-5-14-hymn-inside-a-letter",
+      "kind": "figure",
+      "form": "hymn-inside-a-letter",
+      "ref": "Ephesians 5:14",
+      "strength": "some interpreters",
+      "short": "A call to wake, perhaps from an early hymn",
+      "about": "“So it is said” brings in a saying of three short lines: wake up, rise from the dead, and Christ will shine on you. No verse of the Old Testament has just these words. They may come from a Christian hymn the first readers knew well; in Greek the lines have a rough rhythm.",
+      "refs": [
+        "Isaiah 60:1"
+      ],
+      "figure": {
+        "name": "Hymns and sayings in the letters",
+        "ref": "Ephesians 5:14",
+        "words": "Wake up, O sleeper, rise up from the dead, and Christ will shine on you",
+        "means": "lines that may be taken from a well-known Christian hymn"
+      },
+      "original": {
+        "note": "In Paul’s Greek the three lines have a rough rhythm: egeire ho katheudon, kai anasta ek ton nekron, kai epiphausei soi ho Christos.",
+        "strong": [
+          "G1453",
+          "G2518",
+          "G0450",
+          "G3498",
+          "G2017",
+          "G5547"
+        ]
+      },
+      "evidence": "Alfred Barry (Ellicott’s commentary) says the very form of the words shows they are from something well known, and thinks it most likely that they are from a well-known Christian hymn. He notes a rhythmical character in the original, rough but by no means indistinct.",
+      "limit": "This is one reading, and Paul does not name where the words come from. They can also be read as a free echo of Isaiah 60:1, or as God's own call through the gospel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Ephesians 5:14",
+          "quote": "Yet the very form shows that it is from something well known. ... On the whole, it seems most likely that it is from some well-known Christian hymn. In the original a rhythmical character, rough, but by no means indistinct, strikes us at once.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "ephesians-5-16-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -3740,6 +3781,42 @@
           "quote": "Why does the apostle use the word obey instead of honor, which has a greater extent of meaning? It is because Obedience is the evidence of that honor which children owe to their parents ... By a figure of speech, a part is here put for the whole, but it is the most important part, and is necessarily accompanied by all the others.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ephesians-6-8-mid-cut",
+      "kind": "figure",
+      "form": "mid-cut",
+      "ref": "Ephesians 6:8",
+      "strength": "some interpreters",
+      "short": "In Greek, “whatever” may be a split phrase",
+      "about": "The Lord will reward each one for “whatever good he does,” slave or free. Behind “whatever,” many Greek copies have three small words that usually keep one order. Here they can be read as divided, the last set between the other two, as if English said what soever thing and not what thing soever.",
+      "figure": {
+        "name": "Tmesis, or mid-cut",
+        "ref": "Ephesians 6:8",
+        "words": "whatever",
+        "means": "three Greek words that usually go together, here divided by the last of them"
+      },
+      "original": {
+        "note": "In Greek, many copies of Paul’s letter read ho ean ti here; the usual order would be ho ti ean.",
+        "strong": [
+          "G1437",
+          "G5100"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the verse as an example of Tmesis, or Mid-cut: three Greek words that usually go together in one order are divided, the last being put in between the other two.",
+      "limit": "Other Greek copies and editions leave out the first of the three words, and then nothing is split. The promise is the same either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Ephesians 6:8",
+          "at": "Tmesis; or, Mid-cut, pp. 702-703",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/702/mode/1up",
+          "quote": "ὅ τι ἐάν ( ho ti ean ), three words, which usually go together in this order, are divided: and the last is put in between the other two, so that it reads “what soever thing,” instead of “what thing soever.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
