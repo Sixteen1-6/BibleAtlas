@@ -1998,6 +1998,40 @@
       ]
     },
     {
+      "id": "luke-3-2-adjournment-i-e-an-old-name-for-a-new-thing",
+      "kind": "figure",
+      "form": "adjournment-i-e-an-old-name-for-a-new-thing",
+      "ref": "Luke 3:2",
+      "strength": "commonly held",
+      "short": "Annas still called high priest after his time",
+      "about": "Luke dates John’s call by the high priesthood of two men, though properly there was one high priest at a time. Caiaphas held the office then; Annas had held it earlier and lost it. So the title can be read as an old name kept: Annas was still spoken of as high priest.",
+      "figure": {
+        "name": "Ampliatio",
+        "ref": "Luke 3:2",
+        "words": "high priesthood of Annas",
+        "means": "the title of high priest, still given to Annas after he had lost the office, which Caiaphas now held"
+      },
+      "evidence": "Albert Barnes says there was properly one high priest, yet the name went on being given to men who had been in that office; here Caiaphas was high priest and Annas had been. E. H. Plumptre (Ellicott's Commentary) says the office was then filled by Caiaphas, that Annas had had to give way, and that he may have acted as a helper and come to be spoken of as still high priest.",
+      "limit": "Annas may also have kept some real power beside Caiaphas. Others think the two men shared the honor of the office or held it by turns.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 3:2",
+          "quote": "There was, properly speaking, but one high priest of the Jews; yet the name of high priest continued to be given to those who had been in that office, and especially when they still possessed some civil office after they had left the high priesthood. In this case it appears that \"Caiapas\" was high priest, and Annas \"had been,\" but had been dismissed from the office.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 3:2",
+          "quote": "Strictly speaking, there could be only one high priest, and the office was filled at this time by Caiaphas. Annas had been appointed by the Roman Procurator Quirinus, A.D. 7. In A.D. 14, he had to give way to Ishmael ... he may have acted as a coadjutor, as in our Lord’s trial, and come to be spoken of as still high priest.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-3-11-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -2953,6 +2987,39 @@
           "url": "https://www.ecatholic2000.com/catena/untitled-67.shtml",
           "quote": "Now Luke mentions only four blessings, but Matthew eight; ... But each Evangelist has placed the blessings of poverty first, for it is the first in order",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-6-20-antithesis",
+      "kind": "figure",
+      "form": "antithesis",
+      "ref": "Luke 6:20-26",
+      "strength": "commonly held",
+      "short": "Four woes set against four blessings",
+      "about": "Four times Jesus says “Blessed are you”: to the poor, the hungry, the weeping and the hated. Then four times He says “Woe to you”: to the rich, the well fed, the laughing and those all men speak well of. The woes answer the blessings, clause against clause.",
+      "figure": {
+        "name": "Antithesis",
+        "ref": "Luke 6:24",
+        "words": "But woe to you who are rich",
+        "means": "the first of four woes, set against the four blessings, which began with the poor"
+      },
+      "evidence": "John Calvin says Luke has given four kinds of blessings and now contrasts four curses with them, so that the clauses answer one another; the contrast strikes terror into the ungodly and rouses believers. E. H. Plumptre (Ellicott's Commentary) says the woes, as it were, balance the beatitudes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Luke 6:24-26",
+          "quote": "As Luke has related not more than four kinds of blessings, so he now contrasts with them four curses, so that the clauses mutually correspond. This contrast not only tends to strike terror into the ungodly, but to arouse believers, that they may not be lulled to sleep by the vain and deceitful allurements of the world.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 6:24-26",
+          "quote": "We enter here on what is a distinct feature of the Sermon on the Plain — the woes that, as it were, balance the beatitudes.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3952,6 +4019,38 @@
       ]
     },
     {
+      "id": "luke-7-44-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "Luke 7:44-46",
+      "strength": "some interpreters",
+      "short": "Simon may be left to see whose love is greater",
+      "about": "Jesus sets what Simon left undone beside what the woman did: no water, but her tears; no kiss, but her kisses; no oil, but her perfume. On one reading He gives only the facts here and leaves the conclusion for Simon to draw: how much greater her love is than his.",
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "Luke 7:44",
+        "words": "you did not give Me water for My feet, but she wet My feet with her tears",
+        "means": "what Simon did not do set beside what she did, with the conclusion left unsaid: how much greater her love is than his"
+      },
+      "refs": [
+        "Luke 7:47"
+      ],
+      "evidence": "E. W. Bullinger lists the verse under Syllogismus, or Omission of the Conclusion: what is implied, he says, is how much greater her love is than Simon's, and so in verses 45 and 46.",
+      "limit": "In the next verse Jesus does say that “she has loved much”, and speaks of one who “loves little”. He does not say outright that her love is greater than Simon’s.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 7:44-46",
+          "at": "Syllogismus; or, Omission of the Conclusion, p. 166",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/166/mode/1up",
+          "quote": "What is implied is-How much greater therefore is her love than yours! So verses 45 and 46.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-7-46-politeness",
       "kind": "figure",
       "form": "politeness",
@@ -4431,6 +4530,43 @@
           "on": "Luke 9:18-27",
           "quote": "grounds this great requirement on the broad principle that to make self the main object of life is the sure way to ruin oneself, and that to slay self is the road to true life.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/maclaren/luke/9.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-9-24-word-clashing",
+      "kind": "figure",
+      "form": "word-clashing",
+      "ref": "Luke 9:24",
+      "strength": "commonly held",
+      "short": "“Life” in two senses: this life, and eternal life",
+      "about": "Jesus speaks of “life” in a double sense: the natural life we have now, and the higher life, spiritual and eternal. Whoever will not give up the first loses the second; whoever loses the first for His sake has the second.",
+      "figure": {
+        "name": "Antanaclasis, or word-clashing",
+        "ref": "Luke 9:24",
+        "words": "save his life will lose it",
+        "means": "“life” is the natural life of this world; the “it” that is lost is the higher life, spiritual and eternal"
+      },
+      "refs": [
+        "Matthew 8:22"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the point of this saying rests on a double sense in the word life, a lower and a higher, natural and spiritual, temporal and eternal, as in Matthew 8:22. Matthew Henry says the man who saves his life by denying Christ loses what is worth far more, his soul, and that one who loses it for Christ will have it again, a new and an eternal life.",
+      "limit": "In each half the life named first is this present one; the higher life is heard in the word “it”, the life lost or saved.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 9:24",
+          "quote": "The pith of this maxim depends--as often in such weighty sayings (for example, \"Let the dead bury the dead,\" Mat 8:22 ) --on the double sense attached to the word \"life,\" a lower and a higher, the natural and the spiritual, temporal and eternal.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 9:24",
+          "quote": "He that will save his life upon these terms will lose it, will lose that which is of infinitely more value, his precious soul. ... if we lose our life for cleaving to Christ and our religion, we shall save it to our unspeakable advantage; for we shall be abundantly recompensed in the resurrection of the just, when we shall have it again a new and an eternal life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6490,6 +6626,50 @@
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
+      ]
+    },
+    {
+      "id": "luke-13-15-tu-quoque",
+      "kind": "figure",
+      "form": "tu-quoque",
+      "ref": "Luke 13:15",
+      "strength": "widely agreed",
+      "short": "They do the same kind of thing on the Sabbath",
+      "about": "In verse 14 the synagogue leader has condemned healing on the Sabbath. Jesus turns the charge back: each of them unties his ox or donkey that day and leads it to water. They blame Him for doing for a woman what they do for an animal, and their own practice answers them.",
+      "figure": {
+        "name": "Anticategoria, or counter-charge",
+        "ref": "Luke 13:15",
+        "words": "each of you on the Sabbath untie his ox or donkey",
+        "means": "the charge turned back: they do on the Sabbath the same kind of kindness they condemn in Him"
+      },
+      "evidence": "Albert Barnes: they condemn Jesus for an action and yet do one exactly similar, blaming Him for doing to a woman what they do to a beast. Adam Clarke says Jesus retorts the ruler's condemnation with peculiar force. Joseph Benson says He silenced the ruler by setting the action he found fault with in the light of their own avowed practice.",
+      "limit": "Jesus does not say it was wrong to water the animals. He shows that those who do so cannot condemn Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 13:15",
+          "quote": "You condemn \"me\" for an action, and yet you perform one exactly similar. You condemn \"me\" for doing to a woman what you do to a beast. To her I have done good on the Sabbath; you provide for your cattle, and yet blame me for working a miracle to relieve a sufferer on that day.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Luke 13:15-16",
+          "quote": "Jesus retorts his condemnation with peculiar force; ... Wouldst thou not even take thy ass to water upon the Sabbath day? And wouldst thou deprive a daughter of Abraham (one of thy own nation and religion) of the mercy and goodness of God upon the Sabbath?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 13:15",
+          "quote": "Thus the Lord soon put this hypocritical ruler to silence, by placing the action with which he found fault in the light of their own avowed practice. They loosed and led their cattle on the sabbath to water, and thought the mercy of the work justified them in so doing.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "refs": [
+        "Luke 13:14"
       ]
     },
     {
@@ -9725,6 +9905,47 @@
           "on": "Luke 18:34",
           "quote": "The Evangelist seems unable to say strongly enough how entirely hidden from them at that time was the sense of these exceeding plain statements",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-19-9-double-meaning",
+      "kind": "figure",
+      "form": "double-meaning",
+      "ref": "Luke 19:9",
+      "strength": "widely agreed",
+      "short": "A son of Abraham by birth, and now by faith",
+      "about": "Jesus calls Zacchaeus “a son of Abraham”. The words have two meanings, and both are true of him: he was a Jew, descended from Abraham, and now that he has turned from his sins and received Christ, he is Abraham’s son in the fuller sense, one who is like him.",
+      "figure": {
+        "name": "Amphibologia, or double meaning",
+        "ref": "Luke 19:9",
+        "words": "a son of Abraham",
+        "means": "a descendant of Abraham by birth, and also a true son who is like Abraham"
+      },
+      "evidence": "Albert Barnes says men were called Abraham's sons who came from him, and especially those who were like him, and that here the phrase is used in both senses. Joseph Benson says Zacchaeus is a true son of Abraham not only by descent but by faith and holiness. Matthew Henry says he is a son of Abraham by birth, and a son of Abraham indeed now that he is a convert.",
+      "limit": "Some take the words here of his faith alone, though he was also Abraham’s son by birth.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 19:9",
+          "quote": "Now, by repentance, and by receiving the Christ whose day Abraham saw and was glad Joh 8:56 , he has shown himself to be worthy to be called his son. ... They were called his sons who were descended from him, and particularly they who \"resembled\" him. In this place the phrase is used in both senses.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Luke 19:9",
+          "quote": "Notwithstanding all the sins he has committed, it is now manifest that even this man also is a true son of Abraham, and that, not only in respect of his lineal descent from him, but of his faith and holiness.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 19:9",
+          "quote": "When Zaccheus becomes a convert, he will be, more than he had been, a blessing to his house. He will bring the means of grace and salvation to his house, for he is a son of Abraham indeed now ... Zaccheus is by birth a son of Abraham",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

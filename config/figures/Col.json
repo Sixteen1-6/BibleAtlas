@@ -239,6 +239,35 @@
       ]
     },
     {
+      "id": "colossians-1-20-double-metonymy",
+      "kind": "figure",
+      "form": "double-metonymy",
+      "ref": "Colossians 1:20",
+      "strength": "some interpreters",
+      "short": "“His cross” may stand for all Christ’s death won",
+      "about": "God makes peace through the blood of Christ’s cross. “Cross” may be read in two steps: it stands for His death on it, and His death for all that it won. On this reading the word means more than the wood: it takes in Christ’s death and what that death gained.",
+      "figure": {
+        "name": "Metalepsis, or double metonymy",
+        "ref": "Colossians 1:20",
+        "words": "cross",
+        "means": "Christ’s death, and all the results its merit won"
+      },
+      "evidence": "E. W. Bullinger says that here “cross” is put for Christ’s death, and His death for all its meritorious results.",
+      "limit": "The cross was a real cross. Christ truly shed His blood and truly died on it. The words can also be read simply of the blood He shed there, with no figure in the word “cross.”",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Colossians 1:20",
+          "at": "Metalepsis; or, Double Metonymy, p. 612",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/612/mode/1up",
+          "quote": "Here, again, “cross” is put for His death, and His death is put for all its meritorious results.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
       "id": "colossians-1-22-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -1192,6 +1221,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "colossians-2-21-description-of-sayings",
+      "kind": "figure",
+      "form": "description-of-sayings",
+      "ref": "Colossians 2:21",
+      "strength": "widely agreed",
+      "short": "The rule-makers’ own words, spoken by Paul",
+      "about": "Paul asks why people who died with Christ still submit to man-made rules. Then he gives the rules in the voice of those who impose them. They grow stricter as they go, until even a touch is forbidden. He is showing what such rules are like, not giving them himself.",
+      "refs": [
+        "Colossians 2:20",
+        "Colossians 2:22"
+      ],
+      "figure": {
+        "name": "Mimesis, or description of sayings",
+        "ref": "Colossians 2:21",
+        "words": "Do not handle, do not taste, do not touch",
+        "means": "the rules as those who impose them would say them, copied by Paul to show what they are like"
+      },
+      "evidence": "John Calvin says Paul shows by way of imitation how far those who bind consciences by their laws will go, until even to touch is a crime. Albert Barnes says the words seem meant as a specimen of such ordinances, or an imitation of the language of the Jewish teachers. A. R. Fausset (Jamieson, Fausset and Brown) says Paul gives the ordinances in the words of their imposers, in a rising climax.",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Colossians 2:21",
+          "quote": "Paul points out, (μιμητικῶς,) by way of imitation, to what length the waywardness of those who bind consciences by their laws is wont to proceed. ... At length they make it criminal even to touch.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Colossians 2:21",
+          "quote": "These words seem intended as a specimen of the kind of ordinances which the apostle refers to, or an imitation of the language of the Jewish teachers in regard to various kinds of food and drink. ... introduced as a specimen of the manner in which they who enjoined the observance of those ordinances pressed the subject on others.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Colossians 2:21",
+          "quote": "He gives instances of the \"ordinances\" ( Col 2:20 ) in the words of their imposers. There is an ascending climax of superstitious prohibitions.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22"
     },
     {
       "id": "colossians-2-23-prolepsis",

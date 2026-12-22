@@ -1,6 +1,42 @@
 {
   "notes": [
     {
+      "id": "1-peter-1-4-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "1 Peter 1:4",
+      "strength": "some interpreters",
+      "short": "Three words that rhyme for one inheritance",
+      "about": "Peter describes the inheritance kept in heaven with three words in a row. In Greek all three close with the same sound, which English cannot easily copy. The rhyme can be heard as stressing how wondrous this inheritance is.",
+      "figure": {
+        "name": "Homœoteleuton",
+        "ref": "1 Peter 1:4",
+        "words": "imperishable, undefiled, and unfading",
+        "means": "three words with one ending in Greek, stressing how wondrous the inheritance is"
+      },
+      "original": {
+        "note": "In Greek the three words are aphtharton, amianton and amaranton. Each ends in -ton.",
+        "strong": [
+          "G0862",
+          "G0283",
+          "G0263"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the verse under Homœoteleuton, or like endings: the figure emphasizes the wondrous character of this inheritance, and its sound is difficult to reproduce accurately in English.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Peter 1:3-4",
+          "at": "Homœoteleuton; or, Like Endings, p. 176",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/176/mode/1up",
+          "quote": "“Blessed be the God and Father of our Lord Jesus Christ ... hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance incorruptible, and undefiled, and that fadeth not away.” Here, the Homœoteleuton emphasizes the wondrous character of this inheritance ... It is difficult accurately to reproduce the sound of this in English",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-peter-1-4-fuller-explaining",
       "kind": "figure",
       "form": "fuller-explaining",
@@ -423,6 +459,35 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/512/mode/1up",
           "quote": "“Wherefore also it is contained in the Scriptures,” lit., it contains: i.e., there is a passage in the Scripture.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-2-6-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "1 Peter 2:6",
+      "strength": "some interpreters",
+      "short": "“See” can call us to heed a glorious announcement",
+      "about": "Peter quotes God’s words in Isaiah 28:16, which open with “See”. The word can be read as calling for attention, because what follows is a glorious announcement of God’s eternal plan: the chosen and precious cornerstone He lays in Zion.",
+      "figure": {
+        "name": "Asterismos",
+        "ref": "1 Peter 2:6",
+        "words": "See",
+        "means": "a call to attend to the glorious announcement of God’s eternal plan"
+      },
+      "refs": [
+        "Isaiah 28:16"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the word calls attention to the glorious announcement of His eternal counsel.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "1 Peter 2:6",
+          "quote": "Behold--calling attention to the glorious announcement of His eternal counsel.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1486,6 +1551,39 @@
           "on": "1 Peter 4:1",
           "quote": "Compare the notes at Rom 6:7. To \"suffer in the flesh\" is to die. The expression here has a proverbial aspect, and seems to have meant something like this: \"when a man is dead, he will sin no more;\" referring of course to the present life. So if a Christian becomes dead in a moral sense - dead to this world, dead by being crucified with Christ ... he may be expected to cease from sin.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-peter-4-1-word-clashing",
+      "kind": "figure",
+      "form": "word-clashing",
+      "ref": "1 Peter 4:1",
+      "strength": "some interpreters",
+      "short": "“Body” comes twice, and can mean two things",
+      "about": "Peter uses one word twice. Of Christ, it means the human nature in which He suffered and died. The second time, of us, it can be read as our sinful nature, so that to suffer in it is to deny ourselves and be done with sin.",
+      "figure": {
+        "name": "Antanaclasis",
+        "ref": "1 Peter 4:1",
+        "words": "his body",
+        "means": "read here as our corrupt and sinful nature, where Christ’s body just before is His human nature"
+      },
+      "original": {
+        "note": "In Greek the word is sarx, flesh, in both places.",
+        "strong": [
+          "G4561"
+        ]
+      },
+      "evidence": "John Calvin says the word flesh is put here twice but in a different sense: of Christ, the human nature He took from us, made subject to death; of us, the corruption and sinfulness of our nature, so that suffering in the flesh signifies denying ourselves.",
+      "limit": "Others take the second “body” in the same plain sense as the first, of a person who suffers or dies.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "1 Peter 4:1",
+          "quote": "the word flesh is put here twice, but in a different sense; for when he says that Christ suffered in the flesh, he means that the human nature which Christ had taken from us was made subject to death ... In the second clause, which refers to us, flesh means the corruption, and the sinfulness of our nature; and thus suffering in the flesh signifies the denying of ourselves.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]

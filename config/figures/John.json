@@ -1471,6 +1471,39 @@
       ]
     },
     {
+      "id": "john-1-36-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "John 1:36",
+      "strength": "commonly held",
+      "short": "“Look”: John points his disciples to Jesus",
+      "about": "As Jesus walks by, John the Baptist says “Look”. The word turns the attention of his own disciples to Jesus, the Lamb of God: the great sacrifice for the sin of the world, in whom forgiveness is found.",
+      "figure": {
+        "name": "Asterismos, or indicating",
+        "ref": "John 1:36",
+        "words": "Look",
+        "means": "a call to turn their attention to Jesus, the Lamb of God"
+      },
+      "evidence": "Adam Clarke says that by these words the Baptist meant to direct the attention of his own disciples to Jesus, the great sacrifice for the sin of the world and the complete teacher of heavenly truth. John Calvin says the chief object to which John here directs the attention of men is to find in Christ the forgiveness of sins.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 1:36",
+          "quote": "Behold the Lamb of God! - By this the Baptist designed to direct the attention of his own disciples to Jesus, not only as the great sacrifice for the sin of the world, but also as the complete teacher of heavenly truth.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 1:36",
+          "quote": "We ought also to observe what is the chief object to which John directs the attention of men; it is, to find in Christ the forgiveness of sins.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-39-description-of-time",
       "kind": "figure",
       "form": "description-of-time",
@@ -2189,6 +2222,45 @@
       ]
     },
     {
+      "id": "john-2-9-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "John 2:9",
+      "strength": "commonly held",
+      "short": "John adds that the servants knew",
+      "about": "The master of the banquet tastes the wine and does not know where it came from. John breaks in for a moment to say that the servants who drew the water did know, and then goes on with the story. The words can be read as pointing back to verse 8, where they drew the water out of the jars.",
+      "figure": {
+        "name": "Epitrechon, or running along",
+        "ref": "John 2:9",
+        "words": "but the servants who had drawn the water knew",
+        "means": "an aside: unlike the master of the banquet, the servants knew where the wine came from, since they had drawn the water"
+      },
+      "refs": [
+        "John 2:8"
+      ],
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the words about the servants, in brackets, under Epitrechon, or Running Along, a sentence thrown in as an explanatory remark. H. W. Watkins (Ellicott's Commentary) calls them a parenthesis in brackets, and says that they plainly refer to the drawing of the water from the pitchers, not to an earlier drawing of water to fill them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 2:9",
+          "at": "Epitrechon; or, Running Along, p. 473",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/473/mode/1up",
+          "quote": "The figure is so-called because the sentence, more or less short, is rapidly thrown in as an explanatory remark. ... “(but the servants which drew the water knew).”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 2:9",
+          "quote": "the plain reference of the parenthesis in brackets is to the drawing of the water from the pitchers ... not to a previous drawing of water to place in the pitchers, which has not been even hinted at.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB prints no brackets here. The words can also be read simply as the second half of the sentence: the master of the banquet did not know, but the servants did."
+    },
+    {
       "id": "john-2-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -2840,6 +2912,47 @@
           "quote": "That which is born of the Spirit is spiritual. The birth here spoken of takes place not according to our substance, but according to honour and grace.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-3-6-word-clashing",
+      "kind": "figure",
+      "form": "word-clashing",
+      "ref": "John 3:6",
+      "strength": "commonly held",
+      "short": "“Spirit” comes twice, with two meanings",
+      "about": "One word comes twice in this short sentence, with two meanings. “The Spirit” is the Spirit of God. The “spirit” born of Him is the effect of His work in a person: a new nature. Those born of Him are spiritual because His power has made them new.",
+      "figure": {
+        "name": "Antanaclasis, or word-clashing",
+        "ref": "John 3:6",
+        "words": "spirit is born of the Spirit",
+        "means": "“the Spirit” is the Spirit of God; the “spirit” born of Him is the effect of His work, the new nature"
+      },
+      "original": {
+        "note": "In John's Greek the same word, pneuma, stands in both places.",
+        "strong": [
+          "G4151"
+        ]
+      },
+      "evidence": "John Calvin says the word Spirit is used here in two senses, for grace and for the effect of grace: first the Spirit of God, the only Author of a pure nature, then we who are spiritual because renewed by His power. E. W. Bullinger says that the “spirit” that is born is the same word in a different sense, by the figure of Antanaclasis, put for the effect of the Spirit's operation, the New nature.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 3:6",
+          "quote": "The word Spirit is used here in two senses, namely, for grace, and the effect of grace. For in the first place, Christ informs us that the Spirit of God is the only Author of a pure and upright nature, and afterwards he states, that we are spiritual, because we have been renewed by his power.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "John 3:6",
+          "at": "Metonymy, of the Cause, p. 541",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/541/mode/1up",
+          "quote": "Here, the second time the word “spirit” is used, it is in a different sense, by the figure of Antanaclasis ... and by Metonymy it is put for the effect of the Spirit’s operation: i.e., the New man, the New nature, in all its manifestations.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3950,6 +4063,38 @@
       ]
     },
     {
+      "id": "john-4-8-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "John 4:8",
+      "strength": "some interpreters",
+      "short": "John adds where the disciples had gone",
+      "about": "Jesus asks a Samaritan woman for a drink. Before she answers, John puts in a short remark, which the BSB prints in brackets: the disciples had gone into the town to buy food. It can be read as an aside that explains the scene: they were away when Jesus spoke to her. Then the woman answers.",
+      "figure": {
+        "name": "Epitrechon, or running along",
+        "ref": "John 4:8",
+        "words": "His disciples had gone into the town to buy food",
+        "means": "an aside that explains the scene: the disciples were away when Jesus asked the woman for water"
+      },
+      "refs": [
+        "John 4:7"
+      ],
+      "evidence": "E. W. Bullinger, in Figures of Speech, lists the words, in brackets between the request and the woman's answer, under Epitrechon, or Running Along, a sentence thrown in as an explanatory remark.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 4:7-9",
+          "at": "Epitrechon; or, Running Along, p. 473",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/473/mode/1up",
+          "quote": "The figure is so-called because the sentence, more or less short, is rapidly thrown in as an explanatory remark. ... “Jesus saith unto her, Give me to drink (For his disciples were gone away into the city to buy meat). Then saith the woman,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "In John's Greek the remark has the word “for”, which the BSB leaves out, so it can also be read as giving the reason Jesus asked her for water."
+    },
+    {
       "id": "john-4-9-judgment",
       "kind": "figure",
       "form": "judgment",
@@ -4556,6 +4701,57 @@
           "retrieved": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "john-4-25-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "John 4:25",
+      "strength": "widely agreed",
+      "short": "John explains the name “Messiah” in passing",
+      "about": "The woman says she knows that Messiah is coming. The words “called Christ” are most likely not hers but John's own, put in as he writes to explain the Hebrew name to his readers. He does the same elsewhere in his Gospel, as when he explains “the Messiah” in 1:41.",
+      "figure": {
+        "name": "Epitrechon, or running along",
+        "ref": "John 4:25",
+        "words": "called Christ",
+        "means": "John's own aside, explaining the Hebrew name Messiah to his readers"
+      },
+      "refs": [
+        "John 1:41"
+      ],
+      "original": {
+        "note": "In John's Greek, Messias is the Hebrew name written in Greek letters, and Christos is the Greek word he explains it by.",
+        "strong": [
+          "G3323",
+          "G5547"
+        ]
+      },
+      "evidence": "Adam Clarke says this appears to be the evangelist's explanation of the Hebrew word, according to his custom. Albert Barnes says these are probably the words of the evangelist, as the woman was not likely to explain the name on such an occasion. Matthew Henry says the evangelist keeps the Hebrew word the woman used, yet, writing for the Gentiles, renders it by a Greek word of the same meaning.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "John 4:25",
+          "quote": "Which is called Christ - This appears to be the evangelist's explanation of the Hebrew word, according to his custom; ... for we cannot suppose that the woman understood Greek, so as to translate the Hebrew word to our word",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 4:25",
+          "quote": "Which is called Christ - These are probably the words of the evangelist, as it is not likely that the woman would explain the name on such an occasion.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 4:25",
+          "quote": "The evangelist, though he retains the Hebrew word Messias (which the woman used) in honour to the holy language ... yet, writing for the use of the Gentiles, he takes care to render it by a Greek word of the same signification, who is called Christ",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words could also be read as the woman's own, though the BSB sets them outside her speech marks."
     },
     {
       "id": "john-4-28-description-of-circumstances",
@@ -5487,6 +5683,39 @@
           "quote": "All that are in the graves - All the dead, of every age and nation. They are described as \"in the graves.\" Though many have turned to their native dust and perished from human view, yet God sees them ... it is equivalent to saying \"all the dead.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "john-5-28-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "John 5:28-29",
+      "strength": "some interpreters",
+      "short": "Jesus may leave His hearers to see who He is",
+      "about": "Jesus says that all who are in their graves will hear His voice and come out. To raise the dead is God's own work. On this reading He gives that ground and stops there, leaving His hearers to draw the conclusion themselves: that He is God, and the Son of God.",
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "John 5:28",
+        "words": "all who are in their graves will hear His voice",
+        "means": "the ground is given, that He will raise the dead; the conclusion, that He is God and the Son of God, may be left to the hearers"
+      },
+      "refs": [
+        "John 5:25"
+      ],
+      "evidence": "Chrysostom, in the Catena Aurea of Thomas Aquinas, says that having given out that it was He who should raise the dead, a strictly divine work, Jesus leaves His hearers to infer that He is God, and the Son of God. He adds that people who argue often bring out grounds enough to prove a conclusion and do not draw it themselves.",
+      "limit": "This is about these two verses only. In verse 25 Jesus has already said that the dead will hear “the voice of the Son of God.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "John 5:27-29",
+          "at": "Chrysostom, Homilies on John 39",
+          "url": "https://www.ecatholic2000.com/catena/untitled-93.shtml",
+          "quote": "having given out that it was He who should raise men from the dead, the resurrection being a strictly divine work, He leaves His hearers to infer that He is God, and the Son of God. Persons in arguing often do this. When they have brought out grounds amply sufficient to prove the conclusion they want, they do not draw that conclusion themselves",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -6671,6 +6900,49 @@
       ]
     },
     {
+      "id": "john-6-46-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "John 6:46",
+      "strength": "widely agreed",
+      "short": "Jesus adds that no one else has seen the Father",
+      "about": "Jesus has just said that those who hear the Father and learn from Him come to Jesus. Here He puts in a short explanation, so that no one takes this to mean seeing or hearing God with eyes and ears. Only the One who is from God, Jesus Himself, has seen the Father.",
+      "figure": {
+        "name": "Epitrechon, or running along",
+        "ref": "John 6:46",
+        "words": "not that anyone has seen the Father",
+        "means": "an explanation added to guard His last words: to learn from the Father does not mean to have seen Him"
+      },
+      "refs": [
+        "John 6:45"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says that Jesus here throws in a parenthetical explanation, lest they confuse hearing and learning of the Father with His own immediate access to Him. Albert Barnes says Jesus added this to guard against mistake. Matthew Henry says He adds it lest any should dream of a visible appearance of the Father, or have gross ideas of hearing and learning of Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "John 6:46",
+          "quote": "Lest they should confound that \"hearing and learning of the Father,\" to which believers are admitted by divine teaching, with His own immediate access to Him, He here throws in a parenthetical explanation; stating, as explicitly as words could do it, how totally different the two cases were",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 6:46",
+          "quote": "Jesus added this, evidently, to guard against mistake. ... lest it should be supposed that he meant to say that a man to come to him must see and hear God, visibly and audibly, he adds that he did not intend to affirm this.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 6:46",
+          "quote": "lest any should dream of a visible appearance of God the Father to the children of men (to teach them these things), and entertain any gross conceptions about hearing and learning of the Father, he adds ... Not that any man hath seen the Father",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-6-47-concluding-summary",
       "kind": "figure",
       "form": "concluding-summary",
@@ -7491,6 +7763,52 @@
       "limit": "The verse does not state the objection. The words can also be read simply as a promise to anyone who desires to do God's will."
     },
     {
+      "id": "john-7-19-tu-quoque",
+      "kind": "figure",
+      "form": "tu-quoque",
+      "ref": "John 7:19",
+      "strength": "widely agreed",
+      "short": "The charge of lawbreaking turned back on them",
+      "about": "Jesus had been accused of breaking the law of Moses, because He healed a man on the Sabbath (John 5:16-18). Here He turns that charge back on His accusers: Moses gave them the law, and not one of them keeps it. They claim to honor the law, yet they break it themselves in seeking to kill Him.",
+      "figure": {
+        "name": "Anticategoria, or counter-charge",
+        "ref": "John 7:19",
+        "words": "not one of you keeps it",
+        "means": "those who charge Jesus with breaking the law are charged with breaking it themselves"
+      },
+      "refs": [
+        "John 5:16",
+        "John 5:18",
+        "John 7:23"
+      ],
+      "evidence": "Matthew Henry says Jesus argues here by way of recrimination: how could they censure Him for a breach of the law of Moses, being such notorious breakers of it themselves? Albert Barnes says He recalls their charge and shows them that they were really the law's violators in having sought His life. Joseph Benson says He told them plainly that they made no scruple to violate its most sacred precepts.",
+      "limit": "This does not grant that Jesus broke the law. In verse 23 He goes on to defend the healing itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "John 7:19",
+          "quote": "He argues against them by way of recrimination, convicting them of far worse practices ... How could they for shame censure him for a breach of the law of Moses, when they themselves were such notorious breakers of it?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 7:19",
+          "quote": "They had accused Jesus of violating it because he had healed a man on the Sabbath, and for that they had sought his life ... He here recalls that charge to their recollection, and shows them that, though they pretended great reverence for that law, yet they were really its violators in having sought his life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 7:19",
+          "quote": "pretending that it was a gross violation of the law of Moses ... In answer to these evil surmises, he told them plainly, that however much they pretended to reverence the authority of Moses in his law, they made no scruple to violate the most sacred of his precepts",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-7-22-sign-that-stands-for-a-truth",
       "kind": "figure",
       "form": "sign-that-stands-for-a-truth",
@@ -8199,6 +8517,50 @@
           "source": "ellicott",
           "on": "John 7:50",
           "quote": "The better reading here is, probably, he that came to Him before. Being one of them contains the answer to their question, “Hath any one (as above) of the rulers or of the Pharisees believed on Him?”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-7-51-tu-quoque",
+      "kind": "figure",
+      "form": "tu-quoque",
+      "ref": "John 7:51",
+      "strength": "widely agreed",
+      "short": "Not knowing the law: the charge turned back",
+      "about": "The Pharisees have just scorned the crowd for not knowing the law (John 7:49). Nicodemus quietly turns the charge back on them. The law does not condemn a man without a hearing, yet they are ready to do so. It is they who act as if they did not know the law.",
+      "figure": {
+        "name": "Anticategoria, or counter-charge",
+        "ref": "John 7:51",
+        "words": "our law",
+        "means": "the law the crowd was said not to know: the rulers themselves act as if they did not know it"
+      },
+      "refs": [
+        "John 7:49"
+      ],
+      "evidence": "Matthew Henry says that Nicodemus tacitly retorts on the Pharisees their charge that the people were ignorant of the law. H. W. Watkins (Ellicott's Commentary) puts the force of the question in the word Law, just used in scorn of the people, and calls the rulers the Law-breakers. Joseph Benson has him ask whether they, himself among them, do not act as if they knew not the law.",
+      "limit": "Nicodemus asks a question and does not accuse them openly. The charge he turns back was made against the crowd, not against him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "John 7:51",
+          "quote": "Whereas they had reproached the people, especially the followers of Christ, as ignorant of the law, he here tacitly retorts the charge upon themselves, and shows how ignorant they were of some of the first principles of the law, so unfit were they to give law to others.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 7:51",
+          "quote": "The force of the question is in the word “Law,” which they had used but the moment before in their scorn for the people who knew not the Law. ... They had determined a death, and were seeking to carry their sentence into effect in direct contravention of the Law. This holy people, instructed in the Law — they were the Law-breakers.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 7:51",
+          "quote": "As if he had said, Do not we ourselves act as if we knew not the law, if we pass sentence on a man before we hear him?",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -13241,6 +13603,66 @@
       ]
     },
     {
+      "id": "john-13-27-admission",
+      "kind": "figure",
+      "form": "admission",
+      "ref": "John 13:27",
+      "strength": "widely agreed",
+      "short": "“Do quickly”: leave to go, not approval",
+      "about": "Judas is set on betraying Jesus. When Jesus tells him to do it quickly, He is not approving the deed or advising it. He gives way to what Judas has resolved and leaves him to his own purpose.",
+      "figure": {
+        "name": "Epitrope, or admission",
+        "ref": "John 13:27",
+        "words": "What you are about to do, do quickly",
+        "means": "go on, since you are resolved: Judas is left to his own purpose, and the evil is not approved"
+      },
+      "evidence": "E. W. Bullinger, under Epitrope, or Admission, says the Lord permits the evil and does not sanction it. Matthew Henry says He does not advise or warrant it, but either gives Judas over or challenges him to do his worst. John Calvin says He does not urge the act, but speaks to a man resolved on ruin. Albert Barnes says He left him to his own purpose. Adam Clarke has Him permit what Judas intends.",
+      "limit": "The words can also be heard as a challenge to do his worst. They do not make Judas sin: the plan to betray Jesus was already in his heart (John 13:2).",
+      "refs": [
+        "John 13:2"
+      ],
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 13:27",
+          "at": "Epitrope; or, Admission, pp. 972-973",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/972/mode/1up",
+          "quote": "“That thou doest, do quickly.” The Lord is not sanctioning the evil, but permitting it",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 13:27",
+          "quote": "This is not to be understood as either advising him to his wickedness or warranting him in it; but either, (1.) As abandoning him to the conduct and power of Satan. ... if thou art resolved to ruin thyself, go on, and take what comes. ... Or, (2.) As challenging him to do his worst",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "John 13:27",
+          "quote": "The exhortation addressed by Christ to Judas is not of such a nature that he can be regarded as exciting him to do the action ... Now he addresses him as a desperate man, “Go to destruction, since you have resolved to go to destruction;”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "John 13:27",
+          "quote": "He did not command him to betray him, but he left him to his own purpose.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "John 13:27",
+          "quote": "I will not force thee to turn from thy purpose, and without this thou wilt not. Thy designs are all known to me; what thou art determined to do, and I to permit, do directly",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-13-31-anticipation",
       "kind": "figure",
       "form": "anticipation",
@@ -13447,6 +13869,35 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "john-14-1-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "John 14:1-4",
+      "strength": "some interpreters",
+      "short": "“I” and “you”, again and again",
+      "about": "As Jesus comforts His disciples, “I” and “you” keep coming back: He goes, He prepares a place for them, He will come back and welcome them. The repeated words can be read as showing that nothing is to come between the Lord and His people's hearts, so that His promised return is always before them.",
+      "figure": {
+        "name": "Repetitio",
+        "ref": "John 14:3",
+        "words": "I will come back and welcome you",
+        "means": "“I” and “you”, said again and again: nothing is to come between the Lord and the hearts of His people"
+      },
+      "evidence": "E. W. Bullinger, under Repetitio, or Repetition, says the repeated pronouns I and you in John 14:1-4 emphasize that nothing is to come between the Lord and the hearts of His people, so that His promised return may be ever before them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 14:1-4",
+          "at": "Repetitio; or, Repetition, pp. 263-264",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/263/mode/1up",
+          "quote": "The repetition of the pronouns “ I ” and “ you ” emphasizes the fact that nothing is to come between the Lord and the hearts of His people, so that His promised return may be the object ever before them.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "In the BSB, “I” comes six times and “you” seven times in these four verses; other translations may differ. The passage does not itself say why the words are repeated."
     },
     {
       "id": "john-14-7-qualification",
@@ -14759,6 +15210,35 @@
       ]
     },
     {
+      "id": "john-16-12-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "John 16:12-15",
+      "strength": "some interpreters",
+      "short": "“Will”, again and again: a sure promise",
+      "about": "Jesus promises what the Spirit of truth will do: guide, speak, declare, glorify Him, take from what is His. “Will” comes back with each step. The repeated word can be read as pressing home how important the promise is and how certain it is to be kept.",
+      "figure": {
+        "name": "Repetitio",
+        "ref": "John 16:13",
+        "words": "will guide",
+        "means": "the “will” that keeps coming back: the promise is important, and it is certain to be kept"
+      },
+      "evidence": "E. W. Bullinger, under Repetitio, or Repetition, says the verbs shall and will are repeated eleven times in these four verses, in the older English he quotes, to impress us with the importance of the promise and the absolute certainty of its performance.",
+      "limit": "How often the word comes depends on the translation. Here it comes six times in the four verses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 16:12-15",
+          "at": "Repetitio; or, Repetition, pp. 263-264",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/263/mode/1up",
+          "quote": "Here, the verbs “shall” and “will” are repeated eleven times in these four verses, in order to impress us with the importance of the promise and the absolute certainty of its performance.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-16-13-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -14864,6 +15344,43 @@
           "quote": "The hour of their travail-pangs was at hand; but it would pass away, and the fulness of joy would come in the constant presence of their Lord. Their sorrow would be but temporary; their joy would be abiding.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-16-23-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "John 16:23-26",
+      "strength": "commonly held",
+      "short": "“In My name”: said three times in four verses",
+      "about": "Jesus speaks of praying to the Father “in My name” three times in four verses, and He had said it before (John 14:13-14; 15:16). By coming back to the words He presses home that we are to pray in His name, coming to the Father through Him.",
+      "figure": {
+        "name": "Repetitio",
+        "ref": "John 16:24",
+        "words": "in My name",
+        "means": "that we are to pray to the Father through Christ, said again and again"
+      },
+      "refs": [
+        "John 14:13-14",
+        "John 15:16"
+      ],
+      "evidence": "John Calvin tells us to attend to the frequent repetition of this clause, that we must pray in the name of Christ, and says it teaches us not to come before God leaving Christ out of view. Joseph Benson has Jesus say at verse 26 that He repeats it again: they are to offer all their prayers to the Father through His mediation.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 16:24",
+          "quote": "But we ought to attend to the frequent repetition of this clause, that we must pray in the name of Christ. This teaches us that it is a wicked profanation of the name of God, when any one, leaving Christ out of view, ventures to present himself before the judgment-seat of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "John 16:26",
+          "quote": "At that day ye shall ask in my name, &c. I repeat it to you again, that after my ascension you shall offer up all your addresses unto the Father, through my mediation",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -16371,6 +16888,38 @@
           "on": "John 19:13-15",
           "quote": "When other expedients had been tried in vain, Pilate slightly endeavoured to banter them out of their fury ... This is a reproof to them for the absurdity and malice of their insinuating that this Jesus made himself a king ... him whom you accuse as a pretender to the crown. Is this a man likely to be dangerous to the government?",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-19-22-double-meaning",
+      "kind": "figure",
+      "form": "double-meaning",
+      "ref": "John 19:22",
+      "strength": "some interpreters",
+      "short": "A plain fact, and a way to put the subject aside",
+      "about": "The chief priests want the sign over Jesus changed. Pilate's answer can be taken in two ways, both of them true. He states a plain fact: the sign is written. On this reading he also uses the words to put an awkward subject aside.",
+      "figure": {
+        "name": "Amphibologia, or double meaning",
+        "ref": "John 19:22",
+        "words": "What I have written, I have written",
+        "means": "the sign is written, a matter of fact; and an awkward subject is put aside"
+      },
+      "refs": [
+        "John 19:21"
+      ],
+      "evidence": "E. W. Bullinger, under Amphibologia, or Double Meaning, says Pilate spoke to convey two meanings: first, to state a matter of fact; and second, to dismiss an inconvenient subject.",
+      "limit": "John does not explain the answer. It can also be read simply as a firm refusal to change the sign.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 19:22",
+          "at": "Amphibologia; or, Double Meaning, p. 805",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/805/mode/1up",
+          "quote": "Pilate said this to convey two meanings. First, to state a matter of fact; and second, to dismiss an inconvenient subject",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]

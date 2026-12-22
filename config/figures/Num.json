@@ -912,6 +912,62 @@
       ]
     },
     {
+      "id": "numbers-9-18-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Numbers 9:18-23",
+      "strength": "widely agreed",
+      "short": "“At the LORD’s command,” said again and again",
+      "about": "Twice in verse 18, twice in verse 20 and twice in verse 23 we read that Israel set out and camped “at the LORD’s command.” The account keeps saying the same words to show how much this matters: God Himself led His people by the cloud, and they moved and rested as He told them.",
+      "figure": {
+        "name": "Epibole, or overlaid repetition",
+        "ref": "Numbers 9:18",
+        "words": "At the LORD’s command",
+        "means": "said again in verses 20 and 23 so that we take note: Israel moved and rested as God told them"
+      },
+      "original": {
+        "note": "In Hebrew the phrase is, word for word, at the mouth of the LORD, the mouth being put for what He says. It comes seven times in verses 18 to 23; the BSB puts the seventh as “according to His command” (verse 23).",
+        "strong": [
+          "H6310",
+          "H3068"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives these words under Epibole, or Overlaid Repetition, one phrase laid upon several successive paragraphs. John Calvin says the repetition shows how worthy this is of observation. C. J. Elliott (Ellicott's Commentary) says the almost identical terms show the great importance of God's guidance. Matthew Henry says it is repeated because we should take particular notice of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Numbers 9:18",
+          "at": "Epibole; or, Overlaid Repetition, p. 346",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/346/mode/1up",
+          "quote": "the same sentence or phrase is cast upon or laid upon (like layers or courses of bricks) several successive paragraphs. ... At the commandment of the Lord the children of Israel journeyed, and at the commandment of the Lord they pitched.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Numbers 9:18",
+          "quote": "The mouth is here used by metonymy for the speech ... But it is asked whether God actually spoke or not; for the word mouth is often repeated. ... The repetition, which certainly has no little force, shows how worthy this is of observation.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 9:22",
+          "quote": "The elaborate manner in which the statement is made and repeated in almost identical terms shows the great importance which the writer ascribed to the Divine guardianship which was exercised over the Israelites, and to their submission to the miraculous guidance which was given to them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Numbers 9:15-23",
+          "quote": "This is repeated again and again in these verses, because it was a constant miracle, and often repeated, and what never failed in all their travels, and because it is a matter which we should take particular notice of as very significant and instructive.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "numbers-9-20-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2312,6 +2368,63 @@
           "quote": "a “And the Lord said unto Moses , b The man shall be surely put to death : c they shall stone him with stones , d all the congregation without the camp. d And they brought him forth, all the congregation without the camp , c and stoned him with stones , b and he died ; a as the Lord commanded Moses.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "numbers-16-7-tu-quoque",
+      "kind": "figure",
+      "form": "tu-quoque",
+      "ref": "Numbers 16:7",
+      "strength": "widely agreed",
+      "short": "The rebels' own charge given back to them",
+      "about": "Korah and his company told Moses and Aaron, “You have taken too much upon yourselves!” (Numbers 16:3). Moses gives the same charge back, in the same words, to the Levites among them. They already served at the LORD's tabernacle, yet they were “seeking the priesthood as well” (Numbers 16:9-10).",
+      "refs": [
+        "Numbers 16:3",
+        "Numbers 16:9-10"
+      ],
+      "figure": {
+        "name": "Anticategoria, or counter-charge",
+        "ref": "Numbers 16:7",
+        "words": "taken too much upon yourselves",
+        "means": "the rebels' own charge against Moses and Aaron, turned back on them in their own words"
+      },
+      "original": {
+        "note": "In Hebrew both verses use the same two words, rav lakhem, much (or enough) for you.",
+        "strong": [
+          "H7227"
+        ]
+      },
+      "evidence": "Matthew Henry says Moses retorts their charge upon themselves, as they had unjustly charged him and Aaron. C. F. Keil (Keil and Delitzsch) says he gives them back their own words from verse 3. Joseph Benson says the same phrase is retorted upon these Levites. C. J. Elliott (Ellicott's Commentary) says Moses adopts Korah's language, apparently meaning their own office ought to have sufficed them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Numbers 16:7",
+          "quote": "He retorts their charge upon themselves. They had unjustly charged Moses and Aaron with taking too much upon them, though they had done no more than what God put upon them; nay, says Moses, You take too much upon you, you sons of Levi.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Numbers 16:7",
+          "quote": "With the expression רב־לכם in Num 16:7, Moses gives the rebels back their own words in Num 16:3.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Numbers 16:7",
+          "quote": "The same phrase is retorted upon these rebellious Levites by Moses, Num 16:7.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Numbers 16:7",
+          "quote": "Moses here adopts the language of Korah in Num 16:3. The meaning appears to be, as more fully explained in Num 16:9-10, that it ought to have sufficed Korah and the other Levites that they had been chosen from amongst their brethren to discharge the inferior offices of the sanctuary.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

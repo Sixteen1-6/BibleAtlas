@@ -1028,6 +1028,35 @@
       ]
     },
     {
+      "id": "hosea-2-14-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Hosea 2:14",
+      "refs": [
+        "Hosea 2:13"
+      ],
+      "strength": "some interpreters",
+      "short": "“Behold”: look at this unexpected mercy",
+      "about": "Israel forgot the LORD (verse 13), so we might expect Him to say that He will forget her. Instead He says that He will allure her. The word “behold” can be read as a call to stop and wonder at that: what follows her sin is not rejection, but God drawing her back to Himself.",
+      "figure": {
+        "name": "Asterismos, or indicating",
+        "ref": "Hosea 2:14",
+        "words": "behold",
+        "means": "a call to look and wonder that God will win back the people who forgot Him"
+      },
+      "evidence": "Matthew Henry calls the word behold a note of admiration, that is, of wonder, and says it fitly follows the therefore: after she forgot Him one would expect God to say He will abandon her, but He says He will allure her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Hosea 2:14-23",
+          "quote": "Fitly therefore is that therefore which is the note of connexion immediately followed with a note of admiration: Behold I will allure her! When it was said, She forgot me, one would think it should have followed, \"Therefore I will abandon her, I will forget her, I will never look after her more.\" No, Therefore I will allure her.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "hosea-2-19-beginnings",
       "kind": "parallelism",
       "form": "beginnings",
@@ -1985,6 +2014,49 @@
           "on": "Hosea 4:6",
           "quote": "The Lord also reproaches the Israelites for their ingratitude; for he had kindled among them the light of celestial wisdom; ... when he gave them his law. ... they closed their eyes against the celestial light, ... the guilt of the people, as it has been said, is not here extenuated, ... This is specifically addressed to the priests: the Lord accuses them of having rejected knowledge.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "hosea-4-8-double-meaning",
+      "kind": "figure",
+      "form": "double-meaning",
+      "ref": "Hosea 4:8",
+      "refs": [
+        "Leviticus 6:26"
+      ],
+      "strength": "commonly held",
+      "short": "“Sins”: the sin offerings, and the sins themselves",
+      "about": "The word for sins can be taken in two ways here, and both are true of the priests. They ate the people’s sin offerings, which the law gave to the priest (Leviticus 6:26). They also lived off the sins themselves, for the more the people sinned, the more offerings there were to eat.",
+      "figure": {
+        "name": "Amphibologia, or double meaning",
+        "ref": "Hosea 4:8",
+        "words": "the sins",
+        "means": "both the people’s sin offerings, which the priests ate, and the sins themselves, which they lived on"
+      },
+      "original": {
+        "note": "In Hebrew the word is chattat, which means both sin and sin offering.",
+        "strong": [
+          "H2403"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): the prophet uses the word, which signifies both sin and sin offering, in a double sense, and the priests wished the people to sin more so as to have more to eat. E. B. Pusey (Barnes’ Notes): the priests lived upon the sins of the people, and the word sin may include indirectly their sin offerings.",
+      "limit": "On one reading both meanings are plainly intended. On another the sins themselves are meant first, and the offerings may be included as well.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Hosea 4:8",
+          "quote": "they wished the sins of the people to be increased, in order that they might receive a good supply of sacrificial meat to eat. The prophet evidently uses the word chattâ'th, which signifies both sin and sin-offering, in a double sense, and intends to designate the eating of the flesh of the sin-offering as eating or swallowing the sin of the people.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 4:8",
+          "quote": "The priests made a gain of the sins of the people, lived upon them and by them ... The word, \"sin,\" may include indirectly the sin-offerings of the people, as if they loved the sin or encouraged it, in order that they might partake of the outward expiations for it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6282,6 +6354,56 @@
           "quote": "These two include the second-table commandments, duty towards one's neighbor, the most visible test of the sincerity on one's repentance. wait on thy God--alone, not on thy idols. Including all the duties of the first table",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hosea-12-8-description-of-sayings",
+      "kind": "figure",
+      "form": "description-of-sayings",
+      "ref": "Hosea 12:8",
+      "refs": [
+        "Hosea 12:7"
+      ],
+      "strength": "widely agreed",
+      "short": "Ephraim’s own boast: rich, so not guilty",
+      "about": "Verse 7 tells of a merchant with dishonest scales. Now the prophet quotes the reply of Ephraim, the northern kingdom: it has grown rich, and no one can find sin in its work. The boast shows how the people brushed off the prophets, taking wealth as proof that they had done no wrong.",
+      "figure": {
+        "name": "Mimesis, or description of sayings",
+        "ref": "Hosea 12:8",
+        "words": "How rich I have become!",
+        "means": "Ephraim’s own boast, quoted: it takes its riches as proof that it has done no wrong"
+      },
+      "evidence": "John Calvin: the Israelites laughed at all reproofs, saying in effect that they were rich and cared nothing for the prophets. E. B. Pusey (Barnes’ Notes): the merchants protest in a tone of simple innocence. A. R. Fausset (Jamieson, Fausset and Brown): Ephraim argues that success proves it not guilty. Matthew Henry: this is Ephraim’s plea to the charge, and every word of it proclaims his folly.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Hosea 12:8",
+          "quote": "here the Prophet meant to express another thing, even this, that the Israelites laughed at all reproofs, because God seemed to be propitious to them, as though he manifested his favour by prosperity. “I am, however, become rich; and therefore I care nothing for what the Prophets may say, for I am contented with my lot.”",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hosea 12:8",
+          "quote": "since God thus prospers me, it is a sure proof that he is not displeased with me ... The merchants of Ephraim continue their protest; \"in all the toil of my hands, all my buying and selling, my bargains, contracts, they can bring no iniquity home to me,\" and then, in a tone of simple innocence, they add, 'that' were 'sin,'",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Hosea 12:8",
+          "quote": "I regard not what the prophets say: I am content with my state, as I am rich ... Ephraim argues, My success in my labors proves that I am not a guilty sinner as the prophets assert.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Hosea 12:7-14",
+          "quote": "Ephraim stands indicted for a common cheat. Now see what he pleads to the indictment. He does not deny the charge, nor plead, Not guilty, yet does not make a penitent confession of it and ask pardon, but insists upon his own justification. ... Every word in what Ephraim says here proclaims his folly.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
