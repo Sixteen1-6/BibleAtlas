@@ -1,6 +1,36 @@
 {
   "notes": [
     {
+      "id": "galatians-1-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Galatians 1:2",
+      "strength": "some interpreters",
+      "short": "Still called churches, though they had strayed",
+      "about": "Paul still writes to the Galatians as churches, though they were turning to a different gospel (1:6). The name of the whole church can be read as given to parts of it that do not fully answer to the name: they still professed Christ, worshiped one God and kept the sacraments.",
+      "refs": [
+        "Galatians 1:6"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Galatians 1:2",
+        "words": "the churches of Galatia",
+        "means": "congregations that kept the outward marks of a church, given the name of the whole church though they did not fully answer to it"
+      },
+      "evidence": "John Calvin asks why the name church is given to the Galatians, who had almost wholly revolted from Christ. He answers that they kept the outward marks of a church, and that the word is often applied, by the figure in which a part is taken for the whole, to any portion of the church, even one that does not fully answer to the name.",
+      "limit": "Read plainly, the words name the local congregations of Galatia. The note does not claim that these churches were sound; Paul writes to correct them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Galatians 1:2",
+          "quote": "“Church” ... applied to the Galatians, who had almost entirely revolted from Christ? I reply, so long as they professed Christianity, worshipped one God, observed the sacraments, ... they retained the external marks of a church. ... Church is often applied by a figure of speech in which a part is taken for the whole, to any portion of the church, even though it may not fully answer to the name.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "galatians-1-6-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -56,6 +86,53 @@
           "quote": "On the same principle, he calls it another gospel, that is, a gospel different from the true one. And yet the false apostles professed that they preached the gospel of Christ; but, mingling with it their own inventions, by which its principal efficacy was destroyed, they held a false, corrupt, and spurious gospel.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "galatians-1-16-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Galatians 1:16",
+      "strength": "widely agreed",
+      "short": "“Flesh and blood”: any human being",
+      "about": "When God revealed His Son in him, Paul did not rush to consult with flesh and blood. Flesh and blood, what a frail body is made of, are put for a whole human being: Paul took no man’s counsel, for his gospel came from God. Jesus speaks to Peter in the same way in Matthew 16:17.",
+      "refs": [
+        "Matthew 16:17"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Galatians 1:16",
+        "words": "flesh and blood",
+        "means": "any human being, in contrast with God, who revealed His Son to Paul"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Part, where flesh and blood is put for the human nature as distinct from the Divine Nature: Paul conferred with no human being. Adam Clarke calls the phrase a periphrasis, a roundabout name, for man, any human being. W. Sanday (Ellicott) takes it as man, with special reference to human frailty and fallibility.",
+      "limit": "Some have taken the words of the sinful leanings of Paul’s own heart; here they are taken of other people, whose advice he did not seek.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Galatians 1:16",
+          "at": "Synecdoche of the Part, p. 645",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/645/mode/1up",
+          "quote": "Flesh and Blood is put for the human nature as distinct from the Divine Nature: or for the body of man as animal, mortal, and corruptible ... Gal 1:16. -“I conferred not with flesh and blood”: i.e., with no human being in contrast with God, Who alone revealed to him the Gospel which he was to preach.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "clarke",
+          "on": "Galatians 1:16",
+          "quote": "I conferred not with flesh and blood - I did not take counsel with men; ... flesh and blood, is a periphrasis for man, any man, a human being, or beings of any kind. ... St. Paul was satisfied that his call was of God; he had therefore no occasion to consult man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "source": "ellicott",
+          "on": "Galatians 1:16",
+          "quote": "With flesh and blood — i.e., with man, with especial reference to human frailty and fallibility. Compare, for a like contrast between human and divine revelation, the commendation of St. Peter in Mat 16:17",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -740,6 +817,33 @@
       ]
     },
     {
+      "id": "galatians-5-6-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Galatians 5:6",
+      "strength": "some interpreters",
+      "short": "Circumcision, one rite, put for the law’s ceremonies",
+      "about": "In Christ Jesus neither circumcision nor uncircumcision has any value. Circumcision, one rite of the law, can be read as put for the law’s ceremonies as a whole: Christ’s coming has ended them, and all that matters is faith, expressed through love.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Galatians 5:6",
+        "words": "neither circumcision",
+        "means": "none of the law’s ceremonies: circumcision, one of them, is named for them all"
+      },
+      "evidence": "John Calvin says that in Christ’s kingdom circumcision with its appendages is abolished, the word circumcision being put, by the figure in which a part is taken for the whole, for the ceremonies, since Christ’s coming has put an end to the legal ceremonies.",
+      "limit": "Others take the pair as the state of the Jew and of the Gentile. The note does not say circumcision never had value; the verse speaks of its worth in Christ Jesus.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Galatians 5:6",
+          "quote": "in Christ, that is, in the kingdom of Christ, or in the Christian church, circumcision with its appendages is abolished; for, by a figure of speech in which a part is taken for the whole, the word Circumcision is put for ceremonies. ... under the kingdom of Christ, he pronounces it to be on a level with uncircumcision, because the coming of Christ has put an end to legal ceremonies.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "galatians-5-9-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -780,6 +884,37 @@
           "quote": "The proverb is true which says that a little leaven leavens the whole mass of dough. And so, in your case, the malcontents may be few, but they will soon ruin the whole Church. It seems decidedly more in accordance with the context to take the “little leaven” as referring rather to a few seceders than to a little bad doctrine.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "galatians-5-14-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Galatians 5:14",
+      "strength": "some interpreters",
+      "short": "Love of neighbor is named for the whole law",
+      "about": "Only love of neighbor is named here, yet it is said to fulfill the entire law, which commands love of God too. This can be read as a part put for the whole: true love for people springs only from love for God and is the sign of it, so the one named takes in the other.",
+      "refs": [
+        "Matthew 22:37-40",
+        "Romans 13:9-10"
+      ],
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Galatians 5:14",
+        "words": "Love your neighbor as yourself",
+        "means": "all that the law asks: love for people, and with it the love for God that it springs from"
+      },
+      "evidence": "John Calvin says that by a figure of speech a part is taken for the whole: love for people, the effect, takes in its cause, the fear and love of God, of which it is the sign.",
+      "limit": "This does not mean that love for people can take the place of love for God. Others take “the entire law” here to mean the part of the law about our duty to other people.",
+      "checked": "2026-12-21",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Galatians 5:14",
+          "quote": "Love to men springs only from the fear and love of God; and therefore we need not wonder if, by a figure of speech, in which a part is taken for the whole, the effect include under it the cause of which it is the sign.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-21"
         }
       ]
     },

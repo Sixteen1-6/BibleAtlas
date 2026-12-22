@@ -1,6 +1,36 @@
 {
   "notes": [
     {
+      "id": "matthew-2-1-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 2:1",
+      "strength": "some interpreters",
+      "short": "“The east”: the lands east of Jerusalem",
+      "about": "Matthew says the Magi came from the east. Here the whole quarter of the world may be put for lands within it: the countries that lie east of Jerusalem, such as Persia or Media.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Whole",
+        "ref": "Matthew 2:1",
+        "words": "the east",
+        "means": "Persia, Media and the other countries east of Jerusalem, named by the whole quarter in which they lie"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Whole, where a place is put for a part of it: the East stands for Persia, Media and the other lands east of Jerusalem.",
+      "limit": "Matthew does not say which eastern land the Magi came from; the note claims only that the east names the lands within it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 2:1",
+          "at": "Synecdoche of the Whole, p. 639",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/639/mode/1up",
+          "quote": "The East is put for Persia, Media, and other countries east of Jerusalem ... Eze 25:4. 1Ki 4:30. Isa 2:6. Mat 2:1, etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-2-6-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -715,6 +745,43 @@
       ]
     },
     {
+      "id": "matthew-4-23-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 4:23",
+      "strength": "commonly held",
+      "short": "“Every disease”: every kind of disease",
+      "about": "Jesus went through Galilee healing every disease and sickness among the people. The word every here means every kind: there was no kind of disease brought to Him that He did not heal.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Matthew 4:23",
+        "words": "every disease and sickness",
+        "means": "every kind of disease and sickness, rather than each sick person one by one"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Genus, where all and every reach to all kinds rather than to every one: every sickness means all manner of disease. Calvin: when Matthew says Christ healed every disease, the meaning is every kind of disease, no class of disease brought to Him being left unhealed.",
+      "limit": "The note does not claim that every sick person in Galilee was healed; the word is read as every kind of disease.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 4:23",
+          "at": "Synecdoche of the Genus, p. 616",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/616/mode/1up",
+          "quote": "Mat 4:23. -“And healing every sickness”: i.e., as in A.V. ... and R.V. ..., “all manner of disease.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 4:23",
+          "quote": "When Matthew says, that Christ healed every disease, the meaning is, that he healed every kind of disease. We know, that all who were diseased were not cured; but there was no class of diseases, that was ever presented to him, which he did not heal.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-5-14-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -744,6 +811,82 @@
           "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “A city that is set on a hill cannot be hid.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-22-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 5:22",
+      "strength": "commonly held",
+      "short": "“Raca”: one insult for every word of contempt",
+      "about": "Jesus warns that anyone who says to his brother ‘Raca’ will be subject to the Sanhedrin. Raca was one word of contempt then in common use, and it stands for every such word: what He condemns is scorn for a brother, in whatever words it is spoken.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Matthew 5:22",
+        "words": "Raca",
+        "means": "every kind of scornful, insulting word spoken against a brother, of which this was one in common use"
+      },
+      "evidence": "Bullinger lists the verse under Synecdoche of the Species, where one example is put for all kinds of similar things: Raca is put for all kinds of opprobrious terms. David Brown (Jamieson, Fausset and Brown): every age has its own words for such things, and our Lord took up the current words of contempt of His day to condemn such feeling when put into words.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 5:22",
+          "at": "Synecdoche of the Species, p. 634",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/634/mode/1up",
+          "quote": "Mat 5:22. -“Raca” is put for all kinds of opprobrious terms, etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 5:22",
+          "quote": "What precise degrees of unholy feeling ... are indicated by the words \"Raca\" and \"fool\" it would be as useless as it is vain to inquire. Every age and every country has its modes of expressing such things; and no doubt our Lord seized on the then current phraseology of unholy disrespect and contempt, merely to express and condemn the different degrees of such feeling when brought out in words",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-23-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 5:23-24",
+      "strength": "widely agreed",
+      "short": "The gift at the altar: every act of worship",
+      "about": "Jesus tells a man offering his gift at the altar to go first and be reconciled to his brother. The offering, the way God was worshiped then, stands for every outward act of worship: none of it pleases God while a wrong done to a brother is left unmended.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 5:23",
+        "words": "offering your gift at the altar",
+        "means": "every outward act of worshiping God, such as prayer and praise, of which the offering at the altar was one kind"
+      },
+      "evidence": "Calvin says that by a synecdoche Christ takes a single class, the sacrifices of that age, to express all the outward exercises of worship. Barnes: bringing a gift to the altar was the way God was then worshiped, and so expresses worshiping Him. Henry reads it as coming before God in prayer, praise, hearing the word or the sacraments.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 5:23",
+          "quote": "By a synecdoche he takes a single class to express the outward exercises of divine worship, which in many men are rather the pretenses, than the true expressions, of godliness. It ought to be observed that Christ, adapting his discourse to that age, speaks of sacrifices.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 5:23",
+          "quote": "So now the worship of God will not be acceptable, however well performed externally, until we are at peace with those that we have injured. ... To bring a gift to the altar was expressive of worshipping God, for this was the way in which he was formerly worshipped.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 5:21-26",
+          "quote": "go and be reconciled to him before thou offer thy gift at the altar, before thou approach solemnly to God in the gospel-services of prayer and praise, hearing the word or the sacraments. ... (2.) Religious exercises are not acceptable to God, if they are performed when we are in wrath",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -798,6 +941,93 @@
       ]
     },
     {
+      "id": "matthew-5-34-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 5:34",
+      "refs": [
+        "Matthew 5:35-36"
+      ],
+      "strength": "widely agreed",
+      "short": "“Not to swear at all”: no careless oaths",
+      "about": "Jesus says not to swear at all, then names the oaths He means: by heaven, by the earth, by Jerusalem, by one's own head. The sweeping words are limited by these particulars. What is forbidden is the light, careless oath of common speech, not every oath.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Matthew 5:34",
+        "words": "not to swear at all",
+        "means": "no rash or careless oaths in everyday speech, such as those by heaven, earth, Jerusalem or one's head named next"
+      },
+      "evidence": "Bullinger lists it under Synecdoche of the Genus, a universal negative that does not deny every case: not lightly or thoughtlessly, the particulars given in verses 35 and 36. Calvin: the kinds of oath named next explain the first clause. Henry: rash, needless swearing, not all swearing. Barnes: in the manner He goes on to specify. E. H. Plumptre (Ellicott): the light use of oaths in common speech.",
+      "limit": "Some Christians read the words as forbidding every oath, even one required in court. This note follows the reading that limits them to the oaths named in the verses that follow.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 5:34",
+          "at": "Synecdoche of the Genus, p. 618",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/618/mode/1up",
+          "quote": "Mat 5:34. -“Swear not at all”: i.e., not lightly or thoughtlessly: the particulars are given in verses 35 and 36.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 5:34",
+          "quote": "But we need not go beyond the immediate context to obtain the exposition: for he immediately adds, neither by heaven, nor by the earth Who does not see that those kinds of swearing were added by way of exposition, to explain the former clause more fully by specifying a number of cases?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 5:33-37",
+          "quote": "It is here added, that the commandment does not only forbid false swearing, but all rash, unnecessary swearing: Swear not at all, ... Not that all swearing is sinful; so far from that, if rightly done, it is a part of religious worship",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 5:34",
+          "quote": "Swear not at all - That is, in the manner which he proceeds to specify. Swear not in any of the common and profane ways customary at that time.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 5:34",
+          "quote": "(3) Because the context shows that the sin which our Lord condemned was the light use of oaths in common speech, and with no real thought as to their meaning.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-45-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 5:45",
+      "strength": "some interpreters",
+      "short": "Sun and rain: God's many kindnesses to all people",
+      "about": "Jesus says the Father causes His sun to rise on the evil and the good and sends rain on the righteous and the unrighteous. Sun and rain, two gifts known and shared by all, may stand for the many other kindnesses God shows to all people alike, which His children are to copy.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 5:45",
+        "words": "His sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous",
+        "means": "the many kindnesses God gives to all people alike, of which sunshine and rain are two well known to all"
+      },
+      "evidence": "Calvin says Christ quotes two instances of God's kindness that are known and common to all, and by a synecdoche includes a vast number of other favors; sharing them moves us to act the same way toward one another.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 5:45",
+          "quote": "He quotes two instances of the divine kindness toward us, which are not only well known to us, but common to all: and this very participation excites us the more powerfully to act in a similar manner towards each other, though, by a synecdoche, he includes a vast number of other favors.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-6-5-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -829,6 +1059,103 @@
           "on": "Matthew 6:5",
           "quote": "Φιλοῦσιν, κ.τ.λ., they love, etc.) and, therefore, make a practice of doing so.",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/matthew/6.htm",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-5-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 6:5",
+      "refs": [
+        "Matthew 6:1"
+      ],
+      "strength": "widely agreed",
+      "short": "Prayer: one of many acts not to be done for show",
+      "about": "The warning names prayer, but prayer is one example among many. Verse 1 gives the rule for every righteous act, and giving, prayer and fasting are put for the whole: nothing done for God is to be done to win the praise of men.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Matthew 6:5",
+        "words": "when you pray",
+        "means": "every religious duty, of which prayer is one example, that must not be done to be seen"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species, one example for all kinds: prayer is one of many things not to be done as hypocrites do. On verse 1, John Calvin says a general doctrine is laid down by synecdoche under one class, alms there, prayers soon after, and David Brown (Jamieson, Fausset and Brown) calls almsgiving, prayer and fasting selected examples of righteousness.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 6:5",
+          "at": "Synecdoche of the Species, p. 634",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/634/mode/1up",
+          "quote": "Prayer is only one of many things which are not to be done as the hypocrites do them.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 6:1",
+          "quote": "Under one class he lays down, by a synecdoche, a general doctrine: for he speaks of alms only, as he speaks shortly afterwards about prayers",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 6:1",
+          "quote": "the true reading seems clearly to be \"your righteousness.\" ... if we so read the first verse, it then becomes a general heading for this whole section of the discourse, inculcating unostentatiousness in all deeds of righteousness--Almsgiving, Prayer, and Fasting being, in that case, but selected examples of this righteousness",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 6:11",
+      "strength": "widely agreed",
+      "short": "“Daily bread”: food and all that life needs",
+      "about": "The prayer asks for bread, but bread, one kind of food, stands for every kind. Here it reaches further still, to all that is needed to sustain life, so the prayer asks the Father for every daily need.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Matthew 6:11",
+        "words": "bread",
+        "means": "all kinds of food, and with them everything needed to sustain this life"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Species, where bread, one kind of food, is put for all kinds. John Calvin calls bread a frequent synecdoche for every kind of food, here reaching to all this life needs. Albert Barnes: bread here denotes everything necessary to sustain life. Joseph Benson: by Hebrew idiom it is the whole provision of the table, here all that life needs.",
+      "limit": "Some read the bread as also, or only, the food of the soul. The note claims only food and the other needs of this life.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 6:11",
+          "at": "Synecdoche of the Species, p. 627",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/627/mode/1up",
+          "quote": "Mat 6:11 ; Mat 15:2 ; Mat 15:26 . Luk 14:1 : etc., etc. Hence to “break bread” or to “eat bread” means to partake of a meal ... By Synecdoche “bread” (one kind of food) is put for all kinds of food (or meat)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 6:11",
+          "quote": "Again, a very frequent Synecdoche occurs in the word bread, under which the Hebrews include every description of food. But here it has a still more extensive meaning: for we ask not only that the hand of God may supply us with food, but that we may receive all that is necessary for the present life.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 6:11",
+          "quote": "Give us this day ... - The word \"bread,\" here, denotes doubtless everything necessary to sustain life.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 6:11",
+          "quote": "Daily bread , it must be observed, according to the Hebrew idiom, signifies the whole provision of the table, see Gen 18:5 ; and here it includes raiment also, and every thing necessary to life.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-18"
         }
       ]
@@ -1533,6 +1860,63 @@
       ]
     },
     {
+      "id": "matthew-8-34-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 8:34",
+      "strength": "some interpreters",
+      "short": "“The whole town”: nearly all its people",
+      "about": "Matthew says the whole town went out to meet Jesus. The whole may be put for the greater part: on this reading nearly all the town's people came out, and when they saw Him they begged Him to leave their region.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Matthew 8:34",
+        "words": "the whole town",
+        "means": "nearly all the town's people, the greater part spoken of as all"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, where all is put for the greater part, and explains the whole city as nearly the whole.",
+      "limit": "The words can also be taken plainly, of every one of the town's people.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 8:34",
+          "at": "Synecdoche of the Genus, p. 615",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/615/mode/1up",
+          "quote": "“And, behold, the whole ( i.e. , nearly the whole) city came out to meet Jesus.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-9-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 9:2",
+      "strength": "some interpreters",
+      "short": "“Their faith” read as taking in the paralytic",
+      "about": "Jesus saw their faith, shown by the men who carried the paralytic to Him. The word their can be read as taking in the paralytic too: on this reading he could not be forgiven without faith of his own, so Jesus looked at his faith as well.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 9:2",
+        "words": "their faith",
+        "means": "the faith of the paralytic himself as well as that of the men who brought him"
+      },
+      "evidence": "John Calvin names a synecdoche in the word their: Christ looked not only at those who brought the paralytic but also at his own faith, since without faith of his own he could not have been forgiven.",
+      "limit": "Others take the faith here as that of the men who carried him only.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 9:2",
+          "quote": "the paralytic could not have obtained the forgiveness of his sins, if he had had no faith of his own. ... There is a synecdoche, therefore, in the word their, when it is said that Jesus saw their faith: for Christ not only looked at those who brought the paralytic, but looked also at his faith.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-9-12-proverb",
       "kind": "figure",
       "form": "proverb",
@@ -1610,6 +1994,35 @@
           "on": "Matthew 9:13",
           "quote": "It was the very purpose of His coming, not to call “righteous men” (again with studied reference to their own estimate of themselves), but “sinners,”",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-9-13-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 9:13",
+      "refs": [
+        "Hosea 6:6"
+      ],
+      "strength": "some interpreters",
+      "short": "“Mercy” stands for all kindness owed to others",
+      "about": "Jesus quotes the prophet: God desires mercy, not sacrifice. Mercy can be read as one kind of kindness named for the whole: under this one head stands every kindness owed to others, which God sets above outward offerings.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 9:13",
+        "words": "mercy",
+        "means": "all the kindness owed to others, gathered under one head"
+      },
+      "evidence": "John Calvin names a synecdoche in the word mercy: under one head the prophet takes in all the kindness owed to our brethren. He also says the words against sacrifice are meant comparatively, not as rejecting sacrifice outright.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 9:13",
+          "quote": "That the statement, I desired not sacrifice, must be understood comparatively, is evident from the second clause ... By these words he does not absolutely reject burnt-offerings, but places them in a rank inferior to piety and faith. ... It ought to be observed that there is a synecdoche in the word mercy: for under one head the prophet embraces all the kindness which we owe to our brethren.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
       ]
@@ -1811,6 +2224,43 @@
           "quote": "Parœmiœ which appear for the first time in Scripture; but, which, owing to their fulness of meaning and their wide application, have since passed into general use as proverbial sayings ... “The workman is worthy of his meat.” So Luk 10:7. 1Co 9:7, etc.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-10-26-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 10:26",
+      "strength": "commonly held",
+      "short": "“Nothing concealed”: the gospel will come to light",
+      "about": "The saying sounds as if every secret will be disclosed, but here the word nothing is limited: it speaks of the heavenly doctrine, the message of salvation, which will be made known. So the disciples need not fear.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Matthew 10:26",
+        "words": "nothing concealed",
+        "means": "no part of the heavenly doctrine, the gospel, rather than every secret thing"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Synecdoche of the Genus, where a universal negative does not deny of every particular thing: nothing covered means no heavenly doctrine. John Calvin restricts the proverb-like saying to the doctrine of salvation, which Christ promises will prevail over all that men contrive against it.",
+      "limit": "Others read the saying of all hidden things brought to light at the judgment, or of the disciples’ innocence coming to light.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 10:26",
+          "at": "Synecdoche of the Genus, p. 618",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/618/mode/1up",
+          "quote": "“For there is nothing covered, that shall not be revealed”: i.e. , no heavenly doctrine.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "calvin",
+          "on": "Matthew 10:26",
+          "quote": "The saying, nothing is covered that shall not be revealed, has some appearance of being a proverb: but we restrict it in a special manner to the doctrine of salvation, which Christ promises will be victorious, whatsoever may be the contrivances of men to oppose it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -2109,6 +2559,64 @@
       ]
     },
     {
+      "id": "matthew-12-40-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 12:40",
+      "strength": "widely agreed",
+      "short": "Parts of days counted as whole days and nights",
+      "about": "Jesus says the Son of Man will be three days and three nights in the heart of the earth. A part is put for the whole: He lay in the tomb for part of the day He died, the whole Sabbath, and part of the day He rose, and each part of a day is counted as a full day and night.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 12:40",
+        "words": "will be three days and three nights",
+        "means": "one whole day and parts of two others, each part of a day being counted as a full day and night"
+      },
+      "evidence": "Augustine, in the Catena Aurea of Thomas Aquinas, explains it by the Scripture’s usual way of putting a part for the whole. Matthew Henry: not three whole days and nights but parts of three, from burial in the afternoon to rising in the morning. Albert Barnes and David Brown (Jamieson, Fausset and Brown): any part of a day was counted as a whole day. Adam Clarke says the same.",
+      "limit": "Taken to the letter, the words would mean three full days and nights; the writers here count part of a day as a whole day.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 12:38-40",
+          "at": "Augustine, Harmony of the Gospels iii. 24",
+          "url": "https://www.ecatholic2000.com/catena/untitled-19.shtml",
+          "quote": "So that not even by taking in those six hours, three of darkness, and three of restored light, can we establish the computation of three days and three nights. It remains therefore that we find the explanation in that usual manner of Scripture of putting a part for the whole.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 12:38-45",
+          "quote": "He continued in the grave just as long as Jonah continued in the fish's belly, three days and three nights; not three whole days and nights ... but part of three natural days (nychthemerai, the Greeks called them); he was buried in the afternoon of the sixth day of the week, and rose again in the morning of the first day; it is a manner of speech very usual",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 12:40",
+          "quote": "Three days and three nights - It will be seen in the account of the resurrection of Christ that he was in the grave but two nights and a part of three days. ... It was a maxim, also, among the Jews, in computing time, that a part of a day was to be received as the whole.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "jfb",
+          "on": "Matthew 12:40",
+          "quote": "The period during which He was to lie in the grave is here expressed in round numbers, according to the Jewish way of speaking, which was to regard any part of a day, however small, included within a period of days, as a full day.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 12:40",
+          "quote": "Three days and three nights - Our Lord rose from the grave on the day but one after his crucifixion: so that, in the computation in this verse, the part of the day on which he was crucified, and the part of that on which he rose again, are severally estimated as an entire day",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-12-40-type",
       "kind": "figure",
       "form": "type",
@@ -2272,6 +2780,38 @@
           "quote": "Parable, from παρα, near, and βαλλω, I cast, or put. A comparison or similitude, in which one thing is compared with another, especially spiritual things with natural ... Under the parable of the sower, our Lord intimates, 1. That of all the multitudes then attending his ministry, few would bring forth fruit to perfection.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-13-16-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 13:16",
+      "refs": [
+        "Luke 10:23"
+      ],
+      "strength": "some interpreters",
+      "short": "“Blessed are your eyes”: the disciples themselves",
+      "about": "Jesus calls the disciples’ eyes blessed because they see. The eyes are named, but they stand for the disciples themselves: it is they who are blessed, because it is they who see. Luke 10:23 says the same.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Matthew 13:16",
+        "words": "blessed are your eyes because they see",
+        "means": "the disciples themselves, as the ones who see"
+      },
+      "evidence": "Bullinger lists the verse in Figures of Speech under Synecdoche of the Part, among places where the eye is put for the man himself: blessed are your eyes, that is, you, for they, that is, you, see. He adds Luke 10:23 as another example.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 13:16",
+          "at": "Synecdoche of the Part, p. 647",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/647/mode/1up",
+          "quote": "“Blessed are your eyes ( i.e. , ye), for they ( i.e. , ye) see.” So Luk 10:23 .",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -2474,6 +3014,40 @@
           "quote": "This parable, while it teaches the same general truth as the foregoing one, holds forth, perhaps, rather the inward growth of the kingdom ... It yields more real satisfaction to see in this brief parable just the all-penetrating and assimilating quality of the Gospel, by virtue of which it will yet mould all institutions and tribes of men",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "matthew-13-38-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 13:38",
+      "strength": "commonly held",
+      "short": "“The field is the world”: the church within it",
+      "about": "Jesus explains that the field in His parable is the world. This can be read as the whole named for a part: the gospel is sown through all the world, but the field where wheat and weeds grow together is chiefly the church within the world.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 13:38",
+        "words": "the world",
+        "means": "the church in the world, the part of it where His good seed grows among the weeds"
+      },
+      "evidence": "John Calvin, in his remark at Matthew 13:24, says that Christ calls the field the world but means the Church in a special way: He used a synecdoche, the world standing for what belongs strictly to a part of it, since He would scatter the seed of life through every country. Joseph Benson says the parable itself shows that the church in the world is meant by the field.",
+      "limit": "The world can also be taken in its full sense, the whole world where the gospel is preached.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 13:38",
+          "quote": "though Christ afterwards adds that the field is the world, yet he undoubtedly intended to apply this designation, in a peculiar manner, to the Church ... as he was about to drive his plough through every country of the world, so as to ... scatter the seed of life ... he has employed a synecdoche, to make the world denote what more strictly belonged only to a part of it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "benson",
+          "on": "Matthew 13:38",
+          "quote": "The field is the world To enlighten and save the world is the great end for which the gospel is preached, and out of it believers are gathered. Or rather, as appears from the parable itself, the church in the world is meant by the field.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -3045,6 +3619,43 @@
       ]
     },
     {
+      "id": "matthew-15-11-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 15:11",
+      "refs": [
+        "Matthew 15:18-19"
+      ],
+      "strength": "commonly held",
+      "short": "What comes out of the mouth: all a man’s evil",
+      "about": "Jesus says a man is defiled not by what enters his mouth but by what comes out of it. What comes out of the mouth stands for more than words: in verses 18 and 19 He traces it to the heart and names evil thoughts, murder, adultery, theft and slander.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 15:11",
+        "words": "by what comes out of it",
+        "means": "all the evil a man does, springing from his heart, and not his words alone"
+      },
+      "evidence": "John Calvin says that when Christ speaks of all the evil acts a man does as coming out of his mouth, He uses a synecdoche, said in allusion to the food in question: all defilement comes from ourselves. Adam Clarke explains what comes out of the mouth as what springs from a corrupt heart, a perverse will and impure passions.",
+      "limit": "Taken narrowly, the words could mean only the evil words a man speaks.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 15:11",
+          "quote": "Now when he says that all the evil actions which any man performs come out of the mouth of man, he employs a synecdoche; for he says so by way of allusion to the subject in hand, and conveys this instruction, that we do not draw uncleanness into our mouth along with meat and drink, but that every kind of defilement proceeds from ourselves.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 15:11",
+          "quote": "That which cometh out of the mouth - That is, what springs from a corrupt unregenerate heart - a perverse will and impure passions - these defile, i.e. make him a sinner.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-15-13-hypocatastasis",
       "kind": "figure",
       "form": "hypocatastasis",
@@ -3337,6 +3948,49 @@
       ]
     },
     {
+      "id": "matthew-16-17-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 16:17",
+      "strength": "widely agreed",
+      "short": "“Flesh and blood” stands for a human being",
+      "about": "Jesus tells Peter that flesh and blood did not reveal this to him, but His Father in heaven. Flesh and blood stands for man, human nature and human agency: no human being showed Peter who Jesus is; God Himself did.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Matthew 16:17",
+        "words": "flesh and blood",
+        "means": "man and human nature, set against the Father who revealed it"
+      },
+      "evidence": "Bullinger, in Figures of Speech, lists it under Synecdoche of the Part: flesh and blood puts the stress on man and humanity, so that no human being revealed it. Adam Clarke calls it a Hebrew way of saying man: no human being revealed this. E. H. Plumptre (Ellicott) says the words have their common Hebrew sense of human nature and human agency.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 16:17",
+          "at": "Synecdoche of the Part, p. 644",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/644/mode/1up",
+          "quote": "Here, the Lord uses Peter’s human name “Simon” and his human parentage, and “flesh and blood” in order to contrast and emphasize the distinction between these and the Divine origin of the communication and revelation. The figure of Synecdoché here puts the emphasis on man and humanity: “No human being revealed this unto thee.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 16:17",
+          "quote": "Flesh and blood - i.e. Man; - no human being hath revealed this; and though the text is literal enough, yet every body should know that this is a Hebrew periphrasis for man",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 16:17",
+          "quote": "Flesh and blood hath not revealed it unto thee. — Better, It was not flesh and blood that revealed. The words are used in their common Hebrew meaning (as in Joh 1:13 ; 1Co 15:50 ; Eph 6:12 ) for human nature, human agency, in all their manifold forms.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-16-19-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3462,6 +4116,57 @@
           "quote": "Not that we must think that He was overcome by weariness of them, and that The meek and gentle broke out into words of wrath ... That it is the sin, and not the man with whom He is angry, and that in the person of this one man He convicts the Jews of unbelief",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "matthew-17-20-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 17:20",
+      "strength": "widely agreed",
+      "short": "Moving a mountain: one hard thing for all",
+      "about": "Jesus says faith the size of a mustard seed could tell this mountain to move, and it would. Moving a mountain is one kind of thing impossible for man, named for every kind, as the verse ends: nothing will be impossible for you.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Species",
+        "ref": "Matthew 17:20",
+        "words": "you can say to this mountain, ‘Move from here to there,’ and it will move",
+        "means": "every kind of thing impossible with men, of which moving a mountain is one"
+      },
+      "evidence": "Bullinger lists it under Synecdoche of the Species: removing mountains, one kind of impossible thing, is put for all kinds, as the word nothing shows. Matthew Henry: a proverbial saying meaning only that nothing will be impossible. E. H. Plumptre (Ellicott): hyperbolical, the proverbial type of overcoming difficulties that seemed insurmountable. Albert Barnes: the most difficult undertakings.",
+      "limit": "The words may also be read as a hyperbole, more said than is meant to the letter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 17:20",
+          "at": "Synecdoche of the Species, p. 634",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/634/mode/1up",
+          "quote": "Removing mountains-one kind of impossible thing, is put for all kinds that are “impossible with men.” So Luk 17:6 . Mat 17:20 : in which latter place the word “nothing” shows that removing mountains is only one of a class of impossibilities.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 17:14-21",
+          "quote": "If ye have ever so little of this faith in sincerity, if ye truly rely upon the powers committed to you, ye shall say to this mountain, Remove. This is a proverbial expression, denoting that which follows, and no more, Nothing shall be impossible to you.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "ellicott",
+          "on": "Matthew 17:20",
+          "quote": "The hyperbolical form of our Lord’s words ... excluded from the thoughts of the disciples, as from our own, the possibility of a literal interpretation. ... To “remove mountains” was ... the proverbial type of overcoming difficulties that seemed insurmountable.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 17:20",
+          "quote": "Probably he pointed to a mountain near, to assure them that if they had such faith they might accomplish the most difficult undertakings - things that at first would appear impossible.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -3736,6 +4441,69 @@
       ]
     },
     {
+      "id": "matthew-19-10-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 19:10",
+      "strength": "some interpreters",
+      "short": "“A man” here means a husband",
+      "about": "The disciples speak of the case between a man and his wife. The wide word man is used in a narrower sense: here it means a husband. They answer Jesus' teaching on divorce by saying that, if this is so, it is better not to marry.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Genus",
+        "ref": "Matthew 19:10",
+        "words": "a man",
+        "means": "a husband: the wider word man used for one kind of man"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Synecdoche of the Genus, where words of a wider meaning are used in a narrower sense, as man is put for husband: the case of the man, that is, of a husband.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 19:10",
+          "at": "Synecdoche of the Genus, p. 621",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/621/mode/1up",
+          "quote": "“If the case of the man (i.e., a husband) be so with his wife,” etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-19-18-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 19:18-19",
+      "strength": "commonly held",
+      "short": "A few commandments stand for the whole law",
+      "about": "Asked which commandments to keep, Jesus names only duties toward others. A part is put for the whole: He means the whole law, and He may name these because they show most plainly whether a man's righteousness is true.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 19:18",
+        "words": "Do not murder, do not commit adultery, do not steal, do not bear false witness",
+        "means": "the whole law of God, of which these duties toward others are one part"
+      },
+      "evidence": "John Calvin says Christ, meaning to show that the whole law must be obeyed, names the second table only, choosing the commandments that prove true righteousness, and by a synecdoche takes a part for the whole. Albert Barnes says Jesus pointed him to these commandments as containing the substance of the whole.",
+      "limit": "Naming duties toward others does not set aside duties toward God, which are also part of the whole law.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 19:18",
+          "quote": "It is surprising that, though Christ intended to show that we are bound to obey the whole law, he should mention the second table only ... Let us know, therefore, that Christ selected those commandments in which is contained a proof of true righteousness; but by a synecdoche he takes a part for the whole.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 19:18-19",
+          "quote": "In reply to the inquiry of the young man, Jesus directed him to the sixth, seventh, eighth, ninth, and fifth Exo 20:12-16 , as containing the substance of the whole - as containing particularly what he intended to show him that he had not kept.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-20-1-parable",
       "kind": "figure",
       "form": "parable",
@@ -3784,6 +4552,38 @@
           "quote": "PARABLE OF THE LABORERS IN THE VINEYARD. ... The figure of a vineyard, to represent the rearing of souls for heaven ... and the care and pains which God takes in that whole matter, is familiar to every reader of the Bible. ... The \"laborers,\" as in Mat 9:38 , are first, the official servants of the Church, but after them and along with them all the servants of Christ",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "matthew-21-7-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 21:7",
+      "refs": [
+        "Mark 11:7",
+        "Luke 19:35",
+        "John 12:14"
+      ],
+      "strength": "some interpreters",
+      "short": "“Jesus sat on them”: can be read as two for one",
+      "about": "Matthew tells of both the donkey and the colt and says Jesus sat on them. This can be read as two named where one is meant: the other Gospels tell only of the colt He rode, and such ways of speaking are frequent in Scripture.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 21:7",
+        "words": "Jesus sat on them",
+        "means": "Jesus sat on the colt, the one of the two that He rode"
+      },
+      "evidence": "John Calvin, in his remark from Matthew 21:2, says Matthew appears to say He rode on both, but since synecdoche is frequent in Scripture he may name two instead of one; the other Gospels show plainly that only the colt was used.",
+      "limit": "The words could also mean that Jesus sat on the cloaks laid on the animals; then there would be no figure here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 21:7",
+          "quote": "And indeed Matthew appears to say that he rode on both of them; but as instances of Synecdoche occur frequently in Scripture, we need not wonder if he mentions two instead of one. From the other Evangelists it appears manifestly that the colt only was used by Christ",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
         }
       ]
     },
@@ -4743,6 +5543,39 @@
       ]
     },
     {
+      "id": "matthew-25-35-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 25:35-36",
+      "strength": "commonly held",
+      "short": "Six kind deeds stand for every work of love",
+      "about": "The King names six deeds: feeding, giving drink, taking in the stranger, clothing, caring for the sick, visiting prisoners. They are examples, put for the whole: every duty of love, and perhaps every act of sincere obedience. People too poor to do these deeds may still be on His right hand.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 25:35",
+        "words": "For I was hungry and you gave Me something to eat",
+        "means": "every duty of love, of which these six deeds are examples"
+      },
+      "evidence": "John Calvin says Christ does not list all of a holy life but refers by way of example to some duties of charity, and so commends by synecdoche all the duties of charity. Matthew Henry says one instance of sincere obedience is put for all the rest; many on the right hand were never able to feed or clothe others.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 25:35",
+          "quote": "Christ does not here specify every thing that belongs to a pious and holy life, but only, by way of example, refers to some of the duties of charity, by which we give evidence that we fear God. ... as if it were not obvious, even to children, that he commends, by means of a synacdoche, all the duties of charity.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "henry",
+          "on": "Matthew 25:31-46",
+          "quote": "Now the good works here mentioned are such as we commonly call works of charity to the poor: not but that many will be found on the right hand who never were in a capacity to feed the hungry, or clothe the naked, but were themselves fed and clothed by the charity of others; but one instance of sincere obedience is put for all the rest",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "matthew-26-17-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -4814,6 +5647,177 @@
           "on": "Matthew 26:26",
           "quote": "This is my body - This represents my body. This broken bread shows the manner in which my body will be broken; or this will serve to recall my dying sufferings to your remembrance.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-27-4-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 27:4",
+      "strength": "widely agreed",
+      "short": "“Innocent blood”: the innocent man, Jesus",
+      "about": "Judas says he has sinned by betraying innocent blood. Blood, a part of a man, is put for the man himself: he has handed an innocent man over to death. His own words bear witness that Jesus was innocent.",
+      "figure": {
+        "name": "Synecdoche",
+        "part": "of the Part",
+        "ref": "Matthew 27:4",
+        "words": "innocent blood",
+        "means": "an innocent man, Jesus, whom Judas handed over to death"
+      },
+      "original": {
+        "note": "In Matthew's Greek the words are haima athoon, innocent blood. This may follow a Hebrew way of speaking.",
+        "strong": [
+          "G0129",
+          "G0121"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Synecdoche of the Part, where blood is put for man: the innocent man. Albert Barnes says blood is put here for life, or for the man, and that the confession is a proof that Jesus was innocent. Adam Clarke calls the words a Hebraism for an innocent man.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 27:4",
+          "at": "Synecdoche of the Part, p. 644",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/644/mode/1up",
+          "quote": "“I have sinned in that I have betrayed the innocent blood”: i.e., the innocent man.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 27:4",
+          "quote": "In that I have betrayed the innocent blood - That is, in betraying an innocent being to death. Blood is put here for \"life,\" or for the \"man.\" The meaning is, that he knew and felt that Jesus was innocent. This confession is a remarkable proof that Jesus was innocent.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 27:4",
+          "quote": "Innocent blood - Αιμα αθωον, a Hebraism, for an innocent man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-27-25-metonymy",
+      "kind": "figure",
+      "form": "metonymy",
+      "ref": "Matthew 27:25",
+      "strength": "widely agreed",
+      "short": "“His blood”: the guilt of shedding it",
+      "about": "The people cry out that His blood be on them and on their children. His blood is put for the guilt of shedding it: they take on themselves, and on their children after them, the blame and the punishment for His death.",
+      "figure": {
+        "name": "Metonymy",
+        "part": "of the Effect",
+        "ref": "Matthew 27:25",
+        "words": "His blood",
+        "means": "the guilt of shedding His blood, and the punishment due for it"
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) explains His blood as the guilt of His blood-shedding, by Metonymy of the effect. Albert Barnes reads it as the guilt of putting Him to death, which they will answer for. Adam Clarke reads it as the punishment due to such a crime, visited on them and their children.",
+      "checked": "2026-12-18",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Matthew 27:25",
+          "at": "Synecdoche of the Part, p. 646",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/646/mode/1up",
+          "quote": "“His blood (i.e., the guilt of his blood-shedding, by Metonymy of the effect) be on us, and on our children.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "barnes",
+          "on": "Matthew 27:25",
+          "quote": "His blood be on us ... - That is, let the guilt of putting him to death, if there be any, be on us and our children. We will be answerable for it, and will consent to bear the punishment for it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 27:25",
+          "quote": "His blood be on us and on our children - If this man be innocent, and we put him to death as a guilty person, may the punishment due to such a crime be visited upon us, and upon our children after us!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-27-44-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 27:44",
+      "refs": [
+        "Luke 23:39-40"
+      ],
+      "strength": "widely agreed",
+      "short": "“The robbers”: what one of them did",
+      "about": "Matthew says even the robbers crucified with Him berated Him. Luke tells that one heaped abuse on Him and the other rebuked him. The plural can be read as put for one. This may be meant to show that Jesus was reproached on every side, even by a dying robber.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 27:44",
+        "words": "the robbers",
+        "means": "one of the two robbers, since Luke tells that the other rebuked him"
+      },
+      "evidence": "John Calvin says Matthew and Mark, by synecdoche, give to the robbers what only one of them did, as Luke shows. Adam Clarke reads it as one of the robbers, since one was a penitent. Augustine, in the Catena Aurea of Thomas Aquinas, says we may suppose that Matthew used the plural for the singular, a common form of speech.",
+      "limit": "Others hold that both robbers mocked Him at first and that one later repented, so that the plural stands as it is.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 27:44",
+          "quote": "Matthew and Mark, by synecdoche, attribute to the robbers what was done only by one of them, as is evident from Luke And this mode of expression ought not to be accounted harsh; for the two Evangelists had no other design than to show that Christ was attacked on every hand by the reproaches of all men, so that even the robbers, who were fast dying, did not spare him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "clarke",
+          "on": "Matthew 27:44",
+          "quote": "The thieves also - cast the same in his teeth - That is, one of the robbers; for one, we find, was a penitent, Luk 23:39 , Luk 23:40 . See this form of expression accounted for, on Mat 26:8 (note).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "source": "catena-aurea",
+          "work": "catena-aurea",
+          "on": "Matthew 27:39-44",
+          "at": "Augustine, Harmony of the Gospels iii. 16",
+          "url": "https://www.ecatholic2000.com/catena/untitled-34.shtml",
+          "quote": "But we may suppose that Matthew, shortly alluding to the circumstance, has used the plural for the singular ... when he says merely, The thieves, without adding ‘both,’ we must consider it as that common form of speech in which the singular is signified by the plural.",
+          "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "matthew-28-2-synecdoche",
+      "kind": "figure",
+      "form": "synecdoche",
+      "ref": "Matthew 28:2",
+      "refs": [
+        "Luke 24:4",
+        "John 20:12"
+      ],
+      "strength": "some interpreters",
+      "short": "“An angel”: one named for the two at the tomb",
+      "about": "Matthew tells of one angel at the tomb, while Luke and John tell of two. This can be read as a part put for the whole: the women's attention was chiefly on the angel who spoke to them, so Matthew gives his message and does not mention the second.",
+      "figure": {
+        "name": "Synecdoche",
+        "ref": "Matthew 28:2",
+        "words": "an angel of the Lord",
+        "means": "the two angels at the tomb, of whom Matthew names only the one who spoke to the women"
+      },
+      "evidence": "John Calvin (Commentary on a Harmony of the Evangelists) notes that Matthew and Mark mention one angel and Luke and John two, and settles it by a part put for the whole: there were two angels, and Matthew relates the message of the one the women attended to.",
+      "limit": "The figure lies in how the account is told, not in one word. It does not make Matthew wrong about the number.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Matthew 28:2",
+          "quote": "Matthew and Mark mention but one angel, while John and Luke speak of two. ... we know how frequently in Scripture instances occur of that figure of speech by which a part is taken for the whole. There were two angels, therefore, ... but as the attention of the women was chiefly directed to the angel who spoke, Matthew and Mark have satisfied themselves with relating his message.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
         }
       ]
