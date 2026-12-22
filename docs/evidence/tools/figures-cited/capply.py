@@ -40,7 +40,7 @@ for f in files:
 bad += [f'never read: {i}' for i in N if i not in seen]
 drop, changes, tally = set(), [], collections.Counter()
 recs = E['checked']
-def rec(nid, c): return [r for r in recs if r['note'] == nid and r['source'] == c['source'] and r['on'] == c['on'] and r['quote'] == c['quote']]
+def rec(nid, c): return [r for r in recs if r.get('note') == nid and r['source'] == c['source'] and r['on'] == c['on'] and r['quote'] == c['quote']]
 for nid, os_ in ops.items():
     n = N[nid]; c0 = n['cites']; new = [dict(c) for c in c0]; gone = set(); before = copy.deepcopy(n)
     if any(o['type'] == 'drop_note' for o in os_): drop.add(nid); changes.append({'note': nid, 'dropped': True, 'reason': why[nid]}); continue
@@ -92,7 +92,7 @@ for nid, os_ in ops.items():
         for k in ch: tally[f'field {k}'] += 1
         changes.append({'note': nid, 'reason': why[nid], 'fields': ch})
 for nid in drop:
-    recs[:] = [r for r in recs if r['note'] != nid]
+    recs[:] = [r for r in recs if r.get('note') != nid]
 for b in list(D['files']):
     D['files'][b] = [n for n in D['files'][b] if n['id'] not in drop]
     if not D['files'][b]: del D['files'][b]
