@@ -178,6 +178,9 @@ input:focus-visible {
   flex-direction: column;
   gap: 2px;
   padding: 8px;
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;
+  scrollbar-width: thin;
 }
 .sk-groups button {
   display: flex;
@@ -341,7 +344,7 @@ input:focus-visible {
     top: auto;
     right: 8px;
     left: 8px;
-    bottom: 34px;
+    bottom: 42px;
     flex-direction: row;
     overflow-x: auto;
     padding: 4px;
@@ -353,7 +356,7 @@ input:focus-visible {
   .sk-zoom {
     right: 8px;
     bottom: auto;
-    top: 128px;
+    top: 196px;
   }
   .sk-hint {
     bottom: 84px;
@@ -367,7 +370,7 @@ input:focus-visible {
   }
   .sk-card {
     left: 8px;
-    bottom: 34px;
+    bottom: 42px;
     width: calc(100vw - 16px);
     max-height: 42vh;
     z-index: 2;
@@ -501,4 +504,108 @@ input:focus-visible {
 }
 .sk-try .sk-link {
   padding: 0;
+}
+
+/* Tours and threads. */
+.sk-bar {
+  height: 2px;
+  margin: 0 0 10px;
+  background: var(--sk-line);
+}
+.sk-bar i {
+  display: block;
+  height: 100%;
+  background: var(--sk-gold);
+  transition: width 0.5s;
+}
+.sk-tour .sk-kind {
+  margin-right: 34px;
+  color: #ffd27a;
+}
+.sk-steps {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sk-steps button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.sk-next {
+  border-color: var(--sk-gold);
+}
+.sk-steps .sk-link {
+  margin-left: auto;
+}
+.sk-follow {
+  margin: 0 0 10px;
+  border-color: var(--sk-gold);
+  font-size: 14px;
+}
+.sk-pairs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  color: var(--sk-muted);
+}
+.sk-pairs li {
+  padding: 3px 0;
+}
+.sk-pairs .sk-link {
+  padding: 0;
+}
+.sk-groups > * {
+  flex: none;
+}
+@media (max-width: 640px) {
+  .sk-groups {
+    max-height: none;
+    overflow-y: hidden;
+  }
+  .sk-gh {
+    align-self: center;
+    white-space: nowrap;
+    margin: 0 4px 0 10px;
+  }
+}
+@media (max-width: 640px), (hover: none) {
+  .sk-keys {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sk-bar i {
+    transition: none;
+  }
+}
+
+/* The sky's pale colours, deep enough to read on the light cards. */
+:root[data-theme='light'] .sk-dot,
+:root[data-theme='light'] .sk-groups i {
+  filter: brightness(0.72) saturate(1.5);
+}
+:root[data-theme='light'] .sk-kind {
+  filter: brightness(0.48) saturate(1.4);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .sk-dot,
+  :root:not([data-theme]) .sk-groups i {
+    filter: brightness(0.72) saturate(1.5);
+  }
+  :root:not([data-theme]) .sk-kind {
+    filter: brightness(0.48) saturate(1.4);
+  }
+}
+
+/* The Hebrew, Aramaic and Greek behind a noun. */
+.sk-words {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.sk-words [lang] {
+  font-family: 'Literata', Georgia, serif;
+  font-size: 17px;
 }
