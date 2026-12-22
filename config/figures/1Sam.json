@@ -882,6 +882,49 @@
       ]
     },
     {
+      "id": "1-samuel-6-15-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Samuel 6:15",
+      "strength": "commonly held",
+      "short": "The ark may already have been taken down",
+      "about": "The cart is chopped up and the cows are offered (1 Samuel 6:14), and only then do we read that the Levites took down the ark. This can be read as a detail filled in afterward: the Levites had taken the ark down before the offering was made. The account is true, but it is told in another order.",
+      "refs": [
+        "1 Samuel 6:14"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Samuel 6:15",
+        "words": "took down the ark",
+        "means": "can be read as “had taken down”: an earlier act, filled in after the offering of the cart and the cows"
+      },
+      "original": {
+        "note": "In Hebrew the verb is horidu, “brought down”. One reading takes it here as “had brought down”, of something already done.",
+        "strong": [
+          "H3381"
+        ]
+      },
+      "evidence": "Matthew Poole gives “had taken down” as another rendering: though mentioned after, this was done before the sacrifices were offered. C. F. Keil (Keil and Delitzsch) says the verse contains a supplementary remark, and that its Hebrew verb horidu is therefore to be translated as a pluperfect, that is, as “had taken down”.",
+      "limit": "The verse does not itself say when the ark was taken down. The order in time is worked out from the story.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 6:15",
+          "quote": "Sa1 6:15 contains a supplementary remark, therefore הורידוּ is to be translated as a pluperfect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 6:15",
+          "quote": "And the Levites took down, or, for the Levites had taken down; for this, though mentioned after, was done before the sacrifices were offered.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/6.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-6-20-exclamation",
       "kind": "figure",
       "form": "exclamation",
@@ -1411,6 +1454,60 @@
           "on": "1 Samuel 12:7",
           "quote": "Having obtained an honourable testimony from them as to his own conduct, he would not dismiss them till he had represented to them the great benefits which they had received from God, and their ingratitude to him.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-12-12-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Samuel 12:12",
+      "strength": "widely agreed",
+      "short": "The danger behind Israel's request for a king",
+      "about": "When the elders asked for a king, they spoke of Samuel's age and his sons (1 Samuel 8:5). Here Samuel adds what that account did not tell: they had seen Nahash the Ammonite king moving against them. The two accounts fit together, and this one shows the danger that lay behind their request.",
+      "refs": [
+        "1 Samuel 8:4-5",
+        "1 Samuel 11:1"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Samuel 12:12",
+        "words": "Nahash king of the Ammonites was moving against you",
+        "means": "a detail the earlier account leaves out: the threat from Nahash that led the people to ask for a king"
+      },
+      "evidence": "E. W. Bullinger, under Hysteresis: a prior event is recorded here that the earlier narration does not mention. Joseph Benson: Nahash made war on them before he came to Jabesh-gilead, and from that they took occasion to demand a king. Matthew Henry: this was the immediate occasion of their desiring a king. C. F. Keil (Keil and Delitzsch): this verse shows Nahash invaded before Saul's election.",
+      "limit": "Another reading takes this as a second, more urgent demand, made after the first one in 1 Samuel 8:5.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 12:12",
+          "at": "Hysteresis; or, Subsequent Narration, p. 709",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/709/mode/1up",
+          "quote": "A prior event is here recorded, not mentioned in the earlier narration.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Samuel 12:12",
+          "quote": "From this it appears that Nahash had levied war against them some time before he came against Jabesh-gilead, as mentioned in the foregoing chapter; and that they took occasion from thence to demand a king, as being fearful and impatient of staying till God should raise them up a deliverer",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 12:12",
+          "quote": "Now it appears that this was the immediate occasion of their desiring a king: Nahash threatened them; they desired Samuel to nominate a general; he told them that God was commander-in-chief in all their wars and they needed no other",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 11:1",
+          "quote": "The time of this campaign is not mentioned in the Hebrew text. But it is very evident from Sa1 12:12 , where the Israelites are said to have desired a king, when they saw that Nahash had come against them, that Nahash had invaded Gilead before the election of Saul as king.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2112,6 +2209,54 @@
       ]
     },
     {
+      "id": "1-samuel-16-21-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Samuel 16:21",
+      "strength": "widely agreed",
+      "short": "David's post with Saul may be told ahead of its time",
+      "about": "Here Saul grows fond of David and makes him his armor-bearer, and only then comes the fight with Goliath. This can be read as told ahead of its time: the writer follows David's harp playing through to what came of it, then goes back to Goliath. The account is true, but it is told in another order.",
+      "refs": [
+        "1 Samuel 17:50",
+        "1 Samuel 17:55-58",
+        "1 Samuel 18:2"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Samuel 16:21",
+        "words": "David became his armor-bearer",
+        "means": "David's post with King Saul, which can be read as told early: it came after he had killed Goliath"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes): the words tell what David's first visit led to and are placed here for that, but came to pass only after his victory over Goliath. H. D. M. Spence (Ellicott), on 18:1: the mention of the post in chapter 16 considerably anticipated the course of events. E. W. Bullinger, under Hysterologia: 16:14-23 is a later fact brought forward, which really follows 18:9.",
+      "limit": "How much is told early is read in different ways: only David's post with Saul, or the whole account from verse 14 on, set after 18:9. The chapters can also be read in the order they stand, with David going home for a time before he meets Goliath.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Samuel 16:21",
+          "quote": "The words here are the ultimate sequence of David's first visit to Saul, and of his skill in music, and are therefore placed here; but they did not really come to pass until after David's victory over Goliath",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Samuel 18:1",
+          "quote": "the affection of Saul for David was mentioned, where also the appointing of the young shepherd to a post about the king’s person is recorded. But this mention in 1Samuel 16 considerably anticipated the course of events. ... passed over, so to speak, the story of several years, in the course of which took place the single combat of David with the Philistine giant",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 16:14-23",
+          "at": "Hysterologia; or, the First, Last, p. 706",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/706/mode/1up",
+          "quote": "Here, four events in the history of Saul and David are transposed, by Hysterologia ... Then, in order to contrast the Spirit of the Lord departing from Saul, a later fact is brought forward here (chap. 16:14-23), which, in the history, really follows chap. 18:9.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-17-14-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -2294,6 +2439,43 @@
       ]
     },
     {
+      "id": "1-samuel-18-5-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Samuel 18:5-6",
+      "strength": "commonly held",
+      "short": "The story may step back to the troops' homecoming",
+      "about": "Verse 5 sums up David's success and tells how Saul set him over the men of war. Verse 6 then tells of the troops coming home. This can be read as a step back in time: David's service went on long after that day, and on one reading he was given his post only after the women had sung.",
+      "refs": [
+        "1 Samuel 18:7"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Samuel 18:6",
+        "words": "As the troops were returning home",
+        "means": "can be read as a step back to the homecoming, which came before much of what verse 5 sums up"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch): not all here is set in order of time; David's going out, told in verse 5, reached far beyond this war, and went on while Saul looked at him with jealous eyes; verse 6 then gives the other side. Matthew Poole: the women's song, though placed afterwards, was sung before David's advancement.",
+      "limit": "The homecoming can also be taken as the end of a later campaign, and then the two verses simply run in order.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 18:5-6",
+          "quote": "Thus far the events described in the two sections are arranged in their chronological order; but for all the rest the facts are arranged antithetically ... David's going out whithersoever Saul sent him ( Sa1 18:5 ) ... reached far beyond this war, and continued even while Saul was looking upon him with jealous eyes. ... He then proceeds in Sa1 18:6 to give the other side",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "1 Samuel 18:6",
+          "quote": "this song, though placed afterwards, was sung before David’s advancement",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/1_samuel/18.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-samuel-18-10-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -2365,6 +2547,56 @@
           "source": "keil-delitzsch",
           "on": "1 Samuel 19:15-17",
           "quote": "\"Behold, teraphim were (laid) in the bed.\" The verb can be naturally supplied from Sa1 19:13 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-20-3-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "1 Samuel 20:3",
+      "strength": "widely agreed",
+      "short": "David swears that his life is in danger",
+      "about": "Jonathan cannot believe that his father means to kill David (1 Samuel 20:2). So David answers with an oath: by the living God, and by Jonathan's own life, he is one step from death. The oath confirms what he says, because the matter is grave and his friend doubts it.",
+      "refs": [
+        "1 Samuel 20:2"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "1 Samuel 20:3",
+        "words": "As surely as the LORD lives and as you yourself live",
+        "means": "an oath by the living God that David's danger is real"
+      },
+      "evidence": "Joseph Benson: the matter being of great moment, and Jonathan doubting it, David confirms his word with an oath. Matthew Henry: David gives him the assurance of an oath about his own danger. Lord Arthur Hervey (Barnes' Notes): he met Jonathan's denial by repeating his statement and confirming it with an oath. C. F. Keil (Keil and Delitzsch): he replied with an oath, as surely as Jehovah lives.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Samuel 20:3",
+          "quote": "The matter being of great moment, and Jonathan doubting the truth of it, he confirms his word with an oath, which follows in the end of the verse.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Samuel 20:3",
+          "quote": "David therefore gives him the assurance of an oath concerning his own danger, swears the peace upon Saul, that he was in fear of his life by him: \"As the Lord liveth, than which nothing more sure in itself, and as thy soul liveth, than which nothing more certain to thee, whatever thou thinkest, there is but a step between me and death,\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "1 Samuel 20:3",
+          "quote": "He met Jonathan's denial by repeating his statement and confirming it with an oath.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 20:3",
+          "quote": "He replied with an oath (\"he sware again,\" i.e., a second time) ... But truly, as surely as Jehovah liveth, and thy soul liveth, there is hardly a step (lit. about a step) between me and death.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -2533,6 +2765,52 @@
           "source": "keil-delitzsch",
           "on": "1 Samuel 20:30-31",
           "quote": "\"Now send and fetch him to me, for he is a child of death,\" i.e., he has deserved to die, and shall be put to death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-22-10-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Samuel 22:10",
+      "strength": "widely agreed",
+      "short": "Doeg adds a detail that chapter 21 did not tell",
+      "about": "Doeg tells Saul that Ahimelech inquired of the LORD for David. Chapter 21 tells of David's visit to Nob, and of the bread and the sword he was given, but says nothing of this. So it can be read as a further detail of that visit, told only when the matter comes before Saul.",
+      "refs": [
+        "1 Samuel 21:1-9"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Samuel 22:10",
+        "words": "inquired of the LORD for him",
+        "means": "a detail of David's visit to Nob that chapter 21 does not tell"
+      },
+      "evidence": "E. W. Bullinger lists 1 Samuel 22:9-16 under Hysteresis, or Subsequent Narration: supplementary details not recorded in chapter 21. C. F. Keil says chapter 21 makes no reference to Ahimelech's inquiring of God, though it certainly took place, as Ahimelech does not disclaim it. Adam Clarke says this circumstance is not related in the history, but is probably true.",
+      "limit": "Doeg speaks here as Ahimelech's accuser, and some hold that this part of his charge was not true.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "1 Samuel 22:9-16",
+          "at": "Hysteresis; or, Subsequent Narration, p. 709",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/709/mode/1up",
+          "quote": "Certain supplementary details are given here which are not recorded in the account as narrated in chap. 21:1-9.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Samuel 22:9-10",
+          "quote": "Ahimelech had inquired of God for David, and given him food as well as Goliath's sword. For the fact itself, see Sa1 21:1-10 , where there is no reference indeed to his inquiring of God; though it certainly took place, as Ahimelech ( Sa1 22:15 ) does not disclaim it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Samuel 22:10",
+          "quote": "And he inquired of the Lord for him - This circumstance is not related in history; but it is probably true, as David would most naturally wish to know where to direct his steps in this very important crisis.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }

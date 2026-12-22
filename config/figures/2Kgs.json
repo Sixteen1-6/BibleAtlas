@@ -1,6 +1,37 @@
 {
   "notes": [
     {
+      "id": "2-kings-2-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 2:1",
+      "strength": "some interpreters",
+      "short": "Elijah taken up, perhaps told ahead of its time",
+      "about": "The chapter tells the last scene of Elijah's life, when the LORD took him up to heaven. It can be read as set here ahead of its place in time: in 2 Chronicles 21:12 a letter from Elijah comes to Jehoram of Judah, who succeeded his father in the fifth year of Joram of Israel (2 Kings 8:16).",
+      "refs": [
+        "2 Chronicles 21:12",
+        "2 Kings 8:16"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 2:1",
+        "words": "took Elijah up to heaven",
+        "means": "the last scene of Elijah's life, told here though it may have come several years later"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the events of the chapter are told out of their chronological order: Elijah was taken up after Jehoram became king in Judah, and the writer thought it best to put the final scene of his life here, though it came several years later.",
+      "limit": "Scripture does not give the year. The chapter can also be read as standing in its order in time, with the letter written before Elijah was taken up.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 2:1",
+          "quote": "The events of this chapter are related out of their chronological order. Elijah's translation did not take place until after the accession of Jehoram in Judah Ch2 21:12 ... The writer of Kings ... thought it best to insert at this point the final scene of Elijah's life, though it did not occur until several years later.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-2-9-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -1101,6 +1132,50 @@
       ]
     },
     {
+      "id": "2-kings-8-1-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 8:1-6",
+      "strength": "widely agreed",
+      "short": "The king's talk with Gehazi, perhaps told late",
+      "about": "The woman whose son Elisha restored to life asks for her land while the king is talking with Gehazi. But Gehazi became a leper when Naaman was healed (5:27). So these events can be read as coming before Naaman's healing, though they are told three chapters after it.",
+      "refs": [
+        "2 Kings 5:27"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 8:4",
+        "words": "the king had been speaking to Gehazi",
+        "means": "a talk that can be read as coming before Naaman's healing, though it is told after it"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the famine and the king's talk with Gehazi must have come before the events of 2 Kings 5, for a king would not talk so with a leper. C. F. Keil (Keil and Delitzsch) says this took place before Naaman was cured, since Gehazi was not yet a leper. C. J. Ball (Ellicott's Commentary) puts it before Naaman's healing for the same reason.",
+      "limit": "The text gives no dates. The king's talk with Gehazi can also be read as coming where it is told, after Naaman's healing.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "2 Kings 8:1",
+          "quote": "The famine here recorded, and the conversation of the monarch with Gehazi, must have been anterior to the events related in 2 Kings 5 since we may be sure that a king of Israel would not have entered into familiar conversation with a confirmed leper. ... did not always arrange them chronologically.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 8:1",
+          "quote": "The seven years' famine occurred in the middle of Joram's reign, and the event related here took place before the curing of Naaman the Syrian (2 Kings 5), as is evident from the fact that Gehazi talked with the king ( Kg2 8:4 ), and therefore had not yet been punished with leprosy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 8:1",
+          "quote": "It was after the raising of the Shunammite’s son ( 2Ki 8:1 ), and before the healing of Naaman the Syrian, inasmuch as the king still talks with Gehazi ( 2Ki 8:5 ).",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2-kings-8-10-irony",
       "kind": "figure",
       "form": "irony",
@@ -1497,6 +1572,36 @@
           "on": "2 Kings 11:15",
           "quote": "Jehoiada then commanded the captains ... to lead out Athaliah between the ranks, and to slay every one who followed her, i.e., who took her part (המת, inf. abs. instead of imperative)",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-11-18-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 11:18",
+      "strength": "some interpreters",
+      "short": "Temple guards, perhaps told ahead of their time",
+      "about": "The people tear down the temple of Baal, and the verse adds that Jehoiada posted guards for the house of the LORD. This may have been done some time afterwards, as a result of the reform. The verse would then finish its subject first, before the king is brought to the palace (11:19).",
+      "refs": [
+        "2 Kings 11:19"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 11:18",
+        "words": "posted guards for the house of the LORD",
+        "means": "a step that may have been taken some time later, told here to finish the subject"
+      },
+      "evidence": "C. J. Ball (Ellicott's Commentary) says this sentence tells what was done some time afterwards, in consequence of the reformation, and so finishes the subject in hand at the expense of the strict order of time.",
+      "limit": "The verse gives no time. The guards can also be read as posted at once, before the king went to the palace.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "2 Kings 11:18",
+          "quote": "And the priest appointed officers over the house of the Lord. ... (The sentence tells us what was done some time afterwards, in consequence of the reformation; thus finishing the subject in hand at the expense of the strict order of time.)",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2698,6 +2803,57 @@
           "quote": "“In those days ( i.e. , the days of Sennacherib’s invasion) Hezekiah was sick unto death, and the prophet Isaiah came unto him.”",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2-kings-20-7-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "2 Kings 20:7",
+      "strength": "widely agreed",
+      "short": "Hezekiah's recovery, told before the sign",
+      "about": "The verse says at once that the figs were applied and that Hezekiah recovered. The next verses go back in time: before he was well, he had asked for a sign, and the LORD brought the shadow back ten steps (20:8-11). So the recovery is told first, and the sign that came before it is told after it.",
+      "refs": [
+        "2 Kings 20:8-11"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "2 Kings 20:7",
+        "words": "Hezekiah recovered",
+        "means": "his healing, told here ahead of the sign of the shadow, which came before it"
+      },
+      "evidence": "Matthew Poole says Hezekiah plainly asked for the sign before his recovery, though the recovery is mentioned first. C. F. Keil (Keil and Delitzsch) says what this verse tells follows 20:11 in the order of time, in all probability. George Rawlinson (Barnes' Notes) says he asked before the actual recovery. C. J. Ball (Ellicott's Commentary) says the result is mentioned here by anticipation.",
+      "limit": "Whether the figs were also applied only after the sign is less certain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "2 Kings 20:8",
+          "quote": "for it is evident this was said before his recovery, though his recovery be mentioned before it; such transpositions being frequent in Scripture",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/2_kings/20.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "2 Kings 20:7",
+          "quote": "In the order of time the contents of Kg2 20:7 follow Kg2 20:11 , since the prophet in all probability first of all disclosed the divine promise to the king, and then gave him the sign, and after that appointed the remedy and had it applied.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "2 Kings 20:8",
+          "quote": "Previous to the actual recovery, Hezekiah, who at first may have felt himself no better, asked for a \"sign\" that he would indeed be restored to health.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "2 Kings 20:7",
+          "quote": "And he recovered. — Heb., lived. The result is mentioned here by natural anticipation.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

@@ -118,6 +118,50 @@
       ]
     },
     {
+      "id": "1-kings-1-29-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "1 Kings 1:29",
+      "strength": "widely agreed",
+      "short": "David swears by the LORD who redeemed his life",
+      "about": "David swears by the living LORD that he will do that very day what he promised Bathsheba: her son Solomon will reign after him. To the usual words of the oath he adds his thanks that the LORD has redeemed his life from all distress, as he did in an earlier oath (2 Samuel 4:9).",
+      "refs": [
+        "1 Kings 1:30",
+        "2 Samuel 4:9"
+      ],
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "1 Kings 1:29",
+        "words": "As surely as the LORD lives",
+        "means": "an oath by the living LORD, confirming David's promise that Solomon will be king"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) calls the words the most common form of oath in Israel, to which David adds a clause of thankfulness. Alfred Barry (Ellicott's Commentary) calls them a characteristic adjuration of David, found also in 2 Samuel 4:9. Matthew Henry says David ratifies his former oath with another, and that it carries a grateful acknowledgment of God's goodness to him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 1:29",
+          "quote": "\"As the Lord liveth\" was the most common form of oath among the Israelites (e. g. Jdg 8:19 ; Sa1 14:39 ; Sa1 19:6 ). It was unique to David to attach a further clause to this oath - a clause of thankfulness for some special mercy Sa1 25:34 , or for God's constant protection of him (here and in Sa2 4:9 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 1:29",
+          "quote": "As the Lord liveth, that hath redeemed my soul. — A characteristic adjuration of David, found also in 2Sa 4:9 ; but now peculiarly appropriate in the old man, who was so near the haven of rest, after all the storms of life.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Kings 1:11-31",
+          "quote": "He repeats his former promise and oath ... He ratifies it with another, because the occasion called for it: As the Lord liveth, that hath redeemed my soul out of all distress, even so will I certainly do this day, without dispute, without delay. ... it carries in it a grateful acknowledgment of the goodness of God to him",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-1-33-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -1110,6 +1154,43 @@
       "limit": "The words can also be taken simply as telling how the finished walls looked. The New Testament likens believers to living stones (1 Peter 2:5), but it does not itself link them to these walls."
     },
     {
+      "id": "1-kings-7-13-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Kings 7:13",
+      "strength": "some interpreters",
+      "short": "Huram's coming, perhaps told after its time",
+      "about": "After telling how the temple and the palace were built, the account turns to Huram, the craftsman from Tyre. This can be read as an added remark on something already done: Solomon had asked the king of Tyre for such a man before the building began (2 Chronicles 2:7, 13).",
+      "refs": [
+        "2 Chronicles 2:7",
+        "2 Chronicles 2:13"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Kings 7:13",
+        "words": "sent to bring Huram from Tyre",
+        "means": "something that can be read as already done: Solomon had sent for Huram to make the temple vessels"
+      },
+      "original": {
+        "note": "In Hebrew the verb is shalach, “to send”. Its form here can be rendered “had sent”.",
+        "strong": [
+          "H7971"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the verse a supplementary remark whose verb must be read as “had sent”: Solomon had already fetched Huram. He says the king of Tyre had sent the workman at Solomon's request, to make the temple vessels.",
+      "limit": "The verse itself gives no date; the earlier time is gathered from Solomon's letter in 2 Chronicles 2.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 7:13",
+          "quote": "To make these vessels king Hiram had sent to Solomon, at his request ( Ch2 2:6 ), a workman named Hiram of Tyre. Kg1 7:13 contains a supplementary remark, in which ויּשׁלח must be rendered in the pluperfect (compare the remarks on Gen 2:19 ). King Solomon had sent and fetched Hiram from Tyre.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-7-47-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -1824,6 +1905,52 @@
           "on": "1 Kings 11:9-13",
           "quote": "I will tear the kingdom from thee and give it to thy servant ... In this double limitation of the threatened forfeiture of the kingdom there is clearly manifested the goodness of God",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-11-14-first-last",
+      "kind": "figure",
+      "form": "first-last",
+      "ref": "1 Kings 11:14",
+      "strength": "widely agreed",
+      "short": "Early enemies of Solomon, told late in his story",
+      "about": "Hadad is named here, after Solomon turned to other gods. But his hostility, and Rezon's (11:23), began early in the reign: Hadad asked to go home when he heard that David was dead (11:21). These troubles are kept for this place and set beside the judgment just announced to Solomon.",
+      "refs": [
+        "1 Kings 11:21",
+        "1 Kings 11:23",
+        "1 Kings 11:25"
+      ],
+      "figure": {
+        "name": "Hysterologia",
+        "ref": "1 Kings 11:14",
+        "words": "raised up against Solomon an adversary",
+        "means": "trouble that began early in Solomon's reign, told here beside the judgment on his idolatry"
+      },
+      "evidence": "George Rawlinson (Barnes' Notes) says the writer reserved these troubles for this place, out of order in time: they belong to the early years. C. F. Keil (Keil and Delitzsch) says Hadad and Rezon rose before Solomon's idolatry but are joined here to its punishment. Alfred Barry (Ellicott's Commentary) dates them, at least in part, to the early years and links them to the prophecy before them.",
+      "limit": "The trouble did not end early: Rezon was an enemy “throughout the days of Solomon” (11:25), and it may have been felt most late in the reign.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "1 Kings 11:14",
+          "quote": "The writer has reserved for this place the various troubles of Solomon's reign, not allowing them to interrupt his previous narrative. He has, consequently, not followed chronological order. Hadad's Kg1 11:23 and Rezon's opposition belong to the early years of Solomon's reign.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 11:14",
+          "quote": "The rising up of Hadad and Rezon took place even before the commencement of Solomon's idolatry, but it is brought by יהוה ויּקם ( Kg1 11:14 ) into logical connection with the punishment with which he is threatened in consequence of that idolatry",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "1 Kings 11:14-25",
+          "quote": "The events recorded in this section belong, at least in part, to the early years of the reign of Solomon ... They are, no doubt, referred to in this place in connection with the prophecy just recorded",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2921,6 +3048,44 @@
       ]
     },
     {
+      "id": "1-kings-20-34-subsequent-narration",
+      "kind": "figure",
+      "form": "subsequent-narration",
+      "ref": "1 Kings 20:34",
+      "strength": "commonly held",
+      "short": "An old loss to Aram, perhaps first told here",
+      "about": "Ben-hadad offers to return cities his father took from Ahab's father. Ahab's father was Omri, but the account of Omri's reign (16:23-28) tells of no war with Aram. The offer can be read as the only record of one: Omri lost cities, and Aram set up markets in Samaria, his new capital.",
+      "refs": [
+        "1 Kings 16:23-28",
+        "1 Kings 15:20"
+      ],
+      "figure": {
+        "name": "Hysteresis, or subsequent narration",
+        "ref": "1 Kings 20:34",
+        "words": "the cities my father took from your father",
+        "means": "cities that Omri may have lost in a war with Aram that is not recorded elsewhere"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the roads made in Samaria point to a war between Omri and the first Ben-hadad, after Samaria became the capital, of which no account has been preserved. Joseph Benson prefers Omri to Baasha: in his time the Syrian king probably invaded Israel and took more cities, though this is not recorded elsewhere in Scripture.",
+      "limit": "“Father” can also mean an earlier king. Then the cities would be those lost in Baasha's time, which 15:20 does record.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 20:34",
+          "quote": "There is no account of any war between Omri and Benhadad I ... the statement that Benhadad had made himself roads in Samaria. This points to a war between Omri and Benhadad, after the building of Samaria into the capital of the kingdom, of which no account has been preserved.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "1 Kings 20:34",
+          "quote": "Either from Baasha, ( 1Ki 15:20 ,) whom he calls Ahab's father, because he was his predecessor in the government; or rather, from Omri, in whose time he probably made a successful invasion into the land of Israel, and took some more of the cities, and Aphek among the rest, though it be not elsewhere recorded in Scripture.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "1-kings-20-34-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -3157,6 +3322,39 @@
           "quote": "Zedekiah - made him horns of iron - This was in imitation of that sort of prophecy which instructed by significative actions. This was frequent among the prophets of the Lord.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-22-14-adjuration",
+      "kind": "figure",
+      "form": "adjuration",
+      "ref": "1 Kings 22:14",
+      "strength": "commonly held",
+      "short": "“As surely as the LORD lives”: Micaiah's oath",
+      "about": "The messenger has asked Micaiah to say what the other prophets say. He answers with a solemn oath by the living LORD that he will speak what the LORD tells him. The oath backs his promise, and can be read as saying that he will be faithful whether the king is pleased or not.",
+      "figure": {
+        "name": "Deasis, or adjuration",
+        "ref": "1 Kings 22:14",
+        "words": "As surely as the LORD lives",
+        "means": "a solemn oath that he will speak only what the LORD tells him"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Micaiah replied with a solemn oath that he would only speak what the LORD said to him. Matthew Henry says he backs his protestation with an oath that he will deliver God's message faithfully, whether it pleases or displeases his prince.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 22:13-14",
+          "quote": "The messenger who fetched Micah tried on the way to persuade him to prophesy success to the king as the other prophets had done; but Micah replied with a solemn oath, that he would only speak what Jehovah said to him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "1 Kings 22:1-14",
+          "quote": "Micaiah, who knows better things, protests, and backs his protestation with an oath, that he will deliver his message from God with all faithfulness, whether it be pleasing or displeasing to his prince",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

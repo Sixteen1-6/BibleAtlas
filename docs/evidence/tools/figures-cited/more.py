@@ -25,7 +25,7 @@ def find(url, quote, on):
         if hits: return hits
     return hits
 n = next(n for b, ns in D['files'].items() for n in ns if n['id'] == a[1]); c = n['cites'][int(a[2])]
-r = next(x for x in ev if x['note'] == a[1] and x['source'] == c['source'] and x['on'] == c['on'] and x['quote'] == c['quote'])
+r = next(x for x in ev if x.get('note') == a[1] and x['source'] == c['source'] and x['on'] == c['on'] and x['quote'] == c['quote'])
 if r['found_in'] not in MAP: sys.exit(f"no copy here; it was read on the web at {r['found_in']}")
 if len(a) > 4 and a[3] == 'check':
     h = find(r['found_in'], a[4], c['on']); print('VERBATIM' if h else 'NOT FOUND word for word', len(a[4]), 'characters')
