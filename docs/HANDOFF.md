@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 06:47 UTC, against `main` at `2707a67` (the merge of #219, cited hand-off 49), with #220, #221 and #222 (cited hand-off 50, cited hand-off 51 and definitions for 14 figures) open and this PR built on them. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 15:40 UTC, against `main` at `49e9ce7` (the merge of #224, a clear sky page and 67 stories), with no other PR open. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,10 +18,11 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the PR for a second writer for two frame notes (from layers-frames-second-writer), or a
-#   later merge: git log --oneline <that merge>..origin/main lists what came after; before it, the merges of #222
-#   (definitions for 14 figures, from layers-figure-definitions), #221 (cited hand-off 51, from layers-figures-h51)
-#   and #220 (cited hand-off 50, from layers-figures-h50), 2707a67 (the merge of #219, cited hand-off 49), dea227e
+#   expect the merge of the docs PR that wrote this (from claude/project-thread-nvo8rb), or a later merge:
+#   git log --oneline <that merge>..origin/main lists what came after; before it, 49e9ce7 (the merge of #224, a
+#   clear sky page and 67 stories), 97712f8 (#223, a second writer for two frame notes), 29539b9 (#222, definitions
+#   for 14 figures), d0ec157 (#221, cited hand-off 51), 0513444 (#220, cited hand-off 50), 2707a67 (#219, cited
+#   hand-off 49), dea227e
 #   (#218, cited hand-off 48), 40be549 (#217, cited hand-off 47), 33df1d6 (#216, cited hand-off 46), 948f1f1 (#215,
 #   cited hand-off 45), 39b50bd (#214, cited hand-off 44), 92eee3a (#213, cited hand-off 43), fe56bf3 (#212, cited
 #   hand-off 42), 47dba0f (#211, cited hand-off 41), ee6ede6 (#202, faster loading), 7aafc4e (#210, 14 last wordplay
@@ -48,12 +49,11 @@ git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
 #   words-26), then 4d2dc26 (#139, words-24), 97ecc7b (#138, people, places and themes on the side page) and a5a65d9
 #   (#136, words-20). Earlier merges are listed in docs/handoff/section-0-to-2026-12.md
 gh pr list --repo Sixteen1-6/BibleAtlas --state open
-#   expect none, or the docs PR that rewrites this section until it merges, or the Layers session's next "seen in
-#   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
-#   (layers-figures-hNN), each branched from the one before, or the side page's next PR
+#   expect none, or the docs PR that rewrites this section until it merges, or the iPhone app's first PR (from
+#   iphone-app); the figure work is finished, so no more layers-seen-NN or layers-figures-hNN PRs are due
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id that PR's Pages run prints (a local build of layers-frames-second-writer with
-#   layers-figure-definitions on 2707a67 gave "ca2dcddaf58d", "15808 checks passed"); before it, the ids the Pages
+#   expect "8c9c5321edcd" ("15811 checks passed"), which the Pages run of #224 (51084047821) printed; before it,
+#   "ca2dcddaf58d" ("15808 checks passed"), which the run of #223 (50995049810) printed; before it, the ids the Pages
 #   runs of #222, #221, #220, #219, #218, #217, #216, #215, #214, #213, #212, #211, #202, #210, #209, #208, #207,
 #   #206, #205, #204, #203, #201, #200, #199, #198, #197, #196, #195, #194, #193, #192, #191, #186, #190, #189,
 #   #188, #187, #185, #184, #183, #180, #179, #178, #177, #176, #175, #174, #173, #172, #171, #170, #169, #168,
@@ -85,7 +85,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (a second writer for two frame notes, `ca2dcddaf58d` by a local build of `layers-frames-second-writer` with `layers-figure-definitions` on `2707a67`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (#224, the 67 stories, `8c9c5321edcd`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -107,6 +107,10 @@ Terms used throughout:
 - **Ask** means "Ask the Bible".
 
 ## 0. State on 2026-12-22
+
+**What is left (as of 15:40 UTC).** All the figure work is merged (#223 was the last of it). Two jobs remain:
+- **The iPhone app** (branch `iphone-app`, no PR yet). Shubhanshu, 2026-12-22, wants it to hold every feature of the website in a phone-friendly way, in the website's own map colors, with an upright links map. It is tested in the simulator only; the test on his iPhone waits for him to sign in to Xcode, trust the phone and turn on Developer Mode.
+- **The website on phones, laid out like the app.** Shubhanshu, the same day: "do it after the apps is done". The website on a computer stays as it is, and he sees pictures before anything goes live.
 
 **A clear sky page, and 67 stories to fly (from `claude/project-thread-v8jkvh`, after #223).** Shubhanshu, 2026-12-22: "ib thin the right side is cltuuter ing it no? should it look cleaner and those settgisn of showw should be more hiidden nd is there more storeis to fly thoguh or no?" On /sky/ the long list at the right is now two buttons. "Stories" opens a panel with three kinds (Whole Bible, Lives, Journeys); "Show" holds the kinds of light and the parts of the Bible. Both start closed and close once a story or a star is chosen. The stories went from 11 to 67:
 - **The guided tours are fuller, and there is a sixth.** Shubhanshu on the Lamb: "ib thohgt there was more for the story no?" It has 34 verses (was 9), from Genesis 4:4 to Revelation 22:3; the other four have 25 to 34 (were 8 to 12). "The Day of Atonement and the scapegoat" is new, after "what about the scapegoat part". They are in `config/tours.json`, so the main site's guided tours have them too. A tour may now have 36 steps (was 16); the cross-reference rule is unchanged. Barabbas (Matthew 27:17-26), whom Shubhanshu asked about, passes that rule through Isaiah 53 and 1 Peter 3:18. No cross-reference joins the goats of Leviticus 16 to him, and nothing on the page says he is one of them.
