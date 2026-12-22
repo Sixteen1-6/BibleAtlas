@@ -1,15 +1,16 @@
 #!/bin/bash
 # sync_branch.sh "<commit subject>": copies the tools and run records from the scratch folder to this thread's branch
 # and pushes them. Scripts and records only: no reading packs, no drafts, no text of any work.
-set -e
+set -e; shopt -s nullglob
 E=$(cd "$(dirname "$0")" && pwd); S=$(cd "$E/../.." && pwd); R=/home/claude/bibleatlas; T=$R/tools/wordplay/every
 cd $R; test "$(git branch --show-current)" = claude/project-thread-1eyqzh
-for f in $T/*.py $T/*.js $T/*.sh; do b=$(basename $f); [ -f $E/$b ] && cp $E/$b $T/$b; done
+for f in $T/*.py $T/*.js $T/*.sh; do b=$(basename "$f"); [ -f "$E/$b" ] && cp "$E/$b" "$T/$b" || true; done
 cp $E/sample.py $E/sync_branch.sh $T/
+for f in cq.py vw.py figname.py fig/poetrycheck.py fig/figcheck.py; do [ -f $R/tools/wordplay/$f ] && cp $S/wp/$f $R/tools/wordplay/$f || true; done
 cp $E/runs.txt $S/resume/form-notes.json $T/records/
 for d in $E/h*b $E/h*c $E/hL*; do n=$(basename $d); [ -s $d/runs.json ] && [ "$(cat $d/runs.json)" != "[]" ] && cp $d/runs.json $T/records/$n-runs.json || true; done
 for n in 13 14 15 16 17 18 19 20 21 22 23 24; do [ -f $E/h$n/skipped-bsb.json ] && cp $E/h$n/skipped-bsb.json $T/records/h$n-set-aside.json || true; done
-git add tools/wordplay/every
+git add -u tools/wordplay; git add tools/wordplay/every
 git diff --cached --quiet && { echo nothing new; exit 0; }
 git commit -q -m "$1" -m "Claude-Session: https://claude.ai/code/session_01CRsyMFywVGbdBiAR1GjbXu"
 git push -q -u origin claude/project-thread-1eyqzh; git log --oneline -1

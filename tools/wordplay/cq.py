@@ -15,7 +15,7 @@ github.com/jonnyg23/mahabrain (MIT) at the commit below; cb and fos from the
 UniqueBible repositories below. url(work, ref) gives the address to cite as
 where the quote was read.
 """
-import html, json, re, sqlite3, sys, unicodedata
+import html, json, os, re, sqlite3, sys, unicodedata
 
 ROOT = '/tmp/claude-0/-home-claude-bibleatlas/8f2fa849-c61c-5244-bf9c-beef3d451f62/scratchpad/wp'
 VAULT = f'{ROOT}/src/mb/sacred_obsidian_vault/bib/cmt'
@@ -143,15 +143,28 @@ def fos(b, c, v):
 _lc = {}
 
 
+def lc_book(work, code):
+    """One book's entries of a Let's Church file, kept apart after the first read (the whole files are large)."""
+    if (work, code) not in _lc:
+        src = f'{LC_EXTRA_DIR if work in LC_EXTRA else LC_DIR}/{work}.json'
+        d = f'{ROOT}/src/lc-books/{work}-{os.path.getsize(src)}'
+        if not os.path.exists(f'{d}/done'):
+            os.makedirs(d, exist_ok=True)
+            by = {}
+            for e in json.load(open(src, encoding='utf-8'))['entries']:
+                by.setdefault(e['book'], []).append(e)
+            for k in LC_BOOKS:
+                tmp = f'{d}/{k}.{os.getpid()}'
+                with open(tmp, 'w', encoding='utf-8') as f:
+                    json.dump(by.get(k, []), f, ensure_ascii=False)
+                os.replace(tmp, f'{d}/{k}.json')
+            open(f'{d}/done', 'w').close()
+        _lc[work, code] = json.load(open(f'{d}/{code}.json', encoding='utf-8'))
+    return _lc[work, code]
+
+
 def lc(work, b, c, v):
-    if work not in _lc:
-        d = json.load(open(f'{LC_EXTRA_DIR if work in LC_EXTRA else LC_DIR}/{work}.json', encoding='utf-8'))['entries']
-        _lc[work] = (LC_BOOKS, d)
-    order, d = _lc[work]
-    if len(order) != 66:
-        raise SystemExit(f'{work}: expected 66 books, found {len(order)}')
-    code = order[b]
-    rows = [e for e in d if e['book'] == code and (e['chapter'], e['verse']) <= (c, v)]
+    rows = [e for e in lc_book(work, LC_BOOKS[b]) if (e['chapter'], e['verse']) <= (c, v)]
     if not rows:
         return None
     e = max(rows, key=lambda e: (e['chapter'], e['verse']))

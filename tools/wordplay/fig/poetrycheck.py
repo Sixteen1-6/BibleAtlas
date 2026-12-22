@@ -3,7 +3,7 @@
 poetry_lines) in Python, so every failing line shows at once. Where the BSB's USFM sets a verse as poetry, each of a
 parallel note's lines is one of its lines, part of one, or whole lines together; for same, opposite, building and
 climbing, no two of a note's lines share one BSB line. Prints one line per failure and a count."""
-import glob, json, os, re, sys
+import glob, json, marshal, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import figcheck as fc
@@ -123,7 +123,27 @@ def fold(w):
 LINES = {}
 
 
+CACHE = f'{HERE}/poetry-lines.cache'
+
+
 def load():
+    """Fills LINES, from a saved copy when there is one for the same pinned USFM and BSB text (building it takes 3 s)."""
+    key = f"{RAW} {os.path.getsize(fc.DATA + '/meta.json')} {os.path.getmtime(fc.DATA + '/meta.json')}"
+    try:
+        k, d = marshal.loads(open(CACHE, 'rb').read())
+        if k == key:
+            LINES.update(d)
+            return
+    except (OSError, ValueError, EOFError, TypeError):
+        pass
+    build()
+    tmp = f'{CACHE}.{os.getpid()}'
+    with open(tmp, 'wb') as f:
+        f.write(marshal.dumps((key, LINES)))
+    os.replace(tmp, CACHE)
+
+
+def build():
     for bi, b in enumerate(fc.BOOKS):
         usfm = open(f"{RAW}/{FILES[b['osis']]}", encoding='utf-8').read()
         for (ch, vv), segs in parse(usfm):
