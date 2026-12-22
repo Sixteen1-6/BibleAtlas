@@ -451,6 +451,103 @@
       ]
     },
     {
+      "id": "job-3-11-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Job 3:11-12",
+      "strength": "some interpreters",
+      "short": "Four questions that follow Job's life from the womb",
+      "about": "Job's four questions can be read as steps that follow his life as it begins and grows: in the womb, at his birth, on the knees that received him, and at the breasts that nursed him. At every step he asks why he was kept alive.",
+      "lines": [
+        {
+          "ref": "Job 3:11",
+          "words": "Why did I not perish at birth;",
+          "key": "perish"
+        },
+        {
+          "ref": "Job 3:11",
+          "words": "why did I not die as I came from the womb?",
+          "key": "womb"
+        },
+        {
+          "ref": "Job 3:12",
+          "words": "Why were there knees to receive me,",
+          "key": "knees"
+        },
+        {
+          "ref": "Job 3:12",
+          "words": "and breasts that I should be nursed?",
+          "key": "breasts"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the first question says “from the womb”, which can be read of the time while he was still in it, so that the steps begin before his birth.",
+        "strong": [
+          "H7358"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the four questions form a climax: Job follows the course of his life from its beginning in the womb to his birth, and from the joy of the father who took the newborn on his knees to the infant's first growth.",
+      "limit": "The translation here has the first question, like the second, speak of dying at birth, and others read it so. The first two questions would then both be about his birth, and the steps would begin there.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 3:11-12",
+          "quote": "The four questions, Job 3:11 ., form a climax: he follows the course of his life from its commencement in embryo ... to the birth, and from the joy of his father who took the new-born child upon his knees (comp. Gen 50:23 ) to the first development of the infant",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-3-13-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Job 3:13",
+      "strength": "commonly held",
+      "short": "Lying down, at peace, asleep: rest that deepens",
+      "about": "Job pictures the rest he would have had if he had died at birth, and each word goes beyond the one before: not only lying down, but at peace; not only at peace, but asleep. He dwells on that rest in word after word.",
+      "lines": [
+        {
+          "ref": "Job 3:13",
+          "words": "For now I would be lying down in peace;",
+          "key": "in peace"
+        },
+        {
+          "ref": "Job 3:13",
+          "words": "I would be asleep and at rest",
+          "key": "asleep"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the verse has four verbs: lie down, be quiet, sleep, be at rest. The first two stand behind “lying down in peace”, and the first three rise in strength.",
+        "strong": [
+          "H7901",
+          "H8252",
+          "H3462",
+          "H5117"
+        ]
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls the words a gradation: not only lying but quiet, and not only quiet but asleep. Albert Barnes (Barnes' Notes) says the word for lying down is the weakest, the word for being quiet stronger, and the word for sleeping in advance of both; Job puts this rest in many forms, instead of his present troubles.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Job 3:13",
+          "quote": "lain . . . quiet . . . slept--a gradation. I should not only have lain, but been quiet, and not only been quiet, but slept.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Job 3:13",
+          "quote": "he puts it in a great variety of form. ... I should have lain still ... This is a word of less strength than any of those which follow. And been quiet ... A word of stronger signification than that before used. ... I should have slept ... This expression also is in advance of those before used. ... Instead of the troubles and anxieties which I now experience.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-3-24-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -4436,6 +4533,35 @@
       ]
     },
     {
+      "id": "job-22-6-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "Job 22:6",
+      "strength": "some interpreters",
+      "short": "How can the naked be stripped of clothes?",
+      "about": "People who are naked have no clothes to take, so the words seem to clash. But “naked” can also be said of the poor who have hardly anything to wear. Eliphaz accuses Job of taking even that little from them.",
+      "figure": {
+        "name": "Oxymoron",
+        "ref": "Job 22:6",
+        "words": "deprived the naked of their clothing",
+        "means": "people so poorly dressed that they are called naked lost even the clothes they had"
+      },
+      "evidence": "E. W. Bullinger lists the words under Oxymoron, or Wise-Folly, and says that the figure Synecdoche turns the phrase into a powerful oxymoron.",
+      "limit": "This is Eliphaz's charge, guessed from Job's troubles, not a fact about Job. Other writers also take “naked” as poorly clothed but do not call the words a paradox, and some take them to mean that people were left naked.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Job 22:6",
+          "at": "Oxymoron, or Wise-Folly, pp. 816-817",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/816/mode/1up",
+          "quote": "“And stripped the naked of their clothing.” Here the figure Synecdoche ... turns the phrase into a powerful Oxymoron",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "job-22-17-irony",
       "kind": "figure",
       "form": "irony",
@@ -7404,6 +7530,52 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/764/mode/1up",
           "quote": "The word “for” introduces the Parœmia, which is from Job 39:30. “Her young ones suck up blood: and where the slain are, there is she.” ... Luk 17:37 clearly shows that it is a time of judgment (see verses 24-37)",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "job-40-2-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Job 40:2-8",
+      "strength": "widely agreed",
+      "short": "From contending with God to annulling His justice",
+      "about": "God's questions climb. Verse 2 asks whether Job will contend with the Almighty. Verse 8 goes a step further: would he annul God's justice, and condemn God so as to justify himself? To dispute with God is one thing; to call Him unjust, so as to be counted righteous, goes much further.",
+      "lines": [
+        {
+          "ref": "Job 40:2",
+          "words": "Will the faultfinder contend with the Almighty?",
+          "key": "contend"
+        },
+        {
+          "ref": "Job 40:8",
+          "words": "Would you really annul My justice? Would you condemn Me to justify yourself?",
+          "key": "annul"
+        }
+      ],
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says verse 8 stands to verse 2 as a climax: Job not only contended with God but lost sight of His justice, and doubted it to keep his own righteousness. A. R. Fausset (Jamieson, Fausset and Brown) reads: not only contend with, but set aside God's justice and declare Him unrighteous. Joseph Benson reads: not only dispute, but condemn and make void.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Job 40:8",
+          "quote": "The question with האף stands to Job 40:2 in the relation of a climax: Job contended not alone with God, which is in itself wrong, let it be whatsoever it may; he went so far as to lose sight of the divine justice in the government of the world, and in order not to be obliged to give up his own righteousness, so far as to doubt the divine.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Job 40:8",
+          "quote": "Wilt thou not only contend with, but set aside My judgment or justice in the government of the world? condemn--declare Me unrighteous, in order that thou mayest be accounted righteous",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Job 40:8",
+          "quote": "Wilt thou take exceptions to what I say and do, and not only call in question and dispute, but even censure, condemn, and endeavour to make void, my judgment?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

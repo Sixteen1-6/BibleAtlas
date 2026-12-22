@@ -1,6 +1,66 @@
 {
   "notes": [
     {
+      "id": "zephaniah-1-2-beginnings",
+      "kind": "parallelism",
+      "form": "beginnings",
+      "ref": "Zephaniah 1:2-3",
+      "strength": "widely agreed",
+      "short": "“I will sweep away,” three times over",
+      "about": "Three times a line opens with the LORD's own threat to sweep away. The first covers everything; the next two spell it out, man and beast, then birds and fish. God's word stands before each part, and saying it three times may show how solemn the threat is and how surely it will be carried out.",
+      "lines": [
+        {
+          "ref": "Zephaniah 1:2",
+          "words": "I will completely sweep away",
+          "key": "sweep away"
+        },
+        {
+          "ref": "Zephaniah 1:3",
+          "words": "I will sweep away man and beast;",
+          "key": "sweep away"
+        },
+        {
+          "ref": "Zephaniah 1:3",
+          "words": "I will sweep away the birds of the air,",
+          "key": "sweep away"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the verb of all three lines is asef, I will make an end. In verse 2 a second word much like it in sound, asof, stands before it and strengthens it: completely.",
+        "strong": [
+          "H5486",
+          "H0622"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the threat, three times repeated, under Anaphora: it shows how solemn it is and how certain to be carried out. C. F. Keil (Keil and Delitzsch) says verse 3 spells out everything, the verb being repeated before its two main members. E. B. Pusey (Barnes' Notes) says that before each part of creation the prophet sets God's solemn word, as God's own act.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Zephaniah 1:2-3",
+          "at": "Anaphora, or Like Sentence-Beginnings, pp. 201-202",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/201/mode/1up",
+          "quote": "“ I will consume ,” three times repeated, indicates the solemnity of the threatening and the certainty of its execution.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Zephaniah 1:2-3",
+          "quote": "Kōl, everything, is specified in Zep 1:3 : men and cattle, the birds of heaven, and the fishes of the sea; the verb 'âsēph being repeated before the two principal members.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Zephaniah 1:2-3",
+          "quote": "Then he goes through the whole creation as it was made, pairing \"man and beast,\" which Moses speaks of as created on the sixth day, and the creation of the fifth day, \"the fowls of the heaven and the fishes of the sea;\" and before each he sets the solemn word of God, \"I will end,\" as the act of God Himself.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "zephaniah-1-2-frame",
       "kind": "parallelism",
       "form": "frame",

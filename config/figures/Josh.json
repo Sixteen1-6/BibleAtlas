@@ -543,6 +543,67 @@
       ]
     },
     {
+      "id": "joshua-7-11-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "Joshua 7:11",
+      "strength": "commonly held",
+      "short": "Charge upon charge, up to the height of the sin",
+      "about": "The LORD names Israel's sin in charge upon charge: they have sinned, broken His covenant, taken what was devoted, stolen and lied. The last charge is the height of it: they put what belonged to Him with their own possessions, to keep as their own.",
+      "lines": [
+        {
+          "ref": "Joshua 7:11",
+          "words": "Israel has sinned;",
+          "key": "sinned"
+        },
+        {
+          "ref": "Joshua 7:11",
+          "words": "they have transgressed My covenant that I commanded them,",
+          "key": "transgressed"
+        },
+        {
+          "ref": "Joshua 7:11",
+          "words": "and they have taken some of what was devoted to destruction.",
+          "key": "taken"
+        },
+        {
+          "ref": "Joshua 7:11",
+          "words": "Indeed, they have stolen and lied,",
+          "key": "stolen and lied"
+        },
+        {
+          "ref": "Joshua 7:11",
+          "words": "and they have put these things with their own possessions.",
+          "key": "their own possessions"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew every charge after the first opens with gam, “also”, five times in all. The repeating may be for emphasis, to show how great the sin was.",
+        "strong": [
+          "H1571"
+        ]
+      },
+      "evidence": "T. E. Espin (Barnes' Notes) says the heinousness of the sin is marked by heaping clause upon clause, and that taking the consecrated goods for their own use comes as a climax. John Calvin says the repeated also is emphatic, since the words show how enormous the crime was, and that the last thing named is set down as the crowning act of guilt.",
+      "limit": "One writer says the charges are heaped clause upon clause; both say the last is the highest. They do not rank each of the charges before it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Joshua 7:11",
+          "quote": "The anger of God and the heinousness of Israel's sin are marked by the accumulation of clause upon clause. As a climax they had even appropriated to their own use the consecrated property purloined from God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Joshua 7:11",
+          "quote": "What follows tends to show how enormous the crime was, and accordingly the particle גם is not repeated without emphasis ... The last thing mentioned, though many might at first sight think it trivial, is set down, not without good cause, as the crowning act of guilt, namely, that they had deposited the forbidden thing among their vessels.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "joshua-7-11-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -1022,6 +1083,48 @@
           "quote": "she begged (as her marriage portion consisted of a field which, having a southern exposure, was comparatively an arid and barren waste) he would add the adjoining one, which abounded in excellent springs.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "joshua-15-25-frame",
+      "kind": "parallelism",
+      "form": "frame",
+      "ref": "Joshua 15:25",
+      "strength": "some interpreters",
+      "short": "A verse of the town list with Hazor at both ends",
+      "about": "This verse in the list of Judah's towns begins and ends with the name Hazor. It opens with Hazor-hadattah and closes with Kerioth-hezron, which was also called Hazor, so the same name stands at both ends and closes the verse like a circle.",
+      "lines": [
+        {
+          "ref": "Joshua 15:25",
+          "words": "Hazor-hadattah,",
+          "key": "Hazor"
+        },
+        {
+          "ref": "Joshua 15:25",
+          "words": "Kerioth-hezron (that is, Hazor),",
+          "key": "Hazor"
+        }
+      ],
+      "original": {
+        "note": "In Hebrew the name Hazor is both the first word of the verse, joined to “and”, and the last.",
+        "strong": [
+          "H2675",
+          "H2674"
+        ]
+      },
+      "evidence": "E. W. Bullinger (Figures of Speech) lists the verse under Epanadiplosis, or Encircling, where the same word begins and ends a sentence; as he gives it, the name Hazor comes first and last. He says the figure marks what is said as one complete circle.",
+      "limit": "The repeat is in the wording only. In the BSB the two names belong to two different towns; the older English the cited writer quotes divides the names another way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Joshua 15:25",
+          "at": "Epanadiplosis, or Encircling, pp. 245, 246",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/246/mode/1up",
+          "quote": "Epanadiplosis; or, Encircling ... the same word is repeated both at the beginning and at the end of a sentence ... it marks what is said as being comprised in one complete circle ... And Hazor, Hadattah, and Kerioth, and Hezron, which is Hazor.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

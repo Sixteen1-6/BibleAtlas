@@ -1,6 +1,104 @@
 {
   "notes": [
     {
+      "id": "john-1-1-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "John 1:1",
+      "strength": "commonly held",
+      "short": "Three steps that rise to “the Word was God”",
+      "about": "Each line says more about the Word than the one before. He was there in the beginning; He was with God; He was God. The lines rise in measured steps, and the last and highest says that He is truly God.",
+      "lines": [
+        {
+          "ref": "John 1:1",
+          "words": "In the beginning was the Word,",
+          "key": "beginning"
+        },
+        {
+          "ref": "John 1:1",
+          "words": "and the Word was with God,",
+          "key": "with God"
+        },
+        {
+          "ref": "John 1:1",
+          "words": "and the Word was God.",
+          "key": "God"
+        }
+      ],
+      "original": {
+        "note": "In John's Greek the last line names “God” before “the Word”, so it takes up the word that closed the line before. That order may be what gives the lines their solemn rise, and may be meant to stress that the Word was God.",
+        "strong": [
+          "G2316",
+          "G3056"
+        ]
+      },
+      "evidence": "E. W. Bullinger gives the verse under Climax: the order of the Greek words makes the sense rise in a measured way and stresses that the Word was God. H. W. Watkins (Ellicott's Commentary) calls the last line the completion of the graduated statement, which keeps the Word distinct in person and yet one in essence with God.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:1-2",
+          "at": "Climax, or Gradation, p. 257",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/257/mode/1up",
+          "quote": "The order of the words as thus placed in the Greek exhibits, by the figure of Climax, a great solemnity in the measured rising of the sense, and emphasizes the fact that “the word was God,”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "John 1:1",
+          "quote": "Was God. — This is the completion of the graduated statement. It maintains the distinction of person, but at the same time asserts the oneness of essence.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-1-4-climbing",
+      "kind": "parallelism",
+      "form": "climbing",
+      "ref": "John 1:4-5",
+      "strength": "some interpreters",
+      "short": "Life, light, darkness: each line takes up the last",
+      "about": "Each line takes up a word from the line before: “life”, then “light”, then “darkness”. The chain leads from what is in Christ to what comes of it. The life in Him is the light of men, and that light shines on in a darkness that has not overcome it.",
+      "lines": [
+        {
+          "ref": "John 1:4",
+          "words": "In Him was life,",
+          "key": "life"
+        },
+        {
+          "ref": "John 1:4",
+          "words": "and that life was the light of men.",
+          "key": "light"
+        },
+        {
+          "ref": "John 1:5",
+          "words": "The Light shines in the darkness,",
+          "key": "darkness"
+        },
+        {
+          "ref": "John 1:5",
+          "words": "and the darkness has not overcome it.",
+          "key": "darkness"
+        }
+      ],
+      "evidence": "E. W. Bullinger gives these verses under Climax, the figure in which the last word of one sentence becomes the first of the next, and says they mark the attributes of the Word and their effect in the same way as the opening verses of the chapter.",
+      "limit": "The end of the chain can also be read to say that the darkness has not understood the light. The linking of the lines is the same either way.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "John 1:4-5",
+          "at": "Climax, or Gradation, pp. 257-258",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/257/mode/1up",
+          "quote": "where the last word of one sentence is repeated as the first word of the next ... by the figure of Climax ... His attributes and their effect are similarly marked in verses 4 and 5 ... In Him was life; and the life was the light of men. And the light shineth in darkness; and the darkness comprehended it not.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "john-1-8-contrast",
       "kind": "contrast",
       "form": "contrast",
@@ -1279,6 +1377,36 @@
           "quote": "That which is born of the Spirit is spiritual. The birth here spoken of takes place not according to our substance, but according to honour and grace.",
           "read": "Newman's Oxford translation, in the copy at github.com/AlvaroBalbin/catena (commit efe1bd0)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "john-3-13-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "John 3:13",
+      "strength": "some interpreters",
+      "short": "The only one to go up is the One who came down",
+      "about": "Jesus says no one has gone up to heaven except the One who came down from it. The words sound puzzling, and may be meant to make Nicodemus wonder who Jesus is. They may mean that no one goes up to gain perfect knowledge of God; the Son, whose home is heaven, came down as a man to make Him known.",
+      "refs": [
+        "John 1:18"
+      ],
+      "figure": {
+        "name": "Paradox",
+        "ref": "John 3:13",
+        "words": "No one has ascended into heaven except the One who descended from heaven",
+        "means": "no one goes up to heaven to gain perfect knowledge of God; He whose home is heaven came down as a man to make the Father known"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) finds something paradoxical in the language, that only He who came down has gone up, and thinks it makes the hearer see that there must be mystery in Christ's person. The sense he gives: perfect knowledge of God is not gained by any man's going up, but He whose home is heaven took human flesh and came down to make the Father known.",
+      "limit": "The writer cited reads the verse with words that some old copies have at its end, that the Son of Man is in heaven, which sharpen the puzzle. Scholars differ on whether they belong, and the BSB leaves them out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "John 3:13",
+          "quote": "There is something paradoxical in this language--\"No one has gone up but He that came down, even He who is at once both up and down.\" ... constrain His auditor to think that there must be mysterious elements in His Person ... perfect knowledge of God is not obtained by any man's going up ... He whose proper habitation ... is heaven, hath, by taking human flesh, descended ... to disclose the Father",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -4663,6 +4791,40 @@
           "on": "John 13:18",
           "quote": "Christ applies to Judas what David had said of his rebellious son Absalom, Psa 41:9 , who was one of the most express emblems of this traitor.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "john-13-31-paradox",
+      "kind": "figure",
+      "form": "paradox",
+      "ref": "John 13:31",
+      "strength": "commonly held",
+      "short": "Glory in a death that men counted shameful",
+      "about": "Judas has gone out to betray Jesus to a death men counted shameful. Jesus says, “Now the Son of Man is glorified.” Glory and such a death seem to clash. Yet both hold: by the cross He defeats Satan, saves His people and brings glory to God the Father, and so the cross is His own glory too.",
+      "figure": {
+        "name": "Paradox",
+        "ref": "John 13:31",
+        "words": "Now the Son of Man is glorified",
+        "means": "the cross, a death of shame in men's eyes, brings Jesus glory: by it He defeats Satan, saves His people and glorifies the Father"
+      },
+      "evidence": "John Calvin calls it a paradoxical statement that the glory of the Son of Man came from a death men held shameful, and answers that by that death He glorifies God the Father. Matthew Henry says that now, when He is to be put to the greatest disgrace, He is yet glorified, for He is to win a glorious victory over Satan and save His people.",
+      "limit": "The verse does not name the cross. The writers cited take Jesus to be speaking of it, now that Judas has gone out to betray Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "John 13:31",
+          "quote": "it was a paradoxical statement, that the glory of the Son of man arose from a death which was reckoned ignominious among men, and was even accursed before God. He shows, therefore, in what manner he would obtain glory to himself from such a death. It is, because by it he glorifies God the Father",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "John 13:31",
+          "quote": "Now the Son of man is to be exposed to the greatest ignominy and disgrace, to be despitefully used to the last degree, and dishonoured both by the cowardice of his friends and the insolence of his enemies; yet now he is glorified; ... Now he is to obtain a glorious victory over Satan and all the powers of darkness ... Now he is to work out a glorious deliverance for his people",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
