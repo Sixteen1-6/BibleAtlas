@@ -27,6 +27,43 @@
       ]
     },
     {
+      "id": "deuteronomy-1-11-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Deuteronomy 1:11",
+      "strength": "commonly held",
+      "short": "Moses turns the promise into a prayer",
+      "about": "Moses has just said that the LORD has made Israel as numerous as the stars (1:10). Between that and the burden of leading so many (1:12), he puts in a prayer that the same blessing may go on: may the LORD make them a thousand times more. He asks for what the LORD has already promised.",
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Deuteronomy 1:11",
+        "words": "May the LORD",
+        "means": "a prayer, put in as Moses speaks, that the LORD would go on multiplying and blessing Israel as He has promised"
+      },
+      "refs": [
+        "Deuteronomy 1:10",
+        "Deuteronomy 1:12"
+      ],
+      "evidence": "Matthew Henry says this prayer comes in in a parenthesis, a good prayer prudently put in, and that Moses takes its measure from the promise. John Calvin says that, after recalling God's favor in so largely multiplying the people, Moses adds a prayer that the same blessing may attend them for the future also.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Deuteronomy 1:11",
+          "quote": "This prayer comes in in a parenthesis, and a good prayer prudently put in cannot be impertinent in any discourse of divine things ... It is from the promise that Moses here takes the measures of his prayer: The Lord bless you as he hath promised you.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Deuteronomy 1:10-11",
+          "quote": "he commemorates the extraordinary and incredible favor of God, because they had so largely multiplied under the cruel tyranny when they were doomed to total destruction; and he adds a prayer, that for the future also the same blessing may attend them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-1-22-subsequent-narration",
       "kind": "figure",
       "form": "subsequent-narration",
@@ -298,6 +335,44 @@
           "quote": "as if it were in vain to think of attacking them either by battle, \"for the people are taller than we,\" or by siege, \"for the cities are walled up to heaven,\" an hyperbole which they made use of to serve their ill purpose, which was to dishearten the people",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-1-37-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Deuteronomy 1:37",
+      "strength": "commonly held",
+      "short": "An aside: Moses too was kept out of the land",
+      "about": "Moses is telling how the LORD shut a generation out of the land. Here he puts in an aside about himself: he would not enter either. That sentence came years later, so it stands outside the order of the story. The charge was the same each time: “you did not trust” (1:32; Numbers 20:12).",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Deuteronomy 1:37",
+        "words": "also angry with me",
+        "means": "Moses' own sentence, from years later, put in beside the sentence on the people"
+      },
+      "refs": [
+        "Deuteronomy 1:32",
+        "Numbers 20:12"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Moses' distrust at the waters of strife came several years afterwards, so the verse must be considered a parenthesis. C. H. Waller (Ellicott's Commentary) says Moses combines his own rejection, in the fortieth year, with the people's in the second, the reason being the same, unbelief; he takes verses 37 and 38 as a parenthesis.",
+      "limit": "The BSB prints no brackets here. One reading takes verse 38, which names Joshua as the one who will enter, into the same aside. Verse 39 then goes back to the people and their children.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 1:37",
+          "quote": "But we know that it was several years afterwards that Moses betrayed an unhappy spirit of distrust at the waters of strife ... This verse must be considered therefore as a parenthesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Deuteronomy 1:37",
+          "quote": "Moses combines his own rejection ... an event of the fortieth year of the exodus, with the rejection of the people in the second year. The reason was the same — unbelief. ... This and Deu 1:38 should be taken as a parenthesis.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -3544,6 +3619,40 @@
       ]
     },
     {
+      "id": "deuteronomy-31-3-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "Deuteronomy 31:3-4",
+      "strength": "some interpreters",
+      "short": "Two sentences meet on the name “the LORD”",
+      "about": "Joshua will cross ahead of Israel, “as the LORD has said”. The next sentence takes up the same name at once: “And the LORD will do to them as He did to Sihon and Og”. Said twice running, the name can be read as the word to notice: what the LORD has said and what He will do stand side by side.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "Deuteronomy 31:4",
+        "words": "the LORD",
+        "means": "the name that in Hebrew closes the sentence before, taken up again as this one begins"
+      },
+      "original": {
+        "note": "In Hebrew the name is the very last word of verse 3, after the verb for “has said”, and it comes again as the second word of verse 4, after the verb for “will do”. The BSB ends verse 3 with “has said” and begins verse 4 with “And the LORD”.",
+        "strong": [
+          "H3068"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verses under Anadiplosis; or, Like Sentence Endings and Beginnings, and quotes them with the name Jehovah at the end of one sentence and again at the beginning of the next.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 31:3-4",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, pp. 252-253",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/252/mode/1up",
+          "quote": "And Joshua, he shall go over before thee, as hath said Jehovah , and Jehovah shall do unto them as he did to Sihon and Og, etc.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-31-10-type",
       "kind": "figure",
       "form": "type",
@@ -3572,6 +3681,40 @@
           "on": "Deuteronomy 31:10",
           "quote": "Servants who were then discharged, and poor debtors who were then acquitted from their debts, must know that ... it was justly expected they should ... give up themselves to be God's servants, because he had loosed their bonds. The year of release was typical of gospel grace ... for our remission and liberty by Christ engage us to keep his commandments",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-32-2-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Deuteronomy 32:2",
+      "strength": "commonly held",
+      "short": "“Let my teaching fall like rain”, said as a wish",
+      "about": "As his song opens, Moses speaks of his teaching as rain and dew on new grass. The words can be taken as a wish or prayer, not a plain statement: he desires that his teaching may fall like rain. The wish may be that the song refresh the hearts of its hearers as rain refreshes the grass.",
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Deuteronomy 32:2",
+        "words": "Let my teaching fall",
+        "means": "a wish or prayer that his teaching would come down on those who hear it like rain and dew on the grass"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says the language may justly be taken as uttered in the form of a wish or prayer. C. F. Keil (Keil and Delitzsch) says Moses desired that the words should trickle down like rain and dew upon grass and herb, and wishes the song the same refreshing power on the hearts of the hearers.",
+      "limit": "The words can also be read as a plain statement: his teaching will fall like rain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Deuteronomy 32:2",
+          "quote": "The language may justly be taken as uttered in the form of a wish or prayer, and the comparison of wholesome instruction to the pure, gentle, and insinuating influence of rain or dew, is frequently made by the sacred writers",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 32:2-3",
+          "quote": "he desired that the words should trickle down like rain and dew upon grass and herb. The point of comparison lies in the refreshing, fertilizing, and enlivening power of the dew and rain. Might the song exert the same upon the hearts of the hearers.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4594,6 +4737,52 @@
       ]
     },
     {
+      "id": "deuteronomy-32-43-exultation",
+      "kind": "figure",
+      "form": "exultation",
+      "ref": "Deuteronomy 32:43",
+      "strength": "widely agreed",
+      "short": "The song ends by calling the nations to rejoice",
+      "about": "The song of Moses does not close with a bare statement of what the LORD will do. It calls others to rejoice over it: “Rejoice, O nations, with His people”. The nations are to share His people's joy, for He will judge His enemies and cleanse His land. Romans 15:10 takes up the same call.",
+      "figure": {
+        "name": "Pæanismos, or exultation",
+        "ref": "Deuteronomy 32:43",
+        "words": "Rejoice, O nations",
+        "means": "a call to all the nations to rejoice with God's people over what the LORD does"
+      },
+      "refs": [
+        "Romans 15:10"
+      ],
+      "evidence": "E. W. Bullinger gives it under Pæanismos; or, Exultation: the nations are called to rejoice with God's people for His judgment on their enemies and the cleansing of people and land. C. F. Keil (Keil and Delitzsch) says the song closes with an appeal to the heathen to rejoice with His people. T. E. Espin (Barnes' Notes) says it closes with an invitation to praise, calling the Gentiles to rejoice.",
+      "limit": "The lines calling on the heavens and the angels are in the old Greek translation but not in the standard Hebrew text. This note rests on the call to the nations.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Deuteronomy 32:43",
+          "at": "Pæanismos; or, Exultation, p. 924",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/924/mode/1up",
+          "quote": "The song of Moses ... ends with a glorious and triumphant Pœanismos , in which Jehovah calls on all the nations to rejoice with His People for His judgment on their enemies, and the cleansing of His People and His land",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 32:43",
+          "quote": "As this song commenced with an appeal to heaven and earth to give glory to the Lord ... so it very suitably closes with an appeal to the heathen to rejoice with His people on account of the acts of the Lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Deuteronomy 32:43",
+          "quote": "The Song closes as it began ... with an invitation to praise. It has reached, through a long series of divine interpositions, its grandest theme in this call to the Gentiles, now pagan no more, to rejoice over God's restored people, the Jews.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-32-47-type",
       "kind": "figure",
       "form": "type",
@@ -5185,6 +5374,44 @@
       ]
     },
     {
+      "id": "deuteronomy-33-16-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Deuteronomy 33:16",
+      "strength": "commonly held",
+      "short": "“May these rest”: a blessing said as a prayer",
+      "about": "Moses names gifts of dew, harvest and hills for Joseph’s tribe, and asks for them as a prayer: “May these rest on the head of Joseph.” Last of all he asks for the favor of the God of the burning bush, which can be read as the source of all the other gifts.",
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Deuteronomy 33:16",
+        "words": "May these rest",
+        "means": "a prayer that these gifts, and God’s own favor, would come to Joseph’s tribe"
+      },
+      "refs": [
+        "Deuteronomy 33:13-15",
+        "Exodus 3:2"
+      ],
+      "evidence": "Matthew Henry says these blessings are both prayed for and prophesied, and that Moses concludes with a prayer for the good-will of God, the spring of them all. C. F. Keil (Keil and Delitzsch) says Moses desires for this tribe the greatest possible abundance of earthly blessing, with the good-will of the Lord to be added to it.",
+      "limit": "The words can also be read as foretelling these gifts, so that the blessing is a prophecy as well as a prayer.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Deuteronomy 33:13-17",
+          "quote": "Now the blessings here prayed for, and prophesied of, for this tribe, are great plenty and great power. ... Now he concludes this large blessing with a prayer for the favour or good-will of God, [1.] Because that is the fountain and spring-head of all these blessings; they are gifts of God's good-will",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 33:13-17",
+          "quote": "What Jacob desired and solicited for his son Joseph, Moses also desires for this tribe, namely, the greatest possible abundance of earthly blessing, and a vigorous manifestation of power in conflict with the nations. ... To the blessings of the heaven and earth there are to be added the good-will of the Lord, who appeared to Moses in the thorn-bush",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "deuteronomy-33-18-building",
       "kind": "parallelism",
       "form": "building",
@@ -5245,6 +5472,43 @@
           "quote": "He compares two tribes with each other, which, although neighbors in position, were still very dissimilar; for the one being devoted to mercantile pursuits, went forth frequently in various directions; the other took more delight in quietude and repose; and this their great variety of condition is indicated, when he bids Zebulun rejoice in its expeditions, and Issachar in its domestic repose.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-33-18-exultation",
+      "kind": "figure",
+      "form": "exultation",
+      "ref": "Deuteronomy 33:18",
+      "strength": "commonly held",
+      "short": "“Rejoice”: two tribes told to be glad beforehand",
+      "about": "Moses blesses two tribes by calling on them to rejoice, Zebulun in his journeys and Issachar at home in his tents. The call stands in place of a plain statement that they would do well: they are told to be glad because they will have good cause.",
+      "figure": {
+        "name": "Pæanismos, or exultation",
+        "ref": "Deuteronomy 33:18",
+        "words": "Rejoice",
+        "means": "a call to be glad, because their work abroad and at home will prosper"
+      },
+      "refs": [
+        "Genesis 49:13-15"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says Moses calls upon them to rejoice in their undertakings, for they would be successful. Matthew Henry says Zebulun must rejoice, for he shall have cause to.",
+      "limit": "The “journeys” are read as going out to war, as going to sea for trade, or as work in general. The two lines can also be read as meant for both tribes together. “Rejoice” can also be read simply as a promise that they will prosper.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Deuteronomy 33:18",
+          "quote": "He first of all confirms the blessing which Jacob pronounced ... by calling upon them to rejoice in their undertakings abroad and at home. ... the whole is to be understood as applying to both ... They were to rejoice in their undertakings at home and abroad; for they would be successful.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Deuteronomy 33:18",
+          "quote": "Zebulun must rejoice, for he shall have cause to rejoice; and Moses prays that he may have cause in his going out, either to war ... or rather to sea",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

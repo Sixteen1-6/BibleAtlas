@@ -1,6 +1,40 @@
 {
   "notes": [
     {
+      "id": "genesis-1-1-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "Genesis 1:1-2",
+      "strength": "some interpreters",
+      "short": "“The earth” ends verse 1 and opens verse 2",
+      "about": "The first sentence of the Bible names two things God made, the heavens and the earth. The next takes up its last words, “the earth,” at once and goes on to speak of that one alone. The repeated words can be read as calling us to notice this: of the two, the account now turns to the earth.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "Genesis 1:2",
+        "words": "the earth",
+        "means": "the last words of verse 1, said again at once; this may call attention to the one of the two that is now spoken of, the earth"
+      },
+      "original": {
+        "note": "In Hebrew “the earth” (ha'arets) is the last word of verse 1 and, with “and” joined to it (veha'arets), the first word of verse 2.",
+        "strong": [
+          "H0776"
+        ]
+      },
+      "evidence": "E. W. Bullinger calls this the very first figure employed in the Bible, Anadiplosis. He says it is used to call our attention to the fact that the first statement refers to two things, the heaven and the earth, while the next speaks of only one of them and leaves the other out of consideration.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Genesis 1:1-2",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, p. 251",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/251/mode/1up",
+          "quote": "Thus Anadiplosis is the very first Figure employed in the Bible. And it is used to call our attention to, and emphasize, the fact that, while the first statement refers to two things, “the heaven and the earth”; the following statement proceeds to speak of only one of them, leaving the other entirely out of consideration.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-1-2-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -5159,6 +5193,50 @@
       ]
     },
     {
+      "id": "genesis-12-15-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 12:15",
+      "strength": "widely agreed",
+      "short": "Pharaoh does not know Sarai is Abram's wife",
+      "about": "The reader has heard Abram tell Sarai, “Please say you are my sister” (12:13), and knows that she is his wife. Pharaoh is not told, and she is taken into his palace to become his own wife. Only later does he ask, “Why didn’t you tell me she was your wife?” (12:18).",
+      "refs": [
+        "Genesis 12:11-13",
+        "Genesis 12:18-19"
+      ],
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Genesis 12:15",
+        "words": "she was taken into the palace of Pharaoh",
+        "means": "Pharaoh takes her in, not knowing what the reader has been told: she is Abram's wife"
+      },
+      "evidence": "Matthew Henry says Pharaoh supposed Sarai to be Abram's sister and, had he known, would not have taken her into his house. C. F. Keil (Keil and Delitzsch) says Abram concealed his relation to her from the king, who may have learned from Sarai herself that she was Abram's wife. R. Payne Smith (Ellicott's Commentary) says Pharaoh acted on the supposition that she might lawfully be his.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 12:16-18",
+          "quote": "that he might the more readily prevail with her whom he supposed to be his sister. ... Why didst thou not tell me that she was thy wife? intimating that, if he had known this, he would not have taken her into his house.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 12:17-20",
+          "quote": "Pharaoh saw at once that they were sent as punishment by the Deity on account of his relation to Sarai; he may also have learned, on inquiry from Sarai herself, that she was Abram's wife. ... The saving mercy of God had so humbled him, that he silently acknowledged his guilt in concealing his relation to Sarah from the Egyptian king.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Genesis 12:19",
+          "quote": "The conduct of Pharaoh is upright and dignified; nor ought we to disbelieve his assurance that he had acted upon the supposition that Sarai might lawfully be his.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-12-15-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -5932,6 +6010,37 @@
       ]
     },
     {
+      "id": "genesis-16-8-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 16:8",
+      "strength": "some interpreters",
+      "short": "Hagar may not know who is speaking with her",
+      "about": "The reader has just been told that “the angel of the LORD found Hagar” (16:7). Hagar answers him that she is running away, but she may not have known who was talking with her until he was leaving. In 16:13 she gives a name to “the LORD who had spoken to her.”",
+      "refs": [
+        "Genesis 16:7",
+        "Genesis 16:13"
+      ],
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Genesis 16:8",
+        "words": "I am running away from my mistress Sarai",
+        "means": "Hagar's answer, given perhaps without knowing what the reader knows: the angel of the LORD is asking"
+      },
+      "evidence": "Matthew Henry, on Hagar's words in verse 13, says she probably did not know who was talking with her until he was departing, and that she then looked after him with a reflection like that of the two disciples in Luke 24.",
+      "limit": "The passage does not say outright when Hagar understood who was speaking; the reading is given only as probable.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 16:13",
+          "quote": "Probably she knew not who it was that talked with her, till he was departing ... and then she looked after him, with a reflection like that of the two disciples",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-17-5-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -6117,6 +6226,51 @@
         }
       ],
       "limit": "The words are a promise as well as a blessing: God says what He will do for Sarah."
+    },
+    {
+      "id": "genesis-17-18-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Genesis 17:18",
+      "strength": "widely agreed",
+      "short": "“O that Ishmael might live”: a wish that is a prayer",
+      "about": "God has just promised Abraham a son by Sarah. Abraham does not state his care for Ishmael as a plain fact; he puts it as a wish and prayer, out of strong feeling: “O that Ishmael might live under Your blessing!” God answers it in 17:20: “As for Ishmael, I have heard you.”",
+      "refs": [
+        "Genesis 17:16",
+        "Genesis 17:20"
+      ],
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Genesis 17:18",
+        "words": "O that Ishmael might live",
+        "means": "Abraham's care for Ishmael, put as a wish and prayer to God out of strong feeling"
+      },
+      "evidence": "John Calvin says Abraham pours forth his wish and prayer, breaking forth into it when, for very joy, he could scarcely believe what he had heard. C. F. Keil (Keil and Delitzsch) says he spoke in joyous amazement, and that the prayer implies anxiety lest Ishmael have no part in the covenant's blessings. Matthew Henry says he puts up this petition dreading lest Ishmael be forsaken of God.",
+      "limit": "The feeling behind the prayer is read in more than one way: as joy that could scarcely take the promise in, and as fear that Ishmael would be left out.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 17:18",
+          "quote": "Abraham does not now wonder silently within himself, but pours forth his wish and prayer. ... Moreover, without reflection, he breaks forth into this wish, when, for very joy, he could scarcely believe what he had heard from the mouth of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 17:18",
+          "quote": "In this joyous amazement he said to God ... \"O that Ishmael might live before Thee!\" ... The prayer implies anxiety, lest Ishmael should have no part in the blessings of the covenant.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 17:18",
+          "quote": "This he speaks, not as desiring that Ishmael might be preferred before the son he should have by Sarah; but, dreading lest he should be abandoned and forsaken of God, he puts up this petition on his behalf.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "genesis-18-12-question",
@@ -7122,6 +7276,49 @@
           "on": "Genesis 22:2",
           "quote": "Moriah signifies the vision of God, the place where God would be seen and manifested. And so it is here called by way of anticipation, because it was so called afterwards, Genesis 22:14, in regard of God’s eminent appearance there for Isaac’s deliverance;",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/genesis/22.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-22-2-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Genesis 22:2",
+      "strength": "widely agreed",
+      "short": "Each thing said of Isaac makes the trial heavier",
+      "about": "God does not only say that Abraham's son is to be offered. He names what Isaac is to his father: his son, his only son, Isaac by name, the one he loves. Each circumstance goes deeper into a father's heart and makes the test of 22:1 harder to bear.",
+      "refs": [
+        "Genesis 22:1"
+      ],
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Genesis 22:2",
+        "words": "your only son Isaac, whom you love",
+        "means": "what Isaac is to his father, told point by point, so that each word deepens Abraham's grief and his trial"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says every circumstance mentioned was calculated to give a deeper stab to the parental bosom. John Calvin says each word which follows is emphatical and serves to aggravate his grief. Matthew Henry says the command is given in language that makes the trial far more grievous, every word a sword in his bones.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Genesis 22:2",
+          "quote": "Every circumstance mentioned was calculated to give a deeper stab to the parental bosom.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Genesis 22:2",
+          "quote": "As if it were not enough to command in one word the sacrifice of his son, he pierces, as with fresh strokes, the mind of the holy man. ... Each word which follows is emphatical, and serves to aggravate his grief.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 22:2",
+          "quote": "this command is given him in such aggravating language as makes the temptation abundantly more grievous. ... every word here is a sword in his bones: the trial is steeled with trying phrases.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -9745,6 +9942,49 @@
       ]
     },
     {
+      "id": "genesis-31-32-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 31:32",
+      "strength": "widely agreed",
+      "short": "Jacob does not know the thief is his wife Rachel",
+      "about": "Jacob has stolen nothing, and he says that anyone found with Laban’s gods shall not live. The reader already knows what Jacob does not: Rachel, his own wife, stole them (verse 19). Without knowing it, he has called for the heaviest penalty on her.",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 31:32",
+        "words": "he shall not live!",
+        "means": "the penalty Jacob calls for, not knowing that the thief is his wife Rachel"
+      },
+      "refs": [
+        "Genesis 31:19"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Jacob, little suspecting the misdeed of his favorite wife, called for the heaviest penalty on the culprit. C. F. Keil (Keil and Delitzsch) says Jacob knew nothing of the theft, and so declared that the one found with the gods should be put to death. Matthew Henry says he did not know they were taken, and that Rachel had taken them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Genesis 31:32",
+          "quote": "Conscious of his own innocence and little suspecting the misdeed of his favorite wife, Jacob boldly challenged a search and denounced the heaviest penalty on the culprit.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 31:32",
+          "quote": "But Jacob knew nothing of the theft; hence he declared, that with whomsoever he might find the gods he should be put to death",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 31:32",
+          "quote": "he did not know that they were taken. Yet perhaps he spoke too hastily and inconsiderately when he said, \"Whoever had taken them, let him not live;\" upon this he might reflect with some bitterness when, not long after, Rachel who had taken them died suddenly in travail.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-31-42-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -10468,6 +10708,49 @@
       ]
     },
     {
+      "id": "genesis-34-13-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Genesis 34:13",
+      "strength": "commonly held",
+      "short": "Why Jacob’s sons answered with deceit",
+      "about": "Jacob’s sons answer Shechem and Hamor deceitfully. A few words are put in to tell the reader why: Shechem had defiled their sister Dinah. The sentence is whole without them. They may be there to show how much the brothers had been provoked, though nothing could excuse the deceit.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Genesis 34:13",
+        "words": "because Shechem had defiled their sister Dinah",
+        "means": "a note put in to give the reason for the brothers’ answer"
+      },
+      "refs": [
+        "Genesis 34:14"
+      ],
+      "original": {
+        "note": "In Hebrew the reason stands between two verbs: “they spoke”, then the words about Dinah, then “they said”, which opens verse 14. The BSB moves the reason to the front of the sentence.",
+        "strong": [
+          "H1696"
+        ]
+      },
+      "evidence": "Adam Clarke reads as a parenthesis the words that say they spoke so because of Dinah, added at once to show that the brothers had had much provocation, though nothing could excuse their deceit. R. Payne Smith (Ellicott's Commentary) says that the Hebrew has two different verbs, spake and said, and that the words between them, about Dinah, are parenthetical.",
+      "limit": "The BSB prints no brackets here and puts the reason first. On one reading, the words put in take in the verb “they spoke” as well as the reason.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Genesis 34:13",
+          "quote": "Which nothing could excuse; yet, to show that they had had much provocation, it is immediately subjoined וידברו vaidabberu, they spoke thus because he had defiled Dinah their sister; for so this parenthesis should be read.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Genesis 34:13-14",
+          "quote": "These are two different verbs in the Hebrew, and should be translated and spake ( because he had defiled Dinah their sister ) , and said. The intermediate words are parenthetical",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-35-12-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -10901,6 +11184,50 @@
       ]
     },
     {
+      "id": "genesis-37-35-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 37:35-36",
+      "strength": "widely agreed",
+      "short": "Jacob mourns a son who is still alive",
+      "about": "Jacob says he will go down to Sheol mourning for his son, sure that Joseph has been torn to pieces (verse 33). The reader already knows what he does not: Joseph is alive, sold by his brothers and taken to Egypt (verse 28). The next verse tells how he was sold again there.",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 37:35",
+        "words": "mourning for my son",
+        "means": "Jacob mourns Joseph as dead, but Joseph is alive"
+      },
+      "refs": [
+        "Genesis 37:28",
+        "Genesis 37:33"
+      ],
+      "evidence": "Matthew Henry says Jacob was lamenting the loss of Joseph's life, and little thought that he would be bought and sold for a servant. Joseph Benson says the death Jacob lamented was only supposed, for Joseph was still alive and in health. Adam Clarke says the sons knew Joseph was alive, and that there was properly no ground for their father's torture.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 37:35-36",
+          "quote": "Jacob was lamenting the loss of his life; had he known all he would have lamented, though not so passionately, the loss of liberty. ... Jacob little thought that ever his beloved Joseph would be thus bought and sold for a servant.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Genesis 37:35",
+          "quote": "And yet there was no foundation for all this sorrow. Joseph, whose supposed premature and violent death he thus deeply and inconsolably lamented, was still alive and in health",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Genesis 37:35",
+          "quote": "But what hypocrisy in his sons to attempt to comfort him concerning the death of a son who they knew was alive; and what cruelty to put their aged father to such torture, when, properly speaking, there was no ground for it!",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-38-1-first-last",
       "kind": "figure",
       "form": "first-last",
@@ -11287,6 +11614,87 @@
       ]
     },
     {
+      "id": "genesis-42-6-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 42:6",
+      "strength": "commonly held",
+      "short": "They bow to Joseph and do not know who he is",
+      "about": "Joseph’s brothers bow to the ruler of Egypt with their faces to the ground. The reader knows that this ruler is Joseph, and that he once dreamed that their sheaves bowed down to his (Genesis 37:7). They do not know him, so they do not see that the dream they hated him for is coming true.",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 42:6",
+        "words": "they bowed down before him",
+        "means": "they bow to Joseph without knowing him, as he had dreamed they would"
+      },
+      "refs": [
+        "Genesis 37:7-8",
+        "Genesis 42:8-9"
+      ],
+      "evidence": "John Calvin says the brothers had plotted Joseph's death because he spoke of receiving obeisance, and now they bow down to him without knowing him, their conspiracy made fruitless. Matthew Henry says they did not know him, little thinking to find him there, and that he remembered the dreams but they had forgotten them.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Genesis 42:9",
+          "quote": "When the boy Joseph had spoken of receiving obeisance, the absurdity of the thing impelled his brethren wickedly to devise his death. Now, although they bow down to him without knowing him, there is yet nothing better for them. ... Meanwhile, their conspiracy, by which they attempted to subvert the celestial decree, lest they should have to bear the yoke, was rendered fruitless.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 42:8-9",
+          "quote": "they knew not him, little thinking to find him there ... He remembered the dreams ... but they had forgotten them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-42-8-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 42:8",
+      "strength": "widely agreed",
+      "short": "They do not know that the ruler is Joseph",
+      "about": "Joseph knows his brothers when he sees them, but to them he is only the ruler of Egypt who speaks harshly to them. The reader has been told that this ruler is Joseph (verse 6). His brothers have no thought of finding him there, and do not know who is questioning them.",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 42:8",
+        "words": "they did not recognize him",
+        "means": "they do not know that the ruler of Egypt is their brother Joseph"
+      },
+      "refs": [
+        "Genesis 42:6",
+        "Genesis 42:7"
+      ],
+      "evidence": "Matthew Henry says Joseph knew his brothers, but they did not know him, little thinking to find him there. Robert Jamieson (Jamieson, Fausset and Brown) says they never dreamt of him as governor of Egypt. C. F. Keil (Keil and Delitzsch) says they could not recognise a brother unseen for 20 years who had risen to be a great lord.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Genesis 42:8",
+          "quote": "When Joseph's brethren came, he knew them by many a satisfactory token, but they knew not him, little thinking to find him there",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Genesis 42:7-8",
+          "quote": "They were in their usual garb--he was in his official robes. They never dreamt of him as governor of Egypt, while he had been expecting them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 42:7-8",
+          "quote": "Joseph recognised his brothers at once; but they could not recognise a brother who had not been seen for 20 years, and who, moreover, had not only become thoroughly Egyptianized, but had risen to be a great lord.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "genesis-42-18-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -11325,6 +11733,50 @@
           "on": "Genesis 42:18",
           "quote": "On the third day Joseph modified his severity. \"This do and live,\" i.e., then ye shall live",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-42-23-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 42:23",
+      "strength": "widely agreed",
+      "short": "They confess in front of Joseph without knowing it",
+      "about": "The brothers tell one another that they are guilty over Joseph (verses 21-22), while the ruler of Egypt stands by. He has spoken through an interpreter, so they think he cannot follow. The reader knows what they do not: he understands them, and he is the brother they wronged (verse 8).",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 42:23",
+        "words": "They did not realize that Joseph understood them",
+        "means": "they accuse themselves before Joseph, thinking the ruler of Egypt cannot follow their words"
+      },
+      "refs": [
+        "Genesis 42:8",
+        "Genesis 42:21-22"
+      ],
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the brothers accused themselves in Joseph's presence, not knowing that he could understand. Matthew Henry says they did not suspect that he understood them, much less that he was the person they spoke of. Joseph Benson says he hid that he knew their language, and they spoke together before him without reserve.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 42:21-23",
+          "quote": "Thus they accused themselves in Joseph's presence, not knowing that he could understand; \"for the interpreter was between them.\" Joseph had conversed with them through an interpreter, as an Egyptian who was ignorant of their language.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 42:21-23",
+          "quote": "They talked the matter over in the Hebrew tongue, not suspecting that Joseph, whom they took for a native of Egypt, understood them, much less that he was the person they spoke of.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Genesis 42:23",
+          "quote": "Joseph's pretending not to understand their language was a wise piece of art, as by that means he discovered their real sentiments, as it appears they spoke to one another in their own language without reserve before him",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -11446,6 +11898,52 @@
           "on": "Genesis 42:36",
           "quote": "Who can read Jacob's lamentation here without being moved by it? He considers Simeon as already dead ... he reflects on his former loss of Joseph, and he looks on Benjamin, the only remaining pledge of his beloved Rachel, as already taken from him.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-42-36-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 42:36",
+      "strength": "widely agreed",
+      "short": "Jacob thinks that everything is against him",
+      "about": "Jacob says that Joseph is gone, that Simeon is no more and that everything is going against him. The reader knows what he does not: Joseph is alive (verse 6), holds Simeon and has asked for Benjamin. Only later does the reader learn that these things were working for Jacob's good (Genesis 45:5-7).",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 42:36",
+        "words": "Everything is going against me!",
+        "means": "Jacob’s mistaken words: Joseph is alive, and these things were working for his good, as the story shows later"
+      },
+      "refs": [
+        "Genesis 42:6",
+        "Genesis 42:20",
+        "Genesis 42:24",
+        "Genesis 45:5-7"
+      ],
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says Jacob little knew that the things he thought against him were working together for his good. Matthew Henry says Joseph was in honour and Simeon in the way to it, and that all these things proved to be for Jacob. Adam Clarke says that instead of being against him, all these things were for him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Genesis 42:36",
+          "quote": "Little did he know that God was dealing with him severely, but in kindness ... and that all those things he thought against Him were working together for his good.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 42:36",
+          "quote": "Joseph is not, and Simeon is not; whereas Joseph was in honour and Simeon in the way to it. ... he concludes, All these things are against me. It proved otherwise, that all these were for him, were working together for his good and the good of his family",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Genesis 42:36",
+          "quote": "All these things are against me, said poor desponding Jacob; whereas, instead of being against him, all these things were for him; and by all these means was the merciful God working for the preservation of himself and his family",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -11689,6 +12187,51 @@
         }
       ],
       "limit": "This is about how the verses tell the story. The visit and the brothers' fear are told as things that really happened."
+    },
+    {
+      "id": "genesis-43-33-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Genesis 43:33",
+      "strength": "widely agreed",
+      "short": "The brothers wonder how the ruler knows their ages",
+      "about": "Joseph’s brothers are seated by age, from the firstborn to the youngest, and they look at one another in astonishment. They wonder how the ruler of Egypt could know. The reader knows what they do not: he is their own brother (Genesis 42:8), who has yet to make himself known (Genesis 45:1).",
+      "figure": {
+        "name": "Dramatic irony",
+        "ref": "Genesis 43:33",
+        "words": "the men looked at one another in astonishment",
+        "means": "they wonder how this ruler knows their ages, not knowing that he is their brother"
+      },
+      "refs": [
+        "Genesis 42:8",
+        "Genesis 45:1"
+      ],
+      "evidence": "Joseph Benson says they were greatly surprised how Joseph should know their ages, and calls it a preparation for his making himself known. C. F. Keil (Keil and Delitzsch) says it gave them the idea that he had been supernaturally enlightened about their family. Matthew Henry says they little thought his kindness was a brother's, and that he seated them as if he could divine.",
+      "limit": "Some think that the brothers took these places themselves, by their own custom.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "Genesis 43:33",
+          "quote": "They were greatly surprised how he should know their respective ages, so as to place them, or cause them to sit down, exactly according to their seniority, as if he could certainly divine. Some, indeed, think they placed themselves so, according to their custom; but if so, why should particular notice be taken of it? ... This was, as it were, a preparative to the discovery of himself.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 43:33",
+          "quote": "the places were arranged for them according to their ages, so that they looked at one another with astonishment, since this arrangement necessarily impressed them with the idea that this great man had been supernaturally enlightened as to their family affairs.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 43:27-34",
+          "quote": "The great kindness that Joseph showed to them, while they little thought it was a brotherly kindness. ... He placed his brethren according to their seniority ... as if he could certainly divine.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "genesis-43-33-words-left-out",
@@ -12172,6 +12715,40 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "genesis-47-19-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Genesis 47:19",
+      "strength": "some interpreters",
+      "short": "“Perish” is said of both the people and the land",
+      "about": "The hungry Egyptians ask Joseph why they should perish, “we and our land as well”. One verb serves for both. It fits the people, who would die; of the land it can be read as lying desolate. The end of the verse says this of the land in plain words: “that the land may not become desolate”.",
+      "figure": {
+        "name": "Zeugma, or unequal yoke",
+        "ref": "Genesis 47:19",
+        "words": "perish",
+        "means": "to die, when said of the people; to lie desolate, when said of the land"
+      },
+      "original": {
+        "note": "In Hebrew the question uses the common verb “to die”, once, for the people and the land together. At the end of the verse the land has a verb of its own, “to be desolate”.",
+        "strong": [
+          "H4191",
+          "H3456"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) says the verb for dying is transferred per zeugma to the land, and that in the last clause another word is used to describe the destruction of the land.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 47:19",
+          "quote": "In the first clause נמוּת is transferred per zeugma to the land; in the last, the word תּשׁם is used to describe the destruction of the land.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The one word can also be taken to fit both, since land that lies untilled and bare may itself be said to die."
     },
     {
       "id": "genesis-47-30-type",
@@ -12928,6 +13505,47 @@
           "quote": "The salvation he waited for was Christ, the promised seed, whom he had spoken of ... The salvation he waited for was also heaven, the better country",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "genesis-49-18-prayer",
+      "kind": "figure",
+      "form": "prayer",
+      "ref": "Genesis 49:18",
+      "strength": "widely agreed",
+      "short": "Jacob turns from his sons to pray to the LORD",
+      "about": "In the middle of blessing his sons, Jacob stops speaking to them and speaks to God. He does not tell them that he hopes in the LORD; he says it to the LORD, as a prayer. The prayer can be read as showing his hope in God, and his confidence that his descendants would have God’s help.",
+      "figure": {
+        "name": "Euche, or prayer",
+        "ref": "Genesis 49:18",
+        "words": "O LORD",
+        "means": "said to God, not to his sons: Jacob’s waiting for God’s salvation is spoken as a prayer"
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the words an ejaculatory (short and sudden) prayer, in which Jacob expressed his confidence that his descendants would receive God's help. Matthew Henry says that with these words he pours out his soul into the bosom of his God. Adam Clarke calls them a remarkable ejaculation, by which he expressed his faith and hope in God.",
+      "limit": "The note does not settle which salvation Jacob has in view: God’s help for his descendants, or the promised Saviour.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Genesis 49:18",
+          "quote": "in the ejaculatory prayer, \"I wait for Thy salvation, O Jehovah!\" which was not a prayer for his own soul and its speedy redemption from all evil, but in which, as Calvin has strikingly shown, he expressed his confidence that his descendants would receive the help of his God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Genesis 49:18",
+          "quote": "with these words he pours out his soul into the bosom of his God, and even breathes it out. Note, The pious ejaculations of a warm and lively devotion, though sometimes they may be incoherent, are not therefore to be censured as impertinent ... It is no absurdity, when we are speaking to men, to lift up our hearts to God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Genesis 49:18",
+          "quote": "This is a remarkable ejaculation, and seems to stand perfectly unconnected with all that went before and all that follows ... by this he at once expressed both his faith and hope in God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

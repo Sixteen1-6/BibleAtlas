@@ -83,6 +83,40 @@
       ]
     },
     {
+      "id": "james-1-3-like-sentence-endings-and-beginnings",
+      "kind": "figure",
+      "form": "like-sentence-endings-and-beginnings",
+      "ref": "James 1:3-4",
+      "strength": "some interpreters",
+      "short": "“Perseverance” ends one line and opens the next",
+      "about": "James says that the testing of faith “develops perseverance”, and at once takes the word up again: “Allow perseverance to finish its work”. The word that closes verse 3 comes back as verse 4 opens, with only “Allow” before it in the BSB.",
+      "figure": {
+        "name": "Anadiplosis",
+        "ref": "James 1:3",
+        "words": "perseverance",
+        "means": "the last word of verse 3, taken up again as verse 4 opens: the perseverance that testing develops must finish its work"
+      },
+      "original": {
+        "note": "In Greek the word is hypomonē, “perseverance”. It is the last word of verse 3, and only the small words for “and” and “the” stand before it at the start of verse 4.",
+        "strong": [
+          "G5281"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the place under Anadiplosis, or Like Sentence Endings and Beginnings, and words it so that “patience” ends the first clause and begins the next.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "James 1:3",
+          "at": "Anadiplosis; or, Like Sentence Endings and Beginnings, p. 255",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/255/mode/1up",
+          "quote": "“The trying of your faith worketh patience , but patience -let it have its perfect work, etc.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "james-1-10-simile",
       "kind": "figure",
       "form": "simile",
@@ -1718,6 +1752,37 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/226/mode/1up",
           "quote": "The Polysyndeton here, Bengel says, expresses the caprice of a mind secure and indifferent-the will of a mind at ease.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "james-4-14-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "James 4:14",
+      "strength": "some interpreters",
+      "short": "Not knowing tomorrow, read as a note put in",
+      "about": "James speaks to those who say “Today or tomorrow we will go” (verse 13), then tells them what “you ought to say” (verse 15). This verse can be read as a note put in between. It says why such talk is absurd: no one knows what a day may bring.",
+      "refs": [
+        "James 4:13",
+        "James 4:15"
+      ],
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "James 4:14",
+        "words": "You do not even know what will happen tomorrow!",
+        "means": "the note put in: why it is absurd to talk so surely of the future, when no one knows what a day may bring"
+      },
+      "evidence": "Adam Clarke says the verse should be read in a parenthesis, and that it is not only impious but grossly absurd to speak thus of the future, when we do not know what a day may bring forth.",
+      "limit": "The BSB prints the verse without brackets, as sentences of its own.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "James 4:14",
+          "quote": "Whereas ye know not - This verse should be read in a parenthesis. It is not only impious, but grossly absurd, to speak thus concerning futurity, when ye know not what a day may bring forth. Life is utterly precarious; and God has not put it within the power of all the creatures he has made to command one moment of what is future.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

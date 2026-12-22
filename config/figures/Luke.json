@@ -875,6 +875,43 @@
       ]
     },
     {
+      "id": "luke-1-55-note-in-brackets",
+      "kind": "figure",
+      "form": "note-in-brackets",
+      "ref": "Luke 1:55",
+      "strength": "commonly held",
+      "short": "A clause set inside Mary’s sentence",
+      "about": "Mary praises God for remembering to be merciful (1:54). The words about His promise to the fathers can be read as a note put into that sentence, which then goes on: merciful to Abraham and his descendants forever. The note adds that He had promised it.",
+      "figure": {
+        "name": "Parenthesis",
+        "ref": "Luke 1:55",
+        "words": "as He promised to our fathers",
+        "means": "a clause put into the sentence about God’s mercy to Abraham and his descendants: He had promised it"
+      },
+      "refs": [
+        "Luke 1:54"
+      ],
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says the sense requires this clause to be read as a parenthesis. E. H. Plumptre (Ellicott’s Commentary) says that in the Greek Abraham and his seed belong to what had gone before, and he puts the clause in brackets: to remember His mercy to Abraham and his seed for ever.",
+      "limit": "The BSB prints no brackets here, and in English the next words, about Abraham and his descendants, can seem to explain who the fathers are. In Luke's Greek they can be joined to God's mercy in verse 54 instead.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 1:55",
+          "quote": "As he spake to our fathers--The sense requires this clause to be read as a parenthesis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Luke 1:55",
+          "quote": "As the sentence stands in English, the words “Abraham and his seed” seem in apposition with “forefathers,” and to be added as explaining it. In the Greek, however, they are in a different connection, and belong to what had gone before, the construction being as follows: “To remember His mercy (as He spake unto our forefathers) to Abraham and his seed for ever.”",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-1-68-type",
       "kind": "figure",
       "form": "type",
@@ -3188,6 +3225,49 @@
       ]
     },
     {
+      "id": "luke-7-12-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Luke 7:12",
+      "strength": "widely agreed",
+      "short": "A widow, and her only son",
+      "about": "Luke tells us two things about the dead man’s mother: he was her only son, and she was a widow. These details show how bitter her sorrow was, for with him she lost the one support she had left. In the next verse the Lord sees her and has compassion on her.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Luke 7:12",
+        "words": "the only son of his mother, and she was a widow",
+        "means": "two details of the scene, told to show how bitter the mother’s sorrow was"
+      },
+      "refs": [
+        "Luke 7:13"
+      ],
+      "evidence": "E. H. Plumptre (Ellicott’s Commentary) says the two facts are obviously stated as enhancing the bitterness of the mother’s sorrow. Matthew Henry: her sorrow for her only son was deep, and the deeper in that she was a widow, a full end made of her comforts. David Brown (Jamieson, Fausset and Brown) calls them affecting particulars, told with simplicity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "ellicott",
+          "on": "Luke 7:12",
+          "quote": "The two facts are obviously stated as enhancing the bitterness of the mother’s sorrow. The one prop of her life, the hope of her widowhood, had been taken from her.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 7:11-18",
+          "quote": "We may well think how deep the sorrow of this poor mother was for her only son ... and it was the deeper in that she was a widow, broken with breach upon breach, and a full end made of her comforts.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 7:12",
+          "quote": "only son, &c.--affecting particulars, told with delightful simplicity.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-7-12-many-ands",
       "kind": "figure",
       "form": "many-ands",
@@ -3470,6 +3550,50 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/221/mode/1up",
           "quote": "Here the woman’s devotion to the Lord is set forth in a gracious five-fold enumeration of the parts of which it was made up ... Five “ands” in one verse!",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "luke-7-39-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Luke 7:39",
+      "strength": "widely agreed",
+      "short": "Simon thinks Jesus does not know, but He does",
+      "about": "Simon decides that Jesus does not know what kind of woman is touching Him, and so is no prophet. The reader has already seen Jesus know what people were thinking (5:22). It does not occur to Simon that Jesus knows his thoughts as well, and in the next verse Jesus answers them.",
+      "refs": [
+        "Luke 5:22",
+        "Luke 7:40"
+      ],
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Luke 7:39",
+        "words": "If this man were a prophet, He would know",
+        "means": "Simon is sure that Jesus does not know, and does not suspect that Jesus knows even what he is thinking"
+      },
+      "evidence": "Matthew Henry says the Pharisee little thought that Christ knew what he was thinking. David Brown (Jamieson, Fausset and Brown) says Simon had not yet seen through his Guest, but his Guest had seen through him. John Calvin says Simon concluded, though erroneously, that Christ had not the Spirit of discernment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 7:36-50",
+          "quote": "The offence which the Pharisee took at Christ ... He said within himself (little thinking that Christ knew what he thought), This man, if he were a prophet, would then have so much knowledge as to perceive that this woman is a sinner",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 7:39",
+          "quote": "\"Ha! I have Him now; He plainly knows nothing of the person He allows to touch Him; and so, He can be no prophet.\" Not so fast, Simon; thou hast not seen through thy Guest yet, but He hath seen through thee.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Luke 7:37-39",
+          "quote": "She was, therefore, in the general estimation of men a sinner ... and this led Simon to conclude, though erroneously, that Christ had not the Spirit of discernment, since he was unacquainted with that infamy which was generally known.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7299,6 +7423,42 @@
       ]
     },
     {
+      "id": "luke-15-2-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Luke 15:2",
+      "strength": "commonly held",
+      "short": "They blame Jesus for doing what He came to do",
+      "about": "The Pharisees and scribes say this to find fault. The reader has already heard Jesus say why He eats with sinners: He came to call them to repentance (5:32). The grumblers do not have that in mind. They blame Him for the very work He came to do, and their words may tell a truth they do not see.",
+      "refs": [
+        "Luke 5:32"
+      ],
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Luke 15:2",
+        "words": "welcomes sinners and eats with them",
+        "means": "said as a complaint, by people who do not see that calling sinners is the very reason Jesus came"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) says their lips unconsciously utter a truth of unspeakable preciousness. Albert Barnes says they did not remember that the very object of His coming was to call the wicked from their ways and to save them from death.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Luke 15:2",
+          "quote": "took it ill, were scandalized at Him, and insinuated ... that He must have some secret sympathy with their character. But oh, what a truth of unspeakable preciousness do their lips, as on other occasions, unconsciously utter.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 15:2",
+          "quote": "They \"would\" not suppose that he admitted them to his society for the purpose of doing them good; nor did they remember that the very object of his coming was to call the wicked from their ways and to save them from death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-15-4-parable",
       "kind": "figure",
       "form": "parable",
@@ -7620,6 +7780,39 @@
           "quote": "Sin is committed in contempt of God's authority over us: We have sinned against Heaven. God is here called Heaven, to signify how highly he is exalted above us, and the dominion he has over us, for the Heavens do rule.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "luke-15-20-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Luke 15:20",
+      "strength": "commonly held",
+      "short": "“Still in the distance”: a small, vivid detail",
+      "about": "Jesus does not only say that the father welcomed his son. He tells how far off the son still was when his father saw him and was moved with compassion. The detail makes the picture vivid, and it can be read as showing how ready God is to meet sinners who are coming back to Him.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Luke 15:20",
+        "words": "while he was still in the distance",
+        "means": "how far off the son still was when his father saw him: a vivid detail, which can show how ready God is to meet those who come back to Him"
+      },
+      "evidence": "Albert Barnes calls these words a beautiful description, the image of a father seeing his son in rags, poor and emaciated, and yet recognizing him. Matthew Henry says how lively the images are, and that the father's seeing him a great way off intimates God's readiness to meet those coming towards Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 15:20",
+          "quote": "A great way off - This is a beautiful description - the image of his father's happening to see him clad in rags, poor, and emaciated, and yet he recognized \"his son,\" and all the feelings of a father prompted him to go and embrace him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Luke 15:11-32",
+          "quote": "How lively are the images presented here! [1.] Here were eyes of mercy, and those eyes quick-sighted: When he was yet a great way off his father saw him ... This intimates God's desire of the conversion of sinners, and his readiness to meet them that are coming towards him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -8810,6 +9003,35 @@
           "quote": "In the parable Christ describes to us a widow, who obtained what she wanted from an unjust and cruel judge, because she did not cease to make earnest demands. ... The parties between whom the comparison is drawn are, indeed, by no means equal; for there is a wide difference between a wicked and cruel man and God, who is naturally inclined to mercy.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "luke-18-3-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Luke 18:3",
+      "strength": "some interpreters",
+      "short": "“A widow”: a detail that may add to the story",
+      "about": "The one who pleads for justice in this story is a widow. Widows were defenseless and often poor, and people in power could easily wrong them. Judges were to help them: “plead the case of the widow” (Isaiah 1:17). This one detail can draw the hearer further into the story.",
+      "refs": [
+        "Isaiah 1:17"
+      ],
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Luke 18:3",
+        "words": "a widow",
+        "means": "a defenseless woman, whom people in power could easily wrong; the detail can give the story more interest"
+      },
+      "evidence": "Albert Barnes says that her being a widow is a circumstance that gives increasing interest to the parable: judges were bound to show special attention to widows, because they were defenseless, commonly poor and liable to be oppressed by those in power.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Luke 18:3",
+          "quote": "A widow - This is a circumstance that gives increasing interest to the parable. Judges were bound to show special attention to widows ... The reason of this was that they were defenseless, were commonly poor, and were liable to be oppressed by those in power.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -10847,6 +11069,53 @@
       ]
     },
     {
+      "id": "luke-24-16-reader-knows-more-than-the-speaker",
+      "kind": "figure",
+      "form": "reader-knows-more-than-the-speaker",
+      "ref": "Luke 24:16",
+      "strength": "widely agreed",
+      "short": "The reader knows it is Jesus; the two do not",
+      "about": "Luke has just told the reader that Jesus Himself is walking with the two disciples (24:15). They do not know Him. They take Him for a stranger, and Cleopas even asks if He is the only visitor who does not know what happened (24:18). They know Him only when their eyes are opened (24:31).",
+      "refs": [
+        "Luke 24:15",
+        "Luke 24:18",
+        "Luke 24:31",
+        "Mark 16:12"
+      ],
+      "figure": {
+        "name": "Dramatic irony, or irony in the story",
+        "ref": "Luke 24:16",
+        "words": "their eyes were kept from recognizing Him",
+        "means": "the two disciples do not know what the reader has just been told: the stranger walking with them is Jesus"
+      },
+      "evidence": "Matthew Henry says they had Christ with them but were not at first aware of it, and little thought it was Jesus Himself talking with them. David Brown (Jamieson, Fausset and Brown) says they did not believe He was alive, and His company was the last thing they would expect. Albert Barnes says they appear to have taken Him for a stranger.",
+      "limit": "This note does not settle how their eyes were kept from knowing Him. Mark 16:12 says that Jesus appeared in a different form to two of them as they walked in the country.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Luke 24:13-35",
+          "quote": "though they had Christ with them, they were not at first aware of it ... The conference that was between Christ and them, when he knew them, and they knew not him. ... But still they little thought that it was Jesus himself that was all this while talking with them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Luke 24:16",
+          "quote": "eyes holden--Partly He was \"in another form\" ... and partly there seems to have been an operation on their own vision; though certainly, as they did not believe that He was alive, His company as a fellow traveller was the last thing they would expect",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Luke 24:18",
+          "quote": "The word \"stranger\" here denotes one who had come to reside at a place only for a \"time,\" not a permanent inhabitant. ... They appear to have taken Jesus to be such a stranger or foreigner.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "luke-24-26-question",
       "kind": "figure",
       "form": "question",
@@ -10887,6 +11156,36 @@
           "quote": "What he reproved them for was their not understanding and believing the prophets, which, he said, declared that, before the Messiah should enter into his glory, he must suffer such things as they said their Master had suffered.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "luke-24-27-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Luke 24:27",
+      "strength": "some interpreters",
+      "short": "“Beginning” may strictly fit only Moses",
+      "about": "The one word “beginning” is joined both to Moses and to all the Prophets, though strictly it may fit only Moses: Jesus began with Moses and went on through the Prophets. Put this way, the words can turn our eyes to the books themselves, the Scriptures that He explained.",
+      "figure": {
+        "name": "Zeugma, or unequal yoke",
+        "part": "Ante-Yoke (Protozeugma)",
+        "ref": "Luke 24:27",
+        "words": "beginning with Moses and all the Prophets",
+        "means": "read this way, He began with Moses and went on through all the Prophets; “beginning” strictly fits only Moses"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Protozeugma, or Ante-Yoke: the verb beginning suits only Moses, a verb such as going through would suit the prophets better, and the stress is on the books the risen Lord explained.",
+      "limit": "In Luke's Greek “beginning” may also be taken by itself: Jesus began to speak, and explained from Moses and from all the Prophets.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Luke 24:27",
+          "at": "Protozeugma, or Ante-Yoke, p. 133",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/133/mode/1up",
+          "quote": "Here the verb “beginning” suits, of course, only “Moses”; and some such verb as going through would be more appropriate; as he could not begin at all the “prophets.” This figure tells us that it is not the act which we are to think of, but the books and the Scripture that we are to emphasize as being the subject of the Risen Lord’s exposition",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },

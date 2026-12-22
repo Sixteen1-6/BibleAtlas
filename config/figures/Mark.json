@@ -1369,6 +1369,50 @@
       ]
     },
     {
+      "id": "mark-5-40-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Mark 5:40",
+      "strength": "widely agreed",
+      "short": "They laugh, sure that the child is dead",
+      "about": "Jesus has said that the child is not dead but asleep (5:39), and the people in the house laugh at Him. Luke adds that they knew she was dead (8:53). The detail matters: their laughter shows that they had no doubt of her death, and so it confirms the miracle when He raises her.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Mark 5:40",
+        "words": "they laughed at Him",
+        "means": "a detail of the scene that shows they were sure the child was dead, and so confirms the miracle"
+      },
+      "refs": [
+        "Mark 5:39",
+        "Luke 8:53"
+      ],
+      "evidence": "John Calvin: that those who ridiculed Him had no doubt at all of her death was a further confirmation of the miracle. David Brown (Jamieson, Fausset and Brown): an important testimony to the reality of her death. Matthew Henry: it was beyond dispute that the child was really dead, and their laughing at Christ serves for the proof of this.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Mark 5:39-40",
+          "quote": "That he was ridiculed by thoughtless and ignorant people ... ought not to awaken surprise. And yet this very circumstance was an additional confirmation of the miracle, that those persons entertained no doubt whatever as to her death.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Mark 5:40",
+          "quote": "And they laughed him to scorn--rather, simply, \"laughed at Him\"--\"knowing that she was dead\" ( Luk 8:53 ); an important testimony this to the reality of her death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Mark 5:35-43",
+          "quote": "it was evident beyond dispute, that the child was really and truly dead. Their laughing Christ to scorn, for saying, She is not dead, but sleepeth, though highly reprehensible, serves for the proof of this.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "mark-6-5-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2028,6 +2072,36 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/496/mode/1up",
           "quote": "“And he spake the word with boldness”:  i.e. , boldly, openly, or publicly.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "mark-9-14-description-of-circumstances",
+      "kind": "figure",
+      "form": "description-of-circumstances",
+      "ref": "Mark 9:14",
+      "strength": "some interpreters",
+      "short": "The scene Mark sets before a sharp rebuke",
+      "about": "Only Mark tells that scribes were arguing with the disciples when Jesus came down from the mountain. The detail can explain His sharp words in verse 19, “O unbelieving generation!” Read this way, they are aimed at the malice of the scribes, not at the disciples or the boy’s father.",
+      "figure": {
+        "name": "Peristasis",
+        "ref": "Mark 9:14",
+        "words": "scribes arguing with them",
+        "means": "a detail of the scene that can explain the rebuke in verse 19: the scribes’ malice may be what draws it"
+      },
+      "refs": [
+        "Mark 9:19"
+      ],
+      "evidence": "John Calvin says that Mark explains the circumstances very minutely. Some had supposed the rebuke was meant for the disciples or for the father, but he concludes from the circumstances Mark relates that the indignation of Christ was directed against the malice of the scribes.",
+      "limit": "Others have taken the rebuke as meant for the disciples, or for the father of the boy.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Mark 9:14",
+          "quote": "Mark is more full, and explains the circumstances very minutely ... some commentators have fallen into the mistake of supposing that this rebuke was directed either against the disciples, or against the father ... if we duly consider all the circumstances of the case, as they are related by Mark ... the indignation of Christ was directed against the malice of the scribes",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -2913,6 +2987,44 @@
           "at": "Parœmiœ which appear for the first time in Scripture, p. 763",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/763/mode/1up",
           "quote": "Parœmiœ which appear for the first time in Scripture; but ... have since passed into general use as proverbial sayings ... “He that endureth to the end shall be saved.” This Parœmia is further used Dan 12:12 ... Mat 24:13 ... Mar 13:13, etc. and refers to the faithful remnant of Jews enduring to the end of the coming “great tribulation.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "mark-13-26-unequal-yoke",
+      "kind": "figure",
+      "form": "unequal-yoke",
+      "ref": "Mark 13:26",
+      "strength": "some interpreters",
+      "short": "One “great” for both the power and the glory",
+      "about": "Jesus says that the Son of Man will come with great power and glory. The one word “great” can be read with both: the power will be great, and the glory will be great. Joined to both at once, it may stress the greatness of each more than saying it twice would.",
+      "figure": {
+        "name": "Zeugma",
+        "part": "Middle-Yoke",
+        "ref": "Mark 13:26",
+        "words": "great power and glory",
+        "means": "one word, “great”, goes with both: great power and great glory"
+      },
+      "original": {
+        "note": "In Mark’s Greek the word for “great”, pollēs, stands between dunameōs (power) and doxēs (glory).",
+        "strong": [
+          "G4183",
+          "G1411",
+          "G1391"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists this verse under Mesozeugma, or Middle-Yoke: in the Greek the adjective is put between the two nouns and applies to both. It calls attention to the fact that the power will be great and the glory will be great, and stresses both more than if it had been stated in so many words.",
+      "limit": "The word “great” suits both nouns here. The figure is that it is said only once and serves for both.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Mark 13:26",
+          "at": "Mesozeugma; or, Middle-Yoke, p. 134",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/134/mode/1up",
+          "quote": "Here in the Greek the adjective is put between the two nouns, thus: “Power, great, and glory,” and it applies to both in a peculiar manner. This Zeugma calls our attention to the fact that the power will be great and the glory will be great: and this more effectually emphasizes the greatness of both, than if it had been stated in so many words.",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
