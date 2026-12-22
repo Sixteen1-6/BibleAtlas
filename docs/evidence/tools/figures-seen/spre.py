@@ -35,7 +35,8 @@ for i, row in enumerate(rows):
     if why is None:
         x = {'id': A.id_for(r['ref'], r['form']), 'form': r['form'], 'ref': r['ref'], 'words': r['words'], 'methods': r['methods']}
         if r.get('original'):
-            x['original'] = r['original']
+            # a word said twice is tagged twice by the search; sapply names each tag once, so it is checked that way here
+            x['original'] = list(dict.fromkeys(r['original']))
         why = A.check(x, forms)
         if why:
             why = A.refused(why)
