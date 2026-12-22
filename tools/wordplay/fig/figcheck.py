@@ -600,7 +600,8 @@ class Check:
                 if not strong_ok(s):
                     self.fail(at, f'root {s!r} must be H or G and four digits, as H1870')
                     continue
-                hit = any(lemma_matches(LEM[w[3]], s) for a, z in named for x in range(a, z + 1) for w in verse_words(x))
+                # the engine counts only words of its main text: a word flagged as other editions' only (Mark 16:9-20, John 7:53-8:11) is no hit
+                hit = any(not w[5] & 2 and lemma_matches(LEM[w[3]], s) for a, z in named for x in range(a, z + 1) for w in verse_words(x))
                 if not hit:
                     self.fail(at, f'root {s} is not in the verses the note names')
         if 'defined' in n:

@@ -57,7 +57,7 @@ def span(n):
     return (n['kind'], n['form'], fc.resolve(n['ref']), tuple(sorted(x['who'] for x in n.get('sides', []))))
 
 
-report = {'batches': {}, 'dropped_cites': [], 'held': [], 'needs_writer': [], 'duplicates': [], 'renamed': [], 'unfinished': []}
+report = {'batches': {}, 'dropped_cites': [], 'held': [], 'needs_writer': [], 'duplicates': [], 'renamed': [], 'originals_dropped': [], 'unfinished': []}
 
 # main's notes
 live, live_span = {}, {}
@@ -139,6 +139,13 @@ for b in batches:
             report['renamed'].append({'batch': k, 'from': base, 'to': n['id']})
             for r in recs:
                 r['note'] = n['id']
+        if n.get('original'):
+            # the engine counts no root of a word only other editions have (Mark 16:9-20, John 7:53-8:11)
+            vs = [x for r in [n['ref'], *n.get('refs', [])] for a, z in [fc.resolve(r)] for x in range(a, z + 1)]
+            hit = lambda s, only: any(fc.lemma_matches(fc.LEM[w[3]], s) and bool(w[5] & 2) == only for x in vs for w in fc.verse_words(x))
+            gone = [s for s in n['original'].get('strong', []) if not hit(s, False) and hit(s, True)]
+            if gone:
+                report['originals_dropped'].append({'batch': k, 'note': n['id'], 'original': n.pop('original'), 'why': f'{", ".join(gone)}: a word only other editions have, whose root the build does not count'})
         ck = fc.Check(local=True)
         ck.note(n, set())
         if ck.errors:

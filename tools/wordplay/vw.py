@@ -33,4 +33,4 @@ for arg in sys.argv[1:]:
         print(f"== {b['name']} {c}:{v}  {text}")
         for k, w in enumerate(words):
             i = w[3]
-            print(f"  {k:>2} {w[0]:<16} {w[1]:<18} {lem['key'][i]:<8} {lem['word'][i]} ({lem['translit'][i]}) \"{w[2]}\"")
+            print(f"  {k:>2} {w[0]:<16} {w[1]:<18} {lem['key'][i]:<8} {lem['word'][i]} ({lem['translit'][i]}) \"{w[2]}\"" + ("  [other editions only: do not list its root]" if w[5] & 2 else ''))

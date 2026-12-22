@@ -179,6 +179,8 @@ const TOOLS = `Tools (run with python3 -I). Do not download, clone or install an
 
 
 const BATCHES = args.batches
+// args.note: what this hand-off's forms need, for the writer and the skeptic alike
+const FORMNOTE = args.note ? `\n\nWhat the forms in this hand-off need:\n${args.note}` : ''
 const keyOf = (k) => `h${NN}-${String(k).padStart(2, '0')}`
 const strip = (notes) => JSON.stringify(notes || [], null, 1)
 const PCHK = `python3 -I ${F}/poetrycheck.py <file>`
@@ -188,9 +190,9 @@ const res = await pipeline(
   (k) => (args.have || []).includes(k) ? { notes: [{ id: 'saved' }], dropped: [], fromFile: true } : agent(`${ABOUT}
 
 You turn one batch of candidates into notes. Your batch's reading is already gathered in ${H}/work/${keyOf(k)}/pack.md (made by prep.py with the tools below: each candidate's line in the hand-off, vw.py, poetrycheck.py --lines, figname.py, cq.py all for the quotable local works, and the full remark each candidate quotes). Read it first, with the Read tool in parts, and run the tools only for what it lacks: other verses, bm.py, cat.py, resolve.py, a Bible Hub page.
-Each candidate gives: form (the form its note takes), figure and label (what the search took it for), ref (its verses), tier, quotes (sentences where a quotable writer names it, with the writer the cite list gives for that book and the verse he heads the remark with), bullinger (Bullinger's own words on it, if any), others (Gill, Wesley or Geneva sentences: leads for a second writer, never quoted), why (the search's own note on it), live (live figure notes whose verses meet it) and layers (live Layers notes on those verses). Leave out a candidate when a live figure note already has the same form on the same place.
+Each candidate gives: form (the form its note takes), figure and label (what the search took it for), ref (its verses), tier, quotes (sentences where a quotable writer names it, with the writer the cite list gives for that book and the verse he heads the remark with), bullinger (Bullinger's own words on it, if any), others (Gill, Wesley or Geneva sentences: leads for a second writer, never quoted), why (the search's own note on it), live (live figure notes whose verses meet it) and layers (live Layers notes on those verses). Some also give headed or also_headed: the writer heads his remark there but speaks of the words at ref, where the note belongs (its cite's on still names the heading the copy gives). If the words he means turn out to stand in another verse nearby, put the note there. Leave out a candidate when a live figure note already has the same form on the same place.
 
-${FORMAT}
+${FORMAT}${FORMNOTE}
 
 ${RULE}
 
@@ -209,7 +211,7 @@ Save your notes to ${H}/work/${keyOf(k)}/draft.json as {"notes": [...]}, run ${F
 You are the skeptic for one batch of draft notes, before they go live. Find what is wrong and fix it, or drop the note. The drafts:
 ${draft.fromFile ? `they are saved in ${H}/work/${keyOf(k)}/draft.json, an object {"notes": [...]} a writer made earlier. Read the whole file with the Read tool (in parts if it is long) before you check anything; it is the only copy of the drafts.` : strip(draft.notes)}
 
-${FORMAT}
+${FORMAT}${FORMNOTE}
 
 ${RULE}
 
@@ -244,7 +246,7 @@ ${JSON.stringify(r.judged.verdicts || [], null, 1)}
 Draft notes the skeptic dropped:
 ${strip(dropped)}
 
-${FORMAT}
+${FORMAT}${FORMNOTE}
 
 ${RULE}
 
