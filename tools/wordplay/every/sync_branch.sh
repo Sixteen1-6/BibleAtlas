@@ -7,7 +7,8 @@ cd $R; test "$(git branch --show-current)" = claude/project-thread-1eyqzh
 for f in $T/*.py $T/*.js $T/*.sh; do b=$(basename "$f"); [ -f "$E/$b" ] && cp "$E/$b" "$T/$b" || true; done
 cp $E/sample.py $E/bfmap.py $E/bfall.py $E/mk_left.py $E/pageheld.py $E/bfneed.py $E/bfterms.py $E/bfload.py $E/bfhand.json $E/fixes.json $E/bfsearch.js $E/every-cited4.js $E/every-cited5.js $E/every-cited6.js $E/every-cited6d.js $E/every-cited7.js $E/every-cited8.js $E/mk_wpl50.py $E/mk_wpl50c.py $E/mk_left51.py $E/pattern-definitions.js $E/bfwords.py $E/bftwice.py $E/samp.py $E/mk_js5.py $E/mk_notes33.py $E/show.py $E/sync_branch.sh $T/
 for f in cq.py vw.py figname.py fig/poetrycheck.py fig/figcheck.py; do [ -f $R/tools/wordplay/$f ] && cp $S/wp/$f $R/tools/wordplay/$f || true; done
-mkdir -p $T/ship $T/finds $T/finds/records
+mkdir -p $T/ship $T/finds $T/finds/records $T/definitions
+cp $S/defs/defs.py $S/defs/mk.py $T/definitions/
 cp $S/ship/one.sh $S/ship/one2.sh $S/ship/next.sh $S/ship/rep.py $S/ship/care.py $S/ship/pagecheck.py $T/ship/
 cp $S/wpl/*.py $S/wpl/*.js $T/finds/; cp $S/wpl/look.json $S/wpl/runs.json $T/finds/records/
 cp $E/leftover.json $T/records/
