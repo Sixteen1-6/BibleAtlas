@@ -1,6 +1,43 @@
 {
   "notes": [
     {
+      "id": "hebrews-1-1-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Hebrews 1:1",
+      "strength": "some interpreters",
+      "short": "The letter's first words begin alike in the Greek",
+      "about": "The letter opens with how God spoke through the prophets: on many occasions and in many ways. In the Greek the two words for this both begin with polu, many, and both end with the same sound; the next word, “past,” begins with p as well. So “many” is heard twice at the very start.",
+      "figure": {
+        "name": "Homœopropheron, or alliteration",
+        "ref": "Hebrews 1:1",
+        "words": "many past occasions and in many different ways",
+        "means": "two Greek words that both begin with polu, many: in many parts and in many ways"
+      },
+      "original": {
+        "note": "In Greek the words are polumerōs kai polutropōs palai. The two long words begin with polu, many; the last, palai, means long ago.",
+        "strong": [
+          "G4181",
+          "G4187",
+          "G3819"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Homœopropheron, or Alliteration, gives the Greek, polumerōs kai polutropōs palai, and renders it in many parts and many ways of old. He says the two words both begin with poly and end with ōs.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 1:1",
+          "at": "Homœopropheron; or, Alliteration, pp. 175-176",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/175/mode/1up",
+          "quote": "πολυμερῶς καὶ πολυτρόπως πάλαι ... “ in many parts and many ways of old .” Here, there is both Homœopropheron and Homœteleuton: the two words both beginning with poly - and ending with - ōs",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The likeness of sound is in the Greek and not in the English; the BSB keeps only the repeated “many.”"
+    },
+    {
       "id": "hebrews-1-1-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -2580,6 +2617,56 @@
           "quote": "The phrase νεκρα εργα, dead works, occurs but once more in the sacred writings, and that is in Heb 9:14 of this epistle; and in both places it seems to signify such works as deserve death - works of those who were dead in trespasses, and dead in sins; and dead by sentence of the law, because they had by these works broken the law.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hebrews-6-1-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "Hebrews 6:1-3",
+      "strength": "widely agreed",
+      "short": "From the first lessons on to higher teaching",
+      "about": "The writer names the first lessons of the faith, such as repentance and faith in God, only in a short list. He says no more of them for now and moves on to higher teaching. The brief mention is the turning point between what his readers learned at the start and the subject he has in hand.",
+      "figure": {
+        "name": "Metabasis, or transition",
+        "ref": "Hebrews 6:1",
+        "words": "leave the elementary teachings about Christ and go on",
+        "means": "the first lessons are briefly named and set aside, so that he can turn to higher teaching"
+      },
+      "evidence": "E. W. Bullinger, under Metabasis; or, Transition, says the first principles are briefly hinted at and the transition is at once made to the subject in hand. Albert Barnes: passing by them to advance to something higher. Joseph Benson: saying no more of them for the present. W. F. Moulton (Ellicott's Commentary): ceasing to speak of elementary truths, which this letter will not take up.",
+      "limit": "The words are not only about the course of the letter. They also call the readers themselves not to linger at the first lessons.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Hebrews 6:1-3",
+          "at": "Metabasis; or, Transition, pp. 908-909",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/908/mode/1up",
+          "quote": "In verse 1, the “first principles” are mentioned; and, these having been briefly hinted at, the transition is at once made to the subject in hand.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Hebrews 6:1",
+          "quote": "Leaving - Dismissing; intermitting; passing by the consideration of with a view to advance to something higher. The apostle refers to his discussion of the subject, and also to their condition. He wished to go on to the contemplation of higher doctrines, and he desired that they should no longer linger around the mere elements.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Hebrews 6:1",
+          "quote": "it is high time for you to labour for more knowledge and grace, and for me to instruct you further; leaving the principles of the doctrine of Christ That is, saying no more for the present, of those things in which those who embrace Christianity are wont to be first instructed.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 6:1",
+          "quote": "though the direct meaning of “leaving the doctrine of the beginning” is ceasing to speak of elementary truths, there is included the further thought of passing away from that region of spiritual life ... the particulars which follow are intended to illustrate the nature of the elementary teaching which will not be taken up in this Epistle.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -7347,6 +7434,44 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "hebrews-13-8-transition",
+      "kind": "figure",
+      "form": "transition",
+      "ref": "Hebrews 13:8",
+      "strength": "commonly held",
+      "short": "A bridge from past leaders to steady teaching",
+      "about": "The verse before speaks of the leaders who taught these readers, and the verse after warns against strange teachings. This line joins the two. The leaders are gone, but Jesus Christ stays the same, and so the teaching about Him does not change either.",
+      "figure": {
+        "name": "Metabasis, or transition",
+        "ref": "Hebrews 13:8",
+        "words": "Jesus Christ is the same",
+        "means": "joins the leaders who have passed away (verse 7) to the warning against strange teachings (verse 9)"
+      },
+      "refs": [
+        "Hebrews 13:7",
+        "Hebrews 13:9"
+      ],
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the doctrine is the same, not variable, and that this verse thus forms the transition between verses 7 and 9. W. F. Moulton (Ellicott's Commentary) says the earlier guides have passed away while their Lord abides the same, and that the verse stands connected with what precedes and with what follows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Hebrews 13:8",
+          "quote": "This verse is not, as some read it, in apposition with \"the end of their conversation\" ( Heb 13:7 ), but forms the transition. ... So the doctrine is the same, not variable: this verse thus forms the transition between Heb 13:7 and Heb 13:9 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Hebrews 13:8",
+          "quote": "Their earlier guides have passed away ( Heb 13:7 ); their Lord and Saviour abides the same for ever. He who is the subject of all Christian teaching is the same, therefore ( Heb 13:9 ) ... Thus, this verse stands connected both with what precedes and with what follows.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Some join this line to verse 7 alone, taking Jesus Christ Himself as the outcome of the leaders' way of life. The BSB sets it as a sentence of its own."
     },
     {
       "id": "hebrews-13-9-synecdoche",

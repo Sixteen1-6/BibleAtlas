@@ -3954,6 +3954,43 @@
       ]
     },
     {
+      "id": "psalm-7-5-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 7:5",
+      "strength": "commonly held",
+      "short": "David calls down harm on himself if he is guilty",
+      "about": "David has been accused of doing wrong. If the charge is true, he says, let his enemy chase him, catch him, trample him and leave his honor in the dust. By calling this down on himself he appeals to God, who knows his heart, and declares that he is innocent.",
+      "refs": [
+        "Psalm 7:3-4"
+      ],
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 7:5",
+        "words": "may my enemy pursue me and overtake me",
+        "means": "harm David calls down on himself if he has done what he is accused of"
+      },
+      "evidence": "Matthew Henry says David solemnly protests his innocence of what he was accused of, and by a dreadful imprecation appeals to God, the searcher of hearts, about it. Adam Clarke says David clears himself by a strong appeal to his Judge, and an imprecation that, if he had planned any such thing, he might meet with nothing but curse and calamity.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 7:3-5",
+          "quote": "He makes a solemn protestation of his innocency as to those things whereof he was accused, and by a dreadful imprecation appeals to God, the searcher of hearts, concerning it",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 7:3-5",
+          "quote": "clears himself of them by a strong appeal to his Judge; and an imprecation that, if he had meditated or designed any such thing, he might meet with nothing but curse and calamity either from God or man.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be read more simply: David would be willing to be treated in this way if the charge were true."
+    },
+    {
       "id": "psalm-7-5-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -6282,6 +6319,39 @@
       ]
     },
     {
+      "id": "psalm-14-7-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Psalm 14:7",
+      "strength": "some interpreters",
+      "short": "“Restores” and “captive” begin alike in Hebrew",
+      "about": "The psalm ends by looking to the day when the LORD “restores His captive people”. In Hebrew the word for restores and the word for captivity begin with the same sounds, sh and v. The form of the verb used here may have been chosen so that the two words would chime.",
+      "figure": {
+        "name": "Homœopropheron, or alliteration",
+        "ref": "Psalm 14:7",
+        "words": "restores His captive",
+        "means": "two Hebrew words that begin alike, shuv (turn back, restore) and shevut (captivity)"
+      },
+      "original": {
+        "note": "In Hebrew the words are shuv, “turn back” or “restore”, here with a short “when” joined to the front of it, and shevut, “captivity”, with only the LORD's name between them.",
+        "strong": [
+          "H7725",
+          "H7622"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the psalm uses this form of the verb shuv, rather than the other form found in Jeremiah, in favor of the alliteration with shevut.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 14:7",
+          "quote": "שׁוּב has here ... the Kal being preferred to the Hiph. השׁיב ( Jer 32:44 ; Jer 33:11 ) in favour of the alliteration with שׁבוּת (from שׁבה to make any one a prisoner of war)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-15-1-type",
       "kind": "figure",
       "form": "type",
@@ -6900,6 +6970,48 @@
           "source": "keil-delitzsch",
           "on": "Psalm 17:13-14",
           "quote": "The words \"whose belly Thou fillest with Thy treasure\" ... the usual participial form ... (from צפן to hold anything close to one, to hold back, to keep by one)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-17-14-resumption",
+      "kind": "figure",
+      "form": "resumption",
+      "ref": "Psalm 17:14",
+      "strength": "commonly held",
+      "short": "“From men” is said again after a break",
+      "about": "David asks to be delivered “from such men”, then calls on the LORD and His hand. After that break he says the words again and adds more: “from men of the world”. The first “from men” can be read as a thought left unfinished, which the second takes up again and completes.",
+      "refs": [
+        "Psalm 17:13"
+      ],
+      "figure": {
+        "name": "Epanalepsis, or resumption",
+        "ref": "Psalm 17:14",
+        "words": "from men",
+        "means": "the words “from such men” taken up again after the break, now with more added"
+      },
+      "original": {
+        "note": "In Hebrew it is the very same word both times, mimetim, “from men”, with the words for Your hand and the LORD's name standing between.",
+        "strong": [
+          "H4962"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the word for from men gives no complete sense at first, and is repeated and made complete after the words about God's hand interrupt it: the thought is obstructed and then resumed. Albert Barnes says David prays to be delivered from men by God's hand, then repeats the prayer, from men, I say, and adds, from the world.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 17:13-14",
+          "quote": "The word ממתים ... which of itself gives no complete sense, is repeated and made complete after the interruption cause by the insertion of ידך ה, - a remarkable manner of obstructing and then resuming the thought",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 17:14",
+          "quote": "The psalmist prays first that he may be delivered from men by the hand of God. He then \"repeats\" the prayer, \"from men, I say,\" and then adds, \"from the world.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -10186,6 +10298,42 @@
       ]
     },
     {
+      "id": "psalm-24-6-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Psalm 24:6",
+      "strength": "some interpreters",
+      "short": "“Generation” and “seek” begin alike in Hebrew",
+      "about": "Those who may stand in God's holy place are “the generation of those who seek Him”. In Hebrew, generation (dor) and those who seek Him (doreshav) begin with the same sounds, d and r. Generation here can mean people joined by a like heart, not by living at the same time.",
+      "refs": [
+        "Psalm 24:3-4"
+      ],
+      "figure": {
+        "name": "Homœopropheron, or alliteration",
+        "ref": "Psalm 24:6",
+        "words": "generation of those who seek Him",
+        "means": "two Hebrew words side by side that begin alike, dor (generation) and doreshav (those who seek Him)"
+      },
+      "original": {
+        "note": "In Hebrew the two words stand next to each other: dor, “generation”, and doreshav, “those who seek Him”.",
+        "strong": [
+          "H1755",
+          "H1875"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the word for generation here means a whole group bound together by similarity of disposition, not by living at one time, and that it is an alliteration with the word for those who seek Him, which follows.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 24:1-6",
+          "quote": "דּור ... is used here ... of a collective whole, whose bond of union is not contemporaneousness, but similarity of disposition; and it is an alliteration with the דּרשׁיו (Chethb דרשו, without the Jod plur.) which follows.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-24-7-type",
       "kind": "figure",
       "form": "type",
@@ -11926,6 +12074,56 @@
       ]
     },
     {
+      "id": "psalm-31-17-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 31:17",
+      "strength": "widely agreed",
+      "short": "David asks God to put the wicked to shame",
+      "about": "David asks not to be put to shame, then asks that the wicked be, and that they lie silent in Sheol, the grave. He asks God to do it and leaves the judgment to Him. The prayer is that those who hunt him would be stopped and that the wicked would not triumph.",
+      "refs": [
+        "Psalm 31:15"
+      ],
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 31:17",
+        "words": "Let the wicked be put to shame",
+        "means": "a prayer that God would bring shame on the wicked, so that they do not triumph"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says David imprecates God's displeasure on the wicked and prays that their persecution be stopped. Albert Barnes calls it a prayer that the wicked may not triumph. Matthew Poole words it as asking God to cut them off by His just judgment. Matthew Henry says David asks that shame and silence be the portion of the wicked.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 31:16-18",
+          "quote": "Deprecating from himself, he imprecates on the wicked God's displeasure, and prays that their virulent persecution of him may be stopped.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 31:17",
+          "quote": "the meaning here is, let them be cut off and consigned to that land of silence. It is a prayer that the wicked may not triumph.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 31:17",
+          "quote": "That shame and silence might be the portion of wicked people, and particularly of his enemies. ... \"Lord,\" says he, \"let them be made ashamed of that confidence by the disappointment of their expectations,\"",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Psalm 31:17",
+          "quote": "Seeing they are implacable in their malice and rage against innocent and good men, do thou cut them off by thy just judgment",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/psalms/31.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-31-19-exclamation",
       "kind": "figure",
       "form": "exclamation",
@@ -12927,6 +13125,47 @@
       ]
     },
     {
+      "id": "psalm-35-4-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 35:4",
+      "strength": "widely agreed",
+      "short": "David asks God to shame those who seek his life",
+      "about": "David asks that those who want him dead be shamed and driven back. He prays it to God, so that their plans against him would fail. It can be read as aimed at their schemes to kill an innocent man, not at their souls.",
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 35:4",
+        "words": "be disgraced and put to shame",
+        "means": "a prayer that God would defeat those who seek David's life"
+      },
+      "evidence": "Adam Clarke says these imprecations are legitimate: they are against the enemies' schemes to destroy an innocent man, not against their souls. Matthew Henry says the words may be a prayer for their repentance or, if they do not repent, for their defeat and so their shame. Albert Barnes: let them, through God's help for David, be so overcome that they are ashamed; let God turn them back.",
+      "limit": "The words can also be taken as a prayer that these enemies would repent and be ashamed of their sins, or as saying what will happen to them: they shall be put to shame.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Psalm 35:4",
+          "quote": "The imprecations in these verses against enemies are all legitimate. They are not against the souls or eternal welfare of those sinners, but against their schemes and plans for destroying the life of an innocent man",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 35:4-6",
+          "quote": "David here prays, 1. Against his many enemies ... Or, as Dr. Hammond reads it, They shall be confounded, they shall be turned back. This may be taken as a prayer for their repentance, for all penitents are put to shame for their sins ... Or, if they were not brought to repentance, David prays that they might be defeated and disappointed in their designs against him and so put to shame.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 35:4",
+          "quote": "Let them, through Thy gracious interposition in my behalf, be so entirely overcome and subdued that they shall be \"ashamed\" that they ever made the effort to destroy me ... Do thou interpose and turn them back.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-35-4-prayer",
       "kind": "figure",
       "form": "prayer",
@@ -13020,6 +13259,57 @@
           "on": "Psalm 35:6",
           "quote": "let them not be able to see where they go ... This is a circumstance which adds increased terror to the image. It is not only a dark road, but a road made slippery by rains; a road where they are in danger every moment of sliding down a precipice where they will be destroyed. ... a flight in a dark and dangerous path, with a destroying angel close in the rear.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-35-8-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 35:8",
+      "strength": "widely agreed",
+      "short": "David prays his enemies’ own net will catch them",
+      "about": "David’s enemies hid a net for him without cause. Here he prays that ruin may take them by surprise and their own net catch them. It need not be read as malice: he asks God, who is just, to let them meet what they had planned for him.",
+      "refs": [
+        "Psalm 35:7"
+      ],
+      "figure": {
+        "name": "Maledictio",
+        "ref": "Psalm 35:8",
+        "words": "may the net they hid ensnare them",
+        "means": "a prayer that his enemies may meet the same harm they planned for him"
+      },
+      "evidence": "Albert Barnes calls it simply a prayer that they be treated as they purposed to treat him. A. R. Fausset (Jamieson, Fausset and Brown) says such imprecations on impenitent rebels against God need no vindication. Adam Clarke calls the imprecations of verses 1 to 8 legitimate, against schemes, not souls. Matthew Henry says David prays not in malice or revenge, and foretells God's just judgments.",
+      "limit": "On one reading the prayer is against their schemes, not their souls. The words can also be read as foretelling God’s just judgment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 35:8",
+          "quote": "The psalmist prays here that the same thing may occur to his enemy which his enemy had designed for him. It is simply a prayer that they might be treated as they purposed to treat him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 35:7-8",
+          "quote": "Their imprecations on impenitent rebels against God need no vindication; His justice and wrath are for such; His mercy for penitents. Compare Psa 7:16 ; Psa 11:5 , on the peculiar fate of the wicked here noticed.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 35:1-8",
+          "quote": "The imprecations in these verses against enemies are all legitimate. They are not against the souls or eternal welfare of those sinners, but against their schemes and plans for destroying the life of an innocent man; ... It is on this principle that David prays against his adversaries in the first eight verses of this Psalm.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 35:1-10",
+          "quote": "His prospect of the destruction of his enemies, which he prays for, not in malice or revenge. ... by the spirit of prophecy, he foretels the just judgments of God that would come upon them for their great wickedness ... 2. Against his one mighty enemy ... Let destruction come upon him.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -14467,6 +14757,43 @@
       ]
     },
     {
+      "id": "psalm-40-3-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Psalm 40:3",
+      "strength": "some interpreters",
+      "short": "“See”, “fear” and “trust” begin alike in Hebrew",
+      "about": "Many will see, fear and trust the LORD. In Hebrew these three verbs begin with the same letter, and Psalm 52:6 has a similar run of sounds. Heaped up like this, they can be read as telling of something that happens now and still goes on.",
+      "refs": [
+        "Psalm 52:6"
+      ],
+      "figure": {
+        "name": "Homœopropheron",
+        "ref": "Psalm 40:3",
+        "words": "see and fear and put their trust",
+        "means": "three Hebrew verbs, close together, that begin with the same letter"
+      },
+      "original": {
+        "note": "In Hebrew the verbs are yir’u (will see), yira’u (fear) and yivtechu (trust). Each begins with the letter yod; the last two have “and” joined to the front.",
+        "strong": [
+          "H7200",
+          "H3372",
+          "H0982"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the futures of this verse, 40:4 in his Hebrew numbering, stand with an alliteration similar to that of 52:8 (our 52:6), and that their being so cumulative shows they are meant of the present and of what still continues.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 40:1-3",
+          "quote": "The futures in Psa 40:4 (with an alliteration similar to Psa 52:8 ) indicate, by their being thus cumulative, that they are intended of the present and of that which still continues in the future.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-40-6-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -14626,6 +14953,39 @@
           "on": "Psalm 41:1-4",
           "quote": "We may suppose that David makes mention of these with application either, (1.) To his friends, who were kind to him ... on these he pronounced this blessing, not doubting but that God would recompense to them all the kindness they had done him ... Or, (2.) To himself. He had the testimony of his conscience for him that he had considered the poor",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-41-5-description-of-actions",
+      "kind": "figure",
+      "form": "description-of-actions",
+      "ref": "Psalm 41:5-6",
+      "strength": "commonly held",
+      "short": "A false visitor’s actions, told one by one",
+      "about": "David’s enemies ask when he will die. Then one is singled out and his conduct described: he visits the sick man, speaks falsely, gathers slander in his heart, goes out and spreads it. It is a graphic picture of malice. In Hebrew the last words run on without “and”, which may show his haste.",
+      "figure": {
+        "name": "Pragmatographia",
+        "ref": "Psalm 41:6",
+        "words": "he gathers slander in his heart; he goes out and spreads it abroad",
+        "means": "what the false visitor does: he collects matter for slander, then makes it public"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) calls it a graphic picture of the conduct of a malignant enemy. Franz Delitzsch (Keil and Delitzsch) says one enemy, on a visit to the sick man, is singled out and his hypocritically malicious conduct described, and that the words set side by side without “and” portray his despatch in making the slander public.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 41:5",
+          "quote": "A graphic picture of the conduct of a malignant enemy.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 41:4-6",
+          "quote": "In Psa 41:7 one is singled out and made prominent, and his hypocritically malicious conduct described. ... of a visit to a sick person ... The asyndeton portrays the despatch with which he seeks to make the material for slander, which has been gathered together, public both in the city and in the country.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -17535,6 +17895,50 @@
       ]
     },
     {
+      "id": "psalm-55-15-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 55:15",
+      "strength": "widely agreed",
+      "short": "David prays that sudden death will take his enemies",
+      "about": "David asks that death take his enemies by surprise, so that they go down alive to Sheol, as Korah’s company did. He can be understood as speaking not from spite or in his own cause, but in God’s, asking His judgment on people in whose homes evil has settled.",
+      "refs": [
+        "Numbers 16:33"
+      ],
+      "figure": {
+        "name": "Maledictio",
+        "ref": "Psalm 55:15",
+        "words": "Let death seize them by surprise; let them go down to Sheol alive",
+        "means": "a prayer that God would judge them with a sudden death, like that of Korah’s company"
+      },
+      "evidence": "John Calvin says David imprecates this curse with no bad feeling, not in his own cause but in God’s, and seems to allude to Korah. Franz Delitzsch (Keil and Delitzsch) says David breaks out into fearful imprecations, asking a sudden death like that of Korah’s company. Matthew Henry says he prays that God would destroy them as He did Dathan and Abiram.",
+      "limit": "The words can also be read as a prophecy of what would come on them. On one reading they are not a pattern for prayers against our own enemies.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 55:15",
+          "quote": "In imprecating this curse he was not influenced by any bad feeling towards them, and must be understood as speaking not in his own cause but in that of God ... The spirit of revenge differs widely from the holy and regulated fervor with which David prays for the judgment of God against wicked men ... he seems to allude to the punishment of Korah, Dathan, and Abiram",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 55:9-15",
+          "quote": "David now breaks out, in Psa 55:16 , into fearful imprecations. ... let death come upon them unexpectedly. ... the second imprecation: let them go down alive into Hades ... like the company of Korah, while their life is yet vigorous, that is to say, let them die a sudden, violent death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 55:9-15",
+          "quote": "His prayers against them, which we are both to stand in awe of and to comfort ourselves in, as prophecies, but not to copy into our prayers against any particular enemies of our own. ... That God would destroy them, as he did Dathan and Abiram, and their associates, who were confederate against Moses",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-55-18-anticipation",
       "kind": "figure",
       "form": "anticipation",
@@ -17747,6 +18151,47 @@
           "on": "Psalm 56:5-6",
           "quote": "they stretch his testimony concerning himself upon the rack, forcing upon it a false meaning and wrong inferences. They band themselves together, they place men in ambush. ... they observe my heels ... attempt my life ... To this circumstantial representation of their hostile proceedings is appended the clause",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-56-7-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 56:7",
+      "strength": "widely agreed",
+      "short": "David prays God to cast down those who do evil",
+      "about": "After telling how his enemies plot against his life, David asks whether they will escape in spite of such sin. Then he prays that God in His anger would cast them down. This can be read as asking for God's justice, to show that wickedness gives no safety.",
+      "figure": {
+        "name": "Maledictio",
+        "ref": "Psalm 56:7",
+        "words": "In Your anger, O God, cast down the nations",
+        "means": "a prayer that God would bring down the wicked and not let them escape"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the strophe ends in imprecation, a prayer for the overthrow of the evil ones. Albert Barnes says David prays that God would interfere by the infliction of justice and show that wickedness is no security. Joseph Benson calls it a request that God not let his malicious and wicked enemies escape.",
+      "limit": "“The nations” can be read as these same enemies of David, or as the whole hostile world.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 56:5-7",
+          "quote": "This second strophe describes the adversaries, and ends in imprecation, the fire of anger being kindled against them. ... passes over forthwith into the prayer for the overthrow of the evil ones. ... The widening of the circle of vision to the whole of the hostile world",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 56:7",
+          "quote": "He prays, therefore, that God would interfere, and show that this was not, and could not be so. ... by the infliction of justice ... that under the divine administration wickedness does not constitute security; in other words, that thou art a just God",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 56:7",
+          "quote": "Lord, do not suffer them thus to escape. In thine anger cast down the people That is, these people of whom I am speaking, namely, my malicious and wicked enemies ... This request is opposed to their present exultation and triumphs over him, and to their hopes and confidence of safety and success.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -20952,6 +21397,44 @@
           "quote": "Certainly נתן בּ can mean to put something into something, to mix something with it, but the parallel word לצמאי (for my thirst, i.e., for the quenching of it, Neh 9:15 , Neh 9:20 ) favours the supposition that the בּ of בּברוּתי is Beth essentiae, after which Luther renders: \"they give me gall to eat.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "psalm-69-22-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 69:22",
+      "strength": "commonly held",
+      "short": "Their own table is to become a snare to them",
+      "about": "David’s enemies gave him gall and vinegar. Now he prays that their own table may become a snare to them, a just return for what they did. The table may stand for blessings that become curses. Paul quotes these words in Romans 11:9.",
+      "refs": [
+        "Psalm 69:21",
+        "Romans 11:9"
+      ],
+      "figure": {
+        "name": "Maledictio",
+        "ref": "Psalm 69:22",
+        "words": "May their table become a snare",
+        "means": "a prayer that their own table may bring ruin on them, as a just return for what they did"
+      },
+      "evidence": "Albert Barnes says the whole passage is a prayer that they receive a proper recompense for what they had done, and that no more need be meant than a desire for justice. A. R. Fausset (Jamieson, Fausset and Brown) says the figures mean that blessings shall become curses, and speaks of ruin falling on them under the invoked retribution.",
+      "limit": "The note does not settle whether the words only ask for this judgment or also foretell it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Psalm 69:22",
+          "quote": "The whole passage is a prayer that they might receive a proper recompense for what they had done. ... It cannot be \"proved\" that it was uttered in a malignant spirit, or that anything more is intended by it than that the psalmist desired that justice might be done to all people",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 69:22",
+          "quote": "The purport of the figures used is that blessings shall become curses, the \"table\" of joy (as one of food) a \"snare,\" ... complete the picture of the ruin falling on them under the invoked retribution.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -30313,6 +30796,42 @@
       ]
     },
     {
+      "id": "psalm-107-13-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Psalm 107:13-14",
+      "strength": "some interpreters",
+      "short": "“Saved” and “brought” begin alike in Hebrew",
+      "about": "Prisoners cry out; the LORD saves them and brings them out of darkness. In Hebrew “saved them” is the last word of verse 13 and “brought them out” the first of verse 14, and the two begin with the same sound. The second is the verb the refrain itself uses the last time, in verse 28.",
+      "refs": [
+        "Psalm 107:28"
+      ],
+      "figure": {
+        "name": "Homœopropheron",
+        "ref": "Psalm 107:14",
+        "words": "brought them out",
+        "means": "a Hebrew verb that begins with the same sound as “saved them” just before it"
+      },
+      "original": {
+        "note": "In Hebrew the words are yoshi’em (He saved them) and yotzi’em (He brought them out). Both begin with yo and end with the same sound.",
+        "strong": [
+          "H3467",
+          "H3318"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) traces the verbs of the refrain: one form once, then twice the verb of verse 13, and last of all the verb for bringing out, which he says follows here in verse 14 as an alliteration.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 107:10-16",
+          "quote": "The refrain varies according to recognised custom. ... once יצילם, then twice יושׁיעם, and last of all יוציאם, which follows here in Psa 107:14 as an alliteration.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-107-26-hyperbole",
       "kind": "figure",
       "form": "hyperbole",
@@ -30622,6 +31141,63 @@
       ]
     },
     {
+      "id": "psalm-109-6-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 109:6-19",
+      "strength": "widely agreed",
+      "short": "“Set over him a wicked man”: a call for judgment",
+      "about": "These words open a long curse that runs to verse 19. Some read it as David's own prayer, asking God to judge a man who never thought to show kindness (verse 16) as he deserves. Others read it as the curse David's enemies spoke against him, which he repeats before God.",
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 109:6",
+        "words": "Set over him a wicked man",
+        "means": "the start of a curse: David's prayer for God's judgment on his enemy or, on another reading, his enemies' curse on him"
+      },
+      "evidence": "E. W. Bullinger, under Maledictio, or Imprecation: verses 6 to 19 are David's enemies' imprecation for evil on him. Adam Clarke: the enemies' imprecations. Matthew Henry: David imprecates and predicts, in holy zeal, not malice. Albert Barnes: the imprecatory part begins, a prayer for punishment in line with the offences. Franz Delitzsch (Keil and Delitzsch): the writer calls down God's judgment.",
+      "limit": "All the cited writers call the words a curse or a call for judgment, but they differ on who speaks them: David about his enemy, or his enemies about him. As David's words, they can also be read as foretelling what would come on that man.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Psalm 109:6-19",
+          "at": "Maledictio; or, Imprecation, pp. 940-941",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/940/mode/1up",
+          "quote": "where we have the Imprecation of David’s enemies for evil to come upon him.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 109:6-20",
+          "quote": "in a devout and pious manner, not from a principle of malice and revenge, but in a holy zeal for God and against sin ... he imprecates and predicts his destruction ... The ground of these imprecations bespeaks them very just, though they sound very severe.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 109:6",
+          "quote": "This commences the imprecatory part of the psalm, extending to Psa 109:20 . ... It is, in fact, a prayer that he might be punished \"in the line of his offences.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 109:6-10",
+          "quote": "The writer now turns to one among the many, and in the angry zealous fervour of despised love calls down God's judgment upon him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Psalm 109:6-20",
+          "quote": "all that is said from the sixth to the twentieth verse consists of the evil words and imprecations of my enemies against my soul, laboring to set the Lord, by imprecations, against me, that their curses may take effect.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-109-14-same",
       "kind": "parallelism",
       "form": "same",
@@ -30761,6 +31337,36 @@
           "on": "Psalm 109:24-25",
           "quote": "In all this David was a type of Christ, who, in his humiliation, was thus wounded, thus weakened, thus reproached, and at whom they thus shook their heads, saying, Thou that destroyest the temple, and buildest it in three days, save thyself. He was also a type of the church, which is often afflicted, tossed with tempests, and not comforted.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-109-29-retort",
+      "kind": "figure",
+      "form": "retort",
+      "ref": "Psalm 109:29",
+      "strength": "some interpreters",
+      "short": "The accusers' own curse can be read as turned back",
+      "about": "Verses 18 and 19 speak of a man who wore cursing like a coat, and wrap the curse about him like a robe. Here David asks that his accusers wear their shame like a robe. This can be read as David turning their own curse back on them: now they are the ones to be covered.",
+      "refs": [
+        "Psalm 109:18-19"
+      ],
+      "figure": {
+        "name": "Antistrophe, or retort",
+        "ref": "Psalm 109:29",
+        "words": "wear their shame like a robe",
+        "means": "read as the clothing picture from the curse in verse 18, turned back on the accusers who spoke it"
+      },
+      "evidence": "Adam Clarke, on the words that the accusers cover themselves, says the psalmist here retorts their own curse, and points back to verse 18.",
+      "limit": "This reading depends on taking the curse in verse 18 as the accusers' own words. That verse can also be read as part of David's prayer about his enemy, and then it is not their curse that comes back here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Psalm 109:29",
+          "quote": "Let them cover themselves - He here retorts their own curse, Psa 109:18 .",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -31655,6 +32261,35 @@
           "quote": "Their idols The objects of their idolatrous worship, are silver and gold That is, images made of silver and gold, dug out of the earth.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-115-4-retort",
+      "kind": "figure",
+      "form": "retort",
+      "ref": "Psalm 115:4",
+      "strength": "some interpreters",
+      "short": "“Their idols” can be read as the taunt turned back",
+      "about": "The nations ask of Israel, “Where is their God?” (verse 2). The psalm answers that He is in heaven, then names their own gods: silver and gold, made by men. This can be read as the question turned back: they ask where God is, since He is not seen; but what are gods that can be seen?",
+      "refs": [
+        "Psalm 115:2-3"
+      ],
+      "figure": {
+        "name": "Antistrophe, or retort",
+        "ref": "Psalm 115:4",
+        "words": "Their idols",
+        "means": "the nations' question about Israel's God turned back on them: what are their own gods, which can be seen?"
+      },
+      "evidence": "Matthew Henry says the reproach of the heathen is here justly retorted: the psalmist returns their question upon themselves. They asked where Israel's God is, because He is not seen; he asks in effect what the heathen's gods are, because they are seen.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Psalm 115:1-8",
+          "quote": "The reproach of the heathen is here for ever silenced and justly retorted. ... He returns their question upon themselves. They asked, Where is the God of Israel? because he is not seen. He does in effect ask, What are the gods of the heathen? because they are seen.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -33322,6 +33957,48 @@
       ]
     },
     {
+      "id": "psalm-122-6-alliteration",
+      "kind": "figure",
+      "form": "alliteration",
+      "ref": "Psalm 122:6",
+      "strength": "commonly held",
+      "short": "In Hebrew one sound, sh, runs through this prayer",
+      "about": "In Hebrew the words for “pray” and “peace” both begin with the sound sh, and it comes again inside the words for “Jerusalem” and “prosper”, so the one sound keeps coming back. The word for “peace” may also echo the city's own name.",
+      "figure": {
+        "name": "Homœopropheron, or alliteration",
+        "ref": "Psalm 122:6",
+        "words": "Pray for the peace of Jerusalem",
+        "means": "three Hebrew words that share the sound sh, the first two beginning with it"
+      },
+      "original": {
+        "note": "In Hebrew the verse begins sha'alu shelom yerushalayim yishlayu: pray for, peace of, Jerusalem, may they prosper. The letter shin (sh) opens the first two words and stands inside the next two.",
+        "strong": [
+          "H7592",
+          "H7965",
+          "H3389",
+          "H7951"
+        ]
+      },
+      "evidence": "Adam Clarke finds a remarkable alliteration in this verse, the letter shin often recurring, and writes out the Hebrew words. Franz Delitzsch (Keil and Delitzsch) says the verb for prosper (shalah) forms an alliteration with the word for peace (shalom), that verse 7 takes the alliteration up again, and that its two words accord with the name of Jerusalem.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "clarke",
+          "on": "Psalm 122:6",
+          "quote": "There is a remarkable alliteration in this verse, the letter ש shin frequently recurring. שאלו שלום ירושלם ישליו אהביך Shaalu shelom yerushalam yishlayu ohabeycha.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 122:6-9",
+          "quote": "שׁלה forms an alliteration with שׁלום; ... In Psa 122:7 the alliteration of שׁלום and שׁלוה is again taken up, and both accord with the name of Jerusalem.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "psalm-122-7-same",
       "kind": "parallelism",
       "form": "same",
@@ -34000,6 +34677,50 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "psalm-129-5-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 129:5",
+      "strength": "widely agreed",
+      "short": "A prayer that calls down shame on Zion's haters",
+      "about": "Israel, often persecuted but never overcome (verse 2), calls down shame on all who hate Zion. The curse is spoken as a prayer that God would put them to shame. It can also be read as a warning that His judgment is ready to fall on those who trouble His people without cause.",
+      "refs": [
+        "Psalm 129:2"
+      ],
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 129:5",
+        "words": "be turned back in shame",
+        "means": "a prayer that God would put those who hate Zion to shame"
+      },
+      "evidence": "John Calvin says the psalm's second part, under the form of an imprecation, shows God's vengeance ready to fall on the ungodly who distress His people without cause. Albert Barnes calls the verse a prayer that God would put all the haters of Zion to shame as formerly. Matthew Henry says we ought to pray that their attempts be frustrated, and calls their confusion imprecated and predicted.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Psalm 129:5-8",
+          "quote": "In the second part, under the form of an imprecation, he shows that the divine vengeance is ready to fall upon all the ungodly, who without cause distress the people of God.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 129:5",
+          "quote": "It is a prayer that God would now interpose as he had done in former times, and that he would cause all the haters of Zion to be put to shame as formerly.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 129:5-8",
+          "quote": "We ought to pray that all their attempts against the church may be frustrated, that in them they may be confounded and turned back with shame, as those that have not been able to bring to pass their enterprise and expectation: Let them all be confounded is as much as, They shall be all confounded. The confusion imprecated and predicted is illustrated by a similitude",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken as foretelling what will come: that all who hate Zion will be put to shame."
     },
     {
       "id": "psalm-129-6-simile",
@@ -35147,6 +35868,107 @@
           "on": "Psalm 137:5-6",
           "quote": "That is, lose its skill of playing. In the Hebrew it is only, Let my right hand forget , without expressing what, to intimate the extent and generality of this wish; let it forget, or be disabled for every action, in which it was formerly used.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-137-5-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 137:5-6",
+      "strength": "widely agreed",
+      "short": "A curse on his own hand if he forgets Jerusalem",
+      "about": "A singer among the captives in Babylon calls harm on himself if he ever forgets Jerusalem: may his right hand fail, and may his tongue cling to the roof of his mouth (verse 6). The harm is to fall on the very hand and tongue that would play and sing for joy as if the city were forgotten.",
+      "refs": [
+        "Psalm 137:1-4"
+      ],
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 137:5",
+        "words": "may my right hand cease to function",
+        "means": "a curse on himself: may he lose the use of the hand that plays the harp, if he forgets Jerusalem"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) speaks of solemn imprecations on the hand and tongue, touching skill in playing and the power of singing. Matthew Henry: a solemn imprecation of mischief to themselves. Albert Barnes: let the hand that would play become powerless, the punishment falling where it is deserved. Joseph Benson: a wish that the hand be disabled for every action.",
+      "limit": "The harm to the hand is read as the loss of skill in playing the harp or, more widely, as the loss of all its use.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Psalm 137:5",
+          "quote": "The solemn imprecations on the hand and tongue, if thus forgetful, relate to the cunning or skill in playing, and the power of singing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 137:1-6",
+          "quote": "which they express by a solemn imprecation of mischief to themselves if they should let it fall: \"Let me be for ever disabled either to sing or play on the harp if I so far forget the religion of my country as to make use of my songs and harps for the pleasing of Babylon's sons",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 137:5",
+          "quote": "If I should now play on the harp - as indicative of joy - let the hand which would be employed in sweeping over its strings become paralyzed and powerless. Let the punishment come where it would seem to be deserved - on the hand which could play at such a time.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Psalm 137:5-6",
+          "quote": "to intimate the extent and generality of this wish; let it forget, or be disabled for every action, in which it was formerly used.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psalm-137-7-imprecation",
+      "kind": "figure",
+      "form": "imprecation",
+      "ref": "Psalm 137:7",
+      "strength": "widely agreed",
+      "short": "A prayer that the LORD would call Edom to account",
+      "about": "When Jerusalem fell, the Edomites cried, “tear it down to its foundations!” The psalmist asks the LORD to remember this, that is, to punish them. He calls down judgment, but as a prayer to God. It can be read as an appeal to God's justice that leaves vengeance to Him.",
+      "refs": [
+        "Obadiah 1:10-14"
+      ],
+      "figure": {
+        "name": "Maledictio, or imprecation",
+        "ref": "Psalm 137:7",
+        "words": "Remember, O LORD, the sons of Edom",
+        "means": "a prayer that God would punish Edom for its part in Jerusalem's ruin"
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the psalm's second part begs vengeance on Edom and Babylon, and calls the words on Edom an imprecation. Albert Barnes counts it among the imprecatory Psalms. Matthew Henry calls it an appeal to God's justice, leaving vengeance to Him. A. R. Fausset (Jamieson, Fausset and Brown) finds a prayer and prediction of the enemies' ruin; to remember is to punish.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Psalm 137:7",
+          "quote": "The second part of the Psalm supplicates vengeance upon Edom and Babylon. ... From the false brethren the imprecation turns to Babylon, the city of the imperial power of the world.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Psalm 137:7",
+          "quote": "they prayed God that he also would remember the desolation itself, and all the actors in that work of desolation. ... This verse and the one following constitute a portion of the \"imprecatory\" Psalms; of those which seem to cry for vengeance",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Psalm 137:7-9",
+          "quote": "Lord, remember them, says the psalmist, which is an appeal to his justice against them. Far be it from us to avenge ourselves, if ever it should be in our power, but we will leave it to him who has said, Vengeance is mine.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Psalm 137:7",
+          "quote": "This Psalm records the mourning of the captive Israelites, and a prayer and prediction respecting the destruction of their enemies. ... Remember . . . the children of Edom--(Compare Psa 132:1 ), that is, to punish.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
