@@ -92,6 +92,42 @@
       ]
     },
     {
+      "id": "1-kings-1-33-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Kings 1:33",
+      "refs": [
+        "1 Kings 1:32"
+      ],
+      "strength": "some interpreters",
+      "short": "“Your lord” in Hebrew: a form for many, for one king",
+      "about": "David tells Zadok, Nathan and Benaiah to take his servants with them. In the Hebrew they are the servants of “your lord”, with “lord” in the form for many, though David means himself alone. It can be read as a form that marks a king’s majesty.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "1 Kings 1:33",
+        "words": "my servants",
+        "means": "the servants of “your lord”: the form for many, used of David alone"
+      },
+      "original": {
+        "note": "In Hebrew, the king speaks of the servants of “your lord”, and the word for “lord” has the form used for many.",
+        "strong": [
+          "H0113"
+        ]
+      },
+      "evidence": "C. F. Keil (Keil and Delitzsch) calls the Hebrew word for “their lord” a plural of majesty that refers to David alone.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "1 Kings 1:32-40",
+          "quote": "David then sent for Zadok, Nathan, and Benaiah, and directed them to fetch the servants of their lord (אדניכם, a pluralis majestatis, referring to David alone)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB has “my servants,” so this form does not show in English. Hebrew often uses the same form for one master, so it may be no more than the usual way of speaking."
+    },
+    {
       "id": "1-kings-1-39-type",
       "kind": "figure",
       "form": "type",
@@ -2603,6 +2639,60 @@
           "source": "jfb",
           "on": "1 Kings 22:20-22",
           "quote": "as earthly princes do nothing of importance without asking the advice of their counsellors, God is represented as consulting about the fate of Ahab. This prophetic language must not be interpreted literally, and the command must be viewed as only a permission to the lying spirit",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "1-kings-22-22-exchange-of-accidence",
+      "kind": "figure",
+      "form": "exchange-of-accidence",
+      "ref": "1 Kings 22:22",
+      "refs": [
+        "1 Kings 22:23"
+      ],
+      "strength": "widely agreed",
+      "short": "“Go and do it”: a command read as permission",
+      "about": "In Micaiah’s vision a spirit offers to deceive Ahab through his prophets, and the LORD answers, “Go and do it.” The words have the form of a command. Many read them as permission: the LORD lets the spirit do what it has offered to do.",
+      "figure": {
+        "name": "Heterosis",
+        "ref": "1 Kings 22:22",
+        "part": "Command for permission",
+        "words": "Go and do it",
+        "means": "can be read as permission: the spirit may go and do it"
+      },
+      "original": {
+        "note": "In Hebrew, as in English, the words for “go” and “do” have the form of a command.",
+        "strong": [
+          "H3318",
+          "H6213"
+        ]
+      },
+      "evidence": "Joseph Benson says this is not a command, but only a permission. E. W. Bullinger lists the words under Heterosis of Moods, the imperative for the subjunctive: thou mayest go, and do it. Adam Clarke says they are no more than that God has permitted the spirit of lying to influence the prophets.",
+      "limit": "This is one reading. Others hold that these words, and “the LORD has put a lying spirit” in 1 Kings 22:23, say more than that God gave permission: He sent the deception as a judgment on Ahab. Christians differ on how to describe God’s rule over such a spirit.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "benson",
+          "on": "1 Kings 22:20-22",
+          "quote": "Go forth, and do so This is not a command, but only a permission. If we suppose this to be any thing more than a symbolical vision, we must say God permitted this evil spirit to follow his own inclinations",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "bullinger-fos",
+          "on": "1 Kings 22:22",
+          "at": "Heterosis of Moods, Imperative for Subjunctive, p. 515",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/515/mode/1up",
+          "quote": "“Go forth, and do so”: i.e., thou mayest go, and do it.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "1 Kings 22:22",
+          "quote": "Go forth, and do so - This is no more than, \"God has permitted the spirit of lying to influence the whole of thy prophets; and he now, by my mouth, apprises thee of this, that thou mayest not go and fall at Ramoth-gilead.\"",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
