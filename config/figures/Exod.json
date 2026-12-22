@@ -1668,6 +1668,46 @@
       ]
     },
     {
+      "id": "exodus-7-12-adjournment-i-e-an-old-name-for-a-new-thing",
+      "kind": "figure",
+      "form": "adjournment-i-e-an-old-name-for-a-new-thing",
+      "ref": "Exodus 7:12",
+      "strength": "commonly held",
+      "short": "The staff is now a serpent but keeps its old name",
+      "about": "The verse says “Aaron’s staff swallowed up the other staffs,” though by then his staff had become a serpent. It is still called by its old name after the change. This may be because the change was only for a time, and the serpent was soon to be a staff again.",
+      "refs": [
+        "Exodus 7:10",
+        "Exodus 7:15"
+      ],
+      "figure": {
+        "name": "Ampliatio",
+        "ref": "Exodus 7:12",
+        "words": "Aaron’s staff",
+        "means": "the serpent that Aaron’s staff had become, still called a staff"
+      },
+      "evidence": "E. W. Bullinger, under Ampliatio, says the rod of Aaron, when changed into a serpent, is still called a rod. John Calvin says that, because the change was only temporary, Moses properly called that a rod to which its previous form was soon to be restored, and that the serpent which then appeared is called the rod.",
+      "limit": "The old name does not make the miracle less real: the staff did become a serpent, as the passage says.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Exodus 7:12",
+          "at": "Ampliatio; or, Adjournment: i.e., an Old Name for a New Thing, pp. 689-690",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/689/mode/1up",
+          "quote": "The rod of Aaron, when changed into a serpent, is still called “a rod” by way of Ampliatio.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Exodus 7:12",
+          "quote": "because the change was only temporary, Moses properly called that a rod to which its previous form was presently to be restored. ... just as the serpent which then appeared is called the rod.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-8-9-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -8800,6 +8840,32 @@
       ]
     },
     {
+      "id": "exodus-34-10-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Exodus 34:10",
+      "strength": "some interpreters",
+      "short": "“Behold” can be read as a call to look and wonder",
+      "about": "Israel had broken the covenant, and now the LORD Himself makes it again. He opens with “Behold,” which can be read as a call to pay attention and to wonder at what He promises.",
+      "figure": {
+        "name": "Asterismos",
+        "ref": "Exodus 34:10",
+        "words": "Behold",
+        "means": "a call to attend to God’s promise of a covenant and wonder at it"
+      },
+      "evidence": "Matthew Henry says the assurances of the covenant may well be ushered in with a behold, a word commanding attention and admiration. He adds that it was Israel that broke the covenant, and it is God that makes it now that it comes to be renewed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Exodus 34:10",
+          "quote": "Well may the assurances of this be ushered in with a behold, a word commanding attention and admiration: Behold, I make a covenant. When the covenant was broken, it was Israel that broke it; now that it comes to be renewed, it is God that makes it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "exodus-34-17-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -9102,6 +9168,37 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "exodus-38-21-digression",
+      "kind": "figure",
+      "form": "digression",
+      "ref": "Exodus 38:21",
+      "strength": "some interpreters",
+      "short": "Some read a step aside: counting gold and silver",
+      "about": "The parts of the tabernacle have all been described. Here the account can be read as stepping aside from them to an inventory: how much gold and silver was used, as reckoned by the Levites at Moses’ command. The next chapter goes on to “the holy garments for Aaron.”",
+      "refs": [
+        "Exodus 38:24-25",
+        "Exodus 39:1"
+      ],
+      "figure": {
+        "name": "Parecbasis",
+        "ref": "Exodus 38:21",
+        "words": "the inventory for the tabernacle",
+        "means": "the turn aside from describing the tabernacle’s parts to a statement of the gold and silver used in it"
+      },
+      "evidence": "Robert Jamieson (Jamieson, Fausset and Brown) says that, having completed his description of the component parts of the tabernacle, the inspired historian digresses into a statement about the gold and silver employed in it, reckoned by order of Moses by the Levites under Ithamar.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Exodus 38:21",
+          "quote": "Having completed his description of the component parts of the tabernacle, the inspired historian digresses into a statement respecting the gold and silver employed in it, the computation being made according to an order of Moses--by the Levites, under the direction of Ithamar, Aaron's youngest son.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The inventory counts the bronze as well (Exodus 38:29). It can also be read as part of the main account and not as a turn from it, since it tells how the silver and bronze went into the tabernacle's own parts."
     },
     {
       "id": "exodus-39-32-concluding-summary",

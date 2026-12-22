@@ -98,6 +98,35 @@
       "limit": "The words are also a greeting, like those that open other letters of the apostles. Christians differ on the seven Spirits: some read them as the Holy Spirit, others as seven angels who stand before God's throne."
     },
     {
+      "id": "revelation-1-5-double-metonymy",
+      "kind": "figure",
+      "form": "double-metonymy",
+      "ref": "Revelation 1:5",
+      "strength": "some interpreters",
+      "short": "“His blood” may stand for His atoning death",
+      "about": "Jesus has released us from our sins “by His blood.” The words can be read in two steps: His blood stands for His death, and His death for the atonement it made. Only the blood is named. Read this way, it is His atonement, made by His death, that sets us free from our sins.",
+      "figure": {
+        "name": "Metalepsis, or double metonymy",
+        "ref": "Revelation 1:5",
+        "words": "His blood",
+        "means": "Christ's death, and through it the atonement it made for our sins"
+      },
+      "evidence": "E. W. Bullinger, under Metalepsis; or, Double Metonymy, explains the words as release from sins by Christ's atonement, accomplished by His death.",
+      "limit": "His blood was truly shed and He truly died, and the words can be taken just as they stand. Some Greek copies read “washed” here instead of “released,” a difference of one letter.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 1:5",
+          "at": "Metalepsis; or, Double Metonymy, p. 611",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/611/mode/1up",
+          "quote": "“Unto him that loved us, and washed us from our sins in his own blood”: i.e. , loosed us from our sins by His atonement, which was accomplished by His death",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-1-5-exchange-of-cases",
       "kind": "figure",
       "form": "exchange-of-cases",
@@ -577,6 +606,40 @@
       ]
     },
     {
+      "id": "revelation-2-6-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Revelation 2:6",
+      "strength": "commonly held",
+      "short": "“I also hate”: Jesus pushes evil works away",
+      "about": "Jesus praises the church in Ephesus for hating the works of the Nicolaitans, then adds that He hates them too. These are strong words of aversion and condemnation. Such deeds are hateful to Christ Himself, and the church is praised for abhorring them.",
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Revelation 2:6",
+        "words": "I also hate",
+        "means": "Christ's strong aversion to the works of the Nicolaitans, and His condemnation of them"
+      },
+      "evidence": "Albert Barnes speaks here of the Saviour's strong language of aversion and condemnation, and says that, if he has understood their practices rightly, nothing can be more opposed to His character or His religion. William Tong (Matthew Henry's Commentary) says their deeds were hateful to Christ, and that the church is praised for its just zeal against them and abhorrence of them.",
+      "limit": "What Jesus says He hates here is their works. Who the Nicolaitans were is not known for certain.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Revelation 2:6",
+          "quote": "strong language of aversion and condemnation used by the Saviour respecting the sect ... Which I also hate - If the view above taken of the opinions and practices of this people is correct, the reasons why he hated them are obvious. Nothing can be more opposed to the personal character of the Saviour, or to his religion, than such doctrines and deeds.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Revelation 2:1-7",
+          "quote": "They held hateful doctrines, and they were guilty of hateful deeds, hateful to Christ and to all true Christians; and it is mentioned to the praise of the church of Ephesus that they had a just zeal and abhorrence of those wicked doctrines and practices.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-2-7-refrain",
       "kind": "parallelism",
       "form": "refrain",
@@ -798,6 +861,43 @@
       ]
     },
     {
+      "id": "revelation-2-22-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Revelation 2:22",
+      "strength": "commonly held",
+      "short": "“Behold”: a call to see the judgment coming",
+      "about": "Jesus says of the woman He calls Jezebel, “I will cast her onto a bed of sickness.” Before He says it, the one word “Behold” calls for attention. It points to the judgment about to fall on her, after she was given time to repent and would not.",
+      "refs": [
+        "Revelation 2:20-21"
+      ],
+      "figure": {
+        "name": "Asterismos, or indicating",
+        "ref": "Revelation 2:22",
+        "words": "Behold",
+        "means": "a call to look at the judgment coming on her, and to mark it"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) says the word calls attention to her awful doom to come. Joseph Benson explains it as Christ saying that He will at length carry out judgment on her, and that the process of His righteous vengeance is to be observed.",
+      "limit": "For those who share in her sin the threat still leaves room to turn back: the verse says “unless they repent.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 2:22",
+          "quote": "Behold--calling attention to her awful doom to come.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Revelation 2:22-23",
+          "quote": "Behold I will at length execute judgment upon her, and let the process of my righteous vengeance be observed.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-2-23-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -971,6 +1071,50 @@
           "on": "Revelation 3:7",
           "quote": "True. — A favourite word with St. John ... It implies that which is perfect in contrast with the imperfect; the reality in contrast with the shadow; the antitype in contrast with the type ... Jesus Christ is the true Steward of the house of David. ... Jesus, the God-fixed nail in the sure place ... the Eliakim of a greater Zion, had the key of the sacred and royal house.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-3-16-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Revelation 3:16",
+      "strength": "widely agreed",
+      "short": "Jesus is sickened by a lukewarm church",
+      "about": "The church in Laodicea is lukewarm, neither hot nor cold, and Jesus says He is about to vomit it out of His mouth. The picture is one of deep disgust, as lukewarm water turns the stomach. It warns that He will reject a church that stays indifferent to Him.",
+      "refs": [
+        "Revelation 3:19"
+      ],
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Revelation 3:16",
+        "words": "vomit you out of My mouth",
+        "means": "Christ's deep disgust at the church's indifference, and His warning that He will reject it"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) explains the words as rejecting with righteous loathing. Albert Barnes says the image denotes deep disgust and loathing at the church's indifference, and that it would be utterly rejected. William Tong (Matthew Henry's Commentary) says Christ is sick of the lukewarm, as lukewarm water turns the stomach, and that they shall be rejected.",
+      "limit": "It is a warning given in love. Jesus goes on to say, “Those I love, I rebuke and discipline. Therefore be earnest and repent.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 3:16",
+          "quote": "reject with righteous loathing, as Canaan spued out its inhabitants for their abominations.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Revelation 3:16",
+          "quote": "The image is intensely strong, and denotes deep disgust and loathing at the indifference which prevailed in the church at Laodicea. The idea is, that they would be utterly rejected and cast off as a church",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Revelation 3:14-22",
+          "quote": "As lukewarm water turns the stomach, and provokes to a vomit, lukewarm professors turn the heart of Christ against them. He is sick of them, and cannot long bear them. ... They shall be rejected, and finally rejected",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -1785,6 +1929,35 @@
       ]
     },
     {
+      "id": "revelation-7-5-like-sentence-endings",
+      "kind": "figure",
+      "form": "like-sentence-endings",
+      "ref": "Revelation 7:5-8",
+      "strength": "some interpreters",
+      "short": "Tribe after tribe, the line ends with “12,000”",
+      "about": "The tribes are named one by one, and the same number follows each name: 12,000. From Reuben to Benjamin every line closes with it. The lines begin alike too, “from the tribe of,” so only the name changes, and each tribe is counted with the same number sealed.",
+      "figure": {
+        "name": "Epistrophe",
+        "ref": "Revelation 7:5",
+        "words": "Reuben 12,000",
+        "means": "the number sealed, said again at the end of line after line"
+      },
+      "evidence": "E. W. Bullinger lists the verses under Epistrophe; or, Like Sentence-Endings, for the repetition of the sealing and the number at the end of the lines. He adds that the words about the tribe are repeated at the beginning in the same way.",
+      "limit": "In the BSB the first line ends with “were sealed.” Some Greek copies repeat “sealed” with the number in all twelve lines; others have it only in the first and the last.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 7:5-8",
+          "at": "Epistrophe; or, Like Sentence-Endings, p. 242",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/242/mode/1up",
+          "quote": "Rev 7:5-8 , which have the repetition of the sealing and the number , as we have Anaphora at the beginning in the words “ of the tribe. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-7-9-type",
       "kind": "figure",
       "form": "type",
@@ -1894,6 +2067,35 @@
       "limit": "The words can also be heard as a plain teaching question, asked so that John may learn the answer."
     },
     {
+      "id": "revelation-7-14-double-metonymy",
+      "kind": "figure",
+      "form": "double-metonymy",
+      "ref": "Revelation 7:14",
+      "strength": "some interpreters",
+      "short": "“The blood of the Lamb” may stand for His atonement",
+      "about": "The elder says these people washed their robes and “made them white in the blood of the Lamb.” The blood can be read in two steps: it stands for His death, and His death for the atonement it made. Read this way, it is His atonement that makes them clean.",
+      "figure": {
+        "name": "Metalepsis, or double metonymy",
+        "ref": "Revelation 7:14",
+        "words": "the blood of the Lamb",
+        "means": "the Lamb's death, and through it the atonement it made"
+      },
+      "evidence": "E. W. Bullinger, under Metalepsis; or, Double Metonymy, reads this verse as he does Revelation 1:5: through the merits of Christ's atonement. He says that “blood” is put for death, and “death” for the atonement made by it and all its infinite merits.",
+      "limit": "This takes nothing from the blood itself: Jesus truly shed His blood and truly died. The words can also be taken just as they stand: the blood He shed is what makes His people clean.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 7:14",
+          "at": "Metalepsis; or, Double Metonymy, p. 611",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/611/mode/1up",
+          "quote": "Rev 1:5 means washed us or loosed us from our sins by, or in virtue of, through the merits of, His atonement. So Rev 7:14 . ... by Metalepsis , “blood” is put for death , and “death” for the atonement made by it and all its infinite merits.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "revelation-7-15-two-ends-meaning-everything",
       "kind": "figure",
       "form": "two-ends-meaning-everything",
@@ -1982,6 +2184,35 @@
           "at": "Idioma, Special idiomatic usages of Nouns and Verbs, p. 830",
           "url": "https://archive.org/details/figuresofspeechu00bull/page/830/mode/1up",
           "quote": "“ Living ” was used by the Hebrews to express the excellency of the thing to which it is applied. ... “Living fountains.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-8-7-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "Revelation 8:7-12",
+      "strength": "some interpreters",
+      "short": "“A third,” eleven times in six verses",
+      "about": "As four trumpets sound, “a third” comes back eleven times: a third of the earth, the trees, the sea, its creatures, the ships, the rivers and more. Each time the words name a part, not the whole.",
+      "figure": {
+        "name": "Repetitio",
+        "ref": "Revelation 8:8",
+        "words": "A third",
+        "means": "said eleven times through the first four trumpets, each time naming a part and not the whole"
+      },
+      "evidence": "E. W. Bullinger lists these verses under Repetitio; or, Repetition, and says that the words “third part” are repeated eleven times.",
+      "limit": "Eleven is the count in the BSB. In John's Greek the words come twelve times, though some copies lack “A third of the earth was burned up” in verse 7.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Revelation 8:7-12",
+          "at": "Repetitio; or, Repetition, pp. 266-267",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/266/mode/1up",
+          "quote": "Eleven times are the words, the “ third part ” repeated ( τὸ τρίτον , to triton ).",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
@@ -4546,6 +4777,53 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/836/mode/1up",
           "quote": "The adjective πᾶς (pas), every or all is frequently so used ... The Hebrews would say everything is not, and this is put instead of the ordinary Greek idiom, nothing is. ... So ... Rev 18:22",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "revelation-19-1-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "Revelation 19:1-6",
+      "strength": "widely agreed",
+      "short": "“Hallelujah!” four times over",
+      "about": "“Hallelujah!”, which means praise the LORD, comes four times in six verses. The multitude in heaven shouts it and then calls it out a second time, the elders and living creatures take it up, and a great multitude cries it out again. The repeating may show how intense heaven’s joy is.",
+      "figure": {
+        "name": "Repetitio",
+        "ref": "Revelation 19:1",
+        "words": "Hallelujah",
+        "means": "praise the LORD, said four times over; the repeating may show how intense the joy of heaven is"
+      },
+      "evidence": "A. R. Fausset (Jamieson, Fausset and Brown) and W. Boyd Carpenter (Ellicott's Commentary) each count the word four times in this passage. William Tong (Matthew Henry's Commentary) says that with it they begin, go on and end. Albert Barnes (Barnes' Notes) says its repetition so many times shows the intenseness of the joy of heaven in view of the church's final triumph.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Revelation 19:1",
+          "quote": "\"Hallelu-Jah\" occurs four times in this passage.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Revelation 19:1-3",
+          "quote": "The word Alleluia occurs in this passage no less than four times ( Rev 19:1 ; Rev 19:3-4 ; Rev 19:6 )",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Revelation 19:1-4",
+          "quote": "The form of their thanksgiving, in that heavenly and most comprehensive word, Alleluia, praise you the Lord: with this they begin, with this they go on, and with this they end",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Revelation 19:4",
+          "quote": "The repetition of this word so many times shows the intenseness of the joy of heaven in view of the final triumph of the church.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

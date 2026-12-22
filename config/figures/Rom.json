@@ -1,6 +1,39 @@
 {
   "notes": [
     {
+      "id": "romans-1-2-digression",
+      "kind": "figure",
+      "form": "digression",
+      "ref": "Romans 1:2-6",
+      "strength": "some interpreters",
+      "short": "Paul's greeting pauses to speak of God's gospel",
+      "about": "Paul begins his greeting in verse 1 with his own name and calling. He can be read as turning aside in verses 2 to 6 to speak of God's gospel, promised long before in the Scriptures. The greeting then picks up again in verse 7: “To all in Rome who are loved by God.”",
+      "refs": [
+        "Romans 1:1",
+        "Romans 1:7"
+      ],
+      "figure": {
+        "name": "Parecbasis, or digression",
+        "ref": "Romans 1:2",
+        "words": "the gospel He promised beforehand",
+        "means": "the subject Paul turns aside to, God's gospel, before he resumes his greeting"
+      },
+      "evidence": "E. W. Bullinger says the opening verses of Romans form a Parecbasis, or Digression. Verses 2 to 6 have God's gospel for their subject, he says, and so are the digression, while verse 1 is properly part of the epistolary subject, which is resumed in verse 7.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 1:1-7",
+          "at": "Parecbasis; or, Digression, p. 907",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/907/mode/1up",
+          "quote": "The opening verses of this Epistle form a beautiful Parecbasis. It is caused by the structure of the Epistle: in which 1:2-6 has for its subject “God’s Gospel,” ... Chap. 1:1 is, therefore, properly part of the epistolary subject, which is resumed in verse 7 ... and chap. 1:2-6 is, therefore, a Parecbasis",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "These verses also follow straight on from “the gospel of God” in verse 1, and verse 5 speaks again of Paul's calling as an apostle, so they can be read as part of the greeting itself."
+    },
+    {
       "id": "romans-1-3-definition",
       "kind": "figure",
       "form": "definition",
@@ -1418,6 +1451,56 @@
       ]
     },
     {
+      "id": "romans-2-1-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 2:1",
+      "strength": "widely agreed",
+      "short": "Paul turns and speaks straight to the one who judges",
+      "about": "In chapter 1 Paul described sinners from the outside, as “they”. Here he turns and speaks to a person as if he stood before him: the one who passes judgment on others yet does the same things. He is told directly that he has no excuse.",
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 2:1",
+        "words": "you who pass judgment on another",
+        "means": "the one who judges others, spoken to directly as if he stood before Paul"
+      },
+      "original": {
+        "note": "In Paul's Greek the address is open: ō anthrōpe, “O man”. The BSB leaves out those two words and keeps the direct “you”.",
+        "strong": [
+          "G5599",
+          "G0444"
+        ]
+      },
+      "evidence": "E. W. Bullinger, under Antimetathesis, or Dialogue, says the Gentile is personified and addressed personally instead of being described as in chapter 1. Albert Barnes calls it an address to any man who should do this, though Paul means especially the Jews. Joseph Benson says Paul suddenly turns his discourse to the Jews.",
+      "limit": "Readings differ on whom Paul addresses: on one it is the Gentile of chapter 1, on another chiefly the Jews.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 2:1",
+          "at": "Antimetathesis; or, Dialogue, p. 898",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "the Gentile is personified, and by Antimetathesis is addressed personally instead of being described as in chapter 1. “Therefore thou art inexcusable, O man, whosoever thou art that judgest”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 2:1",
+          "quote": "O man - This address is general to any man who should do this. But it is plain, from the connection, that he means especially the Jews.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 2:1",
+          "quote": "he suddenly turns his discourse to the Jews, by telling them that they who passed such a judgment on the Gentiles were equally, yea, more guilty themselves",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-2-2-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -2559,6 +2642,52 @@
       ]
     },
     {
+      "id": "romans-3-3-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 3:3",
+      "strength": "widely agreed",
+      "short": "A Jewish hearer objects: will God's promise fail?",
+      "about": "This can be read as a Jewish hearer raising an objection, as if he and Paul were talking together: if some of the nation did not believe, does it follow that God has failed to keep His promises? Paul's answer comes in the next verse.",
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 3:3",
+        "words": "Will their lack of faith nullify God’s faithfulness?",
+        "means": "a Jewish hearer's objection: if some did not believe, will God's promises fail?"
+      },
+      "refs": [
+        "Romans 3:4"
+      ],
+      "evidence": "E. W. Bullinger, under Antimetathesis, or Dialogue, finds apparently a dialogue in this chapter and gives this question to the Jew. Albert Barnes says it is to be regarded as another objection of a Jew. Adam Clarke marks the words as the Jew's, asking whether God will falsify His promise to the nation.",
+      "limit": "The verse names no speaker, so who is talking here is a matter of reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:3",
+          "at": "Antimetathesis; or, Dialogue, pp. 898-899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "we have apparently a dialogue in chapter 3, as Macknight has pointed out. ... Jew. “But what if some have not believed? Will not their unbelief make void the faithfulness of God",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 3:3",
+          "quote": "This is to be regarded as another objection of a Jew. \"What then? or what follows? if it be admitted that some of the nation did not believe, does it not follow that the faithfulness of God in his promises will fail?\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 3:3",
+          "quote": "Jew. For what - ... Shall God, therefore, by stripping the Jews of their peculiar honor, as you intimate he will, falsify his promise to the nation, because some of the Jews are bad men?",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-3-3-question",
       "kind": "figure",
       "form": "question",
@@ -2704,6 +2833,299 @@
       ]
     },
     {
+      "id": "romans-3-4-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Romans 3:4",
+      "strength": "some interpreters",
+      "short": "“Certainly not!” may thrust the thought away",
+      "about": "The verse before asks whether unbelief could cancel God's faithfulness. Paul's “Certainly not!” can be read as more than a denial: he sends the thought away as one he abhors. Then he says what must stand instead: “Let God be true and every man a liar.”",
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Romans 3:4",
+        "words": "Certainly not!",
+        "means": "away with the thought that unbelief could cancel God's faithfulness"
+      },
+      "refs": [
+        "Romans 3:3"
+      ],
+      "original": {
+        "note": "In Paul's Greek the words are mē genoito, literally let it not be.",
+        "strong": [
+          "G3361",
+          "G1096"
+        ]
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) explains the older wording, God forbid, as literally a wish that it may not be, a way of saying away with such a thought. He calls it a favorite expression of Paul when he would not only repudiate a supposed consequence of his doctrine but express his abhorrence of it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 3:4",
+          "quote": "God forbid--literally, \"Let it not be,\" that is, \"Away with such a thought\"--a favorite expression of our apostle, when he would not only repudiate a supposed consequence of his doctrine, but express his abhorrence of it.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken as a plain, strong no. The verse itself does not name what Paul feels."
+    },
+    {
+      "id": "romans-3-5-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 3:5",
+      "strength": "widely agreed",
+      "short": "An objector asks: is God unjust to punish?",
+      "about": "Paul gives voice to an objector here; this is not his own view. If our sin shows how right God is, is it not unjust of Him to punish it? The words “I am speaking in human terms” may be Paul's sign that the thought is not his own. His answer comes in the next verse.",
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 3:5",
+        "words": "That God is unjust to inflict His wrath on us?",
+        "means": "an objector's question: how can God punish sin that shows how right He is?"
+      },
+      "refs": [
+        "Romans 3:6"
+      ],
+      "evidence": "E. W. Bullinger, under Antimetathesis, or Dialogue, finds apparently a dialogue in this chapter and gives this question to the Jew. Albert Barnes says it is to be regarded as an objection which a Jew might make, the language of an objector. John Calvin says Paul assumes the person of the ungodly, so that no one should think these the sentiments of his own mind.",
+      "limit": "Some take the objector as a Jewish hearer, another as the ungodly. One reading gives “I am speaking in human terms” to the objector too, not to Paul. The verse itself names no speaker.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:5",
+          "at": "Antimetathesis; or, Dialogue, pp. 898-899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "we have apparently a dialogue in chapter 3, as Macknight has pointed out. ... Jew. “But if our unrighteousness ... establisheth the righteousness of God ... what shall we say? God is not unrighteous who visiteth us with his anger, is He? (I say this in the character of an unbeliever)",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 3:5",
+          "quote": "This is to be regarded as an objection which a Jew might make. ... if the effect of all was to show that his character was pure; how could he punish that sin from which his own glory resulted? ... the objector expressed a sentiment which to human view would seem to follow from what had been said. This I regard as the language of an objector.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 3:5",
+          "quote": "but that no one should think that he expressed the sentiments of his own mind, he premises that he assumes the person of the ungodly",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-5-digression",
+      "kind": "figure",
+      "form": "digression",
+      "ref": "Romans 3:5",
+      "strength": "commonly held",
+      "short": "Paul steps aside to answer a charge against God",
+      "about": "Paul has been asking what advantage the Jew has. Here he steps aside to take up a difficulty: if our wrong shows how right God is, is it unjust of Him to punish it? One reading says he had to raise it, or ill-wishers would have used it to speak evil. In verse 9 he speaks of the Jews again.",
+      "figure": {
+        "name": "Parecbasis, or digression",
+        "ref": "Romans 3:5",
+        "words": "if our unrighteousness highlights the righteousness of God",
+        "means": "the side question: may God justly punish sin that shows how right He is?"
+      },
+      "refs": [
+        "Romans 3:1-3",
+        "Romans 3:9"
+      ],
+      "evidence": "John Calvin calls this a digression from the main subject, yet necessary, lest Paul should seem to give the ill-disposed an occasion to speak evil. W. Sanday (Ellicott's Commentary) finds a long digression from verse 3 on: Paul goes off upon a difficulty and does not return to complete what he had begun; his outline goes on to the objection that sin loses its guilt if it serves God's glory.",
+      "limit": "One reading has the step aside begin already at 3:3, and says that Paul does not come back to finish the answer he had begun; the other speaks of it here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 3:5",
+          "quote": "Though this is a digression from the main subject, it was yet necessary for the Apostle to introduce it, lest he should seem to give to the ill-disposed an occasion to speak evil, which he knew would be readily laid hold on by them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 3:1-8",
+          "quote": "with a long digression in Rom 3:3 et seq. The Apostle asks, What is the real value of these apparent advantages? ... after stating the first point, he goes off upon a difficulty raised by this, and does not return to complete what he had begun. ... The casuistical objection that sin loses its guilt if it redounds to God’s glory",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-6-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Romans 3:6",
+      "strength": "commonly held",
+      "short": "“Certainly not!” recoils from calling God unjust",
+      "about": "The verse before asks whether God is unjust to punish sin. Before he gives any reason, Paul thrusts the thought away: “Certainly not!” It can be heard as more than a plain no: that God is unjust is an idea to keep far from us, and one that may call for horror.",
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Romans 3:6",
+        "words": "Certainly not!",
+        "means": "far from us be the thought that God is unjust"
+      },
+      "refs": [
+        "Romans 3:5"
+      ],
+      "evidence": "John Calvin says Paul begins by expressing his abhorrence of this blasphemy, which is more weighty than a simple denial, since it deserved to be regarded with horror. David Brown (Jamieson, Fausset and Brown) explains the words as a wish that such a thought be far from us, for it would strike down all future judgment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 3:6",
+          "quote": "In checking this blasphemy he gives not a direct reply to the objection, but begins with expressing his abhorrence of it ... And this is more weighty than if he adopted a simple denial; for he implies, that this impious expression deserved to be regarded with horror, and not to be heard.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 3:6",
+          "quote": "God forbid; for then how shall God judge the world?--that is, \"Far from us be such a thought; for that would strike down all future judgment.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be taken as a plain, strong no. The verse itself does not name what Paul feels."
+    },
+    {
+      "id": "romans-3-6-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 3:6",
+      "strength": "widely agreed",
+      "short": "Paul answers the objector: God will judge the world",
+      "about": "Paul now replies to the objection in the verse before, that God would be unjust to punish. If that were so, how could He judge the world? A God who was unjust could not be its Judge, so the objector's conclusion cannot be true.",
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 3:6",
+        "words": "how could God judge the world?",
+        "means": "Paul's answer to the objector: if God were unjust, He could not judge the world"
+      },
+      "refs": [
+        "Romans 3:5"
+      ],
+      "evidence": "E. W. Bullinger, under Antimetathesis, or Dialogue, finds apparently a dialogue in this chapter and gives this line to the Apostle, after the Jew's question. Albert Barnes says Paul meets the objection directly, so the objector's inference could not be true. Adam Clarke marks the words as the Apostle's: were God unjust, He could not be qualified to judge the world.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:6",
+          "at": "Antimetathesis; or, Dialogue, pp. 898-899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "we have apparently a dialogue in chapter 3, as Macknight has pointed out. ... Apostle. “By no means: otherwise how shall God judge the world?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 3:6",
+          "quote": "he meets directly the objection. ... But how could this be if it were not right for God to inflict punishment at all? The inference of the objector, therefore, could not be true",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 3:6",
+          "quote": "Apostle. God forbid - μη γενοιτο, by no means. God cannot be unjust; were he unjust, he could not be qualified to judge the world",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-7-description-of-sayings",
+      "kind": "figure",
+      "form": "description-of-sayings",
+      "ref": "Romans 3:7",
+      "strength": "widely agreed",
+      "short": "An objector's excuse, put in his own voice",
+      "about": "Paul speaks here as someone who objects would speak: if my falsehood makes God's truth stand out and brings Him glory, why am I still judged for it? On this reading “my” and “I” are the objector's words, not Paul's own. The excuse is heard in his voice before Paul replies in the next verse.",
+      "refs": [
+        "Romans 3:8"
+      ],
+      "figure": {
+        "name": "Mimesis, or description of sayings",
+        "ref": "Romans 3:7",
+        "words": "why am I still condemned as a sinner?",
+        "means": "the objector's question in his own voice: if his lie brings God glory, why should he be judged for it?"
+      },
+      "evidence": "John Calvin has no doubt that Paul brings in this objection in the person of the ungodly. Joseph Benson gives the words to the objector, as what he may reply. Albert Barnes calls the verse another form of the former objection and points out the fault in the objector's reasoning.",
+      "limit": "The verse itself names no speaker. That an objector speaks here, and not Paul for himself, is a matter of reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 3:7",
+          "quote": "This objection, I have no doubt, is adduced in the person of the ungodly; for it is a sort of an explanation of the former verse, and would have been connected with it, had not the Apostle, moved with indignation, broken off the sentence in the middle.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 3:7",
+          "quote": "For Or but (the objector may reply) if the truth of God hath more abounded Has been more abundantly shown; through my lie If my lie, that is, practice contrary to truth, conduces to the glory of God, by making his truth shine with superior advantage; why am I yet judged as a sinner And arraigned for that which is attended with such happy consequences?",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 3:7",
+          "quote": "This is an objection similar to the former. It is indeed but another form of the same. ... The fault in the reasoning of the objector is this, that he takes for granted that the direct tendency of his conduct is to promote God's glory, whereas it is just the reverse",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-7-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 3:7",
+      "strength": "widely agreed",
+      "short": "The “I” here is an objector, not Paul himself",
+      "about": "Paul lets the objector speak again, this time as “I”. If the man's own falsehood has made God's truth stand out, to God's glory, why is he still judged a sinner? It is the objection of verse 5 in another form, not Paul's own thought.",
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 3:7",
+        "words": "why am I still condemned as a sinner?",
+        "means": "the objector's question: if my lie serves God's glory, why am I judged for it?"
+      },
+      "refs": [
+        "Romans 3:5"
+      ],
+      "evidence": "E. W. Bullinger, under Antimetathesis, or Dialogue, finds apparently a dialogue in this chapter and gives this question to the Jew. Albert Barnes calls it another form of the former objection and speaks of the fault in the objector's reasoning. John Calvin has no doubt that it is adduced in the person of the ungodly.",
+      "limit": "One reading gives the words to a Jewish objector, another to the ungodly. The verse itself names no speaker.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:7",
+          "at": "Antimetathesis; or, Dialogue, pp. 898-899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "we have apparently a dialogue in chapter 3, as Macknight has pointed out. ... Jew. ... if the truth of God ... hath redounded unto His glory through my lie ... why am I also ... still further judged as a sinner?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 3:7",
+          "quote": "This is an objection similar to the former. It is indeed but another form of the same. ... The fault in the reasoning of the objector is this, that he takes for granted that the direct tendency of his conduct is to promote God's glory, whereas it is just the reverse",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 3:7",
+          "quote": "This objection, I have no doubt, is adduced in the person of the ungodly; for it is a sort of an explanation of the former verse",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-3-7-prolepsis",
       "kind": "figure",
       "form": "prolepsis",
@@ -2755,6 +3177,35 @@
       "limit": "“Let us do evil that good may result” is read in two ways: as Paul showing where the objection would lead, or as part of what the objector himself says."
     },
     {
+      "id": "romans-3-8-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "Romans 3:8",
+      "strength": "some interpreters",
+      "short": "Can be read as an aside: a slander against Paul",
+      "about": "In the middle of his question Paul puts in a short remark: some people slander him and others by claiming that they teach this. The words can be read as an aside. The question runs on without them, and they explain that the evil saying is a slander, not what Paul teaches.",
+      "figure": {
+        "name": "Epitrechon, or running along",
+        "ref": "Romans 3:8",
+        "words": "as some slanderously claim that we say",
+        "means": "a short remark thrown in to explain: this saying is falsely put in the mouths of Paul and those with him"
+      },
+      "evidence": "E. W. Bullinger lists the words, with the verse before, under Epitrechon; or, Running Along. He sets the part about being slanderously reported in brackets, as a remark thrown into the question.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 3:7-8",
+          "at": "Epitrechon; or, Running Along, p. 473",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/473/mode/1up",
+          "quote": "“Why yet am I also judged as a sinner? And [ why ] not [ say ] (as we be slanderously reported, and some affirm that we say): Let us do evil that good may come?”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The BSB prints no brackets here, and the words can also be read simply as part of the question."
+    },
+    {
       "id": "romans-3-8-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -2791,6 +3242,50 @@
           "source": "ellicott",
           "on": "Romans 3:8",
           "quote": "Some such phrase as “Why should we say” must be supplied; “why” from the previous clause, “say” from that which follows. Or “(Why should we) not (do evil), as some persons slanderously affirm that we say, Let us do evil,” &c. The latter, perhaps, is best",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-3-9-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 3:9",
+      "strength": "widely agreed",
+      "short": "As if a Jewish hearer asks, and Paul answers him",
+      "about": "The question comes as if a Jewish hearer were standing in front of Paul: with all that we were given, are we any better than the Gentiles? Paul answers him: “Not at all.” The Jews' privileges are real (3:1-2), but they give no one an advantage in being made right with God, for all are under sin.",
+      "refs": [
+        "Romans 3:1-2"
+      ],
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 3:9",
+        "words": "Are we any better? Not at all.",
+        "means": "a Jewish objector's question and Paul's direct answer to him, as in a conversation"
+      },
+      "evidence": "Albert Barnes takes the question as another remark supposed to be made by a Jewish objector. Adam Clarke marks the question as the Jew's and the reply as the Apostle's. Joseph Benson has a Jew urge the question further, and the apostle answer that Jews and Gentiles are equal in that point.",
+      "limit": "The verse does not name the speaker. The “we” can also be read as Paul counting himself among his own people, the Jews.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 3:9",
+          "quote": "This is another remark supposed to be made by a Jewish objector. ... No, in no wise - Not at all. That is, the Jews have no preference or advantage over the Gentiles in regard to the subject of justification before God.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "clarke",
+          "on": "Romans 3:9",
+          "quote": "Jew. What then? - After all, have not we Jews a better claim to the privileges of the kingdom of God than the Gentiles have? Apostle. No, in no wise - For I have already proved that both Jews and Gentiles are under the guilt of sin",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 3:9",
+          "quote": "What then Well then, (may a Jew further urge,) since you grant that the Jews have the advantage of the Gentiles in point of privileges, ... are we not in a better condition for obtaining justification by our own obedience to his law? No, in no wise The apostle answers, that all are equal in that point, both Jews and Gentiles.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
@@ -3165,6 +3660,43 @@
       ]
     },
     {
+      "id": "romans-3-31-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Romans 3:31",
+      "strength": "commonly held",
+      "short": "Paul pushes away the thought that faith ends the law",
+      "about": "Paul asks whether faith does away with the law, and then pushes the very thought away: “Certainly not!” He does not stop here to argue the point. He says the opposite is true: faith upholds the law. He may be keeping the full answer for later in the letter (Romans 6).",
+      "refs": [
+        "Romans 6:1-2"
+      ],
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Romans 3:31",
+        "words": "Certainly not!",
+        "means": "Paul refuses even to entertain the thought that faith does away with the law"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) puts it as away with such a thought, and says Paul does no more here than indignantly repel the objection, meaning to discuss it later. Joseph Benson fills out the words as God forbid that we should ever hint at such a design or entertain such a thought.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 3:31",
+          "quote": "But away with such a thought, for it does just the reverse.\" God forbid: yea, we establish the law--It will be observed here, that, important as was this objection, ... the apostle does no more here than indignantly repel it, intending at a subsequent stage of his argument (Rom. 6:1-23) to resume and discuss it at length.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 3:31",
+          "quote": "God forbid That we should ever insinuate such a design, or entertain such a thought; yea, we establish the law On a firmer foundation than ever, and place it in a juster and more beautiful point of light",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be heard simply as a firm no. The verse itself names no feeling of disgust."
+    },
+    {
       "id": "romans-4-1-concession",
       "kind": "figure",
       "form": "concession",
@@ -3274,6 +3806,51 @@
       ]
     },
     {
+      "id": "romans-4-2-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "Romans 4:2",
+      "strength": "widely agreed",
+      "short": "The conclusion is left unsaid: not by works",
+      "about": "Paul gives two steps: if works had made Abraham right with God, he could boast; but before God he cannot. He does not state the conclusion here. The reader draws it: Abraham was not justified by works. Then Paul turns to what the Scripture says about Abraham's faith (Romans 4:3).",
+      "refs": [
+        "Romans 4:3",
+        "Romans 4:6"
+      ],
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "Romans 4:2",
+        "words": "but not before God",
+        "means": "the second step, from which the reader concludes that Abraham was not justified by works"
+      },
+      "evidence": "John Calvin calls this an incomplete argument and supplies the conclusion, which he says Paul does not express. David Brown (Jamieson, Fausset and Brown) says it follows from the verse that Abraham could not have been justified by works. Albert Barnes draws the same conclusion, and says Calvin expresses the sense of the verse well.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Romans 4:2",
+          "quote": "This is an incomplete argument, which may be made in this form — “If Abraham was justified by works, he might justly glory: but he had nothing for which he could glory before God; then he was not justified by works.” Thus the clause but not before God, is the minor proposition; and to this must be added the conclusion which I have stated, though it is not expressed by Paul.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 4:2",
+          "quote": "If works were the ground of Abraham's justification, he would have matter for boasting; but as it is perfectly certain that he hath none in the sight of God, it follows that Abraham could not have been justified by works.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 4:2",
+          "quote": "As God judges right in all cases, so it follows that Abraham had no just ground of boasting, and of course that he was not justified by his own works. The sense of this verse is well expressed by Calvin. \"If Abraham was justified by his works, he might boast of his own merits. But he has no ground of boasting before God. Therefore he was not justified by works.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "Paul leaves the conclusion unsaid only at this point. The passage goes on to give the answer: Abraham believed God, “and it was credited to him as righteousness” (4:3), and God credits righteousness “apart from works” (4:6)."
+    },
+    {
       "id": "romans-4-4-idiom",
       "kind": "figure",
       "form": "idiom",
@@ -3316,6 +3893,35 @@
           "on": "Romans 4:4",
           "quote": "It is not he, whom he calls a worker, who is given to good works, to which all the children of God ought to attend, but the person who seeks to merit something by his works: and in a similar way he calls him no worker who depends not on the merit of what he does.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-4-5-adjournment-i-e-an-old-name-for-a-new-thing",
+      "kind": "figure",
+      "form": "adjournment-i-e-an-old-name-for-a-new-thing",
+      "ref": "Romans 4:5",
+      "strength": "some interpreters",
+      "short": "“The wicked” may be an old name still kept",
+      "about": "God “justifies the wicked” who believes in Him. The word can be read as an old name kept: he is still called wicked, the name he had before, even after God has justified him. Read this way, the name tells what he was, not how he now stands before God.",
+      "figure": {
+        "name": "Ampliatio",
+        "ref": "Romans 4:5",
+        "words": "the wicked",
+        "means": "the old name of the one who believes, still used after God has justified him"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Ampliatio; or, Adjournment. He says that the ungodly man (the King James wording) is so called after he is justified, and that the epithet is still used of him.",
+      "limit": "The word can also be taken plainly, for what a person is when God justifies him: a sinner, not someone who has first made himself good.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 4:5",
+          "at": "Ampliatio; or, Adjournment: i.e. , an Old Name for a New Thing, pp. 690-691",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/690/mode/1up",
+          "quote": "“The ungodly” is so called after he is justified. The Epithet is still used by way of Ampliatio",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -4240,6 +4846,38 @@
           "on": "Romans 5:6",
           "quote": "What a gradation is here! 1. In our fall from God, our first apparent state is, that we are without strength ... 2. We are ungodly ... we have also lost all power to worship God aright. ... 3. We are sinners; ... continually missing the mark ... 4. We are enemies; sin, indulged, increases in strength; ... and mere aversion produces enmity; and enmity, acts of hostility",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-5-9-double-metonymy",
+      "kind": "figure",
+      "form": "double-metonymy",
+      "ref": "Romans 5:9",
+      "strength": "some interpreters",
+      "short": "“His blood” may stand for His atoning death",
+      "about": "“His blood” can be read in two steps. It stands for Christ's death on the cross, and that death stands for the atonement it made, by which we are brought back to God. Only the blood is named here. The next verse names the death: “we were reconciled to Him through the death of His Son.”",
+      "refs": [
+        "Romans 5:10"
+      ],
+      "figure": {
+        "name": "Metalepsis, or double metonymy",
+        "ref": "Romans 5:9",
+        "words": "His blood",
+        "means": "Christ's death on the cross, and through it the atonement"
+      },
+      "evidence": "E. W. Bullinger, under Metalepsis; or, Double Metonymy, says that the blood of Christ is first put for blood-shedding, that is, the death of Christ, and that His death is then put for the merits of the atonement made by it. On this verse he explains the blood as Christ's atonement.",
+      "limit": "Christ truly shed His blood, and He truly died. This reading takes nothing away from that; it says what His blood means for those He saves. The words can also be taken just as they stand, for the blood He shed.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 5:9",
+          "at": "Metalepsis; or, Double Metonymy, p. 610",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/610/mode/1up",
+          "quote": "the expression “the blood of Christ” is the figure Metalepsis; because first the “blood” is put (by Synecdoche) for blood-shedding: i.e., the death of Christ, as distinct from His life; and then His death is put for the perfect satisfaction made by it, for all the merits of the atonement effected by it ... “Being now justified by his blood”: i.e., his atonement",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -6056,6 +6694,44 @@
       ]
     },
     {
+      "id": "romans-6-20-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "Romans 6:20",
+      "strength": "commonly held",
+      "short": "The unsaid conclusion: now be as free from sin",
+      "about": "Paul reminds his readers that while they were slaves to sin, righteousness had no hold on them. The verse stops there and leaves the conclusion for them to draw: now that they serve another master, they ought to be just as free from sin.",
+      "refs": [
+        "Romans 6:19",
+        "Romans 6:22"
+      ],
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "Romans 6:20",
+        "words": "free of obligation to righteousness",
+        "means": "the conclusion left unsaid: now they ought to be just as free from sin"
+      },
+      "evidence": "Albert Barnes says the argument is implied here rather than expressed: they ought now to be equally free from sin, since they have been released from their old bondage and serve another master. Richard Mayo (Poole's Annotations) puts the unsaid point as questions: why should sin have any of their service now, and why should they not keep as strictly from all sin as they once did from all good?",
+      "limit": "This is said of verse 20 alone. Verse 19 gives the command to serve righteousness, and verse 22 says the readers have been set free from sin.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Romans 6:20",
+          "quote": "The argument which is implied here rather than expressed is, that now they ought to be equally free from sin, since they had become released from their former bondage, and had become the servants of another master.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "poole",
+          "on": "Romans 6:20",
+          "quote": "q.d. When you served sin, you knew that God and righteousness had no whit of your service; why then should sin have any of your service now, when ye have delivered up yourselves to righteousness, or godliness, to be the observant followers thereof? Why should not ye now abstain as strictly from all sin, as then ye did from all good?",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/romans/6.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-6-20-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -6521,6 +7197,50 @@
       ]
     },
     {
+      "id": "romans-7-7-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Romans 7:7",
+      "strength": "widely agreed",
+      "short": "“Certainly not!” Paul thrusts the thought away",
+      "about": "Paul has just said that the law aroused sinful passions (7:5). Is the law itself sin, then? He does more than say no. With “Certainly not!” he pushes the thought from him, perhaps as one he abhors. The law is not evil; it is what made him aware of his sin.",
+      "refs": [
+        "Romans 7:5"
+      ],
+      "figure": {
+        "name": "Apodioxis",
+        "ref": "Romans 7:7",
+        "words": "Certainly not!",
+        "means": "away with the thought that God's law is sin"
+      },
+      "evidence": "Richard Mayo (Poole's Annotations) calls these words Paul's usual note of detestation. David Brown (Jamieson, Fausset and Brown) puts them as a wish that such a thought be far from us. Albert Barnes has Paul say that he strongly repels the charge that the law is sin or evil.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "poole",
+          "on": "Romans 7:7",
+          "quote": "To this he answers, by his usual note of detestation, God forbid.",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/romans/7.htm",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 7:7",
+          "quote": "\"I have said that when we were in the flesh the law stirred our inward corruption, and was thus the occasion of deadly fruit: Is then the law to blame for this? Far from us be such a thought.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 7:7",
+          "quote": "I deny that the Law is sin. My doctrine does not lead to that; nor do I affirm that it is evil. I strongly repel the charge",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be heard simply as a firm no. The verse itself names no feeling of disgust."
+    },
+    {
       "id": "romans-7-7-exchange-of-accidence",
       "kind": "figure",
       "form": "exchange-of-accidence",
@@ -6918,6 +7638,33 @@
           "retrieved": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "romans-7-13-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Romans 7:13",
+      "strength": "some interpreters",
+      "short": "“Certainly not!” may push the very thought away",
+      "about": "Paul asks whether the good law became death to him. His “Certainly not!” can be heard as more than a plain no: away with such a thought. The blame for his death does not lie with the good law. It was sin that produced death in him, through what was good.",
+      "figure": {
+        "name": "Apodioxis",
+        "ref": "Romans 7:13",
+        "words": "Certainly not!",
+        "means": "away with the thought that the good law is to blame for his death"
+      },
+      "evidence": "David Brown (Jamieson, Fausset and Brown) puts Paul's answer in other words: he asks whether the blame of his death lies with the good law, and replies, away with such a thought.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "jfb",
+          "on": "Romans 7:13",
+          "quote": "God forbid--that is, \"Does the blame of my death lie with the good law? Away with such a thought.\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The words can also be heard simply as a firm no. The verse itself names no feeling of disgust."
     },
     {
       "id": "romans-7-13-prolepsis",
@@ -8200,6 +8947,38 @@
       ]
     },
     {
+      "id": "romans-8-20-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "Romans 8:20",
+      "strength": "some interpreters",
+      "short": "Perhaps an aside: how creation was subjected",
+      "about": "Creation was subjected to futility, Paul says, “in hope.” The words between can be read as a short remark dropped in along the way: this was not creation's own will, but came from the One who subjected it. On this reading “in hope” goes back to verse 19: creation waits, in hope.",
+      "refs": [
+        "Romans 8:19"
+      ],
+      "figure": {
+        "name": "Epitrechon",
+        "ref": "Romans 8:20",
+        "words": "not by its own will, but because of the One who subjected it",
+        "means": "a short remark put in along the way, on how creation came to be subjected"
+      },
+      "evidence": "E. W. Bullinger lists Romans 8:19-21 under Epitrechon, or Running Along. He says the words from not willingly to hath subjected the same are an Epitrechon, and that the earlier statement then has to be taken up again: waiteth, I say, in hope.",
+      "limit": "The verse can also be read straight through, with “in hope” joined to the subjecting itself.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 8:19-21",
+          "at": "Epitrechon; or, Running Along, pp. 473-474",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/473/mode/1up",
+          "quote": "note that the words “not willingly, but by reason of Him who hath subjected the same” are an Epitrechon, and the previous statement requires to be taken up-“[waiteth, I say] in hope.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-8-21-exchange-of-parts-of-speech",
       "kind": "figure",
       "form": "exchange-of-parts-of-speech",
@@ -8568,6 +9347,34 @@
           "on": "Romans 8:30",
           "quote": "them he also glorified--brought to final glory ( Rom 8:17-18 ). Noble climax, and so rhythmically expressed! And all this is viewed as past; because, starting from the past decree of \"predestination to be conformed to the image of God's Son\" of which the other steps are but the successive unfoldings--all is beheld as one entire, eternally completed salvation.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-8-31-like-sentence-endings",
+      "kind": "figure",
+      "form": "like-sentence-endings",
+      "ref": "Romans 8:31",
+      "strength": "some interpreters",
+      "short": "“For us”, “against us”: both halves end alike",
+      "about": "Paul's question, “If God is for us, who can be against us?”, has two halves, and both end on the same word, “us”. In the first half God is for His people; in the second stands anyone who would be against them.",
+      "figure": {
+        "name": "Epistrophe",
+        "ref": "Romans 8:31",
+        "words": "for us, who can be against us",
+        "means": "both halves close on “us”, first with God for us, then with any who would be against us"
+      },
+      "evidence": "E. W. Bullinger explains Epistrophe, or Like Sentence-Endings, as the same word or words repeated at the end of sentences or clauses that follow one another, and gives this verse as an example: both of its halves end with us.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 8:31",
+          "at": "Epistrophe; or, Like Sentence-Endings, p. 241",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/241/mode/1up",
+          "quote": "It is a figure in which the same word or words are repeated at the end of successive sentences or clauses, instead of (as in Anaphora) at the beginning. ... “If God be for us Who can be against us? ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -9960,6 +10767,44 @@
       ]
     },
     {
+      "id": "romans-10-6-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "Romans 10:6-7",
+      "strength": "commonly held",
+      "short": "Paul's short asides on Moses' words",
+      "about": "Paul takes up words of Moses, “Who will ascend into heaven?”, and drops in a short remark of his own: “that is, to bring Christ down.” He does the same in verse 7, “that is, to bring Christ up from the dead.” These asides explain Moses' words in a Christian sense.",
+      "refs": [
+        "Deuteronomy 30:12-13"
+      ],
+      "figure": {
+        "name": "Epitrechon",
+        "ref": "Romans 10:6",
+        "words": "that is, to bring Christ down",
+        "means": "Paul's own short remark, put in to give Moses' words a Christian meaning"
+      },
+      "evidence": "E. W. Bullinger lists both remarks under Epitrechon, or Running Along, a short sentence rapidly thrown in as an explanatory remark. W. Sanday (Ellicott's Commentary), on the words about bringing Christ down, says the Apostle adds these interpretations to give a specially Christian meaning to the words of Moses.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 10:6-7",
+          "at": "Epitrechon; or, Running Along, pp. 474-475",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/474/mode/1up",
+          "quote": "The figure is so-called because the sentence, more or less short, is rapidly thrown in as an explanatory remark. ... “Say not in thine heart, Who shall ascend into heaven? (that is, to bring Christ down from above); or, Who shall descend into the deep? (that is, to bring up Christ again from the dead).”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 10:6",
+          "quote": "That is, to bring Christ down from above. — The Apostle adds these interpretations so as to give a specially Christian meaning to the words of Moses.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-10-8-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -11129,6 +11974,52 @@
       ]
     },
     {
+      "id": "romans-11-17-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 11:17-18",
+      "strength": "widely agreed",
+      "short": "Paul turns and warns the Gentile, speaking to “you”",
+      "about": "Paul turns to the Gentile (verse 13) and speaks to him as “you”. He is a wild olive shoot grafted in among the branches, so he must not boast over those that were broken off: the root supports him, not he the root. The warning against boasting is spoken to him, not only about him.",
+      "refs": [
+        "Romans 11:13"
+      ],
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 11:18",
+        "words": "do not boast over those branches",
+        "means": "a warning Paul addresses straight to the Gentile"
+      },
+      "evidence": "E. W. Bullinger lists the words under “Antimetathesis; or, Dialogue”: here the apostle is addressing the Gentiles as such. Albert Barnes says “thou” denotes the Gentile, whom Paul was then particularly addressing. W. Sanday (Ellicott's Commentary) says Paul turns to the Gentiles and warns them not to use their new privilege to boast.",
+      "limit": "On one reading Paul speaks here to Gentiles as Gentiles, and not to them as God's saints.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 11:18",
+          "at": "Antimetathesis; or, Dialogue, pp. 898-899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/898/mode/1up",
+          "quote": "“Boast not against the branches. ... Here the apostle is addressing “you Gentiles” as such: not the saints of God.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 11:17",
+          "quote": "And thou - The word \"thou\" here is used to denote the Gentile, whom Paul was then particularly addressing.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Romans 11:11-24",
+          "quote": "he turns to the Gentiles and bids them remember how it was that they came to be inserted like a graft in the true theocratic stem, and warns them not to make use of their new privilege to boast against those who were refused to make way for them.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "romans-11-17-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -11242,6 +12133,108 @@
           "on": "Romans 11:18",
           "quote": "But if thou boast To humble thy pride, consider, thou bearest not the root, but the root thee",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-11-19-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 11:19",
+      "strength": "widely agreed",
+      "short": "Paul lets the Gentile answer back, then replies",
+      "about": "Paul gives the Gentile a reply to make: branches were broken off to make room for him. It is what he might plead for himself. Paul answers in the next verse that they were broken off because of unbelief. The warning becomes a talk between two, in which the boast is heard and met.",
+      "refs": [
+        "Romans 11:20"
+      ],
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 11:19",
+        "words": "You will say then",
+        "means": "the Gentile's own plea, which Paul puts into his mouth and then answers"
+      },
+      "evidence": "E. W. Bullinger lists the verse under “Antimetathesis; or, Dialogue”: it was what a Gentile would say, not what the Holy Spirit said. John Calvin says Paul brings forward, in the person of the Gentiles, what they might have pleaded. Albert Barnes calls it an objection to which Paul replies in the next verse. Joseph Benson words it as the Gentile objecting, and Paul answering.",
+      "limit": "The one who answers may stand for the Gentiles as a body more than for any single person.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 11:19",
+          "at": "Antimetathesis; or, Dialogue, p. 899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/899/mode/1up",
+          "quote": "It was what a Gentile, as such, would say, but not what the Holy Spirit said. No! On the contrary, it was “Because of unbelief they were broken off.” And so he goes on to speak of the Gentiles by Antimetathesis, greatly enhancing and intensifying the argument.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Romans 11:19",
+          "quote": "In the person of the Gentiles he brings forward what they might have pleaded for themselves; but that was of such a nature as ought not to have filled them with pride ... Paul’s address is not so much to individuals as to the whole body of the Gentiles",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 11:19",
+          "quote": "Thou who art a Gentile. ... The objection is, that the branches were broken off in order that others might be grafted in. To this Paul replies in the next verse, that this was not the reason why they were rejected, but their unbelief was the cause.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Romans 11:19",
+          "quote": "Thou wilt object; The branches were broken off ... that I might be graffed in And therefore we may glory over them as they once did over us. Well; take this thought at least along with thee, Because of unbelief they were broken off",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-11-19-admission",
+      "kind": "figure",
+      "form": "admission",
+      "ref": "Romans 11:19-20",
+      "strength": "widely agreed",
+      "short": "“That is correct”: a boast let pass, then set right",
+      "about": "The Gentile claims that branches were broken off to make room for him. Paul lets the remark pass, then gives the true reason: they were broken off because of unbelief. By granting what he can, Paul turns the boast into a warning not to be proud but to be afraid.",
+      "figure": {
+        "name": "Epitrope, or admission",
+        "ref": "Romans 11:20",
+        "words": "That is correct",
+        "means": "Paul lets the Gentile's remark pass, so as to correct the reason in it"
+      },
+      "original": {
+        "note": "In Paul's Greek “That is correct” is the single word kalōs, “well”. It can be read as “be it so”, letting a point pass.",
+        "strong": [
+          "G2573"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the verses under “Epitrope; or, Admission”: Paul admits what is wrong for the sake of argument, though it is true that the branches were broken off. Albert Barnes says Paul admits the main force of the remark but alters it slightly to fit the truth, parrying it. David Brown (Jamieson, Fausset and Brown) reads Paul's reply as letting it be so, with a reminder of the reason.",
+      "limit": "It is true that branches were broken off. What Paul does not grant is that making room for the Gentile was the reason; the reason was unbelief.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 11:19-20",
+          "at": "Epitrope; or, Admission, p. 973",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/973/mode/1up",
+          "quote": "Here, it is not Synchoresis, i.e., a concession of what is right, but an admission of what is wrong, for the sake of argument. ... “The branches were broken off”: i.e., the Jews were cast off for a time ... that is true. That point is conceded; but “that I might be grafted in”? No! that was not the object",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 11:20",
+          "quote": "This is an instance of remarkable tact and delicacy in an argument, admitting the main force of the remark, but giving it a slight change in accordance with the truth, so as to parry its force, and give it a practical bearing on the very point which he wished to enforce.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Romans 11:20",
+          "quote": "Well--\"Be it so, but remember that\" because of unbelief they were broken off, and thou standest--not as a Gentile, but solely by faith",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -12654,6 +13647,45 @@
           "on": "Romans 14:14",
           "quote": "Here he obviates an objection. Some might say, they were thoroughly persuaded, that no meat was unclean in itself ... To this the apostle answers, first, by way of concession",
           "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/poole/romans/14.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "romans-14-15-dialogue",
+      "kind": "figure",
+      "form": "dialogue",
+      "ref": "Romans 14:15",
+      "strength": "commonly held",
+      "short": "Paul speaks straight to the one who eats",
+      "about": "Paul has been speaking of what “anyone” may think unclean. Now he turns to the one who eats and says “your brother”. Speaking straight to him may stress that the person hurt is a brother in Christ, and not merely a fellow man.",
+      "refs": [
+        "Romans 14:14"
+      ],
+      "figure": {
+        "name": "Antimetathesis",
+        "ref": "Romans 14:15",
+        "words": "If your brother",
+        "means": "Paul now speaks directly to the one whose eating hurts a fellow believer"
+      },
+      "evidence": "E. W. Bullinger lists the verse under “Antimetathesis; or, Dialogue”: the change of persons stresses that it is a brother in Christ, not merely a fellow man. Albert Barnes says the address is to the Gentile convert: Paul shows him that he ought not to wound or grieve the other needlessly.",
+      "limit": "On one reading the person spoken to is the Gentile convert in particular.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Romans 14:15",
+          "at": "Antimetathesis; or, Dialogue, p. 899",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/899/mode/1up",
+          "quote": "Here, the change of persons emphasises the point that it is “thy brother” in Christ. Not merely a fellow-man, but thy brother’s Christian conscience, which is stumbled at thy eating that which has been offered to idols.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Romans 14:15",
+          "quote": "This address is to the \"Gentile\" convert. ... The apostle here shows the Gentile that \"he\" ought not so to act as unnecessarily to wound his feelings, or to grieve him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

@@ -438,6 +438,37 @@
       ]
     },
     {
+      "id": "judges-2-20-digression",
+      "kind": "figure",
+      "form": "digression",
+      "ref": "Judges 2:20-23",
+      "strength": "some interpreters",
+      "short": "The account may step aside to the nations left",
+      "about": "The account has told how Israel forsook the LORD and served Baal (2:13). Verse 20 takes up that thread, and what follows can be read as a step aside: it turns to the nations left in the land to test Israel. On this reading it closes at 3:7, with words like those of 2:13.",
+      "refs": [
+        "Judges 2:13",
+        "Judges 3:1-7"
+      ],
+      "figure": {
+        "name": "Parecbasis, or digression",
+        "ref": "Judges 2:21",
+        "words": "the nations Joshua left",
+        "means": "the account may be stepping aside here, from Israel's turning to Baal to the nations left in the land"
+      },
+      "evidence": "Lord Arthur Hervey (Barnes' Notes) says verse 20 is connected with 2:13 and catches up the thread only to let it fall at once. All that follows, down to the end of 3:7, seems to him to be another digression, closing with words like those of 2:13.",
+      "limit": "This is one reading of how the account is ordered. The verses can also be read as simply going on with it, for they tell why those nations were not driven out at once (2:23).",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Judges 2:20",
+          "quote": "This verse is connected with Jdg 2:13. ... But Jdg 2:20 catches up the thread only to let it fall immediately. All that follows, down to the end of Jdg 3:7, seems to be another digression, closing with words like those of Jdg 2:13.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "judges-2-22-anthropopatheia",
       "kind": "figure",
       "form": "anthropopatheia",
@@ -1178,6 +1209,42 @@
           "on": "Judges 5:26",
           "quote": "For the purpose of depicting the boldness and greatness of the deed, the words are crowded together in the second hemistich: הלם, to hammer, or smite with the hammer; מחק, ἁπ. λεγ., to smite in pieces, smite through; מחץ, to smite or dash in pieces; חלף, to pierce or bore through.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "judges-5-27-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Judges 5:27",
+      "strength": "commonly held",
+      "short": "“At her feet he collapsed, he fell,” said twice",
+      "about": "Deborah's song tells of Sisera's fall, and lays the same phrase down a second time before the verse's last words, “there he fell dead.” The repeating can be read as Deborah dwelling on the end of Israel's enemy, in joy and in love for her people.",
+      "figure": {
+        "name": "Epibole, or overlaid repetition",
+        "ref": "Judges 5:27",
+        "words": "At her feet he collapsed, he fell",
+        "means": "the same phrase laid down twice; Deborah may be dwelling on the fall of Israel's enemy"
+      },
+      "evidence": "E. W. Bullinger gives the verse as an example of Epibole, or overlaid repetition, the same phrase laid on like courses of bricks. Joseph Benson says Deborah dwells on every circumstance and repeats them, as it were, to enjoy the thought of them the longer, and that the whole verse shows her joy and her love for her country and people.",
+      "limit": "The note claims only the repeated phrase; the missing “and” between the clauses is a separate figure.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Judges 5:27",
+          "at": "Epibole; or, Overlaid Repetition, pp. 345-346",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/345/mode/1up",
+          "quote": "the same sentence or phrase is cast upon or laid upon (like layers or courses of bricks) several successive paragraphs. ... At her feet he bowed, he fell, he lay down: At her feet he bowed, he fell: where he bowed, there he fell down dead.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Judges 5:27",
+          "quote": "The whole verse is greatly expressive of the joy of Deborah on this occasion, and shows, in a strong light, her love for her country and people. She dwells on every circumstance with seeming pleasure; she repeats them, as it were, to enjoy the idea and contemplation of them the longer.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]

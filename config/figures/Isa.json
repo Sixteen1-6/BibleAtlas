@@ -1397,6 +1397,51 @@
       ]
     },
     {
+      "id": "isaiah-1-7-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "Isaiah 1:7",
+      "strength": "commonly held",
+      "short": "“Foreigners” returns as “strangers” at the close",
+      "about": "Foreigners devour the fields, and the verse closes on the same Hebrew word: “a desolation demolished by strangers”. “Desolate” at the start comes back there too. The words that return may press home that this ruin is the curse God's law had warned of.",
+      "refs": [
+        "Leviticus 26:33",
+        "Deuteronomy 28:33"
+      ],
+      "figure": {
+        "name": "Repetitio",
+        "ref": "Isaiah 1:7",
+        "words": "strangers",
+        "means": "the same Hebrew word as “Foreigners” earlier in the verse, brought back at the close"
+      },
+      "original": {
+        "note": "In Hebrew “Foreigners” and “strangers” are one word, zarim, and “desolate” and “desolation” are one word, shemamah.",
+        "strong": [
+          "H2114",
+          "H8077"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the close of the verse is the most emphatic sign of how fully this ruin bears the character of the foretold curse, and calls the emphatic repeating of zarim there a figure of speech. E. H. Plumptre (Ellicott's Commentary) says the repetition of the word is characteristic of Isaiah's style.",
+      "limit": "That the repeated word points to the curse of the law is one reading. The verse itself does not name the law.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 1:7",
+          "quote": "how thoroughly it bears the character of the fore-ordained curse. The most emphatic indication of this was to be found in the fact, which the clause at the close of Isa 1:7 palindromically affirms ... The repetition of a catchword like zarim (foreigners) at the close of the v. in this emphatic manner, is a figure of speech, called epanaphora",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 1:7",
+          "quote": "The repetition of the word “strangers” is characteristic of Isaiah’s style.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-1-7-reprimand",
       "kind": "figure",
       "form": "reprimand",
@@ -1802,6 +1847,52 @@
           "url": "https://archive.org/details/figuresofspeechu00bull/page/445/mode/1up",
           "quote": "The hollowness of mere religion, such as existed when Christ was on earth (Isa 1:11-15 ).",
           "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-1-12-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Isaiah 1:12",
+      "strength": "widely agreed",
+      "short": "God spurns worship that has no heart in it",
+      "about": "The people keep coming to the temple, and God asks who required it of them. He calls their coming a trampling of His courts. With these words He pushes their worship away in disgust, because they bring the outward service without the heart.",
+      "refs": [
+        "Exodus 23:17"
+      ],
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Isaiah 1:12",
+        "words": "this trampling of My courts",
+        "means": "God's scorn for their coming to the temple: without true devotion it is no more than treading its floors"
+      },
+      "evidence": "E. W. Bullinger, under Apodioxis, or Detestation, calls verses 12 to 15 a solemn expression of God's detestation of religion that does not proceed from the heart. Matthew Henry says God detested and abhorred their services and calls their coming a trampling. John Calvin says the Lord looks on their efforts with scorn and, in stronger contempt, calls their attendance mere treading of pavements.",
+      "limit": "God Himself had commanded Israel to come before Him (Exodus 23:17). What He spurns is the way they came, not the command.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 1:12-15",
+          "at": "Apodioxis, or Detestation, p. 935",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/935/mode/1up",
+          "quote": "is a solemn expression of Jehovah’s detestation of religion, per se ... This passage describes the most minute attention to every religious observance, which only heightens the indignation with which the Lord repudiates it all, because it does not proceed from the heart.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 1:10-15",
+          "quote": "Their hearts were empty of true devotion ... God did not only not accept them, but he did detest and abhor them ... Their coming into his courts he calls treading them, or trampling upon them; their very attendance on his ordinances was construed into a contempt of them.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 1:12",
+          "quote": "their exertions, which the Lord looks upon with scorn ... Yet in order to express still stronger contempt, he immediately adds, that they improperly give the name of obedience to that which he considers to be labor thrown away; namely, that their close attendance at the temple amounts to nothing more than treading its pavements",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -3093,6 +3184,38 @@
       ]
     },
     {
+      "id": "isaiah-2-3-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "Isaiah 2:3-4",
+      "strength": "some interpreters",
+      "short": "How great this word is may be left for us to say",
+      "about": "The law will go out from Zion and the word of the LORD from Jerusalem, God will judge between the nations, and swords will become plowshares. The verses can be read as giving the facts and leaving the conclusion to us: how marvelous is the word that will bring such peace to the nations.",
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "Isaiah 2:3",
+        "words": "the word of the LORD",
+        "means": "how marvelous are the results of this word, which will bring peace to the nations: a conclusion left for the reader to draw"
+      },
+      "evidence": "E. W. Bullinger, under Syllogismus, or Omission of the Conclusion, says the facts are stated here, but it is left for us to draw the conclusion about the marvelous results of this word, which goes out of Zion and shall bring peace and prosperity to the nations.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 2:3-4",
+          "at": "Syllogismus, or Omission of the Conclusion, pp. 165-166",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/165/mode/1up",
+          "quote": "Here the facts, or premisses, are stated, but it is left for us to draw the conclusion as to the marvellous results of this wonder-working word, which going out of Zion shall bring them about. That “Word of the Lord” by which the heavens and earth were created shall presently be spoken and bring peace and prosperity to the nations.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "This is one reading. The verses can also be taken simply as a promise of what God will do. The next verse goes on to a call, not to this conclusion: “Come, O house of Jacob, let us walk in the light of the LORD.”",
+      "refs": [
+        "Isaiah 2:5"
+      ]
+    },
+    {
       "id": "isaiah-2-4-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3768,6 +3891,40 @@
       ]
     },
     {
+      "id": "isaiah-2-18-exchange",
+      "kind": "figure",
+      "form": "exchange",
+      "ref": "Isaiah 2:18",
+      "strength": "some interpreters",
+      "short": "Many idols, but a verb for one",
+      "about": "“Idols” is plural, but in Hebrew the verb “will vanish” is singular, as if they were one thing. The exchange can be read as meaningful: the idols, one and all, are a mass of nothingness, and they will be wholly brought to nothing.",
+      "figure": {
+        "name": "Enallage, or exchange",
+        "ref": "Isaiah 2:18",
+        "words": "will vanish",
+        "means": "a verb for one thing, said of many idols, since one and all they are a mass of nothingness"
+      },
+      "original": {
+        "note": "In Hebrew “idols” is elilim, a plural, but the verb is yachalof, a singular, as if to say “it will vanish”.",
+        "strong": [
+          "H0457",
+          "H2498"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says his translation does not show the significant synallage numeri (an exchange of number) in this short verse, and goes on to say that the idols are one and all a mass of nothingness, which will be reduced to absolute annihilation.",
+      "limit": "Some ancient copies and translations have the verb in the plural, and there the exchange does not appear.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 2:18",
+          "quote": "The translation shows the shortness of the verse, but not the significant synallage numeri. The idols are one and all a mass of nothingness, which will be reduced to absolute annihilation",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-2-22-question",
       "kind": "figure",
       "form": "question",
@@ -4393,6 +4550,39 @@
       ]
     },
     {
+      "id": "isaiah-3-16-exchange",
+      "kind": "figure",
+      "form": "exchange",
+      "ref": "Isaiah 3:16",
+      "strength": "some interpreters",
+      "short": "“Their”, said of women in the form used for men",
+      "about": "The LORD is speaking of the proud daughters of Zion, yet in Hebrew “their” in “their ankles” has the form used for men. This may be on purpose, a hint that these women were cold and manlike instead of modest.",
+      "figure": {
+        "name": "Enallage, or exchange",
+        "ref": "Isaiah 3:16",
+        "words": "their",
+        "means": "the form used for men, though the women of Zion are meant"
+      },
+      "original": {
+        "note": "In Hebrew the word is beragleihem, “on their feet”, with the ending used for men; the ending used for women would make it beragleihen.",
+        "strong": [
+          "H7272"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the masculine form written here for the feminine is probably not an unintentional exchange of gender (synallage), since the women were not modest maidens but cold and masculine, so that they were themselves such an exchange.",
+      "limit": "Hebrew often uses the form for men where women are meant, so the ending may carry no special meaning here.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 3:16",
+          "quote": "The writing beraglēhem (masc.) for beraglēhen (fem.) is probably not an unintentional synallage gen.: they were not modest virgines, but cold, masculine viragines, so that they themselves were a synallage generis.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-3-17-menace",
       "kind": "figure",
       "form": "menace",
@@ -4598,6 +4788,51 @@
           "on": "Isaiah 3:26",
           "quote": "The gates, where the husbands of the daughters of Zion, who have now fallen in war, sued at one time to gather together in such numbers, are turned into a state of desolation, in which they may, as it were, be heard complaining, and seen to mourn",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-4-1-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "Isaiah 4:1",
+      "strength": "widely agreed",
+      "short": "Seven women, one man: how great must the ruin be?",
+      "about": "The prophet has just said that Zion's men will fall in battle (3:25). Now seven women take hold of one man, offering to feed and clothe themselves if they may only have his name. The reader is left to draw the conclusion: how great the ruin must be, if so few men are left.",
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "Isaiah 4:1",
+        "words": "seven women will take hold of one man",
+        "means": "the reader is left to conclude how great the ruin must be, with so few men left"
+      },
+      "refs": [
+        "Isaiah 3:25-26"
+      ],
+      "evidence": "E. W. Bullinger, under Syllogismus, says it is left for us to draw the solemn conclusion of how great the desolation must be. John Calvin says the prophet describes the coming calamity from its effect, and concludes that the scarcity of men must be very great. E. H. Plumptre (Ellicott's Commentary) says that seven women to one man implies a land depopulated by war.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 4:1",
+          "at": "Syllogismus; or, Omission of the Conclusion, pp. 165-166",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/165/mode/1up",
+          "quote": "it is left for us to draw the solemn conclusion, How great must be the desolation:-the gates, where the husbands of the daughters of Zion used to assemble, now mourn and are deserted",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 4:1",
+          "quote": "From the effect, therefore, he describes the appalling nature of the approaching calamity ... Very great must, therefore, be the scarcity of men, when a great number of women, laying aside modesty, are not only constrained to solicit one man, but do not even shrink from the agreement to procure their own victuals",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 4:1",
+          "quote": "It comes as the climax of the chastisement of the daughters of Zion ... the seven women to one man implies a land depopulated by war",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5353,6 +5588,59 @@
           "retrieved": "2026-11-14"
         }
       ]
+    },
+    {
+      "id": "isaiah-5-8-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Isaiah 5:8-22",
+      "strength": "widely agreed",
+      "short": "“Woe to” opens six charges, one after another",
+      "about": "After the song of the vineyard, Isaiah charges his people with their sins. Six times a new charge opens with “Woe to” (verses 8, 11, 18, 20, 21 and 22), laid on like one course of bricks upon another. The six woes can be read as naming, one by one, the bad fruit that the vineyard bore.",
+      "figure": {
+        "name": "Epibole",
+        "ref": "Isaiah 5:20",
+        "words": "Woe to",
+        "means": "the words that open six charges in this chapter, each against a sin of the people"
+      },
+      "refs": [
+        "Isaiah 5:1-7"
+      ],
+      "evidence": "E. W. Bullinger lists these verses under Epibole and counts six paragraphs that begin with the same woe. Franz Delitzsch (Keil and Delitzsch) speaks of a six-fold woe in verses 8 to 23, in which the prophet describes the bad fruits one by one. A. R. Fausset (Jamieson, Fausset and Brown) counts six distinct woes against crimes. E. H. Plumptre (Ellicott's Commentary) calls them a series of woes.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 5:8-22",
+          "at": "Epibole; or, Overlaid Repetition, pp. 346-347",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/346/mode/1up",
+          "quote": "Six times we have paragraphs beginning “ Woe unto them. ”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 5:8-23",
+          "quote": "The prophecy itself follows next, a seven-fold discourse composed of the six-fold woe contained in vv. 8-23, and the announcement of punishment in which it terminates. In this six-fold woe the prophet describes the bad fruits one by one.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 5:8-23",
+          "quote": "SIX DISTINCT WOES AGAINST CRIMES. (Isa. 5:8-23)",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 5:8",
+          "quote": "The series of “Woes” which follows has no precedent in the teaching of earlier prophets. ... The general indictment of Isaiah 1 is followed by special counts.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "In Hebrew only the one word hoy (“woe”) opens all six charges, and what follows it changes. The BSB has “Woe to you” in verse 8 and “Woe to those” in the other five."
     },
     {
       "id": "isaiah-5-9-adjuration",
@@ -10041,6 +10329,35 @@
       "limit": "To slay is more than to strike, so the last line may also take the thought a step further than the one before."
     },
     {
+      "id": "isaiah-11-6-adjournment-i-e-an-old-name-for-a-new-thing",
+      "kind": "figure",
+      "form": "adjournment-i-e-an-old-name-for-a-new-thing",
+      "ref": "Isaiah 11:6",
+      "strength": "some interpreters",
+      "short": "“Wolf” may be an old name for a changed animal",
+      "about": "In the days this chapter foretells, the wolf will live with the lamb it once devoured. It can be read as keeping its old name after its nature has been changed: it is still called a wolf, though by then it is no more really a wolf.",
+      "figure": {
+        "name": "Ampliatio",
+        "ref": "Isaiah 11:6",
+        "words": "wolf",
+        "means": "the animal still called by its old name, though its nature has been so changed that it lives with the lamb"
+      },
+      "evidence": "E. W. Bullinger, under Ampliatio, says the word wolf is used here of the animal in Millennial days, though its nature will by then be so changed that it lives with the lamb it formerly devoured, and it is no more really a wolf.",
+      "limit": "This reading takes the wolf as a real animal whose nature is changed. The name can also be taken as it stands: a wolf still, but at peace with the lamb. Or the scene can be read as a picture of fierce people made gentle.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 11:6",
+          "at": "Ampliatio; or, Adjournment: i.e., an Old Name for a New Thing, p. 690",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/690/mode/1up",
+          "quote": "The term “wolf” is used, by Ampliatio, of the animal in Millennial days, though his nature will have then been so changed that he shall dwell with the lamb, which formerly he devoured, and be no more really a wolf.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-11-10-antithesis",
       "kind": "figure",
       "form": "antithesis",
@@ -14594,6 +14911,50 @@
       ]
     },
     {
+      "id": "isaiah-22-13-description-of-sayings",
+      "kind": "figure",
+      "form": "description-of-sayings",
+      "ref": "Isaiah 22:13",
+      "strength": "widely agreed",
+      "short": "Isaiah quotes the revelers’ own words",
+      "about": "God called Jerusalem to weep (verse 12), but the people feasted. Isaiah does not only describe the feast. He repeats what the revelers said: “Let us eat and drink, for tomorrow we die!” It is the talk of scoffers, and it shows what was wrong with the feast: they were making light of God's warnings.",
+      "figure": {
+        "name": "Mimesis",
+        "ref": "Isaiah 22:13",
+        "words": "Let us eat and drink, for tomorrow we die!",
+        "means": "the talk of the scoffers in Jerusalem, repeated by the prophet"
+      },
+      "refs": [
+        "Isaiah 22:12"
+      ],
+      "evidence": "John Calvin says Isaiah relates the speeches of wicked men who ridiculed the prophets' threats, and that this clause shows why he complained. Matthew Henry says to observe what they said, and calls it the language of profane scoffers who mocked the Lord's messengers. Franz Delitzsch (Keil and Delitzsch) hears the rioters' own words only in the line on dying tomorrow, which scoffs at death.",
+      "limit": "One reading counts only the last words, on dying tomorrow, as the revelers' own speech, and takes the eating and drinking before them as part of the description.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Isaiah 22:13",
+          "quote": "This clause shews plainly enough why the Prophet complained so loudly about eating flesh and drinking wine. It was because all the threatenings uttered by the prophets were turned by them into a subject of jesting and laughter. ... Isaiah, on the other hand, relates here the speeches of wicked men, who obstinately ridiculed the threatenings of the prophets",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 22:8-14",
+          "quote": "observe what they said, Let us eat and drink, for to-morrow we shall die. ... This was the language of the profane scoffers who mocked the messengers of the Lord and misused his prophets.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 22:12-14",
+          "quote": "The words of the rioters themselves, whose conduct is sketched by the inf. abs., which are all governed by hinnēh, are simply \"for tomorrow we shall die.\" This does not imply that they feel any pleasure in the thought of death, but indicates a love of life which scoffs at death.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-22-13-irony",
       "kind": "figure",
       "form": "irony",
@@ -14679,6 +15040,42 @@
           "source": "barnes",
           "on": "Isaiah 22:13",
           "quote": "they gave themselves up to revelry and riot. Let us eat and drink - Saying, Let us eat and drink. That is, it is inevitable that we must soon die.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-22-16-repetition",
+      "kind": "figure",
+      "form": "repetition",
+      "ref": "Isaiah 22:16",
+      "strength": "some interpreters",
+      "short": "“Here” repeated: Shebna will not stay here",
+      "about": "God asks Shebna, the palace steward, what he is doing here, cutting a tomb for himself here. In Hebrew the word comes three times in the verse. The repeating can be heard as driving the point home: it is not here that he will stay. He will be slung into a wide land and die there (verse 18).",
+      "figure": {
+        "name": "Repetitio",
+        "ref": "Isaiah 22:16",
+        "words": "doing here",
+        "means": "the word here, repeated to press on Shebna that it is not here that he will stay"
+      },
+      "refs": [
+        "Isaiah 22:15",
+        "Isaiah 22:18"
+      ],
+      "original": {
+        "note": "In Hebrew the word for here, poh, comes three times in this verse: what have you here, whom have you here, and a tomb for yourself here. The BSB has it twice.",
+        "strong": [
+          "H6311"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the threefold repetition of the word here (poh) is of very incisive force: it is not here that Shebna will stay, though he is placing himself on a bier here as if it were his home.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 22:15-19",
+          "quote": "The threefold repetition of the word \"here\" (poh) is of very incisive force: it is not here that he will stay - here, where he is even now placing himself on a bier, as if it were his home.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -15316,6 +15713,40 @@
       ]
     },
     {
+      "id": "isaiah-23-13-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Isaiah 23:13",
+      "strength": "commonly held",
+      "short": "“Look” may point to a people no one expected",
+      "about": "In his message against Tyre, the prophet says “Look” and points to the land of the Chaldeans. The word can be read as calling attention to something no one would expect: that a people once little known would bring down the old and mighty city of Tyre.",
+      "figure": {
+        "name": "Asterismos",
+        "ref": "Isaiah 23:13",
+        "words": "Look",
+        "means": "a call to notice something unexpected: that a people once little known would overthrow the ancient city of Tyre"
+      },
+      "evidence": "Albert Barnes says the word marks what follows as unusual and not to be expected: a people formerly little known would overturn the ancient and mighty city of Tyre. A. R. Fausset (Jamieson, Fausset and Brown) says it calls attention to the fact, so humiliating to Tyre, that a people of yesterday should destroy the most ancient of cities.",
+      "limit": "The verse is translated in more than one way. The BSB's wording can also be read as saying that the land of the Chaldeans itself was brought to ruin, not Tyre. On either reading the prophet tells his hearers to look.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 23:13",
+          "quote": "Behold - Indicating that what he was about to say was something unusual, remarkable, and not to be expected in the ordinary course of events. That which was so remarkable was the fact that a people formerly so little known, would rise to such power as to be able to overturn the ancient and mighty city of Tyre.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Isaiah 23:13",
+          "quote": "Behold--Calling attention to the fact, so humiliating to Tyre, that a people of yesterday, like the Chaldees, should destroy the most ancient of cities, Tyre.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-23-15-allegory",
       "kind": "figure",
       "form": "allegory",
@@ -15545,6 +15976,39 @@
           "quote": "there will be no longer any distinction of ranks ... for so long as there is a tolerably regular form of government, some distinction continues to be maintained between “the people” and “the priests.” By a figure of speech, in which a part is taken for the whole, (συνεκδοχικῶς,) he mentions one department instead of the whole class, as is frequently done in the Scriptures",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
           "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-24-3-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 24:3",
+      "strength": "some interpreters",
+      "short": "“Utterly laid waste”: Hebrew words that rhyme",
+      "about": "The verse says that the earth “will be utterly laid waste and thoroughly plundered.” In Hebrew each verb is said in two forms side by side, and the two forms rhyme: hibbok tibbok, then hibboz tibboz. The second word of each pair may have been given an unusual form on purpose, to make the rhyme.",
+      "figure": {
+        "name": "Homœoteleuton",
+        "ref": "Isaiah 24:3",
+        "words": "utterly laid waste and thoroughly plundered",
+        "means": "in Hebrew, two pairs of words that rhyme: hibbok tibbok and hibboz tibboz"
+      },
+      "original": {
+        "note": "In Hebrew “utterly laid waste” is hibbok tibbok, and “thoroughly plundered” is hibboz tibboz: each pair is one verb said twice, with the same ending.",
+        "strong": [
+          "H1238",
+          "H0962"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch), in his remark on verses 1 to 3, says the second word of each pair is intentionally written tibbok and tibboz, instead of tibbak and tibbaz, for the purpose of making it rhyme with the word before it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 24:3",
+          "quote": "The niphal futures are intentionally written like verbs Pe-Vâv (tibbōk and tibbōz, instead of tibbak and tibbaz), for the purpose of making them rhyme with the infinitive absolutes (cf., Isa 22:13 ).",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -18576,6 +19040,50 @@
       ]
     },
     {
+      "id": "isaiah-28-10-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 28:10",
+      "strength": "commonly held",
+      "short": "Rhyming words that may mock the prophet's teaching",
+      "about": "The short words of this line rhyme in Hebrew: tsav latsav, qav laqav, “order on order, line on line.” A translation cannot carry the sound. In the mouths of scoffers it can show contempt for the prophet's message, and they may have made a song of his words. Verse 13 says the same words again.",
+      "refs": [
+        "Isaiah 28:13"
+      ],
+      "figure": {
+        "name": "Homœoteleuton",
+        "ref": "Isaiah 28:10",
+        "words": "order on order, line on line",
+        "means": "in Hebrew, short words that sound alike, tsav latsav and qav laqav, which can be read as said in contempt of the prophet’s teaching"
+      },
+      "original": {
+        "note": "In Hebrew “order” is tsav and “line” is qav, and all four words, tsav latsav, qav laqav, end with the same sound.",
+        "strong": [
+          "H6673",
+          "H6957"
+        ]
+      },
+      "evidence": "Matthew Henry, quoting the words as verse 13 repeats them, says they are in rhyme in the original, and that it seems the people ridiculed the prophet and made a song of his words. Albert Barnes says similar sounds are repeated in the Hebrew of this verse, which no translation can convey, and that they show the speakers’ contempt.",
+      "limit": "Scholars differ on whose words these are: the scoffers mocking the prophet, or a true picture of how patiently the people had to be taught. The rhyme is there on either reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Isaiah 28:13",
+          "quote": "It should seem, they ridiculed the prophet's preaching, and bantered it. The word of the Lord was unto them Tsau latsau, kau lakau; in the original it is in rhyme; they made a song of the prophet's words, and sang it when they were merry over their wine.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Isaiah 28:10",
+          "quote": "There is a repetition of similar sounds in the Hebrew in this verse which cannot be conveyed in a translation, and which shows their contempt in a much more striking manner than any version could do",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-28-12-cause-shown",
       "kind": "figure",
       "form": "cause-shown",
@@ -19963,6 +20471,39 @@
       ]
     },
     {
+      "id": "isaiah-30-16-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 30:16",
+      "strength": "some interpreters",
+      "short": "“Flee” and “horses” rhyme in Hebrew",
+      "about": "Judah says “we will flee on horses.” In Hebrew the two words rhyme: sus, “horses,” and nanus, “we will flee.” They can be read as flying along on horseback, and God answers with the same verb in its sense of running away. The play on the words can be read as a sign of His just law: like for like.",
+      "figure": {
+        "name": "Homœoteleuton",
+        "ref": "Isaiah 30:16",
+        "words": "we will flee on horses",
+        "means": "in Hebrew, two words that rhyme: sus (horses) and nanus (we will flee)"
+      },
+      "original": {
+        "note": "In Hebrew “horses” is sus and the verb “flee” is nus, here nanus, “we will flee.” Both words end in -us.",
+        "strong": [
+          "H5483",
+          "H5127"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch), in his remark on verses 15 to 17, says the verb nus rhymes with sus, and that it is used first of flying and then of fleeing. He says the play upon the words symbolizes the divine law of retribution.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 30:16",
+          "quote": "The verb nūs ( Isa 30:16 ), which rhymes with sūs, is used first of all in its primary sense of \"flying\" (related to nūts, cf., Exo 14:27 ), and then in its more usual sense of \"fleeing.\" ... The play upon the words symbolizes the divine law of retribution (talio), which would be carried out with regard to them.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-30-16-turns",
       "kind": "parallelism",
       "form": "turns",
@@ -20611,6 +21152,53 @@
           "source": "jfb",
           "on": "Isaiah 30:33",
           "quote": "Hence it came to express hell, the place of torment. ... In the latter sense Tophet is the receptacle \"prepared for the devil (antitype to the king, Isa 14:12-15 ) and his angels,\" and unbelieving men",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-31-1-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Isaiah 31:1",
+      "strength": "commonly held",
+      "short": "Four chapters in a row begin with “Woe to”",
+      "about": "“Woe to” begins this chapter, as it began the three before it. All four can be read as woes on sinners among God's own people: Ephraim's drunkards, Ariel, the rebellious children, and those who go to Egypt for help. Chapter 33 also opens with a woe, spoken to a destroyer.",
+      "refs": [
+        "Isaiah 28:1",
+        "Isaiah 29:1",
+        "Isaiah 29:15",
+        "Isaiah 30:1",
+        "Isaiah 33:1"
+      ],
+      "figure": {
+        "name": "Epibole",
+        "ref": "Isaiah 31:1",
+        "words": "Woe to",
+        "means": "the words that begin four chapters in a row, with a woe each time"
+      },
+      "original": {
+        "note": "In Hebrew “Woe to” is one word, hoy, a cry of woe. It is the first word of chapters 28, 29, 30, 31 and 33.",
+        "strong": [
+          "H1945"
+        ]
+      },
+      "evidence": "Matthew Henry says this is the last of four chapters together that begin with woe, all of them woes to sinners among the professing people of God, and he names the four. Franz Delitzsch (Keil and Delitzsch), opening chapters 28 to 33, calls them the book of woes, with repeated utterances of “woe,” and says that each separate address in them begins with that word.",
+      "limit": "The count of four takes the woes that begin chapters 28 to 31. Another woe stands inside chapter 29, at verse 15.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Isaiah 31:1",
+          "quote": "This is the last of four chapters together that begin with woe; and they are all woes to the sinners that were found among the professing people of God, to the drunkards of Ephraim ... to Ariel ... to the rebellious children ... and here to those that go down to Egypt for help",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 28-33",
+          "quote": "We therefore prefer to call this cycle of prophecy \"the book of woes;\" for censure and threatening are uttered here in repeated utterances of \"woe,\" ... All the independent and self-contained addresses in this cycle of prophecy commence with hoi (\"woe:\" chapters 28, 29, 30, 31-32, 33).",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -25606,6 +26194,56 @@
       ]
     },
     {
+      "id": "isaiah-42-1-indicating",
+      "kind": "figure",
+      "form": "indicating",
+      "ref": "Isaiah 42:1",
+      "strength": "widely agreed",
+      "short": "“Here is”: God calls us to look at His Servant",
+      "about": "God says “Here is My Servant.” The opening word is a call to look. It turns attention to the One God is presenting, who should have our regard. It may also bid people look away from their troubles to Him. Matthew says that these words were fulfilled in Jesus (Matthew 12:17-21).",
+      "refs": [
+        "Isaiah 41:29",
+        "Matthew 12:17-21"
+      ],
+      "figure": {
+        "name": "Asterismos",
+        "ref": "Isaiah 42:1",
+        "words": "Here is",
+        "means": "look and take note: a call to give attention to the Servant whom God presents"
+      },
+      "original": {
+        "note": "In Hebrew the word is hen, “behold.” The same word opens Isaiah 41:29: “See, they are all a delusion.”",
+        "strong": [
+          "H2005"
+        ]
+      },
+      "evidence": "Albert Barnes says the word is designed to call attention to the person referred to, who should command regard. Matthew Henry hears in it a call to behold with faith and to admire. John Calvin says that by it the Jews are bidden to turn their eyes from their present state and look to Christ.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Isaiah 42:1",
+          "quote": "Behold - This word is designed to call attention to the person that is immediately referred to. It is an intimation that the subject is of importance, and should command their regard.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "henry",
+          "on": "Isaiah 42:1",
+          "quote": "Behold with an eye of faith, behold and observe, behold and admire, my servant, whom I uphold. Let the Old-Testament saints behold and remember him. Now what must we behold and consider concerning him?",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Isaiah 42:1",
+          "quote": "he employs the demonstrative particle Behold, in order to lead the Jews to regard the event as having actually taken place; for the objects which were before their eyes might have led them to despair, and therefore he bids them turn away their eyes from the actual condition of things and look to Christ.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-42-1-name-change",
       "kind": "figure",
       "form": "name-change",
@@ -26739,6 +27377,42 @@
           "source": "barnes",
           "on": "Isaiah 43:12",
           "quote": "The word 'god' here is not in the original, but is properly supplied. The word זר zâr is evidently used instead of זר אל 'êl zâr, as in Psa 44:20 ; Psa 81:9 . It denotes a god that is worshipped by foreigners.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-43-17-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 43:17",
+      "strength": "some interpreters",
+      "short": "“Horses” and “warriors” rhyme in Hebrew",
+      "about": "God is named as the One who brings out an army to its end, which can be read of the Red Sea. The army is named in two pairs, and in Hebrew the pairs rhyme: the first ends with vasus, “and horses,” and the second with izzuz, “warriors.” The second word can be read as the heroes at the army's head.",
+      "refs": [
+        "Isaiah 43:16"
+      ],
+      "figure": {
+        "name": "Homœoteleuton",
+        "ref": "Isaiah 43:17",
+        "words": "horses, the armies and warriors",
+        "means": "in Hebrew, two pairs that end in a rhyme: vasus (and horses) and izzuz (warriors)"
+      },
+      "original": {
+        "note": "In Hebrew “horses” is sus, here vasus, “and horses,” and “warriors” is izzuz, a word for the strong. The two endings, -us and -uz, sound nearly alike.",
+        "strong": [
+          "H5483",
+          "H5808"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch), in his remark on verses 16 to 21, says the sea in verse 16 is the Red Sea, that izzuz rhymes with vasus, and that the words mean the army with the heroes at its head.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 43:16-17",
+          "quote": "The sea with the tumultuous waters is the Red Sea ( Neh 9:11 ); ‛izzūz, which rhymes with vâsūs, is a concrete, as in Psa 24:8 , the army with the heroes at its head.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
@@ -29288,6 +29962,40 @@
       "limit": "The words can also be read as plainly foretelling Babylon's fall."
     },
     {
+      "id": "isaiah-47-11-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 47:11",
+      "strength": "some interpreters",
+      "short": "Two things Babylon cannot do, in words that rhyme",
+      "about": "Two matching lines tell Babylon what she cannot do about her ruin. In Hebrew they end with words that rhyme: shachrah, “charm it away,” and kapperah, “ward off.” The match may show that the first word, like the second, is something she would do, and not a noun that means the dawn.",
+      "figure": {
+        "name": "Homœoteleuton",
+        "ref": "Isaiah 47:11",
+        "words": "charm it away",
+        "means": "in Hebrew shachrah, which rhymes with kapperah, “ward off,” at the end of the matching line"
+      },
+      "original": {
+        "note": "In Hebrew the two words are shachrah and kapperah, and both end in -rah.",
+        "strong": [
+          "H7837",
+          "H3722"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch), in his remark on verses 8 to 11, says shachrah rhymes with kapperah in the parallel line, so it is probably not a noun for the morning dawn. He takes it as a verb and thinks “conjure away” the better sense.",
+      "limit": "Scholars differ on the first word. Some take it as a dawn: the first rising of the trouble, which Babylon does not see, or a morning after it that never comes. The two words rhyme on either reading.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 47:11",
+          "quote": "With the parallelism of כּפּרהּ, it is not probable that שׁחרהּ, which rhymes with it, is a substantive, in the sense of \"from which thou wilt experience no morning dawn\" ... In any case, shachrâh is a verb ... but better still, \"which thou wilt not know how to conjure away\"",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-47-11-same",
       "kind": "parallelism",
       "form": "same",
@@ -30367,6 +31075,37 @@
           "quote": "Mine eye and heart are constantly upon thee. ... Or the allusion may be merely to the common practice of men, who use to put signs upon their hands or fingers, of such things as they especially wish to remember.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-49-20-omission-of-the-conclusion",
+      "kind": "figure",
+      "form": "omission-of-the-conclusion",
+      "ref": "Isaiah 49:20",
+      "strength": "some interpreters",
+      "short": "How great Zion’s blessing is, left for us to see",
+      "about": "Zion’s children will say, “This place is too small for us.” Verses 18 to 21 give one such fact after another: they gather and come, the land is too small for them, and Zion asks where they came from. How great her blessing is can be read as a conclusion left unsaid, for us to draw.",
+      "refs": [
+        "Isaiah 49:18-21"
+      ],
+      "figure": {
+        "name": "Syllogismus",
+        "ref": "Isaiah 49:20",
+        "words": "This place is too small for us",
+        "means": "a fact that leaves us to conclude how greatly Zion will be blessed and prosper"
+      },
+      "evidence": "E. W. Bullinger lists the verse under Syllogismus, or Omission of the Conclusion: the facts in verses 18 to 21 show how great Zion’s blessing and prosperity are, and that conclusion is left unstated, for us to draw.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Isaiah 49:20",
+          "at": "Syllogismus; or, Omission of the Conclusion, pp. 165-166",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/165/mode/1up",
+          "quote": "Here the greatness of Zion’s blessing and prosperity is shown by the statement of the facts in verses 18-21. It is left for us to draw this conclusion which is left unstated.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
         }
       ]
     },
@@ -33527,6 +34266,46 @@
       ]
     },
     {
+      "id": "isaiah-54-8-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 54:8",
+      "strength": "commonly held",
+      "short": "“Surge of anger” rhymes in Hebrew",
+      "about": "The LORD says that in a surge of anger He hid His face for a moment. In Hebrew the words for surge and anger rhyme, and the rhyme can give the burst of wrath its force. Terrible as it was, it lasted only a moment, and the verse sets beside it a kindness that is everlasting.",
+      "figure": {
+        "name": "Homœoteleuton, or like endings",
+        "ref": "Isaiah 54:8",
+        "words": "surge of anger",
+        "means": "in Hebrew shetsef qetsef, two rhyming words for a burst of wrath that lasted only a moment"
+      },
+      "original": {
+        "note": "In Hebrew the two words stand side by side and end alike: shetsef, a surge, and qetsef, anger.",
+        "strong": [
+          "H8241",
+          "H7110"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says shetseph rhymes with ketseph, wrath seen as an outburst, and calls it only a vanishing moment beside God's everlasting kindness. E. H. Plumptre (Ellicott's Commentary) says the Hebrew has the rhetorical emphasis of rhyme, a gush or burst of wrath that, however terrible at the time, endured but for a moment.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 54:8",
+          "quote": "Ketseph signifies wrath regarded as an outburst (fragor), like the violence of a storm or a clap of thunder; shetseph, which rhymes with it ... The ketseph is only a shetseph, a vanishing moment (Jer. in momento indignationis), when compared with the true feeling of Jehovah towards Jerusalem, which is chesed ‛ōlâm, everlasting kindness.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "ellicott",
+          "on": "Isaiah 54:8",
+          "quote": "The Hebrew has the rhetorical emphasis of rhyme, bĕshetsheph, guetseph, literally, in a gush or burst, of wrath, which, however terrible at the time, endured but for a moment.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-54-9-simile",
       "kind": "figure",
       "form": "simile",
@@ -35808,6 +36587,41 @@
       ]
     },
     {
+      "id": "isaiah-59-12-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 59:12",
+      "strength": "some interpreters",
+      "short": "A confession of sin that rhymes in Hebrew",
+      "about": "The people confess that their sins are many and testify against them. In Hebrew the words for our transgressions, our sins, against us, with us and our iniquities all close with nearly the same sound. That sound, coming back again and again, can be heard as the mark of a people confessing their sin.",
+      "figure": {
+        "name": "Homœoteleuton, or like endings",
+        "ref": "Isaiah 59:12",
+        "words": "our sins testify against us",
+        "means": "in Hebrew “our sins” ends in -enu and “against us” in -anu, rhymes that can mark a confession of sin"
+      },
+      "original": {
+        "note": "In Hebrew three words here end in -enu: pesha'enu (our transgressions, said twice), chattotenu (our sins) and avonotenu (our iniquities). Two end in -anu: banu (against us) and ittanu (with us).",
+        "strong": [
+          "H6588",
+          "H2403",
+          "H5771",
+          "H0854"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the people here come back to their prevailing sins as the cause of their hopeless state, and strike the note of penitence, which is easily recognised by the recurring rhymes anu and enu.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 59:12",
+          "quote": "this benighted, hopeless state is the consequence of their prevailing sins; they now come back to this, and strike the note of penitence (viddui), which is easily recognised by the recurring rhymes ānu and ênu.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-59-12-prosopopoeia",
       "kind": "figure",
       "form": "prosopopoeia",
@@ -36713,6 +37527,38 @@
       ]
     },
     {
+      "id": "isaiah-62-5-picture-line-then-a-plain-line",
+      "kind": "figure",
+      "form": "picture-line-then-a-plain-line",
+      "ref": "Isaiah 62:5",
+      "strength": "some interpreters",
+      "short": "A wedding pictured, then what it pictures",
+      "about": "One line gives a picture, a young man marrying a young woman. The next gives the fact set beside it: Zion's sons will marry her. This can mean that they will call their land their own, as if by right of marriage. The next two lines set a bridegroom's joy beside God's joy over Zion.",
+      "figure": {
+        "name": "Emblematic parallelism",
+        "ref": "Isaiah 62:5",
+        "words": "a young man marries a young woman",
+        "means": "a picture for the next line: Zion's sons may call their land their own, as if by right of marriage"
+      },
+      "original": {
+        "note": "In Hebrew there is no word for “as” or “so” here. The picture and the fact simply stand side by side, with the same verb, to marry, in both.",
+        "strong": [
+          "H1166"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the figure and the fact are placed side by side in the form of an emblematical proverb, with the particle of comparison left out. He says those who possess the land call it their own as it were by right of marriage, and that with a bridegroom's rejoicing Zion's God will rejoice in her.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 62:5",
+          "quote": "With the rejoicing of a bridegroom in his bride ... will her God rejoice in her ... A young man marries a virgin, thy children will marry thee: the figure and the fact are placed side by side in the form of an emblematical proverb, the particle of comparison being omitted ... lords or possessors ... of the land, and who call the land their own as it were by right of marriage.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-62-5-words-left-out",
       "kind": "figure",
       "form": "words-left-out",
@@ -37232,6 +38078,39 @@
       ]
     },
     {
+      "id": "isaiah-63-16-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 63:16",
+      "strength": "some interpreters",
+      "short": "“Know us” and “acknowledge us” rhyme in Hebrew",
+      "about": "In this prayer the people say that Abraham does not know them and Israel does not acknowledge them. In Hebrew the two verbs end alike, and a vowel in the second can be read as changed to rhyme. Both can speak of caring notice: their forefathers may be unable to help, so they look to God as Father.",
+      "figure": {
+        "name": "Homœoteleuton, or like endings",
+        "ref": "Isaiah 63:16",
+        "words": "acknowledge us",
+        "means": "in Hebrew yakkiranu, which rhymes with yeda'anu, the word for “know us” in the line before"
+      },
+      "original": {
+        "note": "In Hebrew “know us” is yeda'anu and “acknowledge us” is yakkiranu. The second has an a before its ending where an e would be expected, and so it rhymes with the first.",
+        "strong": [
+          "H3045",
+          "H5234"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the second verb has the vowel a in place of e to rhyme with the first, and that both verbs suggest participating notice and regard. He says Israel could look for a father's care and help from God alone, since even the most honourable men, the forefathers of the nation, could not help it.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 63:16",
+          "quote": "Jehovah was Israel's Father, and could therefore look for paternal care and help from Him alone. Even the dearest and most honourable men, the forefathers of the nation, could not help it ... ידע and הכּיר suggest the idea of participating notice and regard ... יכּירנוּ has the vowel â (pausal for a, Isa 56:3 ) in the place of ē, to rhyme with ידענוּ",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "isaiah-63-16-synecdoche",
       "kind": "figure",
       "form": "synecdoche",
@@ -37304,6 +38183,40 @@
           "on": "Isaiah 63:17",
           "quote": "why hast thou made us to err Suffered us to err; from thy ways Thy commandments. And hardened our heart from thy fear That is, the fear of thee? Why hast thou withdrawn thy grace, and left us to our own hardness of heart?",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "isaiah-63-18-like-endings",
+      "kind": "figure",
+      "form": "like-endings",
+      "ref": "Isaiah 63:18",
+      "strength": "some interpreters",
+      "short": "“Holy place” and “sanctuary” rhyme in Hebrew",
+      "about": "For a short while God's people possessed His holy place; now enemies have trampled His sanctuary. In Hebrew the two lines rhyme, each closing on a word for what is holy and His. The rhyme can be heard as bringing to the front the holiest thing the people had, the very thing now trampled.",
+      "figure": {
+        "name": "Homœoteleuton, or like endings",
+        "ref": "Isaiah 63:18",
+        "words": "Your sanctuary",
+        "means": "in Hebrew miqdashekha, which rhymes with qodshekha, the word that closes the first line"
+      },
+      "original": {
+        "note": "In Hebrew the first line ends with qodshekha, from the word for holiness, and the second with miqdashekha, Your sanctuary.",
+        "strong": [
+          "H6944",
+          "H4720"
+        ]
+      },
+      "evidence": "Franz Delitzsch (Keil and Delitzsch) says the two clauses of the verse rhyme, and that the holiest thing in the possession of the people is brought into the greatest prominence. In his rendering, God's holy people was in possession for a little time, and adversaries have trodden down His sanctuary.",
+      "limit": "In the first line the word for holiness can also be taken with the people, Your holy people, rather than with the place.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "keil-delitzsch",
+          "on": "Isaiah 63:18",
+          "quote": "For a little time Thy holy people was in possession. Our adversaries have trodden down Thy sanctuary. ... The two clauses of the v. rhyme - the holiest thing in the possession of the people, which was holy according to the choice and calling of Jehovah, being brought into the greatest prominence",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
           "retrieved": "2026-12-22"
         }
       ]

@@ -266,6 +266,32 @@
       ]
     },
     {
+      "id": "acts-1-15-running-along",
+      "kind": "figure",
+      "form": "running-along",
+      "ref": "Acts 1:15",
+      "strength": "some interpreters",
+      "short": "How many were there: a remark along the way",
+      "about": "Peter stands up to speak. Before his words begin, Luke puts in a short remark on how many were there: about a hundred and twenty. In Luke's Greek the remark comes after “said”, just before the speech itself.",
+      "figure": {
+        "name": "Epitrechon, or running along",
+        "ref": "Acts 1:15",
+        "words": "a gathering of about a hundred and twenty",
+        "means": "how many were there, put in by the way before Peter's words begin"
+      },
+      "evidence": "J. A. Bengel says there is a parenthesis between the words said and men, where Peter's speech begins, and compares Genesis 6:9-10.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bengel",
+          "on": "Acts 1:15",
+          "quote": "said—men) There is a parenthesis between the proposition and its discussion, as in Genesis 6:9-10",
+          "read": "Bible Hub's transcription, at https://biblehub.com/commentaries/bengel/acts/1.htm",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-1-18-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -3242,6 +3268,44 @@
       ]
     },
     {
+      "id": "acts-7-39-tu-quoque",
+      "kind": "figure",
+      "form": "tu-quoque",
+      "ref": "Acts 7:39",
+      "strength": "commonly held",
+      "short": "Accused over Moses, Stephen turns the charge back",
+      "about": "Stephen was falsely accused of speaking “blasphemy against Moses” (Acts 6:11-13). He answers that it was “our fathers” who refused to obey Moses and rejected him. So the charge comes back on his accusers: the men who now claim to honor Moses had fathers who dishonored him.",
+      "refs": [
+        "Acts 6:11-13",
+        "Acts 7:51-53"
+      ],
+      "figure": {
+        "name": "Anticategoria, or counter-charge",
+        "ref": "Acts 7:39",
+        "words": "our fathers refused to obey him",
+        "means": "their own fathers had dishonored Moses, the very thing they charged Stephen with"
+      },
+      "evidence": "Matthew Henry says those who charged Stephen with speaking against Moses would do well to answer what their own ancestors had done, since they would not obey him but thrust him away. David Brown (Jamieson, Fausset and Brown) says Stephen shows that the deepest dishonor to Moses came from the nation that now professed the greatest jealousy for his honor.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "henry",
+          "on": "Acts 7:39",
+          "quote": "Those that charged Stephen with speaking against Moses would do well to answer what their own ancestors had done, and they tread in their ancestors' steps. 1. They would not obey him, but thrust him from them",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 7:39",
+          "quote": "Here he shows that the deepest dishonor done to Moses came from the nation that now professed the greatest jealousy for his honor.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "limit": "The charge is told in Acts 6:11, not in this passage. The words can also be read as plain history: only in verses 51-53 does Stephen say openly to his hearers that they do as their fathers did."
+    },
+    {
       "id": "acts-7-42-question",
       "kind": "figure",
       "form": "question",
@@ -3723,6 +3787,60 @@
           "on": "Acts 8:13",
           "quote": "Luke saith plainly that he believed, and the reason is added, Because he was touched with wondering. ... He saith that he was made astonied with the greatness of the signs",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-8-20-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Acts 8:20",
+      "strength": "widely agreed",
+      "short": "Peter recoils from the offer to buy God's gift",
+      "about": "Simon has offered the apostles money for the power to give the Holy Spirit. Peter throws the offer back: let the silver perish, and Simon with it. His words show his horror and indignation at the thought that a gift of God could be bought.",
+      "refs": [
+        "Acts 8:18-19",
+        "Acts 8:22"
+      ],
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Acts 8:20",
+        "words": "May your silver perish with you",
+        "means": "Peter's horror and indignation at the offer to buy the gift of God"
+      },
+      "evidence": "E. W. Bullinger lists the verses under Apodioxis, or Detestation: Peter repels the thought with horror. Albert Barnes hears horror and indignation at a base offer, and calls the idea absurd and impious. David Brown (Jamieson, Fausset and Brown): the language of mingled horror and indignation. Joseph Benson: Peter could not conceal his indignation at so infamous an offer.",
+      "limit": "On one reading the words are a curse on Simon, on another a strong warning of his danger. Two verses later Peter tells him to repent and pray to the Lord.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 8:20-23",
+          "at": "Apodioxis; or, Detestation, pp. 935-936",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/935/mode/1up",
+          "quote": "Peter repels with horror the thought of Simon Magus that the gift of the Holy Ghost could be purchased with money.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "barnes",
+          "on": "Acts 8:20",
+          "quote": "This is expressive of the horror and indignation of Peter at the base offer of Simon. It is not to be understood as an imprecation on Simon. ... The idea was absurd that what God himself gave as a sovereign could be purchased. It was \"impious\" to think of attempting to buy with worthless gold what was of so inestimable value.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 8:20",
+          "quote": "that is, \"Accursed be thou and thy money with thee.\" It is the language of mingled horror and indignation, not unlike our Lord's rebuke of Peter himself",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 8:20",
+          "quote": "Not being able to conceal his indignation, upon hearing so infamous an offer. His words are not to be considered as an imprecation, but as a strong admonition to Simon of his danger, and an intimation, how much rather the apostle would see the greatest sum of money lost and cast away, than receive any part of it upon such shameful terms.",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -5737,6 +5855,49 @@
       ]
     },
     {
+      "id": "acts-14-14-detestation",
+      "kind": "figure",
+      "form": "detestation",
+      "ref": "Acts 14:14-15",
+      "strength": "widely agreed",
+      "short": "Paul and Barnabas recoil from being worshiped",
+      "about": "The crowd at Lystra is about to sacrifice to Barnabas and Paul as gods. The two tear their clothes and rush in, shouting, “Men, why are you doing this?” It is more than a question: the torn clothes and the shout push the worship away with horror, because it dishonors God.",
+      "refs": [
+        "Acts 14:11-13"
+      ],
+      "figure": {
+        "name": "Apodioxis, or detestation",
+        "ref": "Acts 14:15",
+        "words": "why are you doing this?",
+        "means": "the apostles' horror and indignation at being worshiped"
+      },
+      "evidence": "Albert Barnes calls the question a solemn remonstrance and says they shrank from the offer of worship with strong expressions of aversion and indignation. John Calvin says they declared by words and gestures that they utterly detested it. David Brown (Jamieson, Fausset and Brown) speaks of a sensibility to God's honor that is filled with horror and grief at such gross insults to Him.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "barnes",
+          "on": "Acts 14:15",
+          "quote": "This is an expression of solemn remonstrance at the folly of their conduct in worshipping those who were human. ... When an offer was made to worship Paul and Barnabas, they shrank from it with strong expressions of aversion and indignation.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "calvin",
+          "on": "Acts 14:14",
+          "quote": "they declared, both by words and also by all gesture of body, that they were so far from taking pleasure in that worship which the men of Lystra gave unto them, that they did utterly detest it.",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "jfb",
+          "on": "Acts 14:14-15",
+          "quote": "This was something more than that abhorrence of idolatry which took possession of the Jews ... it was that delicate sensibility to everything which affects the honor of God ... making the Christian instinctively feel himself to be wounded in all dishonor done to God, and filling him with mingled horror and grief when such gross insults as this are offered to him.",
+          "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "acts-14-15-metonymy",
       "kind": "figure",
       "form": "metonymy",
@@ -6464,6 +6625,35 @@
           "on": "Acts 17:22",
           "quote": "The opening words would gain, and were perhaps meant to gain, the ears of the philosophers.",
           "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-17-22-double-meaning",
+      "kind": "figure",
+      "form": "double-meaning",
+      "ref": "Acts 17:22",
+      "strength": "some interpreters",
+      "short": "“Very religious”: true in two ways",
+      "about": "Paul tells the people of Athens that they are “very religious.” The words can be read in two ways, both true: the Athenians really were very religious, and yet they knew nothing of true Christianity. On this reading, being religious is not the same as being a Christian.",
+      "figure": {
+        "name": "Amphibologia, or double meaning",
+        "ref": "Acts 17:22",
+        "words": "very religious",
+        "means": "truly religious, and yet knowing nothing of true Christianity"
+      },
+      "evidence": "E. W. Bullinger gives the verse as an example of Amphibologia, or Double Meaning. He says it has two interpretations: the Athenians were truly very religious, and yet knew nothing of true Christianity. From this he draws that religion is not necessarily Christianity.",
+      "limit": "This is one reading. The verse itself does not say that Paul meant his words in two ways.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 17:22",
+          "at": "Amphibologia; or, Double Meaning, p. 806",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/806/mode/1up",
+          "quote": "“Ye men of Athens, in all things I perceive that ye are very religious.” ... This has two interpretations: for they were truly very “religious,” and yet knew nothing of true Christianity. We thus learn that Christianity is religion; but religion is not necessarily Christianity.",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -7221,6 +7411,41 @@
           "on": "Acts 20:22",
           "quote": "Therefore, this speech importeth as much as if he should have said, I cannot otherwise do, unless I would be stubborn and rebellious against God, who doth as it were draw me thither, being bound by his Spirit.",
           "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-20-22-overlaid-repetition",
+      "kind": "figure",
+      "form": "overlaid-repetition",
+      "ref": "Acts 20:22-25",
+      "strength": "some interpreters",
+      "short": "Two solemn statements that open the same way",
+      "about": "Paul makes two solemn statements to the elders of Ephesus: he is going to Jerusalem, not knowing what will happen to him there, and they will not see his face again. Both open the same way, with “now” in English and a longer phrase in Greek. The repeated opening can be read as stressing them.",
+      "figure": {
+        "name": "Epibole, or overlaid repetition",
+        "ref": "Acts 20:22",
+        "words": "And now",
+        "means": "the opening of a solemn statement; in Greek the same words open verse 25, which may stress both"
+      },
+      "original": {
+        "note": "In Greek, verses 22 and 25 open with the same three words, kai nyn idou, “And now, behold.” The English has “And now” in verse 22 and “Now” in verse 25.",
+        "strong": [
+          "G3568",
+          "G2400"
+        ]
+      },
+      "evidence": "E. W. Bullinger lists the place under Epibole, or Overlaid Repetition, and says two solemn statements are emphasized because each one commences with the words And now, behold.",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "bullinger-fos",
+          "on": "Acts 20:22-25",
+          "at": "Epibole; or, Overlaid Repetition, p. 347",
+          "url": "https://archive.org/details/figuresofspeechu00bull/page/347/mode/1up",
+          "quote": "Where two solemn statements are emphasized by commencing “ And now, behold, I go … And now, behold, I know.”",
+          "read": "the UniqueBible.app module of the 1898 text, at github.com/darrelwright/UniqueBible_Books (commit 4017a67)",
           "retrieved": "2026-12-22"
         }
       ]
@@ -8465,6 +8690,44 @@
           "on": "Acts 24:2-4",
           "quote": "The exordium contains the praise of Felix and his administration, merely for the purpose of conciliating his esteem, Act 24:2-4 ... Hear us of thy clemency - Give us this farther proof of thy kindness, by hearkening to our present complaint. The whole of this exordium was artful enough, though it was lame.",
           "read": "sacred-texts.com's transcription, in the copy at github.com/jonnyg23/mahabrain (commit b00aa50)",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "acts-24-18-tu-quoque",
+      "kind": "figure",
+      "form": "tu-quoque",
+      "ref": "Acts 24:18-19",
+      "strength": "commonly held",
+      "short": "Accused of causing uproar, Paul points to others",
+      "about": "In Acts 24:5 the lawyer Tertullus charges Paul with stirring up dissension. Paul says he was not “inciting a crowd or an uproar” in the temple, then points to some Jews from Asia, who first raised the cry against him. He can be read as turning the charge back: the uproar was their doing.",
+      "refs": [
+        "Acts 24:5",
+        "Acts 21:27-28"
+      ],
+      "figure": {
+        "name": "Anticategoria, or counter-charge",
+        "ref": "Acts 24:18",
+        "words": "some Jews from the province of Asia",
+        "means": "the ones to blame for the uproar that Paul was charged with"
+      },
+      "evidence": "John Calvin says the sense is plain: these men of Asia, as it seems, had caused a tumult without cause, and Paul has turned the crime back upon others. Joseph Benson says the Jews from Asia raised the first outcry against Paul and made the tumult, if any, themselves, and has Paul call them the causes of all the tumult, who ought to have been there.",
+      "limit": "Paul does not say here in so many words that they caused the uproar, though Acts 21:27 says that they “stirred up the whole crowd.”",
+      "checked": "2026-12-22",
+      "cites": [
+        {
+          "source": "calvin",
+          "on": "Acts 24:19",
+          "quote": "This is an imperfect speech; yet the sense is plain, that these men of Asia, as it should seem, had caused a tumult without cause, of whose absence he complaineth ... those who are to be blamed for the matter, and who were as fans to set all on fire, appear not. After that Paul hath turned back [retorted] the crime upon others",
+          "read": "Let's Church's copy, at github.com/LetsChurch/lets.church (commit 71f6f0f)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "source": "benson",
+          "on": "Acts 24:17-21",
+          "quote": "certain Jews from Asia Who raised the first outcry against me ... the multitude being of their own gathering together, and the tumult, if any, being made by themselves. ... Those Jews of Asia, says he, who were the causes of all the tumult, confusion, and violent proceedings, ought to have been here before thee",
+          "read": "StudyLight's transcription, in the MyBible module at github.com/batanus/bible-resources (commit 14a8b1a)",
           "retrieved": "2026-12-22"
         }
       ]
