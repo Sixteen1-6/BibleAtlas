@@ -15,6 +15,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SP = os.path.dirname(os.path.dirname(HERE))
 DB = f'{HERE}/bfpages.jsonl'
 LIVE = f'{SP}/lw/config/figures'
+NOPAGE = ('none yet. Do not search the scan for it: the shared fetch budget is spent, and the pages still wanted are being '
+          'looked up together. The words are now on that list. Do not drop or weaken a note, or leave Bullinger out, for want of a '
+          'page: write the cite with the page as 0 ("..., p. 0" in at, and /page/0/mode/1up in url) and put "PAGE WANTED" in found. '
+          'The page is filled in from the scan before anything is built, and the build refuses a cite whose page is still 0. A '
+          'checker leaves a page of 0 as it is.')
 
 
 def words(t):
@@ -56,8 +61,20 @@ def find(q):
         rg = grams(words(r['words']))
         if g & rg:
             hits.append(r)
+    sys.path.insert(0, HERE)
+    import bfmap
+    m = bfmap.prove(q)
+    lo, hi = m.get('between') or [m.get('page')] * 2
+    if lo and hi:
+        hits = [r for r in hits if lo <= r['printed'] <= hi]  # a record out of the book's order was a misread search
     if not hits:
-        print('none')
+        if m.get('page'):
+            print(json.dumps({'words': q, 'printed': m['page'], 'by': m['found']}, ensure_ascii=False))
+        else:
+            print(NOPAGE)
+            with open(f'{HERE}/bfwanted.jsonl', 'a') as o:
+                fcntl.flock(o, fcntl.LOCK_EX)
+                o.write(json.dumps({'words': q, 'between': m.get('between')}, ensure_ascii=False) + '\n')
     for r in hits:
         print(json.dumps(r, ensure_ascii=False))
 

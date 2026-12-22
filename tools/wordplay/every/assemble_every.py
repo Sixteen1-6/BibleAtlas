@@ -19,8 +19,10 @@ W = os.path.dirname(HERE)
 sys.path.insert(0, f'{W}/fig')
 sys.path.insert(0, W)
 sys.path.insert(0, f'{W}/w3')
+sys.path.insert(0, HERE)
 import figcheck as fc
 import figpost
+import bfmap
 
 argv = sys.argv[1:]
 forms_path = None
@@ -113,6 +115,11 @@ for b in batches:
         n.pop('n', None)
         n['checked'] = n['checked'] if fc.date_ok(n.get('checked')) else TODAY
         kept, recs = [], []
+        # a Bullinger cite whose printed page is still 0, or stands out of order in the book, holds the whole note
+        wrong = [w for c in n.get('cites', []) if c.get('source') == 'bullinger-fos' for w in [bfmap.settle(c)] if w]
+        if wrong:
+            report['held'].append({'batch': k, 'note': n['id'], 'why': 'Bullinger: ' + '; '.join(wrong)})
+            continue
         for c in n.get('cites', []):
             c.pop('by', None)
             _, why = figpost.cite_rule(c)
