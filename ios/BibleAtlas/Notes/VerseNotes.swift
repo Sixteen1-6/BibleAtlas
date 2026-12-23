@@ -5,9 +5,6 @@
 // Layers is not an extra on the site but a key of the verse itself, before them all.
 // The site's Themes are More's own chips, its Places and Journey are the Places
 // key of the bar, and its Christian writers are the Writers key.
-//
-// Of the site's extras these are not here yet: figures, structure, patterns, seen,
-// tours, grammar, ask and peshitta. More's last key leads to them on the site.
 
 import SwiftUI
 
@@ -18,11 +15,19 @@ import SwiftUI
         OftenAskedNote(), // 11
         PropheciesNote(), // 11
         HardPassagesNote(), // 12
+        FiguresNote(), // 13
+        StructureNote(), // 14
         AramaicNote(), // 15
+        PatternsNote(), // 15
+        SeenNote(), // 15
         ReadingsNote(), // 16
         ParallelsNote(), // 20
+        ToursNote(), // 28
         PeopleNote(), // 32
         WordplayNote(), // 35
+        GrammarNote(), // 36
+        AskNote(), // 40
+        PeshittaNote(), // 40
         DictionaryNote(), // 50
         StudyNotesNote(), // 50
         CustomsNote(), // 52
@@ -61,6 +66,8 @@ struct VerseMore: Sendable {
     let deeper: [(depth: Depth, rows: [NoteRow])]
     /// Its strongest link, where no note leads on to another passage: at every level, so a deeper one takes nothing away.
     var link: Link?
+    /// The Nave's subjects of a verse no theme reaches, from Study on.
+    var naves: NavesRow?
 
     /// What a level past the reader's own adds: its notes, and the key it adds to the bar.
     struct Step: Equatable {
@@ -165,6 +172,7 @@ struct VerseMore: Sendable {
     private func look(_ v: Int, _ depth: Depth, _ atlas: Atlas) async -> VerseMore {
         async let facts = VerseFacts.of(v, in: atlas)
         async let counts = VerseCounts.of(v, tabs: VerseItems.order, depth: depth, in: atlas)
+        async let naves = Naves.row(v, in: atlas)
         // A note with nothing to say at this level is asked at the next, to know what is deeper.
         var rows = await withTaskGroup(of: (Int, NoteRow?).self) { group in
             for (i, note) in notes.enumerated() {
@@ -187,6 +195,6 @@ struct VerseMore: Sendable {
         let (lead, groups) = VerseMore.arranged(rows.filter { $0.depth == depth })
         let deeper = Depth.allCases.filter { $0 > depth }.map { d in (d, rows.filter { $0.depth == d }) }.filter { !$0.1.isEmpty }
         let link = lead.isEmpty ? await VerseLinks.of(v, depth: depth, in: atlas).all.first : nil
-        return VerseMore(lead: lead, groups: groups, themes: await facts.themes, counts: await counts, deeper: deeper, link: link)
+        return VerseMore(lead: lead, groups: groups, themes: await facts.themes, counts: await counts, deeper: deeper, link: link, naves: await naves)
     }
 }

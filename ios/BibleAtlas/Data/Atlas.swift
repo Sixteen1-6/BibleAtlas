@@ -115,6 +115,8 @@ final class Atlas: @unchecked Sendable {
     /// Verses that hold root r: lVerse[lOff[r]..<lOff[r + 1]] (a verse repeats when the root does).
     let lOff: Column<UInt32>
     let lVerse: Column<UInt32>
+    /// Which word of its verse each of those is.
+    let lPos: Column<UInt16>
     /// Verses that hold englishWords[i]: eVerse[eOff[i]..<eOff[i + 1]].
     let eOff: Column<UInt32>
     let eVerse: Column<UInt32>
@@ -167,6 +169,7 @@ final class Atlas: @unchecked Sendable {
         xVotes = try column("x_votes", 3)
         lOff = try column("l_off", 2)
         lVerse = try column("l_verse", 2)
+        lPos = try column("l_pos", 1)
         eOff = try column("e_off", 2)
         eVerse = try column("e_verse", 2)
         n = verseBook.count
@@ -289,6 +292,14 @@ final class Atlas: @unchecked Sendable {
             by[u] = Link(verse: u, span: had?.span ?? 1, votes: max(had?.votes ?? votes, votes))
         }
         return by.values.filter { $0.votes > 0 && $0.verse != v }.sorted { ($1.votes, $0.verse) < ($0.votes, $1.verse) }
+    }
+
+    /// Every link into a verse as it is stored: the verse it is from, and its votes.
+    func linksIn(_ v: Int) -> [(from: Int, votes: Int)] {
+        lock.lock()
+        let back = incoming
+        lock.unlock()
+        return (Int(back.off[v])..<Int(back.off[v + 1])).map { (Int(back.from[$0]), Int(xVotes[Int(back.edge[$0])])) }
     }
 
     /// Every verse that holds a root, in Bible order.

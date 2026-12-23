@@ -22,7 +22,8 @@ struct RootView: View {
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 0) {
-                if !covered, let last = app.trail.last { BackKey(to: last) }
+                if !covered { if let home = app.around.home { HomeKey(home: home) } else if let last = app.trail.last { BackKey(to: last) } }
+                if app.focus == nil, app.around.offers { GuideOffer() }
                 if !covered, let verse { FocusRow(verse: verse).transition(move) }
                 if player.now != nil { MiniPlayer() }
                 ZStack {
@@ -33,13 +34,14 @@ struct RootView: View {
             .animation(still ? nil : .snappy(duration: 0.25), value: verse == nil)
         }
         .background(Color("Page").ignoresSafeArea())
-        .background { StatusBar(isLight: app.focus != nil && app.tab == .links && app.sheet == nil) }
+        .background { StatusBar(isLight: !app.around.isPicture && app.sheet == nil && (app.around.screen.map { $0 != .guide } ?? (app.focus != nil && app.tab == .links))) }
+        .aroundScreens()
         .accessibilityAction(.escape) { if covered { app.tab = .read } else { app.closeVerse() } }
         .task(id: Asked(verse: app.focus, depth: app.depth, names: app.asked, isOpen: Commentary.shared.isOpen)) { await fill() }
         .onChange(of: phase) { if phase != .active { app.keep() } }
         // A zip or a recording opened from Files or Mail goes straight to the reader's own audio.
         .onOpenURL { url in
-            guard url.isFileURL else { return }
+            guard url.isFileURL, !app.around.isPicture else { return }
             player.adder?.add([url])
             app.sheet = .ownAudio
         }
@@ -50,6 +52,7 @@ struct RootView: View {
             case .ownAudio: OwnAudioScreen()
             case .player: FullPlayer()
             case .settings: SettingsScreen()
+            case .explore: ExploreScreen()
             case .chapter(let id, let place): ChapterSheet(id: id, place: place, way: app.chapterBack ?? Way())
             }
         }

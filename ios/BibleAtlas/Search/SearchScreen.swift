@@ -19,18 +19,38 @@ struct SearchScreen: View {
     @State private var isPrepared = false
     @State private var recent = RecentSearches.all
     @FocusState private var typing: Bool
+    /// What the words could be asking the Bible, in the site's order, for `answer`.
+    @State private var asks: [Asked] = []
+    @State private var askIndex: AskIndex?
+    /// The answers open over the results.
+    @State private var way = Way()
+    /// A question sent before its answer was on the screen: it opens when it is.
+    @State private var sent: String?
+    @State private var hasBegun = false
 
-    /// Each of these finds its verse, with or without the KJV and ASV.
-    static let examples = ["the lord is my shepherd", "do not be anxious", "in the beginning", "love is patient", "John 3:16"]
+    /// Each of these finds its verse, with or without the KJV and ASV. One is a question, to show that those can be asked.
+    static let examples = ["the lord is my shepherd", "do not be anxious", "in the beginning", "who is jesus", "John 3:16"]
 
     private var isBlank: Bool { text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
 
     var body: some View {
+        NavigationStack(path: $way.path) {
+            search
+                .toolbar(.hidden, for: .navigationBar)
+                .background { SwipesBack() }
+                .navigationDestination(for: VerseStep.self) { StepPage(step: $0, verse: app.atlas.verses(in: app.place).lowerBound, way: $way) }
+        }
+        .presentationDetents([.large])
+        .presentationDragIndicator(.visible)
+        .presentationBackground(Color("Page"))
+    }
+
+    private var search: some View {
         VStack(spacing: 0) {
             Group {
                 if isBlank {
                     suggestions
-                } else if let nothing = answer?.nothing {
+                } else if asks.isEmpty, let nothing = answer?.nothing {
                     bottomAligned {
                         Text(nothing)
                             .foregroundStyle(Color("Muted"))
@@ -48,18 +68,28 @@ struct SearchScreen: View {
             field
         }
         .background(Color("Page").ignoresSafeArea())
-        .presentationDetents([.large])
-        .presentationDragIndicator(.visible)
-        .presentationBackground(Color("Page"))
-        .onAppear { typing = true }
+        // Not on the way back from an answer: the results are what was wanted.
+        .onAppear {
+            if !hasBegun { typing = true }
+            hasBegun = true
+        }
         // A new letter cancels the search for the last one.
         .task(id: Ask(text: text, isPrepared: isPrepared)) {
             let ask = Ask(text: text, isPrepared: isPrepared)
             if isBlank {
                 answer = nil
+                asks = []
             } else if let a = await SearchEngine.shared(app.atlas).answer(text), !Task.isCancelled {
+                if askIndex == nil { askIndex = await AskBook.index() }
+                let rows = await askIndex?.asked(for: a) ?? []
+                if Task.isCancelled { return }
+                asks = rows
                 answer = a
                 answered = ask
+                if sent == a.query, let first = rows.first, AskIndex.opensOnReturn(first) { open(first) }
+                sent = nil
+                // The heaviest files, only once something is being asked.
+                if rows.contains(where: { if case .live = $0 { true } else { false } }) { Task { await AskBook.warm(app.atlas) } }
             }
         }
         .task {
@@ -135,7 +165,14 @@ struct SearchScreen: View {
         GeometryReader { space in
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 0) {
-                    if let note = answer?.note {
+                    if let askIndex {
+                        ForEach(asks, id: \.self) { asked in
+                            Button { open(asked) } label: { AskRow(label: askIndex.label(asked)) }
+                                .buttonStyle(ResultStyle())
+                            Rectangle().fill(Color("Hairline")).frame(height: 1).padding(.leading, 20)
+                        }
+                    }
+                    if let note = answer?.note ?? answer?.nothing {
                         Text(note)
                             .font(.subheadline)
                             .foregroundStyle(Color("Muted"))
@@ -151,6 +188,7 @@ struct SearchScreen: View {
                             .accessibilityHint("Opens the verse in its chapter")
                         Rectangle().fill(Color("Hairline")).frame(height: 1).padding(.leading, 20)
                     }
+                    if let q = answer?.query, SearchEngine.isAboutEndingLife(q) { AskListenNote().padding(20) }
                 }
                 // Not a bottom scroll anchor: with one, a list that arrives while the
                 // keyboard is leaving ends up with its best match above the top.
@@ -260,6 +298,10 @@ struct SearchScreen: View {
         let hasDigit = typed.contains { $0.isASCII && $0.isNumber }
         if hasDigit, let r = Reference(typed, in: app.atlas) {
             go(.init(reference: r, label: r.label(in: app.atlas), opening: ""))
+        } else if let answer, answer.query == typed, let first = asks.first, AskIndex.opensOnReturn(first) {
+            open(first)
+        } else if answer?.query != typed, !typed.isEmpty {
+            sent = typed
         } else if let answer, answer.query == typed, answer.nothing == nil {
             // A search that found nothing is not worth offering again.
             remember(typed)
@@ -267,6 +309,12 @@ struct SearchScreen: View {
         } else if let answer, answer.query == typed, let nothing = answer.nothing {
             say(nothing)
         }
+    }
+
+    private func open(_ asked: Asked) {
+        remember(answer?.query)
+        typing = false
+        way.path.append(.ask(.asked(asked)))
     }
 
     private func go(_ d: SearchAnswer.Destination) {
@@ -281,6 +329,29 @@ struct SearchScreen: View {
         guard let query, !SearchEngine.isAboutEndingLife(query) else { return }
         RecentSearches.add(query)
         recent = RecentSearches.all
+    }
+}
+
+/// A question, or a subject, that Ask the Bible answers.
+private struct AskRow: View {
+    let label: (title: String, note: String)
+
+    var body: some View {
+        HStack(spacing: 12) {
+            VStack(alignment: .leading, spacing: 3) {
+                Text("Ask").font(.footnote.weight(.semibold)).foregroundStyle(Color.accentColor)
+                Text(label.title).font(.body.weight(.semibold)).foregroundStyle(Color("Ink")).lineLimit(4)
+                Text(label.note).font(.footnote).foregroundStyle(Color("Muted"))
+            }
+            .multilineTextAlignment(.leading)
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Color("Muted")).accessibilityHidden(true)
+        }
+        .frame(maxWidth: .infinity, minHeight: 48, alignment: .leading)
+        .padding(.horizontal, 20)
+        .padding(.vertical, 10)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
     }
 }
 

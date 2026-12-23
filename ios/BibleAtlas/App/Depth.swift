@@ -19,8 +19,8 @@ enum Depth: String, CaseIterable, Comparable {
     var about: String {
         switch self {
         case .simple: "Simple shows the English, its strongest links and its places."
-        case .study: "Study adds the Hebrew and Greek, more links, study notes, and journeys on the map."
-        case .deep: "Deep lights every link that readers voted for, and adds the notes of Christian writers."
+        case .study: "Study adds the Hebrew and Greek, more links and why they are linked, people, journeys, study notes and old dictionaries."
+        case .deep: "Deep lights every link that readers voted for, and adds how a verse is written, the New Testament in Syriac, and the notes of Christian writers."
         }
     }
 

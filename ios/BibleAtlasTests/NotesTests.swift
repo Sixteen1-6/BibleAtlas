@@ -13,11 +13,19 @@ import XCTest
         ("hard-verses", "Often asked", .study, true),
         ("prophecies", "Prophecy and fulfilment", .simple, false),
         ("hard-passages", "Hard passages", .deep, false),
+        ("figures", "How it is written", .deep, true),
+        ("structure", "How it is built", .deep, true),
         ("aramaic", "Aramaic and Hebrew", .simple, false),
+        ("patterns", "Patterns", .deep, true),
+        ("seen", "Seen in the words", .deep, true),
         ("readings", "Two readings", .study, false),
         ("parallels", "Parallel passages", .simple, false),
+        ("tours", "Guided tour", .simple, false),
         ("people", "People", .study, false),
         ("wordplay", "Wordplay", .simple, true),
+        ("grammar", "Word choice", .deep, false),
+        ("ask", "Ask the Bible", .study, false),
+        ("peshitta", "Syriac translation", .deep, false),
         ("dictionary", "Old Bible dictionaries", .study, true),
         ("notes", "Study notes", .study, true),
         ("customs", "Life in Bible times", .study, true),
@@ -89,14 +97,14 @@ import XCTest
         XCTAssertNil(VerseMore.one("Quoting Isaiah 7:14", "Fulfilled in Isaiah 7:14"))
         let a = try await AtlasTests.atlas(), isaiah = a.verse(Place(book: 22, chapter: 7), 14)
         let more = await MoreFinder(notes: VerseNotes.all).find(isaiah, depth: .simple, in: a), rows = more.lead + more.groups.flatMap(\.rows)
-        XCTAssertEqual(rows.map(\.id), ["quotes", "layers"])
+        XCTAssertEqual(rows.map(\.id), ["quotes", "tours", "layers"])
         XCTAssertEqual(rows.first?.line, "Quoted and fulfilled in Matthew 1:23")
     }
 
     /// The best known verses with no note at Simple open on their strongest link.
     func testNoVerseOpensEmpty() async throws {
         let a = try await AtlasTests.atlas(), finder = MoreFinder(notes: VerseNotes.all)
-        for (b, c, n) in [(42, 3, 16), (18, 23, 1), (44, 8, 28), (49, 4, 13), (19, 3, 5)] {
+        for (b, c, n) in [(42, 3, 16), (44, 8, 28), (49, 4, 13), (19, 3, 5)] {
             let v = a.verse(Place(book: b, chapter: c), n), more = await finder.find(v, depth: .simple, in: a)
             XCTAssertTrue(more.lead.isEmpty && more.groups.isEmpty, a.label(v))
             let link = try XCTUnwrap(more.link, a.label(v)), all = await VerseLinks.of(v, depth: .simple, in: a).all
@@ -243,6 +251,12 @@ import XCTest
         XCTAssertEqual(PageNotes.shared.lines[Place(book: 18, chapter: 119)]?.note, "wordplay")
         XCTAssertEqual(PageNotes.shared.lines[Place(book: 26, chapter: 3)]?.note, "aramaic")
         for l in PageNotes.shared.lines.values { XCTAssertTrue(VerseNotes.note(l.note) is any ChapterNote) }
+        // At Deep most chapters have an outline too, and one line stands for both.
+        func ids(_ b: Int, _ c: Int, _ d: Depth) -> [String] { PageNotes.shared.notes(on: Place(book: b, chapter: c), depth: d, in: a).map(\.note) }
+        XCTAssertEqual(ids(18, 119, .study), ["wordplay"])
+        XCTAssertEqual(ids(18, 119, .deep), ["wordplay", "grammar"])
+        XCTAssertEqual(ids(44, 12, .study), [])
+        XCTAssertEqual(ids(44, 12, .deep), ["grammar"])
     }
 
     private func shown() async throws -> (AppModel, UIWindow) {

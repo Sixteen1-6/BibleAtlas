@@ -19,6 +19,10 @@ enum VerseStep: Hashable {
     /// A person by their place in the list, and every verse that names them.
     case person(Int), people(Int)
     case entry(DictionaryBook, slug: String, name: String), dictionary(DictionaryBook)
+    /// A page of a word's study, or a walk along a chain of links.
+    case deeper(WordStep)
+    /// An answer of Ask the Bible, or its verses.
+    case ask(AskStep)
 }
 
 /// Where the reader is among the steps of a screen.
@@ -110,6 +114,8 @@ struct StepPage: View {
         page
             .environment(\.asked, way.asked[step] ?? opened)
             .environment(\.steps, StepKeys(step: step, way: $way, left: left))
+            // The way back is at the foot, by the thumb, and by a swipe from the edge.
+            .navigationBarBackButtonHidden()
     }
 
     private var opened: Depth { if case .note(_, let d) = step { d } else { .simple } }
@@ -117,7 +123,7 @@ struct StepPage: View {
     @ViewBuilder private var page: some View {
         switch step {
         case .theme(let j): ThemePage(theme: j)
-        case .word(let r): WordPage(root: r)
+        case .word(let r): WordStudyPage(at: WordAt(root: r))
         case .words(let v):
             OriginalWordsPage(verse: v)
                 .safeAreaInset(edge: .top, spacing: 0) { WordsTitle(verse: v) }
@@ -125,12 +131,15 @@ struct StepPage: View {
                 .toolbar(.hidden, for: .navigationBar)
         case .note(let id, _): VerseNotes.note(id)?.page(verse)
         case .walk(let i): WordplayWalkPage(from: i)
+        case .chapter(ChapterNotesPage.id, let p): ChapterNotesPage(place: p)
         case .chapter(let id, let p): (VerseNotes.note(id) as? any ChapterNote)?.page(p)
         case .layers(let v): LayersPage(verse: v)
         case .person(let i): PersonPage(index: i, verse: verse)
         case .people(let i): PersonVerses(index: i)
         case .entry(let b, let slug, let name): DictionaryEntryPage(book: b, slug: slug, name: name)
         case .dictionary(let b): DictionaryBookPage(book: b)
+        case .deeper(let s): WordStepPage(step: s)
+        case .ask(let s): AskStepPage(step: s)
         }
     }
 }
@@ -151,7 +160,7 @@ private struct AboveBar: ViewModifier {
 
 /// A swipe from the edge goes back on the pages without a bar at their top too:
 /// hiding that bar turns the phone's own gesture off.
-private struct SwipesBack: UIViewControllerRepresentable {
+struct SwipesBack: UIViewControllerRepresentable {
     final class Probe: UIViewController, UIGestureRecognizerDelegate {
         override func viewDidAppear(_ animated: Bool) {
             super.viewDidAppear(animated)

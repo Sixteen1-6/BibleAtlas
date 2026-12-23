@@ -445,7 +445,8 @@ final class ReadTests: XCTestCase {
             let s = try XCTUnwrap(a.meta.sources.first { $0.id == used.id }, used.id)
             XCTAssertFalse(s.attribution.isEmpty || s.license.isEmpty)
             XCTAssertNotNil(URL(string: s.homepage))
-            XCTAssertEqual(UsedSources.licensePage(s.license) != nil, s.license.contains("CC BY"), used.id)
+            // One names its license without a version, so there is no page to lead to.
+            XCTAssertEqual(UsedSources.licensePage(s.license) != nil, s.license.contains("CC BY") && s.license.contains("4.0"), used.id)
         }
     }
 }

@@ -76,7 +76,7 @@ struct LinksScreen: View {
                     VStack(alignment: .leading, spacing: 8) {
                         header.padding(.horizontal, 20).padding(.top, 10)
                         if found?.isEmpty == true { Spacer(minLength: 0) }
-                        LinkCard(links: found == nil ? [] : links, kinds: found == nil ? [:] : kinds, fromNew: atlas.isNewTestament(verse), at: at, none: found?.isEmpty == true, room: nil, step: step, read: read)
+                        LinkCard(verse: verse, links: found == nil ? [] : links, kinds: found == nil ? [:] : kinds, fromNew: atlas.isNewTestament(verse), at: at, none: found?.isEmpty == true, room: nil, step: step, read: read)
                     }
                     .frame(width: min(g.size.width * 0.48, 420))
                 }
@@ -84,7 +84,7 @@ struct LinksScreen: View {
                 VStack(spacing: 0) {
                     header.padding(.horizontal, 20).padding(.top, 8)
                     map
-                    LinkCard(links: found == nil ? [] : links, kinds: found == nil ? [:] : kinds, fromNew: atlas.isNewTestament(verse), at: at, none: found?.isEmpty == true, room: g.size.height, step: step, read: read)
+                    LinkCard(verse: verse, links: found == nil ? [] : links, kinds: found == nil ? [:] : kinds, fromNew: atlas.isNewTestament(verse), at: at, none: found?.isEmpty == true, room: g.size.height, step: step, read: read)
                 }
             }
         }
@@ -289,6 +289,7 @@ private struct ThumbRing: View {
 /// The lit link: its name, its words and the keys. It keeps one height, so the
 /// map above it never moves.
 private struct LinkCard: View {
+    let verse: Int
     let links: [Link]
     let kinds: [Int: LinkKind]
     /// The verse these are links of is in the New Testament.
@@ -327,6 +328,7 @@ private struct LinkCard: View {
                     }
                 }
                 .padding(.top, 14)
+                LinkDeeper(verse: verse, lit: lit).padding(.top, 8)
             }
         }
         .bottomCard()

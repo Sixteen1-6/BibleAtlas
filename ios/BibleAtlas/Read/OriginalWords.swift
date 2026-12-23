@@ -19,7 +19,7 @@ enum OriginalWords {
         let hebrew = atlas.books[atlas.place(of: v).book].isOldTestament
         let order = "The English under each word follows the order of the original, so it can read oddly."
         if words.allSatisfy(\.otherEditionsOnly) { return "Some old manuscripts do not have this passage. These are the Greek words from those that do. \(order)" }
-        return "\(language(words, atlas, v))\(hebrew ? ", read from right to left" : ""). Tap a word to see where else it is used. \(order)"
+        return "\(language(words, atlas, v))\(hebrew ? ", read from right to left" : ""). Tap a word to see what it means and where else it is used. \(order)"
     }
 
     /// How often a word is there. The source splits a word into its senses, and one
@@ -90,8 +90,13 @@ extension Atlas {
 
     /// How many times the same word, by its number and spelling, is there in its other senses.
     func timesInOtherSenses(ofRoot r: Int) -> Int {
+        // The words stand in the order of their numbers, so its senses are beside it.
         let number = lemmas.key[r].prefix(5)
-        return lemmas.key.indices.reduce(0) { $1 != r && lemmas.key[$1].hasPrefix(number) && lemmas.word[$1] == lemmas.word[r] ? $0 + times(ofRoot: $1) : $0 }
+        var first = r, end = r + 1, sum = 0
+        while first > 0, lemmas.key[first - 1].hasPrefix(number) { first -= 1 }
+        while end < lemmas.key.count, lemmas.key[end].hasPrefix(number) { end += 1 }
+        for i in first..<end where i != r && lemmas.word[i] == lemmas.word[r] { sum += times(ofRoot: i) }
+        return sum
     }
 }
 
@@ -141,7 +146,7 @@ struct OriginalWordsPage: View {
         .frame(minWidth: 52, minHeight: 44)
         // The lists of verses do not count words that are only in other editions.
         if let r = w.root, !w.otherEditionsOnly {
-            NavigationLink(value: VerseStep.word(r)) {
+            NavigationLink(value: VerseStep.deeper(.study(WordAt(root: r, verse: verse, pos: w.id)))) {
                 face
                     .background(RoundedRectangle(cornerRadius: 12).fill(Color("SurfaceRaised")))
                     .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Color("Hairline")))
@@ -151,41 +156,6 @@ struct OriginalWordsPage: View {
             .accessibilityElement(children: .combine)
         } else {
             face.accessibilityElement(children: .combine)
-        }
-    }
-}
-
-struct WordPage: View {
-    let root: Int
-    @Environment(AppModel.self) private var app
-    @State private var verses: [Int] = []
-    @State private var others = 0
-
-    var body: some View {
-        let l = app.atlas.lemmas
-        PassageList(more: "More on this word", address: app.atlas.address(root: root), ready: !verses.isEmpty) {
-            Text(l.word[root]).font(.largeTitle).fontDesign(.serif).foregroundStyle(Color("Ink"))
-                .accessibilityAddTraits(.isHeader)
-            Text([OriginalWords.aloud(l.translit[root]), app.atlas.language(ofRoot: root)].filter { !$0.isEmpty }.joined(separator: " · "))
-                .font(.subheadline).foregroundStyle(Color("Muted"))
-                .padding(.top, 2)
-            Text(OriginalWords.meaning(root, app.atlas)).font(.title3).foregroundStyle(Color("Ink"))
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 10)
-            if !verses.isEmpty {
-                Heading(OriginalWords.tally(times: app.atlas.times(ofRoot: root), verses: verses.count, others: others)).padding(.top, 20)
-                if others > 0 {
-                    Text("The same word is used \(others == 1 ? "once more" : "\(others.formatted()) more times") in another sense, or for another person or place.")
-                        .font(.footnote).foregroundStyle(Color("Muted"))
-                        .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 2)
-                }
-                ForEach(verses, id: \.self) { PassageRow(verse: $0, step: .word(root)) }
-            }
-        }
-        .task {
-            let atlas = app.atlas, root = root
-            (verses, others) = await Task.detached(priority: .userInitiated) { (atlas.verses(withRoot: root), atlas.timesInOtherSenses(ofRoot: root)) }.value
         }
     }
 }

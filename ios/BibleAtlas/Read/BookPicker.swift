@@ -5,6 +5,8 @@ import SwiftUI
 
 struct BookPicker: View {
     @Environment(AppModel.self) private var app
+    @Environment(\.pickChapter) private var pick
+    @Environment(\.dismiss) private var dismiss
     @State private var old: Bool?
     @State private var chosen: Int?
     /// Taps on the side already showing: back to its first book.
@@ -21,7 +23,7 @@ struct BookPicker: View {
 
     private func choose(_ b: Int) {
         // A book of one chapter needs no second tap.
-        if app.atlas.books[b].chapters.count == 1 { app.open(Place(book: b, chapter: 1)) } else { chosen = b }
+        if app.atlas.books[b].chapters.count == 1 { app.open(Place(book: b, chapter: 1), or: pick) } else { chosen = b }
     }
 
     private var testaments: some View {
@@ -39,7 +41,7 @@ struct BookPicker: View {
                 .buttonStyle(.plain)
                 .accessibilityAddTraits(side == isOld ? .isSelected : [])
             }
-            Button("Done") { app.sheet = nil }
+            Button("Done") { dismiss() }
                 .font(.body.weight(.semibold))
                 .foregroundStyle(Color.accentColor)
                 .lineLimit(1)
@@ -137,13 +139,14 @@ private struct Shelf: View {
 private struct Chapters: View {
     let book: Int
     @Environment(AppModel.self) private var app
+    @Environment(\.pickChapter) private var pick
     @ScaledMetric(relativeTo: .body) private var least: CGFloat = 48
 
     var body: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: min(least, 90)), spacing: 6)], spacing: 6) {
             ForEach(1...app.atlas.books[book].chapters.count, id: \.self) { c in
                 let here = app.place == Place(book: book, chapter: c)
-                Button { app.open(Place(book: book, chapter: c)) } label: {
+                Button { app.open(Place(book: book, chapter: c), or: pick) } label: {
                     Text("\(c)")
                         .font(.body.weight(here ? .semibold : .regular)).monospacedDigit()
                         .foregroundStyle(here ? Color("Page") : Color("Ink"))

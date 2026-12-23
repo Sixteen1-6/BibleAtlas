@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct SettingsScreen: View {
+    @Environment(AppModel.self) private var app
     @Environment(\.dismiss) private var dismiss
     @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
     @AppStorage(TextSize.key) private var step = TextSize.normal
@@ -40,17 +41,20 @@ struct SettingsScreen: View {
                 Section {
                     line("hand.tap", "Tap a verse, and the bar below is about that verse: its links, its places and more. Tap it again to let it go.")
                     line("arrow.left.and.right", "Swipe left or right to turn the chapter. Tap the chapter’s name to go anywhere.")
+                    line("magnifyingglass", "Type a word, a reference or a question into search. A question is answered in the Bible’s own words.")
                     line("list.number", "Links are ranked by the votes of readers at OpenBible.info, and the strongest are lit first.")
                     line("wifi.slash", "All of this works with no connection. Only the pages of the website need one.")
                 } header: { head("How it works") }
                 .listRowBackground(Color("Surface"))
                 Section {
+                    Button("Show me around") { app.openGuide() }.frame(minHeight: 32)
                     NavigationLink("Sources") { SourcesPage() }.frame(minHeight: 32)
                 }
                 .listRowBackground(Color("Surface"))
             }
             .scrollContentBackground(.hidden)
             .background(Color("Page"))
+            .background { SwipesBack() }
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
@@ -85,11 +89,16 @@ enum UsedSources {
         ("openbible-xref", "The links between passages, and the votes that rank them."),
         ("tahot", "The Hebrew and Aramaic words of the Old Testament."),
         ("tagnt", "The Greek words of the New Testament."),
-        ("tbesh", "The short meanings of Hebrew and Aramaic words."),
-        ("tbesg", "The short meanings of Greek words."),
-        ("clear-align", "Which English words translate which original words. Used on everyversemap.com."),
+        ("tbesh", "The meanings and definitions of Hebrew and Aramaic words."),
+        ("tbesg", "The meanings and definitions of Greek words, and which Hebrew words the Septuagint translates with them."),
+        ("strongs", "Which words come from which, in a word’s family."),
+        ("tflsj", "How Greek words were used outside the Bible."),
+        ("ubs-ffr", "The animals, plants and things that words of the Bible name."),
+        ("clear-align", "Which English words translate which original words."),
         ("kjv", "Lets search find a verse by its King James wording."),
         ("asv", "Lets search find a verse by its American Standard wording."),
+        ("naves", "An index to the verses on a subject or a question. Only its headings are shown."),
+        ("potion-base-8m", "Helps Ask the Bible tell which prepared question someone means. It never chooses or writes the verses."),
         ("openbible-geo", "Where the places of a verse are, and the stops of the journeys. Which stops make up a journey is this app’s own choice, each checked against its verse."),
         ("openbible-shapes", "The outlines of its regions."),
         ("natural-earth", "The land and water of the places map."),
@@ -106,6 +115,8 @@ enum UsedSources {
         ("jfb-commentary", "Robert Jamieson, A. R. Fausset and David Brown on the whole Bible."),
         ("macula-hebrew", "Which Greek words of a quotation stand for which Hebrew words, from the Septuagint."),
         ("theographic", "The people a verse names, and their families."),
+        ("step-morph", "What each grammar tag means, under Word choice at Deep."),
+        ("dsc-peshitta", "The New Testament in Syriac, at Deep."),
         ("tyndale-tbd", "When each chapter happened and when each book was written."),
         ("aquifer-osn", "The study notes on a verse and the passage around it."),
         ("freeman-customs", "James M. Freeman on the customs of Bible times."),
@@ -119,7 +130,7 @@ enum UsedSources {
     }
 }
 
-private struct SourcesPage: View {
+struct SourcesPage: View {
     @Environment(AppModel.self) private var app
 
     var body: some View {
@@ -135,8 +146,10 @@ private struct SourcesPage: View {
         }
         .scrollContentBackground(.hidden)
         .background(Color("Page"))
+        .safeAreaInset(edge: .bottom, spacing: 0) { BackBar() }
         .navigationTitle("Sources")
         .navigationBarTitleDisplayMode(.inline)
+        .navigationBarBackButtonHidden()
     }
 
     private func page(_ name: String, _ url: URL) -> some View {

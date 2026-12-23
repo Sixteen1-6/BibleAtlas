@@ -28,6 +28,7 @@ struct BottomBar: View {
                 .disabled(after == nil)
             key("magnifyingglass", "Search") { app.sheet = .search }
             Menu {
+                Button("Explore", systemImage: "map") { app.sheet = .explore }
                 Button("Settings", systemImage: "gearshape") { app.sheet = .settings }
                 Button("Your own audio", systemImage: "headphones") { app.sheet = .ownAudio }
             } label: { face("ellipsis") }

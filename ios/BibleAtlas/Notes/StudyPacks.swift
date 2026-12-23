@@ -3,7 +3,7 @@
 import Foundation
 
 enum StudyPacks {
-    static let notes = NotePacks("study/notes"), customs = NotePacks("study/customs"), dictionary = NotePacks("study/dictionary")
+    static let notes = NotePacks("study/notes"), customs = NotePacks("study/customs"), dictionary = NotePacks("study/dictionary"), words = NotePacks("study/words")
 
     /// A small list that is in the app as it is.
     static func list(_ name: String) throws -> [String: Any] {

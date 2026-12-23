@@ -14,6 +14,10 @@ struct OriginalWord: Sendable, Identifiable {
     let root: Int?
     let grammar: String
     let flags: Int
+    /// What the source notes of the manuscripts here: the kind, the editions and its words, or nil.
+    var note: [String: String]?
+    /// The groups of English words it became.
+    var partners: [Int] = []
 
     var isAramaic: Bool { flags & 1 != 0 }
     /// Only in other Greek editions, not the main text.
@@ -33,6 +37,8 @@ struct VerseText: Sendable {
     let english: String
     let words: [OriginalWord]
     let lines: [PoetryLine]
+    /// The group of each English word, or -1.
+    var partners: [Int] = []
 }
 
 struct BookText: Sendable {
@@ -68,17 +74,20 @@ actor TextStore {
         return BookText(chapters: chapters.enumerated().map { c, verses in
             verses.enumerated().map { v, row in
                 let words = (row.count > 1 ? row[1] as? [[Any]] : nil) ?? []
+                let pairs = row.count > 2 ? row[2] as? [String: [Any]] : nil, became = pairs?["w"] ?? []
                 return VerseText(
                     english: row.first as? String ?? "",
                     words: words.enumerated().compactMap { i, w in
                         guard w.count >= 6 else { return nil }
                         let root = w[3] as? Int ?? -1
-                        return OriginalWord(id: i, text: w[0] as? String ?? "", translit: w[1] as? String ?? "", english: w[2] as? String ?? "", root: root >= 0 ? root : nil, grammar: w[4] as? String ?? "", flags: w[5] as? Int ?? 0)
+                        return OriginalWord(id: i, text: w[0] as? String ?? "", translit: w[1] as? String ?? "", english: w[2] as? String ?? "", root: root >= 0 ? root : nil, grammar: w[4] as? String ?? "", flags: w[5] as? Int ?? 0, note: w.count > 6 ? w[6] as? [String: String] : nil,
+                                            partners: (i < became.count ? became[i] as? Int ?? -1 : -1) >= 0 ? [became[i] as! Int] : ((i < became.count ? became[i] as? [[Any]] : nil) ?? []).compactMap { $0.last as? Int }.filter { $0 >= 0 })
                     },
                     lines: (lines["\(c + 1).\(v + 1)"] ?? []).compactMap { l in
                         guard l.count == 2, let kind = PoetryLine.Kind(rawValue: l[1] & 7) else { return nil }
                         return PoetryLine(start: l[0], kind: kind, gap: l[1] & 8 != 0)
-                    }
+                    },
+                    partners: pairs?["e"] as? [Int] ?? []
                 )
             }
         })

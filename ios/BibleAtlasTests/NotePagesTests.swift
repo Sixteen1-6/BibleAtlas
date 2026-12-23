@@ -162,7 +162,7 @@ import XCTest
     func testNoCommentaryBeforeTheNotice() async throws {
         let a = try await AtlasTests.atlas()
         Commentary.shared.close()
-        let sources = [WordplayWords.source, StudyNotes.source, Customs.source, OldDictionary.source, OldDictionary.credit]
+        var sources = [WordplayWords.source, StudyNotes.source, Customs.source, OldDictionary.source, OldDictionary.credit]
         // The verse itself, where a page has it, is Scripture and not kept back.
         func closed(_ page: some View, _ title: String, _ under: String, _ line: String, _ button: String, verse: Int, _ of: String) async throws {
             _ = try await show(page, .deep)
@@ -184,6 +184,21 @@ import XCTest
             default: words = try XCTUnwrap(p.closed)
             }
             try await closed(note.page(p.verse), note.title, a.label(p.verse), words[0], words[1], verse: p.verse, "\(p.id) \(p.verse)")
+        }
+        // The notes of Deep, each on two of its verses.
+        struct Deep: Decodable { struct Page: Decodable { let id: String, verse: Int }; let pages: [Page] }
+        let deep = try Self.read("deep-fixtures", Deep.self).pages
+        let plans: [(any VerseNote, (Int, Atlas) async throws -> DeepPlan)] = [
+            (FiguresNote(), { try await FiguresNote.plan($0, $1) }), (StructureNote(), { try await StructureNote.plan($0, $1) }),
+            (PatternsNote(), { try await PatternsNote.plan($0, $1) }), (SeenNote(), { try await SeenNote.plan($0, $1) }),
+        ]
+        for (note, plan) in plans {
+            for v in deep.filter({ $0.id == note.id }).map(\.verse).prefix(2) {
+                seen.insert(note.id)
+                let p = try await plan(v, a), c = try XCTUnwrap(p.closed)
+                sources.append(c.source)
+                try await closed(note.page(v), note.title, a.label(v), c.line, c.button, verse: v, "\(note.id) \(v)")
+            }
         }
         // A page of commentary that is added needs a page to be tried on here.
         XCTAssertEqual(seen, Set(VerseNotes.all.filter(\.isCommentary).map(\.id)))

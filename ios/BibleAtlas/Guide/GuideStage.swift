@@ -1,0 +1,163 @@
+// The small screen of the guide: the app itself, with a place, a verse and a level
+// of its own, drawn smaller and out of reach. Nothing the reader has set or opened
+// is touched by it, so leaving the guide leaves everything as it was.
+
+import SwiftUI
+
+struct GuideStage: View {
+    let atlas: Atlas
+    let scene: GuideScene
+    /// The small phone, as wide as a small real one.
+    private static let width: CGFloat = 375
+
+    var body: some View {
+        GeometryReader { g in
+            let tall = min(max(Self.width * g.size.height / max(g.size.width, 1), 640), 700)
+            // Never so small that nothing on it can be made out: with less room, a part of it shows.
+            let scale = min(max(g.size.height / tall, 0.54), g.size.width / Self.width)
+            let seen = min(tall, g.size.height / scale)
+            Small(atlas: atlas, scene: scene)
+                .frame(width: Self.width, height: tall)
+                .frame(height: seen, alignment: scene.light == nil ? .top : .bottom)
+                .clipShape(RoundedRectangle(cornerRadius: 36))
+                .overlay { RoundedRectangle(cornerRadius: 36).strokeBorder(Color("Hairline"), lineWidth: 1.5 / scale) }
+                .scaleEffect(scale)
+                .shadow(color: .black.opacity(0.12), radius: 10, y: 4)
+                .frame(width: g.size.width, height: g.size.height)
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
+
+    private struct Small: UIViewControllerRepresentable {
+        let atlas: Atlas
+        let scene: GuideScene
+
+        func makeUIViewController(context: Context) -> Holder { Holder() }
+        func updateUIViewController(_ h: Holder, context: Context) { h.show(scene, atlas) }
+    }
+
+    /// Holds the small app at a phone's own size, and fades from one scene to the next.
+    final class Holder: UIViewController {
+        private var shown: GuideScene?
+        private var page: UIViewController?
+
+        override func viewDidLoad() {
+            super.viewDidLoad()
+            // Its keys are a picture of keys, and VoiceOver passes them by.
+            view.accessibilityElementsHidden = true
+            view.accessibilityElements = []
+            view.automationElements = []
+        }
+
+        func show(_ scene: GuideScene, _ atlas: Atlas) {
+            guard scene != shown else { return }
+            shown = scene
+            let next = UIHostingController(rootView: GuideStage.root(scene, atlas))
+            // It has no clock or home line of its own to keep clear of, only its rounded corners.
+            next.safeAreaRegions = .container
+            next.additionalSafeAreaInsets.top = 14
+            next.view.backgroundColor = UIColor(named: "Page")
+            next.view.isUserInteractionEnabled = false
+            addChild(next)
+            // The words of the guide follow the phone's text size. The picture of a phone does not.
+            next.traitOverrides.preferredContentSizeCategory = .large
+            next.traitOverrides.horizontalSizeClass = .compact
+            next.traitOverrides.verticalSizeClass = .regular
+            next.view.frame = view.bounds
+            next.view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+            view.addSubview(next.view)
+            next.didMove(toParent: self)
+            let old = page
+            page = next
+            guard let old else { return }
+            next.view.layoutIfNeeded()
+            old.willMove(toParent: nil)
+            next.view.alpha = 0
+            UIView.animate(withDuration: UIAccessibility.isReduceMotionEnabled ? 0 : 0.2, delay: 0.05) { next.view.alpha = 1 } completion: { _ in
+                old.view.removeFromSuperview()
+                old.removeFromParent()
+            }
+        }
+    }
+
+    // MARK: What it shows
+
+    /// An app of its own at the scene's place. It keeps nothing.
+    @MainActor static func model(_ s: GuideScene, _ atlas: Atlas) -> AppModel {
+        let name = "guide.picture"
+        let own = UserDefaults(suiteName: name)!
+        own.removePersistentDomain(forName: name)
+        own.set("done", forKey: Around.guided)
+        let app = AppModel(atlas: atlas, defaults: own)
+        app.around.isPicture = true
+        app.depth = s.depth
+        if let from = s.from.flatMap(atlas.verse(osis:)) {
+            app.closeVerse()
+            app.open(atlas.place(of: from))
+        }
+        if let v = (s.verse ?? s.chapter).flatMap(atlas.verse(osis:)) {
+            if s.from == nil { app.closeVerse(); app.open(atlas.place(of: v)) }
+            if s.verse != nil {
+                app.open(verse: v)
+                if app.focus != v { app.tap(v) }
+                if s.tab != .read { app.go(s.tab) }
+            }
+        }
+        return app
+    }
+
+    @MainActor private static func root(_ s: GuideScene, _ atlas: Atlas) -> AnyView {
+        let app = model(s, atlas)
+        return AnyView(
+            Stage(scene: s)
+                .environment(app).environment(Player.shared)
+                .tint(Color.accentColor)
+                .dynamicTypeSize(.large)
+                .background(Color("Page"))
+                .accessibilityHidden(true)
+        )
+    }
+
+    private struct Stage: View {
+        let scene: GuideScene
+        @Environment(AppModel.self) private var app
+
+        var body: some View {
+            switch scene.page {
+            case .app:
+                RootView().overlay(alignment: .bottom) { if let l = scene.light { line(l) } }
+            case .settings: SettingsScreen()
+            case .sources: NavigationStack { SourcesPage() }
+            case .theme(let id):
+                if let j = app.atlas.themes.firstIndex(where: { $0.id == id }) { NavigationStack { ThemePage(theme: j) } }
+            case .ask(let id): Answer(id: id)
+            case .hubs: ExploreScreen().onAppear { app.around.path = [.hubs] }
+            case .tour:
+                RootView().task { if let t = await Tours.load().all.first { app.follow(t, at: 4) } }
+            case .wheel:
+                RootView().onAppear { app.openWheel() }
+            }
+        }
+
+        /// An answer of Ask the Bible, by the name of its question.
+        private struct Answer: View {
+            let id: String
+            @State private var asked: Asked?
+
+            var body: some View {
+                NavigationStack { if let asked { AskStepPage(step: .asked(asked)) } else { Color("Page") } }
+                    .task { asked = await AskBook.index()?.questions.firstIndex { $0.id == id }.map(Asked.question) }
+            }
+        }
+
+        /// The bars are 60 points tall, and the name of the open verse stands on them in 48.
+        private func line(_ l: GuideScene.Light) -> some View {
+            RoundedRectangle(cornerRadius: 16)
+                .strokeBorder(Color.accentColor, lineWidth: 4)
+                .frame(height: l == .bar ? 66 : 52)
+                .padding(.horizontal, 3)
+                .padding(.bottom, l == .bar ? 0 : 60)
+        }
+    }
+}

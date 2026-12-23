@@ -10,6 +10,7 @@ final class AppModel {
         case ownAudio
         case player
         case settings
+        case explore
         /// A note on a whole chapter.
         case chapter(String, Place)
         var id: String {
@@ -19,12 +20,15 @@ final class AppModel {
             case .ownAudio: "ownAudio"
             case .player: "player"
             case .settings: "settings"
+            case .explore: "explore"
             case .chapter(let id, _): id
             }
         }
     }
 
     let atlas: Atlas
+    /// The tours, the wheel and the guide, and the way back to them.
+    let around: Around
     /// The chapter on the page. Kept between visits.
     var place: Place {
         didSet {
@@ -114,6 +118,7 @@ final class AppModel {
     init(atlas: Atlas, defaults: UserDefaults = .standard) {
         self.atlas = atlas
         self.defaults = defaults
+        around = Around(defaults: defaults)
         let saved = defaults.data(forKey: "place").flatMap { try? JSONDecoder().decode(Place.self, from: $0) }
         // A first visit opens on John 1, as the site does not hide where to start.
         let john = Place(book: atlas.books.firstIndex { $0.osis == "John" } ?? 0, chapter: 1)

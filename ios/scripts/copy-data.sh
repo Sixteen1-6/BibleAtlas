@@ -9,7 +9,7 @@ if [ ! -f "$from/meta.json" ]; then
   exit 1
 fi
 mkdir -p "$to/text" "$to/search"
-for f in meta.json atlas.bin lemmas.json words.json themes.json bsb.txt eras.json; do rsync -t "$from/$f" "$to/$f"; done
+for f in meta.json atlas.bin lemmas.json words.json themes.json bsb.txt eras.json tours.json; do rsync -t "$from/$f" "$to/$f"; done
 # Whole books only: the one-chapter files beside them are for the site.
 rsync -rt --delete --delete-excluded --include='/*.json' --exclude='*' "$from/text/" "$to/text/"
 rsync -rt --delete --include='kjv.txt' --include='asv.txt' --exclude='*' "$from/search/" "$to/search/"
@@ -47,6 +47,8 @@ pack() { "$SRCROOT/scripts/pack.sh" "$1" "$to/$2" "$TARGET_TEMP_DIR/$2"; }
 (cd "$from" && find extras/customs/ch -name '*.json') | pack "$from" study/customs
 # An entry is in the file of its first two letters; the files of one letter hold the same entries again.
 (cd "$from" && find extras/dictionary dict/easton dict/smith -name '*.json' ! -path 'dict/*/?.json') | pack "$from" study/dictionary
+# Each word's meanings, forms, family and use outside the Bible: 13.4 MB down to 2.3.
+(cd "$from" && { echo lxx.json; find forms lex world -name '*.json'; }) | pack "$from" study/words
 # What Christian writers wrote: 113 MB down to about a third.
 rsync -t "$from/extras/voices.json" "$to/writers.json"
 (cd "$from/extras/voices" && find . -name '*.json' | sed 's|^\./||') | pack "$from/extras/voices" writers
@@ -54,3 +56,40 @@ rsync -t "$from/extras/voices.json" "$to/writers.json"
 if [ ! -f "$to/writers/shelf" ] || [ "$from/shelf.json" -nt "$to/writers/shelf" ]; then
   /usr/bin/compression_tool -encode -a lzma -i "$from/shelf.json" -o "$to/writers/shelf"
 fi
+
+# Ask the Bible: its questions, answers and subjects, 6 MB of JSON in 1,950 files,
+# and Nave's subjects verse by verse.
+(cd "$from/ask" && find index.json also.json signals.json q topics -name '*.json') | pack "$from/ask" ask
+(cd "$from/naves" && ls *.json) | pack "$from/naves" naves
+# What matches a question to its answer. `npm run build` in web/ makes the two files;
+# where that has not been run, ask-meaning.mjs makes the same ones here, in about a minute.
+learned="$from/ask"
+if [ ! -f "$learned/meaning.json" ] || [ ! -f "$learned/model.bin" ]; then
+  learned="$TARGET_TEMP_DIR/ask-meaning"
+  node="$(PATH="$PATH:/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$HOME/.volta/bin" command -v node || true)"
+  if [ -z "$node" ]; then
+    echo "error: Ask the Bible needs web/public/data/ask/meaning.json and model.bin. Run 'npm run build' in web/ first, or install Node."
+    exit 1
+  fi
+  "$node" "$SRCROOT/scripts/ask-meaning.mjs" "$learned"
+fi
+for f in meaning.json model.bin; do
+  packed="$to/ask/${f%%.*}"
+  if [ -f "$learned/$f" ] && { [ ! -f "$packed" ] || [ "$learned/$f" -nt "$packed" ]; }; then
+    /usr/bin/compression_tool -encode -a lzma -i "$learned/$f" -o "$packed"
+  fi
+done
+
+# The notes at Deep: 40 MB of JSON in 2,900 small files, 7 MB in the app.
+# figures/ch and figures-seen/ch are what the site's own pages read; the larger
+# parts beside them hold the same notes over again.
+deep() {
+  name="$1"
+  shift
+  (cd "$from/extras" && find "$@" -name '*.json') | pack "$from/extras" "deep/$name"
+}
+deep figures figures.json figures/ch
+deep seen figures-seen.json figures-seen/ch
+deep built structure.json structure patterns.json patterns
+deep grammar grammar.json grammar
+deep peshitta peshitta.json peshitta/ch

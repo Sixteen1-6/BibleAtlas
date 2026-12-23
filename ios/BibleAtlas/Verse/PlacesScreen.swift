@@ -42,7 +42,7 @@ private struct PlacesOfVerse: View {
             let here = data?.names.byVerse[verse] ?? []
             let items = here.map { Item(place: $0.place, name: $0.name, verse: verse) } + (data.map { others($0, here) } ?? [])
             ZStack(alignment: .bottom) {
-                map(items, count: here.count, room: geo.frame(in: .global), wide: wide)
+                map(items, count: here.count, room: geo.frame(in: .named("places")), wide: wide)
                 if wide {
                     HStack(alignment: .bottom, spacing: 0) {
                         VStack(alignment: .leading, spacing: 0) {
@@ -66,6 +66,8 @@ private struct PlacesOfVerse: View {
             }
             .frame(width: geo.size.width, height: geo.size.height)
         }
+        // A space of its own, so that it is right in the guide's small picture too.
+        .coordinateSpace(.named("places"))
         .background(Color("Page").ignoresSafeArea())
         .task {
             guard data == nil else { return }
@@ -111,7 +113,7 @@ private struct PlacesOfVerse: View {
     private func map(_ items: [Item], count: Int, room: CGRect, wide: Bool) -> some View {
         GeometryReader { full in
             if let data, cardBox.height > 0, titleBox.height > 0 {
-                let o = full.frame(in: .global).origin
+                let o = full.frame(in: .named("places")).origin
                 let clear = wide
                     ? CGRect(x: room.minX, y: titleBox.maxY + 4, width: cardBox.minX - room.minX, height: room.maxY - titleBox.maxY - 8)
                     : CGRect(x: room.minX, y: titleBox.maxY + 4, width: room.width, height: cardBox.minY - titleBox.maxY - 8)
@@ -153,7 +155,7 @@ private struct PlacesOfVerse: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Back to the place")
-            .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { homeBox = $0 }
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("places")) } action: { homeBox = $0 }
         }
     }
 
@@ -193,7 +195,7 @@ private struct PlacesOfVerse: View {
         .frame(maxWidth: 560, alignment: .leading)
         .background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface").opacity(0.94)))
         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-        .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { titleBox = $0 }
+        .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("places")) } action: { titleBox = $0 }
         .padding(.top, 4)
     }
 
@@ -232,7 +234,7 @@ private struct PlacesOfVerse: View {
         }
         .bottomCard()
         .onGeometryChange(for: CGRect.self) { p in
-            let f = p.frame(in: .global)
+            let f = p.frame(in: .named("places"))
             return CGRect(x: f.minX + 12, y: f.minY, width: f.width - 24, height: f.height - 12)
         } action: { cardBox = $0 }
     }

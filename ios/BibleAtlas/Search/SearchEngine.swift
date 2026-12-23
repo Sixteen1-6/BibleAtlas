@@ -66,6 +66,12 @@ actor SearchEngine {
         await preparing?.value
     }
 
+    /// The words of all three translations, once they are read.
+    func words() async -> EnglishSearch {
+        await prepare()
+        return ready()
+    }
+
     /// Two of the longest verses fit well inside this. A whole book pasted by
     /// mistake would take hundreds of megabytes, and nothing would match it.
     static let longestQuery = 1000

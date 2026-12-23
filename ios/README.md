@@ -1,6 +1,6 @@
 # Bible Atlas for iPhone
 
-A native SwiftUI app over the site's own data. Reading, search, links, places and journeys, original words, themes, the Christian writers, the notes on a verse and "Your own audio" work with no connection. What the site has and the app has not yet (figures of speech, structure, patterns, what was seen, tours, grammar, asking a question, the Peshitta) opens on the site itself at the same verse, from More.
+A native SwiftUI app over the site's own data. Reading, search, Ask the Bible, links and why they are linked, places and journeys, original words and their studies, themes, tours, the wheel, the Christian writers, every note on a verse and "Your own audio" work with no connection. Other translations are on the site only, which More opens at the same verse.
 
 Tap a verse and the bar is about that verse: Read, Links, Places, Writers, Words, More. Only what the verse has is there. Every screen has one shape: a picture above, a card with large keys under the thumb, the bar below. The levels are the site's (`web/src/depth.ts`) and start at Simple; Study adds Words and journeys, Deep adds Writers. A deeper part asked for by name in More opens for that verse only: the level changes nowhere but at its own switch.
 
@@ -26,11 +26,16 @@ More is a list of what else the verse has: its strongest links in the Bible as w
   - The pages and what they lead to are the cases of `VerseStep` (`VerseSheet.swift`), so that Back is always at the foot, above the bar, a swipe from the edge goes back too, and a verse opened from a page leads back to that page. Add a case for a new page rather than a link with a page inside it.
   - A page that is gone back to is as it was left (`LeftPages.swift`): its scroll view has `keepsPlace()`, and what the reader opens or picks on it is `@Stays` rather than `@State`.
   - What people wrote about the Bible stays behind the commentary notice: a note's own page shows the site's closed words (`AfterNotice`), with the key to the notice at its foot by the thumb (`noteFoot`).
-  - `PageNotes` holds what the page itself shows of them: the Layers mark on a verse, and under a chapter's title when it happened and whether it is an alphabet poem or partly in Aramaic.
+  - `PageNotes` holds what the page itself shows of them: the Layers mark on a verse, and under a chapter's title when it happened and whether it is an alphabet poem or partly in Aramaic, and at Deep its choice of words. More than one such line is folded behind one, which opens `ChapterNotesPage`.
+  - The notes of Deep (figures, structure, patterns, what was seen, word choice, the Syriac) share `DeepPage`, `DeepParts` and `DeepSky`.
+- `BibleAtlas/Words`: a word's whole study (`WordStudyPage`, reached from Words and from any note that names a word), why two verses are linked and the chains of links between two (`LinkPages`, `RoadPages`, from the card on Links, from Study on). `WordStudy`, `SharedWords` and `Roads` hold what they say, without a screen; `Roads` is the site's own engine (`atlas-core`) in Swift.
 - `BibleAtlas/Search`: the site's search (`web/src/data/search.ts`, `fold.ts`) in Swift, tested against it.
+- `BibleAtlas/Ask`: Ask the Bible (`web/src/ui/ask`) in Swift. Search shows what a question opens; a verse's own line is `AskNote`; `AskNaves` names the Nave's subjects of a verse, headings only. `AskTables.swift` is made from the site's word lists: after they change, run `node ios/scripts/ask-tables.mjs`.
+- `BibleAtlas/Around`: what is not about one verse, all reached from Explore in the "..." menu: the guided tours, the most connected verses and the wheel of books.
+- `BibleAtlas/Guide`: "Show me around". When the app gains a feature, add a stop in `GuideStops.swift`. Its picture is the app itself, made smaller, behind the same commentary notice.
 - `BibleAtlas/Audio`: "Your own audio". `AudioShelf` is where a voice for everyone would plug in; none is included.
 
-`scripts/copy-data.sh` puts the data in the app. The writers' notes, the study notes, customs, dictionaries and layers are thousands of small files: `scripts/pack.sh` joins them into pressed packs there (the writers' 113 MB down to 32), which takes a few seconds the first time.
+`scripts/copy-data.sh` puts the data in the app. The writers' notes, the study notes, customs, dictionaries, layers and word studies are thousands of small files: `scripts/pack.sh` joins them into pressed packs there (the writers' 113 MB down to 32), which takes a few seconds the first time. How Ask tells one question from another (`meaning.json`, `model.bin`) is made by the site's own prebuild, or by `scripts/ask-meaning.mjs` where that has not run, which needs Node and about 40 seconds the first time.
 
 These tests hold the app to the site's own code on every verse or chapter, by a file of fixtures each. When the data or the part of the site named here changes, make the file again: `node ios/scripts/<name>-fixtures.mjs <a TypeScript 5 package folder>` (search needs no TypeScript, but cargo).
 
@@ -42,11 +47,15 @@ These tests hold the app to the site's own code on every verse or chapter, by a 
 | `notes-words` | `NotesWordsTests` | the extras for Aramaic, wordplay, two readings and people |
 | `layers` | `LayersTests` | `web/src/ui/Layers.tsx`, "Often asked", "Hard passages" |
 | `study` | `StudyTests` | the extras for study notes, customs and the old dictionaries, `web/src/ui/Dictionary.tsx` |
+| `word-study` | `WordStudyTests` | `web/src/ui/WordStudy.tsx`, `WordWorld.tsx`, `WordSky.tsx`, `WhyLinked.tsx`, `Roads.tsx`, and the engine's wasm from `make wasm` |
+| `ask` | `AskTests` | `web/src/ui/ask`; it also takes the folder of `meaning.json` and `model.bin` |
+| `around` | `AroundTests` | `web/src/data/tours.ts`, `web/src/ui/Explore.tsx`, `Wheel.tsx`, `WheelCards.tsx` |
+| `deep` | `DeepTests` | the extras for figures, structure, patterns, what was seen, grammar and the Peshitta |
 | `when` | `WhenTests` | `web/src/ui/ChapterWhen.tsx`, `web/src/data/eras.ts` |
 
 Those tests hold the words. `NotePagesTests` puts the pages of the same fixtures on the screen and holds them to showing those words at each level, nothing of a deeper one, and no commentary before the notice; a new page of commentary needs a verse to be tried on there.
 
-To open a debug build at a verse: launch it with `-debugVerse 26136 -debugTab links -depth deep` (a verse is its number from 0 for Genesis 1:1), and `-placesStop 9` for a stop of its journey.
+To open a debug build at a verse: launch it with `-debugVerse 26136 -debugTab links -depth deep` (a verse is its number from 0 for Genesis 1:1), and `-placesStop 9` for a stop of its journey. `-debugAround tour`, `wheel`, `hubs`, `explore` or `guide` opens one of those, with `-debugTour psalm-22 -debugStep 3`, `-debugBook 22` or `-debugStop links`.
 
 New Swift files are picked up by themselves: the project uses folders that stay in step with the disk.
 

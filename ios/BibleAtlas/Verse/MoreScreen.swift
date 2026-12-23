@@ -87,6 +87,7 @@ struct MoreScreen: View {
                 .padding(.top, g == .bible ? -12 : 0)
             }
             if !m.themes.isEmpty { ThemeKeys(themes: m.themes).padding(.leading, 4) }
+            if app.depth >= .study, let naves = m.naves { NavesKeys(row: naves, depth: app.depth) }
             ForEach(steps.filter { $0.depth <= unfolded ?? .simple }, id: \.depth) { s in
                 VStack(alignment: .leading, spacing: 0) {
                     Button { unfold(steps.last { $0.depth < s.depth }?.depth) } label: {
@@ -99,6 +100,7 @@ struct MoreScreen: View {
                     .buttonStyle(RowStyle(inset: 0))
                     .accessibilityHint("Folds it again")
                     card(s.rows, tab: s.tab, m.counts)
+                    if s.depth == .study, let naves = m.naves { NavesKeys(row: naves, depth: s.depth).padding(.top, 12) }
                 }
             }
             if let next = steps.first(where: { $0.depth > unfolded ?? .simple }) { deeper(next) }

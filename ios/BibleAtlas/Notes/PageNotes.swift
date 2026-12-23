@@ -14,13 +14,24 @@ final class PageNotes {
     /// The chapters that are an alphabet poem, or partly in Aramaic: the note, and its line.
     @ObservationIgnored private(set) var lines: [Place: (note: String, line: String)] = [:]
 
+    /// Where the thoughts of a chapter are outlined, at Deep.
+    @ObservationIgnored private var grammar: GrammarIndex?
+
+    /// The notes on a chapter's words at this level, each with its line.
+    func notes(on p: Place, depth: Depth, in a: Atlas) -> [(note: String, line: String)] {
+        let outline = depth >= .deep ? grammar.flatMap { GrammarNote.line(p, $0, a) } : nil
+        return [lines[p], outline.map { (GrammarNote().id, $0) }].compactMap { $0 }
+    }
+
     func load(_ atlas: Atlas) async {
         guard !isReady else { return }
         async let eras = try? Eras.load()
         async let layers = LayersNote.index()
         async let aramaic = AramaicNote.data.get(atlas)
         async let poems = WordplayNote.poems.get(atlas)
+        async let outlines = GrammarNote.index.get(atlas)
         let (_, l, a, p) = await (eras, layers, aramaic, poems)
+        grammar = await outlines
         marks = l?.marks ?? []
         lines = (a?.chapters ?? [:]).mapValues { (AramaicNote().id, $0.line) }
         for (place, poem) in p?.poems ?? [:] { lines[place] = (WordplayNote().id, poem.line) }
@@ -28,7 +39,8 @@ final class PageNotes {
     }
 }
 
-/// The lines under a chapter's title, two at most.
+/// The lines under a chapter's title, two at most: when there is more than one note on
+/// its words, one line opens them all.
 struct ChapterLines: View {
     let place: Place
     @Environment(AppModel.self) private var app
@@ -36,8 +48,11 @@ struct ChapterLines: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             WhenRow(place: place)
-            if let l = PageNotes.shared.lines[place] {
-                ChapterLine(line: l.line, hint: "More about how this chapter is written") { app.open(chapterNote: l.note, on: place) }
+            let notes = PageNotes.shared.notes(on: place, depth: app.depth, in: app.atlas)
+            if let l = notes.first {
+                ChapterLine(line: notes.count == 1 ? l.line : "\(notes.count) notes on this chapter’s words", hint: "More about how this chapter is written") {
+                    app.open(chapterNote: notes.count == 1 ? l.note : ChapterNotesPage.id, on: place)
+                }
             }
         }
         .padding(.top, -12)
@@ -67,6 +82,21 @@ struct ChapterLine: View {
         .buttonStyle(RowStyle())
         .accessibilityLabel(line)
         .accessibilityHint(hint)
+    }
+}
+
+/// The notes on a chapter's words, when there is more than one.
+struct ChapterNotesPage: View {
+    static let id = "chapter"
+    let place: Place
+    @Environment(AppModel.self) private var app
+
+    var body: some View {
+        NotePage(verse: app.atlas.verses(in: place).lowerBound, title: "This chapter’s words", chapter: place) {
+            ForEach(PageNotes.shared.notes(on: place, depth: app.depth, in: app.atlas), id: \.note) { n in
+                NavigationLink(value: VerseStep.chapter(n.note, place)) { NoteLinkRow(name: n.line) }.buttonStyle(.plain)
+            }
+        }
     }
 }
 
