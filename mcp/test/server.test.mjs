@@ -197,7 +197,7 @@ test('places: how sure the site is, and never the site\'s own talk of its map', 
 });
 
 test('journeys and tours: the list, and one of them in order', async () => {
-  assert.match(await ok('journeys'), /Paul’s voyage to Rome \(13 stops\)[\s\S]*The Shepherd \(8 verses\)/);
+  assert.match(await ok('journeys'), /Paul’s voyage to Rome \(13 stops\)[\s\S]*The Shepherd \(34 verses\)/);
   assert.match(await ok('journeys', { name: 'Rome' }), /\n1\. Jerusalem, .*\n {3}Acts 23:11[\s\S]*\n13\. Rome, /);
   assert.match(await refused('journeys', { name: 'Paul' }), /Several match/);
 });

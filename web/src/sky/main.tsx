@@ -17,7 +17,7 @@ import { GENRE, rgb } from '../ui/colors';
 import { type Stars, buildStars } from './layout';
 import { KINDS, KIND_COLOR, KIND_LABEL, KIND_PLURAL, type Kind, type Noun, type Nouns, type Step, type Tie, closeness, findPath, loadNouns, placeNouns, sharedVerses, tiesOf } from './nouns';
 import { type Camera, type Points, SkyRenderer, project, viewProjection } from './render';
-import { type Stories, THREADS, type ThreadId, type Tour, loadStories } from './stories';
+import { STORY_KINDS, type Stories, type StoryKind, THREADS, type ThreadId, type Tour, loadStories } from './stories';
 import './sky.css';
 
 // A node is a verse (0 .. n-1) or a name (n + its index in nouns.list).
@@ -263,12 +263,15 @@ function Sky({ w }: { w: World }) {
   const [query2, setQuery2] = useState('');
   const [connecting, setConnecting] = useState(false);
   const [miss, setMiss] = useState(false);
+  /** The one panel open at the right, if any: closed until asked for, so the sky stays clear. */
+  const [panel, setPanel] = useState<'stories' | 'show' | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const path = useMemo(() => (focus.kind === 'path' ? findPath(a, nouns, focus.from, focus.to) : null), [a, nouns, focus]);
 
   const tour = focus.kind === 'tour' ? w.stories.tours.find((t) => t.id === focus.id)! : null;
   const at = focus.kind === 'tour' ? focus.at : 0;
+  const carded = focus.kind !== 'none' && focus.kind !== 'group';
 
   // What is lit, which lines are drawn and which names are written.
   const view = useMemo(() => {
@@ -393,7 +396,6 @@ function Sky({ w }: { w: World }) {
 
   // Fly toward what was chosen.
   useEffect(() => {
-    const carded = focus.kind !== 'none' && focus.kind !== 'group';
     const phone = innerWidth < 640;
     // The card is at the bottom on a phone and on the left elsewhere.
     shiftGoal.current = !carded ? [0, 0] : phone ? [0, 0.5] : [Math.min(0.22, 320 / innerWidth), 0];
@@ -657,6 +659,7 @@ function Sky({ w }: { w: World }) {
       dragging = false;
       if (moved < 6) {
         const v = pick(e.clientX, e.clientY, e.pointerType === 'touch' ? 26 : 14);
+        setPanel(null);
         setFocus(v === null ? { kind: 'none' } : { kind: 'node', node: v });
       }
     };
@@ -774,7 +777,7 @@ function Sky({ w }: { w: World }) {
   const goTo = (to: number) => {
     if (tour && to >= 0 && to < tour.steps.length) setFocus({ kind: 'tour', id: tour.id, at: to });
   };
-  closeRef.current = () => focus.kind !== 'none' && reset();
+  closeRef.current = () => (panel ? setPanel(null) : focus.kind !== 'none' && reset());
   stepRef.current = tour ? (by) => goTo(at + by) : null;
 
   // Thousands of names: made once, so choosing a light does not walk them again.
@@ -827,9 +830,9 @@ function Sky({ w }: { w: World }) {
           ← Bible Atlas
         </a>
         <h1>Every verse a star</h1>
-        <p class="sk-sub">
+        {focus.kind === 'none' && <p class="sk-sub">
           {a.n.toLocaleString()} verses, each drawn toward the verses it is linked to, with {nouns.list.length.toLocaleString()} people, places, themes, events and words shining among them. Everything here is connected.
-        </p>
+        </p>}
         <form class="sk-search" onSubmit={search} role="search">
           <input
             value={query}
@@ -878,44 +881,59 @@ function Sky({ w }: { w: World }) {
         {miss && <p class="sk-miss">Try a reference like Isaiah 53:5, or a name from the list.</p>}
       </header>
 
-      <nav class={`sk-groups${focus.kind === 'none' || focus.kind === 'group' ? '' : ' sk-under-card'}`} aria-label="What the sky shows">
-        <p class="sk-gh">Fly through a story</p>
-        {w.stories.tours.map((t) => (
-          <button key={t.id} class={tour === t ? 'on' : ''} onClick={() => setFocus({ kind: 'tour', id: t.id, at: 0 })}>
-            <i style={{ background: '#ffd27a' }} />
-            {t.title}
+      <div class={`sk-tools${carded ? ' sk-under-card' : ''}`}>
+        <button class="sk-tool sk-stories" aria-expanded={panel === 'stories'} onClick={() => setPanel(panel === 'stories' ? null : 'stories')}>
+          Stories
+        </button>
+        <button class="sk-tool" aria-expanded={panel === 'show'} onClick={() => setPanel(panel === 'show' ? null : 'show')}>
+          Show
+        </button>
+      </div>
+      {panel === 'stories' && (
+        <StoriesPanel
+          w={w}
+          tour={tour}
+          thread={focus.kind === 'thread' ? focus.id : null}
+          onTour={(t) => {
+            setPanel(null);
+            setFocus({ kind: 'tour', id: t.id, at: 0 });
+          }}
+          onThread={(id) => {
+            setPanel(null);
+            setFocus({ kind: 'thread', id });
+          }}
+          onClose={() => setPanel(null)}
+        />
+      )}
+      {panel === 'show' && (
+        <section class="sk-panel sk-panel-show" aria-label="What the sky shows">
+          <button class="sk-x" aria-label="Close" onClick={() => setPanel(null)}>
+            ×
           </button>
-        ))}
-        <p class="sk-gh">Light a thread</p>
-        {(Object.keys(THREADS) as ThreadId[]).map((id) => {
-          if (!w.stories.threads[id].length) return null;
-          const on = focus.kind === 'thread' && focus.id === id;
-          return (
-            <button key={id} class={on ? 'on' : ''} aria-pressed={on} onClick={() => (on ? reset() : setFocus({ kind: 'thread', id }))}>
-              <i style={{ background: THREADS[id].color }} />
-              {THREADS[id].title}
-            </button>
-          );
-        })}
-        <p class="sk-gh">Show</p>
-        {(['verse', ...KINDS] as const).map((k) => (
-          <label key={k} class="sk-show">
-            <input type="checkbox" checked={show[k]} onChange={() => setShow({ ...show, [k]: !show[k] })} />
-            <i class={k === 'verse' ? 'sk-dot' : 'sk-dot sk-ring'} style={{ color: k === 'verse' ? '#e9e3d3' : KIND_COLOR[k] }} />
-            {k === 'verse' ? 'Verses' : KIND_PLURAL[k]}
-          </label>
-        ))}
-        <p class="sk-gh">Light a part of the Bible</p>
-        {Object.entries(GENRE).map(([id, g]) => {
-          const on = focus.kind === 'group' && focus.genre === id;
-          return (
-            <button key={id} class={on ? 'on' : ''} aria-pressed={on} onClick={() => setFocus(on ? { kind: 'none' } : { kind: 'group', genre: id })}>
-              <i style={{ background: g.color }} />
-              {g.label}
-            </button>
-          );
-        })}
-      </nav>
+          <p class="sk-gh">Show</p>
+          <div class="sk-kinds">
+            {(['verse', ...KINDS] as const).map((k) => (
+              <label key={k} class="sk-show">
+                <input type="checkbox" checked={show[k]} onChange={() => setShow({ ...show, [k]: !show[k] })} />
+                <i class={k === 'verse' ? 'sk-dot' : 'sk-dot sk-ring'} style={{ color: k === 'verse' ? '#e9e3d3' : KIND_COLOR[k] }} />
+                {k === 'verse' ? 'Verses' : KIND_PLURAL[k]}
+              </label>
+            ))}
+          </div>
+          <p class="sk-gh">Light a part of the Bible</p>
+          <div class="sk-list">
+            {Object.entries(GENRE).map(([id, g]) => {
+              const on = focus.kind === 'group' && focus.genre === id;
+              return (
+                <button key={id} class={on ? 'on' : ''} aria-pressed={on} onClick={() => setFocus(on ? { kind: 'none' } : { kind: 'group', genre: id })}>
+                  <i style={{ background: g.color }} />
+                  {g.label}
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       <div class="sk-zoom">
         <button aria-label="Come closer" onClick={() => zoomRef.current(0.75)}>
@@ -929,12 +947,12 @@ function Sky({ w }: { w: World }) {
         </button>
       </div>
 
-      {focus.kind === 'none' && <p class="sk-hint">Drag to turn. Scroll or pinch to come closer. Tap a light to open it.<span class="sk-keys"> The arrow keys fly.</span></p>}
+      {focus.kind === 'none' && !panel && <p class="sk-hint">Drag to turn. Scroll or pinch to come closer. Tap a light to open it.<span class="sk-keys"> The arrow keys fly.</span></p>}
 
       {focus.kind === 'node' && focus.node < a.n && <VerseCard w={w} v={focus.node} onPick={choose} onConnect={startConnect} onClose={reset} />}
       {focus.kind === 'node' && focus.node >= a.n && <NounCard w={w} node={focus.node} onPick={choose} onFollow={(t) => setFocus({ kind: 'tour', id: t.id, at: 0 })} onConnect={startConnect} onClose={reset} />}
       {focus.kind === 'path' && <PathCard w={w} from={focus.from} to={focus.to} steps={path} onPick={choose} onClose={reset} />}
-      {tour && <TourCard w={w} tour={tour} at={at} onGo={goTo} onPick={choose} onClose={reset} />}
+      {tour && <TourCard w={w} tour={tour} at={at} onGo={goTo} onPick={choose} onMore={() => setPanel('stories')} onClose={reset} />}
       {focus.kind === 'thread' && <ThreadCard w={w} id={focus.id} onPick={choose} onClose={reset} />}
       {focus.kind === 'group' && (
         <div class="sk-card sk-group-card">
@@ -1082,9 +1100,48 @@ function ThreadCard({ w, id, onPick, onClose }: { w: World; id: ThreadId; onPick
   );
 }
 
+/** Every story to fly through, a kind at a time so the list stays short. */
+function StoriesPanel({ w, tour, thread, onTour, onThread, onClose }: { w: World; tour: Tour | null; thread: ThreadId | null; onTour: (t: Tour) => void; onThread: (id: ThreadId) => void; onClose: () => void }) {
+  const [kind, setKind] = useState<StoryKind>(tour?.kind ?? 'theme');
+  const threads = (Object.keys(THREADS) as ThreadId[]).filter((id) => w.stories.threads[id].length);
+  return (
+    <section class="sk-panel" aria-label="Stories to fly through">
+      <button class="sk-x" aria-label="Close" onClick={onClose}>
+        ×
+      </button>
+      <h2>Fly through a story</h2>
+      <div class="sk-tabs" role="group" aria-label="Kinds of story">
+        {(Object.keys(STORY_KINDS) as StoryKind[]).map((k) => (
+          <button key={k} class={k === kind ? 'on' : ''} aria-pressed={k === kind} onClick={() => setKind(k)}>
+            {STORY_KINDS[k]}
+          </button>
+        ))}
+      </div>
+      <div class="sk-list" key={kind}>
+        {w.stories.tours
+          .filter((t) => t.kind === kind)
+          .map((t) => (
+            <button key={t.id} class={t === tour ? 'on' : ''} onClick={() => onTour(t)}>
+              <span>{t.title}</span>
+              <span class="sk-note">{t.steps.length}</span>
+            </button>
+          ))}
+        {kind === 'theme' && threads.length > 0 && <p class="sk-gh">Light them all at once</p>}
+        {kind === 'theme' &&
+          threads.map((id) => (
+            <button key={id} class={id === thread ? 'on' : ''} onClick={() => onThread(id)}>
+              <i style={{ background: THREADS[id].color }} />
+              <span>{THREADS[id].title}</span>
+            </button>
+          ))}
+      </div>
+    </section>
+  );
+}
+
 /** One step of a tour: its verse, and the way on. Playing moves on by itself
  *  once there has been time to read. */
-function TourCard({ w, tour, at, onGo, onPick, onClose }: { w: World; tour: Tour; at: number; onGo: (at: number) => void; onPick: (n: number) => void; onClose: () => void }) {
+function TourCard({ w, tour, at, onGo, onPick, onMore, onClose }: { w: World; tour: Tour; at: number; onGo: (at: number) => void; onPick: (n: number) => void; onMore: () => void; onClose: () => void }) {
   const v = tour.steps[at];
   const text = useVerseText(w.a, v);
   const last = at === tour.steps.length - 1;
@@ -1129,6 +1186,11 @@ function TourCard({ w, tour, at, onGo, onPick, onClose }: { w: World; tour: Tour
         {!last && (
           <button aria-pressed={playing} onClick={() => setPlaying(!playing)}>
             {playing ? 'Pause' : 'Play'}
+          </button>
+        )}
+        {last && (
+          <button onClick={onMore}>
+            More stories
           </button>
         )}
         <button class="sk-link" onClick={() => onPick(v)}>
@@ -1220,7 +1282,7 @@ function NounCard({ w, node, onPick, onFollow, onConnect, onClose }: { w: World;
   const theme = x.kind === 'theme' ? a.themes.find((t) => t.id === x.id) : undefined;
   const [open, setOpen] = useState<number | null>(null);
   useEffect(() => setOpen(null), [node]);
-  const walk = w.stories.tours.find((t) => t.noun === i);
+  const walks = w.stories.tours.filter((t) => t.noun === i);
   const byKind = (k: Kind) => k === 'word' ? closestNouns(nouns, i, ties) : ties.filter((t) => nouns.list[t.noun].kind === k && t.shared > 0).slice(0, 10);
   const href = mapHref(w, node);
   const verses = theme?.keyVerses?.length ? theme.keyVerses : Array.from(x.verses.slice(0, 6));
@@ -1235,11 +1297,11 @@ function NounCard({ w, node, onPick, onFollow, onConnect, onClose }: { w: World;
       <h2>{x.label}</h2>
       {theme?.blurb && <p class="sk-verse sk-blurb">{theme.blurb}</p>}
       {x.kind === 'event' && <StepText w={w} node={x.verses[0]} />}
-      {walk && (
-        <button class="sk-follow" onClick={() => onFollow(walk)}>
-          Follow {walk.title} <span class="sk-note">{walk.steps.length} events</span>
+      {walks.map((t) => (
+        <button key={t.id} class="sk-follow" onClick={() => onFollow(t)}>
+          Follow {t.title} <span class="sk-note">{t.steps.length} {t.names ? 'events' : 'verses'}</span>
         </button>
-      )}
+      ))}
       <p class="sk-meta">
         {x.kind === 'event' ? `Told from ${label(a, x.verses[0])}. ` : ''}
         {x.kind === 'event' ? '' : x.kind === 'theme' ? `${x.verses.length.toLocaleString()} verses use its words.` : `${x.kind === 'word' ? 'Used' : 'Named'} in ${x.verses.length.toLocaleString()} ${x.verses.length === 1 ? 'verse' : 'verses'}.`}{x.kind === 'event' ? 'Gold lines run to what that verse names.' : ' Faint lines run to those verses, gold lines to what it shares them with.'}

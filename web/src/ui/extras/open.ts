@@ -98,6 +98,14 @@ export function closeExtra(how: 'dismiss' | 'navigate' | 'quiet' = 'dismiss'): v
   }
 }
 
+/** Close the open panel for another screen (ui/phone), and say whether the
+ *  history entry its opening added is there to be used by that screen. */
+export function closeForScreen(): boolean {
+  const own = pushed !== null && peeks.peek().length === 0;
+  closeExtra('quiet');
+  return own;
+}
+
 /** url.ts, restoreFromHash: read x= after the verse and chapter are restored. */
 export function extraFromHash(h: URLSearchParams): void {
   pushed = null;

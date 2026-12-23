@@ -93,7 +93,8 @@ body.sk-body {
 /* Cards and controls over the sky. */
 .sk-head,
 .sk-card,
-.sk-groups,
+.sk-panel,
+.sk-tool,
 .sk-zoom,
 .sk-tip {
   position: absolute;
@@ -171,34 +172,83 @@ input:focus-visible {
   color: var(--sk-muted);
 }
 
-.sk-groups {
+/* The right side holds two buttons, and one panel only when asked for. */
+.sk-tools {
+  position: absolute;
   top: 16px;
   right: 16px;
   display: flex;
+  gap: 8px;
+}
+.sk-tool {
+  position: static;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+.sk-tool[aria-expanded='true'] {
+  border-color: var(--sk-gold);
+}
+.sk-panel {
+  top: 64px;
+  right: 16px;
+  width: min(320px, calc(100vw - 32px));
+  max-height: calc(100vh - 264px);
+  display: flex;
   flex-direction: column;
-  gap: 2px;
-  padding: 8px;
-  max-height: calc(100vh - 220px);
+  padding: 14px 12px 10px;
+}
+.sk-panel h2 {
+  margin: 0 36px 10px 4px;
+  font-family: 'Literata', Georgia, serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+.sk-panel-show {
+  width: 236px;
+}
+.sk-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+.sk-tabs button {
+  flex: 1;
+  padding: 5px 4px;
+  font-size: 13px;
+  white-space: nowrap;
+  color: var(--sk-muted);
+}
+.sk-tabs button.on {
+  color: var(--sk-ink);
+  border-color: var(--sk-gold);
+}
+.sk-list {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
   overflow-y: auto;
   scrollbar-width: thin;
 }
-.sk-groups button {
+.sk-list button {
   display: flex;
-  align-items: center;
+  flex: none;
+  align-items: baseline;
   gap: 8px;
   border: 0;
   background: none;
-  padding: 4px 8px;
-  font-size: 13px;
+  padding: 6px 8px;
+  font-size: 14px;
+  line-height: 1.35;
   text-align: left;
-  color: var(--sk-muted);
 }
-.sk-groups button:hover,
-.sk-groups button.on {
-  color: var(--sk-ink);
+.sk-list button .sk-note {
+  margin-left: auto;
+}
+.sk-list button:hover,
+.sk-list button.on {
   background: var(--sk-button);
 }
-.sk-groups i {
+.sk-list i {
   width: 9px;
   height: 9px;
   border-radius: 50%;
@@ -340,18 +390,31 @@ input:focus-visible {
   .sk-sub {
     display: none;
   }
-  .sk-groups {
+  .sk-tools {
     top: auto;
-    right: 8px;
     left: 8px;
+    right: 8px;
     bottom: 42px;
-    flex-direction: row;
-    overflow-x: auto;
-    padding: 4px;
-    scrollbar-width: none;
   }
-  .sk-groups button {
-    white-space: nowrap;
+  .sk-tool {
+    flex: 1;
+    padding: 10px 14px;
+  }
+  .sk-panel,
+  .sk-panel-show {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: 94px;
+    width: auto;
+    max-height: 56vh;
+    z-index: 3;
+  }
+  .sk-list button {
+    padding: 9px 8px;
+  }
+  .sk-panel ~ .sk-zoom {
+    display: none;
   }
   .sk-zoom {
     right: 8px;
@@ -359,7 +422,7 @@ input:focus-visible {
     top: 196px;
   }
   .sk-hint {
-    bottom: 84px;
+    bottom: 98px;
     white-space: normal;
     width: 90vw;
     text-align: center;
@@ -554,20 +617,6 @@ input:focus-visible {
 .sk-pairs .sk-link {
   padding: 0;
 }
-.sk-groups > * {
-  flex: none;
-}
-@media (max-width: 640px) {
-  .sk-groups {
-    max-height: none;
-    overflow-y: hidden;
-  }
-  .sk-gh {
-    align-self: center;
-    white-space: nowrap;
-    margin: 0 4px 0 10px;
-  }
-}
 @media (max-width: 640px), (hover: none) {
   .sk-keys {
     display: none;
@@ -581,7 +630,7 @@ input:focus-visible {
 
 /* The sky's pale colours, deep enough to read on the light cards. */
 :root[data-theme='light'] .sk-dot,
-:root[data-theme='light'] .sk-groups i {
+:root[data-theme='light'] .sk-list i {
   filter: brightness(0.72) saturate(1.5);
 }
 :root[data-theme='light'] .sk-kind {
@@ -589,7 +638,7 @@ input:focus-visible {
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) .sk-dot,
-  :root:not([data-theme]) .sk-groups i {
+  :root:not([data-theme]) .sk-list i {
     filter: brightness(0.72) saturate(1.5);
   }
   :root:not([data-theme]) .sk-kind {

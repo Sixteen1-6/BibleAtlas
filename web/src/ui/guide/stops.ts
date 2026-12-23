@@ -37,12 +37,10 @@ export interface Part {
 const extra = (id: string) => ['.xt-panel', `.reader .xt-verse [data-x="${id}"]`, '.reader .verse.sel'];
 
 export function buildParts(): Part[] {
-  const phone = S.phoneLayout();
   const tap = S.TAP;
   const base = import.meta.env.BASE_URL;
   /** On smaller screens some settings sit in the "..." menu. */
   const inMenu = typeof matchMedia === 'function' && matchMedia('(max-width: 1279px)').matches;
-  const panel = phone ? 'the Explore side' : 'the panel beside the text';
 
   const parts: Part[] = [
     {
@@ -65,7 +63,7 @@ export function buildParts(): Part[] {
         {
           id: 'links',
           title: 'What a verse is linked to',
-          body: `${phone ? 'Explore, at the foot of the screen, lists' : 'This panel lists'} the passages the verse is linked to, strongest first. ${tap} one to go there.`,
+          body: `This panel lists the passages the verse is linked to, strongest first. ${tap} one to go there.`,
           scene: { pane: 'study' },
           light: ['.study'],
         },
@@ -126,7 +124,7 @@ export function buildParts(): Part[] {
     {
       id: 'reading',
       name: 'Reading',
-      about: 'Chapters, translations, when a chapter happened',
+      about: 'Chapters, translations, learning by heart, your own notes and highlights',
       stops: [
         {
           id: 'chapter',
@@ -147,6 +145,27 @@ export function buildParts(): Part[] {
           body: 'At the end of a chapter, a line says when its events took place and when it was written, with the sources behind each date.',
           scene: { verse: 'Exod.14.21' },
           light: ['.reader .tp-when', '.reader .copyright'],
+        },
+        {
+          id: 'memorize',
+          title: 'Learn a verse by heart',
+          body: `${tap} Memorize under an open verse and read it out loud. A few words are hidden, then more, until you can say it all. The verse comes back the next day, a few days later, a week later, then once a month.`,
+          scene: { verse: 'John.3.16' },
+          light: ['.reader [data-mine="memorize"]', '.reader .verse.sel'],
+        },
+        {
+          id: 'own-notes',
+          title: 'Write your own notes',
+          body: `${tap} Add a note to write down what you see in a verse. A small pencil then marks it in the text. ${inMenu ? 'The “...” menu' : 'A pencil at the top'} lists your notes and the verses you are memorizing. They are kept only in this browser.`,
+          scene: { verse: 'John.3.16' },
+          light: ['.reader [data-mine="note"]', '.reader .verse.sel'],
+        },
+        {
+          id: 'highlight',
+          title: 'Highlight in any color',
+          body: `${tap} Highlight and pick a color, or mix one of your own. ${tap} the same color again to take it away. Your highlights are listed beside your notes.`,
+          scene: { verse: 'John.3.16' },
+          light: ['.reader [data-mine="highlight"]', '.reader .verse.sel'],
         },
         {
           id: 'translation',
@@ -242,7 +261,7 @@ export function buildParts(): Part[] {
         {
           id: 'tour',
           title: 'Take a guided tour',
-          body: 'A guided tour is a short walk through chosen verses. This bar moves you along. Tours start from the welcome card, or from a verse that is on one.',
+          body: 'A guided tour is a walk through chosen verses. This bar moves you along. Tours start from the welcome card, or from a verse that is on one.',
           scene: { tour: true },
           light: ['.reader .tourbar', '.reader'],
         },
@@ -463,18 +482,13 @@ export function buildParts(): Part[] {
           scene: { depth: 'deep', verse: 'Isa.53.5', pane: 'study' },
           light: ['.study .btn.more', '.study .refrow', '.study'],
         },
-        // Phones have no room for this switch.
-        ...(phone
-          ? []
-          : ([
-              {
-                id: 'colors',
-                title: 'Change what the colors mean',
-                body: 'Color the arcs by where they start, by how far they reach, or by the kind of book.',
-                scene: { depth: 'deep' },
-                light: ['.map .colors', '.map'],
-              },
-            ] satisfies Stop[])),
+        {
+          id: 'colors',
+          title: 'Change what the colors mean',
+          body: 'Color the arcs by where they start, by how far they reach, or by the kind of book.',
+          scene: { depth: 'deep' },
+          light: ['.map .colors', '.map'],
+        },
         {
           id: 'sources',
           title: 'Where everything comes from',
@@ -498,7 +512,7 @@ export function buildParts(): Part[] {
         {
           id: 'panelnav',
           title: 'Back, Forward and Full page',
-          body: `${panel.charAt(0).toUpperCase()}${panel.slice(1)} remembers where you have been. Back and Forward retrace your steps, and Full page gives it the whole screen.`,
+          body: `The panel beside the text remembers where you have been. Back and Forward retrace your steps, and Full page gives it the whole screen.`,
           scene: { pane: 'study' },
           light: ['.study .panelnav'],
         },
@@ -549,5 +563,72 @@ export function buildParts(): Part[] {
       title: 'Keys, if you like them',
       body: '/ opens search. J and K step through the verses. With the map in focus, the arrow keys move along it, + and - zoom, and 0 shows the whole Bible. Escape clears the map.',
     });
-  return parts;
+  return S.phone.peek() ? parts.map((p) => ({ ...p, stops: p.stops.flatMap(onPhone) })) : parts;
+}
+
+/** What a stop says and lights on a phone, where the page is laid out like the
+ *  app (ui/phone), when that differs. null: a phone has no such thing. */
+const ON_PHONE: Record<string, Partial<Stop> | null> = {
+  map: {
+    body: 'The books run down the screen, from Genesis at the top to Revelation at the bottom. Each arc joins two linked passages, and an open verse’s own links stand out.',
+    scene: { pane: 'study' },
+    light: ['.ph-map'],
+  },
+  verse: {
+    body: 'Tap a verse in the text to open it. What there is to see shows under it, and the bar at the foot of the screen becomes the verse’s own.',
+  },
+  links: {
+    body: 'Slide your thumb on this round button, or down the map, and the links light one by one. The card shows each verse and takes you there. List shows them all, strongest first.',
+    scene: { pane: 'study' },
+    light: ['.ph-pad', '.ph-card'],
+  },
+  enough: { body: 'You can begin reading now, or keep going to see everything else the app can do. Either way, “Show me around” in this menu brings you back here whenever you like.' },
+  arcs: {
+    title: 'One link at a time',
+    body: 'The brightest arc is the link on this card. The arrows go to the next one or the one before, and the wide button opens it in the text, with a way back.',
+    scene: { verse: 'John.3.14', pane: 'study' },
+    light: ['.ph-card'],
+  },
+  kinds: { scene: { verse: 'Isa.7.14', pane: 'study' }, light: ['.ph-map'] },
+  zoom: {
+    body: 'Pinch the map to come closer. Here it is close on one stretch of the Bible. A button at the top goes back to the whole Bible.',
+    scene: { zoom: 14, pane: 'study' },
+    light: ['.ph-map'],
+  },
+  hide: null,
+  chapter: {
+    body: 'Tap the chapter’s name to choose any book and chapter. To turn the page, swipe left or right, or use the arrows in the bar when no verse is open. Poetry is set out in its own lines, as the translators laid it out.',
+    light: ['.ph-title'],
+  },
+  marks: {
+    title: 'The small mark after a verse',
+    body: '“Layers” means there are notes on what the passage means, which you will meet in the next part. The bar below says how many links and writers the verse has.',
+    scene: { verse: 'John.3.14' },
+  },
+  layers: { scene: { verse: 'John.3.14', pane: 'study', list: true } },
+  commentary: { scene: { verse: 'John.3.14', pane: 'study', list: true } },
+  themes: {
+    body: 'Themes, in the bar when no verse is open and in the menu at the top, follows one idea through the whole Bible. It starts with the themes in the verse you have open, then offers others to try, and the full list.',
+  },
+  theme: { body: 'Here is the Lamb. The steps take you from verse to verse, and “See it on the map” shows its thread. Each theme follows real Hebrew and Greek words, so you can check every one.' },
+  shared: { scene: { depth: 'study', verse: 'Isa.53.5', pane: 'study', list: true } },
+  wheel: { body: 'Arcs and Wheel, in the menu at the top, are two ways to draw the map. The wheel shows which books speak to each other most. Tap a band or a book to see more.', scene: { depth: 'study', wheel: true, pane: 'study' } },
+  amount: {
+    body: 'This button shows only the strongest links, or lets more in. Chapters you have had open for half a minute glow along the edge of the map. That is kept only in your browser.',
+    scene: { depth: 'study', pane: 'study', press: '.ph-tune[aria-expanded="false"]' },
+    light: ['.ph-tunes .votes', '.ph-map'],
+  },
+  numbers: { scene: { depth: 'deep', verse: 'Isa.53.5', pane: 'study', list: true } },
+  colors: { scene: { depth: 'deep', pane: 'study', press: '.ph-tune[aria-expanded="false"]' }, light: ['.ph-tunes .colors', '.ph-map'] },
+  panelnav: {
+    title: 'Back and Forward',
+    body: 'Lists, themes and words remember where you have been. Back and Forward retrace your steps.',
+    scene: { pane: 'study', list: true },
+  },
+  'theme-light': { light: ['.ph-menu .themebtn'] },
+};
+
+function onPhone(stop: Stop): Stop[] {
+  const other = ON_PHONE[stop.id];
+  return other === null ? [] : [{ ...stop, ...other }];
 }

@@ -22,6 +22,10 @@ import { TourBar } from './TourBar';
 import { READ_AFTER_MS, markRead } from '../data/reading';
 import { OMITTED } from './common';
 import { Listen } from './own-audio';
+import { highlights, notes } from '../data/mine';
+import { DueLine, MineRow, PENCIL } from './mine';
+import { DepthControl } from './Depth';
+import { NextChapter } from './phone/Read';
 
 function wordClass(w: WordRow, hit: boolean, shared: boolean): string {
   let c = 'w';
@@ -179,6 +183,9 @@ export function Reader({ a }: { a: Atlas }) {
     root.current?.scrollTo({ top: 0 });
   };
 
+  // On a phone a second tap closes the verse, and the bar at the foot turns the chapters again.
+  const pick = (v: number) => S.selectVerse(S.phone.peek() && S.selected.peek() === v ? null : v);
+
   const rows = text?.verses ?? [];
   const aramaicRows = isHebrew ? rows.filter((r) => r[1].some((w) => w[5] & FLAG.aramaic)).length : 0; // Daniel 2–7, Ezra 4–7, Jeremiah 10
   const layered = new Set(passages.value.map((p) => p.v));
@@ -220,12 +227,14 @@ export function Reader({ a }: { a: Atlas }) {
   return (
     <div class="reader" ref={root}>
       <TourBar />
+      <DueLine a={a} />
       <Welcome />
       <div class="readhead">
         <h1>
           {chapterName(b)} {chapter}
         </h1>
         <span class="muted">{orig ? `${!isHebrew ? 'Greek' : aramaicRows === 0 ? 'Hebrew' : aramaicRows === rows.length ? 'Aramaic' : 'Hebrew and Aramaic'} with ${sideVerses ? `${tr} and ${partner}` : tr}` : VERSION_LONG[tr]}</span>
+        {S.phone.value && <DepthControl />}
         <div class="nav">
           <Listen book={book} chapter={chapter} />
           <button class="btn" onClick={() => go(-1)} aria-label="Previous chapter" title="Previous chapter. The J and K keys step through the verses.">
@@ -285,6 +294,8 @@ export function Reader({ a }: { a: Atlas }) {
           const english = liveVerses ? liveVerses[String(i + 1)] ?? '' : row[0];
           const words = other ? row[1] : row[1].filter((w) => !(w[5] & FLAG.otherEditions));
           const xc = linkCount(a, v);
+          const own = `${b.osis}.${chapter}.${i + 1}`;
+          const lit = english ? highlights.value[own]?.color : undefined;
           const lang = isHebrew ? 'he' : 'gr';
           const indexOf = (w: WordRow) => row[1].indexOf(w);
           // Pairs follow the BSB, so they are off while another version is shown.
@@ -294,15 +305,17 @@ export function Reader({ a }: { a: Atlas }) {
           const other2 = sideVerses === 'BSB' ? row[0] : sideVerses ? sideVerses[String(i + 1)] ?? '' : null;
           return (
             <div class={`verse${sel.value === v ? ' sel' : ''}`} key={v} data-v={v} data-lv={v}>
-              <div class="en" onClick={() => S.selectVerse(v)}>
-                <button class="num" onClick={() => S.selectVerse(v)} aria-label={`Select verse ${i + 1}`}>
+              <div class="en" onClick={() => pick(v)}>
+                <button class="num" aria-label={`Select verse ${i + 1}`}>
                   {i + 1}
                 </button>
-                {al ? (
-                  <PairedEnglish v={v} text={english} al={al} />
-                ) : !liveVerses && poem ? (
-                  <PoetryLines text={english} lines={poem} />
-                ) : english || <span class="muted">{liveVerses ? `The ${tr} does not include this verse in its main text.` : OMITTED}</span>}
+                <span class={lit && 'mine-lit'} style={lit && { '--hl': lit }}>
+                  {al ? (
+                    <PairedEnglish v={v} text={english} al={al} />
+                  ) : !liveVerses && poem ? (
+                    <PoetryLines text={english} lines={poem} />
+                  ) : english || <span class="muted">{liveVerses ? `The ${tr} does not include this verse in its main text.` : OMITTED}</span>}
+                </span>
                 {(xc > 0 || layered.has(v)) && <span class="xcs">
                 {xc > 0 && (
                   <button
@@ -323,6 +336,7 @@ export function Reader({ a }: { a: Atlas }) {
                     onClick={(e) => {
                       e.stopPropagation();
                       S.selectVerse(v, { openTab: true });
+                      S.linksView.value = 'list';
                       S.mobilePane.value = 'study';
                     }}
                     title="This verse has layers of meaning"
@@ -331,6 +345,19 @@ export function Reader({ a }: { a: Atlas }) {
                   </button>
                 )}
                 </span>}
+                {notes.value[own] && sel.value !== v && (
+                  <button
+                    class="mine-mark"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      S.selectVerse(v);
+                    }}
+                    title="You wrote a note on this verse"
+                    aria-label={`Your note on verse ${i + 1}`}
+                  >
+                    {PENCIL}
+                  </button>
+                )}
               </div>
               {other2 !== null && (
                 <div class="en side" onClick={() => S.selectVerse(v)}>
@@ -367,10 +394,12 @@ export function Reader({ a }: { a: Atlas }) {
               )}
               {sel.value === v && notesWanted && <NetVerseNotes book={book} chapter={chapter} verse={i + 1} />}
               {sel.value === v && <VerseExtras a={a} verse={v} />}
+              {sel.value === v && <MineRow key={`mine${v}`} a={a} v={v} omitted={!row[0]} />}
             </div>
           );
         })}
       </div>
+      {S.phone.value && text && <NextChapter a={a} />}
       <ChapterWhen a={a} book={book} chapter={chapter} ready={!!text} />
       {text && (
         <p class="copyright">

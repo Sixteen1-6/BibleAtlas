@@ -39,13 +39,17 @@ function initial(): Depth {
 
 /** The current level. Remembered per browser. */
 export const depth = signal<Depth>(initial());
-depth.subscribe((v) => {
+depth.subscribe(rememberDepth);
+
+/** Write down the level to open at next time: the current one, unless a
+ *  phone's screen has only borrowed it (ui/phone/state.ts). */
+export function rememberDepth(v: Depth): void {
   try {
     localStorage.setItem('atlas.depth', v);
   } catch {
     // Ignore: the level just won't be remembered.
   }
-});
+}
 
 /** True when the current level is `d` or deeper. Reading it subscribes the caller. */
 export function atLeast(d: Depth): boolean {

@@ -1,15 +1,17 @@
 // Every view is a link: #v=John.3.16&w=G0026&wv=John.3.16&wp=4&t=lamb&p=Gen.3.15~Rev.12.9&road=2&tab=word
 // (wv and wp: the verse and word position a word study was opened from; road:
 // which of the roads between the two ends of p is lit, when it is not the first).
+// On a phone, pane=study, list or read: which screen is open (ui/phone).
 // The Sources shelf: tab=sources&src=easton (a work's card open), and
 // tab=sources&read=easton&term=quails (reading a dictionary, at an entry).
 
 import { effect } from '@preact/signals';
 import { type Atlas, locate, verseIndex } from './data/atlas';
-import { TAB_DEPTH, deepen } from './depth';
+import { type Depth, TAB_DEPTH, atLeast, deepen, depth } from './depth';
 import * as S from './state';
 import { extraFromHash, extraToHash } from './ui/extras/open';
 import { askFromHash, askToHash } from './ui/ask/ask';
+import { borrowed, ownLevel, screen } from './ui/phone/state';
 import { chosenRoad, pickLinkedRoad } from './ui/Roads';
 
 function osis(a: Atlas, v: number): string {
@@ -26,8 +28,17 @@ export function fromOsis(a: Atlas, s: string): number | null {
   return verseIndex(a, book, ch, vs);
 }
 
-export function restoreFromHash(a: Atlas): void {
+/** Returns the reader's own level, which the address may have deepened. */
+export function restoreFromHash(a: Atlas): Depth {
   const h = new URLSearchParams(location.hash.slice(1));
+  const own = ownLevel();
+  // A phone's address with the text open: a word or a theme it still names is under it, and asks for no level.
+  const text = S.phone.peek() && h.get('pane') === 'read';
+  const pane = h.get('pane');
+  if (S.phone.peek()) {
+    S.mobilePane.value = pane === 'study' || pane === 'list' ? 'study' : 'read';
+    S.linksView.value = pane === 'list' ? 'list' : 'map';
+  }
   const v = h.get('v');
   if (v) {
     const i = fromOsis(a, v);
@@ -47,18 +58,18 @@ export function restoreFromHash(a: Atlas): void {
       const wp = Number(h.get('wp'));
       const pos = verse !== undefined && Number.isInteger(wp) && wp >= 0 && h.has('wp') ? wp : undefined;
       S.study.value = { root, verse, pos };
-      deepen('study');
+      if (!text) deepen('study');
     }
-  }
+  } else if (S.phone.peek() && h.get('tab') === 'word') S.study.value = null; // the list of the verse's words
   const t = h.get('t');
   const th = t ? a.themes.find((x) => x.id === t) : undefined;
   if (th) {
     S.theme.value = th.id;
     // A broad word's theme shows from Study on, as it does everywhere else.
-    if (th.level === 'study') deepen('study');
+    if (th.level === 'study' && !text) deepen('study');
   }
   const tab = h.get('tab') as S.Tab | null;
-  if (tab && tab in TAB_DEPTH) {
+  if (tab && tab in TAB_DEPTH && !(text && !atLeast(TAB_DEPTH[tab]))) {
     S.tab.value = tab;
     // A shared link opens as deep as the view it points at; the Sources
     // shelf opens at any level.
@@ -69,6 +80,13 @@ export function restoreFromHash(a: Atlas): void {
   if (h.has('p')) pickLinkedRoad(Number(h.get('road')));
   extraFromHash(h);
   askFromHash(h);
+  borrowForWords(own);
+  return own;
+}
+
+/** On a phone the words borrow their level for as long as they are open. */
+export function borrowForWords(own: Depth): void {
+  if (S.phone.peek() && screen.peek() === 'words' && depth.peek() !== own) borrowed(own, depth.peek());
 }
 
 const SHELF_ID = /^[a-z0-9-]{1,64}$/;
@@ -104,6 +122,11 @@ export function pathFromHash(a: Atlas): [number, number] | null {
   return x !== null && y !== null && x !== undefined && y !== undefined ? [x, y] : null;
 }
 
+/** Whether a link points at a study view, which a phone then opens over the text. */
+export function opensStudy(h: URLSearchParams): boolean {
+  return h.has('t') || h.has('p') || h.has('w') || h.get('tab') === 'sources';
+}
+
 /** Keep the address bar in sync, adding a history entry only for a step (S.step). */
 export function syncHash(a: Atlas): () => void {
   return effect(() => {
@@ -129,6 +152,12 @@ export function syncHash(a: Atlas): () => void {
       if (road > 0) h.set('road', String(road + 1));
     }
     h.set('tab', S.tab.value);
+    // On a phone, the screen open over the text; a link that would open one says when it is the text.
+    if (S.phone.value) {
+      const over = S.mobilePane.value === 'study';
+      if (over) h.set('pane', S.tab.value === 'connections' && S.linksView.value === 'list' ? 'list' : 'study');
+      else if (opensStudy(h)) h.set('pane', 'read');
+    }
     shelfToHash(h);
     extraToHash(h);
     askToHash(h);

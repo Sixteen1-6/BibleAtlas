@@ -28,16 +28,16 @@ export function verseEdges(a: Atlas, v: number, limit = 600): Uint32Array {
 }
 
 /** The color of each kind of link drawn over the selection (echoes are dashed). */
-const KIND_COLOR: Record<LinkKind, string> = { fulfil: KIND.fulfil, quote: KIND.quote, echo: KIND.quote, parallel: KIND.parallel };
+export const KIND_COLOR: Record<LinkKind, string> = { fulfil: KIND.fulfil, quote: KIND.quote, echo: KIND.quote, parallel: KIND.parallel };
 
 /** The gold the lit road is drawn in: its own of the three, as on its card in
  *  Many roads, or the lamp's while no road card is chosen (a link's path). */
-function roadGold(): string {
+export function roadGold(): string {
   const i = chosenRoad();
   return i >= 0 ? ROAD_GOLD[i % ROAD_GOLD.length] : ARC.lamp;
 }
 
-function useSize(ref: { current: HTMLElement | null }): { w: number; h: number } {
+export function useSize(ref: { current: HTMLElement | null }): { w: number; h: number } {
   const [size, setSize] = useState({ w: 0, h: 0 });
   useEffect(() => {
     const el = ref.current;
@@ -50,19 +50,19 @@ function useSize(ref: { current: HTMLElement | null }): { w: number; h: number }
 }
 
 /** How many links to draw, in plain words: the minimum net votes behind each. */
-const LEVELS: [string, number, string][] = [
+export const LEVELS: [string, number, string][] = [
   ['Strongest', 30, 'Only links with 30 or more net votes'],
   ['More', 8, 'Links with 8 or more net votes'],
   ['All', 1, 'Every link with at least one net vote'],
 ];
 
-const COLOR_MODES: [ArcColorMode, string][] = [
+export const COLOR_MODES: [ArcColorMode, string][] = [
   ['spectrum', 'Spectrum'],
   ['reach', 'Reach'],
   ['genre', 'Genre'],
 ];
 
-function Legend({ a, mode }: { a: Atlas; mode: ArcColorMode }) {
+export function Legend({ a, mode }: { a: Atlas; mode: ArcColorMode }) {
   if (mode === 'spectrum') {
     return (
       <span class="legend">

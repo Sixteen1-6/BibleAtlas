@@ -7,6 +7,8 @@ import type { Atlas } from '../data/atlas';
 export const BOOK_GAP = 40;
 /** Baseline position as a fraction of the canvas height from the top. */
 export const BASELINE = 0.8;
+/** The same for the upright map on phones: the Bible runs down the screen, this far from its right edge. */
+export const UPRIGHT_BASELINE = 0.76;
 /** Tallest arc as a fraction of the space above the baseline. */
 export const HEIGHT = 0.95;
 /** Shape exponent: < 1 makes short arcs taller than a semicircle. */
@@ -70,6 +72,20 @@ export function arcPath(x0: number, x1: number, height: number, width: number, s
   for (let i = 1; i <= segments; i++) {
     const t = i / segments;
     d += `L${(x0 + (x1 - x0) * t).toFixed(1)},${(base - h * Math.sin(Math.PI * t)).toFixed(1)}`;
+  }
+  return d;
+}
+
+/** SVG path for an arc on the upright map, between two screen y positions.
+ *  `run` is how far down the screen the whole Bible goes (mirrors the shader). */
+export function uprightArc(y0: number, y1: number, width: number, run: number, segments = 40): string {
+  if (!(width > 0) || !(run > 0)) return '';
+  const line = width * (1 - UPRIGHT_BASELINE);
+  const reach = width * UPRIGHT_BASELINE * HEIGHT * Math.pow(Math.min(1, Math.abs(y1 - y0) / run), SHAPE);
+  let d = `M${line.toFixed(1)},${y0.toFixed(1)}`;
+  for (let i = 1; i <= segments; i++) {
+    const t = i / segments;
+    d += `L${(line + reach * Math.sin(Math.PI * t)).toFixed(1)},${(y0 + (y1 - y0) * t).toFixed(1)}`;
   }
   return d;
 }

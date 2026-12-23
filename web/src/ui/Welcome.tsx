@@ -56,8 +56,17 @@ export function Welcome() {
   return (
     <section class="welcome" aria-label="Getting started">
       <p class="lead">
-        Each arc joins two passages that Bible readers have linked. {S.TAP} any verse, on the map or in the text, to see what it connects to. When you want
-        more, switch from Simple to Study or Deep at the top.
+        {S.phone.value ? (
+          <>
+            Bible readers have linked each verse to others across the Bible. {S.TAP} any verse, then Links at the foot of the screen, to see them all on one map. When you want more,
+            switch from Simple to Study or Deep.
+          </>
+        ) : (
+          <>
+            Each arc joins two passages that Bible readers have linked. {S.TAP} any verse, on the map or in the text, to see what it connects to. When you want
+            more, switch from Simple to Study or Deep at the top.
+          </>
+        )}
       </p>
       <div class="starters">
         {STARTERS.map((s) => (

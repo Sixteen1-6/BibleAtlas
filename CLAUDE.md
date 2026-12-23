@@ -50,6 +50,7 @@ Standing instructions for any Claude session working in this repository. They co
 - **Depth levels.** Every visit starts at Simple and the first screen stays calm; Simple keeps to the verse and its strongest links. A feature picks Simple, Study or Deep and gates itself with `atLeast(...)` or `levelAtLeast(...)`, or an extra declares `level`. Nothing compares level names (`web/src/depth.ts`).
 - **Extras** (`web/src/ui/extras/README.md`): one quiet line, only where it applies; never an empty state or "0 results"; no jargon on the line ("pericope", "LXX", "Strong's", "lemma"); lines under about 70 characters; anything uncertain labelled with `<Unsure>`; nothing loaded from other sites at run time; only the app's colour variables.
 - **Shared code**, written for extras built in parallel: no new crates; never run `cargo fmt` on shared files; at most five one-line insertions per extra in `main.rs`, `build.rs`, `verify.rs`, `sources.json` and `NOTICE.md`; no change to the spine files. Whether these limits still bind outside parallel extra work is an open founder decision.
+- **Phones have a layout of their own** (`web/src/ui/phone/`), like the iPhone app, on screens up to 900 pixels wide. The wide layout and the phone's share their panels and controls, so check a change in both.
 - **Heavy data loads late.** Heavy Ask data loads on the first question, never in the first download, and a first visit loads nothing extra.
 
 ## Checks that gate a change

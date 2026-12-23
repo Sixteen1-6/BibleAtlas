@@ -14,14 +14,15 @@ import { WhyLinked } from './WhyLinked';
 
 const STARTERS = ['Isaiah 53:5', 'John 3:14', 'Genesis 22:8', 'Psalm 22:1', 'John 3:16', 'Micah 5:2'];
 
-interface Link {
+export interface Link {
   v: number;
   span: number;
   votes: number;
   dir: 'out' | 'in' | 'both';
 }
 
-function links(a: Atlas, v: number): Link[] {
+/** Every passage a verse is linked to, once each, strongest first. */
+export function links(a: Atlas, v: number): Link[] {
   const by = new Map<number, Link>();
   for (let e = a.xOff[v]; e < a.xOff[v + 1]; e++) {
     by.set(a.xDst[e], { v: a.xDst[e], span: a.xSpan[e], votes: a.xVotes[e], dir: 'out' });
