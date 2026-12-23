@@ -58,7 +58,15 @@ struct SettingsScreen: View {
             .background { SwipesBack() }
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                Button { dismiss() } label: { Text("Done").frame(maxWidth: .infinity) }
+                    .buttonStyle(BigKey())
+                    .frame(maxWidth: 640)
+                    .padding(.horizontal, 20)
+                    .padding(.vertical, 8)
+                    .frame(maxWidth: .infinity)
+                    .background { Color("Page").ignoresSafeArea() }
+            }
         }
         .presentationDetents([.medium, .large])
         // A drag moves the page; the handle makes it taller.

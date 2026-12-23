@@ -22,11 +22,13 @@ struct RootView: View {
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 0) {
-                if !covered { if let home = app.around.home { HomeKey(home: home) } else if let last = app.trail.last { BackKey(to: last) } }
+                if !covered {
+                    if let back = app.back, app.around.home == nil || back.isAway == true { BackKey(to: back) } else if let home = app.around.home { HomeKey(home: home) }
+                }
                 if app.focus == nil, app.around.offers { GuideOffer() }
                 if !covered, app.sheet == nil { UndoRow() }
                 if !covered, let verse { FocusRow(verse: verse).transition(move) }
-                if !covered, let verse, MineStore.shared.isMarking { MarkRow(verse: verse).transition(move) }
+                if !covered, let verse, app.mine.isMarking { MarkRow(verse: verse).transition(move) }
                 if player.now != nil { MiniPlayer() }
                 ZStack {
                     if verse != nil, let items { VerseBar(items: items).transition(move) } else { BottomBar().transition(.opacity) }
@@ -50,7 +52,7 @@ struct RootView: View {
         .sheet(item: $app.sheet) { sheet in
             switch sheet {
             case .books: BookPicker()
-            case .search: SearchScreen()
+            case .search: SearchScreen(left: app.searchBack)
             case .ownAudio: OwnAudioScreen()
             case .player: FullPlayer()
             case .settings: SettingsScreen()
@@ -90,6 +92,8 @@ struct RootView: View {
         }
         // More opens complete.
         MoreFinder.shared.prepare(v, depth: app.depth, in: atlas)
+        // The page has its own copy of the book, so nothing else says that this is the one in use.
+        _ = try? await TextStore.shared.book(atlas.books[atlas.place(of: v).book].osis)
     }
 }
 
@@ -136,9 +140,15 @@ private struct BackKey: View {
     let to: AppModel.Spot
     @Environment(AppModel.self) private var app
 
+    private var name: String {
+        if let s = to.search { return s.question == nil ? "the results" : "the answer" }
+        if to.isList == true { return "your verses and notes" }
+        return to.note.flatMap { VerseNotes.note($0)?.title } ?? to.focus.map { app.atlas.label($0) } ?? app.atlas.title(to.place)
+    }
+
     var body: some View {
         Button { app.goBack() } label: {
-            Label("Back to \(to.note.flatMap { VerseNotes.note($0)?.title } ?? to.focus.map { app.atlas.label($0) } ?? app.atlas.title(to.place))", systemImage: "arrow.uturn.backward")
+            Label("Back to \(name)", systemImage: "arrow.uturn.backward")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Color("Ink"))
                 .lineLimit(1)

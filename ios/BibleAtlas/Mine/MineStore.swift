@@ -7,7 +7,17 @@ import SwiftUI
 final class MineStore {
     static let shared = MineStore(file: .home)
 
-    private(set) var kept: MineKept
+    private(set) var kept: MineKept {
+        didSet {
+            let now = kept.highlights.mapValues(\.color), with = Set(kept.notes.keys)
+            if colors != now { colors = now }
+            if written != with { written = with }
+        }
+    }
+    /// What the page shows of it: the color of a verse, and which have a note. By themselves,
+    /// so that a letter typed in a note does not draw every verse of the page again.
+    private(set) var colors: [String: String] = [:]
+    private(set) var written: Set<String> = []
     /// Today, by the reader's clock, also when the app was left open overnight.
     private(set) var today: String
     /// False once the phone has refused to keep something, as when it is full.
@@ -27,6 +37,8 @@ final class MineStore {
         var highlights: [String: MineKept.Highlight?] = [:]
     }
 
+    /// What the small app inside the guide shows as kept. It is written nowhere.
+    @ObservationIgnored private var isPicture = false
     @ObservationIgnored private let file: MineFile
     @ObservationIgnored private let clock: () -> Date
     /// The phone would not give the file. Until it does, nothing is written over it.
@@ -48,6 +60,17 @@ final class MineStore {
         }
     }
 
+    /// For a picture of the app.
+    init(picture: MineKept) {
+        isPicture = true
+        file = MineFile(url: URL.temporaryDirectory.appendingPathComponent("guide-picture.json"))
+        clock = Date.init
+        kept = picture
+        colors = picture.highlights.mapValues(\.color)
+        written = Set(picture.notes.keys)
+        today = MineDays.name(.now)
+    }
+
     private func open() {
         switch file.read() {
         case .shut:
@@ -55,7 +78,7 @@ final class MineStore {
         case .kept(let found, let whole):
             isShut = false
             needsAside = !whole
-            if !whole { aside = file.url }
+            aside = whole ? file.lastAside : file.url
             // What was changed while the file was shut stands over what it holds.
             kept = MineKept(
                 learning: found.learning.merging(kept.learning) { $1 },
@@ -77,6 +100,7 @@ final class MineStore {
     }
 
     private func save() {
+        guard !isPicture else { return }
         changed = true
         guard writing == nil else { return }
         writing = Task {
@@ -131,9 +155,9 @@ final class MineStore {
 
     /// Keep a note as it now reads; an empty one is taken out.
     func write(_ id: String, _ text: String) {
-        undo = nil
         let isEmpty = text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         guard isEmpty ? kept.notes[id] != nil : kept.notes[id]?.text != text else { return }
+        undo = nil
         change { $0.notes[id] = isEmpty ? nil : .init(text: text, at: now) }
     }
 
@@ -147,7 +171,10 @@ final class MineStore {
     // MARK: Learning by heart
 
     /// The verses to practice today, the longest waiting first.
-    var due: [String] { kept.learning.filter { $0.value.due <= today }.sorted { ($0.value.due, $0.key) < ($1.value.due, $1.key) }.map(\.key) }
+    var due: [String] {
+        let isDue = MineDays.isDue(today)
+        return kept.learning.filter { isDue($0.value.due) }.sorted { ($0.value.due, $0.key) < ($1.value.due, $1.key) }.map(\.key)
+    }
 
     /// Begin learning a verse. It waits for today until it has been said once.
     func startLearning(_ id: String) {
@@ -160,7 +187,8 @@ final class MineStore {
     @discardableResult func said(_ id: String, byHeart: Bool) -> String {
         let now = clock(), was = kept.learning[id] ?? .init(step: 0, due: MineDays.name(now))
         // Practice ahead of its day is welcome, and leaves the day as it was.
-        if byHeart, was.due > MineDays.name(now) { return was.due }
+        if byHeart, !MineDays.isDue(MineDays.name(now))(was.due) { return was.due }
+        undo = nil
         let step = byHeart ? was.step + 1 : min(was.step, 1)
         let due = MineDays.name(now, ahead: byHeart ? MineDays.back[min(was.step, MineDays.back.count - 1)] : 1)
         change { $0.learning[id] = .init(step: step, due: due) }
@@ -205,8 +233,9 @@ final class MineStore {
         }
         for (id, h) in copy.highlights {
             let here = kept.highlights[id]
+            // A copy with no time on it did not say the color either: what is here stands.
             guard here.map({ $0.color != h.color && $0.at < h.at }) ?? true else { continue }
-            next.highlights[id] = h
+            next.highlights[id] = h.at.isEmpty ? .init(color: h.color, at: now) : h
             was.highlights[id] = .some(here)
         }
         let verses = Set(was.learning.keys).union(was.notes.keys).union(was.highlights.keys).count
@@ -233,6 +262,14 @@ enum MineDays {
     static func name(_ now: Date, ahead n: Int = 0) -> String {
         let c = calendar, d = c.dateComponents([.year, .month, .day], from: c.date(byAdding: .day, value: n, to: now) ?? now)
         return String(format: "%04d-%02d-%02d", d.year!, d.month!, d.day!)
+    }
+
+    /// Whether a day has come. No verse is ever put off for more than a month, so one that
+    /// is further away was written while the phone's clock was wrong: it is ready too,
+    /// or it would not be seen again until then.
+    static func isDue(_ today: String) -> (_ due: String) -> Bool {
+        let last = date(today).map { name($0, ahead: back.last! + 2) } ?? "9999"
+        return { $0 <= today || $0 > last }
     }
 
     private static func date(_ day: String) -> Date? {

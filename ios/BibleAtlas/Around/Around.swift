@@ -20,6 +20,8 @@ final class Around {
     /// The tour being followed, and its step.
     private(set) var tour: Tour?
     private(set) var at = 0
+    /// The verse each tour was left at before its end, by its name.
+    private var stops: [String: Int]
 
     /// The book at the foot of the wheel, and the pages open over it.
     var book: Int?
@@ -39,14 +41,36 @@ final class Around {
     private(set) var offers: Bool
     @ObservationIgnored private let defaults: UserDefaults
     static let guided = "guide", guideStop = "guide.at"
+    private static let walk = "tour", places = "tour.stops"
 
     init(defaults: UserDefaults) {
         self.defaults = defaults
         offers = defaults.string(forKey: Self.guided) != "done"
+        stops = defaults.dictionary(forKey: Self.places) as? [String: Int] ?? [:]
         #if DEBUG
         // A look at one verse is not a first visit.
         if defaults.object(forKey: "debugVerse") != nil { offers = false }
+        if defaults.object(forKey: "debugVerse") != nil || defaults.object(forKey: "debugAround") != nil { return }
         #endif
+        // The phone closes apps by itself: a tour that was being followed still is.
+        if let was = defaults.data(forKey: Self.walk).flatMap({ try? JSONDecoder().decode(Walk.self, from: $0) }),
+           let t = Tours.read().all.first(where: { $0.id == was.tour }), let i = t.steps.firstIndex(of: was.verse) {
+            (tour, at) = (t, i)
+            if was.isOpen { screen = .tour } else { home = .tour }
+        }
+    }
+
+    /// The tour being followed, by its stop's verse: a tour may grow with a new version.
+    private struct Walk: Codable {
+        let tour: String, verse: Int
+        /// Whether the tour itself was on the screen, or a verse read from it.
+        let isOpen: Bool
+    }
+
+    /// Remember the tour, for the next time the app opens.
+    func keep() {
+        let walk = tour.flatMap { t in screen == .tour || home == .tour ? Walk(tour: t.id, verse: t.steps[at], isOpen: screen == .tour) : nil }
+        defaults.set(walk.flatMap { try? JSONEncoder().encode($0) }, forKey: Self.walk)
     }
 
     /// The offer was answered, or the guide was opened another way.
@@ -69,23 +93,43 @@ final class Around {
         at = min(max(i, 0), t.steps.count - 1)
         home = nil
         screen = .tour
+        mark()
     }
 
-    func step(_ by: Int) {
-        guard let tour, tour.steps.indices.contains(at + by) else { return }
-        at += by
+    func step(_ by: Int) { go(to: at + by) }
+
+    func go(to i: Int) {
+        guard let tour, tour.steps.indices.contains(i) else { return }
+        at = i
+        mark()
     }
 
+    /// The stop a tour was left at, to carry on from. None at its start.
+    func stopped(_ t: Tour) -> Int? { stops[t.id].flatMap(t.steps.firstIndex).flatMap { $0 > 0 ? $0 : nil } }
+
+    private func mark() {
+        guard let tour else { return }
+        stops[tour.id] = at > 0 ? tour.steps[at] : nil
+        defaults.set(stops, forKey: Self.places)
+        keep()
+    }
+
+    /// Leave it. It carries on from this stop another time, unless that is its last.
     func endTour() {
+        if let tour, at == tour.steps.count - 1 {
+            stops[tour.id] = nil
+            defaults.set(stops, forKey: Self.places)
+        }
         tour = nil
         at = 0
         if screen == .tour { screen = nil }
         if home == .tour { home = nil }
+        keep()
     }
 
     // MARK: Away, and back
 
-    fileprivate func leave(for h: Home) {
+    fileprivate func leave(for h: Home?) {
         home = h
         screen = nil
     }
@@ -128,10 +172,12 @@ extension AppModel {
 
     /// Open a verse on the page, lit and with its bar, and keep the way back.
     func read(_ v: Int, from h: Around.Home) {
-        around.leave(for: h)
+        // The page that was under it comes before this way back, not after it.
+        around.leave(for: nil)
         if h == .hubs { around.hub = v }
         open(verse: v)
         if focus != v { tap(v) }
+        around.leave(for: h)
     }
 
     func comeBack() { if around.comeBack() { sheet = .explore } }
@@ -222,7 +268,7 @@ struct HomeKey: View {
                     .frame(width: 44, height: 44)
                     .contentShape(Rectangle())
             }
-            .accessibilityLabel(home == .tour ? "End the tour" : "Put this key away")
+            .accessibilityLabel(home == .tour ? "Leave the tour" : "Put this key away")
         }
         .buttonStyle(.plain)
         .background(Capsule().fill(Color("SurfaceRaised")))
@@ -280,10 +326,12 @@ struct AroundPage<Content: View>: View {
             LazyVStack(alignment: .leading, spacing: 12) { content() }
                 .frame(maxWidth: 640, alignment: .leading)
                 .padding(.horizontal, 20)
-                .padding(.top, 28)
+                .padding(.top, 10)
                 .padding(.bottom, 20)
                 .frame(maxWidth: .infinity)
         }
+        // Words never slide under the handle.
+        .padding(.top, 18)
         .background(Color("Page").ignoresSafeArea())
         .safeAreaInset(edge: .bottom, spacing: 0) {
             Button(action: goBack) { Text(back).frame(maxWidth: .infinity) }
@@ -295,18 +343,6 @@ struct AroundPage<Content: View>: View {
                 .background { Color("Page").ignoresSafeArea() }
         }
         .toolbar(.hidden, for: .navigationBar)
-    }
-}
-
-/// A key's words, or fewer where large type leaves no room for them all.
-struct KeyText: View {
-    let all: String, few: String
-    init(_ all: String, or few: String) { self.all = all; self.few = few }
-    var body: some View {
-        ViewThatFits(in: .horizontal) {
-            Text(all).fixedSize()
-            Text(few)
-        }
     }
 }
 

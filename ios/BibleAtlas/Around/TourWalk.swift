@@ -8,6 +8,7 @@ struct TourWalk: View {
     @Environment(\.verticalSizeClass) private var tall
     @Environment(\.accessibilityReduceMotion) private var still
     @State private var edges: [TourEdge] = []
+    @State private var choosing = false
 
     private var around: Around { app.around }
 
@@ -21,7 +22,7 @@ struct TourWalk: View {
                             map(tour)
                             VStack(alignment: .leading, spacing: 8) {
                                 header(tour).padding(.horizontal, 20).padding(.top, 10)
-                                TourCard(tour: tour, at: around.at, verse: v, room: nil)
+                                TourCard(tour: tour, at: around.at, verse: v, room: nil) { choosing = true }
                             }
                             .frame(width: min(g.size.width * 0.52, 440))
                         }
@@ -29,12 +30,13 @@ struct TourWalk: View {
                         VStack(spacing: 0) {
                             header(tour).padding(.horizontal, 20).padding(.top, 8)
                             map(tour)
-                            TourCard(tour: tour, at: around.at, verse: v, room: g.size.height)
+                            TourCard(tour: tour, at: around.at, verse: v, room: g.size.height) { choosing = true }
                         }
                     }
                 }
                 .sensoryFeedback(.selection, trigger: around.at)
                 .task(id: tour.id) { edges = app.atlas.edges(among: tour.steps) }
+                .sheet(isPresented: $choosing) { stops(tour) }
             }
         }
         .background {
@@ -43,6 +45,28 @@ struct TourWalk: View {
         .accessibilityElement(children: .contain)
         .accessibilityAddTraits(.isModal)
         .accessibilityAction(.escape) { around.endTour() }
+    }
+
+    /// The whole walk, to go to any stop of it.
+    private func stops(_ t: Tour) -> some View {
+        ScrollViewReader { proxy in
+            AroundPage(back: "Back") { choosing = false } content: {
+                WordTitle(t.title)
+                TourStops(tour: t, at: around.at, hint: "Goes to this stop") {
+                    around.go(to: $0)
+                    choosing = false
+                }
+            }
+            .task {
+                for wait in [0, 60, 200] {
+                    try? await Task.sleep(for: .milliseconds(wait))
+                    if around.at > 3 { proxy.scrollTo(t.steps[around.at], anchor: .center) }
+                }
+            }
+        }
+        .presentationDetents([.large])
+        .presentationDragIndicator(.visible)
+        .presentationBackground(Color("Page"))
     }
 
     private func header(_ t: Tour) -> some View {
@@ -130,7 +154,10 @@ private struct TourCard: View {
     let verse: Int
     /// The screen's height, or nil beside the map, where the card fills its side.
     let room: CGFloat?
+    /// Opens the list of all its stops.
+    let choose: () -> Void
     @Environment(AppModel.self) private var app
+    @Environment(\.accessibilityReduceMotion) private var still
     @ScaledMetric(relativeTo: .body) private var base: CGFloat = 20
     @AppStorage(TextSize.key) private var size = TextSize.normal
     @State private var place = ScrollPosition(edge: .top)
@@ -138,14 +165,26 @@ private struct TourCard: View {
     var body: some View {
         let last = at == tour.steps.count - 1
         VStack(alignment: .leading, spacing: 0) {
-            HStack(alignment: .firstTextBaseline, spacing: 8) {
+            HStack(spacing: 8) {
                 Text(app.atlas.label(verse)).font(.headline).foregroundStyle(Color.accentColor).lineLimit(1).minimumScaleFactor(0.7)
                 Spacer(minLength: 0)
-                Text("\(at + 1) of \(tour.steps.count)").font(.footnote).monospacedDigit().foregroundStyle(Color("Muted")).lineLimit(1)
+                Button(action: choose) {
+                    HStack(spacing: 6) {
+                        Text("\(at + 1) of \(tour.steps.count)").monospacedDigit()
+                        Image(systemName: "list.bullet").accessibilityHidden(true)
+                    }
+                    .font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor).lineLimit(1)
+                    .padding(.horizontal, 14)
+                    .frame(minHeight: 44)
+                    .background(Capsule().fill(Color("SurfaceRaised")))
+                    .contentShape(Capsule())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Stop \(at + 1) of \(tour.steps.count). All stops")
             }
-            .dynamicTypeSize(...DynamicTypeSize.accessibility2)
-            .accessibilityElement(children: .combine)
-            words.padding(.top, 6)
+            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+            way.padding(.top, 10)
+            words.padding(.top, 10)
             HStack(spacing: 8) {
                 Button { go(-1) } label: { Image(systemName: "chevron.left") }
                     .buttonStyle(BigKey())
@@ -156,15 +195,30 @@ private struct TourCard: View {
             }
             .padding(.top, 14)
             HStack(spacing: 8) {
-                Button { app.read(verse, from: .tour) } label: { KeyText("Read \(app.atlas.title(app.atlas.place(of: verse)))", or: "Read it").frame(maxWidth: .infinity) }
+                Button { app.read(verse, from: .tour) } label: { Text("Read chapter").frame(maxWidth: .infinity) }
+                    .accessibilityInputLabels(["Read chapter"])
                     .accessibilityLabel("Read \(app.atlas.title(app.atlas.place(of: verse)))")
                     .accessibilityHint("Opens the chapter at this verse. A key leads back to the tour")
-                Button { app.around.endTour() } label: { Text("End tour").frame(maxWidth: .infinity) }
+                Button { app.around.endTour() } label: { Text("Leave tour").frame(maxWidth: .infinity) }
+                    .accessibilityHint("Explore carries on from this stop")
             }
             .buttonStyle(BigKey())
             .padding(.top, 8)
         }
         .bottomCard()
+    }
+
+    /// How far along the walk is.
+    private var way: some View {
+        GeometryReader { g in
+            ZStack(alignment: .leading) {
+                Capsule().fill(Color("Hairline"))
+                Capsule().fill(Color.accentColor).frame(width: g.size.width * CGFloat(at + 1) / CGFloat(tour.steps.count))
+            }
+        }
+        .frame(height: 5)
+        .animation(still ? nil : .snappy(duration: 0.25), value: at)
+        .accessibilityHidden(true)
     }
 
     private var words: some View {

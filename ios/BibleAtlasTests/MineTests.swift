@@ -232,7 +232,8 @@ import XCTest
             XCTAssertEqual(files().count, 2)
             XCTAssertEqual(try String(contentsOf: XCTUnwrap(mine.aside), encoding: .utf8), bad)
             XCTAssertEqual(store().kept, mine.kept)
-            XCTAssertNil(store().aside)
+            // The next time the app opens it can still be saved from there.
+            XCTAssertEqual(store().aside?.lastPathComponent, mine.aside?.lastPathComponent)
             // Once, not at every change.
             mine.highlight("John.3.17", "#ffd34d")
             await mine.settled()
@@ -286,6 +287,102 @@ import XCTest
         XCTAssertEqual(store().kept, mine.kept)
     }
 
+    private final class Full: @unchecked Sendable { var isOn = true }
+
+    func testAFullPhoneIsNotFilledWithCopies() async throws {
+        let bad = "not json"
+        try put(bad)
+        let full = Full(), mine = MineStore(file: MineFile(url: url) { if full.isOn { throw CocoaError(.fileWriteOutOfSpace) } else { try $0.write(to: $1, options: .atomic) } })
+        for n in 1...5 {
+            mine.write("John.3.16", String(repeating: "a", count: n))
+            await mine.settled()
+            XCTAssertFalse(mine.keeps)
+        }
+        XCTAssertEqual(files(), ["mine.json"])
+        XCTAssertNotNil(mine.aside)
+        full.isOn = false
+        mine.wake()
+        await mine.settled()
+        XCTAssertTrue(mine.keeps)
+        XCTAssertEqual(try String(contentsOf: XCTUnwrap(mine.aside), encoding: .utf8), bad)
+        XCTAssertEqual(store().kept.notes["John.3.16"]?.text, "aaaaa")
+    }
+
+    func testAColorHereStandsOverACopyThatDoesNotSayIt() async throws {
+        let a = try await AtlasTests.atlas(), mine = store()
+        mine.highlight("John.3.16", "#5fcf80")
+        // The site's own copy has the verse's name and no color.
+        let copy = try XCTUnwrap(MineCopy.read(Data(fixtures.copy.utf8), a))
+        XCTAssertNotNil(copy.highlights["John.3.16"])
+        mine.bringBack(copy)
+        XCTAssertEqual(mine.kept.highlights["John.3.16"]?.color, "#5fcf80")
+        XCTAssertEqual(mine.kept.highlights["Gen.1.1"]?.color, "#ffd34d")
+        XCTAssertNotNil(mine.kept.highlights["Gen.1.1"]?.at.wholeMatch(of: /\d{4}-\d\d-\d\dT[0-9:.]+Z/))
+        await mine.settled()
+    }
+
+    func testAClockSetBackHidesNoVerse() async throws {
+        let mine = store()
+        mine.startLearning("John.3.16")
+        mine.startLearning("Ps.23.1")
+        for _ in 0..<5 {
+            mine.said("Ps.23.1", byHeart: true)
+            now += 40 * 86_400
+            mine.wake()
+        }
+        // A month away is as far as any verse is put off.
+        let month = mine.said("Ps.23.1", byHeart: true)
+        XCTAssertEqual(mine.due, ["John.3.16"])
+        XCTAssertTrue(MineDays.words(month, today: mine.today).hasPrefix("on "))
+        now -= 400 * 86_400
+        mine.wake()
+        XCTAssertEqual(Set(mine.due), ["John.3.16", "Ps.23.1"])
+        let step = try XCTUnwrap(mine.kept.learning["Ps.23.1"]?.step)
+        XCTAssertEqual(mine.said("Ps.23.1", byHeart: true), MineDays.name(now, ahead: 30))
+        XCTAssertEqual(mine.kept.learning["Ps.23.1"]?.step, step + 1)
+        XCTAssertEqual(mine.due, ["John.3.16"])
+        // Nor is one ready early for a day's flight west.
+        now -= 86_400
+        mine.wake()
+        XCTAssertEqual(mine.due, ["John.3.16"])
+        await mine.settled()
+    }
+
+    func testUndoIsForWhatWasDoneLast() async throws {
+        let mine = store()
+        mine.write("John.3.16", "Loved.")
+        mine.highlight("John.3.16", "#ffd34d")
+        mine.removeHighlight("John.3.16")
+        // A note that is opened and not changed takes nothing away.
+        mine.write("John.3.16", "Loved.")
+        XCTAssertNotNil(mine.undo)
+        // Said after a copy was brought back: Undo would take the saying back too.
+        mine.bringBack(MineKept(learning: ["John.3.16": .init(step: 1, due: MineDays.name(now))]))
+        XCTAssertNotNil(mine.undo)
+        mine.said("John.3.16", byHeart: true)
+        XCTAssertNil(mine.undo)
+        await mine.settled()
+    }
+
+    func testALetterInANoteDrawsNoVerseAgain() async throws {
+        let mine = store()
+        mine.highlight("John.3.16", "#ffd34d")
+        mine.write("John.3.16", "L")
+        XCTAssertEqual(mine.colors, ["John.3.16": "#ffd34d"])
+        XCTAssertEqual(mine.written, ["John.3.16"])
+        let drawn = Full()
+        drawn.isOn = false
+        withObservationTracking { _ = (mine.colors, mine.written) } onChange: { drawn.isOn = true }
+        mine.write("John.3.16", "Loved.")
+        mine.startLearning("John.3.16")
+        XCTAssertFalse(drawn.isOn)
+        mine.removeNote("John.3.16")
+        XCTAssertTrue(drawn.isOn)
+        XCTAssertEqual(mine.written, [])
+        await mine.settled()
+        XCTAssertEqual(store().colors, mine.colors)
+    }
+
     // MARK: Colors
 
     func testEveryHighlightCanBeRead() throws {
@@ -331,5 +428,86 @@ import XCTest
         }
         for bad in ["", "John", "John.3", "John.3.99", "John.99.1", "John.0.1", "John.3.0", "Foo.1.1", "John.3.16.1", "John.x.1"] { XCTAssertNil(a.verse(named: bad), bad) }
         for bad in ["Psalms 23:1", "John 3:16 ", "John 3:99", "See John 3:16"] { XCTAssertNil(a.verse(labeled: bad), bad) }
+    }
+}
+
+/// The reader's own pages on the screen.
+@MainActor final class MinePagesTests: PageTestCase {
+    /// Where the words are: the dark points of a picture of this.
+    private func ink(_ words: some View, _ width: CGFloat) async throws -> [Int] {
+        let scene = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first!
+        let w = UIWindow(windowScene: scene), size = CGSize(width: width + 40, height: 400)
+        w.overrideUserInterfaceStyle = .light
+        w.rootViewController = UIHostingController(rootView: words.frame(width: width, alignment: .leading).frame(width: size.width, height: size.height, alignment: .top).background(.white).ignoresSafeArea())
+        w.makeKeyAndVisible()
+        defer { w.isHidden = true }
+        try await Task.sleep(for: .milliseconds(120))
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        let image = UIGraphicsImageRenderer(size: size, format: format).image { _ in w.drawHierarchy(in: w.bounds, afterScreenUpdates: true) }
+        var out = [UInt8](repeating: 255, count: Int(size.width * size.height) * 4)
+        let g = CGContext(data: &out, width: Int(size.width), height: Int(size.height), bitsPerComponent: 8, bytesPerRow: Int(size.width) * 4, space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue)!
+        g.draw(image.cgImage!, in: CGRect(origin: .zero, size: size))
+        return stride(from: 0, to: out.count, by: 4).filter { out[$0] < 90 && out[$0 + 1] < 90 }
+    }
+
+    func testAHighlightMovesNoWord() async throws {
+        let a = try await AtlasTests.atlas()
+        for v in a.verses(in: Place(book: 42, chapter: 1)).prefix(12) {
+            let words = Text(a.bsb[v]).font(.system(size: 20, design: .serif)).lineSpacing(6)
+            let plain = try await ink(words, 321), lit = try await ink(words.tinted("#ffd34d"), 321)
+            XCTAssertGreaterThan(plain.count, 300)
+            // The color under a letter's edge changes how dark it is, and nothing else.
+            XCTAssertLessThan(Set(plain).symmetricDifference(lit).count, plain.count / 4, a.label(v))
+        }
+    }
+
+    func testAVerseIsLearnedByVoiceOver() async throws {
+        let a = try await AtlasTests.atlas(), v = a.verse(Place(book: 42, chapter: 11), 35), id = a.osis(v), mine = MineStore.shared
+        try XCTSkipIf(mine.kept.learning[id] != nil, "kept by whoever uses this phone")
+        defer { mine.removeLearning(id); mine.forgetUndo() }
+        _ = try await show(NavigationStack { PracticePage(verses: [v]) }, .simple)
+        _ = try await find("Read it out loud, once or twice.")
+        XCTAssertNil(mine.kept.learning[id])
+        try await press("Hide a few words")
+        XCTAssertEqual(mine.kept.learning[id]?.step, 0)
+        let blank = try await find("Hidden word")
+        XCTAssertTrue(blank.accessibilityActivate())
+        try await press("Hide them all")
+        try await press("Check it")
+        _ = try await find("Did you have it?")
+        try await press("I had it")
+        _ = try await find("Well done. It comes back tomorrow.")
+        XCTAssertEqual(mine.kept.learning[id]?.step, 1)
+    }
+
+    func testTheLineBeingWrittenIsInSight() async throws {
+        let a = try await AtlasTests.atlas(), v = a.verse(Place(book: 42, chapter: 3), 17), id = a.osis(v), mine = MineStore.shared
+        let had = mine.kept.notes[id]
+        defer { mine.write(id, had?.text ?? "") }
+        mine.write(id, "")
+        _ = try await show(OwnNotePage(verse: v), .simple)
+        _ = try await find("Your note on John 3:17")
+        func box(_ x: UIView) -> UITextView? { (x as? UITextView) ?? x.subviews.lazy.compactMap(box).first }
+        let field = try XCTUnwrap(box(window))
+        XCTAssertTrue(field.becomeFirstResponder())
+        // The keyboard comes up first, where there is one.
+        try await Task.sleep(for: .milliseconds(1000))
+        for n in 1...60 { field.insertText("Line \(n) of what I want to say.\n") }
+        field.insertText("The last of it.")
+        try await Task.sleep(for: .milliseconds(600))
+        XCTAssertTrue(mine.kept.notes[id]?.text.hasSuffix("The last of it.") == true)
+        let caret = field.convert(field.caretRect(for: field.selectedTextRange!.end), to: window)
+        let done = try await find("Done").accessibilityFrame
+        XCTAssertLessThan(caret.maxY, done.minY)
+        XCTAssertGreaterThan(caret.minY, 60)
+        // Typing that comes after it was deleted does not bring it back.
+        try await press("Delete")
+        try await press("Delete note")
+        try await Task.sleep(for: .milliseconds(700))
+        field.insertText("x")
+        XCTAssertNil(mine.kept.notes[id])
+        XCTAssertEqual(mine.undo?.words, "Note deleted.")
+        mine.forgetUndo()
     }
 }

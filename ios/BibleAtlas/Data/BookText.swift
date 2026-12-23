@@ -53,7 +53,11 @@ actor TextStore {
 
     /// A book's text, kept in memory for the few books last read.
     func book(_ osis: String) async throws -> BookText {
-        if let t = kept[osis] { return try await t.value }
+        if let t = kept[osis] {
+            order.removeAll { $0 == osis }
+            order.append(osis)
+            return try await t.value
+        }
         let t = Task.detached(priority: .userInitiated) { try TextStore.read(osis) }
         kept[osis] = t
         order.append(osis)

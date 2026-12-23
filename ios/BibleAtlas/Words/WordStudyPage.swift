@@ -197,14 +197,7 @@ struct WordVersesPage: View {
     @Environment(AppModel.self) private var app
     @State private var study: WordStudy?
     @State private var verses: [Int] = []
-
-    private var step: WordStep {
-        switch which {
-        case .all: .verses(at)
-        case .form(let i): .form(at, i)
-        case .family: .kin(at)
-        }
-    }
+    @State private var lines = WordLines()
 
     var body: some View {
         let a = app.atlas, l = a.lemmas
@@ -230,7 +223,7 @@ struct WordVersesPage: View {
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.bottom, 6)
                 let roots = isFamily ? Set([at.root] + (s.forms?.family.map(\.root) ?? [])) : [at.root]
-                ForEach(verses, id: \.self) { WordVerseRow(verse: $0, roots: roots, step: step) }
+                ForEach(verses, id: \.self) { WordVerseRow(verse: $0, roots: roots, lines: lines) }
             }
         }
         .studied(at, $study)
@@ -257,7 +250,7 @@ struct WordFormsPage: View {
     static let first = 8
     @Environment(AppModel.self) private var app
     @State private var study: WordStudy?
-    @State private var all = false
+    @Stays("all") private var all = false
 
     var body: some View {
         WordFrame(title: "Every form") {
@@ -309,8 +302,8 @@ struct WordFamilyPage: View {
     static let first = 6, firstSenses = 3
     @Environment(AppModel.self) private var app
     @State private var study: WordStudy?
-    @State private var all = false
-    @State private var allSenses = false
+    @Stays("all") private var all = false
+    @Stays("senses") private var allSenses = false
 
     var body: some View {
         let a = app.atlas, l = a.lemmas
@@ -389,7 +382,7 @@ struct WordMeaningPage: View {
                 if !e.kind.isEmpty { HintPiece("Word type: \(e.kind)") }
                 VStack(alignment: .leading, spacing: 10) {
                     let all = WordRun.paragraphs(e.runs)
-                    ForEach(all.indices, id: \.self) { RunsText(runs: all[$0], step: .meaning(at)) }
+                    ForEach(all.indices, id: \.self) { RunsText(runs: all[$0]) }
                 }
                 .noteCard()
                 Credit(study!.credit(in: app.atlas))
@@ -479,7 +472,7 @@ struct WordThingPage: View {
                 ForEach(parts.indices, id: \.self) { i in
                     VStack(alignment: .leading, spacing: 10) {
                         if !parts[i].heading.isEmpty { HeadingPiece(parts[i].heading) }
-                        ForEach(parts[i].paragraphs.indices, id: \.self) { RunsText(runs: parts[i].paragraphs[$0], step: .thing(at, entry)) }
+                        ForEach(parts[i].paragraphs.indices, id: \.self) { RunsText(runs: parts[i].paragraphs[$0]) }
                     }
                 }
                 if !parts.isEmpty || failed { Credit(Self.credit(t.entry)) }
@@ -526,8 +519,10 @@ struct WordEchoesPage: View {
     @Environment(\.followVerse) private var follow
     @State private var study: WordStudy?
     @State private var words: [Int: EchoWords] = [:]
+    /// How many are up, and how many were asked for.
     @State private var shown = 0
-    @State private var how = false
+    @Stays("echoes") private var asked = WordEchoesPage.first
+    @Stays("how") private var how = false
 
     nonisolated static func how(_ place: String) -> String {
         "Echoes are verses that use this word together with other, less common words from \(place). They are ranked by how rare the shared words are and computed in the app from STEPBible’s tagged Hebrew and Greek (TAHOT, TAGNT). Words whose reading the manuscripts dispute, and the music words of psalm headings, are left out. A shared word is a clue, not proof that one passage draws on the other."
@@ -545,14 +540,17 @@ struct WordEchoesPage: View {
                     ForEach(s.echoes.prefix(shown), id: \.verse) { row($0) }
                 }
                 let more = min(s.echoes.count, shown < Self.second ? Self.second : s.echoes.count)
-                if more > shown { Button("Show \((more - shown).formatted()) more") { Task { await show(more) } }.buttonStyle(PieceKey()) }
+                if more > shown { Button("Show \((more - shown).formatted()) more") {
+                        asked = more
+                        Task { await show(more) }
+                    }.buttonStyle(PieceKey()) }
                 DisclosureGroup("How are echoes found?", isExpanded: $how) { HintPiece(Self.how(place)).padding(.top, 6) }
                     .font(.subheadline.weight(.medium)).foregroundStyle(Color("Ink")).tint(Color("Muted"))
                     .padding(.top, 8)
             }
         }
         .studied(at, $study)
-        .task(id: study?.at) { if shown == 0, study != nil { await show(Self.first) } }
+        .task(id: study?.at) { if shown == 0, study != nil { await show(asked) } }
     }
 
     /// Reads the verses of the next rows, a book at a time, and then shows them.
@@ -571,7 +569,7 @@ struct WordEchoesPage: View {
 
     private func row(_ e: Echoes.Echo) -> some View {
         let a = app.atlas
-        return Button { VerseOpener(app: app, follow: follow, step: .echoes(at))(e.verse) } label: {
+        return Button { app.open(verse: e.verse, or: follow) } label: {
             VStack(alignment: .leading, spacing: 4) {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text(a.label(e.verse)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))

@@ -18,7 +18,8 @@ struct ExploreScreen: View {
                 if !tours.isEmpty {
                     Heading("Guided tours").padding(.leading, 4).padding(.top, 4)
                     card(tours) { t in
-                        row(t.title, "\(t.steps.count) verses, from \(app.atlas.label(t.steps[0])) to \(app.atlas.label(t.steps.last!))") { app.follow(t) }
+                        let left = app.around.stopped(t)
+                        row(t.title, left.map { "You stopped at \($0 + 1) of \(t.steps.count), \(app.atlas.label(t.steps[$0]))" } ?? "\(t.steps.count) verses, from \(app.atlas.label(t.steps[0])) to \(app.atlas.label(t.steps.last!))") { app.follow(t, at: left ?? 0) }
                     }
                 }
                 Heading("The whole Bible").padding(.leading, 4).padding(.top, 8)

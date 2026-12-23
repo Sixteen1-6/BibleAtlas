@@ -52,7 +52,9 @@ final class WhenTests: XCTestCase {
 
     private static func lines(_ w: ChapterWhen?, noticed: Bool, open: Bool, all: Bool) -> [String] {
         guard let w else { return [] }
-        var out = ["line\t\(w.line(open: noticed))"]
+        // Before the notice the site says "Written: when scholars date it", and the app does not.
+        let site = [w.era.map { "When: \($0.summary)" }, w.written.isEmpty ? nil : "Written: when scholars date it"].compactMap { $0 }.joined(separator: " · ")
+        var out = ["line\t\(noticed ? w.line(open: true) : site)"]
         guard open else { return out }
         let t = w.timeline
         out += ["frame\t\(ChapterWhen.framing)", "time\t\(t.spoken)"]
@@ -100,7 +102,19 @@ final class WhenTests: XCTestCase {
     func testTheDatesOfWritingWaitForTheNotice() async throws {
         let a = try await AtlasTests.atlas(), e = try Self.eras()
         let w = try XCTUnwrap(ChapterWhen(Place(book: 42, chapter: 3), e, a))
-        XCTAssertEqual(w.line(open: false), "When: Chronology of Jesus’ Life · Written: when scholars date it")
+        XCTAssertEqual(w.line(open: false), "When: Chronology of Jesus’ Life")
+        var bare = 0
+        for b in a.books.indices {
+            for c in 1...a.books[b].chapters.count {
+                guard let w = ChapterWhen(Place(book: b, chapter: c), e, a) else { continue }
+                XCTAssertFalse(w.line(open: false).contains("Written:"))
+                if w.era == nil {
+                    bare += 1
+                    XCTAssertEqual(w.line(open: false), "Tap for when it was written")
+                }
+            }
+        }
+        XCTAssertGreaterThan(bare, 0)
         XCTAssertFalse(w.line(open: false).contains("AD"))
         XCTAssertTrue(w.line(open: true).contains("before AD 70"))
     }

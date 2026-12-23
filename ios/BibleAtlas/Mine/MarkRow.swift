@@ -6,10 +6,11 @@ import SwiftUI
 /// Opens the colors and keys for the verse in focus. They stay open from verse to verse,
 /// so that several can be highlighted with two taps each, and go with the row.
 struct MarkKey: View {
+    @Environment(AppModel.self) private var app
     @Environment(\.accessibilityReduceMotion) private var still
 
     var body: some View {
-        let mine = MineStore.shared
+        let mine = app.mine
         Button { withAnimation(still ? nil : .snappy(duration: 0.25)) { mine.isMarking.toggle() } } label: {
             Image(systemName: "highlighter").font(.title3).frame(width: 48, height: 48)
                 .background { if mine.isMarking { Circle().fill(Color("AccentSoft")).padding(3) } }
@@ -35,14 +36,16 @@ struct MarkRow: View {
         let keys = isLargeType && height != .compact ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 10))
         let isThere = !app.atlas.bsb[verse].isEmpty, id = app.atlas.osis(verse)
         all {
+            // Only when the phone has refused to keep what was marked.
+            if !app.mine.keeps { WhereKept().fixedSize(horizontal: false, vertical: true) }
             if isThere { ColorKeys(id: id, name: app.atlas.label(verse)).frame(maxWidth: height == .compact ? 330 : .infinity) }
             keys {
                 Button { app.sheet = .mine(.note(verse)) } label: {
-                    Label(MineStore.shared.kept.notes[id] == nil ? "Add a note" : "Your note", systemImage: "note.text").frame(maxWidth: .infinity)
+                    Label(app.mine.kept.notes[id] == nil ? "Add a note" : "Your note", systemImage: "note.text").frame(maxWidth: .infinity)
                 }
                 if isThere {
                     Button { app.sheet = .mine(.practice([verse])) } label: {
-                        Label(MineStore.shared.kept.learning[id] == nil ? "Memorize" : "Practice", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity)
+                        Label(app.mine.kept.learning[id] == nil ? "Memorize" : "Practice", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity)
                     }
                 }
             }
@@ -61,21 +64,27 @@ struct MarkRow: View {
 /// The colors for one verse. The one it has is marked, and a tap on it takes it away.
 private struct ColorKeys: View {
     let id: String, name: String
+    @Environment(AppModel.self) private var app
     /// The reader's own colors. They keep their places while one is being mixed here.
     @State private var own: [String] = []
 
     var body: some View {
-        let mine = MineStore.shared, at = mine.kept.highlights[id]?.color
+        let mine = app.mine, at = mine.kept.highlights[id]?.color
         let known = MineColors.ready.map(\.color) + own
-        LazyVGrid(columns: Array(repeating: GridItem(.flexible(minimum: 40), spacing: 0), count: MineColors.ready.count + 1), spacing: 0) {
-            ForEach(MineColors.ready, id: \.color) { key($0.color, $0.name, at) }
-            ColorPicker("Any color", selection: Binding { Color(picked: at ?? MineColors.ready[0].color) } set: { mine.highlight(id, $0.picked) }, supportsOpacity: false)
-                .labelsHidden()
-                .scaleEffect(1.15)
-                .frame(minWidth: 44, minHeight: 48)
-            ForEach(own, id: \.self) { key($0, MineColors.name($0), at) }
-            // One that is mixed just now has its own key too, to take it away again.
-            if let at, !known.contains(at) { key(at, MineColors.name(at), at) }
+        // One that is mixed just now has its own key too, to take it away again.
+        let mixed = own + (at.map { known.contains($0) ? [] : [$0] } ?? []), wide = MineColors.ready.count + 1
+        // (A lazy grid draws nothing in the guide's small picture.)
+        Grid(horizontalSpacing: 0, verticalSpacing: 0) {
+            GridRow {
+                ForEach(MineColors.ready, id: \.color) { key($0.color, $0.name, at) }
+                ColorPicker("Any color", selection: Binding { Color(picked: at ?? MineColors.ready[0].color) } set: { mine.highlight(id, $0.picked) }, supportsOpacity: false)
+                    .labelsHidden()
+                    .scaleEffect(1.15)
+                    .frame(minWidth: 44, maxWidth: .infinity, minHeight: 48)
+            }
+            ForEach(Array(stride(from: 0, to: mixed.count, by: wide)), id: \.self) { i in
+                GridRow { ForEach(mixed[i..<min(i + wide, mixed.count)], id: \.self) { key($0, MineColors.name($0), at) } }
+            }
         }
         .accessibilityElement(children: .contain)
         .accessibilityLabel("Highlight \(name)")
@@ -84,7 +93,7 @@ private struct ColorKeys: View {
     }
 
     private func key(_ color: String, _ word: String, _ at: String?) -> some View {
-        let on = at == color, mine = MineStore.shared
+        let on = at == color, mine = app.mine
         return Button { if on { mine.removeHighlight(id) } else { mine.highlight(id, color) } } label: {
             Circle().fill(Color(picked: color))
                 .overlay { Circle().strokeBorder(Color("Muted").opacity(0.5)) }
@@ -106,7 +115,7 @@ struct NoteMark: View {
     @Environment(AppModel.self) private var app
 
     var body: some View {
-        if MineStore.shared.kept.notes[app.atlas.osis(verse)] != nil {
+        if app.mine.written.contains(app.atlas.osis(verse)) {
             Button { app.sheet = .mine(.note(verse)) } label: {
                 Label("Your note ›", systemImage: "pencil").labelStyle(Tight())
                     .font(.footnote.weight(.medium)).foregroundStyle(Color.accentColor)
@@ -129,8 +138,10 @@ struct NoteMark: View {
 
 /// "Note deleted. Undo", over the bar or at the foot of the list, for a while.
 struct UndoRow: View {
+    @Environment(AppModel.self) private var app
+
     var body: some View {
-        let mine = MineStore.shared
+        let mine = app.mine
         if let undo = mine.undo {
             HStack(spacing: 14) {
                 Text(undo.words).foregroundStyle(Color("Ink"))
@@ -147,7 +158,7 @@ struct UndoRow: View {
             .buttonStyle(.plain)
             .transition(.opacity)
             .task(id: undo) {
-                AccessibilityNotification.Announcement("\(undo.words) Undo is above the bar.").post()
+                AccessibilityNotification.Announcement("\(undo.words) Undo is near the foot of the screen.").post()
                 // Without sight of it, it takes longer to come to.
                 try? await Task.sleep(for: .seconds(UIAccessibility.isVoiceOverRunning ? 60 : 10))
                 if !Task.isCancelled, mine.undo == undo { withAnimation { mine.forgetUndo() } }
@@ -167,7 +178,7 @@ struct DueLine: View {
     @State private var offered: Set<String> = []
 
     var body: some View {
-        let mine = MineStore.shared
+        let mine = app.mine
         let due = later == mine.today ? [] : mine.due.filter(offered.contains).compactMap { app.atlas.verse(named: $0) }
         Group {
             if let first = due.first {
@@ -202,6 +213,7 @@ struct DueLine: View {
 
     private func look() {
         let start = app.atlas.verses(in: place).lowerBound
-        if app.place != place || app.top ?? start == start { offered = Set(MineStore.shared.due) }
+        // A page that is only now being brought to its verse has not been read yet.
+        if app.place != place || app.arrival != nil || app.top ?? start == start { offered = Set(app.mine.due) }
     }
 }

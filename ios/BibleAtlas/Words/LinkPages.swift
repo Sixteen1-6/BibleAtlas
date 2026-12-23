@@ -10,6 +10,8 @@ import SwiftUI
     let page: Page
     let link: Link
     var way = Way()
+    /// The reader's own verse, which every road to another verse starts from.
+    let verse: Int
     // The roads, and what they were asked between.
     var from: Int
     var to: Int
@@ -21,13 +23,10 @@ import SwiftUI
     init(_ page: Page, from verse: Int, _ link: Link) {
         self.page = page
         self.link = link
+        self.verse = verse
         from = verse
         to = link.verse
     }
-
-    /// Left by following a verse, until the way back leads here again: by the verse it was
-    /// over, with how long the way back then was.
-    static var left: [Int: (walk: LinkWalk, trail: Int)] = [:]
 }
 
 /// The two keys under a lit link's words, from Study on, as on the site.
@@ -47,10 +46,8 @@ struct LinkDeeper: View {
             .sheet(isPresented: Binding { walk != nil } set: { if !$0 { walk = nil } }) {
                 if let walk { LinkSheet(verse: verse, walk: walk) { follow($0) } }
             }
-            .onAppear {
-                guard let had = LinkWalk.left.removeValue(forKey: verse), app.trail.count < had.trail else { return }
-                walk = had.walk
-            }
+            .onAppear { takeUp() }
+            .onChange(of: app.tab) { if app.tab == .links { takeUp() } }
         }
     }
 
@@ -60,13 +57,20 @@ struct LinkDeeper: View {
             .accessibilityHint(hint)
     }
 
+    /// The pages as they were left, once the way back leads here again.
+    private func takeUp() {
+        guard let had = app.walks.removeValue(forKey: verse), app.trail.count < had.trail else { return }
+        walk = had.walk
+    }
+
     private func follow(_ v: Int) {
         let had = walk
         walk = nil
         // The way back lights the same link.
         app.stays[verse, default: .init()].link = had?.link.verse
         app.open(verse: v)
-        if let had, v != verse { LinkWalk.left[verse] = (had, app.trail.count) }
+        // The verse itself has no way back of its own: its Links lead here again.
+        if let had { app.walks[verse] = (had, app.trail.count + (v == verse ? 1 : 0)) }
     }
 }
 
@@ -100,6 +104,7 @@ private struct LinkSheet: View {
                 case .roads: RoadsPage(walk: walk)
                 }
             }
+            .environment(\.steps, StepKeys(way: $walk.way, left: walk.way.left.start))
             .background { SwipesBack() }
             .navigationDestination(for: VerseStep.self) { StepPage(step: $0, verse: verse, way: $walk.way) }
         }
@@ -110,7 +115,7 @@ private struct LinkSheet: View {
     }
 }
 
-/// A passage in a card. A tap opens it in its chapter.
+/// A passage in a card. A tap opens it in its chapter, unless it is the verse the reader is on.
 struct FollowPassage: View {
     let verse: Int
     var span = 1
@@ -118,23 +123,28 @@ struct FollowPassage: View {
     @Environment(\.followVerse) private var follow
 
     var body: some View {
-        Button { if let follow { follow(verse) } else { app.open(verse: verse) } } label: {
-            VStack(alignment: .leading, spacing: 4) {
-                HStack(alignment: .firstTextBaseline) {
-                    Text(app.atlas.label(verse, span: span)).font(.headline).foregroundStyle(Color("LinkBlue"))
+        if verse == app.focus { face(leads: false).accessibilityElement(children: .combine) } else {
+            Button { app.open(verse: verse, or: follow) } label: { face(leads: true).contentShape(RoundedRectangle(cornerRadius: 18)) }
+                .buttonStyle(.plain)
+                .accessibilityElement(children: .combine)
+                .accessibilityHint("Opens it in its chapter")
+        }
+    }
+
+    private func face(leads: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(app.atlas.label(verse, span: span)).font(.headline).foregroundStyle(Color(leads ? "LinkBlue" : "Ink"))
+                if leads {
                     Spacer(minLength: 8)
                     Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Color("Muted")).accessibilityHidden(true)
                 }
-                Text(VerseLinks.words(Link(verse: verse, span: span, votes: 1), in: app.atlas)).scripture(scale: 0.9).foregroundStyle(Color("Ink"))
             }
-            .multilineTextAlignment(.leading)
-            .fixedSize(horizontal: false, vertical: true)
-            .noteCard()
-            .contentShape(RoundedRectangle(cornerRadius: 18))
+            Text(VerseLinks.words(Link(verse: verse, span: span, votes: 1), in: app.atlas)).scripture(scale: 0.9).foregroundStyle(Color("Ink"))
         }
-        .buttonStyle(.plain)
-        .accessibilityElement(children: .combine)
-        .accessibilityHint("Opens it in its chapter")
+        .multilineTextAlignment(.leading)
+        .fixedSize(horizontal: false, vertical: true)
+        .noteCard()
     }
 }
 

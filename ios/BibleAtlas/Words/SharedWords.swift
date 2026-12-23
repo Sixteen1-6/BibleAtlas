@@ -61,7 +61,7 @@ struct SharedWords: Sendable {
 
     /// The first way a verse puts a word.
     private static func english(_ r: Int, _ words: [OriginalWord]) -> String {
-        words.first { $0.root == r && !$0.otherEditionsOnly }.map { OriginalWords.plain($0.english) } ?? ""
+        words.first { $0.root == r && !$0.otherEditionsOnly }.map { OriginalWords.bare($0.english) } ?? ""
     }
 
     static func of(_ x: Int, _ y: Int, most: Int = 4, in a: Atlas) async -> SharedWords {

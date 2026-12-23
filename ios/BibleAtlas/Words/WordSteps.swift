@@ -77,6 +77,7 @@ struct WordFrame<Content: View, Main: View>: View {
                 .padding(.bottom, 24)
                 .frame(maxWidth: .infinity)
         }
+        .keepsPlace()
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) { FootKeys { main } }
         .navigationTitle(title)
@@ -171,21 +172,14 @@ struct Credit: View {
 
 // MARK: Verses
 
-/// Opens a verse from a study, so that the way back leads to where it was tapped.
-struct VerseOpener {
-    let app: AppModel
-    let follow: Taken<Int>?
-    let step: WordStep
-
-    @MainActor func callAsFunction(_ v: Int, row: Int? = nil) {
-        if let follow { follow(v) } else { app.open(verse: v, from: .deeper(step), row: row ?? v) }
-    }
+extension AppModel {
+    /// Open a verse from a study: by the sheet the study is in, or here.
+    func open(verse v: Int, or follow: Taken<Int>?) { if let follow { follow(v) } else { open(verse: v) } }
 }
 
 /// A dictionary's or a handbook's words. Those that name a verse open it.
 struct RunsText: View {
     let runs: [WordRun]
-    let step: WordStep
     @Environment(AppModel.self) private var app
     @Environment(\.followVerse) private var follow
 
@@ -209,10 +203,19 @@ struct RunsText: View {
             .fixedSize(horizontal: false, vertical: true)
             .environment(\.openURL, OpenURLAction { url in
                 guard let v = WriterText.verse(url) else { return .systemAction }
-                VerseOpener(app: app, follow: follow, step: step)(v)
+                app.open(verse: v, or: follow)
                 return .handled
             })
     }
+}
+
+/// How the verses of a word's list put it, once their books have been read: a row that comes back has it at once.
+@MainActor final class WordLines {
+    struct Line {
+        var english = " "
+        var lit: AttributedString?
+    }
+    var found: [Int: Line] = [:]
 }
 
 /// A verse in the list of a word, and how it puts the word there.
@@ -220,23 +223,26 @@ struct WordVerseRow: View {
     let verse: Int
     /// The words looked for.
     let roots: Set<Int>
-    let step: WordStep
+    let lines: WordLines
     @Environment(AppModel.self) private var app
     @Environment(\.followVerse) private var follow
-    @State private var english = " "
-    @State private var lit: AttributedString?
-    private static let stops = CharacterSet(charactersIn: " ,;.:!?·")
+    @Environment(\.steps) private var steps
+    @State private var line: WordLines.Line?
 
     var body: some View {
-        Button { VerseOpener(app: app, follow: follow, step: step)(verse) } label: {
+        let line = line ?? lines.found[verse]
+        Button {
+            steps.left?.row = verse
+            app.open(verse: verse, or: follow)
+        } label: {
             VStack(alignment: .leading, spacing: 4) {
                 // On one line, so that nothing moves when the word comes.
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text(app.atlas.label(verse)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue")).layoutPriority(1)
-                    Text(english).font(.subheadline).foregroundStyle(Color("Muted"))
+                    Text(line?.english ?? " ").font(.subheadline).foregroundStyle(Color("Muted"))
                 }
                 .lineLimit(1)
-                Text(lit ?? AttributedString(app.atlas.words(verse, span: 1)))
+                Text(line?.lit ?? AttributedString(app.atlas.words(verse, span: 1)))
                     .scripture(scale: 0.85).foregroundStyle(Color("Ink"))
                     .lineLimit(app.atlas.startsPsalm(verse) ? 8 : 4)
                     .multilineTextAlignment(.leading)
@@ -246,12 +252,15 @@ struct WordVerseRow: View {
         .buttonStyle(RowStyle())
         .accessibilityElement(children: .combine)
         .task {
-            guard lit == nil, let text = await app.atlas.verseText(verse) else { return }
+            guard line == nil, let text = await app.atlas.verseText(verse) else { return }
             let mine = text.words.filter { !$0.otherEditionsOnly && ($0.root.map(roots.contains) ?? false) }
-            let here = mine.map { OriginalWords.plain($0.english).trimmingCharacters(in: Self.stops) }.filter { !$0.isEmpty }
-            if !here.isEmpty { english = here.joined(separator: ", ") }
+            let here = mine.map { OriginalWords.bare($0.english) }.filter { !$0.isEmpty }
+            var now = WordLines.Line()
+            if !here.isEmpty { now.english = here.joined(separator: ", ") }
             let s = app.atlas.words(verse, span: 1)
-            if s == text.english { lit = InTheBSB.lit(s, InTheBSB.parts(of: mine, in: text)) }
+            if s == text.english { now.lit = InTheBSB.lit(s, InTheBSB.parts(of: mine, in: text)) }
+            lines.found[verse] = now
+            self.line = now
         }
     }
 }

@@ -30,10 +30,13 @@ struct Way: Equatable {
     /// Where the first page was opened from, when that was the text: its way back leads there.
     enum Home { case page, verse }
 
-    var path: [VerseStep] = []
+    /// Opened anew, a page starts as it always does.
+    var path: [VerseStep] = [] { didSet { Set(oldValue).subtracting(path).forEach(left.forget) } }
     /// The pages that were taken deeper than the reader's level.
     var asked: [VerseStep: Depth] = [:]
     var home: Home?
+    /// The key of the bar these pages are under.
+    var tab: VerseTab?
     /// How each of the pages was left. It goes with the way, so a page that is gone back to is as it was.
     let left = LeftPages()
 
@@ -51,7 +54,10 @@ struct VerseSteps<Start: View>: View {
 
     var body: some View {
         StepStack(verse: verse, way: $way) { start }
-            .onChange(of: way, initial: true) { app.ways[tab] = way }
+            .onChange(of: way, initial: true) {
+                app.ways[tab] = way
+                app.ways[tab]?.tab = tab
+            }
             .onChange(of: app.again) { if app.tab == tab { way = Way() } }
             // Opened from the text, the first page leads back to the text.
             .onChange(of: way.path) { old, new in
@@ -61,7 +67,7 @@ struct VerseSteps<Start: View>: View {
             }
             // Back from a verse that was followed from a page: it is open where it was.
             .onChange(of: app.tab, initial: true) {
-                guard app.tab == tab, let kept = app.stays[verse]?.way else { return }
+                guard app.tab == tab, let kept = app.stays[verse]?.way, kept.tab ?? tab == tab else { return }
                 app.stays[verse]?.way = nil
                 withTransaction(\.disablesAnimations, true) { way = kept }
             }
@@ -90,8 +96,6 @@ struct StepStack<Start: View>: View {
                         StepPage(step: $0, verse: verse, way: $way).modifier(end).background { SwipesBack() }
                     }
             }
-            // Opened anew, a page starts as it always does.
-            .onChange(of: way.path) { old, new in Set(old).subtracting(new).forEach(way.left.forget) }
         }
     }
 }
@@ -184,7 +188,7 @@ struct PassageList<Content: View>: View {
     /// Whether every row is there to be gone back to.
     let ready: Bool
     @ViewBuilder let content: Content
-    @Environment(AppModel.self) private var app
+    @Environment(\.steps) private var steps
 
     var body: some View {
         ScrollViewReader { proxy in
@@ -194,8 +198,8 @@ struct PassageList<Content: View>: View {
                     .padding(.vertical, 20)
             }
             .onChange(of: ready, initial: true) {
-                guard ready, let v = app.focus, let row = app.stays[v]?.row else { return }
-                app.stays[v]?.row = nil
+                guard ready, let row = steps.left?.row else { return }
+                steps.left?.row = nil
                 Task {
                     // The heights above are guesses until they are drawn, so it goes there more than once.
                     for wait in [0, 60, 200] {
@@ -278,13 +282,16 @@ struct Heading: View {
 /// is about it, and the way back leads to this row.
 struct PassageRow: View {
     let verse: Int
-    let step: VerseStep
     /// Its name in the list, when that is not the verse itself.
     var row: Int?
     @Environment(AppModel.self) private var app
+    @Environment(\.steps) private var steps
 
     var body: some View {
-        Button { app.open(verse: verse, from: step, row: row ?? verse) } label: {
+        Button {
+            steps.left?.row = row ?? verse
+            app.open(verse: verse)
+        } label: {
             VStack(alignment: .leading, spacing: 4) {
                 Text(app.atlas.label(verse)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
                 Text(app.atlas.words(verse))

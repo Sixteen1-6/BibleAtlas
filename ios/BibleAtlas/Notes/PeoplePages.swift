@@ -160,7 +160,7 @@ struct PersonVerses: View {
                 Text(person.name).font(.title.weight(.semibold)).fontDesign(.serif).foregroundStyle(Color("Ink"))
                     .accessibilityAddTraits(.isHeader)
                 Text(person.count).foregroundStyle(Color("Muted")).padding(.top, 4).padding(.bottom, 10)
-                ForEach(person.verses, id: \.self) { PassageRow(verse: $0, step: .people(index)) }
+                ForEach(person.verses, id: \.self) { PassageRow(verse: $0) }
             }
         }
         .task { person = await PeopleNote.data.get(app.atlas)?.people[index] }

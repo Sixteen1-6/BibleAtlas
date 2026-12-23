@@ -177,6 +177,7 @@ struct GuideScreen: View {
 struct GuideOffer: View {
     @Environment(AppModel.self) private var app
     @Environment(\.accessibilityReduceMotion) private var still
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
     @State private var shown = false
 
     var body: some View {
@@ -187,7 +188,9 @@ struct GuideOffer: View {
                     Text(GuideStops.hello.title).font(.headline).foregroundStyle(Color("Ink")).accessibilityAddTraits(.isHeader)
                     Text("See what the app can do. The basics take a minute.").font(.subheadline).foregroundStyle(Color("Muted"))
                         .fixedSize(horizontal: false, vertical: true)
-                    HStack(spacing: 8) {
+                    // Side by side, very large words would be cut short.
+                    let across = isLargeType ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 8))
+                    across {
                         Button { app.around.answered() } label: { Text("Not now").frame(maxWidth: .infinity) }.buttonStyle(BigKey())
                         Button { app.openGuide() } label: { Text("Show me around").frame(maxWidth: .infinity) }.buttonStyle(BigKey(main: true))
                     }

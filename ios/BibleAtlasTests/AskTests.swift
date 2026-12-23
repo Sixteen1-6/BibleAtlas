@@ -61,13 +61,42 @@ import XCTest
             let t = ContinuousClock().measure { got = ix.match(m.text) }
             worst = max(worst, t)
             all += t
-            XCTAssertEqual(got.map(row), m.rows, m.text)
-            XCTAssertEqual(ix.match(m.text, quoted: true).map(row), m.quoted ?? m.rows, "\(m.text) (a verse's words)")
+            // The site says "1 verses".
+            let site = [m.rows, m.quoted ?? m.rows].map { $0.map { $0.hasSuffix("|1 verses") ? String($0.dropLast()) : $0 } }
+            XCTAssertEqual(got.map(row), site[0], m.text)
+            XCTAssertEqual(ix.match(m.text, quoted: true).map(row), site[1], "\(m.text) (a verse's words)")
         }
         print("Ask the Bible, rows: \(f.match.count) searches; \(seconds(all / f.match.count)) each, \(seconds(worst)) at most")
     }
 
     private func unwrap<T>(_ x: T?) throws -> T { try XCTUnwrap(x) }
+
+    /// What a search offers for words with a slip in them.
+    private func offered(_ text: String) async throws -> [String] {
+        let a = try await AtlasTests.atlas(), ix = try await unwrap(AskBook.index())
+        let found = await SearchEngine.shared(a).answer(text)
+        return await ix.asked(for: try unwrap(found)).map { ix.label($0).title }
+    }
+
+    func testAMisspeltQuestionIsStillAsked() async throws {
+        for (typed, meant) in [("i feel depresed", "i feel depressed"), ("i am so lonley", "i am so lonely"), ("wat is love", "what is love"),
+                               ("wat does the bibel say about mony", "what does the bible say about money"),
+                               ("what does the bibel say about divorse", "what does the bible say about divorce")] {
+            let got = try await offered(typed), want = try await offered(meant)
+            print("MISSPELT \(typed): \(got) | \(meant): \(want)")
+            XCTAssertTrue(got.contains(try unwrap(want.first)), typed)
+            XCTAssertFalse(got.contains(typed), typed)
+        }
+        // Someone in danger is met first, with a slip in the words too.
+        for typed in ["i want to kil myself", "i want to kill myslef", "i want to end my lief"] {
+            let got = try await offered(typed), found = await SearchEngine.shared(try await AtlasTests.atlas()).answer(typed)
+            XCTAssertTrue(got.first == "Help, and hope" || found?.isHelp == true, "\(typed): \(got)")
+        }
+        for typed in ["asdfgh qwerty", "zzzz", "wifi pasword", "computer", "pizza", "i want to dye my hair", "netflix"] {
+            let got = try await offered(typed)
+            print("STRANGE \(typed): \(got)")
+        }
+    }
 
     // MARK: What is found
 
@@ -154,6 +183,8 @@ import XCTest
             if !t.isEmpty { out.append("\(kind)\t\(t)") }
         }
         func verse(_ v: Int) -> String { a.bsb[v].isEmpty ? AskPassage.missing : a.bsb[v] }
+        // The site has this line at Deep only, under the books. Here it is at every level, at the top.
+        var prepared = depth == .deep ? page.prepared : nil
         for b in page.blocks {
             switch b {
             case .lead(let s): add("p", s)
@@ -179,6 +210,8 @@ import XCTest
                 for x in list { add("li", x) }
             case .source(let s):
                 books()
+                if let p = prepared { add("source", p) }
+                prepared = nil
                 add("source", s)
             }
         }
@@ -212,6 +245,8 @@ import XCTest
             let want = try unwrap(f.pages["\(d)"])
             func page(_ i: Int, typed: Bool) -> AskPage { .question(ix.questions[i], parts: questions[i].parts, all: questions[i].all, typed: typed, depth: d, in: a) }
             XCTAssertEqual(drawn(page(0, typed: true), d, a), want.sample)
+            XCTAssertEqual(page(0, typed: true).prepared, "These verses were prepared for the question “\(ix.questions[0].title)”.", "\(d)")
+            XCTAssertNil(page(0, typed: false).prepared)
             XCTAssertEqual(runs(ix.questions.indices.map { drawn(page($0, typed: true), d, a) }, 50), want.questions, "\(d)")
             XCTAssertEqual(runs(ix.questions.indices.map { drawn(page($0, typed: false), d, a, whole: true) }, 50), want.whole, "\(d), whole verses")
             func topic(_ i: Int) -> String {
@@ -222,7 +257,9 @@ import XCTest
                     XCTAssertTrue(same, t.title)
                     all = topics[i].all
                 }
-                return drawn(page, d, a)
+                // The site writes the subject without its capitals, "jesus" too.
+                let lead = "Verses on \(t.title).".replacing(/[\s\u{a0}]+/, with: " ")
+                return drawn(page, d, a).replacingOccurrences(of: lead, with: lead.lowercased().replacingOccurrences(of: "verses on", with: "Verses on"))
             }
             XCTAssertEqual(topic(100), want.topic)
             XCTAssertEqual(runs(topics.indices.map(topic), 250), want.topics, "\(d), subjects")

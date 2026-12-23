@@ -33,9 +33,10 @@ private struct Practice: View {
     @State private var peeked: Set<Int> = []
     @State private var checking = false
     @State private var back: (day: String, had: Bool)?
+    @State private var spot = ScrollPosition(edge: .top)
     @AccessibilityFocusState private var said: Bool
 
-    private var mine: MineStore { .shared }
+    private var mine: MineStore { app.mine }
     private var id: String { app.atlas.osis(verse) }
 
     var body: some View {
@@ -53,12 +54,14 @@ private struct Practice: View {
                     }
                     Text("Berean Standard Bible").font(.footnote).foregroundStyle(Color("Muted"))
                 }
+                if !mine.keeps { WhereKept() }
             }
             .padding(.horizontal, 24)
             .padding(.vertical, 16)
             .frame(maxWidth: 680, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
+        .scrollPosition($spot)
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 12) {
@@ -72,6 +75,10 @@ private struct Practice: View {
             .frame(maxWidth: 560)
             .frame(maxWidth: .infinity)
             .background(Color("Page"))
+            // A long verse fades where more of it follows.
+            .overlay(alignment: .top) {
+                LinearGradient(colors: [Color("Page").opacity(0), Color("Page")], startPoint: .top, endPoint: .bottom).frame(height: 24).offset(y: -24).allowsHitTesting(false)
+            }
             // They come with the verse, not before it.
             .opacity(cut == nil ? 0 : 1)
             .accessibilityHidden(cut == nil)
@@ -122,7 +129,7 @@ private struct Practice: View {
             if now == last {
                 main("Check it") {
                     checking = true
-                    said = true
+                    toTheTop()
                 }
             } else {
                 main(now == 0 ? "Hide a few words" : now == last - 1 ? "Hide them all" : "Hide more words") {
@@ -149,13 +156,19 @@ private struct Practice: View {
             round = r
             peeked = []
         }
+        toTheTop()
+    }
+
+    /// What to do next is said over the verse, which may be longer than the screen.
+    private func toTheTop() {
+        spot.scrollTo(edge: .top)
         said = true
     }
 
     private func finish(_ had: Bool) {
         mine.startLearning(id)
         back = (mine.said(id, byHeart: had), had)
-        said = true
+        toTheTop()
     }
 }
 

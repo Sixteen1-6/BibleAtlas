@@ -79,4 +79,25 @@ private struct Stack<Page: View>: View {
     }
 
     func isThere(_ words: String) -> Bool { said().contains { $0.accessibilityLabel?.contains(words) == true } }
+
+    /// The whole app, as on a first visit.
+    func shown() async throws -> (AppModel, UIWindow) {
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: "note-pages"))
+        defaults.removePersistentDomain(forName: "note-pages")
+        let app = AppModel(atlas: try await AtlasTests.atlas(), defaults: defaults)
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let window = UIWindow(windowScene: scene)
+        window.rootViewController = UIHostingController(rootView: RootView().environment(app).environment(Player.shared))
+        window.isHidden = false
+        self.window = window
+        return (app, window)
+    }
+
+    /// The screen has to have been drawn between two taps, as it is under a thumb.
+    func drawn() async throws { try await Task.sleep(for: .milliseconds(300)) }
+
+    @nonobjc func until(_ what: String, _ done: () -> Bool) async throws {
+        for _ in 0..<200 { if done() { return }; try await Task.sleep(for: .milliseconds(50)) }
+        XCTFail(what)
+    }
 }

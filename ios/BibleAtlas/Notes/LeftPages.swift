@@ -8,6 +8,8 @@ import SwiftUI
 final class LeftPage {
     fileprivate var y: CGFloat = 0
     fileprivate var values: [String: Any] = [:]
+    /// The row of a list that was followed, to come back to.
+    var row: Int?
 
     /// Its next words start at the top again.
     func toTop() { y = 0 }

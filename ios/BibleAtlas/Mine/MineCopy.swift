@@ -77,7 +77,7 @@ enum MineCopy {
             } else if let v = atlas.verse(labeled: l) {
                 // The site's copy leaves out the day and the color.
                 if part == learning { kept.learning[atlas.osis(v)] = .init(step: 0, due: today) }
-                if part == highlights { kept.highlights[atlas.osis(v)] = .init(color: MineColors.ready[0].color, at: at) }
+                if part == highlights { kept.highlights[atlas.osis(v)] = .init(color: MineColors.ready[0].color, at: "") }
             }
         }
         close()
@@ -95,9 +95,10 @@ extension Atlas {
 
 /// The copy as a file, for Save to Files, AirDrop or wherever the reader sends it.
 struct MineCopyFile: Transferable {
-    let text: String
+    /// Written only once it is asked for, not each time the list is drawn.
+    let kept: MineKept, atlas: Atlas
     static var transferRepresentation: some TransferRepresentation {
-        DataRepresentation(exportedContentType: .plainText) { Data($0.text.utf8) }
+        DataRepresentation(exportedContentType: .plainText) { Data(MineCopy.text($0.kept, $0.atlas).utf8) }
             .suggestedFileName(MineCopy.fileName)
     }
 }

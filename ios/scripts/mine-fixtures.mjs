@@ -6,7 +6,7 @@
 // MineTests checks is still what the app writes).
 // Run after changing web/src/data/mine.ts or web/src/ui/mine, or after `make data`
 // (Node 22.15 or later, and any TypeScript 5 folder to read TSX with):
-//   node ios/scripts/mine-fixtures.mjs <folder of the typescript package> [<folder with the site's src>]
+//   node ios/scripts/mine-fixtures.mjs <folder of the typescript package>
 
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -18,7 +18,7 @@ process.env.TZ = 'America/New_York';
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(join(here, '../..'));
 const data = join(repo, 'web/public/data');
-const src = resolve(process.argv[3] ?? join(repo, 'web/src'));
+const src = join(repo, 'web/src');
 const ts = createRequire(import.meta.url)(resolve(process.argv[2] ?? join(repo, 'web/node_modules/typescript')));
 const json = (f) => JSON.parse(readFileSync(join(data, f), 'utf8'));
 

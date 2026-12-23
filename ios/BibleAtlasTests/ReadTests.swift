@@ -355,21 +355,58 @@ final class ReadTests: XCTestCase {
         XCTAssertEqual(app.again, before + 1)
     }
 
-    @MainActor func testAVerseFromAThemeLeadsBackToItsRow() async throws {
+    @MainActor func testAVerseFromAThemeLeadsBackToIt() async throws {
         let a = try await atlas()
         let app = model(a, fresh())
         let v = verse("John.3.16", a), there = verse("Ps.136.1", a)
         app.open(a.place(of: v))
         app.tap(v)
         app.go(.more)
-        app.open(verse: there, from: .theme(3), row: ~there)
+        app.ways[.more] = Way(path: [.theme(3)], tab: .more)
+        app.open(verse: there)
         XCTAssertEqual(app.focus, there, "the bar is about the verse that is shown")
         XCTAssertEqual(app.tab, .read)
         app.goBack()
         XCTAssertEqual(app.focus, v)
         XCTAssertEqual(app.tab, .more)
         XCTAssertEqual(app.stays[v]?.way?.path, [.theme(3)])
-        XCTAssertEqual(app.stays[v]?.row, ~there)
+        XCTAssertEqual(app.stays[v]?.way?.tab, .more)
+    }
+
+    @MainActor func testAVerseFromASearchLeadsBackToIt() async throws {
+        let a = try await atlas(), d = fresh()
+        let app = model(a, d)
+        let here = a.place(of: verse("John.1.1", a)), near = verse("John.1.14", a), far = verse("Isa.9.6", a)
+        app.open(here)
+        // From an answer: the verse arrives open, in the same chapter too, and the answer is a tap away.
+        app.sheet = .search
+        app.searching = LeftSearch(words: "who is jesus", question: "Who is Jesus?")
+        app.open(verse: near)
+        XCTAssertNil(app.sheet)
+        XCTAssertEqual(app.focus, near)
+        XCTAssertEqual(app.trail.last?.search?.question, "Who is Jesus?")
+        app.goBack()
+        XCTAssertEqual(app.sheet, .search)
+        XCTAssertEqual(app.searchBack?.words, "who is jesus")
+        XCTAssertEqual(app.searchBack?.question, "Who is Jesus?")
+        XCTAssertEqual(app.place, here)
+        XCTAssertNil(app.focus)
+        // Another verse of the same answer, and the app closed by the phone meanwhile.
+        app.searching = app.searchBack
+        app.open(verse: far)
+        XCTAssertEqual(app.focus, far)
+        app.keep()
+        let next = model(a, d)
+        XCTAssertEqual(next.trail, app.trail)
+        next.goBack()
+        XCTAssertEqual(next.sheet, .search)
+        XCTAssertEqual(next.searchBack?.words, "who is jesus")
+        // Closed, the next search begins empty.
+        next.sheet = nil
+        XCTAssertNil(next.searchBack)
+        // From another page nothing leads to a search.
+        next.open(verse: far)
+        XCTAssertNil(next.trail.last?.search)
     }
 
     @MainActor func testTheVerseAndTheWayBackAreKeptBetweenVisits() async throws {

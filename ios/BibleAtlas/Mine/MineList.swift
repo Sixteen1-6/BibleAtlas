@@ -14,7 +14,7 @@ struct MineList: View {
     /// The verse whose note is about to be deleted.
     @State private var deleting: Int?
 
-    private var mine: MineStore { .shared }
+    private var mine: MineStore { app.mine }
 
     var body: some View {
         let learning = MineCopy.inOrder(mine.kept.learning.keys, app.atlas)
@@ -52,10 +52,20 @@ struct MineList: View {
             }
             .scrollContentBackground(.hidden)
             .background(Color("Page"))
-            .safeAreaInset(edge: .bottom, spacing: 0) { UndoRow() }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                VStack(spacing: 0) {
+                    UndoRow()
+                    Button { dismiss() } label: { Text("Done").frame(maxWidth: .infinity) }
+                        .buttonStyle(BigKey())
+                        .padding(.horizontal, 20)
+                        .padding(.vertical, 8)
+                        .frame(maxWidth: 680)
+                        .frame(maxWidth: .infinity)
+                        .background { Color("Page").ignoresSafeArea() }
+                }
+            }
             .navigationTitle("Your verses and notes")
             .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
             .navigationDestination(for: MinePage.self) { page in
                 switch page {
                 case .list: EmptyView()
@@ -99,7 +109,7 @@ struct MineList: View {
 
     private func learned(_ id: String, _ verse: Int) -> some View {
         row(verse) {
-            Text(mine.kept.learning[id].map { $0.due <= mine.today ? "Ready to practice" : "Comes back \(MineDays.words($0.due, today: mine.today))" } ?? "")
+            Text(mine.kept.learning[id].map { MineDays.isDue(mine.today)($0.due) ? "Ready to practice" : "Comes back \(MineDays.words($0.due, today: mine.today))" } ?? "")
                 .font(.subheadline).foregroundStyle(Color("Muted"))
         } keys: {
             Button { way = [.practice([verse])] } label: {
@@ -176,7 +186,7 @@ struct MineList: View {
     private func copies(_ isBare: Bool) -> some View {
         Section {
             if !mine.kept.isEmpty {
-                ShareLink(item: MineCopyFile(text: MineCopy.text(mine.kept, app.atlas)), preview: SharePreview("My verses and notes")) {
+                ShareLink(item: MineCopyFile(kept: mine.kept, atlas: app.atlas), preview: SharePreview("My verses and notes")) {
                     Label("Save a copy", systemImage: "square.and.arrow.up").frame(maxWidth: .infinity, minHeight: 32, alignment: .leading)
                 }
             }

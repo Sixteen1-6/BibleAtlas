@@ -6,6 +6,7 @@ struct BottomBar: View {
     @Environment(AppModel.self) private var app
 
     var body: some View {
+        let due = app.mine.due.count
         let before = app.atlas.chapter(app.place, step: -1), after = app.atlas.chapter(app.place, step: 1)
         HStack(spacing: 2) {
             key("chevron.left", "Previous chapter") { app.turn(-1) }
@@ -30,7 +31,11 @@ struct BottomBar: View {
             Menu {
                 Button("Explore", systemImage: "map") { app.sheet = .explore }
                 Button("Settings", systemImage: "gearshape") { app.sheet = .settings }
-                Button("Your verses and notes", systemImage: "highlighter") { app.sheet = .mine(.list) }
+                Button { app.sheet = .mine(.list) } label: {
+                    Text("Your verses and notes")
+                    if due > 0 { Text("\(due) ready to practice") }
+                    Image(systemName: "highlighter")
+                }
                 Button("Your own audio", systemImage: "headphones") { app.sheet = .ownAudio }
             } label: { face("ellipsis") }
                 .accessibilityLabel("More")

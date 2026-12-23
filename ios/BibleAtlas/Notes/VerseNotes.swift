@@ -194,7 +194,8 @@ struct VerseMore: Sendable {
         }
         let (lead, groups) = VerseMore.arranged(rows.filter { $0.depth == depth })
         let deeper = Depth.allCases.filter { $0 > depth }.map { d in (d, rows.filter { $0.depth == d }) }.filter { !$0.1.isEmpty }
-        let link = lead.isEmpty ? await VerseLinks.of(v, depth: depth, in: atlas).all.first : nil
+        // The answers of Ask lead to many passages, and to none by name.
+        let link = lead.allSatisfy { $0.id == AskNote().id } ? await VerseLinks.of(v, depth: depth, in: atlas).all.first : nil
         return VerseMore(lead: lead, groups: groups, themes: await facts.themes, counts: await counts, deeper: deeper, link: link, naves: await naves)
     }
 }

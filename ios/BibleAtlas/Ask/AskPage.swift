@@ -32,19 +32,20 @@ struct AskPage: Sendable {
     /// Verses gathered, at Simple and from Study on.
     static func most(_ depth: Depth) -> Int { depth >= .study ? 12 : 6 }
 
+    /// The prepared question these verses are for, when the reader asked in other words.
+    var prepared: String?
     let blocks: [Block]
 
     /// A prepared question: its answer in the Bible's words, then its wider set.
-    /// `typed`: it was asked in other words.
+    /// `typed`: it was asked in other words. The site says so at Deep only.
     static func question(_ q: AskQuestion, parts: [AskPart], all: [NoteSpan], typed: Bool, depth: Depth, in a: Atlas) -> AskPage {
         var out = parts.map(Block.part)
         out.append(.all(all, count: q.count))
         if depth >= .deep {
             out.append(.why(ties(parts, in: a)))
-            if typed { out.append(.source("These verses were prepared for the question “\(q.title)”.")) }
             out.append(.source("Every word above is the Bible’s (BSB). The wider set of verses was gathered with \(naves)."))
         }
-        return AskPage(blocks: out)
+        return AskPage(prepared: typed ? "These verses were prepared for the question “\(q.title)”." : nil, blocks: out)
     }
 
     /// What ties each part to the question or to the others, in the Bible's own data.
@@ -91,7 +92,7 @@ struct AskPage: Sendable {
 
     /// A subject of Nave's index: only its name and where it points.
     static func topic(_ title: String, count: Int, _ t: AskTopic, depth: Depth) -> AskPage {
-        var out = [Block.lead("Verses on \(title.lowercased()).")]
+        var out = [Block.lead("Verses on \(title).")]
         out += t.top.map(Block.passage)
         if count > t.top.count { out.append(.all(t.all, count: count)) }
         if depth >= .deep { out.append(.source("Verses gathered with \(naves).")) }

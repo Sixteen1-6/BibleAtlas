@@ -74,8 +74,8 @@ struct MoreScreen: View {
             if !m.lead.isEmpty || m.link != nil {
                 VStack(alignment: .leading, spacing: 8) {
                     Heading(NoteGroup.bible.name).padding(.leading, 4)
-                    ForEach(m.lead) { r in key(r, lead: true).background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface"))) }
                     if let l = m.link { strongest(l) }
+                    ForEach(m.lead) { r in key(r, lead: true).background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface"))) }
                 }
             }
             ForEach(m.groups, id: \.group) { g, rows in

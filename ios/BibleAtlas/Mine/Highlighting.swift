@@ -64,6 +64,17 @@ struct Tint: Equatable {
         self.b = curved(-0.0041960863 * l3 - 0.7034186147 * m3 + 1.7076147010 * s3)
     }
 
+    /// One and the same for a verse that has not changed, so that it is not drawn again.
+    @MainActor private static var laid: [String: Color] = [:]
+    @MainActor static func color(_ hex: String) -> Color {
+        if let c = laid[hex] { return c }
+        // A finger moving over every color there is leaves no end of them.
+        if laid.count > 100 { laid = [:] }
+        let c = Tint(hex).color
+        laid[hex] = c
+        return c
+    }
+
     var color: Color {
         Color(UIColor { [self] in UIColor(red: r, green: g, blue: b, alpha: $0.userInterfaceStyle == .dark ? Self.byNight : Self.byDay) })
     }
@@ -91,7 +102,9 @@ extension Color {
 private struct Marker: TextRenderer {
     let color: Color
 
-    var displayPadding: EdgeInsets { EdgeInsets(top: 2, leading: 4, bottom: 2, trailing: 4) }
+    /// Only above and below: room at the sides would let the words run into it, and they
+    /// would part into other lines than before the verse was highlighted.
+    var displayPadding: EdgeInsets { EdgeInsets(top: 2, leading: 0, bottom: 2, trailing: 0) }
 
     func draw(layout: Text.Layout, in context: inout GraphicsContext) {
         for line in layout {
@@ -110,8 +123,8 @@ extension View {
     /// In the color the reader gave this verse, if any.
     func highlighted(_ verse: Int) -> some View { modifier(Highlighted(verse: verse)) }
 
-    @ViewBuilder func tinted(_ hex: String?) -> some View {
-        if let hex { textRenderer(Marker(color: Tint(hex).color)).environment(\.isHighlighted, true) } else { self }
+    @MainActor @ViewBuilder func tinted(_ hex: String?) -> some View {
+        if let hex { textRenderer(Marker(color: Tint.color(hex))).environment(\.isHighlighted, true) } else { self }
     }
 }
 
@@ -120,7 +133,7 @@ private struct Highlighted: ViewModifier {
     let verse: Int
     @Environment(AppModel.self) private var app
 
-    func body(content: Content) -> some View { content.tinted(MineStore.shared.kept.highlights[app.atlas.osis(verse)]?.color) }
+    func body(content: Content) -> some View { content.tinted(app.mine.colors[app.atlas.osis(verse)]) }
 }
 
 /// What VoiceOver says of a verse the reader highlighted or wrote on.
@@ -129,8 +142,8 @@ struct SaysMine: ViewModifier {
     @Environment(AppModel.self) private var app
 
     func body(content: Content) -> some View {
-        let id = app.atlas.osis(verse), kept = MineStore.shared.kept
-        let said = [kept.highlights[id].map { "Highlighted, \(MineColors.name($0.color).lowercased())" }, kept.notes[id].map { _ in "You wrote a note" }].compactMap { $0 }
+        let id = app.atlas.osis(verse), mine = app.mine
+        let said = [mine.colors[id].map { "Highlighted, \(MineColors.name($0).lowercased())" }, mine.written.contains(id) ? "You wrote a note" : nil].compactMap { $0 }
         content.accessibilityValue(said.joined(separator: ". "))
     }
 }

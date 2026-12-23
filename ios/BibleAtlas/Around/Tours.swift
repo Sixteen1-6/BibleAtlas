@@ -28,14 +28,17 @@ struct Tours: Sendable {
 
     @MainActor static func load() async -> Tours {
         if let kept { return kept }
-        let t = made ?? Task.detached(priority: .userInitiated) {
-            struct File: Decodable { let tours: [Tour] }
-            let data = try? Data(contentsOf: Atlas.folder.appendingPathComponent("tours.json"))
-            return Tours(data.flatMap { try? JSONDecoder().decode(File.self, from: $0) }?.tours ?? [])
-        }
+        let t = made ?? Task.detached(priority: .userInitiated) { read() }
         made = t
         kept = await t.value
         return kept!
+    }
+
+    /// The file itself, which is very small.
+    nonisolated static func read() -> Tours {
+        struct File: Decodable { let tours: [Tour] }
+        let data = try? Data(contentsOf: Atlas.folder.appendingPathComponent("tours.json"))
+        return Tours(data.flatMap { try? JSONDecoder().decode(File.self, from: $0) }?.tours ?? [])
     }
 
     /// The site's line under a verse.
@@ -83,15 +86,18 @@ struct ToursNote: VerseNote {
 private struct ToursPage: View {
     let verse: Int
     @Environment(AppModel.self) private var app
+    /// The tours whose stops are shown. With one tour here they always are.
+    @Stays("stops") private var open: Set<String> = []
 
     var body: some View {
+        // The line that led here has read them already.
+        let all = Tours.kept?.at[verse] ?? []
         NotePage(verse: verse, title: "Guided tour") {
-            // The line that led here has read them already.
-            ForEach(Tours.kept?.at[verse] ?? []) { t in tour(t) }
+            ForEach(all) { t in tour(t, isOpen: all.count == 1 || open.contains(t.id)) }
         }
     }
 
-    private func tour(_ t: Tour) -> some View {
+    private func tour(_ t: Tour, isOpen: Bool) -> some View {
         let i = t.steps.firstIndex(of: verse) ?? 0
         return VStack(alignment: .leading, spacing: 10) {
             VStack(alignment: .leading, spacing: 4) {
@@ -106,34 +112,60 @@ private struct ToursPage: View {
                 Button { app.follow(t) } label: { Text(Tours.again).frame(maxWidth: .infinity) }
                     .buttonStyle(BigKey())
             }
-            VStack(spacing: 0) {
-                ForEach(t.steps.indices, id: \.self) { k in
-                    if k > 0 { Color("Hairline").frame(height: 1).padding(.leading, 52) }
-                    step(t, k, isHere: k == i)
-                }
+            if isOpen {
+                TourStops(tour: t, at: i, hint: "Follows the tour from here") { app.follow(t, at: $0) }.padding(.top, 6)
+            } else {
+                Button { open.insert(t.id) } label: { Text("Show its \(t.steps.count) stops").frame(maxWidth: .infinity) }
+                    .buttonStyle(BigKey())
             }
-            .background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface")))
-            .padding(.top, 6)
         }
+        .padding(.bottom, 10)
+    }
+}
+
+/// Every stop of a tour, each a key to it, with how its verse begins.
+struct TourStops: View {
+    let tour: Tour
+    let at: Int
+    let hint: String
+    let go: (Int) -> Void
+    @Environment(AppModel.self) private var app
+    @Environment(\.dynamicTypeSize.isAccessibilitySize) private var isLargeType
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ForEach(tour.steps.indices, id: \.self) { k in
+                if k > 0 { Color("Hairline").frame(height: 1).padding(.leading, 52) }
+                step(k, isHere: k == at).id(tour.steps[k])
+            }
+        }
+        .background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface")))
     }
 
-    private func step(_ t: Tour, _ k: Int, isHere: Bool) -> some View {
-        Button { app.follow(t, at: k) } label: {
+    private func step(_ k: Int, isHere: Bool) -> some View {
+        Button { go(k) } label: {
             HStack(alignment: .firstTextBaseline, spacing: 12) {
                 Text("\(k + 1)").font(.subheadline.weight(.semibold)).monospacedDigit()
                     .foregroundStyle(isHere ? Color.accentColor : Color("Muted"))
                     .frame(minWidth: 24, alignment: .trailing)
-                Text(app.atlas.label(t.steps[k])).font(.body.weight(isHere ? .semibold : .regular))
-                    .foregroundStyle(isHere ? Color.accentColor : Color("LinkBlue"))
-                Spacer(minLength: 0)
-                if isHere { Text("You are here").font(.footnote).foregroundStyle(Color("Muted")) }
+                VStack(alignment: .leading, spacing: 2) {
+                    let across = isLargeType ? AnyLayout(VStackLayout(alignment: .leading, spacing: 2)) : AnyLayout(HStackLayout(alignment: .firstTextBaseline, spacing: 12))
+                    across {
+                        Text(app.atlas.label(tour.steps[k])).font(.body.weight(isHere ? .semibold : .medium))
+                            .foregroundStyle(isHere ? Color.accentColor : Color("LinkBlue"))
+                        if !isLargeType { Spacer(minLength: 0) }
+                        if isHere { Text("You are here").font(.footnote).foregroundStyle(Color("Muted")) }
+                    }
+                    Text(app.atlas.words(tour.steps[k])).font(.subheadline).fontDesign(.serif).foregroundStyle(Color("Muted")).lineLimit(1)
+                }
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 16)
             .padding(.vertical, 8)
         }
         .buttonStyle(RowStyle(inset: 0))
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(isHere ? .isSelected : [])
-        .accessibilityHint("Follows the tour from here")
+        .accessibilityHint(hint)
     }
 }

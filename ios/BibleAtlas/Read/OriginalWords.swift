@@ -49,6 +49,9 @@ enum OriginalWords {
         return words.contains(where: \.isLetter) ? words : ""
     }
 
+    /// The same without the stops of its verse, to stand by itself: "God," is "God".
+    static func bare(_ english: String) -> String { plain(english).trimmingCharacters(in: CharacterSet(charactersIn: " ,;.:!?·")) }
+
     /// The English under a word. Some have none: they only point to the next word.
     static func english(_ w: OriginalWord) -> String {
         let words = plain(w.english)

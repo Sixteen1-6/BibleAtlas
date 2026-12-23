@@ -19,11 +19,11 @@ struct ThemePage: View {
             if let key = t.keyVerses, !key.isEmpty {
                 Heading("Key verses")
                 // A key verse is in both lists. Under one name it would be drawn in the first only.
-                ForEach(key.map { ~$0 }, id: \.self) { PassageRow(verse: ~$0, step: .theme(theme), row: $0) }
+                ForEach(key.map { ~$0 }, id: \.self) { PassageRow(verse: ~$0, row: $0) }
             }
             if !verses.isEmpty {
                 Heading("All \(verses.count.formatted()) verses, in Bible order").padding(.top, 14)
-                ForEach(verses, id: \.self) { PassageRow(verse: $0, step: .theme(theme)) }
+                ForEach(verses, id: \.self) { PassageRow(verse: $0) }
             }
         }
         .task { verses = await ThemeIndex.of(app.atlas).verses[theme] }

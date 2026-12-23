@@ -112,7 +112,7 @@ import XCTest
             XCTAssertFalse(more.steps(past: .simple).isEmpty, a.label(v))
             // A deeper level adds to it, and takes nothing away.
             let study = await finder.find(v, depth: .study, in: a)
-            XCTAssertTrue(study.link != nil || !study.lead.isEmpty, a.label(v))
+            XCTAssertTrue(study.link?.verse == link.verse || study.lead.contains { $0.id != "ask" }, a.label(v))
         }
     }
 
@@ -257,25 +257,5 @@ import XCTest
         XCTAssertEqual(ids(18, 119, .deep), ["wordplay", "grammar"])
         XCTAssertEqual(ids(44, 12, .study), [])
         XCTAssertEqual(ids(44, 12, .deep), ["grammar"])
-    }
-
-    private func shown() async throws -> (AppModel, UIWindow) {
-        let defaults = try XCTUnwrap(UserDefaults(suiteName: "NotesTests"))
-        defaults.removePersistentDomain(forName: "NotesTests")
-        let app = AppModel(atlas: try await AtlasTests.atlas(), defaults: defaults)
-        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.first as? UIWindowScene)
-        let window = UIWindow(windowScene: scene)
-        window.rootViewController = UIHostingController(rootView: RootView().environment(app).environment(Player.shared))
-        window.isHidden = false
-        self.window = window
-        return (app, window)
-    }
-
-    /// The screen has to have been drawn between two taps, as it is under a thumb.
-    private func drawn() async throws { try await Task.sleep(for: .milliseconds(300)) }
-
-    private func until(_ what: String, _ done: () -> Bool) async throws {
-        for _ in 0..<200 { if done() { return }; try await Task.sleep(for: .milliseconds(50)) }
-        XCTFail(what)
     }
 }

@@ -44,6 +44,7 @@ private struct AskFrame<Content: View>: View {
             .padding(.vertical, 20)
             .frame(maxWidth: .infinity)
         }
+        .keepsPlace()
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) { BackBar() }
         .toolbar(.hidden, for: .navigationBar)
@@ -71,6 +72,7 @@ struct AskAnswerPage: View {
 
     var body: some View {
         AskFrame(title: name, at: "Ask the Bible") {
+            if let prepared = page?.prepared { LeadPiece(prepared) }
             AskListenNote()
             if let page {
                 ForEach(page.blocks.indices, id: \.self) { block(page.blocks[$0]) }
@@ -112,7 +114,7 @@ struct AskAnswerPage: View {
         case .topic(let i): return (titles.topics[i].title, answers.topic(i).map { .topic(titles.topics[i].title, titles.topics[i].count, $0) })
         case .live(let text):
             switch await AskBook.find(text, in: a) {
-            case .question(let i): return (nil, question(i, typed: true))
+            case .question(let i): return (nil, question(i, typed: AskWords.words(text) != AskWords.words(titles.questions[i].title)))
             case .gathered(let g): return (nil, .gathered(g))
             case nil: return (nil, nil)
             }
@@ -222,8 +224,13 @@ struct AskPassage: View {
 /// One part of a prepared answer: the Bible's words, then where they are from.
 private struct AskPartCard: View {
     let part: AskPart
-    @State private var whole = false
+    @Stays private var whole: Bool
     @Environment(AppModel.self) private var app
+
+    init(part: AskPart) {
+        self.part = part
+        _whole = Stays(wrappedValue: false, "whole \(part.span.from) \(part.words ?? "")")
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
@@ -282,11 +289,11 @@ struct AskVersesPage: View {
     let count: Int
     let name: String
     @Environment(AppModel.self) private var app
-    @State private var open: NoteSpan?
+    @Stays("open") private var open: NoteSpan? = nil
 
     var body: some View {
         let books = AskPage.books(spans, in: app.atlas)
-        AskFrame(title: "\(count.formatted(AskIndex.commas)) verses", at: name) {
+        AskFrame(title: AskIndex.verses(count), at: name) {
             ForEach(books.indices, id: \.self) { i in
                 VStack(alignment: .leading, spacing: 8) {
                     Text(books[i].name).font(.headline).foregroundStyle(Color("Ink")).accessibilityAddTraits(.isHeader)
@@ -346,7 +353,7 @@ struct NavesKeys: View {
     let row: NavesRow
     let depth: Depth
     @Environment(AppModel.self) private var app
-    @State private var all = false
+    @Stays("naves") private var all = false
     @State private var about = false
 
     var body: some View {

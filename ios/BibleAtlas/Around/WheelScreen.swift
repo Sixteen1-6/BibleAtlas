@@ -146,7 +146,7 @@ struct WheelScreen: View {
             .padding(.top, 6)
             HStack(spacing: 8) {
                 step("chevron.left", -1)
-                Button { around.pages = [.book(book)] } label: { KeyText("More on \(b.name)", or: "More").frame(maxWidth: .infinity) }
+                Button { around.pages = [.book(book)] } label: { Text("More").frame(maxWidth: .infinity) }
                     .accessibilityLabel("More on \(b.name)")
                     .buttonStyle(BigKey(main: true))
                     .disabled(f == nil)

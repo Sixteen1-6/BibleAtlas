@@ -418,7 +418,7 @@ private struct Guide: View {
                 if let v, range.contains(v) { uncover(v) }
             }
             // The colors came up over the bar.
-            .onChange(of: MineStore.shared.isMarking) { _, on in
+            .onChange(of: app.mine.isMarking) { _, on in
                 if on, let v = app.focus, range.contains(v) { uncover(v) }
             }
             // A page swiped to may have been in place, and scrolled, before.

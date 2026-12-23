@@ -31,6 +31,8 @@ final class AppModel {
     let atlas: Atlas
     /// The tours, the wheel and the guide, and the way back to them.
     let around: Around
+    /// What is the reader's own. The small app inside the guide has one of its own.
+    let mine: MineStore
     /// The chapter on the page. Kept between visits.
     var place: Place {
         didSet {
@@ -41,12 +43,15 @@ final class AppModel {
             // Two chapters on, the reader has settled in: the way back goes.
             if let landed, place != landed, atlas.chapter(landed, step: 1) != place, atlas.chapter(landed, step: -1) != place { trail = [] }
             // Already there by another way.
-            while trail.last?.place == place { trail.removeLast() }
+            while let last = trail.last, last.place == place, last.search == nil { trail.removeLast() }
             if let d = try? JSONEncoder().encode(place) { defaults.set(d, forKey: "place") }
         }
     }
     var sheet: Sheet? {
-        didSet { if sheet == .books { focus = nil } }
+        didSet {
+            if sheet == .books { focus = nil }
+            if sheet != .search { searchBack = nil }
+        }
     }
     /// The verse the reader tapped: it stays lit, and the bar is about it.
     private(set) var focus: Int?
@@ -85,6 +90,19 @@ final class AppModel {
         var asked: Set<VerseTab> = []
         /// The page about the whole chapter that was open over it.
         var note: String?
+        /// Left when a tour, the wheel or the list had led there: this way back comes before theirs.
+        var isAway: Bool?
+        /// The search that was open over it.
+        var search: Sought?
+        /// The list of the reader's own verses and notes was open over it.
+        var isList: Bool?
+    }
+
+    /// A search a verse was followed from: its words, and the question whose answer was open.
+    struct Sought: Equatable, Codable {
+        var id = UUID()
+        let words: String
+        let question: String?
     }
 
     /// Where on a verse's screens the reader was when a verse was followed from them.
@@ -93,8 +111,8 @@ final class AppModel {
         var link: Int?, everyLink = false
         var journey: String?, stop = 0
         var writer: Int?
-        /// The pages that were open, one over the other, and the row of a list that was followed.
-        var way: Way?, row: Int?
+        /// The pages that were open, one over the other.
+        var way: Way?
         /// How deep the list of the verse's notes was unfolded.
         var unfolded: Depth?
     }
@@ -103,11 +121,18 @@ final class AppModel {
     @ObservationIgnored var stays: [Int: Stay] = [:]
     /// The pages open on each of the verse's screens.
     @ObservationIgnored var ways: [VerseTab: Way] = [:]
+    /// The pages over a verse's links, left by following a verse, with how long the way back then was.
+    @ObservationIgnored var walks: [Int: (walk: LinkWalk, trail: Int)] = [:]
     /// The pages open over a chapter: now, by chapter when a verse was followed from them,
     /// and those the next one opens at.
     @ObservationIgnored var chapterWay: Way?
     @ObservationIgnored private var chapterStays: [Place: Way] = [:]
     @ObservationIgnored private(set) var chapterBack: Way?
+    /// The search that is open, as it stands; each that a verse was followed from; and the
+    /// one the search opens at when it is gone back to.
+    @ObservationIgnored var searching: LeftSearch?
+    @ObservationIgnored private var searches: [UUID: LeftSearch] = [:]
+    @ObservationIgnored private(set) var searchBack: LeftSearch?
     /// The first verse in view on the page. Nothing is drawn from it.
     @ObservationIgnored var top: Int?
     @ObservationIgnored private var left: Spot?
@@ -117,7 +142,8 @@ final class AppModel {
     @ObservationIgnored private var reading: Place?
     @ObservationIgnored private let defaults: UserDefaults
 
-    init(atlas: Atlas, defaults: UserDefaults = .standard) {
+    init(atlas: Atlas, defaults: UserDefaults = .standard, mine: MineStore? = nil) {
+        self.mine = mine ?? .shared
         self.atlas = atlas
         self.defaults = defaults
         around = Around(defaults: defaults)
@@ -138,6 +164,7 @@ final class AppModel {
             asked = kept.here.asked
             tab = shows(kept.here.tab) ? kept.here.tab : .read
             trail = kept.trail
+            for i in trail.indices where trail[i].search?.words.isEmpty == true { trail[i].search = nil }
             landed = kept.landed
         }
         #if DEBUG
@@ -166,6 +193,7 @@ final class AppModel {
     func keep() {
         defaults.set(verseOnPage(place), forKey: "top")
         let here = Spot(place: place, verse: nil, focus: focus, tab: tab, asked: asked)
+        around.keep()
         defaults.set(focus == nil && trail.isEmpty ? nil : try? JSONEncoder().encode(Kept(here: here, trail: trail, landed: landed)), forKey: "verse")
     }
 
@@ -179,6 +207,8 @@ final class AppModel {
         ways = [:]
         // Looked at anew, it starts as every verse does.
         stays[v]?.unfolded = nil
+        stays[v]?.way = nil
+        walks[v] = nil
         focus = v
     }
 
@@ -204,7 +234,7 @@ final class AppModel {
     func open(note id: String, on v: Int) {
         let home = focus == v ? Way.Home.verse : .page
         if focus != v { tap(v) }
-        stays[v, default: .init()].way = Way(path: [.note(id, at: .simple)], home: home)
+        stays[v, default: .init()].way = Way(path: [.note(id, at: .simple)], home: home, tab: .more)
         go(.more)
     }
 
@@ -219,7 +249,7 @@ final class AppModel {
     func open(_ p: Place) { show(p, nil) }
 
     /// Close what is open and show this verse in its chapter. From another verse's
-    /// screens the reader is still looking at verses, so this one is then in focus.
+    /// screens, or a search, the reader is looking at verses, so this one is then in focus.
     func open(verse v: Int) {
         if let focus, focus != v, let way = ways[tab], !way.path.isEmpty { stays[focus, default: .init()].way = way }
         var note: String?
@@ -227,17 +257,16 @@ final class AppModel {
             note = id
             chapterStays[p] = chapterWay
         }
-        remember(leavingFor: atlas.place(of: v), verse: v, note: note)
-        show(atlas.place(of: v), Arrival(verse: v), focus: focus == nil ? nil : v)
-    }
-
-    /// The same from a row in the list of a word or a theme, which the way back then opens at.
-    func open(verse v: Int, from step: VerseStep, row: Int) {
-        if let focus, focus != v {
-            stays[focus, default: .init()].row = row
-            if ways[tab]?.path.last != step { ways[tab] = Way(path: [step]) }
+        var search: Sought?
+        if sheet == .search, let now = searching {
+            let s = Sought(words: now.isHelp ? "" : now.words, question: now.question)
+            searches = searches.filter { id, _ in trail.contains { $0.search?.id == id } }
+            searches[s.id] = now
+            search = s
         }
-        open(verse: v)
+        let isList = sheet == .mine(.list)
+        remember(leavingFor: atlas.place(of: v), verse: v, note: note, search: search, isList: isList)
+        show(atlas.place(of: v), Arrival(verse: v), focus: focus == nil && sheet != .search && !isList ? nil : v)
     }
 
     /// The same for a whole chapter that was searched for.
@@ -259,12 +288,16 @@ final class AppModel {
         keep()
     }
 
-    private func remember(leavingFor p: Place, verse v: Int? = nil, note: String? = nil) {
-        // In the same chapter only a page over the text is worth a way back: a verse's own, or the chapter's.
-        guard p != place || note != nil || (focus != nil && focus != v) else { return }
-        trail = trail.suffix(9) + [Spot(place: place, verse: verseOnPage(place), focus: focus, tab: tab, asked: asked, note: note)]
+    private func remember(leavingFor p: Place, verse v: Int? = nil, note: String? = nil, search: Sought? = nil, isList: Bool = false) {
+        // In the same chapter only a page over the text is worth a way back: a verse's own, the chapter's, a search, or the reader's list.
+        guard p != place || note != nil || search != nil || isList || (focus != nil && focus != v) else { return }
+        trail = trail.suffix(9) + [Spot(place: place, verse: verseOnPage(place), focus: focus, tab: tab, asked: asked, note: note, search: search, isList: isList ? true : nil)]
         landed = p
+        if around.home != nil { trail[trail.count - 1].isAway = true }
     }
+
+    /// Where the key above the bar leads, unless the reader is at that verse already.
+    var back: Spot? { trail.last.flatMap { $0.note == nil && $0.search == nil && $0.isList == nil && $0.focus != nil && $0.focus == focus ? nil : $0 } }
 
     /// Back to where the last link or search was followed from.
     func goBack() {
@@ -274,6 +307,12 @@ final class AppModel {
         if let note = s.note {
             chapterBack = chapterStays[s.place]
             sheet = .chapter(note, s.place)
+        }
+        if s.isList == true { sheet = .mine(.list) }
+        if let search = s.search {
+            // The app was closed since: its words are looked for anew.
+            searchBack = searches[search.id] ?? LeftSearch(words: search.words, question: search.question)
+            sheet = .search
         }
     }
 

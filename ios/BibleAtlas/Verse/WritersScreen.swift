@@ -44,6 +44,8 @@ struct WritersScreen: View {
         }
         .background(Color("Page").ignoresSafeArea())
         .task(id: Need(verse: verse, isOpen: isOpen, tries: tries)) { await load() }
+        // Another key of the verse can lead here to one writer.
+        .onChange(of: app.tab) { if app.tab == .writers { turnToNamed() } }
         .sheet(item: $sheet, onDismiss: { after?(); after = nil }) { s in
             Group {
                 switch s {
@@ -96,10 +98,15 @@ struct WritersScreen: View {
         guard !Task.isCancelled, got?.verse == v else { return }
         got?.failed = cards == nil
         got?.cards = cards
-        // Back from a verse that a note named: at the same writer.
-        let last = app.stays[v]?.writer
-        app.stays[v]?.writer = nil
-        at = cards?.first { $0.id == last }?.id ?? cards?.first?.id
+        at = cards?.first?.id
+        turnToNamed()
+    }
+
+    /// The writer whose words led to another verse, or whose whole note was asked for.
+    private func turnToNamed() {
+        guard let cards = found?.cards, let named = app.stays[verse]?.writer else { return }
+        app.stays[verse]?.writer = nil
+        if cards.contains(where: { $0.id == named }) { at = named }
     }
 
     // MARK: The verse

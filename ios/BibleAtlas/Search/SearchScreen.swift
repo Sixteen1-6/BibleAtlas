@@ -7,6 +7,22 @@
 
 import SwiftUI
 
+/// A search as it was left, for the way back from a verse that was followed from it.
+struct LeftSearch {
+    var words: String
+    /// The title of the question whose answer is open over the results.
+    var question: String?
+    /// Someone in danger: the words are kept nowhere but here.
+    var isHelp: Bool { answer?.isHelp == true }
+    fileprivate var answer: SearchAnswer?
+    fileprivate var answered: SearchScreen.Ask?
+    fileprivate var asks: [Asked] = []
+    fileprivate var index: AskIndex?
+    fileprivate var way = Way()
+
+    init(words: String, question: String?) { (self.words, self.question) = (words, question) }
+}
+
 struct SearchScreen: View {
     @Environment(AppModel.self) private var app
     @Environment(\.dismiss) private var dismiss
@@ -27,6 +43,21 @@ struct SearchScreen: View {
     /// A question sent before its answer was on the screen: it opens when it is.
     @State private var sent: String?
     @State private var hasBegun = false
+    /// The answer to open again, by its question's title, when only the words were kept.
+    @State private var wanted: String?
+
+    init(left: LeftSearch? = nil) {
+        guard let left else { return }
+        _text = State(initialValue: left.words)
+        _answer = State(initialValue: left.answer)
+        _answered = State(initialValue: left.answered)
+        _isPrepared = State(initialValue: left.answered?.isPrepared ?? false)
+        _asks = State(initialValue: left.asks)
+        _askIndex = State(initialValue: left.index)
+        _way = State(initialValue: left.way)
+        _hasBegun = State(initialValue: true)
+        _wanted = State(initialValue: left.answer == nil ? left.question : nil)
+    }
 
     /// Each of these finds its verse, with or without the KJV and ASV. One is a question, to show that those can be asked.
     static let examples = ["the lord is my shepherd", "do not be anxious", "in the beginning", "who is jesus", "John 3:16"]
@@ -38,8 +69,17 @@ struct SearchScreen: View {
             search
                 .toolbar(.hidden, for: .navigationBar)
                 .background { SwipesBack() }
-                .navigationDestination(for: VerseStep.self) { StepPage(step: $0, verse: app.atlas.verses(in: app.place).lowerBound, way: $way) }
+                .environment(\.steps, StepKeys(way: $way, left: way.left.start))
+                .navigationDestination(for: VerseStep.self) {
+                    StepPage(step: $0, verse: app.atlas.verses(in: app.place).lowerBound, way: $way)
+                        // Its words never slide under the handle either.
+                        .padding(.top, 18)
+                        .background(Color("Page"))
+                }
         }
+        .onChange(of: way, initial: true) { note() }
+        .onChange(of: answered) { note() }
+        .onChange(of: asks) { note() }
         .presentationDetents([.large])
         .presentationDragIndicator(.visible)
         .presentationBackground(Color("Page"))
@@ -78,18 +118,26 @@ struct SearchScreen: View {
             let ask = Ask(text: text, isPrepared: isPrepared)
             if isBlank {
                 answer = nil
+                answered = nil
                 asks = []
+            } else if answered == ask {
+                // As it was left.
             } else if let a = await SearchEngine.shared(app.atlas).answer(text), !Task.isCancelled {
                 if askIndex == nil { askIndex = await AskBook.index() }
                 let rows = await askIndex?.asked(for: a) ?? []
                 if Task.isCancelled { return }
+                way.left.start.toTop()
                 asks = rows
                 answer = a
                 answered = ask
-                if sent == a.query, let first = rows.first, AskIndex.opensOnReturn(first) { open(first) }
+                if let title = wanted, let askIndex {
+                    wanted = nil
+                    if let again = rows.first(where: { askIndex.label($0).title == title }) { way.path = [.ask(.asked(again))] }
+                } else if sent == a.query, let first = rows.first, AskIndex.opensOnReturn(first) {
+                    open(first)
+                }
                 sent = nil
-                // The heaviest files, only once something is being asked.
-                if rows.contains(where: { if case .live = $0 { true } else { false } }) { Task { await AskBook.warm(app.atlas) } }
+                await settle(rows)
             }
         }
         .task {
@@ -98,8 +146,27 @@ struct SearchScreen: View {
         }
     }
 
+    /// For the way back from a verse.
+    private func note() {
+        var now = LeftSearch(words: answered?.text ?? text, question: nil)
+        if case .ask(.asked(let asked))? = way.path.first { now.question = askIndex?.label(asked).title }
+        (now.answer, now.answered, now.asks, now.index, now.way) = (answer, answered, asks, askIndex, way)
+        app.searching = now
+    }
+
+    /// Once the reader rests: a question that leads to a prepared one listed under it is
+    /// that one, in the same place, and not both.
+    private func settle(_ rows: [Asked]) async {
+        guard let live = rows.first(where: { if case .live = $0 { true } else { false } }), case .live(let words) = live else { return }
+        // The heaviest files, only once something is being asked.
+        Task { await AskBook.warm(app.atlas) }
+        try? await Task.sleep(for: .milliseconds(400))
+        guard !Task.isCancelled, let q = await AskBook.prepared(for: words, in: app.atlas).map(Asked.question), !Task.isCancelled else { return }
+        if rows.contains(q), way.path.isEmpty { asks = rows.filter { $0 != q }.map { $0 == live ? q : $0 } }
+    }
+
     /// Ask again when the words change, and once more when older wording is ready.
-    private struct Ask: Hashable {
+    fileprivate struct Ask: Hashable {
         let text: String
         let isPrepared: Bool
     }
@@ -188,12 +255,13 @@ struct SearchScreen: View {
                             .accessibilityHint("Opens the verse in its chapter")
                         Rectangle().fill(Color("Hairline")).frame(height: 1).padding(.leading, 20)
                     }
-                    if let q = answer?.query, SearchEngine.isAboutEndingLife(q) { AskListenNote().padding(20) }
+                    if answer?.isHelp == true { AskListenNote().padding(20) }
                 }
                 // Not a bottom scroll anchor: with one, a list that arrives while the
                 // keyboard is leaving ends up with its best match above the top.
                 .frame(minHeight: space.size.height, alignment: .bottom)
             }
+            .keepsPlace()
             .scrollBounceBehavior(.basedOnSize)
             .scrollDismissesKeyboard(.immediately)
         }
@@ -250,7 +318,7 @@ struct SearchScreen: View {
                         .foregroundStyle(Color("Muted"))
                         .accessibilityHidden(true)
                 }
-                TextField("Words or a place", text: $text, prompt: Text("Words, or John 3:16").foregroundStyle(Color("Muted")))
+                TextField("Words or a place", text: $text, prompt: Text("Words, a question, or John 3:16").foregroundStyle(Color("Muted")))
                     .foregroundStyle(Color("Ink"))
                     .focused($typing)
                     // Names like "Elias" and short forms like "jn" are not mistakes.
@@ -312,13 +380,21 @@ struct SearchScreen: View {
     }
 
     private func open(_ asked: Asked) {
-        remember(answer?.query)
         typing = false
+        if case .care = asked {
+            guard let query = answer?.query else { return }
+            asks = []
+            Task { answer = await SearchEngine.shared(app.atlas).help(query) }
+            return
+        }
+        remember(answer?.query)
         way.path.append(.ask(.asked(asked)))
     }
 
     private func go(_ d: SearchAnswer.Destination) {
         remember(d.label)
+        // A place that was typed is no list to go back to.
+        app.searching = nil
         if let chapter = d.reference.chapter(in: app.atlas) { app.open(found: chapter) } else { app.open(verse: d.reference.first) }
     }
 
@@ -326,7 +402,7 @@ struct SearchScreen: View {
     private func say(_ s: String) { AccessibilityNotification.Announcement(s).post() }
 
     private func remember(_ query: String?) {
-        guard let query, !SearchEngine.isAboutEndingLife(query) else { return }
+        guard let query, answer?.isHelp != true, !SearchEngine.isAboutEndingLife(query) else { return }
         RecentSearches.add(query)
         recent = RecentSearches.all
     }

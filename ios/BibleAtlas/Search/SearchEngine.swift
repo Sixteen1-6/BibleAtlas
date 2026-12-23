@@ -29,6 +29,10 @@ struct SearchAnswer: Sendable {
     var rows: [Row] = []
     /// What to say when nothing was found.
     var nothing: String?
+    /// The typed words that are in no Bible here: slips of the thumb, or words of today.
+    var strange: [String] = []
+    /// The verses for someone in danger.
+    var isHelp = false
 }
 
 actor SearchEngine {
@@ -93,11 +97,7 @@ actor SearchEngine {
             // "Mathew 5:3" is a reference, not words to look for.
             if hasDigit { return out }
         }
-        if Self.isAboutEndingLife(query) {
-            out.note = "Help, and hope"
-            out.rows = hope()
-            return out
-        }
+        if Self.isAboutEndingLife(query) { return help(query) }
         if Self.isOriginalLetters(query) {
             out.nothing = "Search reads the English text. Try an English word, or a place like John 3:16."
             return out
@@ -111,6 +111,7 @@ actor SearchEngine {
             if text.isEmpty { note = [note, Self.leftOut].compactMap { $0 }.joined(separator: ". ") }
             return .init(verse: v, label: atlas.label(v, span: span), pieces: EnglishSearch.markWords(text, found.words), note: note)
         }
+        out.strange = found.guesses.map(\.typed) + found.unknown
         // "jn 3:99" is a place that is not there, not a word no verse uses.
         let limit = hasDigit ? Reference.limit(query, in: atlas) : nil
         if out.rows.isEmpty {
@@ -156,6 +157,8 @@ actor SearchEngine {
         let q = query.replacingOccurrences(of: "[’‘]", with: "'", options: .regularExpression)
         return endingLife.firstMatch(in: q, range: NSRange(q.startIndex..., in: q)) != nil
     }
+
+    func help(_ query: String) -> SearchAnswer { SearchAnswer(query: query, note: "Help, and hope", rows: hope(), isHelp: true) }
 
     /// The site's passages (web/src/ui/ask/AskSheet.tsx, HOPE).
     private func hope() -> [SearchAnswer.Row] {

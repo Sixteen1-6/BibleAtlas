@@ -83,13 +83,24 @@ struct GuideStage: View {
 
     // MARK: What it shows
 
+    /// What a reader may have kept, for the stops about that.
+    static var kept: MineKept {
+        let at = "2026-01-01T00:00:00.000Z"
+        return MineKept(learning: ["John.3.16": .init(step: 1, due: MineDays.name(.now, ahead: 3))],
+                        notes: ["John.3.16": .init(text: "We read this one together at breakfast.", at: at)],
+                        highlights: ["John.3.16": .init(color: MineColors.ready[0].color, at: at), "Ps.23.1": .init(color: MineColors.ready[4].color, at: at)])
+    }
+
     /// An app of its own at the scene's place. It keeps nothing.
     @MainActor static func model(_ s: GuideScene, _ atlas: Atlas) -> AppModel {
         let name = "guide.picture"
         let own = UserDefaults(suiteName: name)!
         own.removePersistentDomain(forName: name)
         own.set("done", forKey: Around.guided)
-        let app = AppModel(atlas: atlas, defaults: own)
+        // The reader's own highlights and notes are neither shown here nor changed from here.
+        let mine = MineStore(picture: s.isMine ? kept : MineKept())
+        mine.isMarking = s.light == .marks
+        let app = AppModel(atlas: atlas, defaults: own, mine: mine)
         app.around.isPicture = true
         app.depth = s.depth
         if let from = s.from.flatMap(atlas.verse(osis:)) {
@@ -137,6 +148,10 @@ struct GuideStage: View {
                 RootView().task { if let t = await Tours.load().all.first { app.follow(t, at: 4) } }
             case .wheel:
                 RootView().onAppear { app.openWheel() }
+            case .ownNote: if let v = app.focus { NavigationStack { OwnNotePage(verse: v) } }
+            case .practice: if let v = app.focus { NavigationStack { PracticePage(verses: [v]) } }
+            case .mine: MineList()
+            case .picture: if let v = app.focus { ShareSheet(verse: v) }
             }
         }
 
@@ -155,7 +170,7 @@ struct GuideStage: View {
         private func line(_ l: GuideScene.Light) -> some View {
             RoundedRectangle(cornerRadius: 16)
                 .strokeBorder(Color.accentColor, lineWidth: 4)
-                .frame(height: l == .bar ? 66 : 52)
+                .frame(height: l == .bar ? 66 : l == .row ? 52 : 118)
                 .padding(.horizontal, 3)
                 .padding(.bottom, l == .bar ? 0 : 60)
         }

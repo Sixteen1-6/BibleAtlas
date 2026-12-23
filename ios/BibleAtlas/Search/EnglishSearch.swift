@@ -193,6 +193,8 @@ struct EnglishSearch: Sendable {
             }
         }
         guard let best = hits.map(\.d).min() else { return [] }
+        // The Bible does not name itself, so "bibel" would be read as Babel. The site still does.
+        if w.first == UInt8(ascii: "b"), Array("bible".utf8).withUnsafeBufferPointer({ Self.distance(w, $0, 1, &scratch) }) <= 1 { return [] }
         return hits.filter { $0.d == best }.sorted { ($1.uses, $0.id) < ($0.uses, $1.id) }.prefix(3).map(\.id)
     }
 

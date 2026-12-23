@@ -36,9 +36,13 @@ struct DeepPage: View {
     @Environment(\.accessibilityReduceMotion) private var still
     @State private var plan: DeepPlan?
     @State private var failed = false
-    @State private var state = DeepState()
+    @State private var own = DeepState()
+    /// The same, there again when the page is gone back to.
+    @Stays("state") private var kept: DeepState? = nil
     @State private var work: Work?
     @AccessibilityFocusState private var head: String?
+
+    private var state: DeepState { kept ?? own }
 
     private struct Work: Identifiable { let id: String }
 
@@ -78,6 +82,7 @@ struct DeepPage: View {
         .environment(\.deepHead, $head)
         .environment(\.openURL, OpenURLAction(handler: opened))
         .sheet(item: $work) { WriterBookPage(shelf: $0.id, title: "About this source") }
+        .onAppear { if kept == nil { kept = own } }
         .task { if plan == nil { await read() } }
     }
 
@@ -398,6 +403,7 @@ private struct DeepPart: View {
                         DeepWords(runs: r.runs, style: id.isEmpty ? .body : .scripture, lights: id, lit: lit)
                     }
                 }
+                .modifier(RungKey(verse: Self.opened(by: r)))
                 .padding(.leading, CGFloat(r.step) * (large ? 6 : 14))
                 .padding(.vertical, 4)
                 .padding(.trailing, 6)
@@ -406,9 +412,16 @@ private struct DeepPart: View {
         }
     }
 
+    /// The verse a whole line is a key to: one with nothing else in it to tap.
+    private static func opened(by r: DeepRung) -> Int? {
+        r.mark == nil && r.ref == nil && !r.runs.contains { if case .pair = $0 { true } else { false } } ? r.number?.verse : nil
+    }
+
     /// The verse's number, a key to the verse.
     @ViewBuilder private func number(_ r: DeepRung) -> some View {
-        if let n = r.number {
+        if let n = r.number, Self.opened(by: r) != nil {
+            Text(n.words).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue")).frame(minWidth: 34, alignment: .leading)
+        } else if let n = r.number {
             Button { app.open(verse: n.verse) } label: {
                 Text(n.words).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
                     .frame(minWidth: 34, alignment: .leading)
@@ -551,6 +564,21 @@ private struct DeepPart: View {
         var t = AttributedString(s)
         t.languageIdentifier = "syc"
         return t
+    }
+}
+
+/// A line that is one key to its verse, or is left as it is.
+private struct RungKey: ViewModifier {
+    let verse: Int?
+    @Environment(AppModel.self) private var app
+
+    func body(content: Content) -> some View {
+        if let verse {
+            Button { app.open(verse: verse) } label: { content.frame(minHeight: 44).contentShape(Rectangle()) }
+                .buttonStyle(.plain)
+                .accessibilityElement(children: .combine)
+                .accessibilityHint("Opens it on the page")
+        } else { content }
     }
 }
 

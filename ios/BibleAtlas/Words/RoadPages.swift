@@ -7,8 +7,11 @@ import SwiftUI
 struct RoadsPage: View {
     @Bindable var walk: LinkWalk
     @Environment(AppModel.self) private var app
+    @Environment(\.steps) private var steps
     @State private var choosing = false
-    @State private var fine = false
+    @Stays("fine") private var fine = false
+    /// Counts the answers for other verses: each is read from its top.
+    @State private var answers = 0
     /// The votes asked for while the slider is moved.
     @State private var votes = 5.0
 
@@ -51,7 +54,13 @@ struct RoadsPage: View {
         } main: {
             Button { choosing = true } label: { Text("To another verse").frame(maxWidth: .infinity) }.buttonStyle(BigKey(main: true))
         }
-        .sheet(isPresented: $choosing) { VersePicker(from: walk.from) { walk.to = $0; choosing = false } }
+        .id(answers)
+        .sheet(isPresented: $choosing) {
+            VersePicker(from: walk.verse) {
+                (walk.from, walk.to) = (walk.verse, $0)
+                choosing = false
+            }
+        }
         .onChange(of: walk.least, initial: true) { votes = Double(walk.least) }
         // VoiceOver moves a slider by steps, with no end to a drag.
         .onChange(of: votes) { if UIAccessibility.isVoiceOverRunning { walk.least = Int(votes) } }
@@ -61,6 +70,10 @@ struct RoadsPage: View {
             let now = await RoadsFound.find(walk.from, walk.to, atLeast: walk.least, in: a)
             guard !Task.isCancelled else { return }
             walk.found = now
+            if let had, had.from != now.from || had.to != now.to {
+                steps.left?.toTop()
+                answers += 1
+            }
             if had != nil { AccessibilityNotification.Announcement(now.trouble ?? "\(now.headline(in: a)).").post() }
         }
     }
@@ -169,7 +182,7 @@ struct RoadWalkPage: View {
                         ForEach(s.pairs, id: \.self) { SharedPair(pair: $0, isFirst: $0 == s.pairs[0], from: road.verses[at - 1], to: v) }
                         if s.crosses { Credit(SharedWords.bridgeCredit) }
                     }
-                    Button("Read it in its chapter") { if let follow { follow(v) } else { app.open(verse: v) } }.buttonStyle(PieceKey()).padding(.top, 4)
+                    Button("Read it in its chapter") { app.open(verse: v, or: follow) }.buttonStyle(PieceKey()).padding(.top, 4)
                 }
                 .frame(maxWidth: 640, alignment: .leading)
                 .padding(.horizontal, 20)

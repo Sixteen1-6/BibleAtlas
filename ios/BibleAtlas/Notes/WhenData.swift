@@ -206,8 +206,9 @@ enum WhenLine: Sendable, Equatable {
 struct ChapterWhen: Sendable {
     static let framing = "One reference work's view. Scholars date some books differently; where this dictionary names other positions, they are shown."
     static let source = "Adapted from the Tyndale Open Bible Dictionary (Tyndale House Publishers, CC BY-SA 4.0). Quotations are word for word; the choice of era for each chapter is this app's."
-    /// The Written part until the commentary notice is finished: the dates are the dictionary's views.
-    static let closed = "when scholars date it"
+    /// The line of a chapter with nothing but dates of writing, until the commentary notice is
+    /// finished: the dates are the dictionary's views. The site says "Written: when scholars date it".
+    static let closed = "Tap for when it was written"
     /// Dates shown before the rest are asked for.
     static let few = 3
 
@@ -252,7 +253,9 @@ struct ChapterWhen: Sendable {
 
     /// The line, which names no dates of writing before the notice.
     func line(open: Bool) -> String {
-        [era.map { "When: \($0.summary)" }, written.isEmpty ? nil : "Written: \(open ? written : Self.closed)"].compactMap { $0 }.joined(separator: " · ")
+        let when = era.map { "When: \($0.summary)" }
+        guard open else { return when ?? Self.closed }
+        return [when, written.isEmpty ? nil : "Written: \(written)"].compactMap { $0 }.joined(separator: " · ")
     }
 
     /// How many dates "Show more" would add.

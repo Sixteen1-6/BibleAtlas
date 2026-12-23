@@ -139,6 +139,12 @@ enum AskBook {
         return await away { try find(text, tools) }
     }
 
+    /// The prepared question that words lead to, when they lead to one.
+    static func prepared(for text: String, in a: Atlas) async -> Int? {
+        guard let tools = await tools(a) else { return nil }
+        return await away { try tools.routing.route(AskReading(text, tools.index, meaning.get(), model.get()), tools.index, tools.atlas, quotes: tools.quotes) } ?? nil
+    }
+
     static func find(_ text: String, _ tools: AskGather) throws -> AskFound {
         let reading = try AskReading(text, tools.index, meaning.get(), model.get())
         if let q = tools.routing.route(reading, tools.index, tools.atlas, quotes: tools.quotes) { return .question(q) }

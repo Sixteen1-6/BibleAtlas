@@ -94,6 +94,8 @@ extension MineKept {
 /// read, or not all of it, is copied aside before anything is written in its place.
 struct MineFile: Sendable {
     let url: URL
+    /// How the phone takes it: the tests stand a full one in its place.
+    var put: @Sendable (Data, URL) throws -> Void = { try $0.write(to: $1, options: .atomic) }
 
     static let home = MineFile(url: URL.applicationSupportDirectory.appendingPathComponent("Mine/mine.json"))
 
@@ -120,13 +122,28 @@ struct MineFile: Sendable {
     func write(_ kept: MineKept, aside: Bool) throws -> URL? {
         let files = FileManager.default, folder = url.deletingLastPathComponent()
         try files.createDirectory(at: folder, withIntermediateDirectories: true)
-        var put: URL?
+        var copied: URL?
         if aside, files.fileExists(atPath: url.path) {
-            let copy = folder.appendingPathComponent("mine-set-aside-\(UUID().uuidString.prefix(8)).json")
+            let copy = folder.appendingPathComponent("\(Self.aside)\(UUID().uuidString.prefix(8)).json")
             try files.copyItem(at: url, to: copy)
-            put = copy
+            copied = copy
         }
-        try kept.data.write(to: url, options: .atomic)
-        return put
+        do {
+            try put(kept.data, url)
+        } catch {
+            // It will be tried again at the next change: a full phone is not filled with copies.
+            if let copied { try? files.removeItem(at: copied) }
+            throw error
+        }
+        return copied
+    }
+
+    private static let aside = "mine-set-aside-"
+
+    /// The file last put aside, in this visit or an earlier one, so that it can still be saved.
+    var lastAside: URL? {
+        let all = (try? FileManager.default.contentsOfDirectory(at: url.deletingLastPathComponent(), includingPropertiesForKeys: [.contentModificationDateKey])) ?? []
+        func date(_ u: URL) -> Date { (try? u.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate) ?? .distantPast }
+        return all.filter { $0.lastPathComponent.hasPrefix(Self.aside) }.max { date($0) < date($1) }
     }
 }

@@ -45,7 +45,8 @@ import XCTest
     func testEveryPanelIsTheSites() async throws {
         let a = try await AtlasTests.atlas(), tours = await Tours.load()
         XCTAssertEqual(Set(tours.at.keys), Set(Self.fixtures.panels.keys.compactMap(Int.init)))
-        XCTAssertEqual(tours.at.count, 50)
+        XCTAssertEqual(tours.at.count, 179)
+        XCTAssertEqual(tours.all.count, 6)
         for (key, site) in Self.fixtures.panels {
             let v = Int(key)!
             let ours = tours.at[v]!.flatMap { t -> [String] in
@@ -92,6 +93,11 @@ import XCTest
         // It stops at its ends, and nothing has changed the level.
         app.around.step(99)
         XCTAssertEqual(app.around.at, 5)
+        app.around.go(to: 99)
+        XCTAssertEqual(app.around.at, 5)
+        app.around.go(to: t.steps.count - 1)
+        XCTAssertEqual(app.around.at, t.steps.count - 1)
+        app.around.go(to: 5)
         app.around.endTour()
         XCTAssertNil(app.around.tour)
         XCTAssertNil(app.around.screen)
@@ -103,6 +109,42 @@ import XCTest
         app.comeBack()
         XCTAssertEqual(app.sheet, .explore)
         XCTAssertEqual(app.around.hub, t.steps[5])
+    }
+
+    func testATourIsThereAgain() async throws {
+        let a = try await AtlasTests.atlas(), d = UserDefaults(suiteName: "around.tests")!, tours = await Tours.load().all
+        var app = model(a)
+        func again() -> AppModel { app.keep(); return AppModel(atlas: a, defaults: d) }
+        // Closed by the phone with the tour open, or while a verse of it is read.
+        app.follow(tours[5], at: 20)
+        app = again()
+        XCTAssertEqual(app.around.screen, .tour)
+        XCTAssertEqual(app.around.tour, tours[5])
+        XCTAssertEqual(app.around.at, 20)
+        app.read(tours[5].steps[20], from: .tour)
+        app = again()
+        XCTAssertNil(app.around.screen)
+        XCTAssertEqual(app.around.home, .tour)
+        app.comeBack()
+        XCTAssertEqual(app.around.screen, .tour)
+        XCTAssertEqual(app.around.at, 20)
+        // Left, it does not come back by itself, and carries on from the same stop. Each has its own.
+        app.around.endTour()
+        app = again()
+        XCTAssertNil(app.around.tour)
+        XCTAssertNil(app.around.home)
+        XCTAssertEqual(app.around.stopped(tours[5]), 20)
+        XCTAssertNil(app.around.stopped(tours[0]))
+        app.follow(tours[0], at: 0)
+        XCTAssertNil(app.around.stopped(tours[0]))
+        app.around.step(1)
+        XCTAssertEqual(app.around.stopped(tours[0]), 1)
+        // Walked to its end, it starts from its first stop again.
+        app.around.go(to: tours[0].steps.count - 1)
+        app.around.endTour()
+        app = again()
+        XCTAssertNil(app.around.stopped(tours[0]))
+        XCTAssertEqual(app.around.stopped(tours[5]), 20)
     }
 
     // MARK: The most connected
@@ -219,8 +261,17 @@ import XCTest
         let a = try await AtlasTests.atlas(), app = model(a)
         XCTAssertTrue(app.around.offers)
         let was = (app.place, app.depth, Commentary.shared.isOpen)
+        let mine = MineStore.shared, kept = mine.kept, isMarking = mine.isMarking
         app.openGuide()
-        for (_, s, _) in GuideStops.all { _ = GuideStage.model(s.scene, a) }
+        for (_, s, _) in GuideStops.all {
+            let small = GuideStage.model(s.scene, a)
+            XCTAssertFalse(small.mine === mine, s.id)
+            XCTAssertEqual(small.mine.kept, s.scene.isMine ? GuideStage.kept : MineKept(), s.id)
+            // Even a change made there stays there.
+            small.mine.highlight("John.1.1", MineColors.ready[1].color)
+        }
+        XCTAssertEqual(mine.kept, kept)
+        XCTAssertEqual(mine.isMarking, isMarking)
         XCTAssertEqual(app.place, was.0)
         XCTAssertEqual(app.depth, was.1)
         XCTAssertEqual(Commentary.shared.isOpen, was.2)
@@ -239,7 +290,7 @@ import XCTest
         _ = await Tours.load()
         let tours = Tours.kept!
         ms("31,102 tour lines", 100) { for v in 0..<a.n { _ = tours.line(v) } }
-        ms("links of five tours", 50) { for t in tours.all { _ = a.edges(among: t.steps) } }
+        ms("links of the six tours", 50) { for t in tours.all { _ = a.edges(among: t.steps) } }
         ms("most connected verses, first time", 400) { _ = Hubs(a) }
         var w: Wheel!
         ms("the wheel, first time", 400) { w = Wheel(a) }

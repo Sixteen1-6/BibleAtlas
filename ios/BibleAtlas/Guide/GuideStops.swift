@@ -25,9 +25,9 @@ struct GuidePart: Identifiable, Equatable {
 
 /// How the small screen looks at a stop. What a scene leaves out is plain.
 struct GuideScene: Equatable {
-    enum Page: Equatable { case app, settings, sources, theme(String), ask(String), tour, hubs, wheel }
+    enum Page: Equatable { case app, settings, sources, theme(String), ask(String), tour, hubs, wheel, ownNote, practice, mine, picture }
     /// What to draw a line around, at the foot of the small screen.
-    enum Light: Equatable { case bar, row }
+    enum Light: Equatable { case bar, row, marks }
 
     var page = Page.app
     /// The verse in focus, as in the site's addresses.
@@ -39,6 +39,9 @@ struct GuideScene: Equatable {
     var light: Light?
     /// The verse was followed from another, so that there is a way back.
     var from: String?
+    /// Some verses are highlighted, written on and being learned. They are the picture's
+    /// own (GuideStage.kept), never the reader's.
+    var isMine = false
 }
 
 enum GuideStops {
@@ -73,7 +76,7 @@ enum GuideStops {
         ]),
         GuidePart(id: "reading", name: "Reading", about: "When a chapter happened, larger words, your own audio", stops: [
             GuideStop(id: "when", title: "When it happened",
-                      body: "Under the chapter’s name, a line says when its events took place and when it was written. Tap it for the sources behind each date.",
+                      body: "Under the chapter’s name, a line says when its events took place. Tap it for when the chapter was written, and for the sources behind each date.",
                       scene: GuideScene(chapter: "Exod.14.1")),
             GuideStop(id: "size", title: "Larger words, light or dark",
                       body: "Settings makes the words larger or smaller, and keeps the page light or dark, or as your phone has it.",
@@ -82,7 +85,7 @@ enum GuideStops {
                       body: "“Your own audio” is in the menu at the foot of the page. Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up.",
                       scene: GuideScene(chapter: "John.3.1", light: .bar)),
         ]),
-        GuidePart(id: "verse", name: "On an open verse", about: "Places, quotations, parallels, notes, sharing", stops: [
+        GuidePart(id: "verse", name: "On an open verse", about: "Places, quotations, parallels, notes, sharing, a picture", stops: [
             GuideStop(id: "places", title: "Places on a real map",
                       body: "When a verse names a place, open it on a map of the Bible lands.",
                       scene: GuideScene(verse: "Matt.2.1", tab: .places)),
@@ -95,13 +98,30 @@ enum GuideStops {
             GuideStop(id: "share", title: "Copy or share a verse",
                       body: "While you read, the open verse is named above the bar. The keys beside its name copy it or send it to someone.",
                       scene: GuideScene(verse: "John.3.16", light: .row)),
+            GuideStop(id: "picture", title: "Share a verse as a picture",
+                      body: "The share key beside the verse’s name makes a picture of it with its links in a night sky, ready to send or save. It comes in three shapes, and the words can go on their own too.",
+                      scene: GuideScene(page: .picture, verse: "John.3.16")),
+        ]),
+        GuidePart(id: "mine", name: "Your own verses and notes", about: "Highlights, your notes, learning by heart, the list of them", stops: [
+            GuideStop(id: "highlight", title: "Highlight in any color",
+                      body: "Tap a verse, then the marker beside its name. Pick a color, or mix one of your own. Tap the same color again to take it away.",
+                      scene: GuideScene(verse: "John.3.16", light: .marks, isMine: true)),
+            GuideStop(id: "own-notes", title: "Write your own notes",
+                      body: "The same marker has a key to add a note, for what you see in a verse. A small pencil then stands under the verse on the page, and a tap on it opens your note.",
+                      scene: GuideScene(page: .ownNote, verse: "John.3.16", isMine: true)),
+            GuideStop(id: "memorize", title: "Learn a verse by heart",
+                      body: "Memorize, beside the note key, starts with the whole verse to read out loud. A few words are hidden, then more, until you can say it all. The verse comes back the next day, a few days later, a week later, then once a month.",
+                      scene: GuideScene(page: .practice, verse: "John.3.16")),
+            GuideStop(id: "mine", title: "All of them in one list",
+                      body: "“Your verses and notes”, in the “...” menu at the foot of the page, lists what you are memorizing, your notes and your highlights. They are kept only on this iPhone, and you can save a copy there.",
+                      scene: GuideScene(page: .mine, isMine: true)),
         ]),
         GuidePart(id: "themes", name: "Themes and guided tours", about: "One idea followed from Genesis to Revelation", stops: [
             GuideStop(id: "theme", title: "Follow one theme",
                       body: "Here is the Lamb. A verse’s themes are under More, and each one leads to every verse that has it. Each theme follows real Hebrew and Greek words, so you can check every one.",
                       scene: GuideScene(page: .theme("lamb"))),
             GuideStop(id: "tour", title: "Take a guided tour",
-                      body: "A guided tour is a short walk through chosen verses. Next moves you along. Tours start from Explore, in the menu at the foot of the page, or from a verse that is on one.",
+                      body: "A guided tour is a short walk through chosen verses. Next moves you along, and the key with the number lists every stop. Tours start from Explore, in the “...” menu at the foot of the page, and carry on there from where you left.",
                       scene: GuideScene(page: .tour)),
         ]),
         GuidePart(id: "study", name: "Study", about: "Hebrew and Greek, why verses are linked, journeys, notes, the wheel", stops: [
@@ -112,16 +132,16 @@ enum GuideStops {
                       body: "At Study, two more keys stand under a link. Why linked shows the words both verses share, and how many readers voted for the link. Paths finds chains of links that lead from one verse to the other.",
                       scene: GuideScene(verse: "John.3.16", tab: .links, depth: .study)),
             GuideStop(id: "journeys", title: "Follow a journey",
-                      body: "Walk with Abraham, the Exodus, Jesus or Paul on the map of the Bible lands, stop by stop, with the verse for each.",
+                      body: "Walk with Abraham, the Exodus, Jesus or Paul on the map of the Bible lands, stop by stop, with the verse for each. At Study, the journeys are under Places on a verse that is a stop.",
                       scene: GuideScene(verse: "Acts.13.6", tab: .places, depth: .study)),
             GuideStop(id: "notes", title: "Study notes and more",
                       body: "At Study, More has more to show: the people a verse names, short notes from an open study Bible, old Bible dictionaries, and questions people often ask. Like all commentary, notes open after the notice.",
                       scene: GuideScene(verse: "John.3.16", tab: .more, depth: .study)),
             GuideStop(id: "hubs", title: "The most connected verses",
-                      body: "Explore lists the verses that the rest of the Bible leans on most. It is a good place to look around when you are not sure where to start.",
+                      body: "These are the verses that the rest of the Bible leans on most, a good place to look around when you are not sure where to start. They are in Explore, in the “...” menu. At Simple, tap “Study has two more” there.",
                       scene: GuideScene(page: .hubs, depth: .study)),
             GuideStop(id: "wheel", title: "The Bible as a wheel",
-                      body: "The wheel shows which books speak to each other most. Turn it with your thumb, and the book that comes to the foot lights its ribbons.",
+                      body: "The wheel shows which books speak to each other most. Turn it with your thumb, and the book that comes to the foot lights its ribbons. It is in Explore too, beside the most connected verses.",
                       scene: GuideScene(page: .wheel, depth: .study)),
         ]),
         GuidePart(id: "deep", name: "Deep", about: "How a verse is written, Christian writers, sources", stops: [
@@ -129,7 +149,7 @@ enum GuideStops {
                       body: "At Deep, More also shows how a passage is written: its figures of speech, its patterns, the way it is built and the choice of its words. In the New Testament it has the verse in Syriac too, an early translation.",
                       scene: GuideScene(verse: "John.1.1", tab: .more, depth: .deep)),
             GuideStop(id: "voices", title: "Christian writers",
-                      body: "What writers such as the Church Fathers, Luther, Calvin, Matthew Henry and John Wesley wrote about the verse, in their own words.",
+                      body: "What writers such as the Church Fathers, Luther, Calvin, Matthew Henry and John Wesley wrote about the verse, in their own words. At Deep they are under Writers, in the bar of an open verse.",
                       scene: GuideScene(verse: "John.3.16", tab: .writers, depth: .deep)),
             GuideStop(id: "sources", title: "Where everything comes from",
                       body: "Sources, at the end of Settings, lists the works the app uses: what each is for, who made it, and where to see it yourself.",
@@ -137,7 +157,7 @@ enum GuideStops {
         ]),
         GuidePart(id: "good", name: "Good to know", about: "Finding your way back, no connection needed", stops: [
             GuideStop(id: "back", title: "The way back",
-                      body: "After you follow a link or a search, a key above the bar takes you back to where you were. On every page that opens over another, Back is at the foot, by your thumb.",
+                      body: "After you follow a link, a search or an answer, a key above the bar takes you back to where you were. On nearly every page that opens over another, Back or Done is at the foot, by your thumb.",
                       scene: GuideScene(verse: "John.1.29", from: "Isa.53.7")),
             GuideStop(id: "offline", title: "It works without a connection",
                       body: "The text, its links, maps and notes are all on your phone. Only the pages of the website need a connection.",

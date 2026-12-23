@@ -80,6 +80,8 @@ struct AskIndex: Sendable {
     let topicWords: [[UInt16]]
     let topicNames: [[Int]]
     private let topicsNamed: [String: [Int]]
+    /// Every word the questions are asked in, and how often. Read only when a word is misspelt.
+    private let spelling: ReadOnce<[String: Int]>
 
     /// The longest question kept: room for a few sentences of what happened.
     static let longest = 400
@@ -91,6 +93,12 @@ struct AskIndex: Sendable {
     init(titles: AskTitles, also: [[String]]) {
         self.titles = titles
         self.also = also
+        spelling = ReadOnce {
+            var out: [String: Int] = [:]
+            for w in AskWords.stop { out[w] = 1 }
+            for s in titles.questions.map(\.title) + also.joined() { for w in AskWords.words(s) { out[w, default: 0] += 1 } }
+            return out
+        }
         var stems: [String: String] = [:]
         func stem(_ w: String) -> String {
             if let s = stems[w] { return s }
@@ -275,7 +283,77 @@ struct AskIndex: Sendable {
         // Search shows the verses for someone in danger itself.
         if SearchEngine.isAboutEndingLife(q) { return [] }
         let best = answer.rows.first.map { $0.pieces.map(\.text).joined() } ?? ""
-        return match(q, quoted: Self.holds(best, words: q))
+        let rows = match(q, quoted: Self.holds(best, words: q))
+        return answer.strange.isEmpty ? rows : again(q, misspelt: answer.strange, rows)
+    }
+
+    private static func isPrepared(_ asked: Asked) -> Bool { if case .question = asked { true } else { false } }
+
+    // MARK: Misspelt
+
+    /// What the words ask once their slips are put right, before what they ask as they
+    /// stand. The site looks for them only as they stand.
+    func again(_ query: String, misspelt: [String], _ rows: [Asked] = []) -> [Asked] {
+        let readings = readings(query, misspelt: misspelt)
+        // Someone in danger comes first, and only for a word that also sounds the same.
+        if readings.contains(where: { $0.isClose && SearchEngine.isAboutEndingLife($0.text) }) { return [.care] + rows }
+        guard !rows.contains(where: Self.isPrepared) else { return rows }
+        let asks = readings.filter { !SearchEngine.isAboutEndingLife($0.text) }
+        guard let first = asks.first else { return rows }
+        if let opened = asks.lazy.compactMap({ exact($0.text) }).first {
+            // The words with their slips would only ask the same once more.
+            return [.question(opened)] + rows.filter { if case .live = $0 { false } else { true } }
+        }
+        // Short words are too easily read as others ("wifi" as wife) for anything less than a whole question.
+        guard misspelt.allSatisfy({ AskWords.length($0) > 4 }) else { return rows }
+        let more = match(first.text).filter { !rows.contains($0) }
+        let prepared = more.filter(Self.isPrepared)
+        return prepared.isEmpty && rows.isEmpty ? more : prepared + rows
+    }
+
+    /// The words as they may have been meant, the likeliest first.
+    private func readings(_ query: String, misspelt: [String]) -> [(text: String, isClose: Bool)] {
+        guard let known = try? spelling.get() else { return [] }
+        var out: [(words: [String], isClose: Bool)] = [([], true)], changed = false
+        for w in AskWords.words(query) {
+            let near = misspelt.contains(w) && known[w] == nil ? Self.near(w, known) : []
+            if !near.isEmpty { changed = true }
+            out = near.isEmpty ? out.map { ($0.words + [w], $0.isClose) } : Array(near.flatMap { n in out.map { ($0.words + [n.word], $0.isClose && n.isClose) } }.prefix(9))
+        }
+        let end = AskWords.trimmed(query).hasSuffix("?") ? "?" : ""
+        return changed ? out.map { ($0.words.joined(separator: " ") + end, $0.isClose) } : []
+    }
+
+    /// The words a slip or two away, as search finds them: those that sound alike first, then the most used.
+    private static func near(_ w: String, _ known: [String: Int]) -> [(word: String, isClose: Bool)] {
+        let typed = Array(w.utf16), limit = typed.count >= 7 ? 2 : 1, outline = AskBooks.skeleton(typed)
+        guard typed.count >= 3, !w.contains(where: \.isNumber) else { return [] }
+        var hits: [(word: String, isClose: Bool, far: Double, uses: Int)] = []
+        for (word, uses) in known where word.utf8.first == w.utf8.first {
+            let x = Array(word.utf16)
+            guard abs(x.count - typed.count) <= limit else { continue }
+            let slips = slips(typed, x)
+            guard slips <= limit else { continue }
+            let isClose = AskBooks.skeleton(x) == outline
+            hits.append((word, isClose, Double(slips) - (isClose ? 0.5 : 0), uses))
+        }
+        guard let best = hits.map(\.far).min() else { return [] }
+        return hits.filter { $0.far == best }.sorted { ($1.uses, $0.word) < ($0.uses, $1.word) }.prefix(3).map { ($0.word, $0.isClose) }
+    }
+
+    /// Letters left out, put in, changed, or swapped with the one beside them.
+    private static func slips(_ a: [UInt16], _ b: [UInt16]) -> Int {
+        var two: [Int] = [], one = Array(0...b.count)
+        for i in 1...a.count {
+            var now = [i]
+            for j in stride(from: 1, through: b.count, by: 1) {
+                var v = min(one[j] + 1, now[j - 1] + 1, one[j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1))
+                if i > 1, j > 1, a[i - 1] == b[j - 2], a[i - 2] == b[j - 1] { v = min(v, two[j - 2] + 1) }
+                now.append(v)
+            }
+            (two, one) = (one, now)
+        }
+        return one[b.count]
     }
 
     /// Return opens an answer when the words ask something; a plain word may only be looked for.
@@ -291,12 +369,14 @@ struct AskIndex: Sendable {
     /// How a search row names what it would open: the words, and a quiet note.
     func label(_ asked: Asked) -> (title: String, note: String) {
         switch asked {
-        case .question(let q): (questions[q].title, "\(questions[q].count.formatted(Self.commas)) verses")
-        case .topic(let t): (titles.topics[t].title, "\(titles.topics[t].count.formatted(Self.commas)) verses")
+        case .question(let q): (questions[q].title, Self.verses(questions[q].count))
+        case .topic(let t): (titles.topics[t].title, Self.verses(titles.topics[t].count))
         case .care: ("Help, and hope", "verses for this")
         case .live(let text): (text, "the verses on it")
         }
     }
+
+    static func verses(_ n: Int) -> String { "\(n.formatted(commas)) verse\(n == 1 ? "" : "s")" }
 
     /// 1,234, wherever the phone is from, as the rest of the app's words are English.
     static let commas = IntegerFormatStyle<Int>(locale: Locale(identifier: "en_US"))
