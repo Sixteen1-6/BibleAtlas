@@ -40,6 +40,7 @@ struct SettingsScreen: View {
                 .listRowBackground(Color("Surface"))
                 Section {
                     line("hand.tap", "Tap a verse, and the bar below is about that verse: its links, its places and more. Tap it again to let it go.")
+                    line("highlighter", "This key beside a tapped verse highlights it, takes your own note, or helps you learn it by heart. The “...” menu lists them.")
                     line("arrow.left.and.right", "Swipe left or right to turn the chapter. Tap the chapter’s name to go anywhere.")
                     line("magnifyingglass", "Type a word, a reference or a question into search. A question is answered in the Bible’s own words.")
                     line("list.number", "Links are ranked by the votes of readers at OpenBible.info, and the strongest are lit first.")

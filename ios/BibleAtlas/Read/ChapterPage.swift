@@ -70,6 +70,7 @@ struct ChapterPage: View {
                     ChapterHead(place: place)
                     if ready {
                         ChapterLines(place: place)
+                        DueLine(place: place)
                         LazyVStack(alignment: .leading, spacing: 6) {
                             ForEach(range, id: \.self) { v in
                                 let i = v - range.lowerBound
@@ -249,7 +250,11 @@ struct VerseRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             row
-            if isLayered { LayersMark(verse: verse).padding(.leading, typeSize.isAccessibilitySize ? 0 : gutter + 6) }
+            HStack(spacing: 20) {
+                NoteMark(verse: verse)
+                if isLayered { LayersMark(verse: verse) }
+            }
+            .padding(.leading, typeSize.isAccessibilitySize ? 0 : gutter + 6)
         }
         .background { VerseGlow(verse: verse, light: light) }
     }
@@ -275,6 +280,7 @@ struct VerseRow: View {
         .accessibilityHint("Shows its links, places and more along the bottom")
         .accessibilityAddTraits(.isButton)
         .modifier(InFocus(verse: verse))
+        .modifier(SaysMine(verse: verse))
         .accessibilityAction(.default, open)
         .accessibilityFocused(heard, equals: verse)
     }
@@ -298,9 +304,9 @@ struct VerseRow: View {
         if english.isEmpty {
             Text(omittedVerse).scripture(scale: 0.85).foregroundStyle(Color("Muted"))
         } else if lines.isEmpty {
-            Text(english).scripture().foregroundStyle(Color("Ink"))
+            Text(english).scripture().foregroundStyle(Color("Ink")).highlighted(verse)
         } else {
-            VerseLines(lines: setLines(english, lines))
+            VerseLines(lines: setLines(english, lines)).highlighted(verse)
         }
     }
 }
@@ -317,6 +323,7 @@ private struct InFocus: ViewModifier {
 struct VerseLines: View {
     let lines: [SetLine]
     var scale: CGFloat = 1
+    @Environment(\.isHighlighted) private var isHighlighted
     @ScaledMetric(relativeTo: .body) private var step: CGFloat = 22
 
     var body: some View {
@@ -326,7 +333,7 @@ struct VerseLines: View {
                 Text(l.text.trimmingCharacters(in: .whitespaces))
                     .italic(l.kind == .title)
                     .scripture(scale: scale)
-                    .foregroundStyle(Color(l.kind == .title ? "Muted" : "Ink"))
+                    .foregroundStyle(Color(l.kind == .title && !isHighlighted ? "Muted" : "Ink"))
                     .padding(.leading, l.kind == .indent ? step : l.kind == .refrain ? step * 2 : 0)
                     .padding(.top, i > 0 && (l.gap || lines[i - 1].kind == .title) ? 12 : 0)
                     .fixedSize(horizontal: false, vertical: true)
@@ -409,6 +416,10 @@ private struct Guide: View {
                 light.held = false
                 rested()
                 if let v, range.contains(v) { uncover(v) }
+            }
+            // The colors came up over the bar.
+            .onChange(of: MineStore.shared.isMarking) { _, on in
+                if on, let v = app.focus, range.contains(v) { uncover(v) }
             }
             // A page swiped to may have been in place, and scrolled, before.
             .onChange(of: app.place == place) { _, here in

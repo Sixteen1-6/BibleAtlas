@@ -20,6 +20,7 @@ More is a list of what else the verse has: its strongest links in the Bible as w
 - `BibleAtlas/Read`: the page, the book picker, a word and a theme (the steps inside Words and More), Settings and its Sources, the site at a verse.
 - `BibleAtlas/Verse`: the bar of a tapped verse (`VerseBar`) and a screen for each of its keys. `Card.swift` holds the shape they share.
   - Links: `LinksMap` draws the site's arcs. The glow of every strong link behind them is a picture, `LinksGlow.heic`; when the links in the data change a test fails, and `scripts/glow.swift` draws it again.
+  - Share: `SharePicture` draws a verse as a picture in the site's three sizes and words (`web/src/ui/share.ts`), with the links map's own arcs and glow turned on their side; `ShareSheet` shows it. Without the photos line in `Info.plist` iOS leaves Save Image out of its share sheet.
   - Places: `PlaceMap` draws the site's own map data. A place is never shown as surer than the data says it is, and a journey's line to or from an uncertain one is dashed.
   - Writers: the notes the site shows, in the same words and order. They open only after the two-page commentary notice (`CommentaryNotice`), as on the site; anything else that is commentary, links to it included, must go behind it too.
 - `BibleAtlas/Notes`: the notes on a verse. `VerseNotes` lists them in the site's order; a note is a line under a verse, or nothing, and a page (`VerseNote`, in `Note.swift`). `MoreFinder` asks them all before More opens.
@@ -33,6 +34,9 @@ More is a list of what else the verse has: its strongest links in the Bible as w
 - `BibleAtlas/Ask`: Ask the Bible (`web/src/ui/ask`) in Swift. Search shows what a question opens; a verse's own line is `AskNote`; `AskNaves` names the Nave's subjects of a verse, headings only. `AskTables.swift` is made from the site's word lists: after they change, run `node ios/scripts/ask-tables.mjs`.
 - `BibleAtlas/Around`: what is not about one verse, all reached from Explore in the "..." menu: the guided tours, the most connected verses and the wheel of books.
 - `BibleAtlas/Guide`: "Show me around". When the app gains a feature, add a stop in `GuideStops.swift`. Its picture is the app itself, made smaller, behind the same commentary notice.
+- `BibleAtlas/Mine`: what is the reader's own: highlights, notes and verses learned by heart, as on the site (`web/src/data/mine.ts`, `web/src/ui/mine`). The pen beside a tapped verse's name opens the colors and the keys to a note and to memorizing (`MarkRow`); the "..." menu lists it all (`MineList`).
+  - `MineStore` keeps it in one file on the phone, `Application Support/Mine/mine.json`, with the site's own three lists in it. A file that cannot be read is put aside, never written over. Nothing is sent anywhere.
+  - "Save a copy" is the site's own text with one line under it that holds everything, colors and days too. The app brings back its own copies and the site's (`MineCopy`). The site cannot bring one back yet.
 - `BibleAtlas/Audio`: "Your own audio". `AudioShelf` is where a voice for everyone would plug in; none is included.
 
 `scripts/copy-data.sh` puts the data in the app. The writers' notes, the study notes, customs, dictionaries, layers and word studies are thousands of small files: `scripts/pack.sh` joins them into pressed packs there (the writers' 113 MB down to 32), which takes a few seconds the first time. How Ask tells one question from another (`meaning.json`, `model.bin`) is made by the site's own prebuild, or by `scripts/ask-meaning.mjs` where that has not run, which needs Node and about 40 seconds the first time.
@@ -52,6 +56,7 @@ These tests hold the app to the site's own code on every verse or chapter, by a 
 | `around` | `AroundTests` | `web/src/data/tours.ts`, `web/src/ui/Explore.tsx`, `Wheel.tsx`, `WheelCards.tsx` |
 | `deep` | `DeepTests` | the extras for figures, structure, patterns, what was seen, grammar and the Peshitta |
 | `when` | `WhenTests` | `web/src/ui/ChapterWhen.tsx`, `web/src/data/eras.ts` |
+| `mine` | `MineTests` | `web/src/data/mine.ts`, `web/src/ui/mine` |
 
 Those tests hold the words. `NotePagesTests` puts the pages of the same fixtures on the screen and holds them to showing those words at each level, nothing of a deeper one, and no commentary before the notice; a new page of commentary needs a verse to be tried on there.
 

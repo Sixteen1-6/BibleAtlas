@@ -140,10 +140,10 @@ struct FocusRow: View {
                 .foregroundStyle(Color("Ink"))
                 .lineLimit(1).minimumScaleFactor(0.7)
             Spacer(minLength: 8)
+            MarkKey()
             if !app.atlas.bsb[verse].isEmpty {
                 CopyKey(text: app.atlas.quotation(verse)).id(verse)
-                ShareLink(item: app.atlas.quotation(verse)) { face("square.and.arrow.up") }
-                    .accessibilityLabel("Share")
+                ShareKey(verse: verse)
             }
             Button { app.closeVerse() } label: { face("xmark").foregroundStyle(Color("Muted")) }
                 .accessibilityLabel("Close \(app.atlas.label(verse))")

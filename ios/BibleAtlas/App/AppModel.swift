@@ -11,6 +11,7 @@ final class AppModel {
         case player
         case settings
         case explore
+        case mine(MinePage)
         /// A note on a whole chapter.
         case chapter(String, Place)
         var id: String {
@@ -21,6 +22,7 @@ final class AppModel {
             case .player: "player"
             case .settings: "settings"
             case .explore: "explore"
+            case .mine(let page): page.id
             case .chapter(let id, _): id
             }
         }

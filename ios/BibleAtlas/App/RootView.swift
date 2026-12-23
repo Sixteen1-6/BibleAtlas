@@ -24,7 +24,9 @@ struct RootView: View {
             VStack(spacing: 0) {
                 if !covered { if let home = app.around.home { HomeKey(home: home) } else if let last = app.trail.last { BackKey(to: last) } }
                 if app.focus == nil, app.around.offers { GuideOffer() }
+                if !covered, app.sheet == nil { UndoRow() }
                 if !covered, let verse { FocusRow(verse: verse).transition(move) }
+                if !covered, let verse, MineStore.shared.isMarking { MarkRow(verse: verse).transition(move) }
                 if player.now != nil { MiniPlayer() }
                 ZStack {
                     if verse != nil, let items { VerseBar(items: items).transition(move) } else { BottomBar().transition(.opacity) }
@@ -53,6 +55,7 @@ struct RootView: View {
             case .player: FullPlayer()
             case .settings: SettingsScreen()
             case .explore: ExploreScreen()
+            case .mine(let page): MineSheet(page: page)
             case .chapter(let id, let place): ChapterSheet(id: id, place: place, way: app.chapterBack ?? Way())
             }
         }

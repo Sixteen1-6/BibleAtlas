@@ -30,6 +30,7 @@ struct BottomBar: View {
             Menu {
                 Button("Explore", systemImage: "map") { app.sheet = .explore }
                 Button("Settings", systemImage: "gearshape") { app.sheet = .settings }
+                Button("Your verses and notes", systemImage: "highlighter") { app.sheet = .mine(.list) }
                 Button("Your own audio", systemImage: "headphones") { app.sheet = .ownAudio }
             } label: { face("ellipsis") }
                 .accessibilityLabel("More")
