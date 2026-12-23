@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 23:50 UTC, against `main` at `e12df73` (the merge of #227, memorizing and verse notes), with this PR (highlights) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-23 at 01:00 UTC, against `main` at `82bc087` (the merge of #228, highlights), with this PR (no zoom on a double click) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,8 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the highlights PR (from claude/project-thread-0yrazj), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, e12df73 (#227,
+#   expect the merge of the double-click PR (from claude/project-thread-xgj2ah), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, 82bc087 (#228, highlights), e12df73 (#227,
 #   memorizing and notes), 946c328 (#226, the phone layout), 49e9ce7 (#224, the sky page's panels and
 #   67 stories), the merge of #223 (a second writer for two frame notes) and the merges of #222
 #   (definitions for 14 figures, from layers-figure-definitions), #221 (cited hand-off 51, from layers-figures-h51)
@@ -109,7 +109,12 @@ Terms used throughout:
 - **Layers** means the "Layers of meaning" notes on wordplay, names, allusions and so on.
 - **Ask** means "Ask the Bible".
 
-## 0. State on 2026-12-22
+## 0. State on 2026-12-23
+
+**A double click no longer zooms; a pinch does (from `claude/project-thread-xgj2ah`, after #228).** Shubhanshu, 2026-12-23: "for the webiste lets not zoom on double clcik only on pinch". Site code only, so the build id stays `8c9c5321edcd`.
+- A double click used to double the zoom on the Places map and put the arc map back to the whole Bible. Both are gone, and `touch-action: manipulation` on `html` stops two quick taps zooming the page on a phone. The Reset link, the 0 key, the + and - buttons and keys, and scrolling all still work.
+- `web/src/pinch.ts` (new) reads a laptop trackpad's pinch on the arc map, the Places map and /sky/. Chrome, Edge and Firefox send it as a wheel event with `ctrlKey`, in small steps, so it hardly moved the maps before. Safari sends gesture events, which used to zoom the whole page instead.
+- Safari's path was checked with made-up gesture events only, not on a Mac.
 
 **Memorizing and verse notes (#227, merged as `e12df73`, after #226).** Shubhanshu, 2026-12-22: "i think memerozie sicurpeure is the coolest part we will add that to the todos . and okay we could do notes but foro btoh lets do website first". Under an open verse, at every level, there are now quiet buttons, Memorize and Add a note (and Highlight, below). Site code only, so the build id stays `8c9c5321edcd`. The iPhone app gets both later.
 - **Where it is.** `web/src/data/mine.ts` (what is kept, and the days), `web/src/ui/mine/` (`index.tsx` is on every visit; `View.tsx`, the windows, is fetched when one opens; `words.ts` cuts a verse into words).

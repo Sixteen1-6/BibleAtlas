@@ -13,6 +13,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { type Atlas, label, loadAtlas, locate, verseIndex } from '../data/atlas';
 import { getVerse } from '../data/text';
 import { THREAD_VOTES, themeLinksOf } from '../data/thread';
+import { onSafariPinch, pinchOf } from '../pinch';
 import { GENRE, rgb } from '../ui/colors';
 import { type Stars, buildStars } from './layout';
 import { KINDS, KIND_COLOR, KIND_LABEL, KIND_PLURAL, type Kind, type Noun, type Nouns, type Step, type Tie, closeness, findPath, loadNouns, placeNouns, sharedVerses, tiesOf } from './nouns';
@@ -673,7 +674,8 @@ function Sky({ w }: { w: World }) {
     const wheel = (e: WheelEvent) => {
       e.preventDefault();
       idle = 0;
-      zoom(Math.exp(e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0015)));
+      const pinched = pinchOf(e);
+      zoom(pinched !== null ? 1 / pinched : Math.exp(e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0015)));
     };
     const pick = (cx: number, cy: number, radius: number): number | null => {
       const rect = canvas.getBoundingClientRect();
@@ -713,6 +715,10 @@ function Sky({ w }: { w: World }) {
     canvas.addEventListener('pointercancel', up);
     canvas.addEventListener('pointerleave', leave);
     canvas.addEventListener('wheel', wheel, { passive: false });
+    const stopPinch = onSafariPinch(canvas, (factor) => {
+      idle = 0;
+      zoom(1 / factor);
+    });
     zoomRef.current = zoom;
     return () => {
       cancelAnimationFrame(raf);
@@ -726,6 +732,7 @@ function Sky({ w }: { w: World }) {
       canvas.removeEventListener('pointercancel', up);
       canvas.removeEventListener('pointerleave', leave);
       canvas.removeEventListener('wheel', wheel);
+      stopPinch();
     };
   }, [a, st, pts]);
 

@@ -11,6 +11,7 @@ import { getVerse, isVerseLoaded } from '../data/text';
 import { ArcField, edgeInstances } from '../gl/arcs';
 import { BASELINE, BOOK_GAP, arcHeight, arcPath, clampView, toScreen, verseAt, verseX, type View } from '../gl/layout';
 import { atLeast } from '../depth';
+import { onSafariPinch, pinchOf } from '../pinch';
 import * as S from '../state';
 import { ARC, type ArcColorMode, GENRE, KIND, ROAD_GOLD, SPECTRUM_CSS } from './colors';
 import { type LinkKind, kindLinks } from './mapKinds';
@@ -219,7 +220,7 @@ export function AtlasMap({ a }: { a: Atlas }) {
     setView({ scale, offset: xn - px / (scale * w) });
   };
 
-  const localX = (e: PointerEvent | WheelEvent) => e.clientX - wrap.current!.getBoundingClientRect().left;
+  const localX = (e: MouseEvent) => e.clientX - wrap.current!.getBoundingClientRect().left;
   const localY = (e: PointerEvent) => e.clientY - wrap.current!.getBoundingClientRect().top;
 
   /** The selected verse's arc nearest a point in the sky, if one passes within reach.
@@ -382,6 +383,11 @@ export function AtlasMap({ a }: { a: Atlas }) {
 
   const onWheel = (e: WheelEvent) => {
     e.preventDefault();
+    const pinched = pinchOf(e);
+    if (pinched !== null) {
+      zoomAround(localX(e), pinched);
+      return;
+    }
     const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
     if (Math.abs(e.deltaX) > Math.abs(dy)) {
       const v = S.view.value;
@@ -393,7 +399,11 @@ export function AtlasMap({ a }: { a: Atlas }) {
     const el = wrap.current;
     if (!el) return;
     el.addEventListener('wheel', onWheel, { passive: false });
-    return () => el.removeEventListener('wheel', onWheel);
+    const stop = onSafariPinch(el, (factor, e) => zoomAround(localX(e), factor));
+    return () => {
+      el.removeEventListener('wheel', onWheel);
+      stop();
+    };
   });
 
   const onKey = (e: KeyboardEvent) => {
@@ -676,7 +686,7 @@ export function AtlasMap({ a }: { a: Atlas }) {
 
   return (
     <div class="map" ref={wrap} tabIndex={0} aria-label="Cross-reference map. Arrow keys move the selection, plus and minus zoom, 0 resets." onKeyDown={onKey}>
-      <canvas key={gen} class="arcs" ref={canvas} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp} onPointerLeave={onLeave} onDblClick={() => setView({ scale: 1, offset: 0 })} />
+      <canvas key={gen} class="arcs" ref={canvas} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp} onPointerLeave={onLeave} />
       <svg class="overlay" width={w} height={h} aria-hidden="true">
         {bookBands}
         {readLayer}
