@@ -1,10 +1,11 @@
 // The map itself: the Bible lands drawn on a canvas from base.json, with the
 // places on top. No tiles and no keys, so it works offline. Drag or use one
-// finger to pan, pinch or use the wheel to zoom, double-tap to zoom in.
+// finger to pan, pinch or use the wheel to zoom.
 //
 // Coordinates are projected once: x = longitude × cos 32°, y = −latitude, so
 // distances look right in the middle of the map (32° N).
 
+import { onSafariPinch, pinchOf } from '../../../pinch';
 import type { BaseFile } from './model';
 
 const K = Math.cos((32 * Math.PI) / 180);
@@ -261,10 +262,12 @@ export class MapView {
     on('pointerup', (e) => this.up(e, true));
     on('pointercancel', (e) => this.up(e, false));
     on('wheel', (e) => this.wheel(e), { passive: false });
-    on('dblclick', (e) => {
-      const p = this.local(e);
-      this.zoomAt(2, p.x, p.y, true);
-    });
+    this.off.push(
+      onSafariPinch(canvas, (factor, e) => {
+        const p = this.local(e);
+        this.zoomAt(factor, p.x, p.y);
+      }),
+    );
     this.readTheme();
   }
 
@@ -525,7 +528,7 @@ export class MapView {
     e.preventDefault();
     const p = this.local(e);
     const unit = e.deltaMode === 1 ? 0.06 : e.deltaMode === 2 ? 0.6 : 0.0018;
-    this.zoomAt(Math.exp(-e.deltaY * unit), p.x, p.y, false);
+    this.zoomAt(pinchOf(e) ?? Math.exp(-e.deltaY * unit), p.x, p.y, false);
   }
 
   private tap(x: number, y: number): void {
