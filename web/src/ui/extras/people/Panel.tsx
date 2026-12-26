@@ -61,6 +61,19 @@ function PersonView({ props, i, open }: { props: PanelProps<Data>; i: number; op
           ))}
         </p>
       )}
+      {p.said.length > 0 && (
+        <p class="x-people-said">
+          {p.said.map(([v, whom, words], k) => (
+            <span key={v}>
+              {k > 0 && ' '}
+              <button type="button" class="x-people-link" data-lv={v} onClick={() => navigate(v)}>
+                {label(a, v)}
+              </button>{' '}
+              says of {whom}, “{words}.”
+            </span>
+          ))}
+        </p>
+      )}
       {shown.map((v) => (
         <Passage key={v} a={a} from={v} navigate={navigate} />
       ))}

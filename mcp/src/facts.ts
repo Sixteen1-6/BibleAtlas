@@ -195,7 +195,8 @@ export const differences = (a: Atlas) =>
   once('differences', async () => {
     const { notes } = await json<{ notes: Record<string, Difference[]> }>('extras/readings/notes.json');
     const all = new Map(Object.entries(notes).map(([v, l]) => [Number(v), [...l]]));
-    const letters = (t: string) => t.replace(/[^\p{L}\p{N}]/gu, '');
+    // The BSB's apostrophe (ʼ) counts as a letter; the build writes it as ’.
+    const letters = (t: string) => t.replace(/[^\p{L}\p{N}]|\p{Lm}/gu, '');
     for (const [at, foots] of Object.entries(printed)) {
       const [, osis, c, v] = /^(\S+) (\d+):(\d+)$/.exec(at) ?? [];
       const book = a.books.findIndex((k) => k.osis === osis);

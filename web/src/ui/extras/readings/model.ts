@@ -9,6 +9,8 @@ import type { VerseRef } from '../types';
 export const READS = 0;
 export const ADDS = 1;
 export const LACKS = 2;
+/** On a line: a footnote given whole, as printed, since the build does not read it into parts. */
+const PRINTED = 3;
 
 /** [verse, what they do, who (an index of WHO), the words when short or null for
  * a verse only they have, how many footnotes] */
@@ -46,8 +48,11 @@ export interface Note {
   near: boolean;
   /** The footnote calls this Bible's wording a probable reading. */
   likely: boolean;
+  /** None in a footnote given as printed. */
   others: Other[];
   foot: string;
+  /** With a footnote given as printed: its short names and what each stands for. */
+  names?: [string, string][];
 }
 
 export interface NotesFile {
@@ -75,6 +80,7 @@ const DOES: readonly (readonly [many: string, one: string])[] = [
 const LONG = ['other words here', 'more words here', 'some of these words'];
 
 export function lineOf([, kind, by, words, n]: Line): string {
+  if (kind === PRINTED) return `Old copies and translations differ ${n > 1 ? `in ${n} places` : 'here'}`;
   const [who, many] = WHO[by];
   const what = words === null ? (kind === LACKS ? 'this passage' : 'this verse') : words ? `“${words}”` : LONG[kind];
   return `${who} ${DOES[kind][many ? 0 : 1]} ${what}${n > 1 ? ` and ${n - 1} more` : ''}`;
