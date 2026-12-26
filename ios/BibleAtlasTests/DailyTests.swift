@@ -163,6 +163,32 @@ import XCTest
         }
     }
 
+    /// The Lock Screen's verse rests too: five years at least before the same feast,
+    /// or the same date, has it again. And no short verse stands for more than two others.
+    func testTheShortVerseRestsAsWell() {
+        for r in ["US", "GB", "AU", ""] {
+            var last: [String: Int] = [:]
+            for day in days(2026, 2060) {
+                let v = book.verse(day, region: r), m = DailyCalendar.marked(day, region: r)
+                let ofYear = day.n - DailyDay(day.year, 1, 1).n - (day.year % 4 == 0 && day.n >= DailyDay(day.year, 3, 1).n ? 1 : 0)
+                // February 29 is not the date of the day after it.
+                let leap = day == DailyDay(day.year, 3, 1) - 1 && ofYear == 59
+                var when = ["date \(ofYear)\(leap ? " leap" : "")"]
+                if let m { when.append("\(m.list) \(m.name ?? String(m.place))") }
+                for x in Set(verses(v.verse.osis) + [v.short.osis]) {
+                    for w in when {
+                        if let y = last.updateValue(day.year, forKey: "\(w) \(x)") { XCTAssertGreaterThanOrEqual(day.year - y, 5, "\(x), \(w), \(day.year) \(r)") }
+                    }
+                }
+            }
+        }
+        for e in book.editions {
+            var uses: [String: Int] = [:]
+            for pair in every(e) { uses[pair.last!, default: 0] += 1 }
+            XCTAssertEqual(uses.filter { $0.value > 2 }, [:])
+        }
+    }
+
     func testANewEditionChangesNoDayBeforeIt() {
         let one = book.editions[0]
         let two = DailyBook.Edition(from: "2028-01-01", lists: one.lists.mapValues { $0.reversed() + $0.prefix(1) }, ordinary: one.ordinary.reversed())
