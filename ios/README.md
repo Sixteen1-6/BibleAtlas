@@ -39,6 +39,11 @@ More is a list of what else the verse has: its strongest links in the Bible as w
 - `BibleAtlas/Mine`: what is the reader's own: highlights, notes and verses learned by heart, as on the site (`web/src/data/mine.ts`, `web/src/ui/mine`). The pen beside a tapped verse's name opens the colors and the keys to a note and to memorizing (`MarkRow`); the "..." menu says how many verses are ready to practice and lists it all (`MineList`).
   - `MineStore` keeps it in one file on the phone, `Application Support/Mine/mine.json`, with the site's own three lists in it. A file that cannot be read is put aside, never written over, and the list goes on offering to save it. The page reads only `colors` and `written` there, so that a letter typed in a note draws no verse again. Nothing is sent anywhere.
   - "Save a copy" is the site's own text with one line under it that holds everything, colors and days too. The app brings back its own copies and the site's (`MineCopy`). The site cannot bring one back yet.
+- `BibleAtlas/Aloud`: memorizing out loud, all of it with what iOS has built in. `ReadToMe` reads a verse a phrase at a time and waits while it is said back, on the practice page ("Hear it") and hands-free over the verses being learned (`HandsFreePage`), where it goes on with the phone locked and never uses the microphone. `SayIt` lights up each word as it is heard ("Say it") and, once every word is hidden, whispers the next one after a pause.
+  - It never grades: `HeardWords` forgives a mishearing, a name most of all, and only the reader says whether they had it.
+  - Hearing is Apple's `SpeechTranscriber`, which works on the phone itself and needs iOS 26; where it is missing "Say it" is not shown. Nothing said is sent or kept. iOS may fetch its English file once.
+  - A practice borrows the sound (`SoundTurn.borrow`): the chapters or Listen are paused, keep their bar and place, and have the lock screen and the headphones' button back after it.
+  - In the simulator the mouth and the ear are always silent stand-ins, so nothing is heard from or by the computer; `-debugAround practice -debugVerse 26136 -debugSaid "For God|so loved"` shows it. The real ones run only on an iPhone.
 - `BibleAtlas/Audio`: "Your own audio". `AudioShelf` is where a voice for everyone would plug in; none is included.
 - `BibleAtlas/Listen`: "Listen", talks and other recordings from a folder the reader chooses, one at a time. See below.
 
@@ -48,7 +53,7 @@ The reader chooses a folder once. The app copies its recordings to `Application 
 
 The chapters (`Player`) and Listen are two players. `SoundTurn` says which one has the sound, the lock screen and the headphones; the other is paused, and only one bar shows.
 
-"Play Listen" (`PlayListen`) is an action in Shortcuts. It goes on where the reader stopped, or plays another recording when that one was finished. If something else is playing, it does nothing. To have it start when headphones connect:
+"Play Listen" (`PlayListen`) is an action in Shortcuts. It goes on where the reader stopped, or plays another recording when that one was finished. A recording whose copy is missing or does not open makes way for another. If something else is playing, it does nothing. To have it start when headphones connect:
 
 1. Open Bible Atlas, choose "Listen" in the "..." menu, and choose the folder.
 2. In Shortcuts, open Automation, add one for Bluetooth, choose the headphones, and choose "Run Immediately".

@@ -30,7 +30,7 @@ enum VerseLinks {
         let found = await LinkKinds.passages(v, depth: depth, in: atlas)
         let list = await Task.detached(priority: .userInitiated) { atlas.links(of: v) }.value
         let spans = Dictionary(uniqueKeysWithValues: found.map { ($0.passage.lowerBound, $0.passage.count) }), linked = Set(list.map(\.verse))
-        let all = list.map { l in spans[l.verse].map { Link(verse: l.verse, span: max($0, l.span), votes: l.votes) } ?? l }
+        let all = list.map { l in spans[l.verse].map { $0 <= l.span ? l : Link(verse: l.verse, span: $0, votes: l.votes, voted: l.span) } ?? l }
             + found.filter { !linked.contains($0.passage.lowerBound) }.map { Link(verse: $0.passage.lowerBound, span: $0.passage.count, votes: 0) }
         return (all, Dictionary(uniqueKeysWithValues: found.map { ($0.passage.lowerBound, $0.kind) }))
     }

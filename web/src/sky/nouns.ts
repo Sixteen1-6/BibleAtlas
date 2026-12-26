@@ -38,6 +38,8 @@ export interface Noun {
   roots?: number[];
   /** Family, by noun index (people only). */
   family?: { father: number[]; mother: number[]; partners: number[]; children: number[]; siblings: number[] };
+  /** The Bible's own words on a tie in the family: [verse, whom it speaks of, its words]. */
+  said?: [number, string, string][];
 }
 
 export interface Nouns {
@@ -55,6 +57,7 @@ export async function getJson<T>(a: Atlas, file: string): Promise<T> {
 
 interface PeopleFile {
   people: [string, number[], number[][]][];
+  notes?: [number, [number, string, string][]][];
 }
 interface PlacesFile {
   names: string[];
@@ -97,6 +100,8 @@ export async function loadNouns(a: Atlas): Promise<Nouns> {
     const at = (xs: number[]) => xs.filter((x) => x >= 0 && x < pf.people.length).map((x) => personBase + x);
     list[personBase + i].family = { father: at(father), mother: at(mother), partners: at(partners), children: at(children), siblings: at(siblings) };
   });
+
+  for (const [i, said] of pf.notes ?? []) list[personBase + i].said = said;
 
   // Places: per verse, [verse step, count, place or -(alt + 1), ...].
   const placeVerses: number[][] = rf.names.map(() => []);

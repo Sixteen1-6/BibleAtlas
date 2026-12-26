@@ -42,6 +42,9 @@ final class ReadToMe: TakesTurns {
     @ObservationIgnored private(set) var verses: [Verse] = []
     @ObservationIgnored private var steps: [Step] = []
     @ObservationIgnored private var step = 0
+    /// When this phrase was begun, and whether it was read to its end.
+    @ObservationIgnored private var began = Date()
+    @ObservationIgnored private var isRead = false
     @ObservationIgnored private var work: Task<Void, Never>?
     @ObservationIgnored private var mouth: (any Mouth)?
     @ObservationIgnored private var lock: LockScreen?
@@ -76,9 +79,10 @@ final class ReadToMe: TakesTurns {
     func toggle() { if doing == .paused { goOn() } else { pause() } }
 
     func pause() {
-        guard doing == .reading || doing == .yourTurn else { return }
         goOnAfter = false
+        guard doing == .reading || doing == .yourTurn else { return }
         halt()
+        mouth?.pause()
         doing = .paused
         tell()
     }
@@ -88,7 +92,7 @@ final class ReadToMe: TakesTurns {
     /// On to the next phrase, without waiting.
     func next() { move(to: step + 1) }
     /// This phrase again, or the one before when it was only just begun.
-    func back() { move(to: max(0, doing == .yourTurn ? step : step - 1)) }
+    func back() { move(to: max(0, isRead || Date().timeIntervalSince(began) > 1.5 ? step : step - 1)) }
     func nextVerse() { move(to: steps[min(step, steps.count - 1)...].firstIndex { $0.verse > at } ?? steps.count) }
 
     /// Stop, and give the sound back to whoever had it.
@@ -133,9 +137,12 @@ final class ReadToMe: TakesTurns {
         }
         while step < steps.count {
             show()
-            let s = steps[step], began = Date()
+            let s = steps[step]
+            began = Date()
+            isRead = false
             await mouth.say(s.spoken, softly: false)
             guard !Task.isCancelled else { return }
+            isRead = true
             if s.words != nil {
                 doing = .yourTurn
                 tell()
@@ -188,9 +195,11 @@ final class ReadToMe: TakesTurns {
         on(AVAudioSession.interruptionNotification) { r, n in
             guard let raw = n.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt, let type = AVAudioSession.InterruptionType(rawValue: raw) else { return }
             if type == .began {
+                // Headphones put away: never go on aloud.
+                let isUnplugged = n.userInfo?[AVAudioSessionInterruptionReasonKey] as? UInt == AVAudioSession.InterruptionReason.routeDisconnected.rawValue
                 let was = r.doing == .reading || r.doing == .yourTurn || r.goOnAfter
                 r.pause()
-                r.goOnAfter = was
+                r.goOnAfter = was && !isUnplugged
             } else {
                 let options = AVAudioSession.InterruptionOptions(rawValue: n.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0)
                 let go = r.goOnAfter && options.contains(.shouldResume)

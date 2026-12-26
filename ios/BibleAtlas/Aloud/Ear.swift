@@ -36,6 +36,7 @@ final class PhoneEar: Ear {
     private var reading: Task<Void, Never>?
     private var input: AsyncStream<AnalyzerInput>.Continuation?
     private var changes: (any NSObjectProtocol)?
+    private var hold: SoundHold?
     private let level = Level()
     private var turn = 0
 
@@ -66,37 +67,44 @@ final class PhoneEar: Ear {
         try await analyzer.prepareToAnalyze(in: format)
         try stillWanted()
 
-        guard await Player.takeMicrophone() else { throw EarTrouble.busy }
+        guard let hold = await SoundHold.take(microphone: true) else { throw EarTrouble.busy }
+        guard mine == turn, !Task.isCancelled else {
+            hold.letGo()
+            throw CancellationError()
+        }
+        self.hold = hold
+        let engine = AVAudioEngine(), (stream, input) = AsyncStream.makeStream(of: AnalyzerInput.self)
+        self.engine = engine
+        self.input = input
+        self.analyzer = analyzer
+        level.reset()
+        // The engine stops by itself when headphones come or go, and often once more just after
+        // the microphone is turned on. It must not be touched, or let go of, inside this call.
+        changes = NotificationCenter.default.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: nil) { [weak self] _ in
+            DispatchQueue.main.async {
+                MainActor.assumeIsolated {
+                    guard let self, self.turn == mine, let engine = self.engine else { return }
+                    if !Self.begin(engine, self.level, to: format, input) { lost() }
+                }
+            }
+        }
+        reading = Task { [weak self] in
+            var sure = ""
+            do {
+                for try await r in words.results {
+                    guard let self, self.turn == mine else { return }
+                    let text = String(r.text.characters)
+                    heard(sure + " " + text)
+                    if r.isFinal { sure += " " + text }
+                }
+            } catch { if let self, self.turn == mine { lost() } }
+        }
         do {
-            try stillWanted()
-            let engine = AVAudioEngine(), (stream, input) = AsyncStream.makeStream(of: AnalyzerInput.self)
-            level.reset()
-            guard Self.listen(engine, level, to: format, input) else { throw EarTrouble.busy }
-            engine.prepare()
-            do { try engine.start() } catch { throw EarTrouble.busy }
-            self.engine = engine
-            self.input = input
-            self.analyzer = analyzer
-            // Headphones came or went: what was being heard has stopped.
-            changes = NotificationCenter.default.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main) { [weak self] _ in
-                MainActor.assumeIsolated { if let self, self.turn == mine { lost() } }
-            }
-            reading = Task { [weak self] in
-                var sure = ""
-                do {
-                    for try await r in words.results {
-                        guard let self, self.turn == mine else { return }
-                        let text = String(r.text.characters)
-                        heard(sure + " " + text)
-                        if r.isFinal { sure += " " + text }
-                    }
-                } catch { if let self, self.turn == mine { lost() } }
-            }
+            guard Self.begin(engine, level, to: format, input) else { throw EarTrouble.busy }
             try await analyzer.start(inputSequence: stream)
             try stillWanted()
         } catch {
             if mine == turn { close() }
-            if engine == nil { Player.letGo() }
             throw error
         }
     }
@@ -105,17 +113,28 @@ final class PhoneEar: Ear {
         turn += 1
         if let changes { NotificationCenter.default.removeObserver(changes) }
         changes = nil
-        guard let engine else { return }
-        engine.inputNode.removeTap(onBus: 0)
-        engine.stop()
-        self.engine = nil
-        input?.finish()
-        input = nil
         reading?.cancel()
         reading = nil
+        if let engine {
+            engine.inputNode.removeTap(onBus: 0)
+            engine.stop()
+        }
+        engine = nil
+        input?.finish()
+        input = nil
         if let analyzer { Task { await analyzer.cancelAndFinishNow() } }
         analyzer = nil
-        Player.letGo()
+        hold?.letGo()
+        hold = nil
+    }
+
+    /// Start the microphone, or start it again with whatever it is now.
+    private static func begin(_ engine: AVAudioEngine, _ level: Level, to format: AVAudioFormat, _ input: AsyncStream<AnalyzerInput>.Continuation) -> Bool {
+        engine.stop()
+        engine.inputNode.removeTap(onBus: 0)
+        guard listen(engine, level, to: format, input) else { return false }
+        engine.prepare()
+        return (try? engine.start()) != nil
     }
 
     /// The microphone gives its sound on a thread of its own, so this is kept off the page's.
@@ -175,18 +194,37 @@ final class PhoneEar: Ear {
     }
 }
 
-extension Player {
-    /// The phone's sound for listening and whispering. Whatever was playing pauses.
-    nonisolated static func takeMicrophone() async -> Bool {
+/// The phone's sound, taken for a practice. Giving it back is only for whoever took it last:
+/// a practice that was stopped while it began must not silence what came after it.
+struct SoundHold: Sendable {
+    private let take: Int
+
+    /// Nil when a call has it. Whatever was playing pauses.
+    static func take(microphone: Bool) async -> SoundHold? {
         await withCheckedContinuation { done in
-            session.async {
+            Player.session.async {
                 let s = AVAudioSession.sharedInstance()
-                var options: AVAudioSession.CategoryOptions = [.defaultToSpeaker, .allowBluetoothHFP]
-                if #available(iOS 26, *) { options.insert(.bluetoothHighQualityRecording) }
-                let ours = (try? s.setCategory(.playAndRecord, mode: .default, options: options)) != nil && (try? s.setActive(true)) != nil
-                try? s.setAllowHapticsAndSystemSoundsDuringRecording(true)
-                done.resume(returning: ours)
+                do {
+                    if microphone {
+                        var options: AVAudioSession.CategoryOptions = [.defaultToSpeaker, .allowBluetoothHFP]
+                        if #available(iOS 26, *) { options.insert(.bluetoothHighQualityRecording) }
+                        try s.setCategory(.playAndRecord, mode: .default, options: options)
+                    } else {
+                        try s.setCategory(.playback, mode: .spokenAudio)
+                    }
+                    try s.setActive(true)
+                    if microphone { try? s.setAllowHapticsAndSystemSoundsDuringRecording(true) }
+                    Player.takes += 1
+                    done.resume(returning: SoundHold(take: Player.takes))
+                } catch { done.resume(returning: nil) }
             }
+        }
+    }
+
+    /// Let music that was playing before go on.
+    func letGo() {
+        Player.session.async {
+            if Player.takes == take { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
         }
     }
 }

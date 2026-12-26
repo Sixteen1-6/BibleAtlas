@@ -46,6 +46,8 @@ struct HandsFreePage: View {
         .presentationDragIndicator(.visible)
         .task { if reader.doing == .nothing { await start() } }
         .onDisappear { reader.stop() }
+        .onChange(of: reader.doing) { _, d in if d == .done || d == .paused { AccessibilityNotification.Announcement(say).post() } }
+        .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
     }
 
     private var sign: String? {

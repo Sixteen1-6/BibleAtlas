@@ -172,7 +172,7 @@ final class NotesWordsTests: XCTestCase {
     private static func readings(_ v: Int, _ d: Depth, _ x: All) -> [String] {
         let w = ReadingsWords.self, notes = x.readings.notes[v] ?? []
         guard !notes.isEmpty else { return [] }
-        var out = ["lead\t\(w.lead(notes))"]
+        var out = ["lead\t\(w.lead(notes, on: v))"]
         for (on, ns) in ReadingsData.byVerse(notes) {
             out += ["side\t\(w.here)", "section\t[go \(on)|\(x.a.label(on))]"]
             let text = w.pieces(x.a.bsb[on], ns).map { p in
@@ -186,6 +186,10 @@ final class NotesWordsTests: XCTestCase {
             out.append("side\t\(w.there)")
             for (i, n) in ns.enumerated() {
                 if n.at != nil { out.append("note\t^\(w.letter(i))") }
+                if n.isPrinted {
+                    out += ["h4\t\(w.says)", "words\t\(n.foot)"]
+                    if let k = w.key(n) { out.append("who\t\(k)") }
+                }
                 for o in n.others {
                     out.append("h4\t\(w.heading(o, x.a))")
                     for (k, q) in o.q.enumerated() { out.append("words\t\(k > 0 ? "or " : "")\(w.quoted(q))") }
@@ -194,8 +198,9 @@ final class NotesWordsTests: XCTestCase {
             }
         }
         if d >= .deep {
-            out.append("h3\t\(w.printed(notes.count))")
-            out += notes.map { "foot\t\(x.a.label($0.on)): \($0.foot)" }
+            let parted = notes.filter { !$0.isPrinted }
+            if !parted.isEmpty { out.append("h3\t\(w.printed(parted.count))") }
+            out += parted.map { "foot\t\(x.a.label($0.on)): \($0.foot)" }
             out += ["h3\t\(w.original)", passage(notes[0].on, d)]
         }
         return out + ["source\t\(w.source)"]
@@ -213,6 +218,7 @@ final class NotesWordsTests: XCTestCase {
                     "\(k.name): " + k.people.map { j in "[\(here.contains(j) ? "to \(x.people.people[j].name)" : "person \(j)")|\(x.people.people[j].name)]" }.joined(separator: ", ")
                 }.joined(separator: " · "))
             }
+            if !p.said.isEmpty { out.append("said\t" + p.said.map { "[go \($0.verse)|\(x.a.label($0.verse))] \($0.line)" }.joined(separator: " ")) }
             out += others.first.map { passage($0, d) }
             if !others.rest.isEmpty {
                 out.append(open ? "all\t\(others.rest.map { "[go \($0)|\(x.a.label($0))]" }.joined(separator: " · "))" : "person\t[set|\(p.every("\(others.rest.count)"))]")

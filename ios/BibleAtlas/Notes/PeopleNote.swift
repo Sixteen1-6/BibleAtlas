@@ -21,6 +21,8 @@ struct PeopleData: Sendable {
         let verses: [Int]
         /// Father, mother, partners, children, siblings: people by their place in the list.
         let family: [[Int]]
+        /// The Bible's own words on a tie in that family.
+        let said: [Said]
 
         /// Without what tells two of one name apart: "Jacob", not "Jacob (Israel)".
         var short: String {
@@ -39,6 +41,18 @@ struct PeopleData: Sendable {
 
         /// The family as it is named, only what there is.
         var kin: [(name: String, people: [Int])] { zip(PeopleData.kinds, family).filter { !$1.isEmpty }.map { ($0, $1) } }
+    }
+
+    /// Where the Bible says it, whom it speaks of, and its words.
+    struct Said: Decodable, Sendable, Equatable {
+        let verse: Int, whom: String, words: String
+        init(from d: Decoder) throws {
+            var c = try d.unkeyedContainer()
+            verse = try c.decode(Int.self)
+            whom = try c.decode(String.self)
+            words = try c.decode(String.self)
+        }
+        var line: String { "says of \(whom), “\(words).”" }
     }
 
     static let kinds = ["Father", "Mother", "Married to", "Children", "Brothers and sisters"]
@@ -60,10 +74,21 @@ struct PeopleData: Sendable {
                 family = try c.decode([[Int]].self)
             }
         }
-        struct File: Decodable { let people: [Row] }
-        let people = try Atlas.piece("extras/people.json", File.self).people.map { r in
+        /// A person, and what is said.
+        struct Notes: Decodable {
+            let who: Int, said: [Said]
+            init(from d: Decoder) throws {
+                var c = try d.unkeyedContainer()
+                who = try c.decode(Int.self)
+                said = try c.decode([Said].self)
+            }
+        }
+        struct File: Decodable { let people: [Row], notes: [Notes] }
+        let file = try Atlas.piece("extras/people.json", File.self)
+        let said = Dictionary(uniqueKeysWithValues: file.notes.map { ($0.who, $0.said) })
+        let people = file.people.enumerated().map { i, r in
             var v = 0
-            return Person(name: r.name, verses: r.steps.map { v += $0; return v }, family: r.family)
+            return Person(name: r.name, verses: r.steps.map { v += $0; return v }, family: r.family, said: said[i] ?? [])
         }
         var at: [Int: [Int]] = [:]
         for (i, p) in people.enumerated() { for v in p.verses { at[v, default: []].append(i) } }

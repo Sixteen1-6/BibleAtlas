@@ -15,7 +15,8 @@
 //! {"format":1, "people":[[name, verses, family]...]}, where `verses` lists
 //! the verses that name them, each as the gap from the one before (the first
 //! from 0), and `family` is [father, mother, partners, children, siblings],
-//! each a list of indexes into `people`. The file is CC BY-SA 4.0.
+//! each a list of indexes into `people`. "notes":[[person, [[verse, who, words]...]]...]
+//! gives the Bible's own words where a family tie needs them. The file is CC BY-SA 4.0.
 
 use crate::extra_real_map::{list, person, Table, NOT_PEOPLE, THEO};
 use crate::sources::Inputs;
@@ -26,6 +27,15 @@ use std::collections::{BTreeSet, HashMap};
 pub const OUT: &str = "extras/people.json";
 
 const FAMILY: [&str; 5] = ["father", "mother", "partners", "children", "siblings"];
+
+/// Theographic lists Joseph as the father of Jesus and Jesus as his child. The
+/// Bible says how that is to be taken, so both people carry its words: (where,
+/// whom it speaks of, the BSB's words).
+const JOSEPH_AND_JESUS: [(&str, &str, &str); 2] = [
+    ("Luke.3.23", "Jesus", "He was regarded as the son of Joseph"),
+    ("Matt.1.20", "Mary", "the One conceived in her is from the Holy Spirit"),
+];
+const NOTED: [&str; 2] = ["Jesus Christ", "Joseph (Mary's Husband)"];
 
 pub fn build(inputs: &Inputs, vz: &Versification, bsb: &[String]) -> Result<Vec<(String, Vec<u8>)>, String> {
     let pe = Table::open(
@@ -70,7 +80,20 @@ pub fn build(inputs: &Inputs, vz: &Versification, bsb: &[String]) -> Result<Vec<
         "people: {} people named in {pairs} verses; {dropped} of Theographic's {listed} listed verses left out where the BSB does not use the name",
         people.len()
     );
-    let doc = json!({ "format": 1, "people": people });
+    let mut words = Vec::new();
+    for (at, whom, said) in JOSEPH_AND_JESUS {
+        let v = crate::extra_real_map::osis_verse(at, vz).ok_or_else(|| format!("people: no verse {at}"))?;
+        if !bsb[v as usize].contains(said) {
+            return Err(format!("people: {at} does not say {said:?} in the BSB"));
+        }
+        words.push(json!([v, whom, said]));
+    }
+    let mut notes = Vec::new();
+    for name in NOTED {
+        let i = kept.iter().position(|k| k.0 == name).ok_or_else(|| format!("people: no one is listed as {name}"))?;
+        notes.push(json!([i, words]));
+    }
+    let doc = json!({ "format": 1, "people": people, "notes": notes });
     Ok(vec![(OUT.to_string(), serde_json::to_vec(&doc).map_err(|e| e.to_string())?)])
 }
 
@@ -107,6 +130,12 @@ pub fn verify(d: &crate::loaded::Loaded) -> Result<Vec<(bool, String)>, String> 
     Ok(vec![
         (sound, format!("{OUT} lists {} people, each named in real verses, with family among them", people.len())),
         (names_in("Aaron", "Exod.4.14") && names_in("Moses", "Exod.4.14"), "Exodus 4:14 names Aaron and Moses".to_string()),
+        (
+            NOTED.iter().all(|who| {
+                doc["notes"].as_array().is_some_and(|l| l.iter().any(|n| n[0].as_u64().is_some_and(|i| people.get(i as usize).is_some_and(|p| p[0] == *who)) && n[1].as_array().is_some_and(|w| w.len() == JOSEPH_AND_JESUS.len())))
+            }),
+            "Joseph and Jesus carry the Bible's own words on whose son Jesus is".to_string(),
+        ),
         (names_in("Paul", "Acts.13.9"), "Acts 13:9 names Paul".to_string()),
         (!names_in("Moses", "Gen.1.1") && !names_in("God", "Gen.1.1"), "Genesis 1:1 names no person in the list (God is left out)".to_string()),
     ])

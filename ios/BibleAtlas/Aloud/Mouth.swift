@@ -9,6 +9,8 @@ protocol Mouth: AnyObject {
     /// Read this out. Returns when it is said, or was stopped.
     func say(_ words: String, softly: Bool) async
     func stop()
+    /// Say nothing until it is opened again, and let iOS see that nothing plays.
+    func pause()
     /// Give the sound back.
     func close()
 }
@@ -19,6 +21,9 @@ final class PhoneMouth: NSObject, Mouth {
     private var saying: (what: AVSpeechUtterance, done: CheckedContinuation<Void, Never>)?
     /// Heard by nobody. It keeps the app awake between two phrases when the phone is locked.
     private var silence: AVAudioPlayer?
+    private var hold: SoundHold?
+    /// Counts what was asked for, so that an opening that was stopped meanwhile stays stopped.
+    private var turn = 0
     private static var best: AVSpeechSynthesisVoice?
 
     override init() {
@@ -27,7 +32,15 @@ final class PhoneMouth: NSObject, Mouth {
     }
 
     func open() async -> Bool {
-        guard await Player.takeSound() else { return false }
+        turn += 1
+        let mine = turn
+        guard let hold = await SoundHold.take(microphone: false) else { return false }
+        self.hold?.letGo()
+        guard mine == turn else {
+            hold.letGo()
+            return false
+        }
+        self.hold = hold
         silence = try? AVAudioPlayer(data: Self.quiet)
         silence?.numberOfLoops = -1
         silence?.play()
@@ -61,11 +74,17 @@ final class PhoneMouth: NSObject, Mouth {
         was?.done.resume()
     }
 
-    func close() {
+    func pause() {
+        turn += 1
         stop()
-        silence?.stop()
+        silence?.pause()
+    }
+
+    func close() {
+        pause()
         silence = nil
-        Player.letGo()
+        hold?.letGo()
+        hold = nil
     }
 
     private func finished(_ u: AVSpeechUtterance) {
@@ -144,6 +163,10 @@ final class SilentMouth: Mouth {
     }
 
     func stop() { saying?.cancel() }
+    func pause() {
+        stop()
+        isOpen = false
+    }
 
     func close() {
         stop()

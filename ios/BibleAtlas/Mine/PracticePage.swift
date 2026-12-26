@@ -73,7 +73,11 @@ private struct Practice: View {
         }
         .scrollPosition($spot)
         // Said from memory to its end: only the question is left. Heard nothing, it is still theirs to say.
-        .onChange(of: sayer.doing) { _, d in if d == .done, now == last, !checking, back == nil { check() } }
+        .onChange(of: sayer.doing) { _, d in
+            if d == .done, now == last, !checking, back == nil { check() } else if d == .done || sayer.trouble != nil { tell(say(now, last)) }
+        }
+        .onChange(of: reader.doing) { _, d in if d == .done || d == .paused { tell(say(now, last)) } }
+        .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 12) {
@@ -112,6 +116,9 @@ private struct Practice: View {
             cut = made
         }
     }
+
+    /// For VoiceOver. "Your turn" is felt and not said, or it would talk over the reader.
+    private func tell(_ words: String) { AccessibilityNotification.Announcement(words).post() }
 
     /// What the phone is doing, when it reads or listens.
     private var sign: String? {

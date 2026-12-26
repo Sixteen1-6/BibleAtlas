@@ -10,6 +10,23 @@ final class AtlasTests: XCTestCase {
         return a
     }
 
+    /// Each row is one link as it is stored: its passage with its own votes, and none stronger to that place.
+    func testEachLinkHasItsOwnVotes() async throws {
+        let a = try await Self.atlas()
+        for v in 0..<a.n {
+            var stored: [Int: [(span: Int, votes: Int)]] = [:]
+            for e in Int(a.xOff[v])..<Int(a.xOff[v + 1]) { stored[Int(a.xDst[e]), default: []].append((Int(a.xSpan[e]), Int(a.xVotes[e]))) }
+            for l in a.linksIn(v) { stored[l.from, default: []].append((1, l.votes)) }
+            for l in a.links(of: v) {
+                let all = try XCTUnwrap(stored[l.verse])
+                guard all.contains(where: { $0.span == l.span && $0.votes == l.votes }), l.votes == all.map(\.votes).max() else { return XCTFail("\(a.label(v)) to \(a.label(l.verse))") }
+            }
+        }
+        func at(_ osis: String, _ c: Int, _ v: Int) -> Int { a.verse(Place(book: a.books.firstIndex { $0.osis == osis }!, chapter: c), v) }
+        let peter = at("1Pet", 5, 10), romans = at("Rom", 8, 28)
+        XCTAssertEqual(a.links(of: peter).first { $0.verse == romans }?.span, 1)
+    }
+
     func testPlaces() async throws {
         let a = try await Self.atlas()
         XCTAssertEqual(a.n, 31_102)

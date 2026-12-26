@@ -14,6 +14,7 @@ struct HeardWords: Sendable {
     private struct Unit: Sendable {
         let word: Int
         let sound: String
+        let bones: String
         let isName: Bool
     }
 
@@ -27,14 +28,14 @@ struct HeardWords: Sendable {
         units = words.enumerated().flatMap { i, w in
             let parts = Self.sounds(w)
             let isName = i > 0 && w.first?.isUppercase == true && !plain.contains(parts.first ?? "")
-            return parts.map { Unit(word: i, sound: $0, isName: isName) }
+            return parts.map { Unit(word: i, sound: $0, bones: Self.frame($0), isName: isName) }
         }
     }
 
     /// Lay what was heard along the verse, in order, so that the most of it fits.
     func find(_ heard: String) -> Found {
         let said = heard.split(whereSeparator: \.isWhitespace).flatMap { Self.sounds(String($0)) }
-        let n = said.count, m = units.count
+        let bones = said.map(Self.frame), n = said.count, m = units.count
         guard n > 0, m > 0 else { return Found() }
         enum Step: UInt8 { case none, extra, skip, swap, one, twoSaid, twoRead }
         // best[i][j]: what fits best of the first i sounds in the first j of the verse.
@@ -47,7 +48,7 @@ struct HeardWords: Sendable {
                 var top = best[i - 1][j] - 0.25, step = Step.extra
                 func offer(_ score: Double, _ s: Step) { if score > top + 1e-9 { top = score; step = s } }
                 if j > 0 {
-                    let u = units[j - 1], near = Self.nearness(said[i - 1], u.sound, isName: u.isName)
+                    let u = units[j - 1], near = Self.nearness(said[i - 1], u.sound, bones[i - 1], u.bones, isName: u.isName)
                     if near > 0 { offer(best[i - 1][j - 1] + 2 * near, .one) } else { offer(best[i - 1][j - 1] - 0.2, .swap) }
                     offer(best[i][j - 1] - 0.35, .skip)
                     // "Abed nego" for Abednego, and "forever" for "for ever".
@@ -118,13 +119,13 @@ struct HeardWords: Sendable {
     private static let same: [Set<String>] = [["to", "too", "two"], ["for", "four"], ["in", "and", "an"], ["a", "the", "uh"], ["o", "oh"], ["their", "there", "theyre"], ["his", "is"], ["him", "them"], ["by", "buy", "bye"], ["no", "know"], ["son", "sun"], ["one", "won"], ["or", "are", "our"], ["i", "eye"], ["you", "ye", "your"], ["be", "bee"], ["whose", "whos"], ["its", "it"], ["on", "own"], ["of", "off"], ["at", "that"]]
 
     /// 1 for the same word, less for one that sounds like it, 0 for another word.
-    static func nearness(_ a: String, _ b: String, isName: Bool) -> Double {
+    private static func nearness(_ a: String, _ b: String, _ aBones: String, _ bBones: String, isName: Bool) -> Double {
         if a == b { return 1 }
         if same.contains(where: { $0.contains(a) && $0.contains(b) }) { return 0.7 }
         // The end of a word is the part that is lost: "king" for "kings", "bless" for "blessed".
         let (short, long) = a.count < b.count ? (a, b) : (b, a)
         if short.count >= 3, long.hasPrefix(short), ["s", "es", "d", "ed", "ing", "ly", "eth", "n"].contains(String(long.dropFirst(short.count))) { return 0.8 }
-        let bones = (frame(a), frame(b))
+        let bones = (aBones, bBones)
         if isName { return bones.0 == bones.1 || distance(bones.0, bones.1) * 3 <= max(bones.0.count, bones.1.count) ? 0.7 : 0 }
         if short.count >= 6, distance(a, b) == 1 { return 0.7 }
         guard a.first == b.first || bones.0 == bones.1 else { return 0 }
@@ -134,7 +135,7 @@ struct HeardWords: Sendable {
 
     /// Two sounds that are one word when put together.
     private static func isJoined(_ two: String, _ one: String, isName: Bool) -> Bool {
-        abs(two.count - one.count) <= 2 && (distance(two, one) <= 1 || (isName && nearness(two, one, isName: true) > 0))
+        abs(two.count - one.count) <= 2 && (distance(two, one) <= 1 || (isName && nearness(two, one, frame(two), frame(one), isName: true) > 0))
     }
 
     /// What is left of a word without its vowels, with letters that sound the same made one.

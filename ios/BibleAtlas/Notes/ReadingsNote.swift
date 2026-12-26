@@ -41,7 +41,9 @@ struct ReadingsLines: Sendable {
         }
         struct File: Decodable { let lines: [Row] }
         var out: [Int: String] = [:]
-        for r in try Atlas.piece("extras/readings.json", File.self).lines where Self.who.indices.contains(r.by) && Self.does.indices.contains(r.kind) {
+        let lines = try Atlas.piece("extras/readings.json", File.self).lines
+        for r in lines where r.kind == ReadingsData.printed { out[r.verse] = "Old copies and translations differ \(r.count > 1 ? "in \(r.count) places" : "here")" }
+        for r in lines where Self.who.indices.contains(r.by) && Self.does.indices.contains(r.kind) {
             let (who, many) = Self.who[r.by], (does, doesOne) = Self.does[r.kind]
             let what = r.words.map { $0.isEmpty ? Self.long[r.kind] : "“\($0)”" } ?? (r.kind == ReadingsData.lacks ? "this passage" : "this verse")
             out[r.verse] = "\(who) \(many ? does : doesOne) \(what)\(r.count > 1 ? " and \(r.count - 1) more" : "")"
@@ -53,6 +55,8 @@ struct ReadingsLines: Sendable {
 struct ReadingsData: Sendable {
     /// What the other texts do: read otherwise (0), add words, or leave words out.
     static let adds = 1, lacks = 2
+    /// On a line: a footnote given whole, as printed, since the build does not read it into parts.
+    static let printed = 3
 
     struct Other: Decodable, Sendable {
         let k: Int
@@ -74,8 +78,12 @@ struct ReadingsData: Sendable {
         let follows: [String], near: Bool
         /// The footnote calls this Bible's wording a probable one.
         let likely: Bool
+        /// None in a footnote given as printed.
         let others: [Other]
         let foot: String
+        /// With a footnote given as printed: its short names, and what each stands for.
+        let names: [[String]]?
+        var isPrinted: Bool { others.isEmpty }
     }
 
     let notes: [Int: [Note]]
@@ -103,9 +111,17 @@ enum ReadingsWords {
 
     static func letter(_ i: Int) -> String { String(UnicodeScalar(UInt8(97 + i % 26))) }
 
-    static func lead(_ notes: [ReadingsData.Note]) -> String {
+    static func lead(_ notes: [ReadingsData.Note], on verse: Int) -> String {
         if notes[0].others.contains(where: { $0.p != nil }) { return "Some old copies of the Bible do not have this passage." }
+        if notes.contains(where: { $0.on != verse && $0.isPrinted }) { return "The old copies of the Bible differ on this passage." }
         return "The old copies and translations of this verse differ in \(notes.count == 1 ? "one place" : "\(notes.count) places")."
+    }
+
+    static let says = "The footnote says"
+    /// "TR: the Greek text behind the KJV · LXX: the old Greek translation"
+    static func key(_ n: ReadingsData.Note) -> String? {
+        let all = (n.names ?? []).filter { $0.count == 2 }.map { "\($0[0]): \($0[1])" }
+        return all.isEmpty ? nil : all.joined(separator: " · ")
     }
 
     static func printed(_ n: Int) -> String { n == 1 ? "The footnote as printed" : "The footnotes as printed" }
@@ -169,7 +185,7 @@ private struct ReadingsPage: View {
     }
 
     @ViewBuilder private func found(_ notes: [ReadingsData.Note]) -> some View {
-        LeadPiece(ReadingsWords.lead(notes))
+        LeadPiece(ReadingsWords.lead(notes, on: verse))
         ForEach(ReadingsData.byVerse(notes), id: \.on) { on, ns in
             here(on, ns)
             VStack(alignment: .leading, spacing: 14) {
@@ -179,6 +195,7 @@ private struct ReadingsPage: View {
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
                         if ns[i].at != nil { mark(i) }
                         VStack(alignment: .leading, spacing: 14) {
+                            if ns[i].isPrinted { whole(ns[i]) }
                             ForEach(ns[i].others.indices, id: \.self) { other(ns[i].others[$0]) }
                         }
                     }
@@ -187,8 +204,10 @@ private struct ReadingsPage: View {
             .noteCard()
         }
         if depth >= .deep {
-            HeadingPiece(ReadingsWords.printed(notes.count))
-            ForEach(notes.indices, id: \.self) { HintPiece("\(app.atlas.label(notes[$0].on)): \(notes[$0].foot)") }
+            // One given whole above is not given twice.
+            let parted = notes.filter { !$0.isPrinted }
+            if !parted.isEmpty { HeadingPiece(ReadingsWords.printed(parted.count)) }
+            ForEach(parted.indices, id: \.self) { HintPiece("\(app.atlas.label(parted[$0].on)): \(parted[$0].foot)") }
             HeadingPiece(ReadingsWords.original)
             VersePiece(notes[0].on)
         }
@@ -250,6 +269,16 @@ private struct ReadingsPage: View {
             }
         }
         return out
+    }
+
+    private func whole(_ n: ReadingsData.Note) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(ReadingsWords.says).font(.subheadline.weight(.semibold)).foregroundStyle(Color("Ink"))
+            Text(n.foot).scripture(scale: 0.85).foregroundStyle(Color("Ink"))
+            if let k = ReadingsWords.key(n) { Text(k).font(.subheadline).foregroundStyle(Color("Muted")) }
+        }
+        .fixedSize(horizontal: false, vertical: true)
+        .accessibilityElement(children: .combine)
     }
 
     private func other(_ o: ReadingsData.Other) -> some View {

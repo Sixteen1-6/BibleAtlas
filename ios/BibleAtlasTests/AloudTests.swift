@@ -89,6 +89,13 @@ import XCTest
         XCTAssertEqual(w.find(john.replacingOccurrences(of: "life.", with: "light")).reached, w.count - 1)
     }
 
+    func testTheLongestVerseIsFollowedInTime() async throws {
+        let a = try await AtlasTests.atlas(), verse = a.bsb.max { $0.count < $1.count }!, w = HeardWords(ByHeart(verse, []).said)
+        let took = ContinuousClock().measure { XCTAssertEqual(w.find(verse).words.count, w.count) }
+        print("The longest verse, \(w.count) words: \(took)")
+        XCTAssertLessThan(took, .milliseconds(400), "without the compiler's optimizing")
+    }
+
     // MARK: Hear it
 
     private func reading(_ names: [String]) async throws -> [ReadToMe.Verse] {
@@ -123,6 +130,7 @@ import XCTest
         XCTAssertEqual(center.nowPlayingInfo?[MPMediaItemPropertyTitle] as? String, "Jesus wept.")
         try await Task.sleep(for: .milliseconds(300))
         XCTAssertEqual(mouth.said.count, said, "paused is silent")
+        XCTAssertFalse(mouth.isOpen, "the headphones' button must find it paused")
         r.goOn()
         try await until("done") { r.doing == .done }
         // The phrase it was paused in is read again from its start.
@@ -140,6 +148,20 @@ import XCTest
         try await until("the second") { r.at == 1 }
         r.nextVerse()
         try await until("done") { r.doing == .done }
+    }
+
+    func testHearItAgainIsTheSamePhrase() async throws {
+        let r = ReadToMe()
+        r.patience = (0, 5)
+        r.start(try await reading(["John.3.16"]), whole: false)
+        try await until("your turn") { r.doing == .yourTurn }
+        r.next()
+        try await until("your turn again") { r.doing == .yourTurn && r.words == 6..<14 }
+        r.pause()
+        r.back()
+        try await until("read again") { self.mouth.said.count == 3 }
+        XCTAssertEqual(r.words, 6..<14)
+        r.stop()
     }
 
     func testNoSoundIsSaidSo() async throws {

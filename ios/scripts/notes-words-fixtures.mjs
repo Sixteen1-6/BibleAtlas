@@ -178,8 +178,8 @@ const verse = (osis, c, v) => a.chapterStart[a.bookChapterStart[a.books.findInde
 const KEEP = {
   aramaic: [['Mark', 5, 41], ['Matt', 5, 22], ['John', 5, 2], ['Dan', 2, 4], ['Gen', 31, 47]],
   wordplay: [['Gen', 2, 7], ['Gen', 29, 34], ['Ps', 2, 9], ['Matt', 16, 18]],
-  readings: [['Matt', 5, 22], ['Matt', 17, 21], ['Mark', 16, 9], ['Gen', 4, 8], ['2Kgs', 25, 3]],
-  people: [['Exod', 2, 10], ['Matt', 1, 2], ['Acts', 18, 2]],
+  readings: [['Matt', 5, 22], ['Matt', 17, 21], ['Mark', 16, 9], ['Gen', 4, 8], ['2Kgs', 25, 3], ['Mark', 16, 8], ['Luke', 22, 43], ['Gen', 46, 27]],
+  people: [['Exod', 2, 10], ['Matt', 1, 2], ['Acts', 18, 2], ['Matt', 1, 16]],
 };
 const out = { notes: {}, pages: [], chapters: [], walk: [], stops: 0, closed: '' };
 let count = 0;

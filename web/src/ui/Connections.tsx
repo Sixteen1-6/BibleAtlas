@@ -21,18 +21,20 @@ export interface Link {
   dir: 'out' | 'in' | 'both';
 }
 
-/** Every passage a verse is linked to, once each, strongest first. */
+/** Every place a verse is linked to, once each, strongest first. When readers
+ * linked both a verse and a passage that starts with it, or linked the two
+ * ways, the strongest link stands, with its own passage and its own votes. */
 export function links(a: Atlas, v: number): Link[] {
   const by = new Map<number, Link>();
-  for (let e = a.xOff[v]; e < a.xOff[v + 1]; e++) {
-    by.set(a.xDst[e], { v: a.xDst[e], span: a.xSpan[e], votes: a.xVotes[e], dir: 'out' });
-  }
+  const add = (l: Link) => {
+    const had = by.get(l.v);
+    const best = had && had.votes >= l.votes ? had : l;
+    by.set(l.v, had && had.dir !== l.dir ? { ...best, dir: 'both' } : best);
+  };
+  for (let e = a.xOff[v]; e < a.xOff[v + 1]; e++) add({ v: a.xDst[e], span: a.xSpan[e], votes: a.xVotes[e], dir: 'out' });
   for (let i = a.xInOff[v]; i < a.xInOff[v + 1]; i++) {
     const e = a.xInEdge[i];
-    const u = a.xSrc[e];
-    const had = by.get(u);
-    if (had) by.set(u, { ...had, votes: Math.max(had.votes, a.xVotes[e]), dir: 'both' });
-    else by.set(u, { v: u, span: 1, votes: a.xVotes[e], dir: 'in' });
+    add({ v: a.xSrc[e], span: 1, votes: a.xVotes[e], dir: 'in' });
   }
   return [...by.values()].sort((x, y) => y.votes - x.votes || x.v - y.v);
 }

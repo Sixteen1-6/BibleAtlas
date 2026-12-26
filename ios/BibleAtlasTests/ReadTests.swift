@@ -59,7 +59,7 @@ final class ReadTests: XCTestCase {
         }
         for (j, set) in index.verses.enumerated() { for v in set { members.add(j, v) } }
         XCTAssertEqual(links.count, 597_276)
-        XCTAssertEqual(links.hash, 3_570_522_434_905_545_765)
+        XCTAssertEqual(links.hash, 8_506_471_226_537_786_735)
         XCTAssertEqual(themes.count, 41_389)
         XCTAssertEqual(themes.hash, 7_495_809_241_947_637)
         XCTAssertEqual(members.count, 52_254)
