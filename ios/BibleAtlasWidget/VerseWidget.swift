@@ -33,14 +33,15 @@ struct VerseWidgetView: View {
         case .systemMedium: .medium
         case .systemLarge: .large
         case .accessoryRectangular: .rectangle
-        case .accessoryInline: .line
         default: .tall
         }
     }
 
     var body: some View {
-        DailyCard(verse: entry.verse, shape: shape)
-            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: shape == .rectangle ? .leading : .topLeading)
+        GeometryReader { box in
+            DailyCard(verse: entry.verse, shape: shape, width: box.size.width)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: shape == .rectangle ? .leading : .topLeading)
+        }
             .containerBackground(Color("Page"), for: .widget)
     }
 }
@@ -48,7 +49,7 @@ struct VerseWidgetView: View {
 @main
 struct VerseWidget: Widget {
     private static var families: [WidgetFamily] {
-        var all: [WidgetFamily] = [.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular, .accessoryInline]
+        var all: [WidgetFamily] = [.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular]
         if #available(iOS 27.0, *) { all.append(.systemExtraLargePortrait) }
         return all
     }
