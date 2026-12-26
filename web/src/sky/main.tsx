@@ -1327,6 +1327,11 @@ function NounCard({ w, node, onPick, onFollow, onConnect, onClose }: { w: World;
             </div>
           ) : null,
         )}
+      {x.said?.map(([v, whom, words]) => (
+        <p key={v} class="sk-meta">
+          {label(a, v)} says of {whom}, “{words}.”
+        </p>
+      ))}
       {KINDS.map((k) => {
         const list = byKind(k);
         if (!list.length) return null;

@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-23 at 01:00 UTC, against `main` at `82bc087` (the merge of #228, highlights), with this PR (no zoom on a double click) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-26 at 19:30 UTC, against `main` at `b07c92f` (the merge of #229, no zoom on a double click), with this PR (three small mistakes) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the double-click PR (from claude/project-thread-xgj2ah), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, 82bc087 (#228, highlights), e12df73 (#227,
+#   expect the merge of the small-mistakes PR (from claude/project-thread-qtn33i), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, b07c92f (#229, no zoom on a double
+#   click), 82bc087 (#228, highlights), e12df73 (#227,
 #   memorizing and notes), 946c328 (#226, the phone layout), 49e9ce7 (#224, the sky page's panels and
 #   67 stories), the merge of #223 (a second writer for two frame notes) and the merges of #222
 #   (definitions for 14 figures, from layers-figure-definitions), #221 (cited hand-off 51, from layers-figures-h51)
@@ -54,7 +55,8 @@ gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id the Pages run of #224 printed (a build of 49e9ce7 in a cloud container gave "8c9c5321edcd"); the
+#   expect the id the Pages run of the small-mistakes PR printed (a build of its branch in a cloud container gave
+#   "17952d573959", "15814 checks passed"); before it, the id of #224 ("8c9c5321edcd"); the
 #   phone layout (#226), memorizing and notes (#227) and highlights change no data. Before it, the id #223's Pages run printed (a local build of layers-frames-second-writer with
 #   layers-figure-definitions on 2707a67 gave "ca2dcddaf58d", "15808 checks passed"); before it, the ids the Pages
 #   runs of #222, #221, #220, #219, #218, #217, #216, #215, #214, #213, #212, #211, #202, #210, #209, #208, #207,
@@ -88,7 +90,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (#224, the 67 stories, `8c9c5321edcd` by a build of `49e9ce7`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the small-mistakes PR, `17952d573959` by a cloud build of its branch). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -109,7 +111,13 @@ Terms used throughout:
 - **Layers** means the "Layers of meaning" notes on wordplay, names, allusions and so on.
 - **Ask** means "Ask the Bible".
 
-## 0. State on 2026-12-23
+## 0. State on 2026-12-26
+
+**Three small mistakes fixed (from `claude/project-thread-qtn33i`, after #229).** Shubhanshu picked "Fix small website mistakes" on 2026-12-26. All three were found while the MCP server was built. The data changes: a cloud build gave `17952d573959`, "15814 checks passed" (15811 before).
+- **Two readings showed nothing for footnotes the build cannot take apart**, such as the end of Mark (16:8) and the sweat like blood (Luke 22:43 and 44). 85 more BSB footnotes are now given whole, as printed, with a key to their short names ("LXX: the old Greek translation"). 902 footnotes on 914 verses, from 817 on 818. `extra_readings.rs` gives any footnote it only partly reads this way; `AS_PRINTED` there lists 46 more by place and first words, `REACHES` those about several verses (Mark 16:8 to 20), and `LEFT_OUT` three that tell of no other wording. In `extras/readings.json` such a line has kind 3, and in `notes.json` the note has no `others` and has `names`.
+- **The links list could show a passage with another link's votes.** When readers linked both a verse and a passage that starts with it, the weaker one's passage was shown, often with the stronger one's votes: 7,281 of 603,123 rows, on 5,812 verses. The strongest link now stands with its own passage and votes (`links` in `web/src/ui/Connections.tsx`).
+- **Joseph as the father of Jesus had no note.** The People panel and /sky/ now give Luke 3:23 and Matthew 1:20 in the BSB's words under both men's families. The words are in `extra_people.rs` (`notes` in `extras/people.json`), and the build stops if the BSB does not say them.
+- **The iPhone app (branch `iphone-app`) needs all three**: `links(of:)` in `Atlas.swift`, `ReadingsNote.swift` (it skips kind 3) and `PeopleNote.swift`.
 
 **A double click no longer zooms; a pinch does (from `claude/project-thread-xgj2ah`, after #228).** Shubhanshu, 2026-12-23: "for the webiste lets not zoom on double clcik only on pinch". Site code only, so the build id stays `8c9c5321edcd`.
 - A double click used to double the zoom on the Places map and put the arc map back to the whole Bible. Both are gone, and `touch-action: manipulation` on `html` stops two quick taps zooming the page on a phone. The Reset link, the 0 key, the + and - buttons and keys, and scrolling all still work.

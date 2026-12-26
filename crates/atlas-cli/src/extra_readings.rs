@@ -6,8 +6,9 @@
 //! differ and their wording ("LXX; Hebrew *your*"), or words that some texts
 //! add or leave out ("BYZ and TR include *without cause*"). This module reads
 //! only footnotes made wholly of such parts. A footnote with any part it does
-//! not know is left out and counted, never guessed at. "Hebrew *sons*" on its
-//! own is a literal translation, not a difference, and is left out too.
+//! not know is never guessed at: it is given whole, as printed, with a key to
+//! its short names. "Hebrew *sons*" on its own is a literal translation, not a
+//! difference, and is left out.
 //!
 //! The short names stand for the works the BSB lists under "Greek, Hebrew, and
 //! Aramaic Sources and Abbreviations" at the front of its printed text; this
@@ -16,7 +17,8 @@
 //! Outputs, under web/public/data:
 //! - `extras/readings.json`: what the line under a verse needs, and no more.
 //! - `extras/readings/notes.json`: each footnote read into its parts, with the
-//!   footnote itself, loaded when a panel opens.
+//!   footnote itself, loaded when a panel opens. One given as printed has no
+//!   `others`, and its short names in `names`.
 
 use crate::extra_quotes::{read_usfm, same_text, utf16_at};
 use crate::loaded::Loaded;
@@ -70,15 +72,75 @@ const EITHER: &[&str] = &[
     "Matt 6:1",
 ];
 
-/// Footnotes with a remark run into the wording, or a misprint in it.
-const LEFT_OUT: &[&str] = &[
-    "Gen 4:24",
-    "Gen 10:24",
-    "Gen 46:27",
-    "Rom 15:33",
-    "Eph 5:13",
-    "1Pet 3:15",
+/// Footnotes that name other texts but say nothing of other wording: a word
+/// the Hebrew leaves unsaid, a translation of a name, where a verse begins.
+const LEFT_OUT: &[&str] = &["1Sam 13:21", "Luke 23:33", "Eph 5:13"];
+
+/// Footnotes that tell of other wording in a form of their own (where a book
+/// ends, which verses some copies lack), or with a remark run into the
+/// wording, by their place and first words. Each was checked by hand against
+/// the BSB's published USFM. They are given as printed.
+const AS_PRINTED: &[(&str, &str)] = &[
+    ("Gen 4:24", "Hebrew; LXX can be"),
+    ("Gen 10:24", "Hebrew; LXX (see also Luke"),
+    ("Gen 30:11", "Alternate MT reading"),
+    ("Gen 46:27", "Hebrew; LXX the nine sons"),
+    ("Gen 46:27", "Hebrew (see also"),
+    ("Exod 22:28", "LXX or speak evil"),
+    ("Num 32:3", "Hebrew; see verse 38"),
+    ("Judg 18:30", "Some Hebrew and LXX"),
+    ("1Sam 13:1", "Or over Israel"),
+    ("1Sam 17:4", "Goliath was"),
+    ("1Sam 23:11", "Some manuscripts omit"),
+    ("2Sam 7:23", "See LXX and 1 Chronicles"),
+    ("1Kgs 7:26", "2,000 baths"),
+    ("1Kgs 9:18", "Alternate MT reading"),
+    ("2Kgs 19:31", "LXX, many Hebrew"),
+    ("2Kgs 20:4", "LXX and an alternate"),
+    ("1Chr 4:7", "Alternate MT reading"),
+    ("1Chr 6:57", "As in the parallel text"),
+    ("1Chr 6:67", "As in the parallel text"),
+    ("2Chr 3:4", "Some LXX and Syriac"),
+    ("Ezra 2:46", "Alternate MT reading"),
+    ("Ezra 8:14", "LXX, Syriac, and an alternate"),
+    ("Ps 22:15", "MT; or My mouth"),
+    ("Ps 145:13", "The final two lines"),
+    ("Isa 8:12", "LXX do not be shaken"),
+    ("Isa 36:5", "Literally You speak"),
+    ("Isa 49:12", "That is, a region"),
+    ("Jer 31:38", "Literally Behold"),
+    ("Ezek 26:20", "LXX or take"),
+    ("Ezek 30:17", "That is, Heliopolis"),
+    ("Ezek 42:4", "LXX. The walkway"),
+    ("Hos 4:7", "Or they exchanged"),
+    ("Matt 27:24", "Literally this blood"),
+    ("Mark 3:16", "SBL, NE, and WH"),
+    ("Mark 16:8", "Some early manuscripts end"),
+    ("Luke 22:20", "Some manuscripts end verse 19"),
+    ("Luke 22:44", "Some manuscripts do not include verses 43"),
+    ("John 4:9", "Tischendorf does not"),
+    ("Rom 14:23", "Some manuscripts place"),
+    ("Rom 15:33", "Some manuscripts do not include Amen"),
+    ("Rom 16:27", "Some manuscripts place"),
+    ("1Cor 14:35", "Some manuscripts place"),
+    ("2Cor 6:15", "Scrivener’s TR"),
+    ("2Cor 13:14", "Texts vary"),
+    ("Phil 1:16", "BYZ and TR reverse"),
+    ("1Pet 3:15", "BYZ and TR But sanctify"),
 ];
+
+/// Footnotes about more verses than the one they are on: the first and last.
+const REACHES: &[(&str, u16, u16)] = &[
+    ("Mark 16:8", 8, 20),
+    ("Luke 22:20", 19, 20),
+    ("Luke 22:44", 43, 44),
+    ("Rom 16:27", 25, 27),
+    ("1Cor 14:35", 34, 35),
+    ("Phil 1:16", 16, 17),
+];
+
+/// The kind the line has for a footnote given as printed.
+const PRINTED: u8 = 3;
 
 /// What the other texts do.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -119,6 +181,27 @@ const WORKS: &[(&str, &str, bool)] = &[
     ("Aramaic Targum", "the old Aramaic translation", true),
     ("Targum", "the old Aramaic translation", true),
 ];
+
+/// The short names in a footnote given as printed, each with what it stands
+/// for, in the order they come.
+fn key(foot: &str) -> Vec<(&'static str, &'static str)> {
+    let plain = ["Hebrew", "Syriac", "Arabic", "Tischendorf"];
+    let mut at: Vec<(usize, &str, &str)> = Vec::new();
+    for (name, says, _) in WORKS.iter().filter(|w| !plain.contains(&w.0)) {
+        let whole = |&(i, _): &(usize, &str)| {
+            !foot[..i].ends_with(char::is_alphanumeric) && after(&foot[i..], name).is_some()
+        };
+        let Some((i, _)) = foot.match_indices(name).find(whole) else {
+            continue;
+        };
+        // "Targum Yonaton" is listed before "Targum".
+        if !at.iter().any(|w| w.0 == i) {
+            at.push((i, name, says));
+        }
+    }
+    at.sort_unstable();
+    at.into_iter().map(|(_, n, s)| (n, s)).collect()
+}
 
 const HOW_MANY: &[&str] = &[
     "a few late",
@@ -556,7 +639,8 @@ pub fn build(
 ) -> Result<Vec<(String, Vec<u8>)>, String> {
     let mut notes: BTreeMap<u32, Vec<Value>> = BTreeMap::new();
     let mut lines: BTreeMap<u32, (Value, usize)> = BTreeMap::new();
-    let (mut shown, mut unread, mut placed) = (0usize, Vec::new(), 0usize);
+    let (mut shown, mut whole, mut placed) = (0usize, 0usize, 0usize);
+    let mut listed = std::collections::BTreeSet::new();
     for (b, book) in BOOKS.iter().enumerate() {
         let path = inputs.path(SOURCE, book.osis);
         let usfm =
@@ -572,16 +656,50 @@ pub fn build(
                 if LEFT_OUT.contains(&place.as_str()) {
                     continue;
                 }
-                let r = match read(&foot, uv.verse, RUNS_ON.contains(&place.as_str())) {
-                    Ok(r) => r,
-                    Err(Skip::NotOne) => continue,
-                    Err(Skip::Unread) => {
-                        unread.push(format!("{place}: {foot}"));
-                        continue;
+                let by_hand = AS_PRINTED
+                    .iter()
+                    .position(|(p, opens)| *p == place && foot.starts_with(opens));
+                let r = match by_hand {
+                    Some(k) => {
+                        listed.insert(k);
+                        None
                     }
+                    None => match read(&foot, uv.verse, RUNS_ON.contains(&place.as_str())) {
+                        Ok(r) => Some(r),
+                        Err(Skip::NotOne) => continue,
+                        Err(Skip::Unread) => None,
+                    },
                 };
                 let at = same_text(&uv.text, &text).then_some((*at).min(text.len()));
                 placed += usize::from(at.is_some());
+                shown += 1;
+                let Some(r) = r else {
+                    whole += 1;
+                    let (from, to) = REACHES
+                        .iter()
+                        .find(|r| r.0 == place)
+                        .map_or((uv.verse, uv.verse), |r| (r.1, r.2));
+                    for n in from..=to {
+                        let w = vz
+                            .index(b as u8, uv.chapter, n)
+                            .ok_or_else(|| format!("readings: no verse {n} for {place}"))?;
+                        lines
+                            .entry(w)
+                            .or_insert_with(|| (json!([w, PRINTED, 0, ""]), 0))
+                            .1 += 1;
+                        notes.entry(w).or_default().push(json!({
+                            "on": v,
+                            "at": at.map(|i| utf16_at(&text, i)),
+                            "follows": [],
+                            "near": false,
+                            "likely": false,
+                            "others": [],
+                            "foot": foot,
+                            "names": key(&foot),
+                        }));
+                    }
+                    continue;
+                };
                 let mut on = vec![v];
                 let mut others = Vec::new();
                 for o in &r.others {
@@ -653,18 +771,16 @@ pub fn build(
                         "foot": foot,
                     }));
                 }
-                shown += 1;
             }
         }
     }
-    eprintln!(
-        "readings: {shown} footnotes on {} verses, {placed} with their place in the verse; {} left out because a part of them is not one this build reads",
-        notes.len(),
-        unread.len()
-    );
-    for u in &unread {
-        eprintln!("readings: left out {u}");
+    if let Some(k) = (0..AS_PRINTED.len()).find(|k| !listed.contains(k)) {
+        return Err(format!("readings: no footnote on {} opens {:?}", AS_PRINTED[k].0, AS_PRINTED[k].1));
     }
+    eprintln!(
+        "readings: {shown} footnotes on {} verses, {placed} with their place in the verse; {whole} given as printed because a part of them is not one this build reads",
+        notes.len()
+    );
     let rows: Vec<Value> = lines
         .into_values()
         .map(|(mut row, n)| {
@@ -701,13 +817,17 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
         .as_object()
         .ok_or("readings/notes.json has no notes")?;
     // Every wording shown is in its footnote, and every line has its notes.
+    // A footnote given as printed has no wording taken from it, only its key.
     let sound = notes
         .values()
         .flat_map(|n| n.as_array().into_iter().flatten())
         .all(|n| {
             let foot = n["foot"].as_str().unwrap_or("");
+            let named = n["names"].as_array().is_some_and(|ks| {
+                !foot.is_empty() && ks.iter().all(|k| k[0].as_str().is_some_and(|k| foot.contains(k)))
+            });
             n["others"].as_array().is_some_and(|os| {
-                !os.is_empty()
+                os.is_empty() == named
                     && os.iter().all(|o| {
                         let qs = o["q"].as_array().map_or(&[][..], Vec::as_slice);
                         qs.iter().all(|q| {
@@ -745,6 +865,15 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
                             })
                     })
             }))
+    };
+    let printed = |r: &str, opens: &str| -> Result<bool, String> {
+        let (v, _) = d.resolve(r)?;
+        Ok(notes.get(&v.to_string()).and_then(Value::as_array).is_some_and(|ns| {
+            ns.iter().any(|n| {
+                n["others"].as_array().is_some_and(Vec::is_empty)
+                    && n["foot"].as_str().is_some_and(|f| f.starts_with(opens))
+            })
+        }))
     };
     let kjv = "the Greek text behind the KJV";
     let hebrew = "the Hebrew text";
@@ -785,6 +914,15 @@ pub fn verify(d: &Loaded) -> Result<Vec<(bool, String)>, String> {
         (
             !has("1Chr 1:41", 0, hebrew, "sons")?,
             "a literal translation is not called another reading".to_string(),
+        ),
+        (
+            printed("Mark 16:8", "Some early manuscripts end")?
+                && printed("Mark 16:20", "Some early manuscripts end")?,
+            "Mark 16:8 to 20 give the footnote on the end of Mark as printed".to_string(),
+        ),
+        (
+            printed("Luke 22:43", "Some manuscripts do not include verses 43")?,
+            "Luke 22:43 gives the footnote on verses 43 and 44 as printed".to_string(),
         ),
     ])
 }
@@ -890,6 +1028,18 @@ mod tests {
             (Some(21), "But this kind")
         );
         assert_eq!(numbered("21 But this kind", 30), (None, "21 But this kind"));
+    }
+
+    #[test]
+    fn a_key_to_the_short_names() {
+        assert_eq!(
+            key("Some TRUE copies; TR and LXX, see Targum Yonaton; LXX"),
+            [
+                ("TR", "the Greek text behind the KJV"),
+                ("LXX", "the old Greek translation"),
+                ("Targum Yonaton", "the old Aramaic translation"),
+            ]
+        );
     }
 
     #[test]
