@@ -1,0 +1,5 @@
+// The Apple team that signs the app is each person's own, so it is kept out of
+// the repository. To run on a real iPhone, make ios/Signing.local.xcconfig with:
+//   DEVELOPMENT_TEAM = <your team id>
+CODE_SIGN_STYLE = Automatic
+#include? "Signing.local.xcconfig"
