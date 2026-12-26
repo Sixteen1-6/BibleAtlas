@@ -63,6 +63,17 @@ function OtherText({ a, o }: { a: Atlas; o: Other }) {
   );
 }
 
+/** A footnote that is not split into who reads what, given whole. */
+function Printed({ n }: { n: Note }) {
+  return (
+    <div class="x-readings-other">
+      <h4>The footnote says</h4>
+      <p class="x-readings-words">{n.foot}</p>
+      {!!n.names?.length && <p class="x-readings-who">{n.names.map(([short, says]) => `${short}: ${says}`).join(' · ')}</p>}
+    </div>
+  );
+}
+
 function One({ a, on, notes, navigate }: { a: Atlas; on: VerseRef; notes: readonly Note[]; navigate: (v: VerseRef) => void }) {
   const rows = usePassage(a, on);
   const text = rows?.[0]?.[0];
@@ -90,6 +101,7 @@ function One({ a, on, notes, navigate }: { a: Atlas; on: VerseRef; notes: readon
           <div key={i} class="x-readings-note">
             {n.at !== null && <sup class="x-readings-mark">{letter(i)}</sup>}
             <div>
+              {n.others.length === 0 && <Printed n={n} />}
               {n.others.map((o, k) => (
                 <OtherText key={k} a={a} o={o} />
               ))}
@@ -109,21 +121,25 @@ export function Panel({ a, verse, navigate }: PanelProps<Data>) {
   // A verse left to a footnote (Matthew 17:21) is told from the verse the footnote is on.
   const by = new Map<VerseRef, Note[]>();
   for (const n of notes) by.set(n.on, [...(by.get(n.on) ?? []), n]);
+  const parted = notes.filter((n) => n.others.length > 0);
   const passage = notes[0].others.find((o) => o.p);
   return (
     <>
       <Lead>
         {passage
           ? 'Some old copies of the Bible do not have this passage.'
-          : `The old copies and translations of this verse differ in ${notes.length === 1 ? 'one place' : `${notes.length} places`}.`}
+          : notes.some((n) => n.on !== verse && !n.others.length)
+            ? 'The old copies of the Bible differ on this passage.'
+            : `The old copies and translations of this verse differ in ${notes.length === 1 ? 'one place' : `${notes.length} places`}.`}
       </Lead>
       {[...by].map(([on, ns]) => (
         <One key={on} a={a} on={on} notes={ns} navigate={navigate} />
       ))}
       {levelAtLeast('deep') && (
         <>
-          <h3>{notes.length === 1 ? 'The footnote as printed' : 'The footnotes as printed'}</h3>
-          {notes.map((n, i) => (
+          {/* One given whole above is not given twice. */}
+          {parted.length > 0 && <h3>{parted.length === 1 ? 'The footnote as printed' : 'The footnotes as printed'}</h3>}
+          {parted.map((n, i) => (
             <p key={i} class="x-readings-foot">
               {refName(a, n.on)}: {n.foot}
             </p>

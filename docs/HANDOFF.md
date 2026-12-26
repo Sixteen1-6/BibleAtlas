@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-22 at 23:50 UTC, against `main` at `e12df73` (the merge of #227, memorizing and verse notes), with this PR (highlights) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-26 at 18:50 UTC, against `main` at `b07c92f` (the merge of #229, no zoom on a double click), with this PR (three small mistakes) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the highlights PR (from claude/project-thread-0yrazj), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, e12df73 (#227,
+#   expect the merge of the small-mistakes PR (from claude/project-thread-qtn33i), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, b07c92f (#229, no zoom on a double
+#   click), 82bc087 (#228, highlights), e12df73 (#227,
 #   memorizing and notes), 946c328 (#226, the phone layout), 49e9ce7 (#224, the sky page's panels and
 #   67 stories), the merge of #223 (a second writer for two frame notes) and the merges of #222
 #   (definitions for 14 figures, from layers-figure-definitions), #221 (cited hand-off 51, from layers-figures-h51)
@@ -54,7 +55,8 @@ gh pr list --repo Sixteen1-6/BibleAtlas --state open
 #   the words" PR (one words file each, layers-seen-NN) or next PR for the figure catalogue's cited hand-offs
 #   (layers-figures-hNN), each branched from the one before, or the side page's next PR
 curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
-#   expect the id the Pages run of #224 printed (a build of 49e9ce7 in a cloud container gave "8c9c5321edcd"); the
+#   expect the id the Pages run of the small-mistakes PR printed (a build of its branch in a cloud container gave
+#   "17952d573959", "15814 checks passed"); before it, the id of #224 ("8c9c5321edcd"); the
 #   phone layout (#226), memorizing and notes (#227) and highlights change no data. Before it, the id #223's Pages run printed (a local build of layers-frames-second-writer with
 #   layers-figure-definitions on 2707a67 gave "ca2dcddaf58d", "15808 checks passed"); before it, the ids the Pages
 #   runs of #222, #221, #220, #219, #218, #217, #216, #215, #214, #213, #212, #211, #202, #210, #209, #208, #207,
@@ -88,7 +90,7 @@ curl -s https://everyversemap.com/data/meta.json | grep -o '"buildId": *"[^"]*"'
 
 If any value differs, read what changed before acting: `gh pr list --repo Sixteen1-6/BibleAtlas --state all --limit 5` and `git log origin/main`. Then rewrite section 0.
 
-A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (#224, the 67 stories, `8c9c5321edcd` by a build of `49e9ce7`). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
+A docs-only or site-code-only merge moves `main` without changing the data, so the build id stays the one the last data change produced (the small-mistakes PR, `17952d573959` by a cloud build of its branch). The ids of the merges before the commands above are in [handoff/section-0-to-2026-12.md](handoff/section-0-to-2026-12.md).
 
 **Who keeps section 0 current.** Whoever merges a PR or finishes a job re-runs the three commands and rewrites section 0 in the same sitting, and the PR that changes `main` should update section 0 itself (`CLAUDE.md`, "Start here"). Cloud sessions in the founder's claude.ai project also keep a living summary of the whole project, cloud and local, in a Claude Doc that is refreshed every three hours: https://claude.ai/code/artifact/852a3499-e493-45f8-96e2-ffa4cc3d3332. This file stays the source of record for the repository; the doc is the plain-words overview.
 
@@ -109,7 +111,18 @@ Terms used throughout:
 - **Layers** means the "Layers of meaning" notes on wordplay, names, allusions and so on.
 - **Ask** means "Ask the Bible".
 
-## 0. State on 2026-12-22
+## 0. State on 2026-12-26
+
+**Three small mistakes fixed (from `claude/project-thread-qtn33i`, after #229).** Shubhanshu picked "Fix small website mistakes" on 2026-12-26. All three were found while the MCP server was built. The data changes: a cloud build gave `17952d573959`, "15814 checks passed" (15811 before).
+- **Two readings showed nothing for footnotes the build cannot take apart**, such as the end of Mark (16:8) and the sweat like blood (Luke 22:43 and 44). 85 more BSB footnotes are now given whole, as printed, with a key to their short names ("LXX: the old Greek translation"). 902 footnotes on 914 verses, from 817 on 818. `extra_readings.rs` gives any footnote it only partly reads this way; `AS_PRINTED` there lists 46 of them by place and first words, `REACHES` those about several verses (Mark 16:8 to 20), and `LEFT_OUT` three that tell of no other wording. In `extras/readings.json` such a line has kind 3, and in `notes.json` the note has no `others` and has `names`.
+- **The links list could show a passage with another link's votes.** When readers linked both a verse and a passage that starts with it, the weaker one's passage was shown, often with the stronger one's votes: 7,281 of 603,123 rows, on 5,812 verses. The strongest link now stands with its own passage and votes (`links` in `web/src/ui/Connections.tsx`).
+- **Joseph as the father of Jesus had no note.** The People panel and /sky/ now give Luke 3:23 and Matthew 1:20 in the BSB's words under both men's families. The words are in `extra_people.rs` (`notes` in `extras/people.json`), and the build stops if the BSB does not say them.
+- **The iPhone app (branch `iphone-app`) needs all three**: `links(of:)` in `Atlas.swift`, `ReadingsNote.swift` (it skips kind 3) and `PeopleNote.swift`.
+
+**A double click no longer zooms; a pinch does (from `claude/project-thread-xgj2ah`, after #228).** Shubhanshu, 2026-12-23: "for the webiste lets not zoom on double clcik only on pinch". Site code only, so the build id stays `8c9c5321edcd`.
+- A double click used to double the zoom on the Places map and put the arc map back to the whole Bible. Both are gone, and `touch-action: manipulation` on `html` stops two quick taps zooming the page on a phone. The Reset link, the 0 key, the + and - buttons and keys, and scrolling all still work.
+- `web/src/pinch.ts` (new) reads a laptop trackpad's pinch on the arc map, the Places map and /sky/. Chrome, Edge and Firefox send it as a wheel event with `ctrlKey`, in small steps, so it hardly moved the maps before. Safari sends gesture events, which used to zoom the whole page instead.
+- Safari's path was checked with made-up gesture events only, not on a Mac.
 
 **The iPhone app (branch `iphone-app`, not merged; on Shubhanshu's iPhone 16 Pro since 2026-12-22).** Shubhanshu asked on 2026-12-22 for an "iPhone app in Xcode. Fast, simple, easy to understand, one-handed. Reuse the site's data and features", with "Your own audio" in it. It is a native SwiftUI app in `ios/` (iOS 18 and later, no packages); `ios/README.md` says how to run it and where things are. Reading, search, links, themes, original words and your own audio are native and need no connection; what is not built in yet opens the live site at the same verse inside the app. The build copies its data from `web/public/data` (`ios/scripts/copy-data.sh`: `meta.json`, `atlas.bin`, `lemmas.json`, `words.json`, `themes.json`, `bsb.txt`, `text/`, and `search/kjv.txt` and `asv.txt`), so run `make data` first; if a change to the site moves or splits those files, change that script and `ios/BibleAtlas/Data` with it. Search is a Swift port of `search.ts` and `fold.ts`, checked against the site's own answers (416 of 416); links and themes equal the site's on every verse. When a search, theme or link rule changes, run `ios/scripts/search-fixtures.mjs` again and print the numbers in `ReadTests.swift` again. `ios/BibleAtlas/Audio/AudioShelf.swift` is where a voice for everyone would plug in; none is included, by Shubhanshu's choice to pick one later. On 2026-12-22 Shubhanshu asked for the whole app to be as easy as its first reading screen, chose an upright links map in the website map's own colours, and wants all the website's features in it in a phone-friendly way; the app may look different from the site, and both keep working. Built that day (`af061e2`, 59 tests pass in the simulator, audio tests left out of that run): a tapped verse lights and the bottom bar becomes its own (Read, Links, Places, Writers, Words, More), with the links map, real map and journeys, the Christian writers behind the same two-page notice, and the Simple, Study and Deep levels (Words from Study, Writers from Deep, as on the site; More opens either for one verse without changing the level). Joined and checked the same day (`ef4de3a`, 118 tests, audio tests left out of that run): quotations, prophecy, parallels, wordplay, layers, people, study notes, often asked, Bible times, dictionaries and dates. Joined that evening (`d48a96c`, `558511f`; 172 tests, audio tests left out): Ask the Bible, tours, Show me around, the wheel, the full word study, why two verses are linked, paths, the Deep notes, highlights, notes, memorizing (with the site's own lists and days, kept only on the phone) and a verse shared as a picture. Three reviews followed and what they found is mended: every page comes back as it was left, a verse opened from search, an answer or the reader's own list leads back there, the site's six fuller tours fit, and "Show me around" has the new features (197 tests). Being built: a verse of the day widget for the app only, by Shubhanshu's word of 2026-12-22 ("mostly random", with verses of their own for Christmas, Easter, Thanksgiving and the like, and another verse each year); the website still has none, by the November decision. Adding recordings from a computer and special iCloud messages were built and left out: Shubhanshu found them "too specific". His own recordings are in the app on his phone, so a new version always goes over the old one; removing the app deletes them. It opens on a real iPhone 16 Pro, signed with a free Apple team, so it has to be installed again every 7 days; how it feels in the hand, locked playback and AirPods are being tried there. CI does not build the app.
 
