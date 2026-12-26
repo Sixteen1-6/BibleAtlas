@@ -8,12 +8,15 @@ enum MinePage: Hashable {
     case note(Int)
     /// Practicing the first of these verses; the rest are waiting after it.
     case practice([Int])
+    /// Hearing these verses read and saying them back, without a touch.
+    case handsFree([Int])
 
     var id: String {
         switch self {
         case .list: "mine"
         case .note(let v): "mine.note.\(v)"
         case .practice(let v): "mine.practice.\(v.first ?? 0)"
+        case .handsFree(let v): "mine.aloud.\(v.first ?? 0)"
         }
     }
 }
@@ -31,6 +34,7 @@ struct MineSheet: View {
                 PracticePage(verses: v)
                     .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() } } }
             }
+        case .handsFree(let v): NavigationStack { HandsFreePage(verses: v) }
         }
     }
 }

@@ -34,8 +34,8 @@ final class Listen: TakesTurns {
     @ObservationIgnored let home: URL
     /// Off in tests: everything but the sound itself.
     @ObservationIgnored private let isSilent: Bool
-    /// Whether another app, or the chapters, are playing.
-    @ObservationIgnored var othersPlay: @MainActor () -> Bool = { AVAudioSession.sharedInstance().secondaryAudioShouldBeSilencedHint || Player.shared.playing }
+    /// Whether another app, the chapters or a practice out loud are playing.
+    @ObservationIgnored var othersPlay: @MainActor () -> Bool = { AVAudioSession.sharedInstance().secondaryAudioShouldBeSilencedHint || Player.shared.playing || SoundTurn.isLent }
     @ObservationIgnored private var player = AVPlayer()
     @ObservationIgnored private var begun = false
     /// Until the list was read, it must not be written over.

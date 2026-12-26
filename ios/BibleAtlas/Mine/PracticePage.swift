@@ -1,7 +1,8 @@
 // Learning a verse by heart, in the site's own steps: it is read in full, then a few of
 // its words are hidden, then more, until all are. The reader says it out loud and taps a
-// blank to peek. Nothing listens and nothing is graded: the reader says whether they had
-// it, and that decides the day it comes back (MineStore.said).
+// blank to peek. The iPhone can read it out a phrase at a time (ReadToMe) and hear it said
+// (SayIt), only when asked. Nothing is graded: the reader says whether they had it, and
+// that decides the day it comes back (MineStore.said).
 
 import SwiftUI
 
@@ -35,6 +36,8 @@ private struct Practice: View {
     @State private var back: (day: String, had: Bool)?
     @State private var spot = ScrollPosition(edge: .top)
     @AccessibilityFocusState private var said: Bool
+    @State private var reader = ReadToMe()
+    @State private var sayer = SayIt()
 
     private var mine: MineStore { app.mine }
     private var id: String { app.atlas.osis(verse) }
@@ -42,14 +45,21 @@ private struct Practice: View {
     var body: some View {
         let steps = ByHeart.rounds(cut?.words ?? 0), last = steps.count - 1, now = min(round, last)
         let hidden = Set(checking || back != nil ? [] : order.prefix(steps[now]))
+        let marks = back == nil ? sayer.missed : []
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                Text(say(now, last))
-                    .font(.body).foregroundStyle(Color("Muted"))
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityFocused($said)
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    if let sign { Image(systemName: sign).foregroundStyle(Color.accentColor).accessibilityHidden(true) }
+                    Text(say(now, last)).fixedSize(horizontal: false, vertical: true)
+                }
+                .font(.body).foregroundStyle(Color("Muted"))
+                .accessibilityElement(children: .combine)
+                .accessibilityFocused($said)
+                if sayer.trouble == .notAllowed, let settings = URL(string: UIApplication.openSettingsURLString) {
+                    SwiftUI.Link("Open Settings", destination: settings).font(.body.weight(.semibold)).frame(minHeight: 44)
+                }
                 if let cut {
-                    HeartVerse(cut: cut, hidden: hidden, peeked: peeked) { w in
+                    HeartVerse(cut: cut, hidden: hidden, peeked: peeked, reading: reader.words, heard: back == nil ? sayer.heard : [], missed: marks) { w in
                         if peeked.remove(w) == nil { peeked.insert(w) }
                     }
                     Text("Berean Standard Bible").font(.footnote).foregroundStyle(Color("Muted"))
@@ -62,6 +72,8 @@ private struct Practice: View {
             .frame(maxWidth: .infinity)
         }
         .scrollPosition($spot)
+        // Said from memory to its end: only the question is left. Heard nothing, it is still theirs to say.
+        .onChange(of: sayer.doing) { _, d in if d == .done, now == last, !checking, back == nil { check() } }
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 12) {
@@ -83,6 +95,10 @@ private struct Practice: View {
             .opacity(cut == nil ? 0 : 1)
             .accessibilityHidden(cut == nil)
         }
+        .onDisappear {
+            reader.stop()
+            sayer.clear()
+        }
         .navigationTitle(app.atlas.label(verse))
         .navigationBarTitleDisplayMode(.inline)
         .presentationDragIndicator(.visible)
@@ -97,11 +113,54 @@ private struct Practice: View {
         }
     }
 
+    /// What the phone is doing, when it reads or listens.
+    private var sign: String? {
+        switch reader.doing {
+        case .reading: return "speaker.wave.2.fill"
+        case .yourTurn: return "person.wave.2.fill"
+        case .nothing, .paused, .done: break
+        }
+        switch sayer.doing {
+        case .listening: return "mic.fill"
+        case .whispering: return "speaker.wave.1.fill"
+        case .nothing, .opening, .done: return nil
+        }
+    }
+
     private func say(_ now: Int, _ last: Int) -> String {
         if let back { return "\(back.had ? "Well done." : "That is all right. It takes time.") It comes back \(MineDays.words(back.day, today: mine.today))." }
+        switch reader.doing {
+        case .reading: return "Listen."
+        case .yourTurn: return "Now you say it."
+        case .paused: return reader.isBusy ? "The iPhone cannot read out loud right now. Something else has its sound." : "Paused."
+        case .done where now == 0 && !checking: return "Hear it again, or hide a few words."
+        case .nothing, .done: break
+        }
+        switch sayer.doing {
+        case .opening: return "Getting ready to listen. The first time can take a minute."
+        case .listening, .whispering: return now == last ? "Say it out loud. Pause, and the next word is whispered." : "Say it out loud, the hidden words too."
+        case .done: return result + (checking ? " Did you have it?" : "")
+        case .nothing: break
+        }
+        switch sayer.trouble {
+        case .notAllowed: return "To hear you, Bible Atlas needs the microphone. What you say stays on this iPhone. You can go on without it."
+        case .busy: return "The microphone is in use. You can go on without it."
+        case .notReady: return "The iPhone could not get what it needs to hear you. It needs a connection the first time. You can go on without it."
+        case nil: break
+        }
         if checking { return "Did you have it?" }
         if now == 0 { return "Read it out loud, once or twice." }
         return now == last ? "Now all of it, out loud. Tap a blank if you are stuck." : "Say it out loud. Tap a blank to see the word."
+    }
+
+    /// What the phone heard, never as a grade.
+    private var result: String {
+        let cut = sayer.wasCut ? "The microphone stopped. " : ""
+        if sayer.heard.isEmpty { return cut + "The iPhone did not hear any of it. It is not always right." }
+        let missed = sayer.missed.count, helped = sayer.helped.count
+        let whispered = helped == 0 ? "" : helped == 1 ? " It whispered 1." : " It whispered \(helped)."
+        if missed == 0 { return cut + (helped == 0 ? "The iPhone heard every word." : "The iPhone heard the rest.\(whispered)") }
+        return cut + "The iPhone did not hear the \(missed == 1 ? "underlined word" : "\(missed) underlined words").\(whispered) It can mishear, so you decide."
     }
 
     private func dots(_ now: Int, _ count: Int) -> some View {
@@ -120,17 +179,24 @@ private struct Practice: View {
             second("Practice again") {
                 back = nil
                 checking = false
+                sayer.clear()
                 to(0)
             }
+        } else if reader.isOn {
+            if reader.doing == .paused { main("Go on") { reader.goOn() } } else { main("Next phrase") { reader.next() } }
+            second("Stop") { reader.stop() }
+        } else if sayer.isOn {
+            main("I said it") {
+                sayer.finish()
+                if now == last { check() }
+            }
+            second("Stop") { sayer.clear() }
         } else if checking {
             main("I had it") { finish(true) }
             second("Not yet") { finish(false) }
         } else {
             if now == last {
-                main("Check it") {
-                    checking = true
-                    toTheTop()
-                }
+                main("Check it") { check() }
             } else {
                 main(now == 0 ? "Hide a few words" : now == last - 1 ? "Hide them all" : "Hide more words") {
                     // The first blanks are where learning begins, so just looking keeps nothing.
@@ -138,8 +204,14 @@ private struct Practice: View {
                     to(now + 1)
                 }
             }
-            // Its place is kept, so that the main key never moves under the thumb.
-            second("Show more words") { to(now - 1) }.opacity(now > 0 ? 1 : 0).disabled(now == 0).accessibilityHidden(now == 0)
+            if now == 0 {
+                second("Hear it", "speaker.wave.2") { hear() }
+            } else {
+                HStack(spacing: 10) {
+                    second(Aloud.canHear ? "Show more" : "Show more words") { to(now - 1) }.accessibilityLabel("Show more words")
+                    if Aloud.canHear { second("Say it", "mic") { listen(now == last) } }
+                }
+            }
         }
     }
 
@@ -147,11 +219,39 @@ private struct Practice: View {
         Button(action: act) { Text(name).frame(maxWidth: .infinity) }.buttonStyle(BigKey(main: true))
     }
 
-    private func second(_ name: String, _ act: @escaping () -> Void) -> some View {
-        Button(action: act) { Text(name).frame(maxWidth: .infinity) }.buttonStyle(BigKey())
+    private func second(_ name: String, _ sign: String? = nil, _ act: @escaping () -> Void) -> some View {
+        Button(action: act) {
+            HStack(spacing: 8) {
+                if let sign { Image(systemName: sign).accessibilityHidden(true) }
+                Text(name)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(BigKey())
+    }
+
+    private func hear() {
+        sayer.clear()
+        Task { reader.start([await .load(verse, app.atlas)], whole: false) }
+    }
+
+    private func listen(_ whispers: Bool) {
+        guard let cut else { return }
+        reader.stop()
+        peeked = []
+        sayer.start(cut, whispers: whispers)
+        spot.scrollTo(edge: .top)
+    }
+
+    /// The whole verse again, with what was not heard marked, and the question.
+    private func check() {
+        checking = true
+        toTheTop()
     }
 
     private func to(_ r: Int) {
+        reader.stop()
+        sayer.clear()
         withAnimation(still ? nil : .easeInOut(duration: 0.2)) {
             round = r
             peeked = []
@@ -178,6 +278,11 @@ struct HeartVerse: View {
     let cut: ByHeart
     let hidden: Set<Int>
     let peeked: Set<Int>
+    /// The words being read out, or to be said now.
+    var reading: Range<Int>?
+    var heard: Set<Int> = []
+    /// Said to the phone and not heard by it.
+    var missed: Set<Int> = []
     let peek: (Int) -> Void
     @ScaledMetric(relativeTo: .body) private var step: CGFloat = 22
     @ScaledMetric(relativeTo: .body) private var space: CGFloat = 5.5
@@ -223,9 +328,19 @@ struct HeartVerse: View {
         HStack(alignment: .firstTextBaseline, spacing: 0) {
             ForEach(r.pieces.indices, id: \.self) { i in
                 let p = r.pieces[i]
-                if let w = p.word, hidden.contains(w) { blank(p.text, w) } else { Text(p.text).scripture(scale: 1.1).foregroundStyle(Color("Ink")).accessibilityHidden(true) }
+                if let w = p.word, hidden.contains(w), !heard.contains(w) { blank(p.text, w) } else { shown(p.text, p.word) }
             }
         }
+        // Half the space on each side, so that a phrase is lit in one piece.
+        .background { if r.pieces.contains(where: { $0.word.map { reading?.contains($0) == true } ?? false }) { Rectangle().fill(Color("AccentSoft")).padding(.horizontal, -space / 2) } }
+    }
+
+    private func shown(_ text: String, _ w: Int?) -> some View {
+        let isRead = w.map { reading?.contains($0) == true } ?? false, isHeard = w.map(heard.contains) ?? false, isMissed = w.map(missed.contains) ?? false
+        return Text(text).scripture(scale: 1.1)
+            .foregroundStyle(isHeard ? Color.accentColor : reading != nil && !isRead ? Color("Muted") : Color("Ink"))
+            .overlay(alignment: .bottom) { if isMissed { Rectangle().fill(Color("Ink")).frame(height: 2) } }
+            .accessibilityHidden(true)
     }
 
     private func blank(_ text: String, _ w: Int) -> some View {
@@ -243,9 +358,12 @@ struct HeartVerse: View {
         .accessibilityHint(seen ? "Hides it again" : "Shows it")
     }
 
-    private func isBlank(_ p: ByHeart.Piece) -> Bool { p.word.map { hidden.contains($0) && !peeked.contains($0) } ?? false }
+    private func isBlank(_ p: ByHeart.Piece) -> Bool { p.word.map { hidden.contains($0) && !peeked.contains($0) && !heard.contains($0) } ?? false }
 
-    private var spoken: String { cut.lines.map { $0.pieces.map { isBlank($0) ? "blank" : $0.text }.joined() }.joined(separator: " ") }
+    private var spoken: String {
+        let verse = cut.lines.map { $0.pieces.map { isBlank($0) ? "blank" : $0.text }.joined() }.joined(separator: " "), said = cut.said
+        return missed.isEmpty ? verse : "\(verse) Not heard: \(missed.sorted().map { said[$0] }.joined(separator: ", "))."
+    }
 
     /// A blank by the word before it.
     private func name(_ w: Int) -> String {

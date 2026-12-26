@@ -505,7 +505,7 @@ final class Player: TakesTurns {
 
     /// Asking for the sound, or giving it back, can take a moment, so it is
     /// done away from the page, one after another.
-    private nonisolated static let session = DispatchQueue(label: "sound")
+    nonisolated static let session = DispatchQueue(label: "sound")
 
     /// Take the phone's sound, only now that something is about to be heard, and play.
     private func sound() {

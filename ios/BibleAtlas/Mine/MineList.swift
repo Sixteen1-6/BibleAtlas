@@ -33,6 +33,12 @@ struct MineList: View {
                                 .buttonStyle(BigKey(main: true))
                                 .listRowSeparator(.hidden)
                         }
+                        // Those that are ready, or all of them when none is.
+                        Button { way = [.handsFree(due.isEmpty ? learning.map(\.verse) : due)] } label: {
+                            Label("Hear and repeat, hands-free", systemImage: "headphones").frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(BigKey())
+                        .listRowSeparator(.hidden)
                     } header: { Heading("Verses you are memorizing").textCase(nil) }
                     .listRowBackground(Color("Surface"))
                 }
@@ -71,6 +77,7 @@ struct MineList: View {
                 case .list: EmptyView()
                 case .note(let v): OwnNotePage(verse: v)
                 case .practice(let v): PracticePage(verses: v)
+                case .handsFree(let v): HandsFreePage(verses: v)
                 }
             }
         }

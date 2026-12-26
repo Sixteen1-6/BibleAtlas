@@ -110,7 +110,7 @@ enum GuideStops {
                       body: "The same marker has a key to add a note, for what you see in a verse. A small pencil then stands under the verse on the page, and a tap on it opens your note.",
                       scene: GuideScene(page: .ownNote, verse: "John.3.16", isMine: true)),
             GuideStop(id: "memorize", title: "Learn a verse by heart",
-                      body: "Memorize, beside the note key, starts with the whole verse to read out loud. A few words are hidden, then more, until you can say it all. The verse comes back the next day, a few days later, a week later, then once a month.",
+                      body: "Memorize, beside the note key, starts with the whole verse to read out loud. A few words are hidden, then more, until you can say it all. “Hear it” reads it to you a phrase at a time, and “Say it” lights up each word as the iPhone hears you. The verse comes back the next day, a few days later, a week later, then once a month.",
                       scene: GuideScene(page: .practice, verse: "John.3.16")),
             GuideStop(id: "mine", title: "All of them in one list",
                       body: "“Your verses and notes”, in the “...” menu at the foot of the page, lists what you are memorizing, your notes and your highlights. They are kept only on this iPhone, and you can save a copy there.",
