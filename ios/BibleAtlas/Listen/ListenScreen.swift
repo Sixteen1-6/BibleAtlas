@@ -89,7 +89,7 @@ struct ListenScreen: View {
             ViewThatFits(in: .vertical) {
                 VStack(spacing: 24) {
                     Spacer(minLength: 0)
-                    if height != .compact { BookCover(url: nil, name: "Listen", corner: 14).frame(width: 240) }
+                    if height != .compact { BookCover(url: nil, name: "Listen", corner: 14).frame(width: 240).accessibilityElement().accessibilityLabel("Listen").accessibilityAddTraits(.isHeader) }
                     words(named: height == .compact)
                     Spacer(minLength: 0)
                 }
@@ -170,6 +170,8 @@ struct ListenScreen: View {
                 .padding(.horizontal, 4)
                 key("goforward.15", "Forward 15 seconds") { listen.skip(Player.skip) }
                 key("forward.end.fill", "Another recording") { listen.next() }
+                    .disabled(!listen.kept.hasAnother)
+                    .opacity(listen.kept.hasAnother ? 1 : 0.35)
             }
             HStack(spacing: 0) {
                 speed
@@ -178,11 +180,11 @@ struct ListenScreen: View {
             }
             VStack(spacing: 2) {
                 if let line { quiet(line) }
-                quiet("“Play Listen” is also an action in Shortcuts.")
+                if height != .compact { quiet("“Play Listen” is also an action in Shortcuts.") }
             }
         }
         .buttonStyle(.plain)
-        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+        .dynamicTypeSize(...(height == .compact ? DynamicTypeSize.xxxLarge : .accessibility2))
         .padding(.bottom, 8)
     }
 
@@ -247,7 +249,7 @@ struct ListenScreen: View {
         switch listen.folder {
         case .closed: return "The folder could not be opened. Choose it again."
         case .noRecordings: return "There are no recordings in that folder."
-        case .noRoom: return "This iPhone has no room for more."
+        case .noRoom: return listen.kept.pieces.isEmpty ? "This iPhone does not have enough room." : "This iPhone has no room for more."
         case .fine: break
         }
         let all = listen.kept.pieces

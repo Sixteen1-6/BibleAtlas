@@ -100,6 +100,7 @@ private struct PersonView: View {
                         }
                     }
                 }
+                ForEach(person.said, id: \.verse) { PersonSaid(said: $0) }
             }
             .noteCard()
         }
@@ -107,6 +108,24 @@ private struct PersonView: View {
         if !others.rest.isEmpty {
             NavigationLink(person.every(others.rest.count.formatted(.number.locale(Locale(identifier: "en_US")))), value: VerseStep.people(index)).buttonStyle(PieceKey())
         }
+    }
+}
+
+/// What the Bible itself says of a tie in the family above. A tap opens the verse.
+private struct PersonSaid: View {
+    let said: PeopleData.Said
+    @Environment(AppModel.self) private var app
+
+    var body: some View {
+        Button { app.open(verse: said.verse) } label: {
+            (Text(app.atlas.label(said.verse)).foregroundStyle(Color("LinkBlue")) + Text(" \(said.line)").foregroundStyle(Color("Ink")))
+                .font(.subheadline)
+                .multilineTextAlignment(.leading)
+                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint("Opens it on the page")
     }
 }
 

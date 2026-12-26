@@ -163,7 +163,7 @@ struct WhyLinkedPage: View {
             if link.votes > 0 {
                 HStack(spacing: 8) {
                     Image(systemName: "link").font(.footnote.weight(.semibold)).accessibilityHidden(true)
-                    Text("\(SharedWords.votes(link.votes)) for this link").font(.subheadline.weight(.semibold))
+                    Text("\(SharedWords.votes(link.votes)) for \(link.voted.map { "the link to \(app.atlas.label(link.verse, span: $0))" } ?? "this link")").font(.subheadline.weight(.semibold))
                 }
                 .foregroundStyle(Color.accentColor)
                 .frame(maxWidth: .infinity)

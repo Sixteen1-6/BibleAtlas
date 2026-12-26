@@ -75,6 +75,8 @@ struct Link: Identifiable, Sendable {
     /// How many verses the passage covers.
     let span: Int
     let votes: Int
+    /// How many verses readers voted on, where a wider passage is shown.
+    var voted: Int?
     var id: Int { verse }
 }
 
@@ -282,14 +284,15 @@ final class Atlas: @unchecked Sendable {
         lock.lock()
         let back = incoming
         lock.unlock()
+        // Readers may have linked both a verse and a passage that starts with it, or the two
+        // ways: the strongest link stands, with its own passage and its own votes.
         var by: [Int: Link] = [:]
+        func add(_ l: Link) { if (by[l.verse]?.votes ?? .min) < l.votes { by[l.verse] = l } }
         for e in Int(xOff[v])..<Int(xOff[v + 1]) {
-            by[Int(xDst[e])] = Link(verse: Int(xDst[e]), span: Int(xSpan[e]), votes: Int(xVotes[e]))
+            add(Link(verse: Int(xDst[e]), span: Int(xSpan[e]), votes: Int(xVotes[e])))
         }
         for i in Int(back.off[v])..<Int(back.off[v + 1]) {
-            let u = Int(back.from[i]), votes = Int(xVotes[Int(back.edge[i])])
-            let had = by[u]
-            by[u] = Link(verse: u, span: had?.span ?? 1, votes: max(had?.votes ?? votes, votes))
+            add(Link(verse: Int(back.from[i]), span: 1, votes: Int(xVotes[Int(back.edge[i])])))
         }
         return by.values.filter { $0.votes > 0 && $0.verse != v }.sorted { ($1.votes, $0.verse) < ($0.votes, $1.verse) }
     }

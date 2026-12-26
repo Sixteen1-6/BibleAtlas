@@ -39,6 +39,11 @@ enum ListenFolder {
         }
     }
 
+    /// Have iCloud bring them, all at once.
+    static func ask(for files: [ListenFound], in folder: URL) async {
+        for f in files { try? FileManager.default.startDownloadingUbiquitousItem(at: folder.appendingPathComponent(f.name)) }
+    }
+
     /// Copy one, and read what it says about itself. Nil if this iPhone cannot play it.
     static func copy(_ f: ListenFound, from folder: URL, to home: URL) async throws -> ListenPiece? {
         let file = "\(UUID().uuidString).\(FileNames.ending(f.name))", url = home.appendingPathComponent(file)
@@ -53,18 +58,32 @@ enum ListenFolder {
         }
         func tag(_ id: AVMetadataIdentifier) async -> String? { try? await AVMetadataItem.metadataItems(from: tags, filteredByIdentifier: id).first?.load(.stringValue) }
         let bytes = try url.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
-        let piece = ListenPiece(name: f.name, file: file, bytes: bytes, title: title(await tag(.commonIdentifierTitle), f.name), by: said(await tag(.commonIdentifierArtist)), seconds: length.seconds)
+        let piece = ListenPiece(name: f.name, file: file, bytes: bytes, title: title(await tag(.commonIdentifierTitle), f.name), by: speaker(await tag(.commonIdentifierArtist)), seconds: length.seconds, changed: f.changed == .distantPast ? nil : f.changed)
         good = true
         return piece
     }
 
     /// The title in the file, unless it says nothing ("Track 3"), then the file's name.
     static func title(_ tag: String?, _ name: String) -> String {
-        if let t = said(tag), t.contains(where: \.isLetter), t.range(of: #"^(track|audio|untitled|unknown)[\s\d]*$"#, options: [.regularExpression, .caseInsensitive]) == nil { return t }
-        return FileNames.stem(name).replacingOccurrences(of: "_", with: " ").trimmingCharacters(in: .whitespaces)
+        if let t = said(tag), t.contains(where: \.isLetter), t.range(of: #"^[\d\s.-]*(track|audio|untitled|unknown)[\s\d]*$"#, options: [.regularExpression, .caseInsensitive]) == nil {
+            return FileNames.audio.contains(FileNames.ending(t)) ? plain(t) : t
+        }
+        return plain(name)
     }
 
-    private static func said(_ s: String?) -> String? { s.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.flatMap { $0.isEmpty ? nil : $0 } }
+    static func speaker(_ tag: String?) -> String? { said(tag).flatMap { ["unknown", "unknown artist"].contains($0.lowercased()) ? nil : $0 } }
+
+    private static func plain(_ file: String) -> String { FileNames.stem(file).replacingOccurrences(of: "_", with: " ").trimmingCharacters(in: .whitespaces) }
+
+    /// The words of a tag. Some were copied from a web page, codes and all.
+    private static func said(_ s: String?) -> String? {
+        guard var s, !s.isEmpty else { return nil }
+        for (code, sign) in [("&quot;", "\""), ("&#39;", "'"), ("&#8211;", "\u{2013}"), ("&#8212;", "\u{2014}"), ("&#8216;", "‘"), ("&#8217;", "’"), ("&#8220;", "“"), ("&#8221;", "”"), ("&amp;", "&")] {
+            s = s.replacingOccurrences(of: code, with: sign)
+        }
+        s = s.trimmingCharacters(in: .whitespacesAndNewlines)
+        return s.isEmpty ? nil : s
+    }
 
     /// Read what Files hands over. This waits for iCloud to bring it, and stops waiting when the task is stopped.
     private static func read<T: Sendable>(_ url: URL, _ work: (URL) throws -> T) async throws -> T {

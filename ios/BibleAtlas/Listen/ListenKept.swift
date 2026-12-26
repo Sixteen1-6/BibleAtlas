@@ -25,6 +25,8 @@ struct ListenPiece: Codable, Sendable, Equatable, Identifiable {
     var at = 0.0
     /// Where it stands in this round. Everything is heard once before anything comes again.
     var turn = Turn.waiting
+    /// When the reader's file was last changed, if that is known.
+    var changed: Date?
     /// Since when the folder no longer has it.
     var gone: Date?
 
@@ -62,7 +64,12 @@ struct ListenKept: Codable, Sendable, Equatable {
 
     // MARK: The folder
 
-    private static func same(_ p: ListenPiece, _ f: ListenFound) -> Bool { p.name == f.name && (f.bytes == nil || f.bytes == p.bytes) }
+    private static func same(_ p: ListenPiece, _ f: ListenFound) -> Bool {
+        guard p.name == f.name, f.bytes == nil || f.bytes == p.bytes else { return false }
+        // As long as before, and yet another recording.
+        guard let was = p.changed, f.changed != .distantPast else { return true }
+        return f.changed.timeIntervalSince(was) < 5
+    }
 
     /// What to copy, newest first.
     func wanted(_ there: [ListenFound]) -> [ListenFound] {
@@ -99,11 +106,15 @@ struct ListenKept: Codable, Sendable, Equatable {
 
     // MARK: What to play
 
+    private func isFree(_ p: ListenPiece) -> Bool { p.id != now && (p.gone == nil || p.isHalfHeard) }
+    /// Whether there is any but the one in the player.
+    var hasAnother: Bool { pieces.contains(where: isFree) }
+
     /// Put a piece picked by chance in the player: one not offered in this round, then one
     /// that was passed over, then a new round.
     @discardableResult
     mutating func pick(using g: inout some RandomNumberGenerator) -> ListenPiece? {
-        let free = pieces.indices.filter { pieces[$0].id != now && (pieces[$0].gone == nil || pieces[$0].isHalfHeard) }
+        let free = pieces.indices.filter { isFree(pieces[$0]) }
         var pool = free.filter { pieces[$0].turn == .waiting }
         if pool.isEmpty { pool = free.filter { pieces[$0].turn == .passed } }
         if pool.isEmpty {
@@ -151,6 +162,7 @@ extension ListenPiece {
         by = try c.decodeIfPresent(String.self, forKey: .by)
         at = try c.decodeIfPresent(Double.self, forKey: .at) ?? 0
         turn = try c.decodeIfPresent(Turn.self, forKey: .turn) ?? .waiting
+        changed = try c.decodeIfPresent(Date.self, forKey: .changed)
         gone = try c.decodeIfPresent(Date.self, forKey: .gone)
     }
 }

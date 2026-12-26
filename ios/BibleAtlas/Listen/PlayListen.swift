@@ -32,7 +32,7 @@ enum ListenTrouble: Error, CustomLocalizedStringResourceConvertible {
 
     var localizedStringResource: LocalizedStringResource {
         switch self {
-        case .nothing: "Open Bible Atlas and choose a folder under Listen first."
+        case .nothing: "There is nothing to play yet. Open Bible Atlas and choose a folder under Listen."
         case .notYet: "Your recordings are not ready yet. Open Bible Atlas for a moment, then try again."
         case .locked: "Unlock this iPhone once, then try again."
         case .busy: "The sound is in use. Try again in a moment."

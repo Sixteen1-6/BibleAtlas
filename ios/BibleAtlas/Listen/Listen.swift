@@ -49,7 +49,7 @@ final class Listen: TakesTurns {
     @ObservationIgnored private var turn = 0
     /// The piece whose file is open and at its place.
     @ObservationIgnored private var ready: UUID?
-    /// The piece whose copy is damaged or missing. It makes room for another, and the folder can bring it again.
+    /// The piece whose copy is missing, does not open, or breaks off. It makes room for another.
     @ObservationIgnored private var broken: UUID?
     /// The reader chose a place before the file was open: go exactly there.
     @ObservationIgnored private var jumped = false
@@ -98,6 +98,7 @@ final class Listen: TakesTurns {
         if playing || othersPlay() { return }
         // Open it anew, a few words back.
         keepPlace()
+        if broken != nil, broken == kept.now { lose() }
         ready = nil
         if let p = now, ListenPiece.isDone(at: p.at, of: p.seconds) { kept.finish() }
         if now == nil || now?.turn == .heard { pickNext() }
@@ -108,7 +109,6 @@ final class Listen: TakesTurns {
         }
         // A copy that cannot be opened must not stand in the way of the others.
         for _ in 0..<5 {
-            if broken != nil, broken == kept.now { lose() }
             guard now != nil else { break }
             switch await start(aloud: false) {
             case .heard:
@@ -116,22 +116,30 @@ final class Listen: TakesTurns {
                 return refresh()
             case .overtaken: return
             case .refused: throw ListenTrouble.busy
-            case .unreadable: if broken != kept.now { throw ListenTrouble.unreadable }
+            case .unreadable:
+                guard broken != nil, broken == kept.now, lose() else { throw ListenTrouble.unreadable }
             }
         }
         throw ListenTrouble.unreadable
     }
 
-    /// Let go of the piece in the player, whose copy is no good, and pick another.
-    private func lose() {
-        guard let p = now else { return }
-        remove([p.file])
-        kept[p.id] = nil
-        kept.now = nil
+    /// The piece in the player cannot be heard: pick another. False if there is none.
+    @discardableResult private func lose() -> Bool {
+        guard let p = now else { return false }
+        if !FileManager.default.fileExists(atPath: home.appendingPathComponent(p.file).path) {
+            // Its copy is gone. Off the list, the folder can bring it again.
+            kept[p.id] = nil
+            kept.now = nil
+        } else {
+            // The copy may be good, and the phone's sound at fault. One that breaks off was heard as far as it goes.
+            guard kept.hasAnother else { return false }
+            if ready == p.id { kept.finish() } else { kept.pass() }
+        }
         pickNext()
         save()
         tell()
         refresh()
+        return true
     }
 
     // MARK: What the reader does
@@ -160,10 +168,13 @@ final class Listen: TakesTurns {
         c.skipForwardCommand.isEnabled = false
     }
 
+    /// Another one. With only one there is nowhere to go.
     func next() {
+        let isBroken = broken != nil && broken == kept.now
+        guard isBroken || kept.hasAnother else { return }
         keepPlace()
         change {
-            if broken != nil, broken == kept.now { return lose() }
+            if isBroken, lose() { return }
             kept.pass()
             pickNext()
         }
@@ -466,10 +477,15 @@ final class Listen: TakesTurns {
                 let there = try await ListenFolder.look(dir)
                 self.follow(there)
                 let wanted = self.kept.wanted(there)
-                for f in wanted { try? FileManager.default.startDownloadingUbiquitousItem(at: dir.appendingPathComponent(f.name)) }
+                await ListenFolder.ask(for: wanted, in: dir)
+                var full = false, missed = false
                 for (i, f) in wanted.enumerated() {
                     try Task.checkCancellation()
-                    guard Self.room(home) - (f.bytes ?? 0) > Self.reserve else { return self.say(.noRoom) }
+                    guard Self.room(home) - (f.bytes ?? 0) > Self.reserve else {
+                        // A smaller one may still fit.
+                        full = true
+                        continue
+                    }
                     self.show(i, wanted.count)
                     // One that cannot be read now is tried again the next time. The others still come.
                     do {
@@ -477,9 +493,14 @@ final class Listen: TakesTurns {
                         if Task.isCancelled, let got { self.remove([got.file]) }
                         try Task.checkCancellation()
                         if let got { self.add(got) } else { self.refuse(f) }
-                    } catch { try Task.checkCancellation() }
+                    } catch {
+                        try Task.checkCancellation()
+                        missed = true
+                    }
                 }
-                self.say(.fine)
+                self.say(full ? .noRoom : self.kept.pieces.isEmpty && !missed ? .noRecordings : .fine)
+                // There may be another to go on to now.
+                self.tell()
             }
             if let fresh { kept.folder = fresh; save() }
         } catch ListenFolder.Trouble.closed {
@@ -636,7 +657,7 @@ final class Listen: TakesTurns {
         c.skipForwardCommand.preferredIntervals = [NSNumber(value: Player.skip)]
         c.skipBackwardCommand.isEnabled = true
         c.skipForwardCommand.isEnabled = true
-        c.nextTrackCommand.isEnabled = true
+        c.nextTrackCommand.isEnabled = kept.hasAnother
     }
 
     private nonisolated static func picture(_ image: UIImage) -> MPMediaItemArtwork { MPMediaItemArtwork(boundsSize: image.size) { _ in image } }

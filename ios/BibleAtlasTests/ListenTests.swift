@@ -269,6 +269,42 @@ final class ListenTests: PageTestCase {
         XCTAssertEqual(ListenFolder.title(" ", "On rest.m4a"), "On rest")
         XCTAssertEqual(ListenFolder.title(nil, "On rest.m4a"), "On rest")
         XCTAssertEqual(ListenFolder.title("0412", "On rest.m4a"), "On rest")
+        XCTAssertEqual(ListenFolder.title("01 Track 1", "On rest.m4a"), "On rest")
+        XCTAssertEqual(ListenFolder.title("talk_final_v2.mp3", "x.mp3"), "talk final v2")
+        XCTAssertEqual(ListenFolder.title("Rest &amp; quiet &#8211; part 2", "x.mp3"), "Rest & quiet \u{2013} part 2")
+        XCTAssertNil(ListenFolder.speaker("Unknown Artist"))
+        XCTAssertEqual(ListenFolder.speaker("A. Speaker"), "A. Speaker")
+    }
+
+    func testAFolderOfBrokenFiles() async throws {
+        try Data("no sound".utf8).write(to: theirs.appendingPathComponent("One.mp3"))
+        let l = open()
+        l.choose(theirs)
+        await l.finished()
+        XCTAssertEqual(l.folder, .noRecordings)
+        XCTAssertEqual(copies, [])
+    }
+
+    func testAnotherRecordingUnderTheSameName() async throws {
+        let l = try await chosen("One.wav", "Two.wav"), was = l.kept.pieces.first { $0.name == "One.wav" }!.id
+        l.refresh()
+        await l.finished()
+        XCTAssertEqual(l.kept.pieces.count, 2, "nothing is new")
+        try FileManager.default.setAttributes([.modificationDate: Date(timeIntervalSinceNow: 3600)], ofItemAtPath: theirs.appendingPathComponent("One.wav").path)
+        l.refresh()
+        await l.finished()
+        XCTAssertEqual(l.kept.pieces.count, 3)
+        XCTAssertNotNil(l.kept[was]?.gone)
+    }
+
+    func testTheOnlyOneKeepsItsPlace() async throws {
+        let l = try await chosen("One.wav")
+        try await l.goOn()
+        l.seek(to: 300)
+        l.next()
+        XCTAssertEqual(l.time.at, 300)
+        XCTAssertTrue(l.playing)
+        XCTAssertFalse(MPRemoteCommandCenter.shared().nextTrackCommand.isEnabled)
     }
 
     func testCopiesAreNotInBackups() async throws {
@@ -392,7 +428,7 @@ final class ListenTests: PageTestCase {
         l.play()
         try await until("It says so") { l.trouble == "This recording could not be played." }
         XCTAssertFalse(l.playing)
-        await throwsTrouble(.unreadable, l)
+        await throwsTrouble(.notYet, l)
         await l.finished()
         try await l.goOn()
         XCTAssertEqual(l.now?.name, "One.wav")

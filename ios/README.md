@@ -48,7 +48,7 @@ The reader chooses a folder once. The app copies its recordings to `Application 
 
 The chapters (`Player`) and Listen are two players. `SoundTurn` says which one has the sound, the lock screen and the headphones; the other is paused, and only one bar shows.
 
-"Play Listen" (`PlayListen`) is an action in Shortcuts. It goes on where the reader stopped, or plays another recording when that one was finished. If something else is playing, it does nothing. To have it start when headphones connect:
+"Play Listen" (`PlayListen`) is an action in Shortcuts. It goes on where the reader stopped, or plays another recording when that one was finished. A recording whose copy is missing or does not open makes way for another. If something else is playing, it does nothing. To have it start when headphones connect:
 
 1. Open Bible Atlas, choose "Listen" in the "..." menu, and choose the folder.
 2. In Shortcuts, open Automation, add one for Bluetooth, choose the headphones, and choose "Run Immediately".
