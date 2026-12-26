@@ -75,7 +75,7 @@ struct HandsFreePage: View {
         } else {
             key(reader.doing == .paused ? "Go on" : "Pause", main: true) { reader.toggle() }
             HStack(spacing: 10) {
-                key("Say it again") { reader.back() }
+                key("Hear it again") { reader.back() }
                 if verses.count > 1 { key("Next verse") { reader.nextVerse() } }
             }
         }
