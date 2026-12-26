@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-26 at 19:30 UTC, against `main` at `b07c92f` (the merge of #229, no zoom on a double click), with this PR (three small mistakes) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-26 at 18:50 UTC, against `main` at `b07c92f` (the merge of #229, no zoom on a double click), with this PR (three small mistakes) built on it. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -114,7 +114,7 @@ Terms used throughout:
 ## 0. State on 2026-12-26
 
 **Three small mistakes fixed (from `claude/project-thread-qtn33i`, after #229).** Shubhanshu picked "Fix small website mistakes" on 2026-12-26. All three were found while the MCP server was built. The data changes: a cloud build gave `17952d573959`, "15814 checks passed" (15811 before).
-- **Two readings showed nothing for footnotes the build cannot take apart**, such as the end of Mark (16:8) and the sweat like blood (Luke 22:43 and 44). 85 more BSB footnotes are now given whole, as printed, with a key to their short names ("LXX: the old Greek translation"). 902 footnotes on 914 verses, from 817 on 818. `extra_readings.rs` gives any footnote it only partly reads this way; `AS_PRINTED` there lists 46 more by place and first words, `REACHES` those about several verses (Mark 16:8 to 20), and `LEFT_OUT` three that tell of no other wording. In `extras/readings.json` such a line has kind 3, and in `notes.json` the note has no `others` and has `names`.
+- **Two readings showed nothing for footnotes the build cannot take apart**, such as the end of Mark (16:8) and the sweat like blood (Luke 22:43 and 44). 85 more BSB footnotes are now given whole, as printed, with a key to their short names ("LXX: the old Greek translation"). 902 footnotes on 914 verses, from 817 on 818. `extra_readings.rs` gives any footnote it only partly reads this way; `AS_PRINTED` there lists 46 of them by place and first words, `REACHES` those about several verses (Mark 16:8 to 20), and `LEFT_OUT` three that tell of no other wording. In `extras/readings.json` such a line has kind 3, and in `notes.json` the note has no `others` and has `names`.
 - **The links list could show a passage with another link's votes.** When readers linked both a verse and a passage that starts with it, the weaker one's passage was shown, often with the stronger one's votes: 7,281 of 603,123 rows, on 5,812 verses. The strongest link now stands with its own passage and votes (`links` in `web/src/ui/Connections.tsx`).
 - **Joseph as the father of Jesus had no note.** The People panel and /sky/ now give Luke 3:23 and Matthew 1:20 in the BSB's words under both men's families. The words are in `extra_people.rs` (`notes` in `extras/people.json`), and the build stops if the BSB does not say them.
 - **The iPhone app (branch `iphone-app`) needs all three**: `links(of:)` in `Atlas.swift`, `ReadingsNote.swift` (it skips kind 3) and `PeopleNote.swift`.
