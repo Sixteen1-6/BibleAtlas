@@ -11,6 +11,8 @@ protocol TakesTurns: AnyObject {
     /// The other one is about to be heard: pause, and leave the lock screen alone.
     func giveWay()
     func pause()
+    /// For a practice: it reads or listens now, and is not only waiting to go on.
+    var isHeard: Bool { get }
 }
 
 @MainActor
@@ -20,6 +22,8 @@ enum SoundTurn {
 
     static var holder: (any TakesTurns)? { borrower ?? player }
     static var isLent: Bool { borrower != nil }
+    /// A practice reads or listens now. A paused one is in nobody's way.
+    static var isPracticing: Bool { borrower?.isHeard == true }
 
     /// Nobody has it yet, or `p` does.
     static func isFree(for p: any TakesTurns) -> Bool { holder == nil || holder === p }
@@ -46,4 +50,7 @@ enum SoundTurn {
     static func giveBack(_ p: any TakesTurns) { if borrower === p { borrower = nil } }
 }
 
-extension TakesTurns { func pause() { giveWay() } }
+extension TakesTurns {
+    func pause() { giveWay() }
+    var isHeard: Bool { false }
+}

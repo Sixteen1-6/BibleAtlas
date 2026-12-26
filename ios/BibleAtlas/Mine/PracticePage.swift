@@ -38,6 +38,7 @@ private struct Practice: View {
     @AccessibilityFocusState private var said: Bool
     @State private var reader = ReadToMe()
     @State private var sayer = SayIt()
+    @State private var opening: Task<Void, Never>?
 
     private var mine: MineStore { app.mine }
     private var id: String { app.atlas.osis(verse) }
@@ -48,14 +49,8 @@ private struct Practice: View {
         let marks = back == nil ? sayer.missed : []
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    if let sign { Image(systemName: sign).foregroundStyle(Color.accentColor).accessibilityHidden(true) }
-                    Text(say(now, last)).fixedSize(horizontal: false, vertical: true)
-                }
-                .font(.body).foregroundStyle(Color("Muted"))
-                .accessibilityElement(children: .combine)
-                .accessibilityFocused($said)
-                if sayer.trouble == .notAllowed, let settings = URL(string: UIApplication.openSettingsURLString) {
+                if !isAloud { StatusLine(sign: sign, say: say(now, last)).accessibilityFocused($said) }
+                if sayer.trouble == .notAllowed, !checking, let settings = URL(string: UIApplication.openSettingsURLString) {
                     SwiftUI.Link("Open Settings", destination: settings).font(.body.weight(.semibold)).frame(minHeight: 44)
                 }
                 if let cut {
@@ -72,10 +67,13 @@ private struct Practice: View {
             .frame(maxWidth: .infinity)
         }
         .scrollPosition($spot)
+        .keepsInSight(at)
+        // While the verse moves along under it, what to do stays.
+        .safeAreaInset(edge: .top, spacing: 0) { if isAloud { StatusLine(sign: sign, say: say(now, last)).pinned() } }
         // Said from memory to its end: only the question is left. Heard nothing, it is still theirs to say.
-        .onChange(of: sayer.doing) { _, d in
-            if d == .done, now == last, !checking, back == nil { check() } else if d == .done || sayer.trouble != nil { tell(say(now, last)) }
-        }
+        .onChange(of: sayer.doing) { _, d in ended(d, now, last) }
+        // Felt when the iPhone begins to listen, since a word said before that is lost.
+        .sensoryFeedback(.impact, trigger: isListening) { _, now in now }
         .onChange(of: reader.doing) { _, d in if d == .done || d == .paused { tell(say(now, last)) } }
         .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
         .background(Color("Page"))
@@ -100,6 +98,7 @@ private struct Practice: View {
             .accessibilityHidden(cut == nil)
         }
         .onDisappear {
+            opening?.cancel()
             reader.stop()
             sayer.clear()
         }
@@ -117,8 +116,23 @@ private struct Practice: View {
         }
     }
 
+    private func ended(_ d: SayIt.Doing, _ now: Int, _ last: Int) {
+        if d == .done, now == last, !checking, back == nil { check() } else if d == .done || sayer.trouble != nil || sayer.wasCut { tell(say(now, last)) }
+    }
+
+    /// From the first moment to the last, whispers and all.
+    private var isListening: Bool { sayer.doing == .listening || sayer.doing == .whispering }
+
     /// For VoiceOver. "Your turn" is felt and not said, or it would talk over the reader.
     private func tell(_ words: String) { AccessibilityNotification.Announcement(words).post() }
+
+    /// The word that is read, or was said last.
+    private var at: Int? {
+        if let words = reader.words { return words.lowerBound }
+        return sayer.isOn && sayer.reached >= 0 ? sayer.reached : nil
+    }
+
+    private var isAloud: Bool { reader.isOn || sayer.isOn }
 
     /// What the phone is doing, when it reads or listens.
     private var sign: String? {
@@ -130,7 +144,7 @@ private struct Practice: View {
         switch sayer.doing {
         case .listening: return "mic.fill"
         case .whispering: return "speaker.wave.1.fill"
-        case .nothing, .opening, .done: return nil
+        case .nothing, .opening, .finishing, .done: return nil
         }
     }
 
@@ -144,30 +158,33 @@ private struct Practice: View {
         case .nothing, .done: break
         }
         switch sayer.doing {
-        case .opening: return "Getting ready to listen. The first time can take a minute."
+        case .opening: return Self.gettingReady
+        case .finishing: return "One moment."
         case .listening, .whispering: return now == last ? "Say it out loud. Pause, and the next word is whispered." : "Say it out loud, the hidden words too."
         case .done: return result + (checking ? " Did you have it?" : "")
         case .nothing: break
         }
+        if checking { return "Did you have it?" }
+        if sayer.wasCut { return "The iPhone stopped listening. Say it again when you are ready." }
         switch sayer.trouble {
         case .notAllowed: return "To hear you, Bible Atlas needs the microphone. What you say stays on this iPhone. You can go on without it."
         case .busy: return "The microphone is in use. You can go on without it."
         case .notReady: return "The iPhone could not get what it needs to hear you. It needs a connection the first time. You can go on without it."
         case nil: break
         }
-        if checking { return "Did you have it?" }
         if now == 0 { return "Read it out loud, once or twice." }
         return now == last ? "Now all of it, out loud. Tap a blank if you are stuck." : "Say it out loud. Tap a blank to see the word."
     }
 
+    private static let gettingReady = "Getting ready to listen. The first time can take a minute."
+
     /// What the phone heard, never as a grade.
     private var result: String {
-        let cut = sayer.wasCut ? "The microphone stopped. " : ""
-        if sayer.heard.isEmpty { return cut + "The iPhone did not hear any of it. It is not always right." }
+        if sayer.heard.isEmpty { return "The iPhone did not hear any of it. It is not always right." }
         let missed = sayer.missed.count, helped = sayer.helped.count
         let whispered = helped == 0 ? "" : helped == 1 ? " It whispered 1." : " It whispered \(helped)."
-        if missed == 0 { return cut + (helped == 0 ? "The iPhone heard every word." : "The iPhone heard the rest.\(whispered)") }
-        return cut + "The iPhone did not hear the \(missed == 1 ? "underlined word" : "\(missed) underlined words").\(whispered) It can mishear, so you decide."
+        if missed == 0 { return (helped == 0 ? "The iPhone heard every word." : "The iPhone heard the rest.\(whispered)") }
+        return "The iPhone did not hear the \(missed == 1 ? "underlined word" : "\(missed) underlined words").\(whispered) It can mishear, so you decide."
     }
 
     private func dots(_ now: Int, _ count: Int) -> some View {
@@ -195,7 +212,8 @@ private struct Practice: View {
         } else if sayer.isOn {
             main("I said it") {
                 sayer.finish()
-                if now == last { check() }
+                // Said before it listened. Otherwise the question comes with the last words.
+                if now == last, !sayer.isOn { check() }
             }
             second("Stop") { sayer.clear() }
         } else if checking {
@@ -239,15 +257,37 @@ private struct Practice: View {
 
     private func hear() {
         sayer.clear()
-        Task { reader.start([await .load(verse, app.atlas)], whole: false) }
+        opening?.cancel()
+        opening = Task {
+            let v = await ReadToMe.Verse.load(verse, app.atlas)
+            if !Task.isCancelled { reader.start([v], whole: false) }
+        }
     }
 
     private func listen(_ whispers: Bool) {
         guard let cut else { return }
+        opening?.cancel()
         reader.stop()
         peeked = []
-        sayer.start(cut, whispers: whispers)
+        // The microphone must not hear VoiceOver.
+        sayer.start(cut, whispers: whispers) {
+            if UIAccessibility.isVoiceOverRunning { await Self.sayOut(Self.gettingReady + " Begin when you feel a tap.") }
+        }
         spot.scrollTo(edge: .top)
+    }
+
+    /// VoiceOver says this. Returns when it has.
+    private static func sayOut(_ words: String) async {
+        let ends = NotificationCenter.default.notifications(named: UIAccessibility.announcementDidFinishNotification).map { _ in true }
+        let said = Task<Void, Never> { for await _ in ends { return } }
+        let limit = Task {
+            try? await Task.sleep(for: .seconds(8))
+            said.cancel()
+        }
+        await Task.yield()
+        UIAccessibility.post(notification: .announcement, argument: NSAttributedString(string: words, attributes: [NSAttributedString.Key.accessibilitySpeechAnnouncementPriority: UIAccessibilityPriority.high]))
+        await said.value
+        limit.cancel()
     }
 
     /// The whole verse again, with what was not heard marked, and the question.
@@ -257,6 +297,7 @@ private struct Practice: View {
     }
 
     private func to(_ r: Int) {
+        opening?.cancel()
         reader.stop()
         sayer.clear()
         withAnimation(still ? nil : .easeInOut(duration: 0.2)) {
@@ -277,6 +318,49 @@ private struct Practice: View {
         back = (mine.said(id, byHeart: had), had)
         toTheTop()
     }
+}
+
+/// What to do now, over the verse.
+struct StatusLine: View {
+    let sign: String?
+    let say: String
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            if let sign { Image(systemName: sign).foregroundStyle(Color.accentColor).accessibilityHidden(true) }
+            Text(say).fixedSize(horizontal: false, vertical: true)
+        }
+        .font(.body).foregroundStyle(Color("Muted"))
+        .accessibilityElement(children: .combine)
+    }
+
+    /// Where it stood in the page, but staying there.
+    func pinned() -> some View {
+        frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 24)
+            .padding(.top, 16)
+            .frame(maxWidth: 680)
+            .frame(maxWidth: .infinity)
+            .background(Color("Page"))
+    }
+}
+
+/// In a long verse or large text, the word they are at is brought into sight.
+private struct KeepsInSight: ViewModifier {
+    let word: Int?
+    @Environment(\.accessibilityReduceMotion) private var still
+
+    func body(content: Content) -> some View {
+        ScrollViewReader { to in
+            content.onChange(of: word) { _, w in
+                if let w { withAnimation(still ? nil : .easeInOut(duration: 0.3)) { to.scrollTo(HeartVerse.Spot(word: w), anchor: UnitPoint(x: 0, y: 0.3)) } }
+            }
+        }
+    }
+}
+
+extension View {
+    func keepsInSight(_ word: Int?) -> some View { modifier(KeepsInSight(word: word)) }
 }
 
 /// The verse, with some of its words gone. A hidden word keeps its place and its length;
@@ -301,7 +385,7 @@ struct HeartVerse: View {
                 if line.isTitle {
                     Text(line.pieces.map(\.text).joined()).italic().scripture(scale: 0.85).foregroundStyle(Color("Muted")).fixedSize(horizontal: false, vertical: true).accessibilityHidden(true)
                 } else {
-                    RunsOn(space: space) { ForEach(Self.runs(line)) { run($0) } }.padding(.leading, line.isIndented ? step : 0)
+                    RunsOn(space: space) { ForEach(Self.runs(line)) { r in run(r).id(r.pieces.lazy.compactMap(\.word).first.map(Spot.init) ?? Spot(word: -1 - r.id)) } }.padding(.leading, line.isIndented ? step : 0)
                 }
             }
         }
@@ -309,6 +393,9 @@ struct HeartVerse: View {
         .background { Color.clear.accessibilityElement().accessibilityLabel(spoken).accessibilitySortPriority(1) }
         .accessibilityElement(children: .contain)
     }
+
+    /// Where a word stands, to scroll to it.
+    struct Spot: Hashable { let word: Int }
 
     /// What stands between two spaces: a word and the marks on it, never parted at a line's end.
     struct Run: Identifiable {

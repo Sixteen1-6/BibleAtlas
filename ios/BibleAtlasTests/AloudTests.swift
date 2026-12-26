@@ -16,6 +16,8 @@ import XCTest
         ScriptedEar.script = []
         ScriptedEar.pace = 0.01
         ScriptedEar.trouble = nil
+        ScriptedEar.opening = 0
+        ScriptedEar.late = ""
     }
 
     private final class Playing: TakesTurns {
@@ -85,8 +87,45 @@ import XCTest
         let w = HeardWords(ByHeart(john, []).said)
         XCTAssertEqual(w.find("For God so").reached, 2)
         XCTAssertEqual(w.find("that").reached, -1, "one small word far ahead says nothing")
+        // The last words again, or a pause word, are not the next ones.
+        XCTAssertEqual(w.find("For God so loved the world that he gave his one and only son that everyone who believes in him shall not perish but have but have").reached, 24)
+        XCTAssertEqual(w.find("For God so loved the world that he gave his one and only son for God so loved").reached, 13)
+        XCTAssertEqual(w.find("For God so loved the world um").reached, 5)
+        for said in ["Jesus Jesus", "Jesus um", "Jesus wait"] { XCTAssertEqual(HeardWords(["Jesus", "wept"]).find(said).reached, 0, said) }
+        // Two words short of the end, whatever is said: only the last word ends it.
+        XCTAssertEqual(w.find("shall not perish but have something other").reached, w.count - 2)
+        // One small word that also stands far ahead moves nobody there, until more follows.
+        XCTAssertEqual(w.find("For God so loved the world and"), .init(words: Set(0..<6), reached: 5))
+        XCTAssertEqual(w.find("the").reached, -1)
+        XCTAssertEqual(w.find("For God so loved the world and he gave").reached, 8)
+        XCTAssertEqual(w.find("For God so loved the world and only son").reached, 13)
+        // Whether it is the verse that is being said.
+        XCTAssertTrue(w.find("For God so loved for God").isOnIt)
+        XCTAssertFalse(w.find("For God so loved and now the weather").isOnIt)
         // The last word misheard is still the end.
         XCTAssertEqual(w.find(john.replacingOccurrences(of: "life.", with: "light")).reached, w.count - 1)
+    }
+
+    func testRepeatingNeverRunsAhead() async throws {
+        var ahead: [String] = [], all = 0
+        let a = try await AtlasTests.atlas()
+        for v in stride(from: 0, to: a.n, by: 307) where !a.bsb[v].isEmpty {
+            let words = ByHeart(a.bsb[v], []).said, w = HeardWords(words)
+            for n in 2..<max(2, words.count) {
+                let found = w.find((words[..<n] + words[(n - 2)..<n]).joined(separator: " "))
+                if found.reached == words.count - 1 { ahead.append("\(a.label(v)), \(n) of \(words.count) words") }
+                all += 1
+            }
+        }
+        print("Ran ahead: \(ahead.count) of \(all)", ahead)
+        // "called" said again does sound like "Galeed", the last word of its verse.
+        XCTAssertLessThan(ahead.count * 200, all, "\(ahead)")
+    }
+
+    func testAnotherSpellingIsTheSameWord() {
+        for (read, heard) in [("here", "hear"), ("peace", "piece"), ("led", "lead"), ("ate", "8"), ("plow", "plough"), ("gray", "grey"), ("hour", "our")] {
+            XCTAssertEqual(missed("Then \(read) they came", "then \(heard) they came"), [], read)
+        }
     }
 
     func testTheLongestVerseIsFollowedInTime() async throws {
@@ -235,7 +274,8 @@ import XCTest
         let s = saying([(0, "For God")], whispers: false, wait: 5)
         try await until("heard") { s.heard.count == 2 }
         s.finish()
-        XCTAssertEqual(s.doing, .done)
+        XCTAssertEqual(s.doing, .finishing)
+        try await until("done") { s.doing == .done }
         XCTAssertEqual(s.heard, [0, 1])
         ScriptedEar.trouble = .notAllowed
         s.start(ByHeart(john, []), whispers: false)
@@ -244,7 +284,94 @@ import XCTest
         XCTAssertFalse(SoundTurn.isLent)
     }
 
+    func testWhatIsMadeOutLateStillCounts() async throws {
+        ScriptedEar.late = "have eternal life"
+        let s = saying([(0, String(john.dropLast(" have eternal life.".count)))], whispers: false, wait: 5)
+        try await until("most of it") { s.heard.count == 24 }
+        s.finish()
+        try await until("done") { s.doing == .done }
+        XCTAssertEqual(s.missed, [])
+    }
+
+    func testBeingCutOffAsksNothing() async throws {
+        let s = saying([(0, "For God")], whispers: true, wait: 5)
+        try await until("heard") { s.heard.count == 2 }
+        NotificationCenter.default.post(name: UIApplication.didEnterBackgroundNotification, object: nil)
+        XCTAssertEqual(s.doing, .nothing)
+        XCTAssertTrue(s.wasCut)
+        XCTAssertEqual(s.heard, [])
+        XCTAssertFalse(SoundTurn.isLent)
+        // While it still gets ready, too.
+        ScriptedEar.opening = 5
+        s.start(ByHeart(john, []), whispers: true)
+        XCTAssertFalse(s.wasCut)
+        NotificationCenter.default.post(name: UIApplication.didEnterBackgroundNotification, object: nil)
+        XCTAssertEqual(s.doing, .nothing)
+        XCTAssertTrue(s.wasCut)
+        // The reader's own key, before it listened, is no cut.
+        s.start(ByHeart(john, []), whispers: true)
+        s.finish()
+        XCTAssertEqual(s.doing, .nothing)
+        XCTAssertFalse(s.wasCut)
+    }
+
+    /// A television goes on and on after the verse, or in the middle of it.
+    func testOtherVoicesDoNotKeepItListening() async throws {
+        let talk = String(repeating: "tonight cloudy skies bring heavy traffic downtown ", count: 60)
+        let s = saying([(0, john + " " + talk)], whispers: false, wait: 5)
+        try await until("done") { s.doing == .done }
+        XCTAssertEqual(s.missed, [])
+        let half = saying([(0, "For God so loved the world " + talk)], whispers: false, wait: 0.3)
+        try await until("done") { half.doing == .done }
+        XCTAssertEqual(half.heard, Set(0..<6))
+        let long = saying([(0, String(repeating: "For God so loved ", count: 200))], whispers: false, wait: 5)
+        long.pace.most = 0.3
+        long.pace.each = 0
+        try await until("done") { long.doing == .done }
+    }
+
+    func testAStrayWordDoesNotMoveTheWhisper() async throws {
+        let s = saying([(0, "For God so loved the world and")], whispers: true)
+        try await until("whispered") { !self.mouth.said.isEmpty }
+        XCTAssertEqual(mouth.said, ["that"])
+        s.clear()
+    }
+
+    func testAPausedPracticeIsInNobodysWay() async throws {
+        let r = ReadToMe()
+        r.patience = (0, 5)
+        r.start(try await reading(["John.3.16"]), whole: false)
+        try await until("your turn") { r.doing == .yourTurn }
+        XCTAssertTrue(SoundTurn.isPracticing)
+        r.pause()
+        XCTAssertTrue(SoundTurn.isLent)
+        XCTAssertFalse(SoundTurn.isPracticing)
+        r.stop()
+    }
+
     // MARK: On the page
+
+    func testBeingCutOffLeavesTheVerseHidden() async throws {
+        let a = try await AtlasTests.atlas(), v = a.verse(named: "John.11.35")!, id = a.osis(v), mine = MineStore.shared
+        try XCTSkipIf(mine.kept.learning[id] != nil, "kept by whoever uses this phone")
+        defer { mine.removeLearning(id); mine.forgetUndo() }
+        _ = try await show(NavigationStack { PracticePage(verses: [v]) }, .simple)
+        try await press("Hide a few words")
+        try await press("Hide them all")
+        ScriptedEar.script = [(9, "Jesus wept")]
+        try await press("Say it")
+        _ = try await find("Say it out loud. Pause, and the next word is whispered.")
+        NotificationCenter.default.post(name: UIApplication.didEnterBackgroundNotification, object: nil)
+        _ = try await find("The iPhone stopped listening. Say it again when you are ready.")
+        _ = try await find("Check it")
+        XCTAssertFalse(said().contains { $0.accessibilityLabel == "Not yet" })
+        // The microphone is refused, and the reader goes on without it.
+        ScriptedEar.trouble = .busy
+        try await press("Say it")
+        _ = try await find("The microphone is in use. You can go on without it.")
+        try await press("Check it")
+        _ = try await find("Did you have it?")
+    }
 
     func testAVerseIsHeardAndSaidOnThePage() async throws {
         let a = try await AtlasTests.atlas(), v = a.verse(named: "John.11.35")!, id = a.osis(v), mine = MineStore.shared

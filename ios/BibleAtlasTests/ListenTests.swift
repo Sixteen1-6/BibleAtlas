@@ -335,6 +335,23 @@ final class ListenTests: PageTestCase {
         XCTAssertEqual(open().now?.at, 316, "but its place is kept")
     }
 
+    /// The headphones were put away during a practice, and later Shortcuts asks for Listen.
+    func testAPausedPracticeGivesWay() async throws {
+        let mouth = SilentMouth(), was = Aloud.mouth
+        Aloud.mouth = { mouth }
+        defer { Aloud.mouth = was }
+        let l = try await chosen("One.wav"), r = ReadToMe(), a = try await AtlasTests.atlas()
+        l.othersPlay = { SoundTurn.isPracticing }
+        r.start([await .load(a.verse(named: "John.3.16")!, a)], whole: false)
+        try await l.goOn()
+        XCTAssertFalse(l.playing, "the practice was there first")
+        XCTAssertTrue(r.isOn)
+        r.pause()
+        try await l.goOn()
+        XCTAssertTrue(l.playing)
+        XCTAssertEqual(r.doing, .nothing)
+    }
+
     func testAListThatCannotBeRead() async throws {
         let l = try await chosen("One.wav")
         l.seek(to: 200)

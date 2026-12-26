@@ -8,16 +8,11 @@ struct HandsFreePage: View {
     @Environment(AppModel.self) private var app
     @Environment(\.dismiss) private var dismiss
     @State private var reader = ReadToMe()
+    @State private var opening: Task<Void, Never>?
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    if let sign { Image(systemName: sign).foregroundStyle(Color.accentColor).accessibilityHidden(true) }
-                    Text(say).fixedSize(horizontal: false, vertical: true)
-                }
-                .font(.body).foregroundStyle(Color("Muted"))
-                .accessibilityElement(children: .combine)
                 if let v = reader.verse {
                     Heading(v.name)
                     HeartVerse(cut: v.cut, hidden: [], peeked: [], reading: reader.words) { _ in }
@@ -31,6 +26,8 @@ struct HandsFreePage: View {
             .frame(maxWidth: 680, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
+        .keepsInSight(reader.words?.lowerBound)
+        .safeAreaInset(edge: .top, spacing: 0) { StatusLine(sign: sign, say: say).pinned() }
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 8) { keys }
@@ -45,7 +42,10 @@ struct HandsFreePage: View {
         .navigationBarTitleDisplayMode(.inline)
         .presentationDragIndicator(.visible)
         .task { if reader.doing == .nothing { await start() } }
-        .onDisappear { reader.stop() }
+        .onDisappear {
+            opening?.cancel()
+            reader.stop()
+        }
         .onChange(of: reader.doing) { _, d in if d == .done || d == .paused { AccessibilityNotification.Announcement(say).post() } }
         .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
     }
@@ -73,7 +73,7 @@ struct HandsFreePage: View {
     @ViewBuilder private var keys: some View {
         if reader.doing == .done {
             key("Done", main: true) { dismiss() }
-            key("Hear them again") { Task { await start() } }
+            key("Hear them again") { opening = Task { await start() } }
         } else {
             key(reader.doing == .paused ? "Go on" : "Pause", main: true) { reader.toggle() }
             HStack(spacing: 10) {

@@ -54,6 +54,7 @@ final class ReadToMe: TakesTurns {
     @ObservationIgnored var patience = (times: 1.3, plus: 1.2)
 
     var isOn: Bool { doing != .nothing && doing != .done }
+    var isHeard: Bool { doing == .reading || doing == .yourTurn }
     var verse: Verse? { verses.indices.contains(at) ? verses[at] : nil }
 
     /// `whole`: with each verse's name before it and, after its phrases, all of it once more.
@@ -119,6 +120,8 @@ final class ReadToMe: TakesTurns {
     }
 
     private func go() {
+        work?.cancel()
+        doing = .reading
         work = Task { [weak self] in await self?.run() }
     }
 

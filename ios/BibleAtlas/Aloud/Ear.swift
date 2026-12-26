@@ -22,6 +22,8 @@ protocol Ear: AnyObject {
     var quiet: Double { get }
     /// While the phone itself speaks, it must not hear itself.
     var isCovered: Bool { get set }
+    /// Turn the microphone off, and wait a moment for what was said last.
+    func finish() async
     func close()
 }
 
@@ -29,7 +31,7 @@ protocol Ear: AnyObject {
 @MainActor
 final class PhoneEar: Ear {
     /// Older iPhones cannot do this on their own, and nothing is sent away to be heard.
-    static var isPossible: Bool { SpeechTranscriber.isAvailable }
+    nonisolated static var isPossible: Bool { SpeechTranscriber.isAvailable }
 
     private var engine: AVAudioEngine?
     private var analyzer: SpeechAnalyzer?
@@ -39,6 +41,7 @@ final class PhoneEar: Ear {
     private var hold: SoundHold?
     private let level = Level()
     private var turn = 0
+    private var restarts = 0
 
     var quiet: Double { level.quiet }
     var isCovered: Bool {
@@ -59,8 +62,11 @@ final class PhoneEar: Ear {
         let words = SpeechTranscriber(locale: locale, transcriptionOptions: [], reportingOptions: [.volatileResults, .fastResults], attributeOptions: [])
         do {
             // Once, and iOS keeps it for every app.
-            if let fetch = try await AssetInventory.assetInstallationRequest(supporting: [words]) { try await fetch.downloadAndInstall() }
-        } catch { throw EarTrouble.notReady }
+            if let fetch = try await AssetInventory.assetInstallationRequest(supporting: [words]) { try await Self.wait(for: fetch) }
+        } catch {
+            try stillWanted()
+            throw EarTrouble.notReady
+        }
         try stillWanted()
         guard let format = await SpeechAnalyzer.bestAvailableAudioFormat(compatibleWith: [words]) else { throw EarTrouble.notReady }
         let analyzer = SpeechAnalyzer(modules: [words])
@@ -73,21 +79,11 @@ final class PhoneEar: Ear {
             throw CancellationError()
         }
         self.hold = hold
-        let engine = AVAudioEngine(), (stream, input) = AsyncStream.makeStream(of: AnalyzerInput.self)
-        self.engine = engine
+        let (stream, input) = AsyncStream.makeStream(of: AnalyzerInput.self)
+        restarts = 0
         self.input = input
         self.analyzer = analyzer
         level.reset()
-        // The engine stops by itself when headphones come or go, and often once more just after
-        // the microphone is turned on. It must not be touched, or let go of, inside this call.
-        changes = NotificationCenter.default.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: nil) { [weak self] _ in
-            DispatchQueue.main.async {
-                MainActor.assumeIsolated {
-                    guard let self, self.turn == mine, let engine = self.engine else { return }
-                    if !Self.begin(engine, self.level, to: format, input) { lost() }
-                }
-            }
-        }
         reading = Task { [weak self] in
             var sure = ""
             do {
@@ -100,7 +96,9 @@ final class PhoneEar: Ear {
             } catch { if let self, self.turn == mine { lost() } }
         }
         do {
-            guard Self.begin(engine, level, to: format, input) else { throw EarTrouble.busy }
+            let isHearing = await begin(format, input, mine, lost)
+            try stillWanted()
+            guard isHearing else { throw EarTrouble.busy }
             try await analyzer.start(inputSequence: stream)
             try stillWanted()
         } catch {
@@ -109,17 +107,26 @@ final class PhoneEar: Ear {
         }
     }
 
+    func finish() async {
+        guard let analyzer, let reading else { return }
+        let mine = turn
+        dropEngine()
+        input?.finish()
+        input = nil
+        let ending = Waiting()
+        Task {
+            try? await analyzer.finalizeAndFinishThroughEndOfInput()
+            await reading.value
+            ending.isOver = true
+        }
+        for _ in 0..<20 where !ending.isOver && mine == turn && !Task.isCancelled { try? await Task.sleep(for: .milliseconds(50)) }
+    }
+
     func close() {
         turn += 1
-        if let changes { NotificationCenter.default.removeObserver(changes) }
-        changes = nil
+        dropEngine()
         reading?.cancel()
         reading = nil
-        if let engine {
-            engine.inputNode.removeTap(onBus: 0)
-            engine.stop()
-        }
-        engine = nil
         input?.finish()
         input = nil
         if let analyzer { Task { await analyzer.cancelAndFinishNow() } }
@@ -128,24 +135,88 @@ final class PhoneEar: Ear {
         hold = nil
     }
 
-    /// Start the microphone, or start it again with whatever it is now.
-    private static func begin(_ engine: AVAudioEngine, _ level: Level, to format: AVAudioFormat, _ input: AsyncStream<AnalyzerInput>.Continuation) -> Bool {
-        engine.stop()
-        engine.inputNode.removeTap(onBus: 0)
-        guard listen(engine, level, to: format, input) else { return false }
-        engine.prepare()
-        return (try? engine.start()) != nil
+    private final class Waiting {
+        var isOver = false
+        var trouble: (any Error)?
     }
+
+    /// On a poor connection this may take very long. It then goes on by itself, for the next time.
+    private static func wait(for fetch: AssetInstallationRequest) async throws {
+        let waiting = Waiting(), until = Date().addingTimeInterval(90)
+        Task {
+            do { try await fetch.downloadAndInstall() } catch { waiting.trouble = error }
+            waiting.isOver = true
+        }
+        while !waiting.isOver {
+            try await Task.sleep(for: .milliseconds(200))
+            if Date() > until { throw EarTrouble.notReady }
+        }
+        if let e = waiting.trouble { throw e }
+    }
+
+    private func dropEngine() {
+        if let changes { NotificationCenter.default.removeObserver(changes) }
+        changes = nil
+        if let engine {
+            engine.inputNode.removeTap(onBus: 0)
+            engine.stop()
+        }
+        engine = nil
+    }
+
+    /// Start the microphone, or start it again with whatever it is now. Always with a new
+    /// engine: an old one keeps the sound's old format, and iOS ends the app over that.
+    private func begin(_ format: AVAudioFormat, _ input: AsyncStream<AnalyzerInput>.Continuation, _ mine: Int, _ lost: @escaping @MainActor () -> Void) async -> Bool {
+        dropEngine()
+        for i in 0..<5 {
+            // Headphones that come or go take a moment to settle.
+            if i > 0 { try? await Task.sleep(for: .milliseconds(200)) }
+            guard turn == mine, !Task.isCancelled else { return false }
+            let engine = AVAudioEngine()
+            guard Self.listen(engine, level, to: format, input) else { continue }
+            self.engine = engine
+            // The engine stops by itself when headphones come or go, and often once more just after
+            // the microphone is turned on. It must not be touched, or let go of, inside this call.
+            changes = NotificationCenter.default.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: nil) { [weak self, weak engine] _ in
+                DispatchQueue.main.async {
+                    MainActor.assumeIsolated {
+                        guard let self, let engine, self.turn == mine, self.engine === engine else { return }
+                        if engine.isRunning, Self.isSettled(engine.inputNode) { return }
+                        self.restarts += 1
+                        guard self.restarts < 10 else { return lost() }
+                        Task { if await !self.begin(format, input, mine, lost), self.turn == mine { lost() } }
+                    }
+                }
+            }
+            engine.prepare()
+            if (try? engine.start()) != nil { return true }
+            dropEngine()
+        }
+        return false
+    }
+
+    /// What the microphone gives is what the engine expects of it.
+    private nonisolated static func isSettled(_ node: AVAudioInputNode) -> Bool {
+        let real = node.inputFormat(forBus: 0), from = node.outputFormat(forBus: 0)
+        return real.sampleRate > 0 && real.channelCount > 0 && real.sampleRate == from.sampleRate && real.channelCount == from.channelCount
+    }
+
+    /// Used only by the microphone's own thread.
+    private final class Converter: @unchecked Sendable { var now: AVAudioConverter? }
 
     /// The microphone gives its sound on a thread of its own, so this is kept off the page's.
     private nonisolated static func listen(_ engine: AVAudioEngine, _ level: Level, to format: AVAudioFormat, _ input: AsyncStream<AnalyzerInput>.Continuation) -> Bool {
-        let from = engine.inputNode.outputFormat(forBus: 0)
-        guard from.sampleRate > 0, from.channelCount > 0, let convert = AVAudioConverter(from: from, to: format) else { return false }
-        convert.primeMethod = .none
-        engine.inputNode.installTap(onBus: 0, bufferSize: 2048, format: from) { buffer, _ in
+        let node = engine.inputNode, converter = Converter()
+        guard isSettled(node) else { return false }
+        let from = node.outputFormat(forBus: 0)
+        let hear: AVAudioNodeTapBlock = { buffer, _ in
             guard level.take(buffer) else { return }
-            let room = AVAudioFrameCount((Double(buffer.frameLength) * format.sampleRate / from.sampleRate).rounded(.up)) + 16
-            guard let out = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: room) else { return }
+            if converter.now?.inputFormat != buffer.format {
+                converter.now = AVAudioConverter(from: buffer.format, to: format)
+                converter.now?.primeMethod = .none
+            }
+            let room = AVAudioFrameCount((Double(buffer.frameLength) * format.sampleRate / buffer.format.sampleRate).rounded(.up)) + 16
+            guard let convert = converter.now, let out = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: room) else { return }
             var given = false, trouble: NSError?
             convert.convert(to: out, error: &trouble) { _, status in
                 status.pointee = given ? .noDataNow : .haveData
@@ -154,6 +225,11 @@ final class PhoneEar: Ear {
             }
             if trouble == nil, out.frameLength > 0 { input.yield(AnalyzerInput(buffer: out)) }
         }
+        // From iOS 27 a microphone that changes at this very moment is an error and no longer ends the app.
+        if #available(iOS 27, *) {
+            return (try? node.__installTap(onBus: 0, bufferSize: 2048, format: from, error: (), block: hear)) != nil
+        }
+        node.installTap(onBus: 0, bufferSize: 2048, format: from, block: hear)
         return true
     }
 
@@ -237,6 +313,11 @@ final class ScriptedEar: Ear {
     static var script: [(after: Double, words: String)] = UserDefaults.standard.string(forKey: "debugSaid").map { $0.split(separator: "|").map { (2, String($0)) } } ?? []
     static var pace = 0.25
     static var trouble: EarTrouble?
+    /// How long it takes to be ready, and what is made out only after the reader is done.
+    static var opening = 0.0
+    static var late = ""
+    private var tell: (@MainActor (String) -> Void)?
+    private var all = ""
     private(set) var isOpen = false
     var isCovered = false
     private var spoke = Date()
@@ -245,21 +326,28 @@ final class ScriptedEar: Ear {
 
     func open(_ heard: @escaping @MainActor (String) -> Void, lost: @escaping @MainActor () -> Void) async throws {
         if let t = Self.trouble { throw t }
+        if Self.opening > 0 { try await Task.sleep(for: .seconds(Self.opening)) }
         isOpen = true
+        tell = heard
         spoke = Date()
         telling = Task { [weak self] in
-            var all = ""
             for part in Self.script {
                 try? await Task.sleep(for: .seconds(part.after))
                 for w in part.words.split(separator: " ") {
                     try? await Task.sleep(for: .seconds(Self.pace))
                     guard let self, !Task.isCancelled else { return }
-                    all += " " + w
+                    self.all += " " + w
                     self.spoke = Date()
-                    heard(all)
+                    heard(self.all)
                 }
             }
         }
+    }
+
+    func finish() async {
+        telling?.cancel()
+        try? await Task.sleep(for: .milliseconds(50))
+        if !Self.late.isEmpty { tell?(all + " " + Self.late) }
     }
 
     func close() {

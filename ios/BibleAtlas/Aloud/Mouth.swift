@@ -137,7 +137,15 @@ enum Aloud {
         return nil
     }
     #endif
-    static let canHear = ear() != nil
+    /// Whether this iPhone can hear a verse said.
+    nonisolated static let canHear: Bool = {
+        #if targetEnvironment(simulator)
+        return true
+        #else
+        if #available(iOS 26, *) { return PhoneEar.isPossible }
+        return false
+        #endif
+    }()
 }
 
 #if targetEnvironment(simulator)

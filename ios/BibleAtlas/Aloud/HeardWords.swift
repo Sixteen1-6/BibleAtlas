@@ -9,6 +9,8 @@ struct HeardWords: Sendable {
         var words: Set<Int> = []
         /// How far into the verse the reader is: the word they last came to, or -1.
         var reached = -1
+        /// The last words said follow one another in the verse, so the reader is saying it, if only again.
+        var isOnIt = false
     }
 
     private struct Unit: Sendable {
@@ -34,9 +36,14 @@ struct HeardWords: Sendable {
 
     /// Lay what was heard along the verse, in order, so that the most of it fits.
     func find(_ heard: String) -> Found {
-        let said = heard.split(whereSeparator: \.isWhitespace).flatMap { Self.sounds(String($0)) }
+        let said = heard.split(whereSeparator: \.isWhitespace).flatMap { Self.sounds(String($0)) }.filter { s in !Self.pauses.contains(s) || units.contains { $0.sound == s } }
         let bones = said.map(Self.frame), n = said.count, m = units.count
         guard n > 0, m > 0 else { return Found() }
+        var out = Found()
+        if n > 1, m > 1 {
+            func isNear(_ s: Int, _ u: Unit) -> Bool { Self.nearness(said[s], u.sound, bones[s], u.bones, isName: u.isName) > 0 }
+            out.isOnIt = (1..<m).contains { isNear(n - 1, units[$0]) && isNear(n - 2, units[$0 - 1]) }
+        }
         enum Step: UInt8 { case none, extra, skip, swap, one, twoSaid, twoRead }
         // best[i][j]: what fits best of the first i sounds in the first j of the verse.
         var best = [[Double]](repeating: [Double](repeating: -.infinity, count: m + 1), count: n + 1)
@@ -62,38 +69,58 @@ struct HeardWords: Sendable {
             }
         }
         var i = n, j = (0...m).max { best[n][$0] < best[n][$1] || (best[n][$0] == best[n][$1] && $0 > $1) }!
-        var out = Found(), units = Set<Int>(), end = -1, after = 0
+        /// A word of the verse again, or one that only fills a pause.
+        func isNothingNew(_ s: Int) -> Bool { Self.waits.contains(said[s]) || units.contains { Self.nearness(said[s], $0.sound, bones[s], $0.bones, isName: false) > 0 } }
+        // What fits, from the last back to the first, with how many of the verse's words were passed over just before it.
+        var fits: [(units: ClosedRange<Int>, said: Int, isLong: Bool, passed: Int)] = [], after: [Int] = []
         while i > 0, steps[i][j] != .none {
             switch steps[i][j] {
             case .none: break
             case .extra:
-                if end < 0 { after += 1 }
+                if fits.isEmpty { after.append(i - 1) }
                 i -= 1
-            case .skip: j -= 1
+            case .skip:
+                if !fits.isEmpty { fits[fits.count - 1].passed += 1 }
+                j -= 1
             case .swap:
                 // Something was said where a name stands: that was the name.
-                if self.units[j - 1].isName { units.insert(j - 1) }
-                if end < 0 { end = j - 1 }
+                if units[j - 1].isName, !isNothingNew(i - 1) { fits.append((j - 1...j - 1, i - 1, false, 0)) } else if fits.isEmpty { after.append(i - 1) }
                 i -= 1; j -= 1
             case .one, .twoSaid:
-                units.insert(j - 1)
-                if end < 0 { end = j - 1 }
+                fits.append((j - 1...j - 1, i - 1, units[j - 1].sound.count > 4 || steps[i][j] == .twoSaid, 0))
                 i -= steps[i][j] == .one ? 1 : 2
                 j -= 1
             case .twoRead:
-                units.formUnion([j - 1, j - 2])
-                if end < 0 { end = j - 1 }
+                fits.append((j - 2...j - 1, i - 1, true, 0))
                 i -= 1; j -= 2
             }
         }
+        if !fits.isEmpty { fits[fits.count - 1].passed += j }
+        /// How many at the end do not show where the reader is.
+        func doubtful() -> Int? {
+            // The words just said, again. They are not the same words where the verse has them later,
+            // unless they fit there without a gap.
+            for k in 1...6 where 2 * k <= n && said[(n - k)...] == said[(n - 2 * k)..<(n - k)] {
+                let again = fits.prefix { $0.said >= n - k }
+                if !again.isEmpty, again.count < k || again.contains(where: { $0.passed > 0 }) { return again.count }
+            }
+            // One small word far ahead says nothing: it takes a long one, or two together.
+            return fits.first.map { $0.passed > 2 && !$0.isLong } == true ? 1 : nil
+        }
+        while let k = doubtful() { fits.removeFirst(k) }
         // A number of several words, or a joined word, counts when half of it was heard.
-        let all = Dictionary(grouping: self.units.indices) { self.units[$0].word }
-        for (w, parts) in all where parts.filter(units.contains).count * 2 >= parts.count { out.words.insert(w) }
-        guard !out.words.isEmpty else { return Found() }
-        // Words said after the last that fits are, most likely, the next few misheard.
-        out.reached = self.units[min(m - 1, end + min(after, 3))].word
+        let heard = Set(fits.flatMap { Array($0.units) }), all = Dictionary(grouping: units.indices) { units[$0].word }
+        for (w, parts) in all where parts.filter(heard.contains).count * 2 >= parts.count { out.words.insert(w) }
+        guard let end = fits.first?.units.upperBound else { return out }
+        // Words said after the last that fits are, most likely, the next few misheard. But the
+        // verse is at its end only when its last word was said, or another in that very place.
+        let more = min(after.filter { !isNothingNew($0) }.count, 3)
+        out.reached = units[end + more < m - 1 || end >= m - 2 ? min(m - 1, end + more) : m - 2].word
         return out
     }
+
+    /// Said while looking for the next word.
+    private static let pauses: Set<String> = ["um", "umm", "uhm", "uh", "er", "erm", "hm", "hmm", "mm"], waits: Set<String> = ["wait", "sorry"]
 
     // MARK: Sounds
 
@@ -116,7 +143,9 @@ struct HeardWords: Sendable {
     private static let ordinals = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh", "twelfth"]
 
     /// Short words that cannot be told apart by ear.
-    private static let same: [Set<String>] = [["to", "too", "two"], ["for", "four"], ["in", "and", "an"], ["a", "the", "uh"], ["o", "oh"], ["their", "there", "theyre"], ["his", "is"], ["him", "them"], ["by", "buy", "bye"], ["no", "know"], ["son", "sun"], ["one", "won"], ["or", "are", "our"], ["i", "eye"], ["you", "ye", "your"], ["be", "bee"], ["whose", "whos"], ["its", "it"], ["on", "own"], ["of", "off"], ["at", "that"]]
+    private static let same: [Set<String>] = [["to", "too", "two"], ["for", "four"], ["in", "and", "an"], ["a", "the", "uh"], ["o", "oh"], ["their", "there", "theyre"], ["his", "is"], ["him", "them"], ["by", "buy", "bye"], ["no", "know"], ["son", "sun"], ["one", "won"], ["or", "are", "our"], ["i", "eye"], ["you", "ye", "your"], ["be", "bee"], ["whose", "whos"], ["its", "it"], ["on", "own"], ["of", "off"], ["at", "that"],
+        ["here", "hear"], ["see", "sea"], ["right", "write"], ["peace", "piece"], ["knew", "new"], ["whole", "hole"], ["led", "lead"], ["ate", "eight"], ["heir", "air"], ["hour", "our"], ["bear", "bare"], ["holy", "wholly"], ["plow", "plough"], ["plows", "ploughs"], ["plowed", "ploughed"], ["gray", "grey"],
+        ["heel", "heal"], ["meet", "meat"], ["pray", "prey"], ["reign", "rain"], ["sow", "sew", "so"], ["blew", "blue"], ["threw", "through"], ["pour", "poor"], ["weak", "week"], ["way", "weigh"], ["sent", "scent"], ["read", "red"], ["road", "rode"], ["seen", "scene"], ["steal", "steel"], ["wait", "weight"], ["would", "wood"], ["dew", "due", "do"], ["night", "knight"], ["throne", "thrown"], ["prophet", "profit"], ["isle", "aisle"], ["made", "maid"], ["days", "daze"], ["feet", "feat"], ["root", "route"]]
 
     /// 1 for the same word, less for one that sounds like it, 0 for another word.
     private static func nearness(_ a: String, _ b: String, _ aBones: String, _ bBones: String, isName: Bool) -> Double {

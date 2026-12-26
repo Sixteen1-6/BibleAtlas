@@ -37,7 +37,7 @@ final class Listen: TakesTurns {
     /// Off in tests: everything but the sound itself.
     @ObservationIgnored private let isSilent: Bool
     /// Whether another app, the chapters or a practice out loud are playing.
-    @ObservationIgnored var othersPlay: @MainActor () -> Bool = { AVAudioSession.sharedInstance().secondaryAudioShouldBeSilencedHint || Player.shared.playing || Player.shared.isOpening || SoundTurn.isLent }
+    @ObservationIgnored var othersPlay: @MainActor () -> Bool = { AVAudioSession.sharedInstance().secondaryAudioShouldBeSilencedHint || Player.shared.playing || Player.shared.isOpening || SoundTurn.isPracticing }
     @ObservationIgnored private var player = AVPlayer()
     @ObservationIgnored private var begun = false
     /// Until the list was read, it must not be written over.
@@ -281,6 +281,8 @@ final class Listen: TakesTurns {
         // Headphones that connect just now may need a moment.
         for i in 0..<10 where !ours && wanted && mine == turn {
             if i > 0 { try? await Task.sleep(for: .milliseconds(500)) }
+            // A practice may have begun meanwhile.
+            guard wanted, mine == turn else { break }
             ours = await Player.takeSound()
             if ours, !aloud, Self.onlySpeaker, i < 3 || !UIApplication.shared.isProtectedDataAvailable { ours = false }
         }
