@@ -28,11 +28,12 @@ struct AppActions: AppShortcutsProvider {
 }
 
 enum ListenTrouble: Error, CustomLocalizedStringResourceConvertible {
-    case nothing, locked, busy, unreadable
+    case nothing, notYet, locked, busy, unreadable
 
     var localizedStringResource: LocalizedStringResource {
         switch self {
         case .nothing: "Open Bible Atlas and choose a folder under Listen first."
+        case .notYet: "Your recordings are not ready yet. Open Bible Atlas for a moment, then try again."
         case .locked: "Unlock this iPhone once, then try again."
         case .busy: "The sound is in use. Try again in a moment."
         case .unreadable: "That recording could not be played."

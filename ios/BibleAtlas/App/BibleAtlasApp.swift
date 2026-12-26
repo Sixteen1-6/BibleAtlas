@@ -24,6 +24,7 @@ struct BibleAtlasApp: App {
                     let atlas = try await Atlas.load()
                     let model = AppModel(atlas: atlas)
                     Listen.shared.begin()
+                    Listen.shared.refresh()
                     Player.shared.begin(atlas: atlas)
                     app = model
                 } catch {

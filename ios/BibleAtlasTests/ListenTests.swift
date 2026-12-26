@@ -371,12 +371,89 @@ final class ListenTests: PageTestCase {
         XCTAssertFalse(l.playing, "paused stays paused")
     }
 
+    /// One copy that is no good must not stand in the way of the others, and the folder brings it again.
     func testARecordingThatIsGone() async throws {
+        let l = try await chosen("One.wav", "Two.wav", "Three.wav")
+        let lost = l.now!
+        try FileManager.default.removeItem(at: home.appendingPathComponent(lost.file))
+        try await l.goOn()
+        XCTAssertTrue(l.playing)
+        XCTAssertNil(l.trouble)
+        XCTAssertNotEqual(l.now?.name, lost.name)
+        await l.finished()
+        XCTAssertEqual(l.kept.pieces.count, 3)
+        XCTAssertEqual(copies.count, 3)
+        XCTAssertNil(l.kept[lost.id])
+    }
+
+    func testTheOnlyRecordingIsGone() async throws {
         let l = try await chosen("One.wav")
         try FileManager.default.removeItem(at: home.appendingPathComponent(l.now!.file))
-        await throwsTrouble(.unreadable, l)
+        l.play()
+        try await until("It says so") { l.trouble == "This recording could not be played." }
         XCTAssertFalse(l.playing)
-        XCTAssertEqual(l.trouble, "This recording could not be played.")
+        await throwsTrouble(.unreadable, l)
+        await l.finished()
+        try await l.goOn()
+        XCTAssertEqual(l.now?.name, "One.wav")
+        XCTAssertTrue(l.playing)
+    }
+
+    func testOneThatBreaksOff() async throws {
+        let l = try await chosen("One.wav", "Two.wav")
+        try await l.goOn()
+        let first = l.now?.name
+        l.brokeOff(AVError(.mediaServicesWereReset))
+        XCTAssertTrue(l.playing, "that was the phone, not the recording")
+        l.brokeOff(nil)
+        XCTAssertFalse(l.playing)
+        XCTAssertNotNil(l.trouble)
+        try await l.goOn()
+        XCTAssertNotEqual(l.now?.name, first)
+        XCTAssertTrue(l.playing)
+        await l.finished()
+        XCTAssertEqual(l.kept.pieces.count, 2)
+    }
+
+    func testChosenButNothingIsHereYet() async throws {
+        try put("One.wav", 100)
+        try FileManager.default.createDirectory(at: home, withIntermediateDirectories: true)
+        try JSONEncoder().encode(ListenKept(folder: try ListenFolder.bookmark(theirs))).write(to: list)
+        let l = open()
+        await throwsTrouble(.notYet, l)
+        await l.finished()
+        try await l.goOn()
+        XCTAssertEqual(l.now?.name, "One.wav")
+    }
+
+    func testAPlaceChosenWhileItStarts() async throws {
+        let l = try await chosen("One.wav")
+        l.play()
+        l.seek(to: 300)
+        try await until("It plays") { l.playing }
+        try await Task.sleep(for: .milliseconds(500))
+        XCTAssertEqual(l.time.at, 300)
+        XCTAssertEqual(l.now?.at, 300)
+    }
+
+    func testTheLockScreenHasTheTruePlace() async throws {
+        let l = try await chosen("One.wav")
+        try await l.goOn()
+        l.seek(to: 321)
+        l.pause()
+        try await l.goOn()
+        XCTAssertEqual(l.time.at, 316)
+        XCTAssertEqual(MPNowPlayingInfoCenter.default().nowPlayingInfo?[MPNowPlayingInfoPropertyElapsedPlaybackTime] as? Double, 316)
+    }
+
+    /// What a version before this one, or after it, would have left.
+    func testAListWithLessInIt() throws {
+        let id = UUID()
+        let k = try JSONDecoder().decode(ListenKept.self, from: Data(#"{"pieces":[{"id":"\#(id)","name":"a.mp3","file":"x.mp3","bytes":5,"title":"a","seconds":9}],"more":1}"#.utf8))
+        XCTAssertEqual(k.pieces, [ListenPiece(id: id, name: "a.mp3", file: "x.mp3", bytes: 5, title: "a", seconds: 9)])
+        XCTAssertEqual(k.speed, 1)
+        let full = ListenKept(folder: Data([1]), pieces: [ListenPiece(name: "b", file: "b", bytes: 1, title: "b", by: "c", seconds: 5, at: 2, turn: .passed, gone: .distantPast)], now: id, before: id, isOpen: true, speed: 2, refused: ["d"])
+        XCTAssertEqual(try JSONDecoder().decode(ListenKept.self, from: JSONEncoder().encode(full)), full)
     }
 
     // MARK: Taking turns

@@ -5,6 +5,7 @@
 import AVFoundation
 import Combine
 import MediaPlayer
+import OSLog
 import SwiftUI
 
 /// The place in the recording, several times a second. Kept apart from Player
@@ -137,6 +138,9 @@ final class Player: TakesTurns {
         updatePlaying()
     }
 
+    /// Asked to play, while its file is still being opened.
+    var isOpening: Bool { wanted && opening }
+
     /// Put a chapter in the player and start it, unless `still`.
     func open(_ place: Place, from: Double = 0, still: Bool = false) {
         guard let shelf = shelves.first(where: { $0.has(place) }) else { return }
@@ -144,6 +148,8 @@ final class Player: TakesTurns {
         let mine = turn
         opening = true
         wanted = !still
+        // At once, so that Listen is quiet and this one's bar can say it if the chapter cannot be played.
+        if !still { SoundTurn.take(self) }
         goOnAfter = false
         queue.pause()
         // The page must not look for the old chapter's verse in the new one.
@@ -531,7 +537,15 @@ final class Player: TakesTurns {
         await withCheckedContinuation { done in
             session.async {
                 let s = AVAudioSession.sharedInstance()
-                done.resume(returning: (try? s.setCategory(.playback, mode: .spokenAudio)) != nil && (try? s.setActive(true)) != nil)
+                do {
+                    try s.setCategory(.playback, mode: .spokenAudio)
+                    try s.setActive(true)
+                    done.resume(returning: true)
+                } catch {
+                    // The number only: it tells a call from a refusal by iOS.
+                    Logger(subsystem: "com.everyversemap.app", category: "sound").error("The sound was refused: \((error as NSError).code, privacy: .public)")
+                    done.resume(returning: false)
+                }
             }
         }
     }

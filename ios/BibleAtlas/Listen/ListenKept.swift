@@ -140,3 +140,31 @@ struct ListenKept: Codable, Sendable, Equatable {
         return self[now]
     }
 }
+
+// A list from an older version may lack what a newer one added. It must still be read:
+// a list that cannot be read is begun anew, and with it every copy.
+extension ListenPiece {
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(id: try c.decode(UUID.self, forKey: .id), name: try c.decode(String.self, forKey: .name), file: try c.decode(String.self, forKey: .file),
+                  bytes: try c.decode(Int.self, forKey: .bytes), title: try c.decode(String.self, forKey: .title), seconds: try c.decode(Double.self, forKey: .seconds))
+        by = try c.decodeIfPresent(String.self, forKey: .by)
+        at = try c.decodeIfPresent(Double.self, forKey: .at) ?? 0
+        turn = try c.decodeIfPresent(Turn.self, forKey: .turn) ?? .waiting
+        gone = try c.decodeIfPresent(Date.self, forKey: .gone)
+    }
+}
+
+extension ListenKept {
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        self.init()
+        folder = try c.decodeIfPresent(Data.self, forKey: .folder)
+        pieces = try c.decodeIfPresent([ListenPiece].self, forKey: .pieces) ?? []
+        now = try c.decodeIfPresent(UUID.self, forKey: .now)
+        before = try c.decodeIfPresent(UUID.self, forKey: .before)
+        isOpen = try c.decodeIfPresent(Bool.self, forKey: .isOpen) ?? false
+        speed = try c.decodeIfPresent(Double.self, forKey: .speed) ?? 1
+        refused = try c.decodeIfPresent(Set<String>.self, forKey: .refused) ?? []
+    }
+}

@@ -16,6 +16,8 @@ final class Listen: TakesTurns {
     nonisolated static let reserve = 1_000_000_000
 
     enum Folder: Equatable { case fine, closed, noRecordings, noRoom }
+    /// What became of asking to play. Overtaken: the reader, or a chapter, wanted something else meanwhile.
+    private enum Start { case heard, overtaken, refused, unreadable }
 
     private(set) var kept = ListenKept()
     private(set) var playing = false
@@ -35,7 +37,7 @@ final class Listen: TakesTurns {
     /// Off in tests: everything but the sound itself.
     @ObservationIgnored private let isSilent: Bool
     /// Whether another app, or the chapters, are playing.
-    @ObservationIgnored var othersPlay: @MainActor () -> Bool = { AVAudioSession.sharedInstance().secondaryAudioShouldBeSilencedHint || Player.shared.playing }
+    @ObservationIgnored var othersPlay: @MainActor () -> Bool = { AVAudioSession.sharedInstance().secondaryAudioShouldBeSilencedHint || Player.shared.playing || Player.shared.isOpening }
     @ObservationIgnored private var player = AVPlayer()
     @ObservationIgnored private var begun = false
     /// Until the list was read, it must not be written over.
@@ -47,6 +49,10 @@ final class Listen: TakesTurns {
     @ObservationIgnored private var turn = 0
     /// The piece whose file is open and at its place.
     @ObservationIgnored private var ready: UUID?
+    /// The piece whose copy is damaged or missing. It makes room for another, and the folder can bring it again.
+    @ObservationIgnored private var broken: UUID?
+    /// The reader chose a place before the file was open: go exactly there.
+    @ObservationIgnored private var jumped = false
     @ObservationIgnored private var seeks = 0
     @ObservationIgnored private var savedAt = 0.0
     @ObservationIgnored private var ticks: Any?
@@ -87,16 +93,44 @@ final class Listen: TakesTurns {
     func goOn() async throws {
         begin()
         if unread { throw ListenTrouble.locked }
-        // A call, music, or a chapter: whatever it is, it was there first.
+        // A call, music, or a chapter: whatever it is, it was there first. Siri, asked for this, may still be speaking.
+        for _ in 0..<4 where !playing && othersPlay() { try? await Task.sleep(for: .milliseconds(500)) }
         if playing || othersPlay() { return }
         // Open it anew, a few words back.
         keepPlace()
         ready = nil
         if let p = now, ListenPiece.isDone(at: p.at, of: p.seconds) { kept.finish() }
         if now == nil || now?.turn == .heard { pickNext() }
-        guard now != nil else { throw ListenTrouble.nothing }
-        guard await start(aloud: false) else { throw trouble == nil ? ListenTrouble.busy : .unreadable }
-        // Playing keeps the app awake, so this is a good time to look for new ones.
+        guard now != nil else {
+            guard kept.folder != nil else { throw ListenTrouble.nothing }
+            refresh()
+            throw ListenTrouble.notYet
+        }
+        // A copy that cannot be opened must not stand in the way of the others.
+        for _ in 0..<5 {
+            if broken != nil, broken == kept.now { lose() }
+            guard now != nil else { break }
+            switch await start(aloud: false) {
+            case .heard:
+                // Playing keeps the app awake, so this is a good time to look for new ones.
+                return refresh()
+            case .overtaken: return
+            case .refused: throw ListenTrouble.busy
+            case .unreadable: if broken != kept.now { throw ListenTrouble.unreadable }
+            }
+        }
+        throw ListenTrouble.unreadable
+    }
+
+    /// Let go of the piece in the player, whose copy is no good, and pick another.
+    private func lose() {
+        guard let p = now else { return }
+        remove([p.file])
+        kept[p.id] = nil
+        kept.now = nil
+        pickNext()
+        save()
+        tell()
         refresh()
     }
 
@@ -128,8 +162,11 @@ final class Listen: TakesTurns {
 
     func next() {
         keepPlace()
-        kept.pass()
-        change { pickNext() }
+        change {
+            if broken != nil, broken == kept.now { return lose() }
+            kept.pass()
+            pickNext()
+        }
     }
 
     func goBack() {
@@ -144,7 +181,10 @@ final class Listen: TakesTurns {
         let to = max(0, min(t, max(0, time.length - 1)))
         time.at = to
         kept[kept.now]?.at = to
-        guard ready == kept.now else { return save() }
+        guard ready == kept.now else {
+            jumped = true
+            return save()
+        }
         seeks += 1
         let mine = seeks
         player.seek(to: CMTime(seconds: to, preferredTimescale: 1000), toleranceBefore: .zero, toleranceAfter: .zero) { [weak self] _ in
@@ -168,7 +208,7 @@ final class Listen: TakesTurns {
     /// Put the bar away. The place is kept.
     func close() {
         pause()
-        let mine = SoundTurn.isFree(for: self)
+        let mine = SoundTurn.holder === self
         giveWay()
         SoundTurn.leave(self)
         guard mine else { return }
@@ -198,6 +238,8 @@ final class Listen: TakesTurns {
         turn += 1
         starting = false
         ready = nil
+        broken = nil
+        jumped = false
         seeks = 0
         player.replaceCurrentItem(with: nil)
         trouble = nil
@@ -205,10 +247,10 @@ final class Listen: TakesTurns {
         time.length = now?.seconds ?? 0
     }
 
-    /// Take the sound, open the file at its place, and play. True once it is heard.
-    /// Not `aloud`: with the phone locked, it waits for headphones rather than use the phone's own speaker.
-    @discardableResult private func start(aloud: Bool) async -> Bool {
-        guard let piece = now else { return false }
+    /// Take the sound, open the file at its place, and play.
+    /// Not `aloud`: it gives headphones a moment to connect, and with the phone locked it never uses the phone's own speaker.
+    @discardableResult private func start(aloud: Bool) async -> Start {
+        guard let piece = now else { return .overtaken }
         SoundTurn.take(self)
         kept.isOpen = true
         turn += 1
@@ -229,29 +271,32 @@ final class Listen: TakesTurns {
         for i in 0..<10 where !ours && wanted && mine == turn {
             if i > 0 { try? await Task.sleep(for: .milliseconds(500)) }
             ours = await Player.takeSound()
-            if ours, !aloud, Self.onlySpeaker, !UIApplication.shared.isProtectedDataAvailable { ours = false }
+            if ours, !aloud, Self.onlySpeaker, i < 3 || !UIApplication.shared.isProtectedDataAvailable { ours = false }
         }
-        guard mine == turn else { return false }
+        guard mine == turn else { return .overtaken }
         guard ours, wanted else {
             // Nothing will be heard, so whatever was quiet for it may go on. Not if a chapter took over meanwhile.
             if !isSilent, SoundTurn.holder === self { Player.letGo() }
-            return stop()
+            let was = wanted
+            wanted = false
+            return was ? .refused : .overtaken
         }
         if ready != piece.id, await !open(piece, mine) {
-            guard mine == turn else { return false }
+            guard mine == turn else { return .overtaken }
             trouble = "This recording could not be played."
-            return stop()
+            wanted = false
+            return .unreadable
         }
-        guard mine == turn, wanted else { return false }
+        guard mine == turn, wanted else { return .overtaken }
         if !isSilent { player.play() }
         save()
-        return true
+        // Only now is the place the true one.
+        tell()
+        return .heard
     }
 
-    private func stop() -> Bool {
-        wanted = false
-        return false
-    }
+    /// The phone's sound service stopping is not the recording's fault.
+    private func isDamage(_ e: Error?) -> Bool { (e as? AVError)?.code != .mediaServicesWereReset }
 
     private static var onlySpeaker: Bool { AVAudioSession.sharedInstance().currentRoute.outputs.allSatisfy { $0.portType == .builtInSpeaker } }
 
@@ -260,11 +305,20 @@ final class Listen: TakesTurns {
         item.audioTimePitchAlgorithm = .timeDomain
         player.replaceCurrentItem(with: item)
         for _ in 0..<500 where item.status == .unknown && mine == turn { try? await Task.sleep(for: .milliseconds(20)) }
-        guard mine == turn, item.status == .readyToPlay else { return false }
+        guard mine == turn else { return false }
+        guard item.status == .readyToPlay else {
+            if item.status == .failed, isDamage(item.error) { broken = piece.id }
+            return false
+        }
         if item.duration.seconds.isFinite { time.length = item.duration.seconds }
         // A few words back, to find the thread again.
-        let at = piece.at > 5 ? piece.at - 5 : 0
-        await player.seek(to: CMTime(seconds: at, preferredTimescale: 1000), toleranceBefore: .zero, toleranceAfter: .zero)
+        var at = 0.0
+        repeat {
+            let left = kept[piece.id]?.at ?? piece.at
+            at = jumped ? left : max(0, left - 5)
+            jumped = false
+            await player.seek(to: CMTime(seconds: at, preferredTimescale: 1000), toleranceBefore: .zero, toleranceAfter: .zero)
+        } while jumped && mine == turn
         guard mine == turn else { return false }
         time.at = at
         ready = piece.id
@@ -281,6 +335,14 @@ final class Listen: TakesTurns {
         save()
     }
 
+    /// It stopped in the middle, and not because anyone asked.
+    func brokeOff(_ error: Error?) {
+        guard isDamage(error) else { return }
+        pause()
+        broken = kept.now
+        trouble = "This recording breaks off here."
+    }
+
     private func makePlayer() {
         if let ticks { player.removeTimeObserver(ticks) }
         watch = []
@@ -293,6 +355,10 @@ final class Listen: TakesTurns {
         NotificationCenter.default.publisher(for: AVPlayerItem.didPlayToEndTimeNotification).receive(on: DispatchQueue.main).sink { [weak self] n in
             let item = n.object as? AVPlayerItem
             MainActor.assumeIsolated { if let self, let item, item === self.player.currentItem { self.ended() } }
+        }.store(in: &watch)
+        NotificationCenter.default.publisher(for: AVPlayerItem.failedToPlayToEndTimeNotification).receive(on: DispatchQueue.main).sink { [weak self] n in
+            let item = n.object as? AVPlayerItem, error = n.userInfo?[AVPlayerItemFailedToPlayToEndTimeErrorKey] as? Error
+            MainActor.assumeIsolated { if let self, let item, item === self.player.currentItem { self.brokeOff(error) } }
         }.store(in: &watch)
         ticks = player.addPeriodicTimeObserver(forInterval: CMTime(value: 1, timescale: 5), queue: .main) { [weak self] t in
             MainActor.assumeIsolated { self?.tick(t.seconds) }
