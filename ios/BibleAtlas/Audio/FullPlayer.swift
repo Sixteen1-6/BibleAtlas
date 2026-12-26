@@ -124,7 +124,7 @@ struct FullPlayer: View {
             if let trouble = player.trouble {
                 Text(trouble).font(.subheadline).foregroundStyle(Color("Ink")).multilineTextAlignment(.center)
             }
-            Scrubber(player: player)
+            Scrubber(time: player.time, piece: player.now, name: "Place in the chapter") { player.seek(to: $0) }
             HStack(spacing: 0) {
                 key("gobackward.15", "Back 15 seconds", .title2) { player.back() }
                 key("backward.end.fill", "Start again, or the chapter before", .title2) { player.previous() }
@@ -230,17 +230,21 @@ struct FullPlayer: View {
 }
 
 /// Where the recording is. Alone in reading the clock, so only this is drawn as it plays.
-private struct Scrubber: View {
-    let player: Player
+struct Scrubber: View {
+    let time: PlayTime
+    /// What is in the player: when that changes, the thumb lets go.
+    let piece: AnyHashable?
+    let name: String
+    let go: (Double) -> Void
     /// Where the thumb has it, until it is let go.
     @State private var held: Double?
 
     var body: some View {
-        let length = player.time.length, at = held ?? min(player.time.at, max(length, 0))
+        let length = time.length, at = held ?? min(time.at, max(length, 0))
         VStack(spacing: 0) {
             Slider(value: Binding(get: { at }, set: { held = $0 }), in: 0...max(length, 1)) { editing in
                 if !editing, let h = held {
-                    player.seek(to: h)
+                    go(h)
                     held = nil
                 }
             }
@@ -250,15 +254,15 @@ private struct Scrubber: View {
                 guard let h = held else { return }
                 try? await Task.sleep(for: .milliseconds(300))
                 if Task.isCancelled { return }
-                player.seek(to: h)
+                go(h)
                 held = nil
             }
-            .onChange(of: player.now) { held = nil }
+            .onChange(of: piece) { held = nil }
             .disabled(length <= 0)
             .frame(minHeight: 44)
-            .accessibilityLabel("Place in the chapter")
+            .accessibilityLabel(name)
             .accessibilityValue("\(AudioText.spoken(at)) of \(AudioText.spoken(length))")
-            .accessibilityAdjustableAction { player.seek(to: player.time.at + ($0 == .increment ? Player.skip : -Player.skip)) }
+            .accessibilityAdjustableAction { go(time.at + ($0 == .increment ? Player.skip : -Player.skip)) }
             HStack {
                 Text(AudioText.clock(at))
                 Spacer()

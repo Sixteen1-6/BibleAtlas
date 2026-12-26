@@ -144,6 +144,7 @@ struct GuideStage: View {
                 if let j = app.atlas.themes.firstIndex(where: { $0.id == id }) { NavigationStack { ThemePage(theme: j) } }
             case .ask(let id): Answer(id: id)
             case .hubs: ExploreScreen().onAppear { app.around.path = [.hubs] }
+            case .daily: ExploreScreen().onAppear { app.around.path = [.daily] }
             case .tour:
                 RootView().task { if let t = await Tours.load().all.first { app.follow(t, at: 4) } }
             case .wheel:

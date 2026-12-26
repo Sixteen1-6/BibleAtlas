@@ -18,7 +18,7 @@ struct MiniPlayer: View {
                                 .font(.headline)
                                 .fontDesign(.serif)
                                 .foregroundStyle(Color("Ink"))
-                            if let trouble = player.trouble { Text(trouble).font(.footnote).foregroundStyle(Color("Muted")) } else { MiniTime() }
+                            if let trouble = player.trouble { Text(trouble).font(.footnote).foregroundStyle(Color("Muted")) } else { MiniTime(time: player.time) }
                         }
                         .lineLimit(1)
                         Spacer(minLength: 0)
@@ -51,16 +51,16 @@ struct MiniPlayer: View {
             .padding(.trailing, 4)
             .padding(.vertical, 5)
             .background(Color("SurfaceRaised"))
-            .overlay(alignment: .top) { MiniLine() }
+            .overlay(alignment: .top) { MiniLine(time: player.time) }
         }
     }
 }
 
 /// The parts that change as it plays, by themselves, so the bar is not drawn again each time.
-private struct MiniTime: View {
-    @Environment(Player.self) private var player
+struct MiniTime: View {
+    let time: PlayTime
     var body: some View {
-        let t = player.time
+        let t = time
         Text(t.length > 0 ? "\(AudioText.clock(t.at)) of \(AudioText.clock(t.length))" : " ")
             .font(.footnote.monospacedDigit())
             .foregroundStyle(Color("Muted"))
@@ -68,10 +68,10 @@ private struct MiniTime: View {
     }
 }
 
-private struct MiniLine: View {
-    @Environment(Player.self) private var player
+struct MiniLine: View {
+    let time: PlayTime
     var body: some View {
-        let t = player.time
+        let t = time
         ZStack(alignment: .leading) {
             Color("Hairline").frame(height: 1)
             GeometryReader { g in

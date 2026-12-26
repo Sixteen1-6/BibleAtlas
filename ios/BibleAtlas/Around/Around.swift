@@ -219,7 +219,7 @@ private struct AroundScreens: ViewModifier {
                 isUnder = !Task.isCancelled
             }
             #if DEBUG
-            // To open one for a look: -debugAround tour, wheel, hubs, explore or guide
+            // To open one for a look: -debugAround tour, wheel, hubs, daily, explore or guide
             .task {
                 let d = UserDefaults.standard
                 guard !app.around.isPicture, let what = d.string(forKey: "debugAround"), app.around.screen == nil else { return }
@@ -229,6 +229,7 @@ private struct AroundScreens: ViewModifier {
                     app.openWheel()
                     if d.object(forKey: "debugBook") != nil { app.around.book = d.integer(forKey: "debugBook") }
                 case "hubs": app.around.path = [.hubs]; app.sheet = .explore
+                case "daily": app.around.path = [.daily]; app.sheet = .explore
                 case "explore": app.sheet = .explore
                 case "guide": app.around.left = d.string(forKey: "debugStop"); app.openGuide()
                 default: break

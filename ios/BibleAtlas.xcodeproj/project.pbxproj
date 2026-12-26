@@ -8,10 +8,15 @@
 		A10000000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BibleAtlasTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
 		A10000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		A20000000000000000000001 = {isa = PBXFileSystemSynchronizedRootGroup; path = BibleAtlas; sourceTree = "<group>"; };
+		A10000000000000000000005 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BibleAtlasWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = WidgetInfo.plist; sourceTree = "<group>"; };
+		A20000000000000000000001 = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A20000000000000000000005); path = BibleAtlas; sourceTree = "<group>"; };
 		A20000000000000000000002 = {isa = PBXFileSystemSynchronizedRootGroup; path = BibleAtlasTests; sourceTree = "<group>"; };
-		A30000000000000000000001 = {isa = PBXGroup; children = (A20000000000000000000001, A20000000000000000000002, A10000000000000000000003, A10000000000000000000004, A30000000000000000000002); sourceTree = "<group>"; };
-		A30000000000000000000002 = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000002); name = Products; sourceTree = "<group>"; };
+		A20000000000000000000003 = {isa = PBXFileSystemSynchronizedRootGroup; path = BibleAtlasWidget; sourceTree = "<group>"; };
+		A20000000000000000000004 = {isa = PBXFileSystemSynchronizedRootGroup; path = Daily; sourceTree = "<group>"; };
+		A20000000000000000000005 = {isa = PBXFileSystemSynchronizedBuildFileExceptionSet; membershipExceptions = (Assets.xcassets); target = A50000000000000000000003; };
+		A30000000000000000000001 = {isa = PBXGroup; children = (A20000000000000000000001, A20000000000000000000004, A20000000000000000000003, A20000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000006, A30000000000000000000002); sourceTree = "<group>"; };
+		A30000000000000000000002 = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000005, A10000000000000000000002); name = Products; sourceTree = "<group>"; };
 		A40000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		A40000000000000000000002 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		A40000000000000000000003 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
@@ -30,13 +35,42 @@
 		A40000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		A40000000000000000000006 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		A40000000000000000000007 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A40000000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A40000000000000000000009 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A4000000000000000000000A = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A4000000000000000000000B = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (A4000000000000000000000C); name = "Put the widget in the app"; runOnlyForDeploymentPostprocessing = 0; };
+		A4000000000000000000000C = {isa = PBXBuildFile; fileRef = A10000000000000000000005; settings = {ATTRIBUTES = (RemoveHeadersOnCopy); }; };
+		A4000000000000000000000D = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ();
+			name = "The words of the verse of the day";
+			outputPaths = ();
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$SRCROOT/scripts/daily-words.sh\"\n";
+		};
+		A4000000000000000000000E = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ();
+			name = "The words of the verse of the day";
+			outputPaths = ();
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$SRCROOT/scripts/daily-words.sh\"\n";
+		};
 		A50000000000000000000001 = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A70000000000000000000002;
-			buildPhases = (A40000000000000000000001, A40000000000000000000002, A40000000000000000000003, A40000000000000000000004);
+			buildPhases = (A40000000000000000000001, A40000000000000000000002, A40000000000000000000003, A4000000000000000000000B, A40000000000000000000004, A4000000000000000000000D);
 			buildRules = ();
-			dependencies = ();
-			fileSystemSynchronizedGroups = (A20000000000000000000001);
+			dependencies = (A60000000000000000000004);
+			fileSystemSynchronizedGroups = (A20000000000000000000001, A20000000000000000000004);
 			name = BibleAtlas;
 			productName = BibleAtlas;
 			productReference = A10000000000000000000001;
@@ -54,11 +88,26 @@
 			productReference = A10000000000000000000002;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		A50000000000000000000003 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000004;
+			buildPhases = (A40000000000000000000008, A40000000000000000000009, A4000000000000000000000A, A4000000000000000000000E);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (A20000000000000000000003, A20000000000000000000004);
+			name = BibleAtlasWidget;
+			productName = BibleAtlasWidget;
+			productReference = A10000000000000000000005;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A60000000000000000000003 = {isa = PBXContainerItemProxy; containerPortal = A90000000000000000000001; proxyType = 1; remoteGlobalIDString = A50000000000000000000003; remoteInfo = BibleAtlasWidget; };
+		A60000000000000000000004 = {isa = PBXTargetDependency; target = A50000000000000000000003; targetProxy = A60000000000000000000003; };
 		A60000000000000000000001 = {isa = PBXContainerItemProxy; containerPortal = A90000000000000000000001; proxyType = 1; remoteGlobalIDString = A50000000000000000000001; remoteInfo = BibleAtlas; };
 		A60000000000000000000002 = {isa = PBXTargetDependency; target = A50000000000000000000001; targetProxy = A60000000000000000000001; };
 		A70000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (A80000000000000000000001, A80000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		A70000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (A80000000000000000000003, A80000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		A70000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (A80000000000000000000005, A80000000000000000000006); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A70000000000000000000004 = {isa = XCConfigurationList; buildConfigurations = (A80000000000000000000007, A80000000000000000000008); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		A80000000000000000000001 = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = A10000000000000000000003;
@@ -149,6 +198,38 @@
 			};
 			name = Release;
 		};
+		A80000000000000000000007 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WidgetInfo.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.everyversemap.app.daily;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A80000000000000000000008 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WidgetInfo.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.everyversemap.app.daily;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
 		A90000000000000000000001 = {
 			isa = PBXProject;
 			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2730; TargetAttributes = {A50000000000000000000002 = {TestTargetID = A50000000000000000000001; }; }; };
@@ -161,7 +242,7 @@
 			productRefGroup = A30000000000000000000002;
 			projectDirPath = "";
 			projectRoot = "";
-			targets = (A50000000000000000000001, A50000000000000000000002);
+			targets = (A50000000000000000000001, A50000000000000000000003, A50000000000000000000002);
 		};
 	};
 	rootObject = A90000000000000000000001;

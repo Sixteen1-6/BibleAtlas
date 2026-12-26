@@ -9,6 +9,7 @@ final class AppModel {
         case search
         case ownAudio
         case player
+        case listen
         case settings
         case explore
         case mine(MinePage)
@@ -20,6 +21,7 @@ final class AppModel {
             case .search: "search"
             case .ownAudio: "ownAudio"
             case .player: "player"
+            case .listen: "listen"
             case .settings: "settings"
             case .explore: "explore"
             case .mine(let page): page.id

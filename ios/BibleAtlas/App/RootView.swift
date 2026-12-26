@@ -29,7 +29,7 @@ struct RootView: View {
                 if !covered, app.sheet == nil { UndoRow() }
                 if !covered, let verse { FocusRow(verse: verse).transition(move) }
                 if !covered, let verse, app.mine.isMarking { MarkRow(verse: verse).transition(move) }
-                if player.now != nil { MiniPlayer() }
+                if Listen.shared.isShown { ListenBar() } else if player.now != nil { MiniPlayer() }
                 ZStack {
                     if verse != nil, let items { VerseBar(items: items).transition(move) } else { BottomBar().transition(.opacity) }
                 }
@@ -42,9 +42,14 @@ struct RootView: View {
         .aroundScreens()
         .accessibilityAction(.escape) { if covered { app.tab = .read } else { app.closeVerse() } }
         .task(id: Asked(verse: app.focus, depth: app.depth, names: app.asked, isOpen: Commentary.shared.isOpen)) { await fill() }
-        .onChange(of: phase) { if phase != .active { app.keep() } }
+        .onChange(of: phase) {
+            guard phase == .active else { return app.keep() }
+            DailyVerse.refresh()
+            Listen.shared.refresh()
+        }
         // A zip or a recording opened from Files or Mail goes straight to the reader's own audio.
         .onOpenURL { url in
+            if !app.around.isPicture, let v = DailyVerse.verse(in: url, of: app.atlas) { return app.arrive(at: v) }
             guard url.isFileURL, !app.around.isPicture else { return }
             player.adder?.add([url])
             app.sheet = .ownAudio
@@ -55,6 +60,7 @@ struct RootView: View {
             case .search: SearchScreen(left: app.searchBack)
             case .ownAudio: OwnAudioScreen()
             case .player: FullPlayer()
+            case .listen: ListenScreen()
             case .settings: SettingsScreen()
             case .explore: ExploreScreen()
             case .mine(let page): MineSheet(page: page)

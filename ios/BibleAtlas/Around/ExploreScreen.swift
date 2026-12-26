@@ -4,7 +4,7 @@
 
 import SwiftUI
 
-enum ExploreStep: Hashable { case hubs }
+enum ExploreStep: Hashable { case hubs, daily }
 
 struct ExploreScreen: View {
     @Environment(AppModel.self) private var app
@@ -37,9 +37,15 @@ struct ExploreScreen: View {
                     deeper
                 }
                 Heading("This app").padding(.leading, 4).padding(.top, 8)
-                card([Named(id: "guide")]) { _ in row("Show me around", "A short look at what the app can do") { app.openGuide() } }
+                card(["guide", "daily"].map(Named.init)) { x in
+                    if x.id == "guide" {
+                        row("Show me around", "A short look at what the app can do") { app.openGuide() }
+                    } else {
+                        row("Verse of the day", "On your Home Screen or Lock Screen") { app.around.path.append(.daily) }
+                    }
+                }
             }
-            .navigationDestination(for: ExploreStep.self) { _ in HubsPage() }
+            .navigationDestination(for: ExploreStep.self) { if $0 == .hubs { HubsPage() } else { DailyPage() } }
         }
         .presentationDetents([.large])
         .presentationDragIndicator(.visible)

@@ -11,13 +11,13 @@ import SwiftUI
 /// so that only what shows the time is drawn again.
 @MainActor @Observable
 final class PlayTime {
-    fileprivate(set) var at = 0.0
+    var at = 0.0
     /// 0 until it is known.
-    fileprivate(set) var length = 0.0
+    var length = 0.0
 }
 
 @MainActor @Observable
-final class Player {
+final class Player: TakesTurns {
     static let shared = Player()
     static let speeds = [0.8, 1, 1.25, 1.5, 1.75, 2]
     /// Seconds the back button moves.
@@ -244,9 +244,13 @@ final class Player {
         updatePlaying()
         saveLast(nil)
         own?.tidy()
-        MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
-        if heard { Self.letGo() }
+        // Listen may be playing: its sound and the lock screen are not ours to put away.
+        if SoundTurn.isFree(for: self) {
+            MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
+            if heard { Self.letGo() }
+        }
         heard = false
+        SoundTurn.leave(self)
     }
 
     /// The nearest chapter there is before or after this one, across books.
@@ -505,16 +509,12 @@ final class Player {
 
     /// Take the phone's sound, only now that something is about to be heard, and play.
     private func sound() {
+        SoundTurn.take(self)
         guard queue.timeControlStatus == .paused else { return updatePlaying() }
         waking = true
         updatePlaying()
         Task {
-            let ours = await withCheckedContinuation { done in
-                Self.session.async {
-                    let s = AVAudioSession.sharedInstance()
-                    done.resume(returning: (try? s.setCategory(.playback, mode: .spokenAudio)) != nil && (try? s.setActive(true)) != nil)
-                }
-            }
+            let ours = await Self.takeSound()
             waking = false
             // A call has it: show Play again.
             if !ours { wanted = false }
@@ -524,8 +524,20 @@ final class Player {
         }
     }
 
+    /// Listen is about to be heard.
+    func giveWay() { pause() }
+
+    nonisolated static func takeSound() async -> Bool {
+        await withCheckedContinuation { done in
+            session.async {
+                let s = AVAudioSession.sharedInstance()
+                done.resume(returning: (try? s.setCategory(.playback, mode: .spokenAudio)) != nil && (try? s.setActive(true)) != nil)
+            }
+        }
+    }
+
     /// Let music that was playing before go on.
-    private nonisolated static func letGo() {
+    nonisolated static func letGo() {
         session.async { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
     }
 
@@ -567,7 +579,7 @@ final class Player {
         func on(_ command: MPRemoteCommand, _ run: @escaping @MainActor (Player, MPRemoteCommandEvent) -> Void) {
             command.addTarget { [weak self] e in
                 nonisolated(unsafe) let e = e
-                Self.onMain { if let self, self.now != nil { run(self, e) } }
+                Self.onMain { if let self, self.now != nil, SoundTurn.isFree(for: self) { run(self, e) } }
                 return .success
             }
         }
@@ -582,8 +594,11 @@ final class Player {
             if let e = e as? MPChangePlaybackRateCommandEvent, let s = Self.speeds.min(by: { abs($0 - Double(e.playbackRate)) < abs($1 - Double(e.playbackRate)) }) { p.setSpeed(s) }
         }
         // The 15 second button stays off: the lock screen would show it in place of the chapter before.
-        c.skipBackwardCommand.isEnabled = false
-        c.skipForwardCommand.isEnabled = false
+        // Listen shows it, and may have begun first.
+        if SoundTurn.isFree(for: self) {
+            c.skipBackwardCommand.isEnabled = false
+            c.skipForwardCommand.isEnabled = false
+        }
     }
 
     private nonisolated static func onMain(_ work: @escaping @MainActor () -> Void) {
@@ -592,7 +607,7 @@ final class Player {
 
     /// Tell the lock screen, Control Center, headphones and the car.
     private func tell() {
-        guard let now, let atlas, current != nil else { return }
+        guard let now, let atlas, current != nil, SoundTurn.isFree(for: self) else { return }
         let b = atlas.books[now.book]
         var info: [String: Any] = [
             MPMediaItemPropertyTitle: atlas.title(now),

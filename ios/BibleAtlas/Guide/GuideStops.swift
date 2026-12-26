@@ -25,7 +25,7 @@ struct GuidePart: Identifiable, Equatable {
 
 /// How the small screen looks at a stop. What a scene leaves out is plain.
 struct GuideScene: Equatable {
-    enum Page: Equatable { case app, settings, sources, theme(String), ask(String), tour, hubs, wheel, ownNote, practice, mine, picture }
+    enum Page: Equatable { case app, settings, sources, theme(String), ask(String), tour, hubs, daily, wheel, ownNote, practice, mine, picture }
     /// What to draw a line around, at the foot of the small screen.
     enum Light: Equatable { case bar, row, marks }
 
@@ -82,7 +82,7 @@ enum GuideStops {
                       body: "Settings makes the words larger or smaller, and keeps the page light or dark, or as your phone has it.",
                       scene: GuideScene(page: .settings)),
             GuideStop(id: "own-audio", title: "Listen to your own recording",
-                      body: "“Your own audio” is in the menu at the foot of the page. Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up.",
+                      body: "“Your own audio” is in the menu at the foot of the page. Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up. “Listen”, beside it, plays talks and other recordings from a folder you choose.",
                       scene: GuideScene(chapter: "John.3.1", light: .bar)),
         ]),
         GuidePart(id: "verse", name: "On an open verse", about: "Places, quotations, parallels, notes, sharing, a picture", stops: [
@@ -159,6 +159,9 @@ enum GuideStops {
             GuideStop(id: "back", title: "The way back",
                       body: "After you follow a link, a search or an answer, a key above the bar takes you back to where you were. On nearly every page that opens over another, Back or Done is at the foot, by your thumb.",
                       scene: GuideScene(verse: "John.1.29", from: "Isa.53.7")),
+            GuideStop(id: "daily", title: "A verse each morning",
+                      body: "Bible Atlas can put a verse on your Home Screen or Lock Screen, a new one each day. Tap it to read it in its chapter. “Verse of the day” in Explore shows how to add it.",
+                      scene: GuideScene(page: .daily)),
             GuideStop(id: "offline", title: "It works without a connection",
                       body: "The text, its links, maps and notes are all on your phone. Only the pages of the website need a connection.",
                       scene: GuideScene(chapter: "Ps.23.1")),

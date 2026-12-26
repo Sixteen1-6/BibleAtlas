@@ -37,6 +37,7 @@ struct BottomBar: View {
                     Image(systemName: "highlighter")
                 }
                 Button("Your own audio", systemImage: "headphones") { app.sheet = .ownAudio }
+                Button("Listen", systemImage: "play.circle") { app.sheet = .listen }
             } label: { face("ellipsis") }
                 .accessibilityLabel("More")
         }
