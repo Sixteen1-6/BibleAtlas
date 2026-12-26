@@ -46,7 +46,7 @@ struct HandsFreePage: View {
             opening?.cancel()
             reader.stop()
         }
-        .onChange(of: reader.doing) { _, d in if d == .done || d == .paused { AccessibilityNotification.Announcement(say).post() } }
+        .onChange(of: reader.doing) { _, d in if d == .done || d == .paused || isCut { AccessibilityNotification.Announcement(say).post() } }
         .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
     }
 
@@ -62,7 +62,7 @@ struct HandsFreePage: View {
     private var say: String {
         let place = verses.count > 1 ? " Verse \(reader.at + 1) of \(verses.count)." : ""
         return switch reader.doing {
-        case .nothing: " "
+        case .nothing: isCut ? "Something else is playing." + place : " "
         case .reading: "Listen." + place
         case .yourTurn: "Now you say it." + place
         case .paused: reader.isBusy ? "The iPhone cannot read out loud right now. Something else has its sound." : "Paused." + place
@@ -70,10 +70,15 @@ struct HandsFreePage: View {
         }
     }
 
+    /// The chapters or Listen took the sound, and it was not the reader who stopped it here.
+    private var isCut: Bool { reader.doing == .nothing && !reader.verses.isEmpty }
+
     @ViewBuilder private var keys: some View {
         if reader.doing == .done {
             key("Done", main: true) { dismiss() }
             key("Hear them again") { opening = Task { await start() } }
+        } else if isCut {
+            key("Go on", main: true) { reader.start(reader.verses, whole: true, from: reader.at) }
         } else {
             key(reader.doing == .paused ? "Go on" : "Pause", main: true) { reader.toggle() }
             HStack(spacing: 10) {

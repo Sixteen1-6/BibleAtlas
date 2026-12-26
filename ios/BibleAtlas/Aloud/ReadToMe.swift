@@ -58,7 +58,8 @@ final class ReadToMe: TakesTurns {
     var verse: Verse? { verses.indices.contains(at) ? verses[at] : nil }
 
     /// `whole`: with each verse's name before it and, after its phrases, all of it once more.
-    func start(_ verses: [Verse], whole: Bool) {
+    /// `from`: the verse to begin at, by its place in the list.
+    func start(_ verses: [Verse], whole: Bool, from: Int = 0) {
         stop()
         self.verses = verses
         steps = verses.enumerated().flatMap { i, v in
@@ -68,7 +69,7 @@ final class ReadToMe: TakesTurns {
                 + (whole && phrases.count > 1 ? [Step(verse: i, words: all, spoken: v.cut.spoken(all))] : [])
         }
         guard !steps.isEmpty else { return }
-        step = 0
+        step = steps.firstIndex { $0.verse >= from } ?? 0
         SoundTurn.borrow(self)
         let lock = LockScreen()
         lock.on(play: { [weak self] in self?.goOn() }, pause: { [weak self] in self?.pause() }, toggle: { [weak self] in self?.toggle() }, next: { [weak self] in self?.next() }, back: { [weak self] in self?.back() })

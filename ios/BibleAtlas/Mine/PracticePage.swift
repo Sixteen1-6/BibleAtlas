@@ -33,6 +33,8 @@ private struct Practice: View {
     @State private var round = 0
     @State private var peeked: Set<Int> = []
     @State private var checking = false
+    /// When the question came.
+    @State private var asked = Date.distantPast
     @State private var back: (day: String, had: Bool)?
     @State private var spot = ScrollPosition(edge: .top)
     @AccessibilityFocusState private var said: Bool
@@ -74,7 +76,10 @@ private struct Practice: View {
         .onChange(of: sayer.doing) { _, d in ended(d, now, last) }
         // Felt when the iPhone begins to listen, since a word said before that is lost.
         .sensoryFeedback(.impact, trigger: isListening) { _, now in now }
-        .onChange(of: reader.doing) { _, d in if d == .done || d == .paused { tell(say(now, last)) } }
+        .onChange(of: reader.doing) { _, d in
+            if d == .done || d == .paused { tell(say(now, last)) }
+            if d == .done || d == .nothing { spot.scrollTo(edge: .top) }
+        }
         .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) {
@@ -117,7 +122,11 @@ private struct Practice: View {
     }
 
     private func ended(_ d: SayIt.Doing, _ now: Int, _ last: Int) {
-        if d == .done, now == last, !checking, back == nil { check() } else if d == .done || sayer.trouble != nil || sayer.wasCut { tell(say(now, last)) }
+        if d == .done, now == last, !checking, back == nil { check() } else if d == .done || sayer.trouble != nil || sayer.wasCut {
+            tell(say(now, last))
+            // The verse had moved along, and what to do stands over it.
+            spot.scrollTo(edge: .top)
+        }
     }
 
     /// From the first moment to the last, whispers and all.
@@ -215,6 +224,7 @@ private struct Practice: View {
                 // Said before it listened. Otherwise the question comes with the last words.
                 if now == last, !sayer.isOn { check() }
             }
+            .disabled(sayer.doing == .finishing)
             second("Stop") { sayer.clear() }
         } else if checking {
             main("I had it") { finish(true) }
@@ -293,6 +303,7 @@ private struct Practice: View {
     /// The whole verse again, with what was not heard marked, and the question.
     private func check() {
         checking = true
+        asked = Date()
         toTheTop()
     }
 
@@ -314,6 +325,8 @@ private struct Practice: View {
     }
 
     private func finish(_ had: Bool) {
+        // A second tap on the key that stood here a moment ago is no answer.
+        guard Date().timeIntervalSince(asked) > 0.7 else { return }
         mine.startLearning(id)
         back = (mine.said(id, byHeart: had), had)
         toTheTop()

@@ -42,6 +42,8 @@ final class PhoneEar: Ear {
     private let level = Level()
     private var turn = 0
     private var restarts = 0
+    /// Counts the times the microphone was asked for, so that only the newest goes on.
+    private var starts = 0
 
     var quiet: Double { level.quiet }
     var isCovered: Bool {
@@ -98,7 +100,7 @@ final class PhoneEar: Ear {
         do {
             let isHearing = await begin(format, input, mine, lost)
             try stillWanted()
-            guard isHearing else { throw EarTrouble.busy }
+            guard isHearing != false else { throw EarTrouble.busy }
             try await analyzer.start(inputSequence: stream)
             try stillWanted()
         } catch {
@@ -154,7 +156,9 @@ final class PhoneEar: Ear {
         if let e = waiting.trouble { throw e }
     }
 
+    /// The microphone off, and any start of it that is under way given up.
     private func dropEngine() {
+        starts += 1
         if let changes { NotificationCenter.default.removeObserver(changes) }
         changes = nil
         if let engine {
@@ -166,12 +170,14 @@ final class PhoneEar: Ear {
 
     /// Start the microphone, or start it again with whatever it is now. Always with a new
     /// engine: an old one keeps the sound's old format, and iOS ends the app over that.
-    private func begin(_ format: AVAudioFormat, _ input: AsyncStream<AnalyzerInput>.Continuation, _ mine: Int, _ lost: @escaping @MainActor () -> Void) async -> Bool {
+    /// Nil when it was given up meanwhile: for the reader's own key, or for a newer start.
+    private func begin(_ format: AVAudioFormat, _ input: AsyncStream<AnalyzerInput>.Continuation, _ mine: Int, _ lost: @escaping @MainActor () -> Void) async -> Bool? {
         dropEngine()
+        let start = starts
         for i in 0..<5 {
             // Headphones that come or go take a moment to settle.
             if i > 0 { try? await Task.sleep(for: .milliseconds(200)) }
-            guard turn == mine, !Task.isCancelled else { return false }
+            guard start == starts, turn == mine, !Task.isCancelled else { return nil }
             let engine = AVAudioEngine()
             guard Self.listen(engine, level, to: format, input) else { continue }
             self.engine = engine
@@ -184,13 +190,19 @@ final class PhoneEar: Ear {
                         if engine.isRunning, Self.isSettled(engine.inputNode) { return }
                         self.restarts += 1
                         guard self.restarts < 10 else { return lost() }
-                        Task { if await !self.begin(format, input, mine, lost), self.turn == mine { lost() } }
+                        Task {
+                            let isHearing = await self.begin(format, input, mine, lost)
+                            if isHearing == false { lost() }
+                        }
                     }
                 }
             }
             engine.prepare()
             if (try? engine.start()) != nil { return true }
-            dropEngine()
+            if let changes { NotificationCenter.default.removeObserver(changes) }
+            changes = nil
+            engine.inputNode.removeTap(onBus: 0)
+            self.engine = nil
         }
         return false
     }

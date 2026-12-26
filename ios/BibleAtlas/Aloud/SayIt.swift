@@ -134,8 +134,9 @@ final class SayIt: TakesTurns {
             if Date() > most { return end(.done) }
             let still = Date().timeIntervalSince(changed)
             if let ended {
-                // Whatever else is said in the room.
-                if Date().timeIntervalSince(ended) >= pace.end { return end(.done) }
+                // Not while they still speak. In a room that is never quiet, a little later.
+                let over = Date().timeIntervalSince(ended)
+                if over >= pace.end && ear.quiet >= pace.end || over >= pace.noisy { return end(.done) }
             } else if whispers {
                 let pause = best.words.isEmpty && alone == 0 ? pace.first : pace.pause
                 guard (still >= pause && ear.quiet >= pause) || still >= pace.noisy else { continue }
@@ -182,7 +183,7 @@ final class SayIt: TakesTurns {
         best.reached = max(best.reached, found.reached)
         heard = found.words
         reached = found.reached
-        ended = reached >= words.count - 1 ? ended ?? Date() : nil
+        ended = found.isOver ? ended ?? Date() : nil
     }
 
     /// Cut off. Nothing is asked of the reader, who had not finished.

@@ -89,13 +89,15 @@ import XCTest
         XCTAssertEqual(w.find("that").reached, -1, "one small word far ahead says nothing")
         // The last words again, or a pause word, are not the next ones.
         XCTAssertEqual(w.find("For God so loved the world that he gave his one and only son that everyone who believes in him shall not perish but have but have").reached, 24)
-        XCTAssertEqual(w.find("For God so loved the world that he gave his one and only son for God so loved").reached, 13)
+        XCTAssertEqual(w.find("For God so loved the world that he gave his one and only son for God so loved").reached, 3, "back at the start")
         XCTAssertEqual(w.find("For God so loved the world um").reached, 5)
         for said in ["Jesus Jesus", "Jesus um", "Jesus wait"] { XCTAssertEqual(HeardWords(["Jesus", "wept"]).find(said).reached, 0, said) }
         // Two words short of the end, whatever is said: only the last word ends it.
         XCTAssertEqual(w.find("shall not perish but have something other").reached, w.count - 2)
         // One small word that also stands far ahead moves nobody there, until more follows.
-        XCTAssertEqual(w.find("For God so loved the world and"), .init(words: Set(0..<6), reached: 5))
+        let stray = w.find("For God so loved the world and")
+        XCTAssertEqual(stray.words, Set(0..<6))
+        XCTAssertEqual(stray.reached, 5)
         XCTAssertEqual(w.find("the").reached, -1)
         XCTAssertEqual(w.find("For God so loved the world and he gave").reached, 8)
         XCTAssertEqual(w.find("For God so loved the world and only son").reached, 13)
@@ -106,20 +108,54 @@ import XCTest
         XCTAssertEqual(w.find(john.replacingOccurrences(of: "life.", with: "light")).reached, w.count - 1)
     }
 
-    func testRepeatingNeverRunsAhead() async throws {
-        var ahead: [String] = [], all = 0
+    /// Back to the start after every word, and on from there a word at a time.
+    func testGoingBackToTheStartNeverEndsIt() async throws {
         let a = try await AtlasTests.atlas()
-        for v in stride(from: 0, to: a.n, by: 307) where !a.bsb[v].isEmpty {
+        var over: [String] = [], off = 0, all = 0, steps = 0
+        let verses = ["John.3.16", "Rom.5.8", "Ps.51.10", "Josh.1.9", "Gal.2.20", "Prov.3.5", "Rom.6.23", "Ps.119.105"]
+        for v in verses.map({ a.verse(named: $0)! }) + Array(stride(from: 5, to: a.n, by: 1501)) where !a.bsb[v].isEmpty {
             let words = ByHeart(a.bsb[v], []).said, w = HeardWords(words)
-            for n in 2..<max(2, words.count) {
-                let found = w.find((words[..<n] + words[(n - 2)..<n]).joined(separator: " "))
-                if found.reached == words.count - 1 { ahead.append("\(a.label(v)), \(n) of \(words.count) words") }
+            for k in stride(from: 2, to: words.count, by: 3) {
                 all += 1
+                var last = HeardWords.Found(), run = 0
+                for q in 1..<words.count {
+                    last = w.find((words[..<k] + words[..<q]).joined(separator: " "))
+                    steps += 1
+                    run = last.isOver ? run + 1 : 0
+                    // "All day" and then "Long may he live" sounds like "all day long" for a word or two, and they speak on.
+                    if run > 2 { over.append("\(a.label(v)), back after \(k), at \(q)") }
+                    if q > 2, last.reached != q - 1 { off += 1 }
+                }
+                last = w.find((words[..<k] + words).joined(separator: " "))
+                XCTAssertTrue(last.isOver, a.label(v))
+                XCTAssertEqual(last.words.count, words.count, a.label(v))
             }
         }
-        print("Ran ahead: \(ahead.count) of \(all)", ahead)
-        // "called" said again does sound like "Galeed", the last word of its verse.
-        XCTAssertLessThan(ahead.count * 200, all, "\(ahead)")
+        print("Went back \(all) times: over too early \(over.count), place wrong \(off) of \(steps)", over)
+        XCTAssertEqual(over, [])
+        XCTAssertLessThan(off * 20, steps)
+    }
+
+    func testTheLastPhraseAgain() {
+        for verse in ["Your word is a lamp to my feet and a light to my path.", "For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord."] {
+            let words = ByHeart(verse, []).said, w = HeardWords(words)
+            for k in 1...6 {
+                let f = w.find((words + words.suffix(k)).joined(separator: " "))
+                XCTAssertTrue(f.isOver, "\(k)")
+                XCTAssertEqual(f.words.count, words.count, "\(k)")
+            }
+        }
+    }
+
+    func testARemarkIsNotTheLastWord() {
+        for verse in [john, "They came out of the land of Egypt"] {
+            let words = ByHeart(verse, []).said, w = HeardWords(words)
+            for said in ["okay", "oh", "what", "what is it", "let me think", "I forgot"] {
+                let f = w.find((words.dropLast() + [said]).joined(separator: " "))
+                XCTAssertFalse(f.isOver, said)
+                XCTAssertEqual(f.reached, words.count - 2, said)
+            }
+        }
     }
 
     func testAnotherSpellingIsTheSameWord() {
@@ -319,6 +355,7 @@ import XCTest
     func testOtherVoicesDoNotKeepItListening() async throws {
         let talk = String(repeating: "tonight cloudy skies bring heavy traffic downtown ", count: 60)
         let s = saying([(0, john + " " + talk)], whispers: false, wait: 5)
+        s.pace.noisy = 0.5
         try await until("done") { s.doing == .done }
         XCTAssertEqual(s.missed, [])
         let half = saying([(0, "For God so loved the world " + talk)], whispers: false, wait: 0.3)
@@ -349,7 +386,34 @@ import XCTest
         r.stop()
     }
 
+    /// Said to the end, but still speaking: from the start once more.
+    func testItDoesNotEndWhileTheySpeak() async throws {
+        let s = saying([(0, "For God so loved the world that he gave " + john)], whispers: true)
+        ScriptedEar.pace = 0.05
+        try await until("done") { s.doing == .done }
+        XCTAssertEqual(s.missed, [])
+        XCTAssertEqual(mouth.said, [])
+    }
+
     // MARK: On the page
+
+    func testHandsFreeGoesOnAfterSomethingElsePlayed() async throws {
+        let a = try await AtlasTests.atlas(), other = Playing()
+        defer { SoundTurn.leave(other) }
+        _ = try await show(NavigationStack { HandsFreePage(verses: ["John.3.16", "John.11.35"].map { a.verse(named: $0)! }) }, .simple)
+        _ = try await find("Now you say it.")
+        try await press("Next verse")
+        _ = try await find("Verse 2 of 2.")
+        try await press("Pause")
+        _ = try await find("Paused.")
+        SoundTurn.take(other)
+        _ = try await find("Something else is playing. Verse 2 of 2.")
+        XCTAssertFalse(said().contains { $0.accessibilityLabel == "Pause" })
+        let before = mouth.said.count
+        try await press("Go on")
+        try await until("the second verse") { self.mouth.said.count > before }
+        XCTAssertEqual(mouth.said[before], "John 11, verse 35")
+    }
 
     func testBeingCutOffLeavesTheVerseHidden() async throws {
         let a = try await AtlasTests.atlas(), v = a.verse(named: "John.11.35")!, id = a.osis(v), mine = MineStore.shared
@@ -391,6 +455,10 @@ import XCTest
         _ = try await find("I said it")
         _ = try await find("The iPhone heard every word. Did you have it?")
         XCTAssertEqual(mine.kept.learning[id]?.step, 0, "the phone never says it for the reader")
+        // A second tap on "I said it" lands here, before the question was seen.
+        try await press("I had it")
+        XCTAssertEqual(mine.kept.learning[id]?.step, 0)
+        try await Task.sleep(for: .milliseconds(800))
         try await press("I had it")
         _ = try await find("Well done. It comes back tomorrow.")
     }

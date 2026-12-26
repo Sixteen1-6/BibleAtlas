@@ -476,6 +476,8 @@ import XCTest
         try await press("Hide them all")
         try await press("Check it")
         _ = try await find("Did you have it?")
+        // An answer too soon after the question came is taken for a second tap.
+        try await Task.sleep(for: .milliseconds(800))
         try await press("I had it")
         _ = try await find("Well done. It comes back tomorrow.")
         XCTAssertEqual(mine.kept.learning[id]?.step, 1)
