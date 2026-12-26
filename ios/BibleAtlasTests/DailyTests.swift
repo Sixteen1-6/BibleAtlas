@@ -216,13 +216,30 @@ import XCTest
                     let card = DailyCard(verse: DailyVerse(verse: main, short: short, day: name), shape: shape)
                     let tries = card.tries(1), last = tries.last!
                     XCTAssertEqual(Set(tries).count, tries.count)
-                    let tall = height(card.page(last), w)
+                    // With Bold Text on, the letters are wider: the last try is whole then too.
+                    let tall = max(height(card.page(last), w), height(card.page(last).environment(\.legibilityWeight, .bold), w))
                     worst = max(worst, tall)
                     if tall > h { XCTFail("\(shape) \(w): \(last.passage.name) is \(tall) tall of \(h), named \(name != nil)") }
                     if shape != .medium { break }
                 }
             }
             print("FIT \(shape) \(w)x\(h): the tallest last try is \(worst)")
+        }
+    }
+
+    func testNoWordIsBrokenInTwo() {
+        for (shape, w, _) in Self.boxes {
+            // The last try is the one that is shown whatever its words, so every verse is asked.
+            for v in book.editions.flatMap(every) {
+                let (main, short) = (book.passage(v[0]), book.passage(v.last!))
+                let t = DailyCard(verse: DailyVerse(verse: main, short: short, day: nil), shape: shape).tries(1).last!
+                XCTAssertTrue(DailyCard.isWhole(t.passage.words, t.size, w), "\(shape) \(w): \(t.passage.name)")
+            }
+            for day in days(2027, 2027) {
+                for t in DailyCard(verse: book.verse(day, region: "US"), shape: shape, width: w).tries(3.1) {
+                    XCTAssertTrue(DailyCard.isWhole(t.passage.words, t.size, w), "\(shape) \(w): \(t.passage.name) at \(t.size)")
+                }
+            }
         }
     }
 
@@ -240,7 +257,7 @@ import XCTest
                     let tries = DailyCard(verse: v, shape: shape).tries(scale)
                     XCTAssertEqual(Set(tries).count, tries.count)
                     // The day's verse, or its short one where there is little room: never another day's.
-                    XCTAssertTrue(tries.allSatisfy { $0.passage == v.verse || (shape == .small || shape == .rectangle || shape == .line) && $0.passage == v.short })
+                    XCTAssertTrue(tries.allSatisfy { $0.passage == v.verse || (shape == .small || shape == .rectangle) && $0.passage == v.short })
                 }
             }
         }

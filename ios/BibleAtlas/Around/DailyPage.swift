@@ -6,6 +6,7 @@ import SwiftUI
 struct DailyPage: View {
     @Environment(AppModel.self) private var app
     @Environment(\.scenePhase) private var phase
+    @State private var wide: CGFloat?
     @State private var today = DailyVerse.on(.now)
 
     static let steps = [
@@ -18,9 +19,10 @@ struct DailyPage: View {
     var body: some View {
         AroundPage(back: "Back") { if !app.around.path.isEmpty { app.around.path.removeLast() } } content: {
             WordTitle("Verse of the day")
-            DailyCard(verse: today, shape: .medium, gap: 14)
+            DailyCard(verse: today, shape: .medium, gap: 14, width: wide)
                 .fixedSize(horizontal: false, vertical: true)
                 .frame(maxWidth: .infinity, alignment: .leading)
+                .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { wide = $0 }
                 .padding(18)
                 .background(RoundedRectangle(cornerRadius: 18).fill(Color("Surface")))
             Button { open() } label: { Text("Read it in its chapter").frame(maxWidth: .infinity) }
@@ -44,6 +46,7 @@ struct DailyPage: View {
         }
         // Left open overnight, it has the new day's verse in the morning.
         .onChange(of: phase) { today = DailyVerse.on(.now) }
+        .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in today = DailyVerse.on(.now) }
     }
 
     private func open() {
