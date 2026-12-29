@@ -3,7 +3,7 @@
 import wasm from '../../web/src/engine/atlas.wasm';
 import { type Atlas, DATA_BASE, chapterName, chapterRange, loadAtlas, locate, rangeLabel } from '../../web/src/data/atlas';
 import { buildExtra, type Extra } from '../../web/src/data/search';
-import { fetchRetry } from './files';
+import { fetchRetry, readLines } from './files';
 import { savedIndex } from './ready';
 
 interface Engine {
@@ -40,11 +40,7 @@ export interface Bible {
 /** Something the caller can put right, said in plain words. */
 export class Ask extends Error {}
 
-async function lines(name: string): Promise<string[]> {
-  const ls = (await (await fetchRetry(`${DATA_BASE}${name}`)).text()).split('\n');
-  if (ls[ls.length - 1] === '') ls.pop();
-  return ls;
-}
+const lines = (name: string) => readLines(`${DATA_BASE}${name}`);
 
 function withBytes<T>(x: Engine, bytes: Uint8Array, f: (ptr: number, len: number) => T): T {
   const ptr = x.atlas_alloc(bytes.length);
@@ -63,8 +59,9 @@ export async function openBible(): Promise<Bible> {
     fetchRetry(`${DATA_BASE}shelf.json`).then((r) => r.json() as Promise<{ works: Work[] }>),
     fetchRetry(`${DATA_BASE}atlas.bin`).then((r) => r.arrayBuffer()),
   ]);
-  const { instance } = await WebAssembly.instantiate(wasm, {});
-  const engine = instance.exports as unknown as Engine;
+  // Bytes on this computer; a module Cloudflare has already compiled when hosted.
+  const module = wasm instanceof WebAssembly.Module ? wasm : new WebAssembly.Module(wasm);
+  const engine = new WebAssembly.Instance(module, {}).exports as unknown as Engine;
   const n = withBytes(engine, new Uint8Array(bin), (p, l) => engine.atlas_load(p, l));
   if (n !== a.n || bsb.length !== a.n) throw new Error(`the data does not fit together: ${n} verses in the engine, ${a.n} in atlas.bin, ${bsb.length} in bsb.txt`);
   let extra: Promise<Extra> | null = null;

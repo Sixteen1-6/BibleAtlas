@@ -7,18 +7,19 @@ import { type Data as PlaceIndex, decodeIndex } from 'atlas:place-index';
 import type { PlacesFile } from 'atlas:places';
 import printed from 'atlas:footnotes';
 import { type Atlas, DATA_BASE, locate, verseIndex } from '../../web/src/data/atlas';
-import { fetchRetry } from './files';
+import { fetchRetry, isHeld, shelf } from './files';
 
 const kept = new Map<string, Promise<unknown>>();
+const shelved = shelf<string, Promise<unknown>>();
 
 /** The first answer of `make`, kept under a name. */
-function once<T>(name: string, make: () => Promise<T>): Promise<T> {
-  let p = kept.get(name) as Promise<T> | undefined;
-  if (!p) kept.set(name, (p = make()));
+function once<T>(name: string, make: () => Promise<T>, where = kept): Promise<T> {
+  let p = where.get(name) as Promise<T> | undefined;
+  if (!p) where.set(name, (p = make()));
   return p;
 }
 
-const json = <T>(file: string) => once(file, async () => (await (await fetchRetry(`${DATA_BASE}${file}`)).json()) as T);
+const json = <T>(file: string) => once(file, async () => (await (await fetchRetry(`${DATA_BASE}${file}`)).json()) as T, isHeld(file) ? kept : shelved);
 
 /** What each verse holds, from what holds which verses. */
 function byVerse<T>(items: readonly T[], versesOf: (x: T) => Iterable<number>): Map<number, T[]> {

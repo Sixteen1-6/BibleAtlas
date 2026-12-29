@@ -1,18 +1,20 @@
 // Runs the built server as a real MCP client would, against the built data.
+// hosted.test.mjs runs the same tests on the hosted server, at ATLAS_MCP_URL.
 import assert from 'node:assert/strict';
 import { copyFileSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { Client } from '@modelcontextprotocol/client';
+import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
 import { StdioClientTransport } from '@modelcontextprotocol/client/stdio';
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url));
 const data = (p) => readFileSync(here(`../../web/public/data/${p}`), 'utf8');
 const client = new Client({ name: 'test', version: '1' });
 
-before(() => client.connect(new StdioClientTransport({ command: process.execPath, args: [here('../dist/bible-atlas-mcp.mjs')] })));
+const url = process.env.ATLAS_MCP_URL;
+before(() => client.connect(url ? new StreamableHTTPClientTransport(new URL(url)) : new StdioClientTransport({ command: process.execPath, args: [here('../dist/bible-atlas-mcp.mjs')] })));
 after(() => client.close());
 
 async function call(name, args = {}) {

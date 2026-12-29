@@ -1,8 +1,18 @@
-// What build.mjs supplies: the engine as bytes, Strong's dictionaries, the
+// What build.mjs supplies: the engine (bytes, or a compiled module when
+// hosted), the hosted server's own files, Strong's dictionaries, the
 // site's reading of the places data, and Vite's base address.
 declare module '*.wasm' {
-  const bytes: Uint8Array<ArrayBuffer>;
-  export default bytes;
+  const engine: Uint8Array<ArrayBuffer> | WebAssembly.Module;
+  export default engine;
+}
+
+declare module 'atlas:held' {
+  /** The data files packed into the hosted server, by name. */
+  export const files: Record<string, ArrayBuffer>;
+}
+
+declare module 'cloudflare:workers' {
+  export const env: { ASSETS: { fetch(url: string): Promise<Response> } };
 }
 
 declare module 'atlas:strongs' {
