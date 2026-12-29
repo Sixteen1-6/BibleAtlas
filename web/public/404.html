@@ -57,6 +57,8 @@
 
         /** "John.3.16" -> {go: "v=John.3.16"}; "Isaiah-53" -> {go: "r=Isa.53"}. */
         function parse(rest) {
+          // The public counts have an address of their own.
+          if (/^insights$/i.test(rest)) return { go: 'insights=everyone' };
           // A number typed straight after a name, as in "John3:16" or "Gen1",
           // starts a new part. ("1John" and "2Kgs" keep their numbers.)
           rest = rest.replace(/([a-z])(?=\d)/gi, '$1 ');

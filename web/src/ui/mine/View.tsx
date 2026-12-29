@@ -7,52 +7,20 @@
 // and that decides the day it comes back (data/mine.ts). The words are always
 // the BSB's, whichever translation is open: the NET and the ESV may not be kept.
 
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
-import type { ComponentChildren } from 'preact';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { type Atlas, label, locate } from '../../data/atlas';
 import { highlights, idOf, learning, notes, removeHighlight, removeLearning, removeNote, removed, said, startLearning, today, whenDue } from '../../data/mine';
 import { type ChapterText, loadChapter } from '../../data/text';
 import * as S from '../../state';
 import { fromOsis } from '../../url';
 import { NOT_LOADED } from '../common';
+import { Window } from '../Window';
 import { closeExtra, openPanel } from '../extras/open';
 import { Removed, WhereKept } from './index';
 import { type Open, mineOpen, practice } from './state';
 import { cut, hidingOrder, rounds } from './words';
 
 const close = () => (mineOpen.value = null);
-
-function Window({ title, children }: { title: string; children: ComponentChildren }) {
-  const box = useRef<HTMLDialogElement>(null);
-  useLayoutEffect(() => {
-    const d = box.current!;
-    const from = document.activeElement as HTMLElement | null;
-    d.showModal();
-    return () => {
-      d.close();
-      if (from?.isConnected) from.focus({ preventScroll: true });
-    };
-  }, []);
-  return (
-    <dialog
-      ref={box}
-      class="mine-win"
-      aria-labelledby="mine-h"
-      onCancel={(e) => (e.preventDefault(), close())}
-      onClick={(e) => e.target === box.current && close()}
-      // The page's own keys (J, K, /) rest while a window is open.
-      onKeyDown={(e) => e.stopPropagation()}
-    >
-      <div class="mine-head">
-        <h2 id="mine-h">{title}</h2>
-        <button type="button" class="mine-x" onClick={close} aria-label="Close">
-          ×
-        </button>
-      </div>
-      {children}
-    </dialog>
-  );
-}
 
 function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice' }> }) {
   const { v, next, fromList } = open;
@@ -319,7 +287,7 @@ export function Mine({ a }: { a: Atlas }) {
   const o = mineOpen.value;
   if (!o) return null;
   return (
-    <Window title={o.page === 'list' ? 'Your verses and notes' : label(a, o.v)}>
+    <Window close={close} title={o.page === 'list' ? 'Your verses and notes' : label(a, o.v)}>
       {o.page === 'list' ? <List a={a} /> : <Practice key={o.v} a={a} open={o} />}
     </Window>
   );

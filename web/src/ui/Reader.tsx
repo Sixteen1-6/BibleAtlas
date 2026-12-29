@@ -24,6 +24,7 @@ import { OMITTED } from './common';
 import { Listen } from './own-audio';
 import { highlights, notes } from '../data/mine';
 import { DueLine, MineRow, PENCIL } from './mine';
+import { CountNotice } from './insights';
 import { DepthControl } from './Depth';
 import { NextChapter } from './phone/Read';
 
@@ -227,6 +228,7 @@ export function Reader({ a }: { a: Atlas }) {
   return (
     <div class="reader" ref={root}>
       <TourBar />
+      <CountNotice />
       <DueLine a={a} />
       <Welcome />
       <div class="readhead">

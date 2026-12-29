@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-26 at 18:50 UTC, against `main` at `46cfc97` (the merge of #230, three small mistakes); the part on the iPhone app was brought up to date at 19:20 UTC on its own branch. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-29 at 12:30 UTC, against `main` at `d79a229` (the merge of #231, the iPhone app). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the small-mistakes PR (from claude/project-thread-qtn33i), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, b07c92f (#229, no zoom on a double
+#   expect the merge of the Insights PR (from claude/project-thread-b810iz), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, d79a229 (#231, the iPhone app),
+#   46cfc97 (#230, three small mistakes), b07c92f (#229, no zoom on a double
 #   click), 82bc087 (#228, highlights), e12df73 (#227,
 #   memorizing and notes), 946c328 (#226, the phone layout), 49e9ce7 (#224, the sky page's panels and
 #   67 stories), the merge of #223 (a second writer for two frame notes) and the merges of #222
@@ -111,7 +112,16 @@ Terms used throughout:
 - **Layers** means the "Layers of meaning" notes on wordplay, names, allusions and so on.
 - **Ask** means "Ask the Bible".
 
-## 0. State on 2026-12-26
+## 0. State on 2026-12-29
+
+**Insights: a reader's own history, and public counts (from `claude/project-thread-b810iz`, after #231).** Shubhanshu, 2026-12-28, asked for "compelte tracking on the app and website of how mcuh tiem peoeple are spending on it , what verses pages they are clikgin on what buttons tehy clik on most", all of it public, with people able to see their own details and no account; on 2026-12-29: "lets do the public webpage tracking". The website comes first and the iPhone app later. Site code only, so the build id stays the one the last data change made.
+- **Decided by him.** Small counts are shown, not hidden. What people ask or search is never saved, only how often each feature is used. A person's own history is kept on their device and shown among the settings.
+- **Yours.** `web/src/data/insights.ts` keeps time, verses, chapters, themes, words and features used in localStorage (`atlas.insights`), never sent. The Insights button is in the header (the "..." menu below 1280 px); the window is `web/src/ui/insights/View.tsx`, fetched when it opens. A reader can erase it or turn it off.
+- **Everyone's.** `server/counts` is a Cloudflare Worker with a D1 database that only adds numbers up; its README says what it counts, what it never has and how to put it up. **It is not up yet, and must not be until Shubhanshu says so.** `pages.yml` does not set `VITE_COUNTS`, so the live site has only the reader's own side, with no notice and nothing sent.
+- **Asking first.** With a counts server, a notice stays at the top of the text until it is answered, and nothing is counted before it shows. "Don't count me" and a switch in Insights stop it; Global Privacy Control and Do Not Track count as a no.
+- **The service worker sends a page's last counts** (`COUNTS` in `web/public/sw.js`). Sent by the page itself while a service worker is in charge, about half were lost when the page went away (11 of 24 arrived in a trial, against 24 of 24 this way).
+- **A new button or panel needs a name** in `web/src/data/features.json`; see "When something is added to the app" in the server's README.
+- **The header** drops "Hebrew, Aramaic and Greek" between 1280 and 1599 px wide, so that the search box keeps its room beside one more button.
 
 **Three small mistakes fixed (from `claude/project-thread-qtn33i`, after #229).** Shubhanshu picked "Fix small website mistakes" on 2026-12-26. All three were found while the MCP server was built. The data changes: a cloud build gave `17952d573959`, "15814 checks passed" (15811 before).
 - **Two readings showed nothing for footnotes the build cannot take apart**, such as the end of Mark (16:8) and the sweat like blood (Luke 22:43 and 44). 85 more BSB footnotes are now given whole, as printed, with a key to their short names ("LXX: the old Greek translation"). 902 footnotes on 914 verses, from 817 on 818. `extra_readings.rs` gives any footnote it only partly reads this way; `AS_PRINTED` there lists 46 of them by place and first words, `REACHES` those about several verses (Mark 16:8 to 20), and `LEFT_OUT` three that tell of no other wording. In `extras/readings.json` such a line has kind 3, and in `notes.json` the note has no `others` and has `names`.
@@ -782,6 +792,7 @@ Further rules:
 
 **Servers** (`server/`).
 
+- `counts/`: the public counts, a Cloudflare Worker of its own (its README). Not up yet; nothing else here depends on it.
 - `esv.mjs`: `/api/esv?book&chapter`, one chapter per request, at most 500 verses in memory, the key passed in by its caller.
 - `serve.mjs`: static `web/dist` plus `/api/esv`, on port 8080. It reads the key from the environment, `process.env.ESV_API_KEY` (line 11), and loads no `.env` file (usage at line 2: `ESV_API_KEY=... node server/serve.mjs`).
 - Vite mounts the same proxy in dev (`configureServer`) and preview (`configurePreviewServer`), at `web/vite.config.ts:11-16`, with the key from `web/.env` (gitignored), which only Vite reads (`loadEnv`, line 21).
