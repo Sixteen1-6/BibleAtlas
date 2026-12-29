@@ -5,7 +5,8 @@
 // by its name ("John.3.16"), never by its words, so no translation's text is
 // stored and a rebuilt data file changes nothing.
 //
-// atlas.learning: { "John.3.16": { "step": 2, "due": "2026-12-25" } }
+// atlas.learning: { "John.3.16": { "step": 2, "due": "2026-12-25" },
+//                   "Ps.23.1-Ps.23.6": { "step": 0, "due": "2026-12-29", "at": 3 } }
 // atlas.notes:    { "John.3.16": { "text": "...", "at": "2026-12-22T21:04:05.000Z" } }
 // atlas.highlights: { "John.3.16": { "color": "#ffd34d", "at": "2026-12-22T21:04:05.000Z" } }
 
@@ -17,6 +18,8 @@ export interface Learning {
   step: number;
   /** The day it comes back, in the reader's own time zone: "2026-12-25". */
   due: string;
+  /** Several verses being learned as one: how many of them are done, until the whole has been said. */
+  at?: number;
 }
 
 export interface Note {
@@ -102,6 +105,51 @@ export function idOf(a: Atlas, v: number): string {
   return `${a.books[l.book].osis}.${l.chapter}.${l.verse}`;
 }
 
+/** The name `span` verses in a row are kept under when learned as one: "Ps.23.1-Ps.23.6". */
+export function idOfRange(a: Atlas, v: number, span: number): string {
+  return span > 1 ? `${idOf(a, v)}-${idOf(a, v + span - 1)}` : idOf(a, v);
+}
+
+/** What a kept name covers. A passage never leaves its chapter. */
+function reach(id: string): { chapter: string; from: number; to: number } {
+  const [first, last = first] = id.split('-');
+  const dot = first.lastIndexOf('.');
+  return { chapter: first.slice(0, dot), from: Number(first.slice(dot + 1)), to: Number(last.slice(last.lastIndexOf('.') + 1)) };
+}
+
+/** Whether every verse of `inner` is in `outer`, which has more. */
+function within(inner: string, outer: string): boolean {
+  const i = reach(inner);
+  const o = reach(outer);
+  return i.chapter === o.chapter && o.from <= i.from && i.to <= o.to && o.to - o.from > i.to - i.from;
+}
+
+/** The kept passage a verse or a shorter passage is part of, if there is one:
+ *  one already said in full before one still being learned. */
+export function partOf(id: string): string | undefined {
+  const all = Object.keys(learning.value).filter((x) => within(id, x));
+  return all.find((x) => learning.value[x].step > 0) ?? all[0];
+}
+
+/** The passage that brings a kept verse back in its place. The verse keeps its
+ *  own days, and comes back by itself again if the passage is taken out. */
+export function coveredBy(id: string): string | undefined {
+  const p = partOf(id);
+  return p && learning.value[p].step > 0 ? p : undefined;
+}
+
+/** How many verses from the start of a passage the reader already has, from
+ *  the passage itself or from a shorter one that starts at the same verse. */
+export function knownFrom(id: string): number {
+  const { from } = reach(id);
+  let n = learning.peek()[id]?.at ?? 0;
+  for (const [x, l] of Object.entries(learning.peek())) {
+    const r = reach(x);
+    if (within(x, id) && r.from === from) n = Math.max(n, l.step > 0 ? r.to - r.from + 1 : (l.at ?? 0));
+  }
+  return n;
+}
+
 // ------------------------------------------------------------ days
 
 function dayOf(d: Date): string {
@@ -137,7 +185,7 @@ export function whenDue(due: string): string {
 /** The verses to practice today, the longest waiting first. */
 export const dueToday = computed(() =>
   Object.entries(learning.value)
-    .filter(([, l]) => l.due <= today.value)
+    .filter(([id, l]) => l.due <= today.value && !coveredBy(id))
     .sort(([, x], [, y]) => (x.due < y.due ? -1 : x.due > y.due ? 1 : 0))
     .map(([id]) => id),
 );
@@ -147,6 +195,12 @@ export function startLearning(id: string): void {
   if (!learning.peek()[id]) learningKept.set(id, { step: 0, due: daysAhead(0) });
 }
 
+/** The first `at` verses of a passage are learned, so practice goes on from there next time. */
+export function reached(id: string, at: number): void {
+  const was = learning.peek()[id];
+  if (was && was.step === 0 && at > (was.at ?? 0)) learningKept.set(id, { ...was, at });
+}
+
 /** The reader has said the verse, by heart or not quite. Returns the day it comes back. */
 export function said(id: string, byHeart: boolean): string {
   const was = learning.peek()[id] ?? { step: 0, due: daysAhead(0) };
@@ -154,7 +208,7 @@ export function said(id: string, byHeart: boolean): string {
   if (byHeart && was.due > daysAhead(0)) return was.due;
   const step = byHeart ? was.step + 1 : Math.min(was.step, 1);
   const due = daysAhead(byHeart ? DAYS[Math.min(was.step, DAYS.length - 1)] : 1);
-  learningKept.set(id, { step, due });
+  learningKept.set(id, step === 0 && was.at ? { step, due, at: was.at } : { step, due });
   return due;
 }
 
