@@ -81,7 +81,9 @@ test('hosted: many at once each get their own answer', async () => {
 
 test('hosted: one address asking without end is told to wait', async () => {
   let r;
-  for (let i = 0; i < 320 && r?.status !== 429; i++) {
+  // The count starts again on each minute of the clock, which may come midway:
+  // enough for a whole minute's 300 on both sides of it.
+  for (let i = 0; i < 610 && r?.status !== 429; i++) {
     r = await post(JSON.stringify(verse()));
     await r.text();
   }
