@@ -100,7 +100,7 @@ struct GuideStage: View {
         for (k, id) in ["John.3.16", "Ps.23.1", "Isa.53.5", "Rom.8.28", "Gen.1.1", "Phil.4.6", "John.1.1", "Matt.5.3", "Heb.11.1", "Ps.119.105", "Rom.5.8", "1John.4.9"].enumerated() { t.n["v.\(id)"] = 14 - k }
         for (k, id) in ["Isa.53", "John.3", "Ps.23", "Rom.8", "Gen.1", "John.1", "Matt.5", "Heb.11"].enumerated() {
             t.n["c.\(id)"] = 9 - k
-            t.n["t.\(id)"] = 7300 - k * 800
+            t.n["t.\(id)"] = 5600 - k * 600
         }
         return t
     }

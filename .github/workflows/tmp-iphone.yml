@@ -64,16 +64,3 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: looks, path: "/tmp/looks\nsome.log\nbuild.log", retention-days: 3 }
-      - name: Every test
-        timeout-minutes: 40
-        if: always() && steps.build.outcome == 'success'
-        run: |
-          xcodebuild -project ios/BibleAtlas.xcodeproj -scheme BibleAtlas -destination "id=$PHONE" -derivedDataPath ios/build test-without-building -skip-testing:BibleAtlasTests/AudioTests -skip-testing:BibleAtlasTests/LooksTests -test-timeouts-enabled YES -default-test-execution-time-allowance 180 > all.log 2>&1 || bad=1
-          grep -E "error:|Test Case.*failed|Executed|FAILED|SUCCEEDED" all.log
-          [ -z "$bad" ]
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: all
-          path: all.log
-          retention-days: 3

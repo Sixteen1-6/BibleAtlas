@@ -146,6 +146,7 @@ private struct EveryoneInsights: View {
         let k = hasMonths && isMonth ? e.month : e.all, visits = max(1, k.visits), isAll = !(hasMonths && isMonth)
         let new = k.n["s.new"] ?? 0
         let times = { (n: Int) in InsightWords.many(n, "time") }
+        let verses = InsightWords.average(k.total("v"), visits), pressed = InsightWords.average(k.pressed, visits)
         let each = { (n: Int) in n > 0 ? "\(times(n)), \(InsightWords.perVisit(n, visits))" : "not yet" }
         if hasMonths {
             Picker("How far back", selection: $isMonth) {
@@ -158,14 +159,14 @@ private struct EveryoneInsights: View {
         Figures([
             (k.visits.formatted(), k.visits == 1 ? "visit" : "visits"),
             (new.formatted(), isAll ? (new == 1 ? "device" : "devices") : "new devices"),
-            (k.total("v").formatted(), "times a verse was opened"),
+            (k.total("v").formatted(), k.total("v") == 1 ? "time a verse was opened" : "times a verse was opened"),
         ])
         VStack(alignment: .leading, spacing: 8) {
             Heading("On average, a visit")
             Figures([
                 (InsightWords.time(Int((Double(k.secs) / Double(visits)).rounded())).replacing(#/ minutes?$/#, with: " min"), "long"),
-                (InsightWords.average(k.total("v"), visits), "verses opened"),
-                (InsightWords.average(k.pressed, visits), "buttons pressed"),
+                (verses, verses == "1" ? "verse opened" : "verses opened"),
+                (pressed, pressed == "1" ? "button pressed" : "buttons pressed"),
             ])
         }
         InsightList("Features people use", InsightNames.every(InsightNames.here.features, "f", in: k.n).map { InsightRow(id: $0.id, name: $0.name, n: $0.n, value: each($0.n)) }, short: 8)
