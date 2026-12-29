@@ -73,12 +73,12 @@ Shubhanshu asked on 2026-12-29 to "host the mcp on cloudflare". The hosted serve
 claude mcp add --transport http --scope user bible-atlas https://mcp.everyversemap.com/mcp
 ```
 
-**Switching it on.** `.github/workflows/host-mcp.yml` builds, tests and publishes it after each change to `main`, and does nothing until the repository has two secrets: `CLOUDFLARE_API_TOKEN` (made in Cloudflare from the "Edit Cloudflare Workers" template, for this account and the everyversemap.com zone) and `CLOUDFLARE_ACCOUNT_ID`. `npx wrangler delete` in `mcp/` takes it down.
+**Switching it on.** `.github/workflows/host-mcp.yml` builds, tests and publishes it after each change to `main`, and does nothing until the repository has the secret `CLOUDFLARE_API_TOKEN`, made in Cloudflare from the "Edit Cloudflare Workers" template for the one account and zone that hold everyversemap.com. `npx wrangler delete` in `mcp/` takes it down.
 
 **Who can use it.** Anyone with the address, with no account: it holds only open data and changes nothing. One address may ask 300 times a minute, a request may be 64 KB and a batch 10 requests. Only the server's own errors are logged, never who asked or what.
 
 **How it fits.** `src/hosted.ts` answers requests and `src/hosted-files.ts` stands in for `files.ts` and `ready.ts`. The files most answers need are packed into the server and read while it starts. The chapters and shards are static files beside it that only the server can open, read again for each call, because everything at once would not fit in the 128 MB Cloudflare allows. `wrangler.jsonc` holds the settings.
 
-**The plan.** Measured in Cloudflare's runtime on a cloud container on 2026-12-29: most calls take 2 to 6 ms of processor time, a person or a word about 15, a search 15 to 60, and the first search with a misspelled word about 220. The free plan allows 10 ms a request, so longer ones may be cut off there. The Workers Paid plan ($5 a month for the account) allows them all.
+**The plan.** Measured in Cloudflare's runtime on a cloud container on 2026-12-29: most calls take 2 to 6 ms of processor time, a person or a word about 15, a search 15 to 60, and the first search with a misspelled word about 220. The free plan allows 10 ms a request, so longer ones may be cut off there. The Workers Paid plan ($5 a month for the account) allows them all. Shubhanshu chose it on 2026-12-29, and `wrangler.jsonc` needs it.
 
 `npx wrangler dev` in `mcp/` runs it on your own computer after `make mcp`, whose tests put it through the same tests as the local server and a few of its own.
