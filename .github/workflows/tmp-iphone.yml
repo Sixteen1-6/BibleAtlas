@@ -1,0 +1,27 @@
+# Temporary: is the note test's failure older than Insights? Removed as soon as it has run.
+name: iPhone app (temporary)
+on:
+  push:
+    branches: [claude/project-thread-b810iz]
+jobs:
+  app:
+    runs-on: xcode-27
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: ['767df8011400835041a95d43a45d356bee6b2851', 'fa6c855']
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: git checkout -q ${{ matrix.ref }}
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal && . "$HOME/.cargo/env"
+          make fetch build-data
+      - name: Build and run
+        run: |
+          sudo xcode-select -s /Applications/Xcode_27.3.app
+          id=$(xcrun simctl list devices available -j | jq -r '[.devices | to_entries[] | .value[] | select(.name == "iPhone 18 Pro")] | last | .udid')
+          for k in 1 2; do xcodebuild -project ios/BibleAtlas.xcodeproj -scheme BibleAtlas -destination "id=$id" -derivedDataPath ios/build test -only-testing:BibleAtlasTests/MinePagesTests > run.log 2>&1 || true; grep -E "error: -|: error:|Test Case.*(passed|failed)|Executed" run.log | cut -c1-300; done
