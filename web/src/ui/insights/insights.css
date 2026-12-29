@@ -1,0 +1,303 @@
+/* Insights (ui/insights): the window, built on the reader's own windows
+   (ui/mine/mine.css), and the notice above the text. One series at a time, in
+   the app's accent, so light and dark both follow. */
+
+.in-note {
+  /* A link to a verse opens further down, and the notice has to be seen there too. */
+  position: sticky;
+  top: -8px;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  max-width: 760px;
+  margin: 0 auto 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  box-shadow: 0 6px 16px -10px rgb(0 0 0 / 0.35);
+  font: 14px/1.45 var(--font-ui);
+}
+.ph .in-note {
+  top: 6px;
+}
+.in-note p {
+  flex: 1 1 300px;
+  margin: 0;
+}
+.in-note div {
+  display: flex;
+  gap: 8px;
+}
+.in-note .btn {
+  min-height: 36px;
+}
+
+/* With one more button in the bar, the search box keeps its room. */
+@media (min-width: 1280px) and (max-width: 1599px) {
+  .brand small span {
+    display: none;
+  }
+}
+
+.in-win {
+  /* As tall on both sides, so the switch between them stays under the finger. */
+  height: min(760px, calc(100dvh - 48px));
+}
+.in-sides {
+  flex: none;
+  padding: 6px 24px 10px;
+}
+.in-win .seg {
+  border-color: var(--line);
+}
+.in-win .seg button {
+  min-height: 38px;
+  padding: 6px 18px;
+  color: var(--muted);
+  font: 14.5px var(--font-ui);
+}
+.in-win .seg button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--ink);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.in-span {
+  margin: 4px 0 6px;
+}
+.in-lead {
+  margin: 10px 0 20px;
+}
+.in-hero {
+  margin: 8px 0 16px;
+}
+.in-hero b {
+  display: block;
+  font: 600 36px/1.2 var(--font-ui);
+  letter-spacing: -0.01em;
+}
+.in-hero span {
+  color: var(--muted);
+}
+.in-figs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 8px;
+}
+.in-figs div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding: 10px 12px;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.in-figs dt {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+.in-figs dd {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.in-win h3 {
+  margin: 26px 0 6px;
+  font: 600 15px/1.4 var(--font-ui);
+}
+
+/* ------------------------------------------------------------ days */
+
+.in-days p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+.in-cols {
+  display: flex;
+  height: 96px;
+  border-bottom: 1px solid var(--line);
+}
+.in-cols button {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-width: 0;
+  height: 100%;
+  padding: 0 1px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.in-cols span {
+  width: 100%;
+  max-width: 14px;
+  border-radius: 4px 4px 0 0;
+  background: var(--accent);
+  opacity: 0.55;
+}
+.in-cols button[data-on='true'] span {
+  opacity: 1;
+}
+.in-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+/* ------------------------------------------------------------ lists */
+
+.in-list ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.in-row {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  min-height: 40px;
+  padding: 7px 0 10px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 15px/1.45 var(--font-ui);
+  text-align: left;
+}
+button.in-row .in-name {
+  color: var(--link);
+}
+button.in-row:hover .in-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.in-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.in-name i {
+  margin-left: 8px;
+  color: var(--muted);
+  font-style: normal;
+  font-size: 13.5px;
+}
+.in-n {
+  flex: none;
+  color: var(--muted);
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+}
+.in-bar {
+  position: absolute;
+  left: 0;
+  bottom: 4px;
+  height: 4px;
+  border-radius: 0 2px 2px 0;
+  background: var(--accent);
+}
+.in-list .mine-link {
+  min-height: 36px;
+}
+.in-more {
+  margin-top: 26px;
+}
+.in-win summary {
+  padding: 8px 0;
+  color: var(--link);
+  cursor: pointer;
+}
+.in-more h3 {
+  margin-top: 14px;
+}
+
+/* ------------------------------------------------------------ choices */
+
+.in-foot {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+.in-foot p {
+  margin: 6px 0 10px;
+}
+.in-ask {
+  color: var(--ink);
+}
+.in-ask .btn {
+  min-height: 36px;
+  margin: 4px 4px 0 0;
+}
+.in-switch {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+}
+.in-switch input {
+  flex: none;
+  appearance: none;
+  position: relative;
+  width: 42px;
+  height: 25px;
+  margin: 0;
+  border: 1px solid var(--muted);
+  border-radius: 13px;
+  background: var(--surface-2);
+  cursor: pointer;
+}
+.in-switch input::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--muted);
+  transition: transform 0.15s;
+}
+.in-switch input:checked {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+.in-switch input:checked::after {
+  background: var(--surface);
+  transform: translateX(17px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .in-switch input::after {
+    transition: none;
+  }
+}
+@media (max-width: 480px) {
+  .in-body {
+    padding: 4px 18px 24px;
+  }
+  .in-sides {
+    padding: 6px 18px 10px;
+  }
+  .in-sides .seg {
+    display: flex;
+  }
+  .in-sides .seg button {
+    flex: 1;
+  }
+  .in-hero b {
+    font-size: 30px;
+  }
+}

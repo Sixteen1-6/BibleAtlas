@@ -6,6 +6,7 @@ import { useEffect, useState } from 'preact/hooks';
 import type { Guide as GuideType } from './Guide';
 import type { Atlas } from '../../data/atlas';
 import { noticeOpen } from '../commentary/state';
+import { insightsOpen } from '../insights/state';
 import * as S from '../../state';
 import './guide.css';
 
@@ -39,7 +40,7 @@ export function GuideHost({ a }: { a: Atlas }) {
   useEffect(() => {
     if (S.guide.peek() !== 'new') return;
     const t = window.setTimeout(() => {
-      if (S.guide.peek() === 'new' && !S.paletteOpen.peek() && !noticeOpen.peek() && !S.panelWide.peek()) S.guideOpen.value = true;
+      if (S.guide.peek() === 'new' && !S.paletteOpen.peek() && !noticeOpen.peek() && !S.panelWide.peek() && !insightsOpen.peek()) S.guideOpen.value = true;
     }, SETTLE_MS);
     return () => window.clearTimeout(t);
   }, []);
