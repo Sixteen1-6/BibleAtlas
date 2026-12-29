@@ -28,6 +28,8 @@ import { loadChapter } from './data/text';
 import { GuideButton, GuideHost } from './ui/guide';
 import { OwnAudioButton, OwnAudioHost } from './ui/own-audio';
 import { MineButton, MineHost } from './ui/mine';
+import { InsightsButton, InsightsHost } from './ui/insights';
+import { watch } from './ui/insights/watch';
 import { full as playerOpen, windowOpen as ownAudioOpen } from './ui/own-audio/state';
 
 /** The English versions on offer: the ESV only where its server runs. */
@@ -199,6 +201,8 @@ export function App() {
         stop = syncHash(atlas);
         await followLink(atlas, eng, p, over, own);
         startPanelNav();
+        // On its own, so that nothing wrong with the counting can stop the page.
+        queueMicrotask(() => watch(atlas));
         // A link pasted into the same tab only changes the hash; follow it.
         window.addEventListener('hashchange', () => {
           const target = pathFromHash(atlas);
@@ -323,6 +327,7 @@ export function App() {
       )}
       <MineButton />
       <OwnAudioButton />
+      <InsightsButton />
       {atLeast('study') && (
         <div class="seg mapstyle" role="group" aria-label="Map style">
           <button aria-pressed={!wheel} onClick={() => (S.mapMode.value = 'arcs')}>
@@ -354,6 +359,7 @@ export function App() {
       <AskSheet a={a} />
       {shareOpen.value && <ShareDialog a={a} />}
       <MineHost a={a} />
+      <InsightsHost a={a} />
       <GuideHost a={a} />
     </>
   );
@@ -364,7 +370,7 @@ export function App() {
     <div class="app" data-map={S.mapShown.value === 'hide' || S.panelWide.value ? 'hide' : 'show'}>
       <header class="topbar">
         <div class="brand">
-          Bible Atlas<small>{a.meta.counts.crossReferences.toLocaleString()} links · Hebrew, Aramaic and Greek</small>
+          Bible Atlas<small>{a.meta.counts.crossReferences.toLocaleString()} links<span> · Hebrew, Aramaic and Greek</span></small>
         </div>
         <button class="searchbox" onClick={() => (S.paletteOpen.value = true)}>
           <span class="ph">Search a verse, phrase or Hebrew/Greek word</span> <kbd>/</kbd>

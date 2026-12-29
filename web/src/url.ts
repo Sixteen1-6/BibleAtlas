@@ -11,6 +11,7 @@ import { type Depth, TAB_DEPTH, atLeast, deepen, depth } from './depth';
 import * as S from './state';
 import { extraFromHash, extraToHash } from './ui/extras/open';
 import { askFromHash, askToHash } from './ui/ask/ask';
+import { insightsFromHash, insightsToHash } from './ui/insights/state';
 import { borrowed, ownLevel, screen } from './ui/phone/state';
 import { chosenRoad, pickLinkedRoad } from './ui/Roads';
 
@@ -80,6 +81,7 @@ export function restoreFromHash(a: Atlas): Depth {
   if (h.has('p')) pickLinkedRoad(Number(h.get('road')));
   extraFromHash(h);
   askFromHash(h);
+  insightsFromHash(h);
   borrowForWords(own);
   return own;
 }
@@ -161,6 +163,7 @@ export function syncHash(a: Atlas): () => void {
     shelfToHash(h);
     extraToHash(h);
     askToHash(h);
+    insightsToHash(h);
     const next = `#${h.toString()}`;
     if (location.hash !== next) S.writeAddress(next);
   });

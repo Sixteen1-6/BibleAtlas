@@ -107,6 +107,10 @@ ESV_API_KEY=... make serve     # http://localhost:8080, serves web/dist and /api
 
 Every push to `main` builds the data, the engine and the site and publishes it to GitHub Pages (`.github/workflows/pages.yml`). Pages has no server, so that copy is built with `VITE_ESV=off` and hides the ESV toggle. Everything else works the same, because the BSB and all the data are public. To publish your own fork, open Settings, then Pages, and set the source to GitHub Actions.
 
+### Insights and the public counts
+
+Insights, beside the other settings, shows a reader their own time and most-opened verses. That history is kept in their browser and never sent. With a counts server, it also shows everyone's totals: a small Cloudflare Worker in `server/counts` that adds up how often things are opened, with no accounts, no names and never what someone typed. `server/counts/README.md` says what it counts and how to run it. A site built without `VITE_COUNTS` has only the reader's own side.
+
 ## How it is built
 
 ```
