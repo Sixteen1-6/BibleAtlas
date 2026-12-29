@@ -31,9 +31,20 @@ test('lists.json is up to date', () => {
 });
 
 test('only real things can be counted', () => {
-  for (const k of ['v.John.3.16', 'v.Ps.119.176', 'c.Jude.1', 't.Gen.50', 'f.search', 'f.x-voices', 'h.lamb', 'w.G0026', 'w.H2022G', 's.visits', 'd.phone', 'o.0', 'o.23', 'r.none']) assert.ok(known(k), k);
-  for (const k of ['v.John.3.37', 'v.John.22.1', 'v.John.3', 'c.John.3.16', 'v.John.03.16', 'v.John.3.16.1', 'v.constructor.1.1', 'f.constructor', 'f.how do I forgive', 'h.nonsense', 'w.love', 'o.24', 'g.US', 'g.my words', 's.toString', 'toString.x', 'John 3:16', '', '.', 'v', 'q.what is hell'])
+  for (const k of ['v.John.3.16', 'v.Ps.119.176', 'c.Jude.1', 't.Gen.50', 'f.search', 'f.x-voices', 'k.share', 'k.other', 'a.safari', 'n.dark', 'h.lamb', 'w.G0026', 'w.H2022G', 's.visits', 'd.phone', 'o.0', 'o.23', 'r.none']) assert.ok(known(k), k);
+  for (const k of ['v.John.3.37', 'v.John.22.1', 'v.John.3', 'c.John.3.16', 'v.John.03.16', 'v.John.3.16.1', 'v.constructor.1.1', 'f.constructor', 'k.constructor', 'k.my note', 'f.how do I forgive', 'h.nonsense', 'w.love', 'o.24', 'g.US', 'g.my words', 's.toString', 'toString.x', 'John 3:16', '', '.', 'v', 'q.what is hell'])
     assert.ok(!known(k), k);
+});
+
+test('every button has one name, and words that can be matched', () => {
+  const rows = JSON.parse(readFileSync(new URL('../../web/src/ui/insights/buttons.json', import.meta.url), 'utf8'));
+  assert.equal(new Set(rows.map(([id]) => id)).size, rows.length);
+  for (const [id, label, selector, words] of rows) {
+    assert.match(id, /^[a-z][a-z-]*$/);
+    assert.ok(label && selector, id);
+    if (words) new RegExp(words);
+  }
+  assert.equal(rows.at(-1)[0], 'other');
 });
 
 test('a message keeps only what can be counted, within limits', () => {

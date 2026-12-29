@@ -1,6 +1,6 @@
 // Writes lists.json: the names the counts server accepts, so that nothing but
-// a real verse, chapter or theme can ever be counted. Run it when a theme is
-// added (counts.test.mjs fails until it has been run):
+// a real verse, chapter, theme or button can ever be counted. Run it when a
+// theme or a button is added (counts.test.mjs fails until it has been run):
 //
 //   node server/counts/lists.mjs
 
@@ -19,7 +19,8 @@ export function lists() {
     }),
   );
   const themes = JSON.parse(readFileSync(at('../../config/themes.json'), 'utf8')).themes.map((t) => t.id);
-  return `${JSON.stringify({ books, themes })}\n`;
+  const buttons = Object.fromEntries(JSON.parse(readFileSync(at('../../web/src/ui/insights/buttons.json'), 'utf8')).map(([id, label]) => [id, label]));
+  return `${JSON.stringify({ books, themes, buttons })}\n`;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) writeFileSync(at('./lists.json'), lists());

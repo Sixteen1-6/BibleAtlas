@@ -13,6 +13,7 @@ import { render } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { type Atlas, label, loadAtlas, locate, verseIndex } from '../data/atlas';
 import { startClock, used } from '../data/insights';
+import { watchPresses } from '../ui/insights/presses';
 import { getVerse } from '../data/text';
 import { THREAD_VOTES, themeLinksOf } from '../data/thread';
 import { onSafariPinch, pinchOf } from '../pinch';
@@ -1530,6 +1531,7 @@ loadAtlas((msg) => {
     render(<Sky w={w} />, root);
     startClock({ place: () => null, about: () => [], listening: () => false });
     used('sky');
+    watchPresses();
   })
   .catch((e) => {
     if (note) note.textContent = `The sky could not load: ${e instanceof Error ? e.message : String(e)}`;

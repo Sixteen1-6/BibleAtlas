@@ -6,6 +6,7 @@ import type { ComponentChildren } from 'preact';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { type Atlas, chapterName, label } from '../../data/atlas';
 import features from '../../data/features.json';
+import buttons from './buttons.json';
 import { COUNTS, type Own, dayOf, forgetOwn, keeping, own, setKeeping, setSharing, sharing, upToDate } from '../../data/insights';
 import { lightTheme } from '../ThemeThread';
 import * as S from '../../state';
@@ -57,9 +58,18 @@ function dayBefore(day: string, n: number): string {
   return dayOf(new Date(y, m - 1, d - n, 12).getTime());
 }
 
+/** "2.4 a visit", or "once in 25 visits" for what is seldom used. */
+function perVisit(n: number, visits: number): string {
+  const each = n / visits;
+  return each >= 0.1 ? `${average(n, visits)} a visit` : `once in ${num(Math.round(1 / each))} visits`;
+}
+const average = (n: number, visits: number) => (n / visits < 10 ? String(Number((n / visits).toFixed(1))) : num(Math.round(n / visits)));
+
 const LEVEL: Record<string, string> = { simple: 'Simple', study: 'Study', deep: 'Deep' };
 const VERSION: Record<string, string> = { BSB: 'Berean Standard Bible', NET: 'NET Bible', ESV: 'English Standard Version' };
 const DEVICE: Record<string, string> = { phone: 'Phone', tablet: 'Tablet', computer: 'Computer' };
+const BROWSER: Record<string, string> = { chrome: 'Chrome', safari: 'Safari', firefox: 'Firefox', edge: 'Edge', samsung: 'Samsung Internet', other: 'Another browser' };
+const LOOK: Record<string, string> = { light: 'Light', dark: 'Dark' };
 const FROM: Record<string, string> = {
   none: 'Opened it directly', other: 'Another site', google: 'Google', bing: 'Bing', duckduckgo: 'DuckDuckGo', yahoo: 'Yahoo', facebook: 'Facebook', instagram: 'Instagram', x: 'X',
   reddit: 'Reddit', youtube: 'YouTube', whatsapp: 'WhatsApp', github: 'GitHub',
@@ -92,12 +102,12 @@ interface Row {
 const SHORT = 5;
 
 /** A list with the largest first: a name, a thin bar, and the number. */
-function List({ title, rows, say = num, bars = true }: { title: string; rows: Row[]; say?: (n: number) => string; bars?: boolean }) {
+function List({ title, rows, say = num, bars = true, short = SHORT, most = false }: { title: string; rows: Row[]; say?: (n: number) => string; bars?: boolean; short?: number; most?: boolean }) {
   const [all, setAll] = useState(false);
   if (!rows.length) return null;
   const top = Math.max(...rows.map((r) => r.n), 1);
   // One more is not worth a button.
-  const shown = all || rows.length <= SHORT + 1 ? rows : rows.slice(0, SHORT);
+  const shown = all || rows.length <= short + 1 ? rows : rows.slice(0, short);
   return (
     <section class="in-list">
       <h3>{title}</h3>
@@ -110,7 +120,7 @@ function List({ title, rows, say = num, bars = true }: { title: string; rows: Ro
                 {r.about && <i>{r.about}</i>}
               </span>
               <span class="in-n">{say(r.n)}</span>
-              {bars && <span class="in-bar" style={{ width: `${Math.max(1, (100 * r.n) / top)}%` }} aria-hidden="true" />}
+              {bars && r.n > 0 && <span class="in-bar" style={{ width: `${Math.max(1, (100 * r.n) / top)}%` }} aria-hidden="true" />}
             </>
           );
           return (
@@ -128,7 +138,7 @@ function List({ title, rows, say = num, bars = true }: { title: string; rows: Ro
       </ol>
       {shown.length < rows.length && (
         <button type="button" class="mine-link" onClick={() => setAll(true)}>
-          Show {rows.length < 100 ? 'all' : 'the first'} {rows.length}
+          Show {most && rows.length >= 100 ? 'the first' : 'all'} {rows.length}
         </button>
       )}
     </section>
@@ -241,7 +251,14 @@ function named(n: Record<string, number>, kind: string, name: (id: string) => st
     .filter((r) => r.name)
     .sort((x, y) => y.n - x.n);
 }
-const feature = (id: string) => (features as Record<string, string>)[id];
+const FEATURES = Object.entries(features as Record<string, string>);
+const BUTTONS = (buttons as string[][]).map(([id, label]): [string, string] => [id, label]);
+/** Every feature or button there is, the most used first and then those not used yet. */
+function every(n: Record<string, number>, kind: 'f' | 'k'): Row[] {
+  const all = (kind === 'f' ? FEATURES : BUTTONS).map(([id, name]) => ({ key: `${kind}.${id}`, name, n: n[`${kind}.${id}`] ?? 0 }));
+  return all.sort((x, y) => y.n - x.n);
+}
+const pressed = (n: Record<string, number>) => BUTTONS.reduce((sum, [id]) => sum + (n[`k.${id}`] ?? 0), 0);
 
 // ------------------------------------------------------------ yours
 
@@ -300,7 +317,8 @@ function Yours({ a }: { a: Atlas }) {
           <List title="Where you spend the most time" rows={rows('t', longest(o, 't'))} say={time} />
           <List title="Verses you open most" rows={rows('v', verses)} say={(n) => many(n, 'time')} />
           <List title="Opened last" rows={recent} say={() => ''} bars={false} />
-          <List title="What you use most" rows={named(o.n, 'f', feature)} say={(n) => many(n, 'time')} />
+          <List title="What you use most" rows={every(o.n, 'f').filter((r) => r.n)} say={(n) => many(n, 'time')} />
+          <List title="Buttons you press most" rows={every(o.n, 'k').filter((r) => r.n)} say={(n) => many(n, 'time')} />
           <List title="Themes you open" rows={rows('h', longest(o, 'h'))} say={(n) => many(n, 'time')} />
           <List title="Words you study" rows={rows('w', longest(o, 'w'))} say={(n) => many(n, 'time')} />
         </>
@@ -375,7 +393,7 @@ function Everyone({ a }: { a: Atlas }) {
       </Switch>
       <details>
         <summary>How this is counted</summary>
-        <p>When you leave the page, it sends how many times each verse, chapter and button was opened and how long the page was in use. A new visit also adds one to its country, its kind of device, its level and translation, its hour of the day, and the search engine or well-known site it came from. The server adds those numbers to the totals and keeps nothing else.</p>
+        <p>When you leave the page, it sends how many times each verse, chapter and button was opened and how long the page was in use. A new visit also adds one to its country, its kind of device and browser, light or dark, its level and translation, its hour of the day, and the search engine or well-known site it came from. The server adds those numbers to the totals and keeps nothing else.</p>
         <p>There is no account, name, address or number for you or your device, and no list of who opened what. What you type in search, questions and notes is never sent; only that search or notes were used. Each count stands by itself, so no one can tell which country opened which verse.</p>
         <p>“Devices” counts browsers, so one person with a phone and a computer counts as two. The clock stops when the page is hidden or nothing has been touched for two minutes. The totals are added up about every ten minutes.</p>
       </details>
@@ -412,6 +430,7 @@ function Everyone({ a }: { a: Atlas }) {
   const day = new Map(t.days.map((d) => [d[0], d]));
   const times = (n: number) => many(n, 'time');
   const inVisits = (n: number) => many(n, 'visit');
+  const each = (n: number) => (n ? `${times(n)}, ${perVisit(n, visits)}` : 'not yet');
   return (
     <>
       {months && (
@@ -435,6 +454,16 @@ function Everyone({ a }: { a: Atlas }) {
           [num(k.sum.v?.[1] ?? 0), 'times a verse was opened'],
         ]}
       />
+      <h3>On average, a visit</h3>
+      <Figures
+        of={[
+          [time(Math.round((k.n['s.secs'] ?? 0) / visits)).replace(/ minutes?$/, ' min'), 'long'],
+          [average(k.sum.v?.[1] ?? 0, visits), 'verses opened'],
+          [average(pressed(k.n), visits), 'buttons pressed'],
+        ]}
+      />
+      <List title="Features people use" rows={every(k.n, 'f')} say={each} short={8} />
+      <List title="Every button" rows={every(k.n, 'k')} say={each} short={8} />
       {t.days.length > 1 && (
         <Days
           title="Visits in the last 30 days"
@@ -443,15 +472,16 @@ function Everyone({ a }: { a: Atlas }) {
           say={(d, n) => (n ? `${many(n, 'visit')}, ${time(day.get(d)?.[3] ?? 0)}` : 'no visits')}
         />
       )}
-      <List title="Verses opened most" rows={rows('v', k.top.v)} say={times} />
-      <List title="Chapters people spend the most time in" rows={rows('t', k.top.t)} say={time} />
-      <List title="Buttons and features used most" rows={named(k.n, 'f', feature)} say={times} />
+      <List title="Verses opened most" rows={rows('v', k.top.v)} say={times} most />
+      <List title="Chapters people spend the most time in" rows={rows('t', k.top.t)} say={time} most />
       <List title="Themes opened most" rows={rows('h', k.top.h)} say={times} />
-      <List title="Hebrew and Greek words studied most" rows={rows('w', k.top.w)} say={times} />
+      <List title="Hebrew and Greek words studied most" rows={rows('w', k.top.w)} say={times} most />
       <details class="in-more">
         <summary>About the visits</summary>
         <List title="Countries" rows={named(k.n, 'g', country)} say={inVisits} />
         <List title="Phone or computer" rows={named(k.n, 'd', (id) => DEVICE[id])} say={inVisits} />
+        <List title="Browser" rows={named(k.n, 'a', (id) => BROWSER[id])} say={inVisits} />
+        <List title="Light or dark" rows={named(k.n, 'n', (id) => LOOK[id])} say={inVisits} />
         <List title="Simple, Study or Deep" rows={named(k.n, 'l', (id) => LEVEL[id])} say={inVisits} />
         <List title="Translation" rows={named(k.n, 'b', (id) => VERSION[id])} say={inVisits} />
         <List title="Where people came from" rows={named(k.n, 'r', (id) => FROM[id])} say={inVisits} />

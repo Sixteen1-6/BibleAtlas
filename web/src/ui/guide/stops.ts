@@ -534,7 +534,7 @@ export function buildParts(): Part[] {
         {
           id: 'insights',
           title: 'See your own reading',
-          body: `Insights shows how long you have read and which verses you open most. That history stays in this browser, with no account.${COUNTS ? ' It also shows what everyone opens most, and lets you choose not to be counted.' : ''}`,
+          body: `Insights shows how long you have read and which verses you open most. That history stays in this browser, with no account.${COUNTS ? ' It also shows what everyone opens and presses most, and lets you choose not to be counted.' : ''}`,
           scene: { menu: true },
           light: ['.in-open'],
         },

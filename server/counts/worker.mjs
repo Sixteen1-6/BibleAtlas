@@ -18,6 +18,8 @@ const FACTS = {
   // Visits; devices that came that day; devices never seen before; seconds in use; seconds listened.
   s: ['visits', 'devices', 'new', 'secs', 'listen'],
   d: ['phone', 'tablet', 'computer'],
+  a: ['chrome', 'safari', 'firefox', 'edge', 'samsung', 'other'],
+  n: ['light', 'dark'],
   l: ['simple', 'study', 'deep'],
   b: ['BSB', 'NET', 'ESV'],
   r: ['google', 'bing', 'duckduckgo', 'yahoo', 'facebook', 'instagram', 'x', 'reddit', 'youtube', 'whatsapp', 'github', 'other', 'none'],
@@ -52,6 +54,7 @@ export function known(key) {
   }
   if (b !== undefined || a === undefined) return false;
   if (kind === 'f') return Object.hasOwn(features, a);
+  if (kind === 'k') return Object.hasOwn(lists.buttons, a);
   if (kind === 'h') return THEMES.has(a);
   if (kind === 'w') return WORD.test(a);
   return Object.hasOwn(FACTS, kind) && FACTS[kind].includes(a);
@@ -173,8 +176,11 @@ const WHAT = {
   w: 'word studied',
   h: 'theme opened',
   f: 'feature used',
+  k: 'button pressed',
   s: 'in all',
   d: 'visits by device',
+  a: 'visits by browser',
+  n: 'visits in light or dark',
   l: 'visits by level',
   b: 'visits by translation',
   r: 'visits by where they came from',
@@ -192,7 +198,7 @@ async function everything(env, request, ctx) {
     const dot = r.key.indexOf('.');
     const kind = r.key.slice(0, dot);
     const name = r.key.slice(dot + 1);
-    return `${r.period.slice(1)},${WHAT[kind] ?? kind},${kind === 'f' ? `"${features[name] ?? name}"` : name},${r.n}`;
+    return `${r.period.slice(1)},${WHAT[kind] ?? kind},${kind === 'f' || kind === 'k' ? `"${(kind === 'f' ? features : lists.buttons)[name] ?? name}"` : name},${r.n}`;
   });
   const res = new Response(`month,what,name,count\n${rows.join('\n')}\n`, {
     headers: { ...OPEN, 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="bible-atlas-counts.csv"', 'Cache-Control': 'public, max-age=3600' },

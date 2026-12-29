@@ -12,12 +12,15 @@ A browser sends its counts when the page is left: `{"v.John.3.16": 1, "f.search"
 | --- | --- |
 | `v.John.3.16`, `c.John.3` | a verse or chapter opened, once it has been open for 1.2 seconds |
 | `t.John.3` | seconds with that chapter on the screen |
-| `f.search` | a button or feature used, by its name in `web/src/data/features.json` |
+| `f.search` | a feature used, however it was reached, by its name in `web/src/data/features.json` |
+| `k.share` | a button pressed, by its name in `web/src/ui/insights/buttons.json` |
 | `h.lamb`, `w.G0026` | a theme opened, a Hebrew or Greek word studied |
 | `s.` | visits, devices that came that day, new devices, seconds in use, seconds listened |
-| `d.` `l.` `b.` `r.` `o.` `p.` `g.` | visits by kind of device, level, translation, where they came from, hour of the day, how the page opened, and country |
+| `d.` `a.` `n.` `l.` `b.` `r.` `o.` `p.` `g.` | visits by kind of device, browser, light or dark, level, translation, where they came from, hour of the day, how the page opened, and country |
 
 It keeps one number for each name in each month, and visits, devices and seconds for each day. Small numbers are shown like any other (Shubhanshu, 2026-12-28).
+
+The averages in Insights (time, verses and buttons in a visit, and how often each button is pressed) are these totals divided by the number of visits. Nothing is averaged per person, because nothing says which visits were the same person's (Shubhanshu, 2026-12-29: "global somehow and not tied to each user").
 
 ## What it never has
 
@@ -40,13 +43,16 @@ It needs Node 22.13 or later and no packages: `local.mjs` runs the same `worker.
 
 ## When something is added to the app
 
-- **A button or panel:** give it a name in `web/src/data/features.json`, and say in `web/src/ui/insights/watch.ts` what tells that it was used. A new extra only needs the name, `x-` and its id. A button without a name is counted under "Other buttons".
-- **A theme:** run `node server/counts/lists.mjs`. The tests fail until it has been run.
+- **A button:** give it a line in `web/src/ui/insights/buttons.json`: a name, the words Insights shows, where it is (a CSS selector) and, if needed, how its words begin. The first line that fits counts. Without one it is counted under "Buttons without a name yet". Shubhanshu, 2026-12-29: "I want to see every button being pressed in the app".
+- **A feature or panel:** give it a name in `web/src/data/features.json`, and say in `web/src/ui/insights/watch.ts` what tells that it was used. A new extra only needs the name, `x-` and its id.
+- **A theme or a button:** then run `node server/counts/lists.mjs`. The tests fail until it has been run.
 - **Then put the Worker up again.** Until that is done the server drops the new names.
 
 ## Putting it up
 
-**Ask Shubhanshu before creating or changing anything on the Cloudflare account.**
+It is up since 2026-12-29, on Shubhanshu's Cloudflare account, at `https://atlas-counts.sixteen1-6.workers.dev`. **Ask before creating anything else there or turning on anything paid.** That account holds other projects too. A change to `worker.mjs`, `lists.json` or `features.json` needs step 3 again.
+
+From nothing, on another account:
 
 1. `npx wrangler d1 create atlas-counts`, and put the id it prints in `wrangler.jsonc`.
 2. `npx wrangler d1 execute atlas-counts --remote --file server/counts/schema.sql`
@@ -55,4 +61,4 @@ It needs Node 22.13 or later and no packages: `local.mjs` runs the same `worker.
 
 To stop counting, take `VITE_COUNTS` out again: the notice and the Everyone side go with it.
 
-Cloudflare's free plan allows 100,000 requests and 100,000 written rows a day over the whole account. A visit writes about 30 rows, so that is room for about 3,000 visits a day. Past it, that day's further counts are lost and the site itself is not affected.
+Cloudflare's free plan allows 100,000 requests and 100,000 written rows a day over the whole account. A visit writes about 40 rows, so that is room for about 2,500 visits a day. Past it, that day's further counts are lost and the site itself is not affected.

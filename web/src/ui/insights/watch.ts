@@ -2,13 +2,12 @@
 // own state for whatever opens as a panel or a window, and taps for buttons
 // that leave no trace in it. No part of the app needs to know it is here.
 //
-// A button is counted by a name from features.json, never by the words on it:
-// some buttons carry a reader's own words. Any button without a name of its
-// own is one of the "Other buttons".
+// These are the features (features.json): what was opened or used, however it
+// was reached. Every single button is counted beside them, in presses.ts.
 
 import { effect, untracked } from '@preact/signals';
 import { type Atlas, locate } from '../../data/atlas';
-import { type Feature, count, opened, openedVerse, startClock, used, uses } from '../../data/insights';
+import { type Feature, count, opened, openedVerse, startClock, used } from '../../data/insights';
 import { touring } from '../../data/tours';
 import features from '../../data/features.json';
 import { ownLevel, pickerOpen } from '../phone/state';
@@ -19,6 +18,7 @@ import { openPanel } from '../extras/open';
 import { mineOpen } from '../mine/state';
 import { playing, windowOpen as ownAudioOpen } from '../own-audio/state';
 import { shareOpen } from '../ShareDialog';
+import { watchPresses } from './presses';
 
 /** A verse or a chapter counts once it has been open this long, so stepping past it does not. */
 const DWELL_MS = 1200;
@@ -90,6 +90,8 @@ function remember(seen: { v: string | null; c: string | null }): void {
   }
 }
 
+const dark = () => { const t = S.pageTheme.peek(); return t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches); };
+
 let watching = false;
 
 export function watch(a: Atlas): void {
@@ -98,10 +100,11 @@ export function watch(a: Atlas): void {
   const chapter = () => `${a.books[S.reading.value.book].osis}.${S.reading.value.chapter}`;
   startClock({
     place: () => (S.guideOpen.peek() ? null : untracked(chapter)),
-    about: () => [`l.${ownLevel()}`, `b.${S.translation.peek()}`],
+    about: () => [`l.${ownLevel()}`, `b.${S.translation.peek()}`, `n.${dark() ? 'dark' : 'light'}`],
     listening: () => playing.peek(),
   });
   opened(performance.now() > SLOW_MS ? 'slow' : 'ok');
+  watchPresses();
 
   const seen = before();
   settled(
@@ -169,11 +172,6 @@ export function watch(a: Atlas): void {
       const el = (e.target as Element | null)?.closest?.(PRESSED);
       if (!el || S.guideOpen.peek()) return;
       const hit = TAPS.find(([selector]) => el.closest(selector));
-      if (!hit) {
-        // A button without a name here may still open something counted above, as a word opens its study.
-        const were = uses;
-        window.setTimeout(() => uses === were && used('other'), DWELL_MS + 300);
-      }
       if (hit?.[1]) used(hit[1]);
     },
     { capture: true, passive: true },

@@ -117,10 +117,11 @@ Terms used throughout:
 **Insights: a reader's own history, and public counts (from `claude/project-thread-b810iz`, after #231).** Shubhanshu, 2026-12-28, asked for "compelte tracking on the app and website of how mcuh tiem peoeple are spending on it , what verses pages they are clikgin on what buttons tehy clik on most", all of it public, with people able to see their own details and no account; on 2026-12-29: "lets do the public webpage tracking". The website comes first and the iPhone app later. Site code only, so the build id stays the one the last data change made.
 - **Decided by him.** Small counts are shown, not hidden. What people ask or search is never saved, only how often each feature is used. A person's own history is kept on their device and shown among the settings.
 - **Yours.** `web/src/data/insights.ts` keeps time, verses, chapters, themes, words and features used in localStorage (`atlas.insights`), never sent. The Insights button is in the header (the "..." menu below 1280 px); the window is `web/src/ui/insights/View.tsx`, fetched when it opens. A reader can erase it or turn it off.
-- **Everyone's.** `server/counts` is a Cloudflare Worker with a D1 database that only adds numbers up; its README says what it counts, what it never has and how to put it up. **It is not up yet, and must not be until Shubhanshu says so.** `pages.yml` does not set `VITE_COUNTS`, so the live site has only the reader's own side, with no notice and nothing sent.
+- **Everyone's.** `server/counts` is a Cloudflare Worker with a D1 database that only adds numbers up; its README says what it counts, what it never has and how to put it up. Shubhanshu picked "Yes, set it up and go live" on 2026-12-29: it is the Worker and database `atlas-counts` on their Cloudflare account, on the free plan, at `https://atlas-counts.sixteen1-6.workers.dev`, and `pages.yml` sets `VITE_COUNTS` to it. The site works the same if it is down or past its daily limit.
 - **Asking first.** With a counts server, a notice stays at the top of the text until it is answered, and nothing is counted before it shows. "Don't count me" and a switch in Insights stop it; Global Privacy Control and Do Not Track count as a no.
 - **The service worker sends a page's last counts** (`COUNTS` in `web/public/sw.js`). Sent by the page itself while a service worker is in charge, about half were lost when the page went away (11 of 24 arrived in a trial, against 24 of 24 this way).
-- **A new button or panel needs a name** in `web/src/data/features.json`; see "When something is added to the app" in the server's README.
+- **Every button is counted by its own name** (274 lines in `web/src/ui/insights/buttons.json`), beside the features, with averages for a visit taken from the totals. Shubhanshu, 2026-12-29: "I want to see every button being pressed in the app and what features everyone is using easily", and "global somehow and not tied to each user".
+- **A new button, feature or panel needs a name**; see "When something is added to the app" in the server's README.
 - **The header** drops "Hebrew, Aramaic and Greek" between 1280 and 1599 px wide, so that the search box keeps its room beside one more button.
 
 **Three small mistakes fixed (from `claude/project-thread-qtn33i`, after #229).** Shubhanshu picked "Fix small website mistakes" on 2026-12-26. All three were found while the MCP server was built. The data changes: a cloud build gave `17952d573959`, "15814 checks passed" (15811 before).
@@ -792,7 +793,7 @@ Further rules:
 
 **Servers** (`server/`).
 
-- `counts/`: the public counts, a Cloudflare Worker of its own (its README). Not up yet; nothing else here depends on it.
+- `counts/`: the public counts, a Cloudflare Worker of its own (its README). The site works without it.
 - `esv.mjs`: `/api/esv?book&chapter`, one chapter per request, at most 500 verses in memory, the key passed in by its caller.
 - `serve.mjs`: static `web/dist` plus `/api/esv`, on port 8080. It reads the key from the environment, `process.env.ESV_API_KEY` (line 11), and loads no `.env` file (usage at line 2: `ESV_API_KEY=... node server/serve.mjs`).
 - Vite mounts the same proxy in dev (`configureServer`) and preview (`configurePreviewServer`), at `web/vite.config.ts:11-16`, with the key from `web/.env` (gitignored), which only Vite reads (`loadEnv`, line 21).

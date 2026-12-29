@@ -12,6 +12,7 @@
 // Both use the same names for things, and only names on the server's lists:
 //   v.John.3.16 verse opened     c.John.3 chapter opened   t.John.3 seconds there
 //   f.search    feature used     h.lamb   theme opened     w.G0026  word studied
+//   k.share     button pressed (ui/insights/presses.ts)
 //   s.visits, s.secs ...         in all
 // Nothing a reader types is ever a name: a question or a search is counted as
 // "asked" or "searched", and that is all.
@@ -230,6 +231,15 @@ function cameFrom(): string {
   return FROM.find(([re]) => re.test(host))?.[1] ?? 'other';
 }
 
+function browser(): string {
+  const ua = navigator.userAgent;
+  if (/SamsungBrowser/.test(ua)) return 'samsung';
+  if (/Edg/.test(ua)) return 'edge';
+  if (/Firefox|FxiOS/.test(ua)) return 'firefox';
+  if (/Chrome|CriOS/.test(ua)) return 'chrome';
+  return /Safari/.test(ua) ? 'safari' : 'other';
+}
+
 function device(): string {
   if (!matchMedia('(pointer: coarse)').matches) return 'computer';
   return Math.min(screen.width, screen.height) < 600 ? 'phone' : 'tablet';
@@ -243,11 +253,7 @@ export function count(key: string, n = 1): void {
   if (counted.peek()) toSend[key] = (toSend[key] ?? 0) + n;
 }
 
-/** How many uses this page has counted, for telling a tap that already led to one (ui/insights/watch.ts). */
-export let uses = 0;
-
 export function used(f: Feature): void {
-  uses++;
   count(`f.${f}`);
 }
 
@@ -297,7 +303,7 @@ function here(now: number): void {
     add('s.visits');
     if (first) add('s.new');
     if (visit?.day !== day) add('s.devices');
-    for (const k of [`d.${device()}`, `r.${cameFrom()}`, `o.${new Date(now).getHours()}`, ...page.about()]) add(k);
+    for (const k of [`d.${device()}`, `a.${browser()}`, `r.${cameFrom()}`, `o.${new Date(now).getHours()}`, ...page.about()]) add(k);
   } else if (visit.day !== day) add('s.devices');
   visit = { day, last: now };
 }

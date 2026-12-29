@@ -6,8 +6,7 @@
   "observability": { "enabled": false },
   // The sites whose pages may send counts. Anyone may read the sums.
   "vars": { "SITES": "https://everyversemap.com" },
-  // Create it once: wrangler d1 create atlas-counts, then schema.sql, and put its id here.
-  "d1_databases": [{ "binding": "DB", "database_name": "atlas-counts", "database_id": "" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "atlas-counts", "database_id": "152f16ac-7aba-4956-806c-94533976a4e8" }],
   // One address may send 30 times a minute. Cloudflare keeps that tally, briefly; the Worker never does.
   "ratelimits": [{ "name": "LIMIT", "namespace_id": "4101", "simple": { "limit": 30, "period": 60 } }]
 }
