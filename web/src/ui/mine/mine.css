@@ -207,6 +207,69 @@
 .mine-dots i[data-on='true'] {
   background: var(--accent);
 }
+.mine-n {
+  margin-right: 0.35em;
+  font: 600 12px var(--font-ui);
+  color: var(--muted);
+}
+.mine-more {
+  margin-top: 8px;
+}
+.mine-bar {
+  height: 4px;
+  margin: 22px auto 18px;
+  max-width: 320px;
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--line);
+}
+.mine-bar i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+/* Choosing where a passage ends: the chapter, with the way on always in reach. */
+.mine-choose {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.mine-top {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 4px 0 10px;
+  background: var(--surface);
+}
+.mine-pick {
+  display: block;
+  width: calc(100% + 24px);
+  margin: 0 -12px;
+  padding: 8px 12px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 18px/1.55 var(--font-read);
+  text-align: left;
+  scroll-margin-top: 60px;
+}
+.mine-pick sup {
+  margin-right: 0.35em;
+  font: 600 12px var(--font-ui);
+  color: var(--muted);
+}
+.mine-pick:hover {
+  background: var(--surface-2);
+}
+.mine-pick[aria-pressed='true'] {
+  background: var(--accent-soft);
+}
+.mine-foot-go {
+  position: sticky;
+  bottom: 0;
+  padding: 12px 0 calc(8px + env(safe-area-inset-bottom, 0px));
+  background: var(--surface);
+}
 .mine-go {
   display: flex;
   flex-direction: column;
@@ -285,7 +348,7 @@
   margin: 0 0 10px;
 }
 @media (pointer: coarse) {
-  .mine-win :is(.btn, .mine-link, .mine-ref),
+  .mine-win :is(.btn, .mine-link, .mine-ref, .mine-pick),
   .mine-act :is(.btn, .mine-link),
   .mine-due .btn {
     min-height: 44px;
@@ -314,6 +377,9 @@
   }
   .mine-body {
     padding: 4px 20px calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+  .mine-choose {
+    padding-block: 0;
   }
 }
 /* The pencil's room in the header comes from the line about the links, not from the search box. */

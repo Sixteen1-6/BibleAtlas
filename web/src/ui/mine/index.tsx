@@ -6,11 +6,10 @@
 
 import './mine.css';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { type Atlas, label } from '../../data/atlas';
-import { dueToday, hasMine, highlight, highlights, idOf, keeps, learning, notes, putBack, removeHighlight, removeNote, removed, today, writeNote } from '../../data/mine';
+import { type Atlas, label, rangeLabel } from '../../data/atlas';
+import { coveredBy, dueToday, hasMine, highlight, highlights, idOf, keeps, learning, notes, partOf, putBack, removeHighlight, removeNote, removed, today, writeNote } from '../../data/mine';
 import * as S from '../../state';
-import { fromOsis } from '../../url';
-import { mineOpen, practice } from './state';
+import { type Passage, mineOpen, passageOf, practice } from './state';
 
 type View = typeof import('./View');
 let loading: Promise<View> | null = null;
@@ -79,8 +78,8 @@ export function DueLine({ a }: { a: Atlas }) {
       return null;
     }
   });
-  const vs = dueToday.value.map((id) => fromOsis(a, id)).filter((v): v is number => v !== null);
-  if (!vs.length || later === today.value) return null;
+  const ps = dueToday.value.map((id) => passageOf(a, id)).filter((p): p is Passage => p !== null);
+  if (!ps.length || later === today.value) return null;
   const notToday = () => {
     setLater(today.value);
     try {
@@ -91,8 +90,8 @@ export function DueLine({ a }: { a: Atlas }) {
   };
   return (
     <div class="mine-due" role="region" aria-label="Verses to practice today">
-      <span>{vs.length === 1 ? `${label(a, vs[0])} is ready to practice.` : `${vs.length} verses are ready to practice.`}</span>
-      <button type="button" class="btn" onClick={() => practice(vs)}>
+      <span>{ps.length === 1 ? `${rangeLabel(a, ps[0].v, ps[0].span)} is ready to practice.` : `${ps.length} ${ps.some((p) => p.span > 1) ? 'passages' : 'verses'} are ready to practice.`}</span>
+      <button type="button" class="btn" onClick={() => practice(ps)}>
         Practice
       </button>
       <button type="button" class="mine-x" onClick={notToday} aria-label="Not today" title="Not today">
@@ -234,6 +233,9 @@ export function MineRow({ a, v, omitted }: { a: Atlas; v: number; omitted: boole
   const name = label(a, v);
   const note = notes.value[id];
   const known = learning.value[id];
+  // A verse learned as part of a passage is practiced there, unless it is being learned by itself too.
+  const inside = known ? coveredBy(id) : partOf(id);
+  const passage = inside ? passageOf(a, inside) : null;
   const done = () => {
     setEditing(false);
     // The keyboard goes on from the button that opened the note.
@@ -254,8 +256,8 @@ export function MineRow({ a, v, omitted }: { a: Atlas; v: number; omitted: boole
       <Removed kind="note" id={id} />
       <div class="xt-chips">
         {!omitted && (
-          <button type="button" class="xt-chip" data-mine="memorize" onClick={() => practice([v])} aria-haspopup="dialog" title={known ? 'Say this verse by heart again' : 'Learn this verse by heart, a few words at a time'}>
-            {known ? 'Practice by heart' : 'Memorize'}
+          <button type="button" class="xt-chip" data-mine="memorize" onClick={() => practice([passage ?? { v, span: 1 }])} aria-haspopup="dialog" title={passage ? 'Say these verses by heart again' : known ? 'Say this verse by heart again' : 'Learn this verse by heart, a few words at a time'}>
+            {passage ? `Practice ${rangeLabel(a, passage.v, passage.span)}` : known ? 'Practice by heart' : 'Memorize'}
           </button>
         )}
         {!editing && (
