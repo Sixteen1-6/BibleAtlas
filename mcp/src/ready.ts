@@ -7,18 +7,9 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import type { Extra } from '../../web/src/data/search';
+import { type Ready, type Saved, readIndex } from './ready-read';
 
 const FILE = new URL('search-index.json', import.meta.url);
-
-interface Saved {
-  build: string;
-  words: string[];
-  /** How many verses each word has. */
-  counts: number[];
-  /** Every word's verses one after another, as 32-bit numbers in base64. */
-  verses: string;
-  apart: string[];
-}
 
 export async function saveIndex(build: string, x: Extra): Promise<void> {
   const all = Uint32Array.from([...x.index.values()].flatMap((l) => [...l]));
@@ -26,17 +17,10 @@ export async function saveIndex(build: string, x: Extra): Promise<void> {
   await writeFile(FILE, JSON.stringify(saved));
 }
 
-export async function savedIndex(build: string): Promise<Pick<Extra, 'index' | 'apart'> | null> {
-  let s: Saved;
+export async function savedIndex(build: string): Promise<Ready | null> {
   try {
-    s = JSON.parse(await readFile(FILE, 'utf8'));
+    return readIndex(await readFile(FILE, 'utf8'), build);
   } catch {
     return null;
   }
-  if (s.build !== build) return null;
-  const all = new Uint32Array(Uint8Array.from(Buffer.from(s.verses, 'base64')).buffer);
-  const index = new Map<string, Uint32Array>();
-  let at = 0;
-  s.words.forEach((w, i) => index.set(w, all.subarray(at, (at += s.counts[i]))));
-  return { index, apart: new Set(s.apart) };
 }
