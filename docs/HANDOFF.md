@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the all-verses-at-once PR (from claude/project-thread-0yrazj), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, 8a63d06 (#234, the hosted MCP),
+#   expect the merge of the memorizing-out-loud PR (from claude/project-thread-0yrazj), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, the merge of #235 (every verse of a
+#   passage at once), 8a63d06 (#234, the hosted MCP),
 #   12d8e26 (#233, memorizing several verses), 135353f (#232, Insights),
 #   d79a229 (#231, the iPhone app),
 #   46cfc97 (#230, three small mistakes), b07c92f (#229, no zoom on a double
@@ -116,6 +117,12 @@ Terms used throughout:
 
 ## 0. State on 2026-12-29
 
+**Memorizing out loud on the website (from `claude/project-thread-0yrazj`, after #235).** Shubhanshu, 2026-12-29: "isnt speaking on the wbeiste with reocridng", then "site listens and follows along": nobody's voice is recorded, kept or played back. Site code only, so the build id does not change.
+- **Hear it** (`read` in `web/src/ui/mine/aloud.ts`) reads the passage a phrase at a time in the device's own voice and waits while it is said back. **Say it** (`listen`) lights up each word as it is heard. With every word hidden, a pause of 4 seconds shows the next word, and saying it to the end asks "Did you have it?". It never grades. Both stop when the window closes or the page is hidden.
+- **Where a voice goes.** The browser turns speech into words. Where it can do that on the device (Firefox, and Chrome and Edge on a computer after one download) it is told to (`processLocally`). Elsewhere it may send the voice to its maker: Chrome on Android to Google, and Safari does not say. Shubhanshu picked "Yes, but ask each reader first": the window names who, and nothing is heard until the reader agrees (`atlas.listen` = "yes"). `MAY_SEND` in `aloud.ts` turns those browsers off. Firefox on Android cannot listen, so Say it is not shown there.
+- **The matching** (`heard.ts`, `phrases.ts`) is the iPhone app's `HeardWords.swift` and `Phrases.swift` in TypeScript. Keep the two alike. `Follower` takes a long passage 150 words at a time.
+- **Not tried with a real voice or on a real phone.** The checks used a stand-in voice and ear.
+
 **Several verses memorized as one (from `claude/project-thread-0yrazj`, after #232).** Shubhanshu, 2026-12-29: "is there a clean way to select multiple verses at once to practice ?", then "Yes think about the best way to do this and still make it look clean like now and user friendly and let's do this". Site code only, so the build id stays `17952d573959`. The iPhone app gets it later.
 - **Choosing.** The page is unchanged. The Memorize window has one more quiet line at its first step, "Add more verses". It shows the chapter; a tap on the last verse wanted takes everything up to it, and a tap above the first verse starts there. Verses in a row, within one chapter.
 - **Practicing.** All the verses are on the screen together, and words are hidden across all of them in the same five steps as one verse; the buttons stay at the foot while a long passage scrolls. Until 2026-12-29 14:45 UTC each verse was learned by itself first, with a Next between them; Shubhanshu: "when we selct mutiple verses shoudl they all show up at once wihtout us having to clik next". The passage comes back as one, on the same days as a verse, with every word hidden.
@@ -129,7 +136,7 @@ Terms used throughout:
 - **Everyone's.** `server/counts` is a Cloudflare Worker with a D1 database that only adds numbers up; its README says what it counts, what it never has and how to put it up. Shubhanshu picked "Yes, set it up and go live" on 2026-12-29: it is the Worker and database `atlas-counts` on their Cloudflare account, on the free plan, at `https://atlas-counts.sixteen1-6.workers.dev`, and `pages.yml` sets `VITE_COUNTS` to it. The site works the same if it is down or past its daily limit.
 - **Asking first.** With a counts server, a notice stays at the top of the text until it is answered, and nothing is counted before it shows. "Don't count me" and a switch in Insights stop it; Global Privacy Control and Do Not Track count as a no.
 - **The service worker sends a page's last counts** (`COUNTS` in `web/public/sw.js`). Sent by the page itself while a service worker is in charge, about half were lost when the page went away (11 of 24 arrived in a trial, against 24 of 24 this way).
-- **Every button is counted by its own name** (278 lines in `web/src/ui/insights/buttons.json`), beside the features, with averages for a visit taken from the totals. Shubhanshu, 2026-12-29: "I want to see every button being pressed in the app and what features everyone is using easily", and "global somehow and not tied to each user".
+- **Every button is counted by its own name** (284 lines in `web/src/ui/insights/buttons.json`), beside the features, with averages for a visit taken from the totals. Shubhanshu, 2026-12-29: "I want to see every button being pressed in the app and what features everyone is using easily", and "global somehow and not tied to each user".
 - **A new button, feature or panel needs a name**; see "When something is added to the app" in the server's README.
 - **The header** drops "Hebrew, Aramaic and Greek" between 1280 and 1599 px wide, so that the search box keeps its room beside one more button.
 
@@ -150,11 +157,11 @@ Terms used throughout:
 
 **Memorizing and verse notes (#227, merged as `e12df73`, after #226).** Shubhanshu, 2026-12-22: "i think memerozie sicurpeure is the coolest part we will add that to the todos . and okay we could do notes but foro btoh lets do website first". Under an open verse, at every level, there are now quiet buttons, Memorize and Add a note (and Highlight, below). Site code only, so the build id stays `8c9c5321edcd`. The iPhone app gets both later.
 - **Where it is.** `web/src/data/mine.ts` (what is kept, and the days), `web/src/ui/mine/` (`index.tsx` is on every visit; `View.tsx`, the windows, is fetched when one opens; `words.ts` cuts a verse into words).
-- **Memorize.** The verse is read in full, then about a fifth, half and four fifths of its words are hidden, then all. A tap on a blank shows its word. The reader says whether they had it; nothing listens and nothing is graded. It comes back the next day, 3 days later, 7 days later, then every 30; "Not yet" brings it back the next day. A line at the top of the text says when a verse is ready. The words are always the BSB's, since the NET and the ESV may not be kept. A psalm's title is never hidden, and a verse the BSB leaves out has no Memorize.
+- **Memorize.** The verse is read in full, then about a fifth, half and four fifths of its words are hidden, then all. A tap on a blank shows its word. The reader says whether they had it; nothing is graded. It comes back the next day, 3 days later, 7 days later, then every 30; "Not yet" brings it back the next day. A line at the top of the text says when a verse is ready. The words are always the BSB's, since the NET and the ESV may not be kept. A psalm's title is never hidden, and a verse the BSB leaves out has no Memorize.
 - **Notes.** Kept as they are typed. A pencil marks a verse that has one, and Delete can be undone.
 - **What is kept, and where.** Only in the reader's browser: `atlas.learning` and `atlas.notes` in localStorage, by verse name ("John.3.16"), never the verse's words. No accounts and nothing sent. "Your verses and notes" (a pencil in the header, or in the "..." menu) appears once something is kept, lists it all, and saves a plain text copy. There is no way yet to load a copy back in or to move notes to another device.
 - **Highlights (a PR of their own, after it).** Shubhanshu, 2026-12-22: "also for the notes does it let peopel highglight is whatever color etc?" A third button, Highlight, offers six colors and "Any color", the browser's own color picker. The whole verse is tinted, never part of it, and the color is laid on thinly (`.mine-lit` in `mine.css`) so the words stay easy to read in light and dark whatever is picked. Kept in `atlas.highlights` in the same way, and listed and saved with the rest.
-- **Not built:** highlighting part of a verse, reminders outside the page, and listening to the reader.
+- **Not built:** highlighting part of a verse, and reminders outside the page.
 
 **The phone version is laid out like the iPhone app (from `claude/project-thread-gc6ge9`, after #224).** Shubhanshu, 2026-12-22: "could the mobile version of th website be done like the app?" On a screen 900 pixels wide or narrower the site now shows one thing at a time over a bar at the foot. The wide layout is unchanged. Site code only, so the build id stays the one #224 made.
 - **Where it is.** `web/src/ui/phone/`: `Phone.tsx` (the layout), `Bar.tsx`, `Read.tsx`, `LinksMap.tsx`, `Cards.tsx` (the writers' cards), `state.ts` and `phone.css`. `App.tsx` draws `Phone` in place of its wide layout when `S.phone` is true, and hands it the same controls and panels, so a new tab, setting or extra shows in both without more work.
