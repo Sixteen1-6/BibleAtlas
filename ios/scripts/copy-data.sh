@@ -10,6 +10,9 @@ if [ ! -f "$from/meta.json" ]; then
 fi
 mkdir -p "$to/text" "$to/search"
 for f in meta.json atlas.bin lemmas.json words.json themes.json bsb.txt eras.json tours.json; do rsync -t "$from/$f" "$to/$f"; done
+# What Insights calls each feature and button, as the site does.
+/usr/bin/jq -cn --slurpfile f "$SRCROOT/../web/src/data/features.json" --slurpfile k "$SRCROOT/../web/src/ui/insights/buttons.json" \
+  '{features: $f[0], buttons: ($k[0] | map({key: .[0], value: .[1]}) | from_entries)}' > "$to/insights.json"
 # Whole books only: the one-chapter files beside them are for the site.
 rsync -rt --delete --delete-excluded --include='/*.json' --exclude='*' "$from/text/" "$to/text/"
 rsync -rt --delete --include='kjv.txt' --include='asv.txt' --exclude='*' "$from/search/" "$to/search/"

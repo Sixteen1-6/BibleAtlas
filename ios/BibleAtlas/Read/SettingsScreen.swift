@@ -39,12 +39,22 @@ struct SettingsScreen: View {
                 } header: { head("How deep to go") }
                 .listRowBackground(Color("Surface"))
                 Section {
+                    NavigationLink { InsightsPage() } label: {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Insights").foregroundStyle(Color("Ink"))
+                            Text("Your time here, and what is opened most").font(.footnote).foregroundStyle(Color("Muted"))
+                        }
+                        .frame(minHeight: 44)
+                    }
+                }
+                .listRowBackground(Color("Surface"))
+                Section {
                     line("hand.tap", "Tap a verse, and the bar below is about that verse: its links, its places and more. Tap it again to let it go.")
                     line("highlighter", "This key beside a tapped verse highlights it, takes your own note, or helps you learn it by heart. The “...” menu lists them.")
                     line("arrow.left.and.right", "Swipe left or right to turn the chapter. Tap the chapter’s name to go anywhere.")
                     line("magnifyingglass", "Type a word, a reference or a question into search. A question is answered in the Bible’s own words.")
                     line("list.number", "Links are ranked by the votes of readers at OpenBible.info, and the strongest are lit first.")
-                    line("wifi.slash", "All of this works with no connection. Only the pages of the website need one.")
+                    line("wifi.slash", "All of this works with no connection. Only the website’s pages, and everyone’s totals in Insights, need one.")
                 } header: { head("How it works") }
                 .listRowBackground(Color("Surface"))
                 Section {

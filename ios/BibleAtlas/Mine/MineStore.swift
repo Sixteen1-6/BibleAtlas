@@ -272,7 +272,7 @@ enum MineDays {
         return { $0 <= today || $0 > last }
     }
 
-    private static func date(_ day: String) -> Date? {
+    static func date(_ day: String) -> Date? {
         let p = day.split(separator: "-").compactMap { Int($0) }
         guard p.count == 3 else { return nil }
         // At noon, so that no change of the clocks moves it to another day.

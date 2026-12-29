@@ -91,6 +91,16 @@ struct GuideStage: View {
                         highlights: ["John.3.16": .init(color: MineColors.ready[0].color, at: at), "Ps.23.1": .init(color: MineColors.ready[4].color, at: at)])
     }
 
+    /// And what they may have opened.
+    static var tally: Tally {
+        let minutes = [12, 0, 25, 8, 31, 0, 0, 14, 22, 9, 40, 18, 0, 6, 27, 33, 11, 0, 19, 24, 7, 45, 16, 29, 0, 21, 38, 13, 26]
+        var t = Tally(since: MineDays.name(.now, ahead: -minutes.count))
+        for (i, m) in minutes.enumerated() where m > 0 { t.days[MineDays.name(.now, ahead: i - minutes.count)] = .init(secs: m * 60, visits: 1) }
+        t.n = ["s.secs": minutes.reduce(0, +) * 60, "s.visits": 31, "v.John.3.16": 14, "v.Ps.23.1": 11, "v.Isa.53.5": 9, "c.John.3": 9, "c.Ps.23": 8, "c.Isa.53": 7,
+               "t.Isa.53": 7300, "t.John.3": 6100, "t.Ps.23": 3900]
+        return t
+    }
+
     /// An app of its own at the scene's place. It keeps nothing.
     @MainActor static func model(_ s: GuideScene, _ atlas: Atlas) -> AppModel {
         let name = "guide.picture"
@@ -152,6 +162,7 @@ struct GuideStage: View {
             case .ownNote: if let v = app.focus { NavigationStack { OwnNotePage(verse: v) } }
             case .practice: if let v = app.focus { NavigationStack { PracticePage(verses: [v]) } }
             case .mine: MineList()
+            case .insights: NavigationStack { InsightsPage(insights: Insights(picture: GuideStage.tally)) }
             case .picture: if let v = app.focus { ShareSheet(verse: v) }
             }
         }

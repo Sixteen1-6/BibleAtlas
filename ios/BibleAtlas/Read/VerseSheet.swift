@@ -79,6 +79,7 @@ struct StepStack<Start: View>: View {
     let verse: Int
     @Binding var way: Way
     @ViewBuilder let start: Start
+    @Environment(AppModel.self) private var app
 
     var body: some View {
         GeometryReader { g in
@@ -97,6 +98,7 @@ struct StepStack<Start: View>: View {
                     }
             }
         }
+        .onChange(of: way.path) { app.followed($0, $1) }
     }
 }
 

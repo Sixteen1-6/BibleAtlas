@@ -40,6 +40,7 @@ struct RootView: View {
         .background(Color("Page").ignoresSafeArea())
         .background { StatusBar(isLight: !app.around.isPicture && app.sheet == nil && (app.around.screen.map { $0 != .guide } ?? (app.focus != nil && app.tab == .links))) }
         .aroundScreens()
+        .countedForInsights()
         .accessibilityAction(.escape) { if covered { app.tab = .read } else { app.closeVerse() } }
         .task(id: Asked(verse: app.focus, depth: app.depth, names: app.asked, isOpen: Commentary.shared.isOpen)) { await fill() }
         .onChange(of: phase) {

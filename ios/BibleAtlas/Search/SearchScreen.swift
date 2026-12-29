@@ -78,6 +78,7 @@ struct SearchScreen: View {
                 }
         }
         .onChange(of: way, initial: true) { note() }
+        .onChange(of: way.path) { app.followed($0, $1) }
         .onChange(of: answered) { note() }
         .onChange(of: asks) { note() }
         .presentationDetents([.large])

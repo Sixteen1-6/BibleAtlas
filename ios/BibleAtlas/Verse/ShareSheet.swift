@@ -5,10 +5,14 @@ import SwiftUI
 
 struct ShareKey: View {
     let verse: Int
+    @Environment(AppModel.self) private var app
     @State private var isOpen = false
 
     var body: some View {
-        Button { isOpen = true } label: {
+        Button {
+            isOpen = true
+            app.used("share")
+        } label: {
             Image(systemName: "square.and.arrow.up").font(.title3).frame(width: 48, height: 48).contentShape(Rectangle())
         }
         .accessibilityLabel("Share")
