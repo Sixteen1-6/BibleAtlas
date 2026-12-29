@@ -74,6 +74,9 @@ if (KILL) {
     if (msg.type === 'SKIP_WAITING') self.skipWaiting();
     else if (msg.type === 'STOP') stopped = true;
     else if (msg.type === 'WARM' && Array.isArray(msg.urls)) event.waitUntil(warm(msg.urls));
+    // The last counts of a page that is being left (src/data/insights.ts). Sent from the page itself, about half
+    // of them are lost on their way through this worker once the page is gone.
+    else if (msg.type === 'COUNTS') event.waitUntil(fetch(msg.url, { ...msg.how, body: msg.body }).catch(() => {}));
   });
   self.addEventListener('fetch', onFetch);
 }

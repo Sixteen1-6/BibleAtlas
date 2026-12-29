@@ -12,51 +12,19 @@
 // then on the whole comes back as one.
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
-import type { ComponentChildren } from 'preact';
 import { type Atlas, label, locate, rangeLabel } from '../../data/atlas';
 import { coveredBy, highlights, idOfRange, knownFrom, learning, notes, reached, removeHighlight, removeLearning, removeNote, removed, said, startLearning, today, whenDue } from '../../data/mine';
 import { type ChapterText, loadChapter } from '../../data/text';
 import * as S from '../../state';
 import { fromOsis } from '../../url';
 import { NOT_LOADED } from '../common';
+import { Window } from '../Window';
 import { closeExtra, openPanel } from '../extras/open';
 import { Removed, WhereKept } from './index';
 import { type Open, type Passage, mineOpen, passageOf, practice } from './state';
 import { PASSAGE_ROUNDS, cut, hidingOrder, rounds } from './words';
 
 const close = () => (mineOpen.value = null);
-
-function Window({ title, children }: { title: string; children: ComponentChildren }) {
-  const box = useRef<HTMLDialogElement>(null);
-  useLayoutEffect(() => {
-    const d = box.current!;
-    const from = document.activeElement as HTMLElement | null;
-    d.showModal();
-    return () => {
-      d.close();
-      if (from?.isConnected) from.focus({ preventScroll: true });
-    };
-  }, []);
-  return (
-    <dialog
-      ref={box}
-      class="mine-win"
-      aria-labelledby="mine-h"
-      onCancel={(e) => (e.preventDefault(), close())}
-      onClick={(e) => e.target === box.current && close()}
-      // The page's own keys (J, K, /) rest while a window is open.
-      onKeyDown={(e) => e.stopPropagation()}
-    >
-      <div class="mine-head">
-        <h2 id="mine-h">{title}</h2>
-        <button type="button" class="mine-x" onClick={close} aria-label="Close">
-          ×
-        </button>
-      </div>
-      {children}
-    </dialog>
-  );
-}
 
 /** Choosing where a passage ends: the chapter itself, and a tap on the last verse
  *  wanted. A tap above the first verse starts there instead. */
@@ -467,7 +435,7 @@ export function Mine({ a }: { a: Atlas }) {
   const o = mineOpen.value;
   if (!o) return null;
   return (
-    <Window title={o.page === 'list' ? 'Your verses and notes' : rangeLabel(a, o.now.v, o.now.span)}>
+    <Window close={close} title={o.page === 'list' ? 'Your verses and notes' : rangeLabel(a, o.now.v, o.now.span)}>
       {o.page === 'list' ? <List a={a} /> : <Practice key={`${o.now.v}+${o.now.span}`} a={a} open={o} />}
     </Window>
   );

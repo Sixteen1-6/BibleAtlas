@@ -43,6 +43,7 @@ mcp:
 test:
 	cargo test --workspace
 	cd web && npm run typecheck
+	node --test server/counts/counts.test.mjs
 
 clean:
 	rm -rf target web/dist mcp/dist web/public/data web/src/engine/atlas.wasm
