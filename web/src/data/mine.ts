@@ -6,7 +6,7 @@
 // stored and a rebuilt data file changes nothing.
 //
 // atlas.learning: { "John.3.16": { "step": 2, "due": "2026-12-25" },
-//                   "Ps.23.1-Ps.23.6": { "step": 0, "due": "2026-12-29", "at": 3 } }
+//                   "Ps.23.1-Ps.23.6": { "step": 0, "due": "2026-12-29" } }
 // atlas.notes:    { "John.3.16": { "text": "...", "at": "2026-12-22T21:04:05.000Z" } }
 // atlas.highlights: { "John.3.16": { "color": "#ffd34d", "at": "2026-12-22T21:04:05.000Z" } }
 
@@ -18,8 +18,6 @@ export interface Learning {
   step: number;
   /** The day it comes back, in the reader's own time zone: "2026-12-25". */
   due: string;
-  /** Several verses being learned as one: how many of them are done, until the whole has been said. */
-  at?: number;
 }
 
 export interface Note {
@@ -138,18 +136,6 @@ export function coveredBy(id: string): string | undefined {
   return p && learning.value[p].step > 0 ? p : undefined;
 }
 
-/** How many verses from the start of a passage the reader already has, from
- *  the passage itself or from a shorter one that starts at the same verse. */
-export function knownFrom(id: string): number {
-  const { from } = reach(id);
-  let n = learning.peek()[id]?.at ?? 0;
-  for (const [x, l] of Object.entries(learning.peek())) {
-    const r = reach(x);
-    if (within(x, id) && r.from === from) n = Math.max(n, l.step > 0 ? r.to - r.from + 1 : (l.at ?? 0));
-  }
-  return n;
-}
-
 // ------------------------------------------------------------ days
 
 function dayOf(d: Date): string {
@@ -195,12 +181,6 @@ export function startLearning(id: string): void {
   if (!learning.peek()[id]) learningKept.set(id, { step: 0, due: daysAhead(0) });
 }
 
-/** The first `at` verses of a passage are learned, so practice goes on from there next time. */
-export function reached(id: string, at: number): void {
-  const was = learning.peek()[id];
-  if (was && was.step === 0 && at > (was.at ?? 0)) learningKept.set(id, { ...was, at });
-}
-
 /** The reader has said the verse, by heart or not quite. Returns the day it comes back. */
 export function said(id: string, byHeart: boolean): string {
   const was = learning.peek()[id] ?? { step: 0, due: daysAhead(0) };
@@ -208,7 +188,7 @@ export function said(id: string, byHeart: boolean): string {
   if (byHeart && was.due > daysAhead(0)) return was.due;
   const step = byHeart ? was.step + 1 : Math.min(was.step, 1);
   const due = daysAhead(byHeart ? DAYS[Math.min(was.step, DAYS.length - 1)] : 1);
-  learningKept.set(id, step === 0 && was.at ? { step, due, at: was.at } : { step, due });
+  learningKept.set(id, { step, due });
   return due;
 }
 

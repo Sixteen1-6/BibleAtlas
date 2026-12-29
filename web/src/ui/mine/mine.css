@@ -196,7 +196,7 @@
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin: 18px 0 14px;
+  margin: 6px 0 14px;
 }
 .mine-dots i {
   width: 8px;
@@ -214,19 +214,6 @@
 }
 .mine-more {
   margin-top: 8px;
-}
-.mine-bar {
-  height: 4px;
-  margin: 22px auto 18px;
-  max-width: 320px;
-  border-radius: 2px;
-  overflow: hidden;
-  background: var(--line);
-}
-.mine-bar i {
-  display: block;
-  height: 100%;
-  background: var(--accent);
 }
 /* Choosing where a passage ends: the chapter, with the way on always in reach. */
 .mine-choose {
@@ -269,6 +256,11 @@
   bottom: 0;
   padding: 12px 0 calc(8px + env(safe-area-inset-bottom, 0px));
   background: var(--surface);
+  /* Words that go on behind it fade out rather than being cut. */
+  box-shadow: 0 -8px 10px var(--surface);
+}
+.mine-body:has(> .mine-foot-go) {
+  padding-bottom: 0;
 }
 .mine-go {
   display: flex;
@@ -378,8 +370,11 @@
   .mine-body {
     padding: 4px 20px calc(20px + env(safe-area-inset-bottom, 0px));
   }
+  .mine-body:has(> .mine-foot-go) {
+    padding-bottom: 0;
+  }
   .mine-choose {
-    padding-block: 0;
+    padding-top: 0;
   }
 }
 /* The pencil's room in the header comes from the line about the links, not from the search box. */
