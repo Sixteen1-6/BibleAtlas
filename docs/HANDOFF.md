@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-29 at 12:30 UTC, against `main` at `d79a229` (the merge of #231, the iPhone app). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-29 at 13:00 UTC, against `main` at `135353f` (the merge of #232, Insights). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the Insights PR (from claude/project-thread-b810iz), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, d79a229 (#231, the iPhone app),
+#   expect the merge of the several-verses PR (from claude/project-thread-0yrazj), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, 135353f (#232, Insights),
+#   d79a229 (#231, the iPhone app),
 #   46cfc97 (#230, three small mistakes), b07c92f (#229, no zoom on a double
 #   click), 82bc087 (#228, highlights), e12df73 (#227,
 #   memorizing and notes), 946c328 (#226, the phone layout), 49e9ce7 (#224, the sky page's panels and
@@ -114,13 +115,20 @@ Terms used throughout:
 
 ## 0. State on 2026-12-29
 
+**Several verses memorized as one (from `claude/project-thread-0yrazj`, after #232).** Shubhanshu, 2026-12-29: "is there a clean way to select multiple verses at once to practice ?", then "Yes think about the best way to do this and still make it look clean like now and user friendly and let's do this". Site code only, so the build id stays `17952d573959`. The iPhone app gets it later.
+- **Choosing.** The page is unchanged. The Memorize window has one more quiet line at its first step, "Add more verses". It shows the chapter; a tap on the last verse wanted takes everything up to it, and a tap above the first verse starts there. Verses in a row, within one chapter.
+- **Practicing.** Each verse is learned by itself (read, half its words hidden, all hidden) and then said with those before it, until the whole is said. A passage left half way goes on from there. After that the whole comes back as one, on the same days as a verse, with every word hidden.
+- **What is kept.** `atlas.learning` in localStorage, under a range name ("Ps.23.1-Ps.23.6"), with `at` for how many verses are done until the whole has been said. Single verses keep their names and days, and nothing already kept is changed.
+- **A verse inside a passage that has been said in full** no longer comes back separately ("Part of Psalm 23:1-6" in the list); it does again if the passage is removed (`coveredBy` in `mine.ts`). A passage that starts where a known one does goes on after the known verses (`knownFrom`).
+- **Insights counts its buttons** by name like every other (`buttons.json`).
+
 **Insights: a reader's own history, and public counts (from `claude/project-thread-b810iz`, after #231).** Shubhanshu, 2026-12-28, asked for "compelte tracking on the app and website of how mcuh tiem peoeple are spending on it , what verses pages they are clikgin on what buttons tehy clik on most", all of it public, with people able to see their own details and no account; on 2026-12-29: "lets do the public webpage tracking". The website comes first and the iPhone app later. Site code only, so the build id stays the one the last data change made.
 - **Decided by him.** Small counts are shown, not hidden. What people ask or search is never saved, only how often each feature is used. A person's own history is kept on their device and shown among the settings.
 - **Yours.** `web/src/data/insights.ts` keeps time, verses, chapters, themes, words and features used in localStorage (`atlas.insights`), never sent. The Insights button is in the header (the "..." menu below 1280 px); the window is `web/src/ui/insights/View.tsx`, fetched when it opens. A reader can erase it or turn it off.
 - **Everyone's.** `server/counts` is a Cloudflare Worker with a D1 database that only adds numbers up; its README says what it counts, what it never has and how to put it up. Shubhanshu picked "Yes, set it up and go live" on 2026-12-29: it is the Worker and database `atlas-counts` on their Cloudflare account, on the free plan, at `https://atlas-counts.sixteen1-6.workers.dev`, and `pages.yml` sets `VITE_COUNTS` to it. The site works the same if it is down or past its daily limit.
 - **Asking first.** With a counts server, a notice stays at the top of the text until it is answered, and nothing is counted before it shows. "Don't count me" and a switch in Insights stop it; Global Privacy Control and Do Not Track count as a no.
 - **The service worker sends a page's last counts** (`COUNTS` in `web/public/sw.js`). Sent by the page itself while a service worker is in charge, about half were lost when the page went away (11 of 24 arrived in a trial, against 24 of 24 this way).
-- **Every button is counted by its own name** (274 lines in `web/src/ui/insights/buttons.json`), beside the features, with averages for a visit taken from the totals. Shubhanshu, 2026-12-29: "I want to see every button being pressed in the app and what features everyone is using easily", and "global somehow and not tied to each user".
+- **Every button is counted by its own name** (278 lines in `web/src/ui/insights/buttons.json`), beside the features, with averages for a visit taken from the totals. Shubhanshu, 2026-12-29: "I want to see every button being pressed in the app and what features everyone is using easily", and "global somehow and not tied to each user".
 - **A new button, feature or panel needs a name**; see "When something is added to the app" in the server's README.
 - **The header** drops "Hebrew, Aramaic and Greek" between 1280 and 1599 px wide, so that the search box keeps its room beside one more button.
 
@@ -145,7 +153,7 @@ Terms used throughout:
 - **Notes.** Kept as they are typed. A pencil marks a verse that has one, and Delete can be undone.
 - **What is kept, and where.** Only in the reader's browser: `atlas.learning` and `atlas.notes` in localStorage, by verse name ("John.3.16"), never the verse's words. No accounts and nothing sent. "Your verses and notes" (a pencil in the header, or in the "..." menu) appears once something is kept, lists it all, and saves a plain text copy. There is no way yet to load a copy back in or to move notes to another device.
 - **Highlights (a PR of their own, after it).** Shubhanshu, 2026-12-22: "also for the notes does it let peopel highglight is whatever color etc?" A third button, Highlight, offers six colors and "Any color", the browser's own color picker. The whole verse is tinted, never part of it, and the color is laid on thinly (`.mine-lit` in `mine.css`) so the words stay easy to read in light and dark whatever is picked. Kept in `atlas.highlights` in the same way, and listed and saved with the rest.
-- **Not built:** highlighting part of a verse, reminders outside the page, listening to the reader, and several verses learned as one passage.
+- **Not built:** highlighting part of a verse, reminders outside the page, and listening to the reader.
 
 **The phone version is laid out like the iPhone app (from `claude/project-thread-gc6ge9`, after #224).** Shubhanshu, 2026-12-22: "could the mobile version of th website be done like the app?" On a screen 900 pixels wide or narrower the site now shows one thing at a time over a bar at the foot. The wide layout is unchanged. Site code only, so the build id stays the one #224 made.
 - **Where it is.** `web/src/ui/phone/`: `Phone.tsx` (the layout), `Bar.tsx`, `Read.tsx`, `LinksMap.tsx`, `Cards.tsx` (the writers' cards), `state.ts` and `phone.css`. `App.tsx` draws `Phone` in place of its wide layout when `S.phone` is true, and hands it the same controls and panels, so a new tab, setting or extra shows in both without more work.

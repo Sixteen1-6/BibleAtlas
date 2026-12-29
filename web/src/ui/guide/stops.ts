@@ -150,7 +150,7 @@ export function buildParts(): Part[] {
         {
           id: 'memorize',
           title: 'Learn a verse by heart',
-          body: `${tap} Memorize under an open verse and read it out loud. A few words are hidden, then more, until you can say it all. The verse comes back the next day, a few days later, a week later, then once a month.`,
+          body: `${tap} Memorize under an open verse and read it out loud. A few words are hidden, then more, until you can say it all. For several verses as one, ${tap.toLowerCase()} Add more verses, then the last one you want. It all comes back the next day, a few days later, a week later, then once a month.`,
           scene: { verse: 'John.3.16' },
           light: ['.reader [data-mine="memorize"]', '.reader .verse.sel'],
         },
