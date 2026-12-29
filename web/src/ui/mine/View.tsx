@@ -7,13 +7,12 @@
 // and that decides the day it comes back (data/mine.ts). The words are always
 // the BSB's, whichever translation is open: the NET and the ESV may not be kept.
 //
-// Several verses in a row can be learned as one. Each is learned by itself and
-// then said together with those before it, until the whole can be said; from
-// then on the whole comes back as one.
+// Several verses in a row can be learned as one. They are all on the screen
+// together, words are hidden across all of them, and they come back as one.
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { type Atlas, label, locate, rangeLabel } from '../../data/atlas';
-import { coveredBy, highlights, idOfRange, knownFrom, learning, notes, reached, removeHighlight, removeLearning, removeNote, removed, said, startLearning, today, whenDue } from '../../data/mine';
+import { coveredBy, highlights, idOfRange, learning, notes, removeHighlight, removeLearning, removeNote, removed, said, startLearning, today, whenDue } from '../../data/mine';
 import { type ChapterText, loadChapter } from '../../data/text';
 import * as S from '../../state';
 import { fromOsis } from '../../url';
@@ -22,7 +21,7 @@ import { Window } from '../Window';
 import { closeExtra, openPanel } from '../extras/open';
 import { Removed, WhereKept } from './index';
 import { type Open, type Passage, mineOpen, passageOf, practice } from './state';
-import { PASSAGE_ROUNDS, cut, hidingOrder, rounds } from './words';
+import { SHARES, cut, hidingOrder, rounds } from './words';
 
 const close = () => (mineOpen.value = null);
 
@@ -69,32 +68,15 @@ function Choose({ a, text, now, done, cancel }: { a: Atlas; text: ChapterText; n
   );
 }
 
-/** One stretch of a passage to say: a verse by itself, or all of them up to it. */
-interface Stage {
-  from: number;
-  to: number;
-}
-
-/** Each verse by itself, and after each the passage so far; the last of these is the whole. */
-function stagesOf(verses: number): Stage[] {
-  const all: Stage[] = [];
-  for (let k = 0; k < verses; k++) {
-    all.push({ from: k, to: k });
-    if (k > 0) all.push({ from: 0, to: k });
-  }
-  return all;
-}
-
 function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice' }> }) {
   const { now: passage, next, fromList } = open;
   const id = idOfRange(a, passage.v, passage.span);
   const at = locate(a, passage.v);
   const [text, setText] = useState<ChapterText | 'failed' | null>(null);
-  // What has come back starts as a whole, with every word hidden.
-  const [review] = useState(() => (learning.peek()[id]?.step ?? 0) > 0);
-  const [known] = useState(() => (passage.span > 1 ? knownFrom(id) : 0));
-  /** Which stage, and which round of it; null until the reader has moved on from where it opened. */
-  const [place, setPlace] = useState<{ stage: number; round: number } | null>(null);
+  // What has come back starts with every word hidden.
+  const [round, setRound] = useState(() => ((learning.peek()[id]?.step ?? 0) > 0 ? Infinity : 0));
+  /** Nothing pressed yet, so the verses may still be chosen. */
+  const [fresh, setFresh] = useState(true);
   const [peeked, setPeeked] = useState<ReadonlySet<string>>(new Set());
   const [checking, setChecking] = useState(false);
   const [back, setBack] = useState<{ day: string; had: boolean } | null>(null);
@@ -113,9 +95,9 @@ function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice
     };
   }, []);
   // The next thing to press keeps the focus as the buttons change.
-  useEffect(() => main.current?.focus({ preventScroll: true }), [text, checking, back, place, choosing]);
-  // Every new stretch is read from its top.
-  useEffect(() => body.current?.scrollTo(0, 0), [place?.stage, checking, back]);
+  useEffect(() => main.current?.focus({ preventScroll: true }), [text, checking, back, choosing]);
+  // Each round is said from the top.
+  useEffect(() => body.current?.scrollTo(0, 0), [round, checking, back]);
 
   const verses = useMemo(
     () =>
@@ -141,36 +123,16 @@ function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice
       />
     );
 
-  const one = verses.length === 1;
-  const stages = stagesOf(verses.length);
-  const end = stages.length - 1;
-  /** How many words of each verse every round of a stage hides. */
-  const roundsOf = (s: number): number[][] => {
-    const part = verses.slice(stages[s].from, stages[s].to + 1);
-    return one ? rounds(part[0].words).map((n) => [n]) : PASSAGE_ROUNDS.map((share) => part.map((x) => Math.ceil(x.words * share)));
-  };
-  // Verses that belong together are said from memory at once; a new one is read first.
-  const opening = (s: number) => ({ stage: s, round: stages[s].from === stages[s].to ? 0 : roundsOf(s).length - 1 });
-  // Kept places count the passage's verses, some of which the BSB may leave out.
-  const learned = verses.filter((x) => x.n < at.verse + known).length;
-  const begin = review ? { stage: end, round: roundsOf(end).length - 1 } : opening(learned >= verses.length ? end : stages.findIndex((s) => s.from === learned && s.to === learned));
-  const { stage, round } = place ?? begin;
-  const { from, to } = stages[stage];
-  const part = verses.slice(from, to + 1);
-  const steps = roundsOf(stage);
+  /** How many words of each verse every round hides. */
+  const steps = verses.length === 1 ? rounds(verses[0].words).map((n) => [n]) : SHARES.map((share) => verses.map((x) => Math.ceil(x.words * share)));
   const last = steps.length - 1;
-  const alone = from === to;
-
-  const move = (p: { stage: number; round: number }) => {
+  const now = Math.min(round, last);
+  const to = (n: number) => {
     // The first blanks are where learning begins, so just looking keeps nothing.
-    if (p.round > 0 || p.stage > stage) startLearning(id);
-    setPlace(p);
+    if (n > 0) startLearning(id);
+    setFresh(false);
+    setRound(n);
     setPeeked(new Set());
-  };
-  const onward = () => {
-    move(opening(stage + 1));
-    // The verse is learned once it has been joined to those before it.
-    if (!one && (from === 0 || !alone)) reached(id, verses[to].n - at.verse + 1);
   };
   const peek = (w: string) => {
     const s = new Set(peeked);
@@ -179,26 +141,23 @@ function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice
   };
   const finish = (had: boolean) => {
     startLearning(id);
-    if (!one) reached(id, passage.span);
     setBack({ day: said(id, had), had });
   };
   const again = () => {
     setBack(null);
     setChecking(false);
-    move({ stage: end, round: 0 });
+    to(0);
   };
 
-  const upTo = (k: number) => `verses ${verses[0].n} ${k === 1 ? 'and' : 'to'} ${verses[k].n}`;
-  const which = one ? '' : alone ? `Verse ${verses[to].n}. ` : '';
   const say = back
     ? `${back.had ? 'Well done.' : 'That is all right. It takes time.'} It comes back ${whenDue(back.day)}.`
     : checking
       ? 'Did you have it?'
-      : round === 0
-        ? `${!place && learned > 0 && alone ? `You have ${learned === 1 ? `verse ${verses[0].n}` : upTo(learned - 1)} already. ` : ''}${which}Read it out loud, once or twice.`
-        : round < last
-          ? `${which}Say it out loud. ${S.TAP} a blank to see the word.`
-          : `${stage === end ? 'Now all of it' : alone ? `Now all of verse ${verses[to].n}` : `Now ${upTo(to)} together`}, out loud. ${S.TAP} a blank if you are stuck.`;
+      : now === 0
+        ? 'Read it out loud, once or twice.'
+        : now === last
+          ? `Now all of it, out loud. ${S.TAP} a blank if you are stuck.`
+          : `Say it out loud. ${S.TAP} a blank to see the word.`;
 
   return (
     <div class="mine-body" ref={body}>
@@ -206,11 +165,11 @@ function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice
         {say}
       </p>
       <blockquote class="mine-verse">
-        {part.map((x, k) => {
-          const hidden = new Set(checking || back ? [] : x.order.slice(0, steps[round][k]));
+        {verses.map((x, k) => {
+          const hidden = new Set(checking || back ? [] : x.order.slice(0, steps[now][k]));
           return x.lines.map((l, i) => (
             <span key={`${x.n}.${i}`} class={`mine-line${l.indent ? ' mine-in' : ''}${l.title ? ' mine-title' : ''}`}>
-              {!one && !l.title && !x.lines.slice(0, i).some((y) => !y.title) && <sup class="mine-n">{x.n}</sup>}
+              {verses.length > 1 && !l.title && !x.lines.slice(0, i).some((y) => !y.title) && <sup class="mine-n">{x.n}</sup>}
               {l.pieces.map((p, j) => {
                 const w = `${x.n}.${p.word}`;
                 return !hidden.has(p.word) ? (
@@ -226,77 +185,61 @@ function Practice({ a, open }: { a: Atlas; open: Extract<Open, { page: 'practice
         })}
       </blockquote>
       <p class="mine-credit">Berean Standard Bible</p>
-      {!place && !checking && !back && !next.length && (
+      {fresh && !checking && !back && !next.length && (
         <button type="button" class="mine-link mine-more" onClick={() => setChoosing(true)}>
           {passage.span > 1 ? 'Change the verses' : 'Add more verses'}
         </button>
       )}
-      {one ? (
-        <div class="mine-dots" role="img" aria-label={`Step ${round + 1} of ${steps.length}`}>
+      <div class="mine-foot-go">
+        <div class="mine-dots" role="img" aria-label={`Step ${now + 1} of ${steps.length}`}>
           {steps.map((_, i) => (
-            <i key={i} data-on={i <= round} />
+            <i key={i} data-on={i <= now} />
           ))}
         </div>
-      ) : (
-        <div class="mine-bar" role="img" aria-label={alone ? `Verse ${to + 1} of ${verses.length}` : `The first ${to + 1} of ${verses.length} verses together`}>
-          <i style={{ width: `${back ? 100 : ((stage + (round + 1) / steps.length) / stages.length) * 100}%` }} />
-        </div>
-      )}
-      <div class="mine-go">
-        {back ? (
-          <>
-            {next.length > 0 ? (
-              <button ref={main} type="button" class="mine-main" onClick={() => practice(next, fromList)}>
-                Next: {rangeLabel(a, next[0].v, next[0].span)}
-              </button>
-            ) : (
-              <button ref={main} type="button" class="mine-main" onClick={fromList ? () => (mineOpen.value = { page: 'list' }) : close}>
-                Done
-              </button>
-            )}
-            <button type="button" class="mine-second" onClick={again}>
-              Practice again
-            </button>
-          </>
-        ) : checking ? (
-          <>
-            <button ref={main} type="button" class="mine-main" onClick={() => finish(true)}>
-              I had it
-            </button>
-            <button type="button" class="mine-second" onClick={() => finish(false)}>
-              Not yet
-            </button>
-          </>
-        ) : (
-          <>
-            {round < last ? (
-              <button ref={main} type="button" class="mine-main" onClick={() => move({ stage, round: round + 1 })}>
-                {round === last - 1 ? 'Hide them all' : round > 0 ? 'Hide more words' : one ? 'Hide a few words' : 'Hide half the words'}
-              </button>
-            ) : stage === end ? (
-              <button ref={main} type="button" class="mine-main" onClick={() => setChecking(true)}>
-                Check it
-              </button>
-            ) : (
-              <button ref={main} type="button" class="mine-main" onClick={onward}>
-                {alone && to > 0 ? `Say ${upTo(to)} together` : `Next: verse ${verses[to + 1].n}`}
-              </button>
-            )}
-            {round > 0 ? (
-              <button type="button" class="mine-second" onClick={() => move({ stage, round: round - 1 })}>
-                Show more words
-              </button>
-            ) : (
-              place &&
-              alone &&
-              stage > 0 && (
-                <button type="button" class="mine-second" onClick={() => move({ stage: stage - 1, round: roundsOf(stage - 1).length - 1 })}>
-                  Back
+        <div class="mine-go">
+          {back ? (
+            <>
+              {next.length > 0 ? (
+                <button ref={main} type="button" class="mine-main" onClick={() => practice(next, fromList)}>
+                  Next: {rangeLabel(a, next[0].v, next[0].span)}
                 </button>
-              )
-            )}
-          </>
-        )}
+              ) : (
+                <button ref={main} type="button" class="mine-main" onClick={fromList ? () => (mineOpen.value = { page: 'list' }) : close}>
+                  Done
+                </button>
+              )}
+              <button type="button" class="mine-second" onClick={again}>
+                Practice again
+              </button>
+            </>
+          ) : checking ? (
+            <>
+              <button ref={main} type="button" class="mine-main" onClick={() => finish(true)}>
+                I had it
+              </button>
+              <button type="button" class="mine-second" onClick={() => finish(false)}>
+                Not yet
+              </button>
+            </>
+          ) : (
+            <>
+              {now < last ? (
+                <button ref={main} type="button" class="mine-main" onClick={() => to(now + 1)}>
+                  {now === 0 ? 'Hide a few words' : now === last - 1 ? 'Hide them all' : 'Hide more words'}
+                </button>
+              ) : (
+                <button ref={main} type="button" class="mine-main" onClick={() => setChecking(true)}>
+                  Check it
+                </button>
+              )}
+              {now > 0 && (
+                <button type="button" class="mine-second" onClick={() => to(now - 1)}>
+                  Show more words
+                </button>
+              )}
+            </>
+          )}
+        </div>
       </div>
     </div>
   );

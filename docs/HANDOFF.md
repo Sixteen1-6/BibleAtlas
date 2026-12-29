@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-29 at 13:07 UTC, against `main` at `12d8e26` (the merge of #233, memorizing several verses). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-29 at 14:55 UTC, against `main` at `8a63d06` (the merge of #234). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the several-verses PR (from claude/project-thread-0yrazj), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, 135353f (#232, Insights),
+#   expect the merge of the all-verses-at-once PR (from claude/project-thread-0yrazj), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, 8a63d06 (#234, the hosted MCP),
+#   12d8e26 (#233, memorizing several verses), 135353f (#232, Insights),
 #   d79a229 (#231, the iPhone app),
 #   46cfc97 (#230, three small mistakes), b07c92f (#229, no zoom on a double
 #   click), 82bc087 (#228, highlights), e12df73 (#227,
@@ -117,9 +118,9 @@ Terms used throughout:
 
 **Several verses memorized as one (from `claude/project-thread-0yrazj`, after #232).** Shubhanshu, 2026-12-29: "is there a clean way to select multiple verses at once to practice ?", then "Yes think about the best way to do this and still make it look clean like now and user friendly and let's do this". Site code only, so the build id stays `17952d573959`. The iPhone app gets it later.
 - **Choosing.** The page is unchanged. The Memorize window has one more quiet line at its first step, "Add more verses". It shows the chapter; a tap on the last verse wanted takes everything up to it, and a tap above the first verse starts there. Verses in a row, within one chapter.
-- **Practicing.** Each verse is learned by itself (read, half its words hidden, all hidden) and then said with those before it, until the whole is said. A passage left half way goes on from there. After that the whole comes back as one, on the same days as a verse, with every word hidden.
-- **What is kept.** `atlas.learning` in localStorage, under a range name ("Ps.23.1-Ps.23.6"), with `at` for how many verses are done until the whole has been said. Single verses keep their names and days, and nothing already kept is changed.
-- **A verse inside a passage that has been said in full** no longer comes back separately ("Part of Psalm 23:1-6" in the list); it does again if the passage is removed (`coveredBy` in `mine.ts`). A passage that starts where a known one does goes on after the known verses (`knownFrom`).
+- **Practicing.** All the verses are on the screen together, and words are hidden across all of them in the same five steps as one verse; the buttons stay at the foot while a long passage scrolls. Until 2026-12-29 14:45 UTC each verse was learned by itself first, with a Next between them; Shubhanshu: "when we selct mutiple verses shoudl they all show up at once wihtout us having to clik next". The passage comes back as one, on the same days as a verse, with every word hidden.
+- **What is kept.** `atlas.learning` in localStorage, under a range name ("Ps.23.1-Ps.23.6"). Single verses keep their names and days. A few passages begun on 2026-12-29 may hold an `at`, which is no longer read.
+- **A verse inside a passage that has been said in full** no longer comes back separately ("Part of Psalm 23:1-6" in the list); it does again if the passage is removed (`coveredBy` in `mine.ts`).
 - **Insights counts its buttons** by name like every other (`buttons.json`).
 
 **Insights: a reader's own history, and public counts (from `claude/project-thread-b810iz`, after #231).** Shubhanshu, 2026-12-28, asked for "compelte tracking on the app and website of how mcuh tiem peoeple are spending on it , what verses pages they are clikgin on what buttons tehy clik on most", all of it public, with people able to see their own details and no account; on 2026-12-29: "lets do the public webpage tracking". The website comes first and the iPhone app later. Site code only, so the build id stays the one the last data change made.
