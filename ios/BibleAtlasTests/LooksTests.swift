@@ -30,7 +30,7 @@ import XCTest
         var t = GuideStage.tally
         let at = Date(timeIntervalSinceNow: -5400)
         t.recent = [.init(id: "Ps.23.1", at: at), .init(id: "John.3.16", at: at - 90000)]
-        t.n.merge(["f.links": 31, "f.search": 22, "f.x-real-map": 9, "f.share": 4, "f.daily": 3, "f.turn": 40, "h.\(try await AtlasTests.atlas().themes[0].id)": 4, "w.G0026": 6, "s.listen": 2400]) { $1 }
+        t.n.merge(["f.share": 4, "f.daily": 3, "f.turn": 40, "h.\(try await AtlasTests.atlas().themes[0].id)": 4, "w.G0026": 6, "s.listen": 2400]) { $1 }
         let fixtures = try XCTUnwrap(Bundle(for: InsightsTests.self).url(forResource: "insights-fixtures", withExtension: "json"))
         _ = fixtures
         for dark in [false, true] {
@@ -38,9 +38,12 @@ import XCTest
             _ = try await show(InsightsPage(insights: Insights(picture: t)).preferredColorScheme(dark ? .dark : .light))
             try await Task.sleep(for: .seconds(1))
             try await pages("yours-\(look)", 5)
-            _ = try await show(InsightsPage(insights: Insights(picture: t), side: .everyone).preferredColorScheme(dark ? .dark : .light))
-            try await Task.sleep(for: .seconds(5))
-            try await pages("everyone-\(look)", 6)
+            let app = try await show(Text(""))
+            window.rootViewController = UIHostingController(rootView: NavigationStack { InsightsPage(insights: Insights(picture: t), side: .everyone) }.environment(app).preferredColorScheme(dark ? .dark : .light))
+            for _ in 0..<40 where !isThere("About the visits") { try await Task.sleep(for: .milliseconds(500)) }
+            if !dark { try await press("About the visits") }
+            try await Task.sleep(for: .seconds(1))
+            try await pages("everyone-\(look)", 9)
         }
         _ = try await show(InsightsPage(insights: Insights(picture: t)).dynamicTypeSize(.accessibility3))
         try await Task.sleep(for: .seconds(1))

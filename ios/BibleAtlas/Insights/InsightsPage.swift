@@ -22,8 +22,8 @@ struct InsightsPage: View {
                 case .everyone: EveryoneInsights(all: everyone, isLost: isLost) { tries += 1 }
                 }
             }
+            .frame(maxWidth: 600, alignment: .leading)
             .padding(20)
-            .frame(maxWidth: 640)
             .frame(maxWidth: .infinity)
         }
         .id(side)

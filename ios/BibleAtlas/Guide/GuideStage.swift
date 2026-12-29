@@ -96,8 +96,12 @@ struct GuideStage: View {
         let minutes = [12, 0, 25, 8, 31, 0, 0, 14, 22, 9, 40, 18, 0, 6, 27, 33, 11, 0, 19, 24, 7, 45, 16, 29, 0, 21, 38, 13, 26]
         var t = Tally(since: MineDays.name(.now, ahead: -minutes.count))
         for (i, m) in minutes.enumerated() where m > 0 { t.days[MineDays.name(.now, ahead: i - minutes.count)] = .init(secs: m * 60, visits: 1) }
-        t.n = ["s.secs": minutes.reduce(0, +) * 60, "s.visits": 31, "v.John.3.16": 14, "v.Ps.23.1": 11, "v.Isa.53.5": 9, "c.John.3": 9, "c.Ps.23": 8, "c.Isa.53": 7,
-               "t.Isa.53": 7300, "t.John.3": 6100, "t.Ps.23": 3900]
+        t.n = ["s.secs": minutes.reduce(0, +) * 60, "s.visits": 31, "f.links": 31, "f.search": 22, "f.x-real-map": 9]
+        for (k, id) in ["John.3.16", "Ps.23.1", "Isa.53.5", "Rom.8.28", "Gen.1.1", "Phil.4.6", "John.1.1", "Matt.5.3", "Heb.11.1", "Ps.119.105", "Rom.5.8", "1John.4.9"].enumerated() { t.n["v.\(id)"] = 14 - k }
+        for (k, id) in ["Isa.53", "John.3", "Ps.23", "Rom.8", "Gen.1", "John.1", "Matt.5", "Heb.11"].enumerated() {
+            t.n["c.\(id)"] = 9 - k
+            t.n["t.\(id)"] = 7300 - k * 800
+        }
         return t
     }
 
