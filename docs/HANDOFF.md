@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-26 at 18:50 UTC, against `main` at `46cfc97` (the merge of #230, three small mistakes); the part on the iPhone app was brought up to date at 19:20 UTC on its own branch. The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2026-12-29, against `main` at `d79a229` (the merge of #231, the iPhone app). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,8 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the small-mistakes PR (from claude/project-thread-qtn33i), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, b07c92f (#229, no zoom on a double
+#   expect the merge of the several-verses PR (from claude/project-thread-0yrazj), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, d79a229 (#231, the iPhone app),
+#   46cfc97 (#230, three small mistakes), b07c92f (#229, no zoom on a double
 #   click), 82bc087 (#228, highlights), e12df73 (#227,
 #   memorizing and notes), 946c328 (#226, the phone layout), 49e9ce7 (#224, the sky page's panels and
 #   67 stories), the merge of #223 (a second writer for two frame notes) and the merges of #222
@@ -111,7 +112,14 @@ Terms used throughout:
 - **Layers** means the "Layers of meaning" notes on wordplay, names, allusions and so on.
 - **Ask** means "Ask the Bible".
 
-## 0. State on 2026-12-26
+## 0. State on 2026-12-29
+
+**Several verses memorized as one (from `claude/project-thread-0yrazj`, after #231).** Shubhanshu, 2026-12-29: "is there a clean way to select multiple verses at once to practice ?", then "Yes think about the best way to do this and still make it look clean like now and user friendly and let's do this". Site code only, so the build id stays `17952d573959`. The iPhone app gets it later.
+- **Choosing.** The page is unchanged. The Memorize window has one more quiet line at its first step, "Add more verses". It shows the chapter; a tap on the last verse wanted takes everything up to it, and a tap above the first verse starts there. Verses in a row, within one chapter.
+- **Practicing.** Each verse is learned by itself (read, half its words hidden, all hidden) and then said with those before it, until the whole is said. A passage left half way goes on from there. After that the whole comes back as one, on the same days as a verse, with every word hidden.
+- **What is kept.** `atlas.learning` in localStorage, under a range name ("Ps.23.1-Ps.23.6"), with `at` for how many verses are done until the whole has been said. Single verses keep their names and days, and nothing already kept is changed.
+- **A verse inside a passage that has been said in full** no longer comes back separately ("Part of Psalm 23:1-6" in the list); it does again if the passage is removed (`coveredBy` in `mine.ts`). A passage that starts where a known one does goes on after the known verses (`knownFrom`).
+- **#232 (Insights, open on 2026-12-29)** moves the `Window` of `ui/mine/View.tsx` to `ui/Window.tsx`. Whichever merges second keeps that move and this PR's title line.
 
 **Three small mistakes fixed (from `claude/project-thread-qtn33i`, after #229).** Shubhanshu picked "Fix small website mistakes" on 2026-12-26. All three were found while the MCP server was built. The data changes: a cloud build gave `17952d573959`, "15814 checks passed" (15811 before).
 - **Two readings showed nothing for footnotes the build cannot take apart**, such as the end of Mark (16:8) and the sweat like blood (Luke 22:43 and 44). 85 more BSB footnotes are now given whole, as printed, with a key to their short names ("LXX: the old Greek translation"). 902 footnotes on 914 verses, from 817 on 818. `extra_readings.rs` gives any footnote it only partly reads this way; `AS_PRINTED` there lists 46 of them by place and first words, `REACHES` those about several verses (Mark 16:8 to 20), and `LEFT_OUT` three that tell of no other wording. In `extras/readings.json` such a line has kind 3, and in `notes.json` the note has no `others` and has `names`.
@@ -134,7 +142,7 @@ Terms used throughout:
 - **Notes.** Kept as they are typed. A pencil marks a verse that has one, and Delete can be undone.
 - **What is kept, and where.** Only in the reader's browser: `atlas.learning` and `atlas.notes` in localStorage, by verse name ("John.3.16"), never the verse's words. No accounts and nothing sent. "Your verses and notes" (a pencil in the header, or in the "..." menu) appears once something is kept, lists it all, and saves a plain text copy. There is no way yet to load a copy back in or to move notes to another device.
 - **Highlights (a PR of their own, after it).** Shubhanshu, 2026-12-22: "also for the notes does it let peopel highglight is whatever color etc?" A third button, Highlight, offers six colors and "Any color", the browser's own color picker. The whole verse is tinted, never part of it, and the color is laid on thinly (`.mine-lit` in `mine.css`) so the words stay easy to read in light and dark whatever is picked. Kept in `atlas.highlights` in the same way, and listed and saved with the rest.
-- **Not built:** highlighting part of a verse, reminders outside the page, listening to the reader, and several verses learned as one passage.
+- **Not built:** highlighting part of a verse, reminders outside the page, and listening to the reader.
 
 **The phone version is laid out like the iPhone app (from `claude/project-thread-gc6ge9`, after #224).** Shubhanshu, 2026-12-22: "could the mobile version of th website be done like the app?" On a screen 900 pixels wide or narrower the site now shows one thing at a time over a bar at the foot. The wide layout is unchanged. Site code only, so the build id stays the one #224 made.
 - **Where it is.** `web/src/ui/phone/`: `Phone.tsx` (the layout), `Bar.tsx`, `Read.tsx`, `LinksMap.tsx`, `Cards.tsx` (the writers' cards), `state.ts` and `phone.css`. `App.tsx` draws `Phone` in place of its wide layout when `S.phone` is true, and hands it the same controls and panels, so a new tab, setting or extra shows in both without more work.
