@@ -2,7 +2,7 @@
 
 **Keep this current:** section 0 must be rewritten whenever `main` changes, and the PR that changes `main` should update it.
 
-Written 2026-10-20. Section 0 was last checked on 2026-12-29 at 14:55 UTC, against `main` at `8a63d06` (the merge of #234). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
+Written 2026-10-20. Section 0 was last checked on 2027-01-01 at 20:10 UTC, against `main` at `c6a91fb` (the merge of #236). The file is meant to let a new person, or a new AI session, take over Bible Atlas without a conversation. It covers:
 
 - what the product is and what is live;
 - who can do what (section 1, "Access");
@@ -18,9 +18,9 @@ Section 0 is true only while these three commands still give the values shown. T
 
 ```
 git ls-remote https://github.com/Sixteen1-6/BibleAtlas.git refs/heads/main
-#   expect the merge of the memorizing-out-loud PR (from claude/project-thread-0yrazj), or a later merge: git log
-#   --oneline <that merge>..origin/main lists what came after; before it, the merge of #235 (every verse of a
-#   passage at once), 8a63d06 (#234, the hosted MCP),
+#   expect the merge of the iPhone windows fix (from claude/project-thread-0yrazj), or a later merge: git log
+#   --oneline <that merge>..origin/main lists what came after; before it, c6a91fb (#236, memorizing out loud),
+#   eae7de4 (#235, every verse of a passage at once), 8a63d06 (#234, the hosted MCP),
 #   12d8e26 (#233, memorizing several verses), 135353f (#232, Insights),
 #   d79a229 (#231, the iPhone app),
 #   46cfc97 (#230, three small mistakes), b07c92f (#229, no zoom on a double
@@ -115,7 +115,11 @@ Terms used throughout:
 - **Layers** means the "Layers of meaning" notes on wordplay, names, allusions and so on.
 - **Ask** means "Ask the Bible".
 
-## 0. State on 2026-12-29
+## 0. State on 2027-01-01
+
+**Memorize opens properly on an iPhone (from `claude/project-thread-0yrazj`, after #236).** Shubhanshu, 2027-01-01: "when you press memorize you can't do it on the phone it like shows a blackened screen thing". Site code only, so the build id does not change.
+- **The cause.** `.mine-body` in `web/src/ui/mine/mine.css` had `flex: 1`. In a window with no height of its own, Safari's engine (WebKit) takes that as no height: the body was 4 pixels tall, so only the dark page and the window's title showed. Chromium sizes it by its contents, which is why every earlier check passed. "Your verses and notes" had the same fault. It is `flex: 0 1 auto` now. Never give `flex: 1` to the scrolling part of a window that has only a `max-height`.
+- **Check windows in WebKit too**, not only Chromium. On Ubuntu, `apt-get install webkit2gtk-driver xvfb` brings `WebKitWebDriver` and a MiniBrowser that take plain WebDriver requests. Its own window is no narrower than 447 pixels, so put the site in a frame of the phone's size. It is the same engine as Safari's, not an iPhone: it has no device voices, so "Hear it" and "Say it" do not show in it.
 
 **Memorizing out loud on the website (from `claude/project-thread-0yrazj`, after #235).** Shubhanshu, 2026-12-29: "isnt speaking on the wbeiste with reocridng", then "site listens and follows along": nobody's voice is recorded, kept or played back. Site code only, so the build id does not change.
 - **Hear it** (`read` in `web/src/ui/mine/aloud.ts`) reads the passage a phrase at a time in the device's own voice and waits while it is said back. **Say it** (`listen`) lights up each word as it is heard. With every word hidden, a pause of 4 seconds shows the next word, and saying it to the end asks "Did you have it?". It never grades. Both stop when the window closes or the page is hidden.
