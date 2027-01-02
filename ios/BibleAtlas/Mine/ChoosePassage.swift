@@ -10,6 +10,7 @@ struct ChoosePassage: View {
     @Environment(AppModel.self) private var app
     @Environment(\.verticalSizeClass) private var height
     @State private var ends: ClosedRange<Int>
+    @AccessibilityFocusState private var at: Int?
     /// Each verse by its number, as one run of words.
     @State private var verses: [(verse: Int, text: String)] = []
 
@@ -19,6 +20,8 @@ struct ChoosePassage: View {
         _ends = State(initialValue: now.verse...(now.verse + now.span - 1))
     }
 
+    private static let what = "Tap the last verse you want. Everything up to it is learned as one."
+
     /// The ends after a tap on a verse.
     static func ends(_ old: ClosedRange<Int>, tapped v: Int) -> ClosedRange<Int> { v < old.lowerBound ? v...old.upperBound : old.lowerBound...v }
 
@@ -27,23 +30,44 @@ struct ChoosePassage: View {
         ScrollViewReader { to in
             ScrollView {
                 LazyVStack(spacing: 0) {
-                    ForEach(verses, id: \.verse) { v in row(v.verse, v.text).id(v.verse) }
+                    ForEach(verses, id: \.verse) { v in row(v.verse, v.text).id(v.verse).accessibilityFocused($at, equals: v.verse) }
                 }
                 .padding(.horizontal, 12)
                 .padding(.vertical, 12)
                 .frame(maxWidth: 680)
                 .frame(maxWidth: .infinity)
             }
-            .onChange(of: verses.count) { to.scrollTo(now.verse, anchor: .top) }
+            .onChange(of: verses.count) {
+                to.scrollTo(now.verse, anchor: .top)
+                guard UIAccessibility.isVoiceOverRunning else { return }
+                Task {
+                    // The row comes with the scroll; what to do is said after it is read.
+                    try? await Task.sleep(for: .milliseconds(300))
+                    at = now.verse
+                    try? await Task.sleep(for: .milliseconds(300))
+                    AccessibilityNotification.Announcement(Self.what).post()
+                }
+            }
         }
         .safeAreaInset(edge: .top, spacing: 0) {
-            StatusLine(sign: nil, say: "Tap the last verse you want. Everything up to it is learned as one.").pinned()
+            StatusLine(sign: nil, say: Self.what).pinned().padding(.bottom, 10).background(Color("Page"))
+                // The verses need the room more.
+                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         }
         .background(Color("Page"))
         .safeAreaInset(edge: .bottom, spacing: 0) {
             let all = height == .compact ? AnyLayout(HStackLayout(spacing: 12)) : AnyLayout(VStackLayout(spacing: 8))
             all {
-                Button { done(chosen) } label: { Text("Memorize \(app.atlas.label(chosen))").frame(maxWidth: .infinity) }.buttonStyle(BigKey(main: true))
+                Button { done(chosen) } label: { 
+                    // Where a long name has no room, the verses alone: the chapter is the title.
+                    ViewThatFits(in: .horizontal) {
+                        Text("Memorize \(app.atlas.label(chosen))")
+                        Text("Memorize \(app.atlas.number(of: ends.lowerBound))\(ends.count > 1 ? "–\(app.atlas.number(of: ends.upperBound))" : "")")
+                    }
+                    .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(BigKey(main: true))
+                .accessibilityLabel("Memorize \(app.atlas.label(chosen))")
                 Button { done(nil) } label: { Text("Back").frame(maxWidth: .infinity) }.buttonStyle(BigKey())
             }
             .padding(.horizontal, 24)
@@ -56,6 +80,7 @@ struct ChoosePassage: View {
         .navigationTitle(app.atlas.title(app.atlas.place(of: now.verse)))
         .navigationBarTitleDisplayMode(.inline)
         .sensoryFeedback(.selection, trigger: ends)
+        .onChange(of: ends) { _, e in AccessibilityNotification.Announcement("\(app.atlas.label(Passage(verse: e.lowerBound, span: e.count))) chosen").post() }
         .task {
             let all = app.atlas.verses(in: app.atlas.place(of: now.verse)), cut = await ByHeart.load(Passage(verse: all.lowerBound, span: all.count), app.atlas)
             // A chapter of one verse has nothing to add, and its verse has no number.

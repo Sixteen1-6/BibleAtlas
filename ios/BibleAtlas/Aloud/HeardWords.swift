@@ -82,7 +82,7 @@ struct HeardWords: Sendable {
                     offer(best[now + j - 1] - 0.35, .skip)
                     // "Abed nego" for Abednego, and "forever" for "for ever".
                     if i > 1, joined[j - 1] > 0, row[j - 1] < 1, rowBefore[j - 1] < 1 { offer(best[was - w + j - 1] + 2, .twoSaid) }
-                    if j > 1, parted[j - 1] > 0 { offer(best[was + j - 2] + 3, .twoRead) }
+                    if j > 1, parted[j - 1] > 0, row[j - 2] < 1, row[j - 1] < 1 { offer(best[was + j - 2] + 3, .twoRead) }
                 }
                 best[now + j] = top
                 steps[now + j] = step

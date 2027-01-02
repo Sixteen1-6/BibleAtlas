@@ -48,7 +48,7 @@ struct MarkRow: View {
                     let kept = app.mine.kept, known = kept.learning[id] != nil
                     let whole = (known ? kept.cover(of: id) : kept.whole(of: id)).flatMap { app.atlas.passage(named: $0) }
                     Button { app.sheet = .mine(.practice([whole ?? Passage(verse: verse)])) } label: {
-                        Label(known || whole != nil ? "Practice" : "Memorize", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity)
+                        Label(whole.map { "Practice \(app.atlas.number(of: $0.verse))–\(app.atlas.number(of: $0.verses.upperBound - 1))" } ?? (known ? "Practice" : "Memorize"), systemImage: "text.badge.checkmark").frame(maxWidth: .infinity)
                     }
                     .accessibilityLabel(whole.map { "Practice \(app.atlas.label($0))" } ?? (known ? "Practice" : "Memorize"))
                 }

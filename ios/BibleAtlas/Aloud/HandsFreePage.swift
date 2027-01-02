@@ -80,7 +80,7 @@ struct HandsFreePage: View {
             key("Done", main: true) { dismiss() }
             key("Hear them again") { opening = Task { await start() } }
         } else if isCut {
-            key("Go on", main: true) { reader.start(reader.verses, whole: true, from: reader.at) }
+            key("Go on", main: true) { reader.startAgain() }
         } else {
             key(reader.doing == .paused ? "Go on" : "Pause", main: true) { reader.toggle() }
             HStack(spacing: 10) {

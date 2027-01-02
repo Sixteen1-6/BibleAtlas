@@ -70,6 +70,17 @@ import XCTest
         await mine.settled()
     }
 
+    func testTheLongestPassageSaidInFullStandsForAVerse() async throws {
+        let mine = store()
+        for id in ["Ps.23.1-Ps.23.3", "Ps.23.1-Ps.23.6", "Ps.23.1-Ps.23.5"] { mine.startLearning(id) }
+        XCTAssertEqual(mine.kept.whole(of: "Ps.23.2"), "Ps.23.1-Ps.23.6")
+        mine.said("Ps.23.1-Ps.23.3", byHeart: true)
+        XCTAssertEqual(mine.kept.whole(of: "Ps.23.2"), "Ps.23.1-Ps.23.3", "what is known, before what is being learned")
+        mine.said("Ps.23.1-Ps.23.5", byHeart: true)
+        XCTAssertEqual(mine.kept.whole(of: "Ps.23.2"), "Ps.23.1-Ps.23.5")
+        await mine.settled()
+    }
+
     func testACopyHoldsPassages() async throws {
         let a = try await AtlasTests.atlas()
         var kept = MineKept()
@@ -81,6 +92,7 @@ import XCTest
         XCTAssertEqual(MineCopy.read(Data(words.utf8), a).map { Set($0.learning.keys) }, Set(kept.learning.keys))
         let mine = store()
         XCTAssertEqual(mine.bringBack(kept), 3)
+        XCTAssertEqual(mine.undo?.words, "Your copy was brought back.")
         XCTAssertEqual(mine.kept.learning, kept.learning)
         await mine.settled()
     }
@@ -136,6 +148,13 @@ import XCTest
         for i in 1..<cut.parts.count { XCTAssertFalse(w.find(cut.said[..<cut.parts[i].words.lowerBound].joined(separator: " ")).isOver, "verse \(i)") }
     }
 
+    func testTheEndOfAVerseIsNotTheStartOfTheNext() async throws {
+        let a = try await AtlasTests.atlas(), cut = await ByHeart.load(a.passage(named: "Ps.9.1-Ps.9.3")!, a), first = cut.parts[0].words
+        let f = HeardWords(cut.said).find(cut.said[first].joined(separator: " "))
+        XCTAssertEqual(f.reached, first.upperBound - 1)
+        XCTAssertEqual(f.words, Set(first), "the I of verse 2 was not said")
+    }
+
     /// A long passage is laid along what was heard away from the page, and still as it is said.
     func testALongPassageIsFollowed() async throws {
         let a = try await AtlasTests.atlas(), cut = await ByHeart.load(a.passage(named: "Rom.8.1-Rom.8.11")!, a), s = SayIt()
@@ -162,6 +181,22 @@ import XCTest
         XCTAssertEqual(mouth.said, ["John 11, verses 35 to 36", "Jesus wept."] + phrases.map(\.spoken) + (phrases.count > 1 ? [v.cut.spoken(second)] : []))
     }
 
+    func testAPassageGoesOnWhereItWas() async throws {
+        let a = try await AtlasTests.atlas(), v = await ReadToMe.Verse.load(a.passage(named: "John.11.35-John.11.36")!, a), r = ReadToMe()
+        r.patience = (0, 0.05)
+        r.start([v], whole: true)
+        try await until("the second verse") { r.words.map { v.cut.parts[1].words.contains($0.lowerBound) } ?? false }
+        r.pause()
+        let words = r.words, said = mouth.said.count
+        r.giveWay()
+        r.startAgain()
+        try await until("the same words") { r.words != nil }
+        XCTAssertEqual(r.words, words)
+        try await until("more was read") { self.mouth.said.count > said }
+        XCTAssertNotEqual(mouth.said[said], "John 11, verses 35 to 36")
+        r.stop()
+    }
+
     // MARK: The page
 
     func testAPassageIsChosenAndLearned() async throws {
@@ -177,6 +212,9 @@ import XCTest
         _ = try await find("Verse 2. ")
         XCTAssertTrue(isThere("Change the verses"))
         XCTAssertNil(mine.kept.learning[id], "choosing keeps nothing")
+        try await press("Hear it")
+        try await press("Stop")
+        XCTAssertTrue(isThere("Change the verses"), "listening first is no reason to start over")
         try await press("Hide a few words")
         XCTAssertFalse(isThere("Change the verses"))
         XCTAssertEqual(mine.kept.learning[id]?.step, 0)
