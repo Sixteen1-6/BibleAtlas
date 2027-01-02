@@ -213,6 +213,7 @@ struct LinksScreen: View {
     private func read(_ l: Link) {
         app.stays[verse, default: .init()].link = l.verse
         app.stays[verse]?.everyLink = everything
+        app.used("link")
         app.open(verse: l.verse)
     }
 

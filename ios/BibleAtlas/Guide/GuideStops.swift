@@ -25,7 +25,7 @@ struct GuidePart: Identifiable, Equatable {
 
 /// How the small screen looks at a stop. What a scene leaves out is plain.
 struct GuideScene: Equatable {
-    enum Page: Equatable { case app, settings, sources, theme(String), ask(String), tour, hubs, daily, wheel, ownNote, practice, mine, picture }
+    enum Page: Equatable { case app, settings, sources, theme(String), ask(String), tour, hubs, daily, wheel, ownNote, practice, mine, insights, picture }
     /// What to draw a line around, at the foot of the small screen.
     enum Light: Equatable { case bar, row, marks }
 
@@ -102,7 +102,7 @@ enum GuideStops {
                       body: "The share key beside the verse’s name makes a picture of it with its links in a night sky, ready to send or save. It comes in three shapes, and the words can go on their own too.",
                       scene: GuideScene(page: .picture, verse: "John.3.16")),
         ]),
-        GuidePart(id: "mine", name: "Your own verses and notes", about: "Highlights, your notes, learning by heart, the list of them", stops: [
+        GuidePart(id: "mine", name: "Your own verses and notes", about: "Highlights, your notes, learning by heart, your time here", stops: [
             GuideStop(id: "highlight", title: "Highlight in any color",
                       body: "Tap a verse, then the marker beside its name. Pick a color, or mix one of your own. Tap the same color again to take it away.",
                       scene: GuideScene(verse: "John.3.16", light: .marks, isMine: true)),
@@ -110,11 +110,14 @@ enum GuideStops {
                       body: "The same marker has a key to add a note, for what you see in a verse. A small pencil then stands under the verse on the page, and a tap on it opens your note.",
                       scene: GuideScene(page: .ownNote, verse: "John.3.16", isMine: true)),
             GuideStop(id: "memorize", title: "Learn a verse by heart",
-                      body: "Memorize, beside the note key, starts with the whole verse to read out loud. A few words are hidden, then more, until you can say it all. “Hear it” reads it to you a phrase at a time\(Aloud.canHear ? ", and “Say it” lights up each word as the iPhone hears you" : ""). The verse comes back the next day, a few days later, a week later, then once a month.",
+                      body: "Memorize, beside the note key, starts with the whole verse to read out loud. A few words are hidden, then more, until you can say it all. “Hear it” reads it to you a phrase at a time\(Aloud.canHear ? ", and “Say it” lights up each word as the iPhone hears you" : ""). For several verses as one, tap “Add more verses”, then the last one you want. It comes back the next day, a few days later, a week later, then once a month.",
                       scene: GuideScene(page: .practice, verse: "John.3.16")),
             GuideStop(id: "mine", title: "All of them in one list",
                       body: "“Your verses and notes”, in the “...” menu at the foot of the page, lists what you are memorizing, your notes and your highlights. They are kept only on this iPhone, and you can save a copy there.",
                       scene: GuideScene(page: .mine, isMine: true)),
+            GuideStop(id: "insights", title: "Your time here",
+                      body: "Insights, in Settings, shows how long you have read here and the verses and parts of the app you open most. It is kept only on this iPhone. “Everyone” shows what is opened most at everyversemap.com.",
+                      scene: GuideScene(page: .insights)),
         ]),
         GuidePart(id: "themes", name: "Themes and guided tours", about: "One idea followed from Genesis to Revelation", stops: [
             GuideStop(id: "theme", title: "Follow one theme",
@@ -163,7 +166,7 @@ enum GuideStops {
                       body: "Bible Atlas can put a verse on your Home Screen or Lock Screen, a new one each day. Tap it to read it in its chapter. “Verse of the day” in Explore shows how to add it.",
                       scene: GuideScene(page: .daily)),
             GuideStop(id: "offline", title: "It works without a connection",
-                      body: "The text, its links, maps and notes are all on your phone. Only the pages of the website need a connection.",
+                      body: "The text, its links, maps and notes are all on your phone. Only the website’s pages, and everyone’s totals in Insights, need a connection.",
                       scene: GuideScene(chapter: "Ps.23.1")),
             GuideStop(id: "end", title: "That is everything",
                       body: "“Show me around”, in Settings and in Explore, brings this back, and you can jump straight to any part. Your page is where you left it, at the level you were using.",

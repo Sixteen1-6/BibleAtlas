@@ -231,7 +231,7 @@ private struct AroundScreens: ViewModifier {
                 case "hubs": app.around.path = [.hubs]; app.sheet = .explore
                 case "daily": app.around.path = [.daily]; app.sheet = .explore
                 case "explore": app.sheet = .explore
-                case "practice": if let v = app.focus { app.sheet = .mine(.practice([v])) }
+                case "practice": if let v = app.focus { app.sheet = .mine(.practice([Passage(verse: v, span: max(d.integer(forKey: "debugSpan"), 1))])) }
                 case "mine": app.sheet = .mine(.list)
                 case "guide": app.around.left = d.string(forKey: "debugStop"); app.openGuide()
                 default: break

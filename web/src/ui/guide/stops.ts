@@ -10,6 +10,7 @@
 // the commentary notice, a stop about people's notes lights the button under
 // the verse and never opens the notes (scene.ts, `extra`).
 
+import { COUNTS } from '../../data/insights';
 import { DEPTH_INFO } from '../../depth';
 import * as S from '../../state';
 import type { Scene } from './scene';
@@ -149,7 +150,7 @@ export function buildParts(): Part[] {
         {
           id: 'memorize',
           title: 'Learn a verse by heart',
-          body: `${tap} Memorize under an open verse and read it out loud. A few words are hidden, then more, until you can say it all. The verse comes back the next day, a few days later, a week later, then once a month.`,
+          body: `${tap} Memorize under an open verse. A few words are hidden, then more, until you can say it all. Hear it reads it to you, and Say it lights up each word as you speak. For several verses as one, ${tap.toLowerCase()} Add more verses, then the last one you want. It comes back the next day, a few days later, a week later, then once a month.`,
           scene: { verse: 'John.3.16' },
           light: ['.reader [data-mine="memorize"]', '.reader .verse.sel'],
         },
@@ -501,7 +502,7 @@ export function buildParts(): Part[] {
     {
       id: 'more',
       name: 'Good to know',
-      about: 'The star page, sharing, your own audio, light and dark, finding your way back',
+      about: 'The star page, sharing, your own audio, Insights, light and dark, finding your way back',
       stops: [
         {
           id: 'sky',
@@ -529,6 +530,13 @@ export function buildParts(): Part[] {
           body: 'Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up.',
           scene: { menu: true },
           light: ['.oa-open'],
+        },
+        {
+          id: 'insights',
+          title: 'See your own reading',
+          body: `Insights shows how long you have read and which verses you open most. That history stays in this browser, with no account.${COUNTS ? ' It also shows what everyone opens and presses most, and lets you choose not to be counted.' : ''}`,
+          scene: { menu: true },
+          light: ['.in-open'],
         },
         {
           id: 'address',

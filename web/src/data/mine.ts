@@ -5,7 +5,8 @@
 // by its name ("John.3.16"), never by its words, so no translation's text is
 // stored and a rebuilt data file changes nothing.
 //
-// atlas.learning: { "John.3.16": { "step": 2, "due": "2026-12-25" } }
+// atlas.learning: { "John.3.16": { "step": 2, "due": "2026-12-25" },
+//                   "Ps.23.1-Ps.23.6": { "step": 0, "due": "2026-12-29" } }
 // atlas.notes:    { "John.3.16": { "text": "...", "at": "2026-12-22T21:04:05.000Z" } }
 // atlas.highlights: { "John.3.16": { "color": "#ffd34d", "at": "2026-12-22T21:04:05.000Z" } }
 
@@ -102,6 +103,39 @@ export function idOf(a: Atlas, v: number): string {
   return `${a.books[l.book].osis}.${l.chapter}.${l.verse}`;
 }
 
+/** The name `span` verses in a row are kept under when learned as one: "Ps.23.1-Ps.23.6". */
+export function idOfRange(a: Atlas, v: number, span: number): string {
+  return span > 1 ? `${idOf(a, v)}-${idOf(a, v + span - 1)}` : idOf(a, v);
+}
+
+/** What a kept name covers. A passage never leaves its chapter. */
+function reach(id: string): { chapter: string; from: number; to: number } {
+  const [first, last = first] = id.split('-');
+  const dot = first.lastIndexOf('.');
+  return { chapter: first.slice(0, dot), from: Number(first.slice(dot + 1)), to: Number(last.slice(last.lastIndexOf('.') + 1)) };
+}
+
+/** Whether every verse of `inner` is in `outer`, which has more. */
+function within(inner: string, outer: string): boolean {
+  const i = reach(inner);
+  const o = reach(outer);
+  return i.chapter === o.chapter && o.from <= i.from && i.to <= o.to && o.to - o.from > i.to - i.from;
+}
+
+/** The kept passage a verse or a shorter passage is part of, if there is one:
+ *  one already said in full before one still being learned. */
+export function partOf(id: string): string | undefined {
+  const all = Object.keys(learning.value).filter((x) => within(id, x));
+  return all.find((x) => learning.value[x].step > 0) ?? all[0];
+}
+
+/** The passage that brings a kept verse back in its place. The verse keeps its
+ *  own days, and comes back by itself again if the passage is taken out. */
+export function coveredBy(id: string): string | undefined {
+  const p = partOf(id);
+  return p && learning.value[p].step > 0 ? p : undefined;
+}
+
 // ------------------------------------------------------------ days
 
 function dayOf(d: Date): string {
@@ -137,7 +171,7 @@ export function whenDue(due: string): string {
 /** The verses to practice today, the longest waiting first. */
 export const dueToday = computed(() =>
   Object.entries(learning.value)
-    .filter(([, l]) => l.due <= today.value)
+    .filter(([id, l]) => l.due <= today.value && !coveredBy(id))
     .sort(([, x], [, y]) => (x.due < y.due ? -1 : x.due > y.due ? 1 : 0))
     .map(([id]) => id),
 );

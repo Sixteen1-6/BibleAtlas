@@ -52,7 +52,11 @@ struct LinkDeeper: View {
     }
 
     private func key(_ name: String, _ hint: String, _ page: LinkWalk.Page) -> some View {
-        Button { if let lit { walk = LinkWalk(page, from: verse, lit) } } label: { Text(name).frame(maxWidth: .infinity) }
+        Button {
+            guard let lit else { return }
+            walk = LinkWalk(page, from: verse, lit)
+            app.used(page == .why ? "why" : "path")
+        } label: { Text(name).frame(maxWidth: .infinity) }
             .buttonStyle(SmallKey())
             .accessibilityHint(hint)
     }

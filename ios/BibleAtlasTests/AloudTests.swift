@@ -44,7 +44,7 @@ import XCTest
         XCTAssertEqual(ByHeart(john, []).phrases.map(\.spoken), ["For God so loved the world", "that He gave His one and only Son,", "that everyone who believes in Him shall not perish", "but have eternal life."])
         XCTAssertEqual(ByHeart("Jesus wept.", []).phrases.map(\.spoken), ["Jesus wept."])
         let a = try await AtlasTests.atlas(), v = a.verse(named: "Ps.23.1")!
-        let psalm = await ReadToMe.Verse.load(v, a)
+        let psalm = await ReadToMe.Verse.load(Passage(verse: v), a)
         XCTAssertEqual(psalm.spokenName, "Psalm 23, verse 1")
         XCTAssertTrue(psalm.cut.phrases[0].spoken.hasPrefix("The Lord is my shepherd"), psalm.cut.phrases[0].spoken)
     }
@@ -176,7 +176,7 @@ import XCTest
     private func reading(_ names: [String]) async throws -> [ReadToMe.Verse] {
         let a = try await AtlasTests.atlas()
         var out: [ReadToMe.Verse] = []
-        for n in names { out.append(await .load(a.verse(named: n)!, a)) }
+        for n in names { out.append(await .load(a.passage(named: n)!, a)) }
         return out
     }
 
@@ -400,7 +400,7 @@ import XCTest
     func testHandsFreeGoesOnAfterSomethingElsePlayed() async throws {
         let a = try await AtlasTests.atlas(), other = Playing()
         defer { SoundTurn.leave(other) }
-        _ = try await show(NavigationStack { HandsFreePage(verses: ["John.3.16", "John.11.35"].map { a.verse(named: $0)! }) }, .simple)
+        _ = try await show(NavigationStack { HandsFreePage(passages: ["John.3.16", "John.11.35"].map { a.passage(named: $0)! }) }, .simple)
         _ = try await find("Now you say it.")
         try await press("Next verse")
         _ = try await find("Verse 2 of 2.")
@@ -419,7 +419,7 @@ import XCTest
         let a = try await AtlasTests.atlas(), v = a.verse(named: "John.11.35")!, id = a.osis(v), mine = MineStore.shared
         try XCTSkipIf(mine.kept.learning[id] != nil, "kept by whoever uses this phone")
         defer { mine.removeLearning(id); mine.forgetUndo() }
-        _ = try await show(NavigationStack { PracticePage(verses: [v]) }, .simple)
+        _ = try await show(NavigationStack { PracticePage(passages: [Passage(verse: v)]) }, .simple)
         try await press("Hide a few words")
         try await press("Hide them all")
         ScriptedEar.script = [(9, "Jesus wept")]
@@ -441,7 +441,7 @@ import XCTest
         let a = try await AtlasTests.atlas(), v = a.verse(named: "John.11.35")!, id = a.osis(v), mine = MineStore.shared
         try XCTSkipIf(mine.kept.learning[id] != nil, "kept by whoever uses this phone")
         defer { mine.removeLearning(id); mine.forgetUndo() }
-        _ = try await show(NavigationStack { PracticePage(verses: [v]) }, .simple)
+        _ = try await show(NavigationStack { PracticePage(passages: [Passage(verse: v)]) }, .simple)
         try await press("Hear it")
         _ = try await find("Now you say it.")
         try await press("Next phrase")

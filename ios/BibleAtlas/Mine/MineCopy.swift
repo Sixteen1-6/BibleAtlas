@@ -17,15 +17,17 @@ enum MineCopy {
         ids.compactMap { id in atlas.verse(named: id).map { (id, $0) } }.sorted { $0.verse < $1.verse }
     }
 
+    /// The same of what is being learned, which may be several verses as one.
+    static func passages(_ ids: some Sequence<String>, _ atlas: Atlas) -> [(id: String, passage: Passage)] {
+        ids.compactMap { id in atlas.passage(named: id).map { (id, $0) } }.sorted { ($0.passage.verse, $0.passage.span) < ($1.passage.verse, $1.passage.span) }
+    }
+
     /// The site's words (saveCopy in web/src/ui/mine/View.tsx).
     static func words(_ kept: MineKept, _ atlas: Atlas) -> String {
         var lines = [title, ""]
-        func list(_ head: String, _ ids: some Sequence<String>) {
-            let all = inOrder(ids, atlas)
-            if !all.isEmpty { lines += [head] + all.map { atlas.label($0.verse) } + [""] }
-        }
-        list(learning, kept.learning.keys)
-        list(highlights, kept.highlights.keys)
+        func list(_ head: String, _ all: [String]) { if !all.isEmpty { lines += [head] + all + [""] } }
+        list(learning, passages(kept.learning.keys, atlas).map { atlas.label($0.passage) })
+        list(highlights, inOrder(kept.highlights.keys, atlas).map { atlas.label($0.verse) })
         let own = inOrder(kept.notes.keys, atlas)
         if !own.isEmpty { lines += [notes, ""] }
         for (id, v) in own { lines += [atlas.label(v), kept.notes[id]!.text.trimmingCharacters(in: .whitespacesAndNewlines), ""] }
@@ -74,9 +76,10 @@ enum MineCopy {
                 }
             } else if [learning, highlights, notes].contains(l) {
                 part = l
-            } else if let v = atlas.verse(labeled: l) {
+            } else if part == learning {
                 // The site's copy leaves out the day and the color.
-                if part == learning { kept.learning[atlas.osis(v)] = .init(step: 0, due: today) }
+                if let p = atlas.passage(labeled: l) { kept.learning[atlas.osis(p)] = .init(step: 0, due: today) }
+            } else if let v = atlas.verse(labeled: l) {
                 if part == highlights { kept.highlights[atlas.osis(v)] = .init(color: MineColors.ready[0].color, at: "") }
             }
         }

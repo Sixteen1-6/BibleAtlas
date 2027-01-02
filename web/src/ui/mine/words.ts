@@ -43,9 +43,12 @@ export function cut(t: ChapterText, verse: number): Cut {
   return { lines, words };
 }
 
+/** What part of every verse's words the rounds hide. */
+export const SHARES = [0, 0.2, 0.5, 0.8, 1];
+
 /** How many words each round hides: a few, half, most, then all. A short verse has fewer rounds. */
 export function rounds(words: number): number[] {
-  return [...new Set([0, ...[0.2, 0.5, 0.8].map((part) => Math.ceil(words * part)), words])];
+  return [...new Set([0, ...SHARES.slice(1, -1).map((part) => Math.ceil(words * part)), words])];
 }
 
 /** The order the verse's words are hidden in: scattered, and the same each

@@ -3,34 +3,50 @@
 // blank to peek. The iPhone can read it out a phrase at a time (ReadToMe) and hear it said
 // (SayIt), only when asked. Nothing is graded: the reader says whether they had it, and
 // that decides the day it comes back (MineStore.said).
+//
+// Several verses in a row can be learned as one (Passage). They are all on the page
+// together, words are hidden across all of them, and they come back as one.
 
 import SwiftUI
 
 struct PracticePage: View {
     /// The one being practiced, and those waiting after it.
-    @State private var verses: [Int]
+    @State private var passages: [Passage]
+    /// More verses are being added to it, or some taken away.
+    @State private var choosing = false
     @Environment(\.dismiss) private var dismiss
 
-    init(verses: [Int]) { _verses = State(initialValue: verses) }
+    init(passages: [Passage]) { _passages = State(initialValue: passages) }
 
     var body: some View {
-        if let v = verses.first {
-            Practice(verse: v, next: verses.dropFirst().first) { if verses.count > 1 { verses.removeFirst() } else { dismiss() } }.id(v)
+        if let p = passages.first {
+            if choosing {
+                ChoosePassage(now: p) { chosen in
+                    if let chosen { passages[0] = chosen }
+                    choosing = false
+                }
+            } else {
+                Practice(passage: p, next: passages.dropFirst().first) { if passages.count > 1 { passages.removeFirst() } else { dismiss() } } choose: { choosing = true }.id(p)
+            }
         }
     }
 }
 
 private struct Practice: View {
-    let verse: Int
-    let next: Int?
-    /// On to the next verse, or away.
+    let passage: Passage
+    let next: Passage?
+    /// On to the next one, or away.
     let done: () -> Void
+    let choose: () -> Void
     @Environment(AppModel.self) private var app
     @Environment(\.accessibilityReduceMotion) private var still
     @Environment(\.verticalSizeClass) private var height
     @State private var cut: ByHeart?
-    @State private var order: [Int] = []
+    /// The words each round hides.
+    @State private var steps: [Set<Int>] = [[]]
     @State private var round = 0
+    /// Nothing was pressed yet, so the verses may still be chosen.
+    @State private var isFresh = true
     @State private var peeked: Set<Int> = []
     @State private var checking = false
     /// When the question came.
@@ -43,11 +59,11 @@ private struct Practice: View {
     @State private var opening: Task<Void, Never>?
 
     private var mine: MineStore { app.mine }
-    private var id: String { app.atlas.osis(verse) }
+    private var id: String { app.atlas.osis(passage) }
 
     var body: some View {
-        let steps = ByHeart.rounds(cut?.words ?? 0), last = steps.count - 1, now = min(round, last)
-        let hidden = Set(checking || back != nil ? [] : order.prefix(steps[now]))
+        let last = steps.count - 1, now = min(round, last)
+        let hidden = checking || back != nil ? [] : steps[now]
         let marks = back == nil ? sayer.missed : []
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
@@ -60,6 +76,11 @@ private struct Practice: View {
                         if peeked.remove(w) == nil { peeked.insert(w) }
                     }
                     Text("Berean Standard Bible").font(.footnote).foregroundStyle(Color("Muted"))
+                    if isFresh, !isAloud, !checking, back == nil, next == nil {
+                        Button(passage.span > 1 ? "Change the verses" : "Add more verses", systemImage: "plus", action: choose)
+                            .labelStyle(QuietLabel(hasSign: passage.span == 1))
+                            .frame(minHeight: 44)
+                    }
                 }
                 if !mine.keeps { WhereKept() }
             }
@@ -107,15 +128,14 @@ private struct Practice: View {
             reader.stop()
             sayer.clear()
         }
-        .navigationTitle(app.atlas.label(verse))
+        .navigationTitle(app.atlas.label(passage))
         .navigationBarTitleDisplayMode(.inline)
         .presentationDragIndicator(.visible)
         .task {
             // Without its lines a poem is still its words.
-            let p = app.atlas.place(of: verse), book = try? await TextStore.shared.book(app.atlas.books[p.book].osis)
-            let made = ByHeart(app.atlas.bsb[verse], book?.chapters[p.chapter - 1][app.atlas.number(of: verse) - 1].lines ?? [])
-            order = ByHeart.hidingOrder(made.words, verse: verse)
-            // A verse that has come back starts with every word hidden.
+            let made = await ByHeart.load(passage, app.atlas)
+            steps = made.hiding(verse: passage.verse)
+            // What has come back starts with every word hidden.
             round = (mine.kept.learning[id]?.step ?? 0) > 0 ? .max : 0
             cut = made
         }
@@ -266,16 +286,18 @@ private struct Practice: View {
     }
 
     private func hear() {
+        isFresh = false
         sayer.clear()
         opening?.cancel()
         opening = Task {
-            let v = await ReadToMe.Verse.load(verse, app.atlas)
+            let v = await ReadToMe.Verse.load(passage, app.atlas)
             if !Task.isCancelled { reader.start([v], whole: false) }
         }
     }
 
     private func listen(_ whispers: Bool) {
         guard let cut else { return }
+        isFresh = false
         opening?.cancel()
         reader.stop()
         peeked = []
@@ -302,12 +324,14 @@ private struct Practice: View {
 
     /// The whole verse again, with what was not heard marked, and the question.
     private func check() {
+        isFresh = false
         checking = true
         asked = Date()
         toTheTop()
     }
 
     private func to(_ r: Int) {
+        isFresh = false
         opening?.cancel()
         reader.stop()
         sayer.clear()
@@ -330,6 +354,18 @@ private struct Practice: View {
         mine.startLearning(id)
         back = (mine.said(id, byHeart: had), had)
         toTheTop()
+    }
+}
+
+private struct QuietLabel: LabelStyle {
+    let hasSign: Bool
+
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(spacing: 6) {
+            if hasSign { configuration.icon.font(.footnote.weight(.semibold)).accessibilityHidden(true) }
+            configuration.title
+        }
+        .font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor).contentShape(Rectangle())
     }
 }
 
@@ -377,7 +413,8 @@ extension View {
 }
 
 /// The verse, with some of its words gone. A hidden word keeps its place and its length;
-/// only its letters are gone, and a tap shows it.
+/// only its letters are gone, and a tap shows it. Several verses stand under one another,
+/// each with its number.
 struct HeartVerse: View {
     let cut: ByHeart
     let hidden: Set<Int>
@@ -388,17 +425,50 @@ struct HeartVerse: View {
     /// Said to the phone and not heard by it.
     var missed: Set<Int> = []
     let peek: (Int) -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            ForEach(cut.parts.indices, id: \.self) { i in
+                let part = cut.parts[i], own = { (all: Set<Int>) in cut.parts.count == 1 ? all : all.filter(part.words.contains) }
+                HeartPart(number: part.number, lines: Array(cut.lines[part.lines]), hidden: own(hidden), peeked: own(peeked), isReading: reading != nil, reading: reading?.clamped(to: part.words) ?? 0..<0, heard: own(heard), missed: own(missed), peek: peek)
+                    // A word heard in one verse does not draw the others again.
+                    .equatable()
+            }
+        }
+    }
+
+    /// Where a word stands, to scroll to it.
+    struct Spot: Hashable { let word: Int }
+}
+
+/// One verse of it.
+struct HeartPart: View, Equatable {
+    let number: Int?
+    let lines: [ByHeart.Line]
+    let hidden: Set<Int>, peeked: Set<Int>
+    let isReading: Bool, reading: Range<Int>
+    let heard: Set<Int>, missed: Set<Int>
+    let peek: (Int) -> Void
     @ScaledMetric(relativeTo: .body) private var step: CGFloat = 22
     @ScaledMetric(relativeTo: .body) private var space: CGFloat = 5.5
 
+    nonisolated static func == (a: Self, b: Self) -> Bool {
+        a.number == b.number && a.hidden == b.hidden && a.peeked == b.peeked && a.isReading == b.isReading && a.reading == b.reading && a.heard == b.heard && a.missed == b.missed && a.lines == b.lines
+    }
+
     var body: some View {
+        let first = lines.firstIndex { !$0.isTitle }
         VStack(alignment: .leading, spacing: 8) {
-            ForEach(cut.lines.indices, id: \.self) { i in
-                let line = cut.lines[i]
+            ForEach(lines.indices, id: \.self) { i in
+                let line = lines[i]
                 if line.isTitle {
                     Text(line.pieces.map(\.text).joined()).italic().scripture(scale: 0.85).foregroundStyle(Color("Muted")).fixedSize(horizontal: false, vertical: true).accessibilityHidden(true)
                 } else {
-                    RunsOn(space: space) { ForEach(Self.runs(line)) { r in run(r).id(r.pieces.lazy.compactMap(\.word).first.map(Spot.init) ?? Spot(word: -1 - r.id)) } }.padding(.leading, line.isIndented ? step : 0)
+                    RunsOn(space: space) {
+                        if i == first, let number { Text("\(number)").font(.footnote.weight(.semibold)).foregroundStyle(Color("Muted")).accessibilityHidden(true) }
+                        ForEach(Self.runs(line)) { r in run(r).id(r.pieces.lazy.compactMap(\.word).first.map(HeartVerse.Spot.init) ?? HeartVerse.Spot(word: -1 - r.id)) }
+                    }
+                    .padding(.leading, line.isIndented ? step : 0)
                 }
             }
         }
@@ -406,9 +476,6 @@ struct HeartVerse: View {
         .background { Color.clear.accessibilityElement().accessibilityLabel(spoken).accessibilitySortPriority(1) }
         .accessibilityElement(children: .contain)
     }
-
-    /// Where a word stands, to scroll to it.
-    struct Spot: Hashable { let word: Int }
 
     /// What stands between two spaces: a word and the marks on it, never parted at a line's end.
     struct Run: Identifiable {
@@ -439,13 +506,13 @@ struct HeartVerse: View {
             }
         }
         // Half the space on each side, so that a phrase is lit in one piece.
-        .background { if r.pieces.contains(where: { $0.word.map { reading?.contains($0) == true } ?? false }) { Rectangle().fill(Color("AccentSoft")).padding(.horizontal, -space / 2) } }
+        .background { if r.pieces.contains(where: { $0.word.map { reading.contains($0) } ?? false }) { Rectangle().fill(Color("AccentSoft")).padding(.horizontal, -space / 2) } }
     }
 
     private func shown(_ text: String, _ w: Int?) -> some View {
-        let isRead = w.map { reading?.contains($0) == true } ?? false, isHeard = w.map(heard.contains) ?? false, isMissed = w.map(missed.contains) ?? false
+        let isRead = w.map { reading.contains($0) } ?? false, isHeard = w.map(heard.contains) ?? false, isMissed = w.map(missed.contains) ?? false
         return Text(text).scripture(scale: 1.1)
-            .foregroundStyle(isHeard ? Color.accentColor : reading != nil && !isRead ? Color("Muted") : Color("Ink"))
+            .foregroundStyle(isHeard ? Color.accentColor : isReading && !isRead ? Color("Muted") : Color("Ink"))
             .overlay(alignment: .bottom) { if isMissed { Rectangle().fill(Color("Ink")).frame(height: 2) } }
             .accessibilityHidden(true)
     }
@@ -468,13 +535,15 @@ struct HeartVerse: View {
     private func isBlank(_ p: ByHeart.Piece) -> Bool { p.word.map { hidden.contains($0) && !peeked.contains($0) && !heard.contains($0) } ?? false }
 
     private var spoken: String {
-        let verse = cut.lines.map { $0.pieces.map { isBlank($0) ? "blank" : $0.text }.joined() }.joined(separator: " "), said = cut.said
-        return missed.isEmpty ? verse : "\(verse) Not heard: \(missed.sorted().map { said[$0] }.joined(separator: ", "))."
+        let verse = lines.map { $0.pieces.map { isBlank($0) ? "blank" : $0.text }.joined() }.joined(separator: " ")
+        let named = number.map { "Verse \($0). \(verse)" } ?? verse
+        let lost = lines.flatMap(\.pieces).filter { $0.word.map(missed.contains) ?? false }.map(\.text)
+        return lost.isEmpty ? named : "\(named) Not heard: \(lost.joined(separator: ", "))."
     }
 
     /// A blank by the word before it.
     private func name(_ w: Int) -> String {
-        let before = cut.lines.flatMap(\.pieces).last { $0.word.map { $0 < w } == true && !isBlank($0) }
+        let before = lines.flatMap(\.pieces).last { $0.word.map { $0 < w } == true && !isBlank($0) }
         return before.map { "Hidden word, after \($0.text)" } ?? "Hidden word"
     }
 }
@@ -487,7 +556,8 @@ private struct RunsOn: Layout {
         var x: CGFloat = 0, y: CGFloat = 0, tall: CGFloat = 0, wide: CGFloat = 0
         for (i, s) in subviews.enumerated() {
             let size = s.sizeThatFits(ProposedViewSize(width: width, height: nil))
-            if x > 0, x + size.width > width {
+            // It is given the width it asked for, rounded to the screen's dots: that is no reason to break a line that fit.
+            if x > 0, x + size.width > width + 1 {
                 x = 0
                 y += tall + space * 1.8
                 tall = 0

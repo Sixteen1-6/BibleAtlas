@@ -3,7 +3,8 @@
 // verses that use them, and everything connected. A page of its own beside
 // the main map. It reads the same build output as the map (data/atlas.bin,
 // the BSB text shards, the themes, the tours, and the People, Places,
-// Quotations and Prophecies extras' files) and stores nothing of its own.
+// Quotations and Prophecies extras' files) and stores nothing of its own (the time spent
+// here is added to Insights, data/insights.ts).
 
 import '@fontsource/instrument-sans/400.css';
 import '@fontsource/instrument-sans/600.css';
@@ -11,6 +12,8 @@ import '@fontsource/literata/400.css';
 import { render } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { type Atlas, label, loadAtlas, locate, verseIndex } from '../data/atlas';
+import { startClock, used } from '../data/insights';
+import { watchPresses } from '../ui/insights/presses';
 import { getVerse } from '../data/text';
 import { THREAD_VOTES, themeLinksOf } from '../data/thread';
 import { onSafariPinch, pinchOf } from '../pinch';
@@ -1526,6 +1529,9 @@ loadAtlas((msg) => {
     const w = makeWorld(a, nouns, stories);
     note?.remove();
     render(<Sky w={w} />, root);
+    startClock({ place: () => null, about: () => [], listening: () => false });
+    used('sky');
+    watchPresses();
   })
   .catch((e) => {
     if (note) note.textContent = `The sky could not load: ${e instanceof Error ? e.message : String(e)}`;

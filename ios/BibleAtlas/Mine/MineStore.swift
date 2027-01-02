@@ -170,13 +170,14 @@ final class MineStore {
 
     // MARK: Learning by heart
 
-    /// The verses to practice today, the longest waiting first.
+    /// The verses and passages to practice today, the longest waiting first. What is part of
+    /// a passage that was said in full waits with it.
     var due: [String] {
         let isDue = MineDays.isDue(today)
-        return kept.learning.filter { isDue($0.value.due) }.sorted { ($0.value.due, $0.key) < ($1.value.due, $1.key) }.map(\.key)
+        return kept.learning.filter { isDue($0.value.due) && kept.cover(of: $0.key) == nil }.sorted { ($0.value.due, $0.key) < ($1.value.due, $1.key) }.map(\.key)
     }
 
-    /// Begin learning a verse. It waits for today until it has been said once.
+    /// Begin learning a verse or a passage. It waits for today until it has been said once.
     func startLearning(_ id: String) {
         guard kept.learning[id] == nil else { return }
         undo = nil
@@ -272,7 +273,7 @@ enum MineDays {
         return { $0 <= today || $0 > last }
     }
 
-    private static func date(_ day: String) -> Date? {
+    static func date(_ day: String) -> Date? {
         let p = day.split(separator: "-").compactMap { Int($0) }
         guard p.count == 3 else { return nil }
         // At noon, so that no change of the clocks moves it to another day.

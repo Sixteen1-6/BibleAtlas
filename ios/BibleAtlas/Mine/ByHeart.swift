@@ -18,9 +18,16 @@ struct ByHeart: Equatable, Sendable {
         let isTitle: Bool
     }
 
+    /// One verse of it, with the number that stands before it. A verse by itself has none.
+    struct Part: Equatable, Sendable {
+        let number: Int?
+        let lines: Range<Int>, words: Range<Int>
+    }
+
     let lines: [Line]
     /// How many words can be hidden.
     let words: Int
+    let parts: [Part]
 
     /// A word with the marks inside it: "Lord’s", "burnt-offering", "144,000".
     private static let word = try! NSRegularExpression(pattern: "[\\p{L}\\p{N}\\p{M}]+(?:[’'-][\\p{L}\\p{N}\\p{M}]+|,[0-9]+)*")
@@ -48,12 +55,41 @@ struct ByHeart: Equatable, Sendable {
             return Line(pieces: pieces, isIndented: l.kind == .indent || l.kind == .refrain, isTitle: l.kind == .title)
         }
         words = count
+        parts = [Part(number: nil, lines: 0..<lines.count, words: 0..<count)]
     }
+
+    /// Several verses as one, each with its number: their words are counted on from verse to
+    /// verse. One that the text leaves out has nothing to learn.
+    init(_ verses: [(number: Int, cut: ByHeart)]) {
+        var lines: [Line] = [], parts: [Part] = [], count = 0
+        for (number, cut) in verses where cut.words > 0 {
+            let from = lines.count, first = count
+            lines += cut.lines.map { l in Line(pieces: l.pieces.map { p in Piece(text: p.text, word: p.word.map { $0 + first }) }, isIndented: l.isIndented, isTitle: l.isTitle) }
+            count += cut.words
+            parts.append(Part(number: number, lines: from..<lines.count, words: first..<count))
+        }
+        self.lines = lines
+        self.parts = parts
+        words = count
+    }
+
+    /// The words each round hides. Of a passage, every verse gives the same share in every
+    /// round, in the order it would have by itself. `verse`: the first one.
+    func hiding(verse: Int) -> [Set<Int>] {
+        guard let first = parts.first?.number else {
+            let order = Self.hidingOrder(words, verse: verse)
+            return Self.rounds(words).map { Set(order.prefix($0)) }
+        }
+        let orders = parts.map { p in Self.hidingOrder(p.words.count, verse: verse + (p.number ?? first) - first).map { $0 + p.words.lowerBound } }
+        return Self.shares.map { share in Set(orders.flatMap { $0.prefix(Int((Double($0.count) * share).rounded(.up))) }) }
+    }
+
+    private static let shares = [0, 0.2, 0.5, 0.8, 1]
 
     /// How many words each round hides: a few, half, most, then all. A short verse has fewer rounds.
     static func rounds(_ words: Int) -> [Int] {
         var out: [Int] = []
-        for n in [0] + [0.2, 0.5, 0.8].map({ Int((Double(words) * $0).rounded(.up)) }) + [words] where !out.contains(n) { out.append(n) }
+        for n in [0] + shares[1...3].map({ Int((Double(words) * $0).rounded(.up)) }) + [words] where !out.contains(n) { out.append(n) }
         return out
     }
 

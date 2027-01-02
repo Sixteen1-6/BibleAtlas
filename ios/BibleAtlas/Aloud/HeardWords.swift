@@ -58,7 +58,7 @@ struct HeardWords: Sendable {
         let said = heard.split(whereSeparator: \.isWhitespace).flatMap { Self.sounds(String($0)) }.filter { s in !Self.pauses.contains(s) || units.contains { $0.sound == s } }
         let n = said.count, m = units.count
         guard n > 0, m > 0 else { return Found() }
-        let near = said.map(row), sizes = said.map(\.utf8.count), unitSizes = units.map(\.sound.utf8.count)
+        let near = said.map(row)
         var out = Found()
         if n > 1, m > 1 { out.isOnIt = (1..<m).contains { near[n - 1][$0] > 0 && near[n - 2][$0 - 1] > 0 } }
 
@@ -72,7 +72,8 @@ struct HeardWords: Sendable {
         for j in 0...m { best[j] = -min(0.4 * Double(j), 5) }
         var end = 0
         for i in 1...n {
-            let now = i * w, was = now - w, row = near[i - 1]
+            let now = i * w, was = now - w, row = near[i - 1], rowBefore = near[max(i - 2, 0)]
+            let joined = i > 1 ? joined(said[i - 2], said[i - 1]) : [], parted = parted(said[i - 1])
             for j in 0...m {
                 var top = best[was + j] - 0.25, step = Step.extra
                 func offer(_ score: Double, _ s: Step) { if score > top + 1e-9 { top = score; step = s } }
@@ -80,10 +81,8 @@ struct HeardWords: Sendable {
                     if row[j - 1] > 0 { offer(best[was + j - 1] + 2 * row[j - 1], .one) } else { offer(best[was + j - 1] - 0.2, .swap) }
                     offer(best[now + j - 1] - 0.35, .skip)
                     // "Abed nego" for Abednego, and "forever" for "for ever".
-                    if i > 1, unitSizes[j - 1] > 4, row[j - 1] < 1, near[i - 2][j - 1] < 1, abs(sizes[i - 2] + sizes[i - 1] - unitSizes[j - 1]) <= 2,
-                       Self.isJoined(said[i - 2] + said[i - 1], units[j - 1].sound, isName: units[j - 1].isName) { offer(best[was - w + j - 1] + 2, .twoSaid) }
-                    if j > 1, sizes[i - 1] > 4, abs(sizes[i - 1] - unitSizes[j - 2] - unitSizes[j - 1]) <= 2,
-                       Self.isJoined(said[i - 1], units[j - 2].sound + units[j - 1].sound, isName: false) { offer(best[was + j - 2] + 3, .twoRead) }
+                    if i > 1, joined[j - 1] > 0, row[j - 1] < 1, rowBefore[j - 1] < 1 { offer(best[was - w + j - 1] + 2, .twoSaid) }
+                    if j > 1, parted[j - 1] > 0 { offer(best[was + j - 2] + 3, .twoRead) }
                 }
                 best[now + j] = top
                 steps[now + j] = step
@@ -156,6 +155,26 @@ struct HeardWords: Sendable {
         known.row(word) {
             let bones = Self.frame(word), groups = Self.groups[word] ?? []
             return units.map { Self.nearness(word, $0.sound, bones, $0.bones, areSame: !groups.isDisjoint(with: $0.groups), isName: $0.isName) }
+        }
+    }
+
+    /// Which words of the verse two heard words are together.
+    private func joined(_ a: String, _ b: String) -> [Double] {
+        known.row("\(a) \(b)") {
+            units.map { u in
+                let size = u.sound.utf8.count
+                return size > 4 && abs(a.utf8.count + b.utf8.count - size) <= 2 && Self.isJoined(a + b, u.sound, isName: u.isName) ? 1 : 0
+            }
+        }
+    }
+
+    /// Where the verse has two words for one that was heard, by the second of them.
+    private func parted(_ word: String) -> [Double] {
+        known.row(" \(word)") {
+            let size = word.utf8.count
+            return units.indices.map { j in
+                j > 0 && size > 4 && abs(size - units[j - 1].sound.utf8.count - units[j].sound.utf8.count) <= 2 && Self.isJoined(word, units[j - 1].sound + units[j].sound, isName: false) ? 1 : 0
+            }
         }
     }
 

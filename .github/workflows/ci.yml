@@ -46,3 +46,6 @@ jobs:
 
       - name: Build and test the MCP server
         run: make mcp
+
+      - name: Test the counts server
+        run: node --test server/counts/counts.test.mjs

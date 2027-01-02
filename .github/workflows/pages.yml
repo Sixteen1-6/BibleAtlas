@@ -50,6 +50,8 @@ jobs:
       - name: Build the site
         env:
           VITE_ESV: 'off'
+          # The public counts (server/counts). Without it the site sends nothing and shows no notice.
+          VITE_COUNTS: https://atlas-counts.sixteen1-6.workers.dev
         run: |
           cd web
           npm ci
