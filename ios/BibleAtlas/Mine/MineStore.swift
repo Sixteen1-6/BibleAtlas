@@ -241,7 +241,7 @@ final class MineStore {
         }
         let verses = Set(was.learning.keys).union(was.notes.keys).union(was.highlights.keys).count
         guard verses > 0 else { return 0 }
-        undo = Undo(words: verses == 1 ? "Brought back on 1 verse." : "Brought back on \(verses) verses.", learning: was.learning, notes: was.notes, highlights: was.highlights)
+        undo = Undo(words: was.learning.keys.contains { $0.contains("-") } ? "Your copy was brought back." : verses == 1 ? "Brought back on 1 verse." : "Brought back on \(verses) verses.", learning: was.learning, notes: was.notes, highlights: was.highlights)
         change { $0 = next }
         return verses
     }

@@ -48,14 +48,15 @@ extension MineKept {
             self.to = to
         }
 
-        func holds(_ other: Reach) -> Bool { chapter == other.chapter && from <= other.from && other.to <= to && to - from > other.to - other.from }
+        var span: Int { to - from }
+        func holds(_ other: Reach) -> Bool { chapter == other.chapter && from <= other.from && other.to <= to && span > other.span }
     }
 
     /// The kept passage a verse or a shorter passage is part of, if there is one: one already
-    /// said in full before one still being learned.
+    /// said in full before one still being learned, and then the longest.
     func whole(of id: String) -> String? {
         guard let me = Reach(id) else { return nil }
-        let all = learning.keys.filter { $0.contains("-") && Reach($0)?.holds(me) == true }.sorted()
+        let all = learning.keys.compactMap { id in id.contains("-") ? Reach(id).map { (id: id, reach: $0) } : nil }.filter { $0.reach.holds(me) }.sorted { ($1.reach.span, $0.id) < ($0.reach.span, $1.id) }.map(\.id)
         return all.first { learning[$0]!.step > 0 } ?? all.first
     }
 

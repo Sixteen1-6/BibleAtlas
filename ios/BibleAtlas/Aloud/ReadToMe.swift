@@ -58,8 +58,8 @@ final class ReadToMe: TakesTurns {
     var verse: Verse? { verses.indices.contains(at) ? verses[at] : nil }
 
     /// `whole`: with each one's name before it and, after a verse's phrases, all of it once more.
-    /// `from`: the verse to begin at, by its place in the list.
-    func start(_ verses: [Verse], whole: Bool, from: Int = 0) {
+    /// `from`: the verse to begin at, by its place in the list. `at`: the very step, where a start took the sound away.
+    func start(_ verses: [Verse], whole: Bool, from: Int = 0, at old: Int? = nil) {
         stop()
         self.verses = verses
         steps = verses.enumerated().flatMap { i, v in
@@ -71,7 +71,7 @@ final class ReadToMe: TakesTurns {
             }
         }
         guard !steps.isEmpty else { return }
-        step = steps.firstIndex { $0.verse >= from } ?? 0
+        step = old.flatMap { steps.indices.contains($0) ? $0 : nil } ?? steps.firstIndex { $0.verse >= from } ?? 0
         SoundTurn.borrow(self)
         let lock = LockScreen()
         lock.on(play: { [weak self] in self?.goOn() }, pause: { [weak self] in self?.pause() }, toggle: { [weak self] in self?.toggle() }, next: { [weak self] in self?.next() }, back: { [weak self] in self?.back() })
@@ -79,6 +79,9 @@ final class ReadToMe: TakesTurns {
         listenToPhone()
         go()
     }
+
+    /// Once more, after something else had the sound: a verse from its name, a passage where it was.
+    func startAgain() { start(verses, whole: true, from: at, at: verse.map { $0.cut.parts.count > 1 } == true ? step : nil) }
 
     func toggle() { if doing == .paused { goOn() } else { pause() } }
 

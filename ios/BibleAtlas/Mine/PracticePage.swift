@@ -14,6 +14,8 @@ struct PracticePage: View {
     @State private var passages: [Passage]
     /// More verses are being added to it, or some taken away.
     @State private var choosing = false
+    /// The choosing is over, and VoiceOver is to be brought to what came.
+    @State private var hasChosen = false
     @Environment(\.dismiss) private var dismiss
 
     init(passages: [Passage]) { _passages = State(initialValue: passages) }
@@ -24,9 +26,10 @@ struct PracticePage: View {
                 ChoosePassage(now: p) { chosen in
                     if let chosen { passages[0] = chosen }
                     choosing = false
+                    hasChosen = true
                 }
             } else {
-                Practice(passage: p, next: passages.dropFirst().first) { if passages.count > 1 { passages.removeFirst() } else { dismiss() } } choose: { choosing = true }.id(p)
+                Practice(passage: p, next: passages.dropFirst().first, isBack: hasChosen) { if passages.count > 1 { passages.removeFirst() } else { dismiss() } } choose: { choosing = true }.id(p)
             }
         }
     }
@@ -35,6 +38,8 @@ struct PracticePage: View {
 private struct Practice: View {
     let passage: Passage
     let next: Passage?
+    /// Come back to from choosing its verses.
+    let isBack: Bool
     /// On to the next one, or away.
     let done: () -> Void
     let choose: () -> Void
@@ -45,7 +50,7 @@ private struct Practice: View {
     /// The words each round hides.
     @State private var steps: [Set<Int>] = [[]]
     @State private var round = 0
-    /// Nothing was pressed yet, so the verses may still be chosen.
+    /// Nothing was hidden or said yet, so the verses may still be chosen.
     @State private var isFresh = true
     @State private var peeked: Set<Int> = []
     @State private var checking = false
@@ -79,7 +84,6 @@ private struct Practice: View {
                     if isFresh, !isAloud, !checking, back == nil, next == nil {
                         Button(passage.span > 1 ? "Change the verses" : "Add more verses", systemImage: "plus", action: choose)
                             .labelStyle(QuietLabel(hasSign: passage.span == 1))
-                            .frame(minHeight: 44)
                     }
                 }
                 if !mine.keeps { WhereKept() }
@@ -138,6 +142,7 @@ private struct Practice: View {
             // What has come back starts with every word hidden.
             round = (mine.kept.learning[id]?.step ?? 0) > 0 ? .max : 0
             cut = made
+            if isBack { said = true }
         }
     }
 
@@ -178,7 +183,10 @@ private struct Practice: View {
     }
 
     private func say(_ now: Int, _ last: Int) -> String {
-        if let back { return "\(back.had ? "Well done." : "That is all right. It takes time.") It comes back \(MineDays.words(back.day, today: mine.today))." }
+        if let back {
+            let whole = mine.kept.cover(of: id).flatMap { app.atlas.passage(named: $0) }
+            return "\(back.had ? "Well done." : "That is all right. It takes time.") It comes back \(whole.map { "as part of \(app.atlas.label($0))" } ?? MineDays.words(back.day, today: mine.today))."
+        }
         switch reader.doing {
         case .reading: return "Listen."
         case .yourTurn: return "Now you say it."
@@ -286,7 +294,6 @@ private struct Practice: View {
     }
 
     private func hear() {
-        isFresh = false
         sayer.clear()
         opening?.cancel()
         opening = Task {
@@ -363,9 +370,9 @@ private struct QuietLabel: LabelStyle {
     func makeBody(configuration: Configuration) -> some View {
         HStack(spacing: 6) {
             if hasSign { configuration.icon.font(.footnote.weight(.semibold)).accessibilityHidden(true) }
-            configuration.title
+            configuration.title.multilineTextAlignment(.leading)
         }
-        .font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor).contentShape(Rectangle())
+        .font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor).frame(minHeight: 44).contentShape(Rectangle())
     }
 }
 
