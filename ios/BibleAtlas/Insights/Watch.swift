@@ -113,7 +113,7 @@ private struct WatchFeatures: ViewModifier {
         case .explore: "explore"
         case .mine(.practice), .mine(.handsFree): "memorize"
         case .mine(.list): "mine"
-        case .mine(.note), .settings, .chapter: nil
+        case .mine(.note), .settings, .chapter, .photos: nil
         }
     }
 
