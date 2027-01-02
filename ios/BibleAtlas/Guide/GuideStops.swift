@@ -82,7 +82,7 @@ enum GuideStops {
                       body: "Settings makes the words larger or smaller, and keeps the page light or dark, or as your phone has it.",
                       scene: GuideScene(page: .settings)),
             GuideStop(id: "own-audio", title: "Listen to your own recording",
-                      body: "“Your own audio” is in the menu at the foot of the page. Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up. “Listen”, beside it, plays talks and other recordings from a folder you choose.",
+                      body: "“Your own audio” is in the menu at the foot of the page. Add a recording of the Bible, even one you or a friend made, and listen beside the text. It stays on this device. If it comes with captions, the verse being read lights up. “Listen”, beside it, plays talks and other recordings from a folder you choose, and “Photo widget” puts your own photos on your Home Screen.",
                       scene: GuideScene(chapter: "John.3.1", light: .bar)),
         ]),
         GuidePart(id: "verse", name: "On an open verse", about: "Places, quotations, parallels, notes, sharing, a picture", stops: [

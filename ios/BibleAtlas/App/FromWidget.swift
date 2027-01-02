@@ -1,4 +1,4 @@
-// A tap on the verse of the day, wherever the app was.
+// A tap on a widget, wherever the app was.
 
 import SwiftUI
 import WidgetKit
@@ -21,5 +21,13 @@ extension AppModel {
         around.screen = nil
         open(verse: v)
         if focus != v { tap(v) }
+    }
+
+    /// The photo widget had nothing to show.
+    func openPhotos() {
+        around.screen = nil
+        // A page open over the verse would hide this one.
+        if focus != nil { closeVerse() }
+        sheet = .photos
     }
 }

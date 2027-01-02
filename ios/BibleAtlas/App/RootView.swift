@@ -46,10 +46,12 @@ struct RootView: View {
             guard phase == .active else { return app.keep() }
             DailyVerse.refresh()
             Listen.shared.refresh()
+            PhotoAlbum.shared.refresh()
         }
         // A zip or a recording opened from Files or Mail goes straight to the reader's own audio.
         .onOpenURL { url in
             if !app.around.isPicture, let v = DailyVerse.verse(in: url, of: app.atlas) { return app.arrive(at: v) }
+            if url == PhotoCard.page, !app.around.isPicture { return app.openPhotos() }
             guard url.isFileURL, !app.around.isPicture else { return }
             player.adder?.add([url])
             app.sheet = .ownAudio
@@ -61,6 +63,7 @@ struct RootView: View {
             case .ownAudio: OwnAudioScreen()
             case .player: FullPlayer()
             case .listen: ListenScreen()
+            case .photos: PhotoScreen()
             case .settings: SettingsScreen()
             case .explore: ExploreScreen()
             case .mine(let page): MineSheet(page: page)

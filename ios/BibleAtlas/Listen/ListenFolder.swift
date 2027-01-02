@@ -25,13 +25,14 @@ enum ListenFolder {
     }
 
     /// The recordings at the top of the folder, whether or not they are on this iPhone yet.
-    static func look(_ folder: URL) async throws -> [ListenFound] {
+    /// The photo widget looks for its own kinds of files the same way.
+    static func look(_ folder: URL, for endings: Set<String> = FileNames.audio) async throws -> [ListenFound] {
         try await read(folder) { dir in
             guard let names = try? FileManager.default.contentsOfDirectory(atPath: dir.path) else { throw Trouble.closed }
             return names.compactMap { raw in
                 // One still in iCloud may be listed as ".Name.mp3.icloud".
                 let name = raw.hasPrefix(".") && raw.hasSuffix(".icloud") ? String(raw.dropFirst().dropLast(7)) : raw
-                guard !name.hasPrefix("."), FileNames.audio.contains(FileNames.ending(name)) else { return nil }
+                guard !name.hasPrefix("."), endings.contains(FileNames.ending(name)) else { return nil }
                 // What iCloud promises: the size of the recording itself, not of what stands in for it.
                 let v = try? dir.appendingPathComponent(name).promisedItemResourceValues(forKeys: [.fileSizeKey, .contentModificationDateKey])
                 return ListenFound(name: name, bytes: v?.fileSize, changed: v?.contentModificationDate ?? .distantPast)
@@ -86,7 +87,7 @@ enum ListenFolder {
     }
 
     /// Read what Files hands over. This waits for iCloud to bring it, and stops waiting when the task is stopped.
-    private static func read<T: Sendable>(_ url: URL, _ work: (URL) throws -> T) async throws -> T {
+    static func read<T: Sendable>(_ url: URL, _ work: (URL) throws -> T) async throws -> T {
         nonisolated(unsafe) let c = NSFileCoordinator()
         var trouble: NSError?
         var result: Result<T, Error>?

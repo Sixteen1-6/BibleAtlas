@@ -49,6 +49,20 @@ More is a list of what else the verse has: its strongest links in the Bible as w
 - `BibleAtlas/Audio`: "Your own audio". `AudioShelf` is where a voice for everyone would plug in; none is included.
 - `BibleAtlas/Listen`: "Listen", talks and other recordings from a folder the reader chooses, one at a time. See below.
 
+## The photo widget
+
+The reader chooses a folder of photos once, under "Photo widget" in the "..." menu. A second widget then shows one photo over all of it, another one each hour.
+
+- `BibleAtlas/Photos`: `PhotoAlbum` copies the photos and follows the folder each time the app comes to the front, the way Listen does and with the same code (`ListenFolder`). The folder is only ever read. `PhotoScreen` is its page.
+- `PhotoShare`: what the app and the widget share. `PhotoShelf` is the list and where the copies are, `PhotoPlan` the order, `PhotoPicture` makes pictures small, `PhotoCard` draws the widget. The app writes, the widget only reads.
+- `BibleAtlasWidget` holds both widgets in one extension (`AtlasWidgets`). A widget's `kind` must never change: iOS takes one with another `kind` off the Home Screen.
+
+The copies are in an App Group, `group.com.everyversemap.app` (`AppGroup.entitlements`), which a free Apple team may use. Nothing else of the app's is in it. They open while the phone is locked, once it was unlocked after it started. They are never put in Apple Photos, are not in backups, and nothing is sent.
+
+The order is settled by the app and worked out from the hour, so every size shows the same photo and the widget remembers nothing. Every photo has its hour before any comes again; when the folder changes, those already seen in the round wait for the next one. iOS decides when a widget is drawn, so the change may come some minutes late.
+
+A widget gets about 30 MB of memory. So no copy has more dots than the largest widget (a small JPEG is copied as it is), each picture is opened only when it is drawn and cut to the widget's shape without being enlarged, and a timeline has four hours in it. `PhotoTests` draw their own pictures. Never put a real photo, or a photo's name, in this repository.
+
 ## Listen
 
 The reader chooses a folder once. The app copies its recordings to `Application Support/Listen`, since a folder in iCloud may not open while the phone is locked, and follows the folder each time it comes to the front and while Listen plays. The folder is only ever read. `ListenKept` holds what is remembered and every decision, `ListenFolder` the copying, `Listen` the player. It needs neither the Bible's text nor a window.

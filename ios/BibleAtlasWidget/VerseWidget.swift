@@ -46,7 +46,6 @@ struct VerseWidgetView: View {
     }
 }
 
-@main
 struct VerseWidget: Widget {
     private static var families: [WidgetFamily] {
         var all: [WidgetFamily] = [.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular]

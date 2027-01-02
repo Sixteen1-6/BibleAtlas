@@ -38,6 +38,7 @@ struct BottomBar: View {
                 }
                 Button("Your own audio", systemImage: "headphones") { app.sheet = .ownAudio }
                 Button("Listen", systemImage: "play.circle") { app.sheet = .listen }
+                Button("Photo widget", systemImage: "photo") { app.sheet = .photos }
             } label: { face("ellipsis") }
                 .accessibilityLabel("More")
         }

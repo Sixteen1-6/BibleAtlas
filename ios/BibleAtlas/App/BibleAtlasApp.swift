@@ -25,6 +25,8 @@ struct BibleAtlasApp: App {
                     let model = AppModel(atlas: atlas)
                     Listen.shared.begin()
                     Listen.shared.refresh()
+                    PhotoAlbum.shared.begin()
+                    PhotoAlbum.shared.refresh()
                     Player.shared.begin(atlas: atlas)
                     app = model
                 } catch {

@@ -530,7 +530,7 @@ final class Listen: TakesTurns {
 
     private func remove(_ files: [String]) { for f in files { try? FileManager.default.removeItem(at: home.appendingPathComponent(f)) } }
 
-    nonisolated private static func room(_ home: URL) -> Int {
+    nonisolated static func room(_ home: URL) -> Int {
         // An address made anew: the old one remembers its first answer.
         Int((try? URL(fileURLWithPath: home.path).resourceValues(forKeys: [.volumeAvailableCapacityForImportantUsageKey]))?.volumeAvailableCapacityForImportantUsage ?? 0)
     }
