@@ -12,10 +12,8 @@ import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import { openBible } from './atlas';
 import { setDataDir } from './files';
 import { saveIndex } from './ready';
-import { createServer } from './server';
+import { VERSION, createServer } from './server';
 import { readSources } from './sources';
-
-const VERSION = '0.2.0';
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: { data: { type: 'string' }, 'save-index': { type: 'boolean' } } });

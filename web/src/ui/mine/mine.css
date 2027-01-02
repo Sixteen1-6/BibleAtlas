@@ -139,7 +139,10 @@
   font: 600 20px/1.3 var(--font-read);
 }
 .mine-body {
-  flex: 1;
+  /* As tall as what it holds, then it scrolls. Not `flex: 1`: in a window with
+     no height of its own, Safari takes that as no height, and only the dark
+     page behind was seen on an iPhone. */
+  flex: 0 1 auto;
   min-height: 0;
   overflow: auto;
   overscroll-behavior: contain;
@@ -189,6 +192,7 @@
 }
 .mine-credit {
   margin: 10px 0 0;
+  padding-bottom: 10px;
   font-size: 12.5px;
   color: var(--muted);
 }
@@ -196,7 +200,51 @@
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin: 18px 0 14px;
+}
+/* The voice and the ear stand on either side of the steps, so they take no room of their own. */
+.mine-tools {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: 36px;
+  margin-bottom: 8px;
+}
+.mine-tools .mine-dots {
+  grid-column: 2;
+}
+.mine-tool {
+  grid-row: 1;
+  grid-column: 1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: 600 14px var(--font-ui);
+}
+.mine-dots ~ .mine-tool {
+  grid-column: 3;
+  justify-self: end;
+}
+/* Being read, or heard. */
+.mine-heard {
+  border-radius: 3px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.mine-blank[data-heard='true'] {
+  background: var(--accent-soft);
+}
+.mine-main:disabled {
+  opacity: 0.6;
+}
+.mine-ask p {
+  margin: 0 0 10px;
+  font-size: 14px;
 }
 .mine-dots i {
   width: 8px;
@@ -213,20 +261,7 @@
   color: var(--muted);
 }
 .mine-more {
-  margin-top: 8px;
-}
-.mine-bar {
-  height: 4px;
-  margin: 22px auto 18px;
-  max-width: 320px;
-  border-radius: 2px;
-  overflow: hidden;
-  background: var(--line);
-}
-.mine-bar i {
-  display: block;
-  height: 100%;
-  background: var(--accent);
+  margin-bottom: 6px;
 }
 /* Choosing where a passage ends: the chapter, with the way on always in reach. */
 .mine-choose {
@@ -269,6 +304,11 @@
   bottom: 0;
   padding: 12px 0 calc(8px + env(safe-area-inset-bottom, 0px));
   background: var(--surface);
+  /* Words that go on behind it fade out rather than being cut. */
+  box-shadow: 0 -8px 10px var(--surface);
+}
+.mine-body:has(> .mine-foot-go) {
+  padding-bottom: 0;
 }
 .mine-go {
   display: flex;
@@ -348,7 +388,7 @@
   margin: 0 0 10px;
 }
 @media (pointer: coarse) {
-  .mine-win :is(.btn, .mine-link, .mine-ref, .mine-pick),
+  .mine-win :is(.btn, .mine-link, .mine-ref, .mine-pick, .mine-tool),
   .mine-act :is(.btn, .mine-link),
   .mine-due .btn {
     min-height: 44px;
@@ -378,8 +418,11 @@
   .mine-body {
     padding: 4px 20px calc(20px + env(safe-area-inset-bottom, 0px));
   }
+  .mine-body:has(> .mine-foot-go) {
+    padding-bottom: 0;
+  }
   .mine-choose {
-    padding-block: 0;
+    padding-top: 0;
   }
 }
 /* The pencil's room in the header comes from the line about the links, not from the search box. */

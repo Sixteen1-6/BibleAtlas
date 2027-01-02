@@ -9,6 +9,8 @@ import * as P from './pairs';
 import * as T from './tools';
 import * as W from './world';
 
+export const VERSION = '0.3.0';
+
 const INSTRUCTIONS = `Look things up in the Bible: its text, the links between its verses, its Hebrew, Aramaic and Greek words, its people, places and themes.
 
 Where to start:

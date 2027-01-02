@@ -1,0 +1,63 @@
+name: Host the MCP server on Cloudflare
+
+# Puts mcp/ online as mcp/wrangler.jsonc says, so its Bible data is always the
+# site's. It does nothing until the repository has a CLOUDFLARE_API_TOKEN
+# secret, a key to one account (mcp/README.md, "Hosting it"); removing the secret stops updates, and
+# "wrangler delete" takes the server down.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', '**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: host-mcp
+  cancel-in-progress: true
+
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    env:
+      READY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    steps:
+      - name: Not switched on
+        if: env.READY != 'true'
+        run: echo "No Cloudflare key in this repository, so nothing is put online."
+
+      - uses: actions/checkout@v4
+        if: env.READY == 'true'
+
+      - name: Rust toolchain
+        if: env.READY == 'true'
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup target add wasm32-unknown-unknown
+
+      - uses: actions/setup-node@v4
+        if: env.READY == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: mcp/package-lock.json
+
+      - name: Cache pinned sources
+        if: env.READY == 'true'
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: sources-${{ hashFiles('sources.json') }}
+
+      - name: Build the data, the engine and the server, and test it
+        if: env.READY == 'true'
+        run: make data wasm mcp
+
+      - name: Put it online
+        if: env.READY == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: cd mcp && npx wrangler deploy
