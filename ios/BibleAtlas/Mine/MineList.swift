@@ -17,7 +17,7 @@ struct MineList: View {
     private var mine: MineStore { app.mine }
 
     var body: some View {
-        let learning = MineCopy.inOrder(mine.kept.learning.keys, app.atlas)
+        let learning = MineCopy.passages(mine.kept.learning.keys, app.atlas)
         let notes = MineCopy.inOrder(mine.kept.notes.keys, app.atlas)
         let highlights = MineCopy.inOrder(mine.kept.highlights.keys, app.atlas)
         let isBare = learning.isEmpty && notes.isEmpty && highlights.isEmpty
@@ -26,15 +26,15 @@ struct MineList: View {
                 if isBare { start }
                 if !learning.isEmpty {
                     Section {
-                        ForEach(learning, id: \.id) { learned($0.id, $0.verse) }
-                        let due = mine.due.compactMap { app.atlas.verse(named: $0) }
+                        ForEach(learning, id: \.id) { learned($0.id, $0.passage) }
+                        let due = mine.due.compactMap { app.atlas.passage(named: $0) }
                         if due.count > 1 {
                             Button { way = [.practice(due)] } label: { Text("Practice all \(due.count) that are ready").frame(maxWidth: .infinity) }
                                 .buttonStyle(BigKey(main: true))
                                 .listRowSeparator(.hidden)
                         }
                         // Those that are ready, or all of them when none is.
-                        Button { way = [.handsFree(due.isEmpty ? learning.map(\.verse) : due)] } label: {
+                        Button { way = [.handsFree(due.isEmpty ? learning.filter { mine.kept.cover(of: $0.id) == nil }.map(\.passage) : due)] } label: {
                             Label("Hear and repeat, hands-free", systemImage: "headphones").frame(maxWidth: .infinity)
                         }
                         .buttonStyle(BigKey())
@@ -76,8 +76,8 @@ struct MineList: View {
                 switch page {
                 case .list: EmptyView()
                 case .note(let v): OwnNotePage(verse: v)
-                case .practice(let v): PracticePage(verses: v)
-                case .handsFree(let v): HandsFreePage(verses: v)
+                case .practice(let v): PracticePage(passages: v)
+                case .handsFree(let v): HandsFreePage(passages: v)
                 }
             }
         }
@@ -98,7 +98,7 @@ struct MineList: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text(app.atlas.label(verse)).font(.subheadline.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
                 Text(app.atlas.bsb[verse]).scripture().foregroundStyle(Color("Ink")).fixedSize(horizontal: false, vertical: true)
-                Button { way = [.practice([verse])] } label: { Label("Learn this verse by heart", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity) }
+                Button { way = [.practice([Passage(verse: verse)])] } label: { Label("Learn this verse by heart", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity) }
                     .buttonStyle(BigKey(main: true))
                     .padding(.top, 6)
             }
@@ -114,26 +114,32 @@ struct MineList: View {
 
     // MARK: Rows
 
-    private func learned(_ id: String, _ verse: Int) -> some View {
-        row(verse) {
-            Text(mine.kept.learning[id].map { MineDays.isDue(mine.today)($0.due) ? "Ready to practice" : "Comes back \(MineDays.words($0.due, today: mine.today))" } ?? "")
+    private func learned(_ id: String, _ p: Passage) -> some View {
+        row(p) {
+            Text(when(id))
                 .font(.subheadline).foregroundStyle(Color("Muted"))
         } keys: {
-            Button { way = [.practice([verse])] } label: {
+            Button { way = [.practice([p])] } label: {
                 Text("Practice").font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor).frame(minHeight: 44).contentShape(Rectangle())
             }
-                .accessibilityLabel("Practice \(app.atlas.label(verse))")
-            more(verse) {
+                .accessibilityLabel("Practice \(app.atlas.label(p))")
+            more(p) {
                 Button("Take off your list", systemImage: "minus.circle") { withAnimation { mine.removeLearning(id) } }
             }
         }
     }
 
+    /// When it comes back, or the passage that brings it back.
+    private func when(_ id: String) -> String {
+        if let whole = mine.kept.cover(of: id).flatMap({ app.atlas.passage(named: $0) }) { return "Part of \(app.atlas.label(whole))" }
+        return mine.kept.learning[id].map { MineDays.isDue(mine.today)($0.due) ? "Ready to practice" : "Comes back \(MineDays.words($0.due, today: mine.today))" } ?? ""
+    }
+
     private func written(_ id: String, _ verse: Int) -> some View {
-        row(verse) {
+        row(Passage(verse: verse)) {
             Text(mine.kept.notes[id]?.text ?? "").font(.body).foregroundStyle(Color("Ink")).lineLimit(6)
         } keys: {
-            more(verse) {
+            more(Passage(verse: verse)) {
                 Button("Edit your note", systemImage: "pencil") { way = [.note(verse)] }
                 Button("Delete note", systemImage: "trash", role: .destructive) { deleting = verse }
             }
@@ -141,25 +147,25 @@ struct MineList: View {
     }
 
     private func lit(_ id: String, _ verse: Int) -> some View {
-        row(verse) {
+        row(Passage(verse: verse)) {
             Text(app.atlas.words(verse)).scripture(scale: 0.8).foregroundStyle(Color("Ink")).lineLimit(app.atlas.startsPsalm(verse) ? 8 : 3)
                 .tinted(mine.kept.highlights[id]?.color)
                 .accessibilityLabel("\(app.atlas.words(verse)) \(MineColors.name(mine.kept.highlights[id]?.color ?? ""))")
         } keys: {
-            more(verse) {
+            more(Passage(verse: verse)) {
                 Button("Remove highlight", systemImage: "minus.circle") { withAnimation { mine.removeHighlight(id) } }
             }
         }
     }
 
     /// The verse's name and what is kept on it, one key to the verse, and the keys beside it.
-    private func row(_ verse: Int, @ViewBuilder about: () -> some View, @ViewBuilder keys: () -> some View) -> some View {
+    private func row(_ p: Passage, @ViewBuilder about: () -> some View, @ViewBuilder keys: () -> some View) -> some View {
         // Beside very large words the keys would leave no room for them.
         let across = isLargeType ? AnyLayout(VStackLayout(alignment: .leading, spacing: 0)) : AnyLayout(HStackLayout(alignment: .top, spacing: 6))
         return across {
-            Button { open(verse) } label: {
+            Button { open(p.verse) } label: {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(app.atlas.label(verse)).font(.body.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
+                    Text(app.atlas.label(p)).font(.body.weight(.semibold)).foregroundStyle(Color("LinkBlue"))
                     about()
                 }
                 .multilineTextAlignment(.leading)
@@ -175,11 +181,11 @@ struct MineList: View {
         .buttonStyle(.borderless)
     }
 
-    private func more(_ verse: Int, @ViewBuilder _ keys: () -> some View) -> some View {
+    private func more(_ p: Passage, @ViewBuilder _ keys: () -> some View) -> some View {
         Menu(content: keys) {
             Image(systemName: "ellipsis").font(.body).foregroundStyle(Color("Muted")).frame(width: 44, height: 44).contentShape(Rectangle())
         }
-        .accessibilityLabel("More for \(app.atlas.label(verse))")
+        .accessibilityLabel("More for \(app.atlas.label(p))")
     }
 
     private func open(_ verse: Int) {

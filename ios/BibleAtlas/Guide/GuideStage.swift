@@ -164,7 +164,7 @@ struct GuideStage: View {
             case .wheel:
                 RootView().onAppear { app.openWheel() }
             case .ownNote: if let v = app.focus { NavigationStack { OwnNotePage(verse: v) } }
-            case .practice: if let v = app.focus { NavigationStack { PracticePage(verses: [v]) } }
+            case .practice: if let v = app.focus { NavigationStack { PracticePage(passages: [Passage(verse: v)]) } }
             case .mine: MineList()
             case .insights: NavigationStack { InsightsPage(insights: Insights(picture: GuideStage.tally)) }
             case .picture: if let v = app.focus { ShareSheet(verse: v) }

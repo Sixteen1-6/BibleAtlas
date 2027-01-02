@@ -4,7 +4,7 @@
 import SwiftUI
 
 struct HandsFreePage: View {
-    let verses: [Int]
+    let passages: [Passage]
     @Environment(AppModel.self) private var app
     @Environment(\.dismiss) private var dismiss
     @State private var reader = ReadToMe()
@@ -50,6 +50,8 @@ struct HandsFreePage: View {
         .sensoryFeedback(.impact, trigger: reader.doing) { _, d in d == .yourTurn }
     }
 
+    private var hasLong: Bool { passages.contains { $0.span > 1 } }
+
     private var sign: String? {
         switch reader.doing {
         case .reading: "speaker.wave.2.fill"
@@ -60,7 +62,7 @@ struct HandsFreePage: View {
     }
 
     private var say: String {
-        let place = verses.count > 1 ? " Verse \(reader.at + 1) of \(verses.count)." : ""
+        let place = passages.count > 1 ? " \(hasLong ? "" : "Verse ")\(reader.at + 1) of \(passages.count)." : ""
         return switch reader.doing {
         case .nothing: isCut ? "Something else is playing." + place : " "
         case .reading: "Listen." + place
@@ -83,7 +85,7 @@ struct HandsFreePage: View {
             key(reader.doing == .paused ? "Go on" : "Pause", main: true) { reader.toggle() }
             HStack(spacing: 10) {
                 key("Hear it again") { reader.back() }
-                if verses.count > 1 { key("Next verse") { reader.nextVerse() } }
+                if passages.count > 1 { key(hasLong ? "Next one" : "Next verse") { reader.nextVerse() } }
             }
         }
     }
@@ -94,7 +96,7 @@ struct HandsFreePage: View {
 
     private func start() async {
         var all: [ReadToMe.Verse] = []
-        for v in verses { all.append(await .load(v, app.atlas)) }
+        for p in passages { all.append(await .load(p, app.atlas)) }
         guard !Task.isCancelled else { return }
         reader.start(all, whole: true)
     }

@@ -69,7 +69,7 @@ import XCTest
                 if let site = fixtures.cuts["\(v)"] { XCTAssertEqual(said, site) }
                 hash.update(data: Data("\(v)\n\(said)\n".utf8))
                 // Nothing of the verse is lost on its way to the screen either.
-                let set = cut.lines.map { l in l.isTitle ? l.pieces.map(\.text).joined() : HeartVerse.runs(l).map { $0.pieces.map(\.text).joined() }.joined(separator: " ") }.joined(separator: " ")
+                let set = cut.lines.map { l in l.isTitle ? l.pieces.map(\.text).joined() : HeartPart.runs(l).map { $0.pieces.map(\.text).joined() }.joined(separator: " ") }.joined(separator: " ")
                 XCTAssertEqual(set.split(separator: " "), verse.english.split(whereSeparator: \.isWhitespace), a.label(v))
                 v += 1
             }
@@ -466,7 +466,7 @@ import XCTest
         let a = try await AtlasTests.atlas(), v = a.verse(Place(book: 42, chapter: 11), 35), id = a.osis(v), mine = MineStore.shared
         try XCTSkipIf(mine.kept.learning[id] != nil, "kept by whoever uses this phone")
         defer { mine.removeLearning(id); mine.forgetUndo() }
-        _ = try await show(NavigationStack { PracticePage(verses: [v]) }, .simple)
+        _ = try await show(NavigationStack { PracticePage(passages: [Passage(verse: v)]) }, .simple)
         _ = try await find("Read it out loud, once or twice.")
         XCTAssertNil(mine.kept.learning[id])
         try await press("Hide a few words")

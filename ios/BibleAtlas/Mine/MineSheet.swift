@@ -6,17 +6,17 @@ enum MinePage: Hashable {
     case list
     /// The reader's note on a verse.
     case note(Int)
-    /// Practicing the first of these verses; the rest are waiting after it.
-    case practice([Int])
-    /// Hearing these verses read and saying them back, without a touch.
-    case handsFree([Int])
+    /// Practicing the first of these; the rest are waiting after it.
+    case practice([Passage])
+    /// Hearing these read and saying them back, without a touch.
+    case handsFree([Passage])
 
     var id: String {
         switch self {
         case .list: "mine"
         case .note(let v): "mine.note.\(v)"
-        case .practice(let v): "mine.practice.\(v.first ?? 0)"
-        case .handsFree(let v): "mine.aloud.\(v.first ?? 0)"
+        case .practice(let v): "mine.practice.\(v.first?.verse ?? 0)"
+        case .handsFree(let v): "mine.aloud.\(v.first?.verse ?? 0)"
         }
     }
 }
@@ -31,10 +31,10 @@ struct MineSheet: View {
         case .note(let v): NavigationStack { OwnNotePage(verse: v) }
         case .practice(let v):
             NavigationStack {
-                PracticePage(verses: v)
+                PracticePage(passages: v)
                     .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() } } }
             }
-        case .handsFree(let v): NavigationStack { HandsFreePage(verses: v) }
+        case .handsFree(let v): NavigationStack { HandsFreePage(passages: v) }
         }
     }
 }

@@ -8,8 +8,8 @@ import SwiftUI
 
 @MainActor @Observable
 final class ReadToMe: TakesTurns {
+    /// A verse, or several learned as one.
     struct Verse: Equatable, Sendable {
-        let verse: Int
         /// "John 3:16", and how that is read out.
         let name: String
         let spokenName: String
@@ -57,16 +57,18 @@ final class ReadToMe: TakesTurns {
     var isHeard: Bool { doing == .reading || doing == .yourTurn }
     var verse: Verse? { verses.indices.contains(at) ? verses[at] : nil }
 
-    /// `whole`: with each verse's name before it and, after its phrases, all of it once more.
+    /// `whole`: with each one's name before it and, after a verse's phrases, all of it once more.
     /// `from`: the verse to begin at, by its place in the list.
     func start(_ verses: [Verse], whole: Bool, from: Int = 0) {
         stop()
         self.verses = verses
         steps = verses.enumerated().flatMap { i, v in
-            let phrases = v.cut.phrases, all = 0..<v.cut.words
-            return (whole ? [Step(verse: i, words: nil, spoken: v.spokenName)] : [])
-                + phrases.map { Step(verse: i, words: $0.words, spoken: $0.spoken) }
-                + (whole && phrases.count > 1 ? [Step(verse: i, words: all, spoken: v.cut.spoken(all))] : [])
+            let phrases = v.cut.phrases
+            return (whole ? [Step(verse: i, words: nil, spoken: v.spokenName)] : []) + v.cut.parts.flatMap { part in
+                let own = phrases.filter { part.words.contains($0.words.lowerBound) }
+                return own.map { Step(verse: i, words: $0.words, spoken: $0.spoken) }
+                    + (whole && own.count > 1 ? [Step(verse: i, words: part.words, spoken: v.cut.spoken(part.words))] : [])
+            }
         }
         guard !steps.isEmpty else { return }
         step = steps.firstIndex { $0.verse >= from } ?? 0
@@ -269,12 +271,10 @@ final class LockScreen {
 }
 
 extension ReadToMe.Verse {
-    /// The verse with its lines, or as plain words where they cannot be read.
-    @MainActor static func load(_ v: Int, _ atlas: Atlas) async -> Self {
-        let p = atlas.place(of: v), book = try? await TextStore.shared.book(atlas.books[p.book].osis), n = atlas.number(of: v)
-        let cut = ByHeart(atlas.bsb[v], book?.chapters[p.chapter - 1][n - 1].lines ?? [])
-        let name = atlas.label(v), at = name.lastIndex(of: ":")
+    @MainActor static func load(_ p: Passage, _ atlas: Atlas) async -> Self {
+        let name = atlas.label(p), n = atlas.number(of: p.verse), cut = await ByHeart.load(p, atlas)
         // "John 3, verse 16": a colon is read as a time of day.
-        return Self(verse: v, name: name, spokenName: at.map { "\(name[..<$0]), verse \(n)" } ?? name, cut: cut)
+        let verses = p.span > 1 ? "verses \(n) to \(n + p.span - 1)" : "verse \(n)"
+        return Self(name: name, spokenName: name.lastIndex(of: ":").map { "\(name[..<$0]), \(verses)" } ?? name, cut: cut)
     }
 }

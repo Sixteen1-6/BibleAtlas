@@ -342,7 +342,7 @@ final class ListenTests: PageTestCase {
         defer { Aloud.mouth = was }
         let l = try await chosen("One.wav"), r = ReadToMe(), a = try await AtlasTests.atlas()
         l.othersPlay = { SoundTurn.isPracticing }
-        r.start([await .load(a.verse(named: "John.3.16")!, a)], whole: false)
+        r.start([await .load(a.passage(named: "John.3.16")!, a)], whole: false)
         try await l.goOn()
         XCTAssertFalse(l.playing, "the practice was there first")
         XCTAssertTrue(r.isOn)

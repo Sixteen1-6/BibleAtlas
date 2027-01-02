@@ -57,6 +57,9 @@ final class SayIt: TakesTurns {
     @ObservationIgnored private var ear: (any Ear)?
     @ObservationIgnored private var mouth: (any Mouth)?
     @ObservationIgnored private var work: Task<Void, Never>?
+    /// Of a long passage: what was heard is laid along it away from the page, the newest only.
+    @ObservationIgnored private var finding: Task<Void, Never>?
+    @ObservationIgnored private var newest: String?
     @ObservationIgnored private var watch: [any NSObjectProtocol] = []
 
     var isOn: Bool { doing != .nothing && doing != .done }
@@ -94,6 +97,7 @@ final class SayIt: TakesTurns {
         mouth?.stop()
         work = Task { [weak self, ear] in
             await ear?.finish()
+            await self?.finding?.value
             if !Task.isCancelled { self?.end(.done) }
         }
     }
@@ -172,8 +176,25 @@ final class SayIt: TakesTurns {
     private func hear(_ all: String) {
         guard isOn, all != text else { return }
         text = all
+        guard all.utf8.count * words.count > Self.long else { return take(words.find(all)) }
+        newest = all
+        guard finding == nil else { return }
+        finding = Task { [weak self, words] in
+            while let all = self?.newest {
+                self?.newest = nil
+                let found = await Task.detached(priority: .userInitiated) { words.find(all) }.value
+                guard !Task.isCancelled else { return }
+                self?.take(found)
+            }
+            self?.finding = nil
+        }
+    }
+
+    /// Letters heard times words of the passage, from which on finding takes more than a moment.
+    private static let long = 150_000
+
+    private func take(_ found: HeardWords.Found) {
         // The newest is the truest: the phone corrects itself as it hears more.
-        let found = words.find(all)
         // Other voices in the room do not count as the reader going on.
         if found.isOnIt || found.reached > best.reached || !found.words.isSubset(of: best.words) {
             changed = Date()
@@ -197,6 +218,9 @@ final class SayIt: TakesTurns {
     private func end(_ how: Doing) {
         work?.cancel()
         work = nil
+        finding?.cancel()
+        finding = nil
+        newest = nil
         mouth?.stop()
         mouth = nil
         ear?.close()

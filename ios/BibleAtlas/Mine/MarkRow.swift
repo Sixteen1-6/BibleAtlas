@@ -44,9 +44,13 @@ struct MarkRow: View {
                     Label(app.mine.kept.notes[id] == nil ? "Add a note" : "Your note", systemImage: "note.text").frame(maxWidth: .infinity)
                 }
                 if isThere {
-                    Button { app.sheet = .mine(.practice([verse])) } label: {
-                        Label(app.mine.kept.learning[id] == nil ? "Memorize" : "Practice", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity)
+                    // A verse learned as part of a passage is practiced there, unless it is being learned by itself too.
+                    let kept = app.mine.kept, known = kept.learning[id] != nil
+                    let whole = (known ? kept.cover(of: id) : kept.whole(of: id)).flatMap { app.atlas.passage(named: $0) }
+                    Button { app.sheet = .mine(.practice([whole ?? Passage(verse: verse)])) } label: {
+                        Label(known || whole != nil ? "Practice" : "Memorize", systemImage: "text.badge.checkmark").frame(maxWidth: .infinity)
                     }
+                    .accessibilityLabel(whole.map { "Practice \(app.atlas.label($0))" } ?? (known ? "Practice" : "Memorize"))
                 }
             }
             .buttonStyle(BigKey())
@@ -179,12 +183,12 @@ struct DueLine: View {
 
     var body: some View {
         let mine = app.mine
-        let due = later == mine.today ? [] : mine.due.filter(offered.contains).compactMap { app.atlas.verse(named: $0) }
+        let due = later == mine.today ? [] : mine.due.filter(offered.contains).compactMap { app.atlas.passage(named: $0) }
         Group {
             if let first = due.first {
                 let across = isLargeType ? AnyLayout(VStackLayout(alignment: .leading, spacing: 0)) : AnyLayout(HStackLayout(spacing: 4))
                 across {
-                    Text(due.count == 1 ? "\(app.atlas.label(first)) is ready to practice." : "\(due.count) verses are ready to practice.")
+                    Text(due.count == 1 ? "\(app.atlas.label(first)) is ready to practice." : "\(due.count) \(due.contains { $0.span > 1 } ? "passages" : "verses") are ready to practice.")
                         .font(.subheadline).foregroundStyle(Color("Ink")).fixedSize(horizontal: false, vertical: true)
                         .padding(.top, isLargeType ? 12 : 0)
                     if !isLargeType { Spacer(minLength: 4) }

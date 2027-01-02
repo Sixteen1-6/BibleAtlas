@@ -34,7 +34,7 @@ extension ByHeart {
     private static let joining = thoughts.union(["from", "with", "in", "into", "to", "of", "on", "by", "through"])
 
     var phrases: [Phrase] {
-        // How firmly the verse pauses after each word: 2 at a stop or a line's end, 1 at a comma.
+        // How firmly the verse pauses after each word: 2 at a stop or a line's end, 1 at a comma, 3 where the next verse begins.
         var rests: [Int] = []
         for line in lines where !line.isTitle {
             for p in line.pieces {
@@ -45,11 +45,12 @@ extension ByHeart {
             if let i = rests.indices.last { rests[i] = 2 }
         }
         guard !rests.isEmpty else { return [] }
+        for p in parts where !p.words.isEmpty { rests[p.words.upperBound - 1] = 3 }
         var cuts: [Range<Int>] = [], from = 0
         for i in rests.indices where rests[i] > 0 || i == rests.count - 1 {
             let next = from..<(i + 1)
             // A word or two alone are said with their neighbors, and so are short phrases a comma apart.
-            if let last = cuts.last, last.count + next.count <= Self.longest, min(last.count, next.count) < 3 || (rests[last.upperBound - 1] < 2 && last.count + next.count <= 6) {
+            if let last = cuts.last, rests[last.upperBound - 1] < 3, last.count + next.count <= Self.longest, min(last.count, next.count) < 3 || (rests[last.upperBound - 1] < 2 && last.count + next.count <= 6) {
                 cuts[cuts.count - 1] = last.lowerBound..<next.upperBound
             } else {
                 cuts.append(next)
